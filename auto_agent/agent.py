@@ -30,7 +30,7 @@ STATE = ROOT / 'auto_agent' / 'state'
 BASE = 'https://get.nexdo.tech'
 TIMEZONE = ZoneInfo('Africa/Casablanca')
 DATE = datetime.now(TIMEZONE).date().isoformat()
-MODEL = os.environ.get('GEMINI_MODEL', 'gemini-2.5-flash-lite')
+MODEL = os.environ.get('GEMINI_MODEL', 'gemini-3.5-flash-lite')
 USER_AGENT = 'GET-NEXDO-Discovery/1.0 (site catalog research; public API client)'
 HEADERS = {'User-Agent': USER_AGENT, 'Accept':'application/vnd.github+json'}
 if os.environ.get('GH_TOKEN'):
@@ -172,21 +172,28 @@ def gemini(prompt,max_tokens=7000):
     key=os.environ.get('GEMINI_API_KEY')
     if not key: raise RuntimeError('GEMINI_API_KEY missing: publication blocked')
     if not re.fullmatch('[a-zA-Z0-9._-]+',MODEL): raise RuntimeError('Invalid GEMINI_MODEL')
-    url=f'https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent'
+    # Older Gemini 2.5 models may return 404 on newly created API projects.
+    # Retry once on the current Flash-Lite model, never on 401/403/429 errors.
+    models=list(dict.fromkeys((MODEL, 'gemini-3.5-flash-lite')))
     data={'contents':[{'role':'user','parts':[{'text':prompt}]}],
           'generationConfig':{'temperature':0.25,'responseMimeType':'application/json','maxOutputTokens':max_tokens}}
-    for attempt in range(3):
-        try:
-            raw=request_post(url, json.dumps(data).encode(),key)
-            reply=json.loads(raw)
-            text=''.join(p.get('text','') for p in reply['candidates'][0]['content']['parts'])
-            return json.loads(text)
-        except urllib.error.HTTPError as e:
-            # Don't waste free-tier quota on repeated auth/quota errors.
-            if e.code in (400,401,403,429):raise RuntimeError(f'Gemini HTTP {e.code}; stop and check quota/model') from e
-            if attempt>=2:raise
-            time.sleep(2**attempt)
-    raise RuntimeError('Gemini response unavailable')
+    for model in models:
+        url=f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent'
+        for attempt in range(3):
+            try:
+                raw=request_post(url, json.dumps(data).encode(),key)
+                reply=json.loads(raw)
+                content=''.join(p.get('text','') for p in reply['candidates'][0]['content']['parts'])
+                return json.loads(content)
+            except urllib.error.HTTPError as e:
+                if e.code==404:
+                    print(f'WARN Gemini model {model} returned 404; checking newer model',file=sys.stderr)
+                    break
+                if e.code in (400,401,403,429):
+                    raise RuntimeError(f'Gemini HTTP {e.code} using {model}; check quota, model and project') from e
+                if attempt>=2:raise
+                time.sleep(2**attempt)
+    raise RuntimeError('No available Gemini model: generation returned HTTP 404')
 
 def request_post(url,data,key):
     h={'User-Agent':USER_AGENT,'Content-Type':'application/json','x-goog-api-key':key}
