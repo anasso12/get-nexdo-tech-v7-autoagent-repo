@@ -1,0 +1,43 @@
+name: GET.NEXDO — Production smoke test
+
+on:
+  push:
+    paths:
+      - '.github/workflows/verify-production.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '35 23 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  verify-live-site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Verify live GET.NEXDO pages over HTTPS
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/get-nexdo-smoke
+          for path in / /latest/ /apps/pake/ /apps/exifcleaner/ /fr/apps/exifcleaner/ /ar/apps/exifcleaner/ /sitemap.xml; do
+            file="/tmp/get-nexdo-smoke/$(echo "$path" | tr '/' '_' | sed 's/^_//;s/_$//')"
+            test -n "$file" || file="/tmp/get-nexdo-smoke/home"
+            echo "CHECK https://get.nexdo.tech$path"
+            curl --retry 3 --retry-delay 4 --retry-all-errors --connect-timeout 10 --max-time 30 --fail --silent --show-error --location "https://get.nexdo.tech$path" --output "$file"
+            test -s "$file"
+          done
+          python3 - <<'PY_VERIFY'
+          from pathlib import Path
+          base=Path('/tmp/get-nexdo-smoke')
+          latest=(base/'latest').read_text(encoding='utf-8')
+          sitemap=(base/'sitemap.xml').read_text(encoding='utf-8')
+          assert 'Pake' in latest and 'exifcleaner' in latest, 'Latest page missing expected new app entries'
+          assert '/apps/pake/' in sitemap and '/apps/exifcleaner/' in sitemap, 'Sitemap missing latest app links'
+          for target in ('apps_pake','apps_exifcleaner','fr_apps_exifcleaner','ar_apps_exifcleaner'):
+              html=(base/target).read_text(encoding='utf-8')
+              assert '<h1' in html, f'No app H1 on {target}'
+              assert 'exifcleaner' in html.lower() if 'exifcleaner' in target else 'Pake' in html, f'App content mismatch on {target}'
+          print('PRODUCTION SMOKE TEST PASSED: HTTPS, Latest, EN/FR/AR details, Sitemap.')
+          PY_VERIFY
