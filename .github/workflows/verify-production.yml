@@ -22,8 +22,9 @@ jobs:
           set -euo pipefail
           mkdir -p /tmp/get-nexdo-smoke
           for path in / /latest/ /apps/pake/ /apps/exifcleaner/ /fr/apps/exifcleaner/ /ar/apps/exifcleaner/ /sitemap.xml; do
-            file="/tmp/get-nexdo-smoke/$(echo "$path" | tr '/' '_' | sed 's/^_//;s/_$//')"
-            test -n "$file" || file="/tmp/get-nexdo-smoke/home"
+            name="$(printf '%s' "$path" | sed 's#^/##;s#/$##;s#/#_#g')"
+            test -n "$name" || name=home
+            file="/tmp/get-nexdo-smoke/$name"
             echo "CHECK https://get.nexdo.tech$path"
             curl --retry 3 --retry-delay 4 --retry-all-errors --connect-timeout 10 --max-time 30 --fail --silent --show-error --location "https://get.nexdo.tech$path" --output "$file"
             test -s "$file"
