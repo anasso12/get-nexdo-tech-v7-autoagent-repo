@@ -307,8 +307,8 @@ def detail(app,kind,lang):
 def index(kind,lang,items):
     w=WORDS[lang];url=path(kind,lang)
     feature=sorted(items,key=lambda a:a['discovered_at'],reverse=True)
-    # Show most recent listings first.
-    cards=''.join(card(a,kind,lang) for a in reversed(feature[-150:]))
+    # Show at most 150 most recent listings first, without dropping today's apps.
+    cards=''.join(card(a,kind,lang) for a in feature[:150])
     subtitle=w['desc_mobile'] if kind=='mobile' else w['desc_games']
     types=['iOS / iPadOS'] if kind=='mobile' else ['iOS / iPadOS','Web browser']
     counts=' '.join('<span class="v-count">'+html.escape(p)+': '+str(sum(a['platform']==p for a in items))+'</span>' for p in types)
