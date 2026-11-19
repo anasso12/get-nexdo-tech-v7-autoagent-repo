@@ -38,6 +38,14 @@ if os.environ.get('GH_TOKEN'):
     GHHEAD['Authorization']='Bearer '+os.environ['GH_TOKEN']
 BLOCK=re.compile(r'casino|gambl|betting|porn|adult|nsfw|crack|pirat|keygen|malware|ransomware|spyware|hacktool|cheat|steroid',re.I)
 AI=re.compile(r'\b(ai|a\.i\.|artificial intelligence|chatbot|chat bot|chat|gpt|llm|assistant|copilot|character|conversation|roleplay)\b',re.I)
+AI_TITLE=re.compile(r'\b(ai|chatbot|chatgpt|gpt|gemini|deepseek|claude|copilot|assistant|perplexity|grok|replika|character|poe)\b',re.I)
+CHAT_TITLE=re.compile(r'\b(chat|messenger|whatsapp|discord|telegram|signal|wechat|zangi)\b',re.I)
+WEB_NOT_GAME=re.compile(r'\b(skill|framework|template|engine|boilerplate|toolkit|tutorial|screensaver|simulation)\b|os\.js|matrix.effect',re.I)
+WEB_GAME=re.compile(r'\b(game|games|chess|connect.?four|snake|tetris|puzzle|platformer|arcade|rpg|mahjong|pacman|playable|wordle|gameplay)\b',re.I)
+
+def legitimate_web_game(app):
+    text=(app.get('name','')+' '+app.get('description',''))
+    return bool(WEB_GAME.search(text) and not WEB_NOT_GAME.search(text))
 WORDS={
  'en':{'mobile':'Mobile AI & Chat Apps','games':'Mobile & Browser Games','desc_mobile':'Explore AI, assistant and chat apps on mobile, sourced from official App Store listings.','desc_games':'Discover mobile games and playable browser games with verified source links.','intro':'Independent discovery directory. App Store chart positions, where available, reflect one country and snapshot; not downloads or Google search volume. App descriptions are AI-assisted from publisher metadata and have not been independently tested.','open':'Open official listing','play':'Play on the official website','details':'Read the guide','platform':'Platform','source':'Verification','about':'About this app','features':'What it offers','caution':'Before installing or playing','home':'Home','pc':'PC Apps','mobile_nav':'Mobile Apps','games_nav':'Games','latest':'Latest PC','empty':'No verified discoveries yet; check back after the next daily run.','search':'Search apps or games','more':'Explore the official source','rank':'App Store chart rank','recent':'Recently discovered'},
  'fr':{'mobile':'Applications mobiles IA et chat','games':'Jeux mobiles et sur navigateur','desc_mobile':'Découvrez des applications IA, assistants et chat via les fiches officielles de l’App Store.','desc_games':'Découvrez des jeux mobiles et des jeux jouables sur navigateur avec des liens vérifiés.','intro':'Annuaire indépendant. Les classements App Store, lorsqu’ils existent, sont des instantanés par pays, pas des volumes de recherche. Fiches rédigées avec l’aide de l’IA à partir des données des éditeurs, sans test indépendant.','open':'Ouvrir la fiche officielle','play':'Jouer sur le site officiel','details':'Lire le guide','platform':'Plateforme','source':'Vérification','about':'Présentation','features':'Fonctions et usages','caution':'Avant installation ou utilisation','home':'Accueil','pc':'Applications PC','mobile_nav':'Applications mobiles','games_nav':'Jeux','latest':'Nouveautés PC','empty':'Aucune découverte vérifiée pour le moment.','search':'Rechercher une application ou un jeu','more':'Voir la source officielle','rank':'Rang App Store','recent':'Découvertes récentes'},
@@ -116,7 +124,11 @@ def normalized_apple(r,kind,rank=None,genre=None):
         if str(r.get('primaryGenreId',''))!='6014' and r.get('primaryGenreName','').lower()!='games':return None
     elif not AI.search(title+' '+detail[:500]):return None
     score=(250-int(rank) if rank else 0) + math.log10(1+int(r.get('userRatingCount') or 0))*12
-    if kind=='mobile' and AI.search(title):score+=35
+    if kind=='mobile':
+        # Prefer named AI assistants/chat tools over incidental chat mentions in generic apps.
+        if AI_TITLE.search(title):score+=230
+        elif CHAT_TITLE.search(title):score+=95
+        else:score-=150
     return {'id':'apple-'+aid,'slug':slug(title)+'-'+aid,'name':title[:85],'publisher':developer[:110],
             'description':detail[:1800],'image':picture,'url':store,'platform':'iOS / iPadOS','source':'Apple App Store',
             'source_url':store,'source_type':'apple_chart' if rank else 'apple_search',
@@ -155,6 +167,7 @@ def web_games(existing):
             stars=int(r.get('stargazers_count') or 0)
             if rid in existing or rid in seen or stars<60 or r.get('fork') or r.get('archived') or len(desc)<35:continue
             if not safeurl(site,'web') or BLOCK.search(full+' '+desc):continue
+            if not legitimate_web_game({'name':r.get('name',''),'description':desc}):continue
             if not r.get('license') or r['license'].get('spdx_id') in ('NOASSERTION','NONE','OTHER'):continue
             if not site.endswith('/'):site+='/'
             try:
@@ -165,7 +178,7 @@ def web_games(existing):
             out.append({'id':rid,'slug':slug(r.get('name',''))+'-'+slug(r.get('owner',{}).get('login',''))[:16],
                 'name':r.get('name','')[:85],'publisher':r.get('owner',{}).get('login','')[:100],
                 'description':desc[:1200],'image':'https://opengraph.githubassets.com/1/'+full,
-                'url':site,'platform':'Web browser','source':'GitHub project + verified playable homepage',
+                'url':site,'platform':'Web browser','source':'GitHub project + reachable project homepage',
                 'source_url':r.get('html_url'),'source_type':'github_web','chart_rank':None,'chart_country':None,
                 'rating_count':0,'category':'Browser game','score':math.log10(stars+1)*21,
                 'discovered_at':DATE,'kind':'games','stars':stars})
@@ -384,8 +397,29 @@ def publish(kind):
     if not q.exists():raise RuntimeError('No '+kind+' daily discovery queue')
     data=json.loads(q.read_text(encoding='utf-8'))
     if data.get('date')!=DATE:raise RuntimeError('Queue date is not today')
-    hist=history(kind); known={r['id'] for r in hist}
+    hist=history(kind)
     daily=set(data.get('published',[]))
+    if kind=='games':
+        # Remove browser entries that were actually libraries, demos, or OS projects.
+        inaccurate=[a for a in hist if a.get('source_type')=='github_web' and not legitimate_web_game(a)]
+        if inaccurate:
+            import shutil
+            excluded={a['id'] for a in inaccurate}
+            for a in inaccurate:
+                for lang in LOCALES:
+                    shutil.rmtree(SITE/('' if lang=='en' else lang)/kind/'apps'/a['slug'],ignore_errors=True)
+            old_urls={BASE+path(kind,lang,a['slug']) for a in inaccurate for lang in LOCALES}
+            sitemap=SITE/'sitemap.xml'
+            if sitemap.is_file():
+                tree=ET.parse(sitemap);root=tree.getroot()
+                for entry in list(root):
+                    loc=entry.find('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')
+                    if loc is not None and loc.text in old_urls:root.remove(entry)
+                tree.write(sitemap,encoding='utf-8',xml_declaration=True)
+            hist=[a for a in hist if a['id'] not in excluded]
+            daily-=excluded
+            print('REMOVED mislabeled web-game entries:',len(inaccurate),flush=True)
+    known={r['id'] for r in hist}
     failures=data.setdefault('failures',{})
     done=0
     for app in data['queue']:
@@ -394,6 +428,9 @@ def publish(kind):
             if app['id'] not in daily:daily.add(app['id'])
             continue
         if app['id'] in daily:continue
+        if kind=='games' and app.get('source_type')=='github_web' and not legitimate_web_game(app):
+            print('SKIPPED non-game browser project:',app['name'],flush=True)
+            continue
         try:
             app['copy']=copy_with_gemini(app,kind)
             hist.append(app)
