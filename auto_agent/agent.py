@@ -172,9 +172,10 @@ def gemini(prompt,max_tokens=7000):
     key=os.environ.get('GEMINI_API_KEY')
     if not key: raise RuntimeError('GEMINI_API_KEY missing: publication blocked')
     if not re.fullmatch('[a-zA-Z0-9._-]+',MODEL): raise RuntimeError('Invalid GEMINI_MODEL')
-    # Older Gemini 2.5 models may return 404 on newly created API projects.
-    # Retry once on the current Flash-Lite model, never on 401/403/429 errors.
-    models=list(dict.fromkeys((MODEL, 'gemini-3.5-flash-lite')))
+    # Some models are unavailable (404) on newer projects, and temporary 503s
+    # happen during generation. Try free-tier-capable Flash-Lite models only.
+    # Account eligibility, rate limits, and billing still depend on the project.
+    models=list(dict.fromkeys((MODEL, 'gemini-3.1-flash-lite', 'gemini-3.5-flash-lite')))
     data={'contents':[{'role':'user','parts':[{'text':prompt}]}],
           'generationConfig':{'temperature':0.25,'responseMimeType':'application/json','maxOutputTokens':max_tokens}}
     for model in models:
@@ -187,13 +188,20 @@ def gemini(prompt,max_tokens=7000):
                 return json.loads(content)
             except urllib.error.HTTPError as e:
                 if e.code==404:
-                    print(f'WARN Gemini model {model} returned 404; checking newer model',file=sys.stderr)
+                    print(f'WARN Gemini model {model} returned 404; trying another supported Flash-Lite model',file=sys.stderr)
                     break
                 if e.code in (400,401,403,429):
                     raise RuntimeError(f'Gemini HTTP {e.code} using {model}; check quota, model and project') from e
-                if attempt>=2:raise
-                time.sleep(2**attempt)
-    raise RuntimeError('No available Gemini model: generation returned HTTP 404')
+                if e.code in (500,502,503,504):
+                    if attempt==2:
+                        print(f'WARN Gemini HTTP {e.code} using {model}; trying fallback model',file=sys.stderr)
+                        break
+                    delay=5*(attempt+1)
+                    print(f'WARN transient Gemini HTTP {e.code}; retrying after {delay}s',file=sys.stderr)
+                    time.sleep(delay)
+                    continue
+                raise RuntimeError(f'Gemini HTTP {e.code} using {model}') from e
+    raise RuntimeError('No available Gemini Flash-Lite model completed generation; check status, quota or account access')
 
 def request_post(url,data,key):
     h={'User-Agent':USER_AGENT,'Content-Type':'application/json','x-goog-api-key':key}
