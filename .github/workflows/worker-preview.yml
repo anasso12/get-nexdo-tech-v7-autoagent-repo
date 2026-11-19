@@ -1,0 +1,41 @@
+name: GET.NEXDO — Worker preview (no production deploy)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  upload-worker-preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check required credentials
+        shell: bash
+        run: |
+          test -n "$CLOUDFLARE_ACCOUNT_ID" || (echo 'Account ID secret missing' >&2; exit 1)
+          test -n "$CLOUDFLARE_API_TOKEN" || (echo 'Workers API token secret missing' >&2; exit 1)
+      - name: Check Worker target and generated assets
+        run: |
+          python3 - <<'PY_CHECK'
+          import json
+          from pathlib import Path
+          c=json.loads(Path('wrangler.jsonc').read_text())
+          assert c['name']=='nexdo'
+          assert c['assets']['directory']=='./site'
+          assert c.get('workers_dev') is False
+          assert 'route' not in c and 'routes' not in c and 'main' not in c
+          assert Path('site/index.html').is_file()
+          print('Safe configuration check OK')
+          PY_CHECK
+      - name: Upload a PREVIEW version of Worker nexdo — does not change production
+        shell: bash
+        run: npx --yes wrangler@4 versions upload --config wrangler.jsonc --message "GET.NEXDO static-site preview from GitHub Actions"
