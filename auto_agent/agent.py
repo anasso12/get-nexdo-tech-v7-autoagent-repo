@@ -30,7 +30,7 @@ STATE = ROOT / 'auto_agent' / 'state'
 BASE = 'https://get.nexdo.tech'
 TIMEZONE = ZoneInfo('Africa/Casablanca')
 DATE = datetime.now(TIMEZONE).date().isoformat()
-MODEL = os.environ.get('GEMINI_MODEL', 'gemini-3.5-flash-lite')
+MODEL = os.environ.get('GEMINI_MODEL', 'gemini-3.1-flash-lite')
 USER_AGENT = 'GET-NEXDO-Discovery/1.0 (site catalog research; public API client)'
 HEADERS = {'User-Agent': USER_AGENT, 'Accept':'application/vnd.github+json'}
 if os.environ.get('GH_TOKEN'):
