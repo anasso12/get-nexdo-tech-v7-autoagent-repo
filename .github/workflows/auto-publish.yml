@@ -46,7 +46,7 @@ jobs:
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-      ENABLE_WORKER_DEPLOY: ${{ vars.ENABLE_WORKER_DEPLOY || 'false' }}
+      ENABLE_WORKER_DEPLOY: ${{ (vars.ENABLE_WORKER_DEPLOY == 'true' || secrets.ENABLE_WORKER_DEPLOY == 'true') && 'true' || 'false' }}
       TZ: Africa/Casablanca
     steps:
       - uses: actions/checkout@v4
@@ -109,11 +109,25 @@ jobs:
             TODAY="$(TZ=Africa/Casablanca date +%F)"
             QUEUE="auto_agent/state/${TODAY}.json"
             echo "Publishing up to ten validated apps from ${QUEUE}"
+            successful=0
             for i in $(seq 1 10); do
               echo "::group::Publish attempt ${i}/10"
-              python auto_agent/agent.py --mode publish
+              if python auto_agent/agent.py --mode publish; then
+                # Stage only verified apps. If a later app fails, the staged
+                # files provide a safe rollback point and still get deployed.
+                git add site/ auto_agent/state/
+                successful=$((successful+1))
+              else
+                echo "::warning::App generation failed at attempt ${i}; preserving earlier verified apps."
+                # Reset files changed by the failed app to the staged snapshot.
+                git restore --worktree -- site/ auto_agent/state/
+                git clean -fd -- site/apps/ site/fr/apps/ site/ar/apps/
+                echo "::endgroup::"
+                break
+              fi
               echo "::endgroup::"
             done
+            echo "Publish attempts completed: ${successful}; verified changes will be committed and deployed."
           else
             python auto_agent/agent.py --mode "$MODE"
           fi
