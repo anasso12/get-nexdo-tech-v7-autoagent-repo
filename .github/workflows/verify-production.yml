@@ -56,5 +56,28 @@ jobs:
                   html=unescape(p.stdout)
                   if '<h1' not in html or name.lower() not in html.lower():
                       raise RuntimeError('Missing app heading: '+url)
-          print(f'PRODUCTION SMOKE TEST PASSED: {len(recent)} recent apps x 3 languages, Latest, HTTPS, Sitemap.')
+          for vertical in ('mobile','games'):
+              records=json.loads(Path(f'auto_agent/state/{vertical}-published.json').read_text(encoding='utf-8'))
+              assert records, f'No {vertical} catalog records'
+              for lang in ('en','fr','ar'):
+                  prefix='' if lang=='en' else lang+'/'
+                  directory=f'https://get.nexdo.tech/{prefix}{vertical}/'
+                  response=subprocess.run(['curl','--retry','3','--retry-delay','3','--retry-all-errors',
+                     '--connect-timeout','10','--max-time','30','--fail','--silent',
+                     '--show-error','--location',directory],capture_output=True,text=True,timeout=125)
+                  if response.returncode:raise RuntimeError(f'Directory unavailable: {directory}')
+                  assert 'v-card' in response.stdout and '<h1>' in response.stdout, 'Empty directory '+directory
+                  for app in records[-10:]:
+                      slug=app['slug']
+                      detail=f'https://get.nexdo.tech/{prefix}{vertical}/apps/{slug}/'
+                      assert f'/{prefix}{vertical}/apps/{slug}/' in sitemap, 'Sitemap missing '+detail
+                      p=subprocess.run(['curl','--retry','3','--retry-delay','3','--retry-all-errors',
+                         '--connect-timeout','10','--max-time','30','--fail','--silent',
+                         '--show-error','--location',detail],capture_output=True,text=True,timeout=125)
+                      if p.returncode:raise RuntimeError('App page unavailable: '+detail)
+                      page=unescape(p.stdout)
+                      assert '<h1' in page and app['name'].casefold() in page.casefold(), 'Incorrect app heading: '+detail
+                      assert app['url'] in page, 'Official source link missing: '+detail
+                  print(f'LIVE VERIFIED {vertical}: {min(10,len(records))} apps x 3 languages')
+          print(f'PRODUCTION SMOKE TEST PASSED: PC {len(recent)}, Mobile 10, Games 10 (all x3), Latest, HTTPS, Sitemap.')
           PY_VERIFY
