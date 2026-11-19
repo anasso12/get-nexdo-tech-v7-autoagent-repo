@@ -190,8 +190,13 @@ def gemini(prompt,max_tokens=7000):
                 if e.code==404:
                     print(f'WARN Gemini model {model} returned 404; trying another supported Flash-Lite model',file=sys.stderr)
                     break
-                if e.code in (400,401,403,429):
-                    raise RuntimeError(f'Gemini HTTP {e.code} using {model}; check quota, model and project') from e
+                if e.code == 429:
+                    # Rate limits may be model-specific. Try the separately enabled fallback
+                    # once, but never loop indefinitely or pretend quota is unlimited.
+                    print(f'WARN Gemini model {model} quota-limited (429); trying next available model',file=sys.stderr)
+                    break
+                if e.code in (400,401,403):
+                    raise RuntimeError(f'Gemini HTTP {e.code} using {model}; check credentials and project') from e
                 if e.code in (500,502,503,504):
                     if attempt==2:
                         print(f'WARN Gemini HTTP {e.code} using {model}; trying fallback model',file=sys.stderr)
