@@ -79,6 +79,28 @@ jobs:
             echo 'GEMINI_API_KEY is missing: no live posting' >&2
             exit 1
           fi
+      - name: Discover today's candidates before publishing
+        if: steps.choose.outputs.mode == 'publish_today'
+        shell: bash
+        run: |
+          TODAY="$(TZ=Africa/Casablanca date +%F)"
+          QUEUE="auto_agent/state/${TODAY}.json"
+          if [ ! -f "$QUEUE" ]; then
+            echo "No queue for ${TODAY}; discovering candidates"
+            python auto_agent/agent.py --mode discover
+          fi
+          test -s "$QUEUE" || { echo 'No validated discovery queue' >&2; exit 1; }
+      - name: Commit discovery queue for safe retry
+        if: steps.choose.outputs.mode == 'publish_today'
+        shell: bash
+        run: |
+          git config user.name 'GET.NEXDO Auto Agent'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add auto_agent/state/
+          if ! git diff --cached --quiet; then
+            git commit -m "auto: save discovery queue $(date -u +%F)"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
       - name: Discover or publish verified apps
         shell: bash
         run: |
@@ -86,11 +108,6 @@ jobs:
           if [ "$MODE" = 'publish_today' ]; then
             TODAY="$(TZ=Africa/Casablanca date +%F)"
             QUEUE="auto_agent/state/${TODAY}.json"
-            if [ ! -f "$QUEUE" ]; then
-              echo "No queue for ${TODAY}; running discovery first"
-              python auto_agent/agent.py --mode discover
-            fi
-            test -s "$QUEUE" || { echo 'Discovery did not produce a queue' >&2; exit 1; }
             echo "Publishing up to ten validated apps from ${QUEUE}"
             for i in $(seq 1 10); do
               echo "::group::Publish attempt ${i}/10"
