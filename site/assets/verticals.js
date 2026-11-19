@@ -1,0 +1,22 @@
+/* Local-only search and platform filtering: no analytics, no external requests. */
+(()=>{'use strict';
+const input=document.getElementById('v-search');
+const select=document.getElementById('v-filter');
+const grid=document.getElementById('v-grid');
+const empty=document.getElementById('v-empty');
+if(!input||!select||!grid)return;
+function update(){
+  const q=input.value.trim().toLocaleLowerCase();
+  const platform=select.value;
+  let visible=0;
+  for(const card of grid.querySelectorAll('.v-card')){
+    const ok=(platform==='all'||card.dataset.platform===platform)&&(!q||(card.dataset.find||'').includes(q));
+    card.hidden=!ok;
+    if(ok)visible++;
+  }
+  if(empty)empty.hidden=visible>0;
+}
+input.addEventListener('input',update);
+select.addEventListener('change',update);
+update();
+})();
