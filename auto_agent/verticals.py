@@ -399,9 +399,13 @@ def publish(kind):
     if data.get('date')!=DATE:raise RuntimeError('Queue date is not today')
     hist=history(kind)
     daily=set(data.get('published',[]))
-    if kind=='games':
-        # Remove browser entries that were actually libraries, demos, or OS projects.
-        inaccurate=[a for a in hist if a.get('source_type')=='github_web' and not legitimate_web_game(a)]
+    if kind in ('mobile','games'):
+        # Mobile AI/Chat is curated by app-name relevance; remove generic social,
+        # mail and word-processing titles that only incidentally mention AI/chat.
+        # Games exclude browser OS/themes/libraries wrongly classified as playable.
+        inaccurate=([a for a in hist if a.get('source_type')=='github_web' and not legitimate_web_game(a)]
+            if kind=='games' else
+            [a for a in hist if not (AI_TITLE.search(a['name']) or CHAT_TITLE.search(a['name']))])
         if inaccurate:
             import shutil
             excluded={a['id'] for a in inaccurate}
@@ -418,7 +422,7 @@ def publish(kind):
                 tree.write(sitemap,encoding='utf-8',xml_declaration=True)
             hist=[a for a in hist if a['id'] not in excluded]
             daily-=excluded
-            print('REMOVED mislabeled web-game entries:',len(inaccurate),flush=True)
+            print('REMOVED off-topic catalog entries:',kind,len(inaccurate),flush=True)
     known={r['id'] for r in hist}
     failures=data.setdefault('failures',{})
     done=0
@@ -428,6 +432,9 @@ def publish(kind):
             if app['id'] not in daily:daily.add(app['id'])
             continue
         if app['id'] in daily:continue
+        if kind=='mobile' and not (AI_TITLE.search(app['name']) or CHAT_TITLE.search(app['name'])):
+            print('SKIPPED generic non-AI/non-chat mobile app:',app['name'],flush=True)
+            continue
         if kind=='games' and app.get('source_type')=='github_web' and not legitimate_web_game(app):
             print('SKIPPED non-game browser project:',app['name'],flush=True)
             continue
