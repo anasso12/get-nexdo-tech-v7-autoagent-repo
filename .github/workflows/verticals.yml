@@ -1,0 +1,130 @@
+name: GET.NEXDO — Daily Mobile AI and Games
+
+on:
+  push:
+    paths: ['auto_agent/verticals.py', '.github/workflows/verticals.yml']
+  workflow_dispatch:
+    inputs:
+      mode:
+        required: true
+        type: choice
+        options: [bootstrap, publish]
+        default: publish
+  schedule:
+    - cron: '27 7 * * *'
+    - cron: '17 19 * * *'
+
+concurrency:
+  group: get-nexdo-auto-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  verticals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      ENABLE_WORKER_DEPLOY: ${{ (vars.ENABLE_WORKER_DEPLOY == 'true' || secrets.ENABLE_WORKER_DEPLOY == 'true') && 'true' || 'false' }}
+      TZ: Africa/Casablanca
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install HTML parser
+        run: python -m pip install --disable-pip-version-check "beautifulsoup4>=4.12,<5"
+      - name: Choose mode
+        id: choice
+        env:
+          EVENT: ${{ github.event_name }}
+          MESSAGE: ${{ github.event.head_commit.message }}
+          INPUT: ${{ inputs.mode }}
+        shell: bash
+        run: |
+          mode=bootstrap
+          if [ "$EVENT" = schedule ]; then mode=publish; fi
+          if [ "$EVENT" = workflow_dispatch ]; then mode="$INPUT"; fi
+          if [ "$EVENT" = push ] && [[ "$MESSAGE" == *'[vertical-publish]'* ]]; then mode=publish; fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+      - name: Bootstrap directory pages
+        if: steps.choice.outputs.mode == 'bootstrap'
+        run: python auto_agent/verticals.py --mode bootstrap
+      - name: Check Gemini credential
+        if: steps.choice.outputs.mode == 'publish'
+        run: test -n "$GEMINI_API_KEY"
+      - name: Discover verified mobile apps and games
+        if: steps.choice.outputs.mode == 'publish'
+        run: |
+          python auto_agent/verticals.py --mode discover --kind mobile
+          python auto_agent/verticals.py --mode discover --kind games
+      - name: Persist discovery before generation
+        if: steps.choice.outputs.mode == 'publish'
+        shell: bash
+        run: |
+          git config user.name 'GET.NEXDO Auto Agent'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add auto_agent/state/
+          if ! git diff --cached --quiet; then
+            git commit -m "auto: queue mobile apps and games"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+      - name: Write 10 mobile AI and chat pages
+        if: steps.choice.outputs.mode == 'publish'
+        run: python auto_agent/verticals.py --mode publish --kind mobile
+      - name: Write 10 mobile and browser games
+        if: steps.choice.outputs.mode == 'publish'
+        run: python auto_agent/verticals.py --mode publish --kind games
+      - name: Quality gate
+        run: python auto_agent/verticals.py --mode audit
+      - name: Commit generated sites and sitemap
+        id: commit
+        shell: bash
+        run: |
+          git config user.name 'GET.NEXDO Auto Agent'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site/ auto_agent/state/
+          if git diff --cached --quiet; then
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "auto: mobile and browser game catalog"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/setup-node@v4
+        if: steps.commit.outputs.changed == 'true' && env.ENABLE_WORKER_DEPLOY == 'true'
+        with:
+          node-version: '22'
+      - name: Safe Worker target check
+        if: steps.commit.outputs.changed == 'true' && env.ENABLE_WORKER_DEPLOY == 'true'
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path('wrangler.jsonc').read_text())
+          assert c['name']=='nexdo' and c['assets']['directory']=='./site'
+          assert c.get('workers_dev') is False and not any(k in c for k in ('main','route','routes'))
+          for path in ('mobile','games','fr/mobile','ar/mobile','fr/games','ar/games'):
+              assert (Path('site')/path/'index.html').is_file()
+          PY
+      - name: Deploy new catalogs to Cloudflare
+        if: steps.commit.outputs.changed == 'true' && env.ENABLE_WORKER_DEPLOY == 'true'
+        run: |
+          test -n "$CLOUDFLARE_ACCOUNT_ID"
+          test -n "$CLOUDFLARE_API_TOKEN"
+          npx --yes wrangler@4 deploy --config wrangler.jsonc
+      - name: Verify deployed directories
+        if: steps.commit.outputs.changed == 'true' && env.ENABLE_WORKER_DEPLOY == 'true'
+        run: |
+          for path in mobile/ games/ fr/mobile/ ar/mobile/ fr/games/ ar/games/; do
+            curl --retry 4 --retry-delay 3 --retry-all-errors --fail --silent --show-error -L "https://get.nexdo.tech/$path" | grep -q 'GET.NEXDO'
+          done
+      - name: Explain disabled live publishing
+        if: steps.commit.outputs.changed == 'true' && env.ENABLE_WORKER_DEPLOY != 'true'
+        run: echo "::warning::Generated and committed, but ENABLE_WORKER_DEPLOY is not true."
