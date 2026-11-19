@@ -16,29 +16,45 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Verify live GET.NEXDO pages over HTTPS
+      - uses: actions/checkout@v4
+      - name: Verify published apps and localized pages on production
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p /tmp/get-nexdo-smoke
-          for path in / /latest/ /apps/pake/ /apps/exifcleaner/ /fr/apps/exifcleaner/ /ar/apps/exifcleaner/ /sitemap.xml; do
+          for path in / /latest/ /sitemap.xml; do
             name="$(printf '%s' "$path" | sed 's#^/##;s#/$##;s#/#_#g')"
             test -n "$name" || name=home
-            file="/tmp/get-nexdo-smoke/$name"
             echo "CHECK https://get.nexdo.tech$path"
-            curl --retry 3 --retry-delay 4 --retry-all-errors --connect-timeout 10 --max-time 30 --fail --silent --show-error --location "https://get.nexdo.tech$path" --output "$file"
-            test -s "$file"
+            curl --retry 3 --retry-delay 3 --retry-all-errors --connect-timeout 10 --max-time 30 --fail --silent --show-error --location "https://get.nexdo.tech$path" --output "/tmp/get-nexdo-smoke/$name"
           done
           python3 - <<'PY_VERIFY'
+          import json
+          import subprocess
           from pathlib import Path
+          from html import unescape
           base=Path('/tmp/get-nexdo-smoke')
           latest=(base/'latest').read_text(encoding='utf-8')
           sitemap=(base/'sitemap.xml').read_text(encoding='utf-8')
-          assert 'Pake' in latest and 'exifcleaner' in latest, 'Latest page missing expected new app entries'
-          assert '/apps/pake/' in sitemap and '/apps/exifcleaner/' in sitemap, 'Sitemap missing latest app links'
-          for target in ('apps_pake','apps_exifcleaner','fr_apps_exifcleaner','ar_apps_exifcleaner'):
-              html=(base/target).read_text(encoding='utf-8')
-              assert '<h1' in html, f'No app H1 on {target}'
-              assert 'exifcleaner' in html.lower() if 'exifcleaner' in target else 'Pake' in html, f'App content mismatch on {target}'
-          print('PRODUCTION SMOKE TEST PASSED: HTTPS, Latest, EN/FR/AR details, Sitemap.')
+          history=json.loads(Path('auto_agent/state/published.json').read_text(encoding='utf-8'))
+          assert history, 'No published application history in repository'
+          assert 'flip-card' in latest and 'data-download' in latest, 'Latest page has no app cards'
+          recent=history[-10:]
+          for app in recent:
+              slug=app['slug']
+              name=app['name']
+              assert '/apps/'+slug+'/' in sitemap, 'Missing sitemap app: '+slug
+              assert '/apps/'+slug+'/' in latest, 'Latest page missing recent app: '+slug
+              for loc in ('en','fr','ar'):
+                  prefix='' if loc=='en' else loc+'/'
+                  url=f'https://get.nexdo.tech/{prefix}apps/{slug}/'
+                  print('CHECK',url,flush=True)
+                  p=subprocess.run(['curl','--retry','3','--retry-delay','3','--retry-all-errors',
+                     '--connect-timeout','10','--max-time','30','--fail','--silent',
+                     '--show-error','--location',url],capture_output=True,text=True,timeout=125)
+                  if p.returncode: raise RuntimeError(f'HTTP check failed {url}: {p.stderr[:180]}')
+                  html=unescape(p.stdout)
+                  if '<h1' not in html or name.lower() not in html.lower():
+                      raise RuntimeError('Missing app heading: '+url)
+          print(f'PRODUCTION SMOKE TEST PASSED: {len(recent)} recent apps x 3 languages, Latest, HTTPS, Sitemap.')
           PY_VERIFY
