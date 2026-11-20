@@ -180,7 +180,36 @@
       "category": "Developer",
       "score": 81.108,
       "trends": [],
-      "selected_date": "2026-11-20"
+      "selected_date": "2026-11-20",
+      "copy": {
+        "en": {
+          "title": "GeoLibre Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download GeoLibre desktop software to visualize, explore, and analyze geospatial data locally using an MIT-licensed, cloud-native GIS platform.",
+          "keyword": "GeoLibre desktop download",
+          "summary": "GeoLibre is a free, open-source, and lightweight GIS platform designed for visualizing, exploring, and analyzing geospatial data. It functions locally on your machine while supporting multiple rendering engines and cloud-native formats. The software is built with Tauri and web technologies, allowing it to run natively across desktop and other environments.",
+          "benefits": "It allows users to manage and analyze geospatial data locally while maintaining data privacy. Multiple rendering engines provide flexible visualization options for complex projects.",
+          "install": "Download the official GeoLibre installer or package directly from the official GitHub repository releases page. Choose the correct asset for your operating system such as MSIX, EXE, DMG, AppImage, or DEB and complete the installation locally.",
+          "limitations": "Some specialized workflows may require configuring an optional self-hosted Python sidecar depending on processing needs."
+        },
+        "fr": {
+          "title": "Télécharger GeoLibre - Guide de Bureau",
+          "meta_description": "Téléchargez l'application de bureau GeoLibre pour visualiser et analyser des données géospatiales localement avec cette plateforme SIG open source.",
+          "keyword": "GeoLibre bureau télécharger",
+          "summary": "GeoLibre est une plateforme SIG légère, cloud-native, libre et gratuite, conçue pour la visualisation, l'exploration et l'analyse de données géospatiales. Elle fonctionne localement sur votre machine tout en prenant en charge divers formats natifs du cloud et moteurs de rendu. Le logiciel est développé avec Tauri pour s'exécuter nativement sur les systèmes de bureau.",
+          "benefits": "Elle permet aux utilisateurs d'analyser des données géospatiales sur leur propre appareil tout en préservant la confidentialité des données. Les moteurs de rendu multiples offrent des options d'affichage flexibles pour les projets.",
+          "install": "Téléchargez l'installateur ou le paquet officiel de GeoLibre directement depuis la page des versions du dépôt GitHub officiel. Choisissez le format adapté à votre système d'exploitation, tel que EXE, DMG, AppImage ou DEB, puis suivez la procédure d'installation.",
+          "limitations": "Certains outils de traitement avancés peuvent nécessiter l'utilisation d'un composant Python optionnel auto-hébergé."
+        },
+        "ar": {
+          "title": "تحميل برنامج GeoLibre لنظام التشغيل",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب GeoLibre لعرض وتحليل البيانات الجغرافية المكانية محلياً باستخدام منصة نظم المعلومات الجغرافية المفتوحة.",
+          "keyword": "تنزيل برنامج GeoLibre",
+          "summary": "GeoLibre هي منصة نظم معلومات جغرافية خفيفة الوزن مفتوحة المصدر ومخصصة لعرض واستكشاف وتحليل البيانات الجغرافية المكانية. تعمل المنصة محلياً على جهازك مع دعم تنسيق البيانات السحابية ومحركات العرض المختلفة. تم بناء البرنامج لتوفير تجربة تشغيل محلية على أجهزة سطح المكتب.",
+          "benefits": "يتيح للمستخدمين إدارة وتحليل البيانات الجغرافية محلياً مع الحفاظ على خصوصية البيانات. توفر محركات العرض المتعددة خيارات مرنة لتصور المشاريع.",
+          "install": "قم بتنزيل مثبت أو حزمة GeoLibre الرسمية مباشرة من صفحة الإصدارات في مستودع GitHub الرسمي. اختر التنسيق المناسب لنظام تشغيلك مثل ملفات التنفيذ أو الحزم المتاحة وأكمل التثبيت محلياً.",
+          "limitations": "قد تتطلب بعض أدوات المعالجة المتقدمة إعداد مكون Python اختياري مستضاف ذاتياً اعتماداً على المتطلبات."
+        }
+      }
     },
     {
       "id": "SimoHypers/limusic",
@@ -468,7 +497,8 @@
   ],
   "published": [
     "wealthfolio",
-    "open-science"
+    "open-science",
+    "geolibre"
   ],
   "failures": {}
 }
