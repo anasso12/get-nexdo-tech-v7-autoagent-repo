@@ -91,6 +91,14 @@ jobs:
           python - <<'PY_CHECK'
           from pathlib import Path
           from bs4 import BeautifulSoup
+          nav_source=Path('site/assets/mobile-nav.js').read_text()
+          assert 'site-menu-language-section' in nav_source and 'panel.append(langSection)' in nav_source, 'Languages must be first'
+          assert "root.append(menu)" in nav_source and 'site-mobile-shortcut' not in nav_source, 'Only hamburger belongs in mobile header'
+          assert nav_source.index("[w.mobile,pathFor('mobile/')") < nav_source.index("[w.pc,pathFor('index.html')"), 'Mobile section should precede PC in menu'
+          css=Path('site/assets/site.css').read_text()
+          assert 'background:transparent!important' in css and '.site-menu-toggle' in css, 'Menu icon must be background-free'
+          visual_css=Path('site/assets/verticals.css').read_text()
+          assert '.v-card-top' in visual_css and '.v-summary' in visual_css, 'Missing compact responsive card styles'
           for src in ('site/assets/site.js','site/assets/downloads-v4.js','site/assets/verticals.js'):
               assert "data-nexdo-mobile-navigation" in Path(src).read_text(), src+' missing mobile nav loader'
           for lang in ('en','fr','ar'):
@@ -101,6 +109,8 @@ jobs:
                   assert soup.find('html')['lang']==lang
                   assert soup.select_one('.v-head .lang-switch'), f'Missing language switch on {page}'
                   assert soup.select_one('script[src="/assets/verticals.js"]'),f'Missing shared responsive menu script on {page}'
+                  assert soup.select_one('.v-card-top') and soup.select_one('.v-summary'),f'Compact cards missing from {page}'
+                  assert soup.select_one('.v-hero h1') and soup.select_one('#v-search'),f'Hero/search missing from {page}'
                   detail=next((folder/kind/'apps').glob('*/index.html'),None)
                   if detail:
                       detail_html=BeautifulSoup(detail.read_text(encoding='utf-8'),'html.parser')
@@ -171,16 +181,18 @@ jobs:
                       if attempt==4:raise
                       time.sleep(3)
           nav=get('/assets/mobile-nav.js')
-          assert 'site-menu-language-section' in nav and 'site-mobile-shortcut' in nav, 'Mobile menu bundle incomplete'
+          assert 'site-menu-language-section' in nav and 'root.append(menu)' in nav, 'Mobile menu bundle incomplete'
+          assert 'site-mobile-shortcut' not in nav, 'Redundant mobile phone icon remains in header'
           for asset in ('site.js','downloads-v4.js','verticals.js'):
               js=get('/assets/'+asset)
               assert 'data-nexdo-mobile-navigation' in js, 'Navigation loader not served: '+asset
           css=get('/assets/site.css')
-          assert 'site-menu-languages' in css and 'site-mobile-shortcut' in css
+          assert 'site-menu-languages' in css and '.site-menu-toggle' in css and 'background:transparent!important' in css
           for path in ('/mobile/','/fr/mobile/','/ar/mobile/','/games/','/fr/games/','/ar/games/'):
               soup=BeautifulSoup(get(path),'html.parser')
               assert soup.select_one('.header .v-head .lang-switch'),path
               assert soup.select_one('script[src="/assets/verticals.js"]'),path
+              assert soup.select_one('.v-card-top') and soup.select_one('.v-summary'),path
           for kind in ('mobile','games'):
               history=json.loads(Path('auto_agent/state/'+kind+'-published.json').read_text(encoding='utf-8'))
               if history:
