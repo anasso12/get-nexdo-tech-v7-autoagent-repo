@@ -15,3 +15,5 @@ navigate(target);
 }
 document.addEventListener('click',function(e){const btn=e.target.closest('[data-download]');if(!btn)return;const card=btn.closest('[data-card]');if(card){e.preventDefault();download(card)}});
 })();
+/* Shared language-first mobile header. Load once on any PC catalog page. */
+(()=>{if(document.querySelector('script[data-nexdo-mobile-navigation]'))return;const s=document.createElement('script');s.src='/assets/mobile-nav.js';s.dataset.nexdoMobileNavigation='1';document.head.appendChild(s)})();
