@@ -128,3 +128,9 @@
 @media(prefers-reduced-motion:reduce){
  .site-menu-toggle,.site-menu-panel a{transition:none!important}
 }
+
+/* Keep brand left and menu icon right consistently; content remains RTL in Arabic. */
+@media(max-width:960px){
+ .header .nav,.header .v-head{direction:ltr!important}
+ [dir="rtl"] .site-menu-panel{direction:rtl;text-align:right}
+}
