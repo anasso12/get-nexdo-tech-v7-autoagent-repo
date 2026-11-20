@@ -312,7 +312,36 @@
       "category": "Creative",
       "score": 75.978,
       "trends": [],
-      "selected_date": "2026-11-20"
+      "selected_date": "2026-11-20",
+      "copy": {
+        "en": {
+          "title": "Clypra Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download Clypra desktop video editor. Explore hardware-accelerated video editing with Rust, Tauri v2, and React 19 from official repositories.",
+          "keyword": "Clypra desktop video editor",
+          "summary": "Clypra is a hardware-accelerated desktop video editor built with a Rust and Tauri v2 core coupled with a React 19 frontend. It offers a frame-accurate timeline, GPU-native rendering, and multi-format import and export capabilities under the MIT license.",
+          "benefits": "It provides sub-10ms frame decoding and real-time audio waveform rendering without subscriptions or watermarks. Users can import and export multiple formats including MP4, MOV, WebM, and MKV.",
+          "install": "Download official repository releases directly from the GitHub releases page. Select the appropriate binary package for your operating system such as the Windows setup executable or Linux AppImage.",
+          "limitations": "Ensure your system meets hardware requirements for GPU-native rendering like D3D11VA, VAAPI, or VideoToolbox to achieve optimal frame decoding performance."
+        },
+        "fr": {
+          "title": "Télécharger Clypra & Guide de Bureau | GET.NEXDO",
+          "meta_description": "Téléchargez l'éditeur vidéo de bureau Clypra. Découvrez le montage vidéo accéléré par matériel depuis les répertoires officiels.",
+          "keyword": "Clypra éditeur vidéo",
+          "summary": "Clypra est un éditeur vidéo de bureau open source doté d'un cœur en Rust et Tauri v2 ainsi que d'une interface React 19. Il propose un rendu natif par GPU et une chronologie précise pour le montage sous licence MIT.",
+          "benefits": "Il offre un décodage d'images ultra-rapide et un affichage des formes d'onde audio en temps réel sans abonnements ni filigranes. Les utilisateurs peuvent importer et exporter divers formats multimédias.",
+          "install": "Téléchargez les versions officielles directement depuis la page des publications du dépôt GitHub. Choisissez le fichier binaire adapté à votre système d'exploitation, tel que l'installateur Windows ou l'AppImage Linux.",
+          "limitations": "Vérifiez que votre configuration matérielle prend en charge l'accélération GPU requise pour des performances de décodage optimales."
+        },
+        "ar": {
+          "title": "تحميل برنامج Clypra ودليل سطح المكتب | GET.NEXDO",
+          "meta_description": "قم بتنزيل محرر الفيديو سطح المكتب Clypra واستكشف ميزات التحرير المعززة بالعتاد من المستودعات الرسمية.",
+          "keyword": "Clypra محرر الفيديو",
+          "summary": "برنامج Clypra هو محرر فيديو مجاني ومفتوح المصدر لسطح المكتب مبني باستخدام نواة Rust و Tauri v2 مع واجهة مستخدم React 19. يوفر خط زمني دقيق للإطارات وعرض يعتمد على وحدة معالجة الرسومات تحت رخصة MIT.",
+          "benefits": "يوفر فك تشفير الإطارات بسرعة عالية وعرض موجات صوتية في الوقت الفعلي دون اشتراكات أو علامات مائية. يدعم استيراد وتصدير تنسيقات متعددة مثل MP4 و MOV و WebM.",
+          "install": "قم بتنزيل الإصدارات الرسمية من صفحة إصدارات مستودع GitHub. حدد الحزمة الثنائية المناسبة لنظام تشغيلك مثل ملف الإعداد لنظام ويندوز أو حزمة AppImage لنظام لينكس.",
+          "limitations": "تأكد من توافق العتاد الخاص بك مع متطلبات التسريع الأردري لوحدة معالجة الرسوميات لضمان الأداء الأمثل لفك تشفير الإطارات."
+        }
+      }
     },
     {
       "id": "millida/launcher",
@@ -528,7 +557,8 @@
     "wealthfolio",
     "open-science",
     "geolibre",
-    "limusic"
+    "limusic",
+    "clypra"
   ],
   "failures": {}
 }
