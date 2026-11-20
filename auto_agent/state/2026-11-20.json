@@ -246,7 +246,36 @@
       "category": "Creative",
       "score": 78.482,
       "trends": [],
-      "selected_date": "2026-11-20"
+      "selected_date": "2026-11-20",
+      "copy": {
+        "en": {
+          "title": "limusic Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download limusic, a native desktop YouTube Music client built with Rust and Tauri. Read the desktop setup guide and installation requirements.",
+          "keyword": "limusic desktop client",
+          "summary": "limusic is a feature-rich, native desktop YouTube Music client built using Rust and Tauri. It connects directly to YouTube's internal API and uses libmpv for audio playback without a bundled browser runtime. Users can manage multiple accounts, play local files, view synced lyrics, and apply various audio adjustments.",
+          "benefits": "Provides an ad-free listening experience with gapless playback and loudness normalization. Includes desktop-specific features such as a mini player, media keys integration, tray icon support, and Discord Rich Presence.",
+          "install": "Obtain the official limusic binaries and installation packages directly from the official GitHub repository releases. Choose the appropriate format for your operating system, such as AppImage, deb, rpm, msi, or exe.",
+          "limitations": "Requires an active internet connection to interact with YouTube's internal API services. Certain features depend on external data sources, such as synced lyrics availability."
+        },
+        "fr": {
+          "title": "limusic Téléchargement et Guide Bureau | GET.NEXDO",
+          "meta_description": "Téléchargez limusic, un client de bureau natif YouTube Music conçu avec Rust et Tauri. Consultez le guide d'installation.",
+          "keyword": "limusic client bureau",
+          "summary": "limusic est un client de bureau natif riche en fonctionnalités pour YouTube Music, développé avec Rust et Tauri. Il communique directement avec l'API interne de YouTube et utilise libmpv pour la lecture audio sans exécuter de navigateur intégré. Les utilisateurs peuvent gérer plusieurs comptes, écouter des fichiers locaux et afficher des paroles synchronisées.",
+          "benefits": "Offre une écoute sans publicité avec lecture enchaînée et normalisation du volume. Intègre des fonctionnalités de bureau comme un mini-lecteur, des raccourcis multimédias et une icône dans la barre des tâches.",
+          "install": "Téléchargez les binaires officiels de limusic directement depuis les versions du dépôt GitHub officiel. Sélectionnez le format adapté à votre système d'exploitation, comme AppImage, deb, rpm, msi ou exe.",
+          "limitations": "Nécessite une connexion Internet active pour accéder aux services de l'API YouTube. Certaines fonctionnalités dépendent de sources de données externes."
+        },
+        "ar": {
+          "title": "تحميل برنامج limusic ودليل سطح المكتب | GET.NEXDO",
+          "meta_description": "قم بتنزيل limusic، وهو عميل سطح مكتب أصلي لـ YouTube Music مبني باستخدام Rust و Tauri. اقرأ دليل التثبيت والمتطلبات.",
+          "keyword": "عميل سطح المكتب limusic",
+          "summary": "برنامج limusic هو عميل سطح مكتب أصلي لـ YouTube Music غني بالميزات تم تطويره باستخدام Rust و Tauri. يتصل مباشرة واجهة برمجة التطبيقات الداخلية لـ YouTube ويشغل الصوت عبر libmpv دون الحاجة إلى متصفح مدمج. يتيح للمستخدمين إدارة حسابات متعددة وتشغيل الملفات المحلية وعرض كلمات الأغاني المتزامنة.",
+          "benefits": "يوفر تجربة استماع خالية من الإعلانات مع تشغيل متواصل وموازنة مستوى الصوت. يتضمن ميزات خاصة بسطح المكتب مثل المشغل المصغر، مفاتيح الوسائط، ودعم شريط المهام.",
+          "install": "احصل على حزم التثبيت الرسمية لبرنامج limusic مباشرة من صفحة الإصدارات في مستودع GitHub الرسمي. اختر التنسيق المناسب لنظام تشغيلك مثل AppImage أو deb أو rpm أو msi أو exe.",
+          "limitations": "يتطلب اتصالاً بالإنترنت للتعامل مع خدمات واجهة برمجة تطبيقات YouTube. تعتمد بعض الميزات على توفر مصادر البيانات الخارجية."
+        }
+      }
     },
     {
       "id": "AIEraDev/Clypra",
@@ -498,7 +527,8 @@
   "published": [
     "wealthfolio",
     "open-science",
-    "geolibre"
+    "geolibre",
+    "limusic"
   ],
   "failures": {}
 }
