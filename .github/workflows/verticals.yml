@@ -2,7 +2,7 @@ name: GET.NEXDO — Daily Mobile AI and Games
 
 on:
   push:
-    paths: ['auto_agent/verticals.py', '.github/workflows/verticals.yml']
+    paths: ['auto_agent/verticals.py', '.github/workflows/verticals.yml', 'site/assets/site.css', 'site/assets/verticals.css', 'site/assets/mobile-nav.js', 'site/assets/site.js', 'site/assets/verticals.js', 'site/assets/downloads-v4.js']
   workflow_dispatch:
     inputs:
       mode:
@@ -134,11 +134,11 @@ jobs:
             echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi
       - uses: actions/setup-node@v4
-        if: steps.commit.outputs.changed == 'true' && env.ENABLE_WORKER_DEPLOY == 'true'
+        if: (steps.commit.outputs.changed == 'true' || github.event_name == 'push') && env.ENABLE_WORKER_DEPLOY == 'true'
         with:
           node-version: '22'
       - name: Safe Worker target check
-        if: steps.commit.outputs.changed == 'true' && env.ENABLE_WORKER_DEPLOY == 'true'
+        if: (steps.commit.outputs.changed == 'true' || github.event_name == 'push') && env.ENABLE_WORKER_DEPLOY == 'true'
         run: |
           python - <<'PY'
           import json
@@ -150,13 +150,13 @@ jobs:
               assert (Path('site')/path/'index.html').is_file()
           PY
       - name: Deploy new catalogs to Cloudflare
-        if: steps.commit.outputs.changed == 'true' && env.ENABLE_WORKER_DEPLOY == 'true'
+        if: (steps.commit.outputs.changed == 'true' || github.event_name == 'push') && env.ENABLE_WORKER_DEPLOY == 'true'
         run: |
           test -n "$CLOUDFLARE_ACCOUNT_ID"
           test -n "$CLOUDFLARE_API_TOKEN"
           npx --yes wrangler@4 deploy --config wrangler.jsonc
       - name: Verify deployed directories
-        if: steps.commit.outputs.changed == 'true' && env.ENABLE_WORKER_DEPLOY == 'true'
+        if: (steps.commit.outputs.changed == 'true' || github.event_name == 'push') && env.ENABLE_WORKER_DEPLOY == 'true'
         run: |
           for path in mobile/ games/ fr/mobile/ ar/mobile/ fr/games/ ar/games/; do
             curl --retry 4 --retry-delay 3 --retry-all-errors --fail --silent --show-error -L "https://get.nexdo.tech/$path" | grep -q 'GET.NEXDO'
@@ -204,5 +204,5 @@ jobs:
           print('LIVE MOBILE UX QA PASSED: mobile icon/menu bundles, language switch, 3 locales and detail routes')
           PY_LIVE
       - name: Explain disabled live publishing
-        if: steps.commit.outputs.changed == 'true' && env.ENABLE_WORKER_DEPLOY != 'true'
+        if: (steps.commit.outputs.changed == 'true' || github.event_name == 'push') && env.ENABLE_WORKER_DEPLOY != 'true'
         run: echo "::warning::Generated and committed, but ENABLE_WORKER_DEPLOY is not true."
