@@ -81,6 +81,32 @@ jobs:
       - name: Write 10 mobile and browser games
         if: steps.choice.outputs.mode == 'publish'
         run: python auto_agent/verticals.py --mode publish --kind games
+      - name: Check mobile menu scripts and accessibility hooks
+        shell: bash
+        run: |
+          node --check site/assets/mobile-nav.js
+          node --check site/assets/site.js
+          node --check site/assets/verticals.js
+          node --check site/assets/downloads-v4.js
+          python - <<'PY_CHECK'
+          from pathlib import Path
+          from bs4 import BeautifulSoup
+          for src in ('site/assets/site.js','site/assets/downloads-v4.js','site/assets/verticals.js'):
+              assert "data-nexdo-mobile-navigation" in Path(src).read_text(), src+' missing mobile nav loader'
+          for lang in ('en','fr','ar'):
+              folder=Path('site')/('' if lang=='en' else lang)
+              for kind in ('mobile','games'):
+                  page=folder/kind/'index.html'
+                  soup=BeautifulSoup(page.read_text(encoding='utf-8'),'html.parser')
+                  assert soup.find('html')['lang']==lang
+                  assert soup.select_one('.v-head .lang-switch'), f'Missing language switch on {page}'
+                  assert soup.select_one('script[src="/assets/verticals.js"]'),f'Missing shared responsive menu script on {page}'
+                  detail=next((folder/kind/'apps').glob('*/index.html'),None)
+                  if detail:
+                      detail_html=BeautifulSoup(detail.read_text(encoding='utf-8'),'html.parser')
+                      assert detail_html.select_one('script[src="/assets/verticals.js"]'),str(detail)
+          print('Mobile navigation JS and localized layout checks passed')
+          PY_CHECK
       - name: Quality gate
         run: python auto_agent/verticals.py --mode audit
       - name: Commit generated sites and sitemap
