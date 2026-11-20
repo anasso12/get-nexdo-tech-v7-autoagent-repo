@@ -54,3 +54,62 @@
 @media(max-width:930px){.v-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.v-head{gap:15px}.v-head .v-links{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;padding:6px 0}}
 @media(max-width:650px){.v-main{padding:16px 0 40px}.v-hero{padding:29px 19px;border-radius:19px}.v-hero p{font-size:14px}.v-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.v-image{height:130px}.v-image img{max-height:100px}.v-card-copy{padding:13px}.v-card h2{font-size:16px}.v-card p{font-size:12px;min-height:0}.v-card-meta span{font-size:10px}.v-verify{font-size:10px}.v-actions{align-items:flex-start}.v-btn{width:100%;font-size:11px;padding:9px 6px}.v-more{font-size:11px}.v-toolbox input{min-width:120px}.v-detail{grid-template-columns:1fr;gap:17px;padding:19px}.v-detail-image{min-height:180px}.v-detail-image img{max-height:145px}.v-article{grid-template-columns:1fr}.v-article section{padding:17px}.v-head .brand{max-width:190px}}
 @media(max-width:380px){.v-grid{grid-template-columns:1fr}.v-image{height:170px}.v-image img{max-height:130px}}
+
+
+/* V9: readable thumb-first Mobile AI and Games cards on phones. */
+@media(min-width:961px){
+ .v-head{height:76px;flex-wrap:nowrap;padding-block:0;gap:16px}
+ .v-links{gap:13px}
+}
+@media(max-width:960px){
+ .v-head .brand{max-width:none!important}
+ .v-main{padding-top:22px}
+}
+@media(max-width:700px){
+ .v-main{padding-block:16px 40px}
+ .v-hero{padding:29px 19px 24px;border-radius:20px}
+ .v-hero h1{font-size:clamp(27px,7.5vw,39px);line-height:1.13;overflow-wrap:anywhere;margin-block:10px}
+ .v-hero p{font-size:14px;line-height:1.65}
+ .v-counts{margin-top:15px;gap:6px}
+ .v-count{padding:6px 10px;font-size:11px}
+ .v-directory{padding-top:20px}
+ .v-toolbox{display:grid;grid-template-columns:minmax(0,1fr) 144px;gap:8px;margin-bottom:14px}
+ .v-toolbox input,.v-toolbox select{min-width:0!important;width:100%;min-height:45px;padding:10px;border-radius:11px;font-size:13px}
+ .v-grid{grid-template-columns:1fr;gap:12px}
+ .v-card{display:grid;grid-template-columns:110px minmax(0,1fr);border-radius:17px;min-height:190px;transition:none}
+ .v-card:hover{transform:none}
+ .v-image{height:100%!important;min-height:190px;padding:12px;background:radial-gradient(circle at 45% 30%,#32364d,#171d2b 73%)}
+ .v-image img{max-width:100%;max-height:100px;object-fit:contain;border-radius:17px}
+ .v-card-copy{padding:14px 13px;min-width:0}
+ .v-card h2{font-size:17px;line-height:1.28;margin:6px 0 6px;overflow-wrap:anywhere}
+ .v-card p{font-size:12.5px;line-height:1.48;margin-bottom:6px;min-height:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ .v-card-meta{margin-bottom:4px}
+ .v-card-meta span{padding:3px 6px;font-size:10px}
+ .v-verify{font-size:10px;line-height:1.3;margin-top:4px}
+ .v-actions{gap:9px;margin-top:10px;align-items:center}
+ .v-btn{width:auto;min-height:44px;padding:9px 12px;font-size:12px;border-radius:10px}
+ .v-more{font-size:12px;display:inline-flex;align-items:center;min-height:40px}
+ .v-detail{gap:16px;padding:17px;border-radius:18px}
+ .v-detail-image{min-height:170px}
+ .v-detail-image img{max-height:135px}
+ .v-detail h1{font-size:clamp(26px,8vw,38px);overflow-wrap:anywhere}
+ .v-lead{font-size:14px;line-height:1.65}
+ .v-article{grid-template-columns:1fr;gap:10px;margin-top:13px}
+ .v-article section{padding:18px}
+ .v-article h2{font-size:17px}
+ .v-article p{font-size:13px}
+ .v-disclosure,.v-footer{font-size:11px;line-height:1.6}
+}
+@media(max-width:390px){
+ .v-card{grid-template-columns:92px minmax(0,1fr);min-height:172px}
+ .v-image{min-height:172px;padding:7px}
+ .v-image img{max-height:80px}
+ .v-card-copy{padding:12px 10px}
+ .v-card h2{font-size:16px}
+ .v-card p{-webkit-line-clamp:2}
+ .v-toolbox{grid-template-columns:minmax(0,1fr) 118px}
+ .v-btn{font-size:11px;padding-inline:9px}
+}
+@media(prefers-reduced-motion:reduce){
+ .v-card,.v-btn{transition:none!important}
+}
