@@ -15,26 +15,10 @@ const strings={
  ar:{menu:'افتح القائمة',close:'أغلق القائمة',language:'اللغة',explore:'استكشف',mobile:'تطبيقات الجوال',games:'الألعاب',pc:'برامج الكمبيوتر',latest:'أحدث برامج الكمبيوتر',categories:'أقسام أخرى'}
 };
 const w=strings[locale];
-const phone='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2" width="11" height="20" rx="2.2"/><path d="M10 5h4M11 18.5h2"/></svg>';
 const hamburger='<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
 const normalize=(a)=>{const l=a.getAttribute('lang');if(l&&['en','fr','ar'].includes(l)){a.textContent=l.toUpperCase();if(l===locale)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}};
 header.querySelectorAll('.lang-switch a[lang]').forEach(normalize);
 const nav=root.querySelector('.navlinks, .v-links');
-if(nav){
- const existing=nav.querySelector('a[href*="/mobile/"]');
- if(existing){
-   if(!existing.querySelector('svg'))existing.insertAdjacentHTML('afterbegin',phone);
-   existing.classList.add('nav-mobile-entry');
- }else{
-   const a=document.createElement('a');a.href=pathFor('mobile/');a.className='nav-mobile-entry';
-   a.innerHTML=phone+'<span>'+w.mobile+'</span>';
-   nav.appendChild(a);
- }
-}
-const shortcut=document.createElement('a');shortcut.className='site-mobile-shortcut';shortcut.href=pathFor('mobile/');
-shortcut.innerHTML=phone+'<span>'+w.mobile+'</span>';
-shortcut.setAttribute('aria-label',w.mobile);
-if(location.pathname===pathFor('mobile/')||location.pathname.startsWith(pathFor('mobile/apps/')))shortcut.setAttribute('aria-current','page');
 const langGroup=document.createElement('div');langGroup.className='site-menu-languages';
 for(const l of ['en','fr','ar']){
  const src=header.querySelector('.lang-switch a[lang="'+l+'"]');
@@ -53,9 +37,9 @@ const langLabel=document.createElement('div');langLabel.className='site-menu-cap
 langSection.append(langLabel,langGroup);panel.append(langSection);
 const main=document.createElement('nav');main.className='site-menu-links';main.setAttribute('aria-label',w.explore);
 const important=[
- [w.pc,pathFor('index.html'),'desktop'],
  [w.mobile,pathFor('mobile/'),'mobile'],
  [w.games,pathFor('games/'),'games'],
+ [w.pc,pathFor('index.html'),'desktop'],
  [w.latest,pathFor('latest/'),'latest']
 ];
 const seen=new Set();
@@ -87,7 +71,7 @@ if(nav)for(const a of nav.querySelectorAll('a[href]')){
 panel.append(main);
 if(extraLinks.children.length){extras.append(extraLinks);panel.append(extras)}
 menu.append(toggle,panel);
-root.append(shortcut,menu);
+root.append(menu);
 toggle.addEventListener('click',()=>{toggle.setAttribute('aria-label',menu.open?w.menu:w.close)});
 menu.addEventListener('toggle',()=>{
  const opened=menu.open;
