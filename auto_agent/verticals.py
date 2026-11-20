@@ -277,16 +277,22 @@ def chrome(kind,lang,title,meta,body,url,other_head=''):
        '<script src="/assets/verticals.js" defer></script></body></html>')
 
 def card(app,kind,lang):
+    """Compact thumb-first cards: a readable title, short preview and clear actions."""
     d=app['copy'][lang];w=WORDS[lang]
     link=path(kind,lang,app['slug'])
     href=html.escape(app['url'],quote=True)
     label=w['play'] if app['platform']=='Web browser' else w['open']
-    rank=(' · #'+str(app['chart_rank'])+' US chart' if app.get('chart_rank') else '')
-    return ('<article class="v-card" data-platform="'+html.escape(app['platform'],quote=True)+'" data-find="'+html.escape((app['name']+' '+d['summary']).lower(),quote=True)+'">'
-      '<a class="v-image" href="'+link+'">'+html_image(app)+'</a><div class="v-card-copy">'
-      '<div class="v-card-meta"><span>'+html.escape(app['platform'])+'</span><span>'+html.escape(app.get('category',''))+'</span></div>'
-      '<h2><a href="'+link+'">'+html.escape(app['name'])+'</a></h2><p>'+html.escape(d['summary'][:230])+'</p>'
-      '<span class="v-verify">'+html.escape(app['source']+rank)+'</span>'
+    rank=(' · #'+str(app['chart_rank'])+' US' if app.get('chart_rank') else '')
+    source=app['source']+rank
+    searchable=(app['name']+' '+d['summary']+' '+app.get('category','')).lower()
+    return ('<article class="v-card" data-platform="'+html.escape(app['platform'],quote=True)+'" '
+      'data-find="'+html.escape(searchable,quote=True)+'">'
+      '<div class="v-card-top"><a class="v-image" href="'+link+'" aria-label="'+html.escape(w['details']+': '+app['name'],quote=True)+'">'+html_image(app)+'</a>'
+      '<div class="v-card-intro"><span class="v-platform">'+html.escape(app['platform'])+'</span>'
+      '<h2><a href="'+link+'">'+html.escape(app['name'])+'</a></h2>'
+      '<div class="v-card-meta"><span>'+html.escape(app.get('category',''))+'</span></div></div></div>'
+      '<p class="v-summary">'+html.escape(d['summary'][:230])+'</p>'
+      '<div class="v-card-foot"><span class="v-verify">'+html.escape(source)+'</span>'
       '<div class="v-actions"><a class="v-btn" href="'+href+'" target="_blank" rel="noopener noreferrer">'+html.escape(label)+'</a>'
       '<a class="v-more" href="'+link+'">'+html.escape(w['details'])+'</a></div></div></article>')
 
@@ -326,10 +332,14 @@ def index(kind,lang,items):
     subtitle=w['desc_mobile'] if kind=='mobile' else w['desc_games']
     types=['iOS / iPadOS'] if kind=='mobile' else ['iOS / iPadOS','Web browser']
     counts=' '.join('<span class="v-count">'+html.escape(p)+': '+str(sum(a['platform']==p for a in items))+'</span>' for p in types)
+    counter={'en':{'mobile':'apps','games':'games'},'fr':{'mobile':'applications','games':'jeux'},
+             'ar':{'mobile':'تطبيقات','games':'ألعاب'}}[lang][kind]
+    all_platforms={'en':'All platforms','fr':'Toutes plateformes','ar':'كل الأنظمة'}[lang]
+    toolbox_class='v-toolbox v-one-platform' if len(types)==1 else 'v-toolbox'
     body=('<main class="wrap v-main"><div class="v-hero"><span class="v-kicker">GET.NEXDO / '+html.escape(w['recent'])+'</span>'
-       '<h1>'+html.escape(w[kind])+'</h1><p>'+html.escape(subtitle)+'</p><div class="v-counts"><span class="v-count">'+str(len(items))+' listings</span>'+counts+'</div></div>'
-       '<section class="v-directory"><div class="v-toolbox"><input id="v-search" type="search" placeholder="'+html.escape(w['search'],quote=True)+'" aria-label="'+html.escape(w['search'])+'">'
-       '<select id="v-filter" aria-label="'+html.escape(w['platform'])+'"><option value="all">All platforms</option>'
+       '<h1>'+html.escape(w[kind])+'</h1><p>'+html.escape(subtitle)+'</p><div class="v-counts"><span class="v-count">'+str(len(items))+' '+counter+'</span>'+counts+'</div></div>'
+       '<section class="v-directory"><div class="'+toolbox_class+'"><input id="v-search" type="search" placeholder="'+html.escape(w['search'],quote=True)+'" aria-label="'+html.escape(w['search'])+'">'
+       '<select id="v-filter" aria-label="'+html.escape(w['platform'])+'"><option value="all">'+all_platforms+'</option>'
        +''.join('<option value="'+html.escape(t,quote=True)+'">'+html.escape(t)+'</option>' for t in types)+'</select></div>'
        '<div class="v-grid" id="v-grid">'+cards+'</div><p id="v-empty"'+('' if not items else ' hidden')+'>'+html.escape(w['empty'])+'</p></section>'
        '<p class="v-disclosure">'+html.escape(w['intro'])+'</p></main>')
