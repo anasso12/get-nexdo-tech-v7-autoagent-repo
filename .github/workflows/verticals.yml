@@ -151,6 +151,46 @@ jobs:
           for path in mobile/ games/ fr/mobile/ ar/mobile/ fr/games/ ar/games/; do
             curl --retry 4 --retry-delay 3 --retry-all-errors --fail --silent --show-error -L "https://get.nexdo.tech/$path" | grep -q 'GET.NEXDO'
           done
+      - name: Test live mobile navigation assets and locale pages
+        if: env.ENABLE_WORKER_DEPLOY == 'true'
+        shell: bash
+        run: |
+          python - <<'PY_LIVE'
+          import json,time,urllib.request
+          from pathlib import Path
+          from bs4 import BeautifulSoup
+          base='https://get.nexdo.tech'
+          def get(path):
+              for attempt in range(5):
+                  try:
+                      req=urllib.request.Request(base+path,headers={'User-Agent':'GET-NEXDO-Mobile-UX-QA/1.0'})
+                      with urllib.request.urlopen(req,timeout=22) as resp:
+                          assert resp.status==200,path
+                          return resp.read().decode('utf-8','replace')
+                  except Exception:
+                      if attempt==4:raise
+                      time.sleep(3)
+          nav=get('/assets/mobile-nav.js')
+          assert 'site-menu-language-section' in nav and 'site-mobile-shortcut' in nav, 'Mobile menu bundle incomplete'
+          for asset in ('site.js','downloads-v4.js','verticals.js'):
+              js=get('/assets/'+asset)
+              assert 'data-nexdo-mobile-navigation' in js, 'Navigation loader not served: '+asset
+          css=get('/assets/site.css')
+          assert 'site-menu-languages' in css and 'site-mobile-shortcut' in css
+          for path in ('/mobile/','/fr/mobile/','/ar/mobile/','/games/','/fr/games/','/ar/games/'):
+              soup=BeautifulSoup(get(path),'html.parser')
+              assert soup.select_one('.header .v-head .lang-switch'),path
+              assert soup.select_one('script[src="/assets/verticals.js"]'),path
+          for kind in ('mobile','games'):
+              history=json.loads(Path('auto_agent/state/'+kind+'-published.json').read_text(encoding='utf-8'))
+              if history:
+                  slug=history[-1]['slug']
+                  for locale in ('','fr/','ar/'):
+                      path='/'+locale+kind+'/apps/'+slug+'/'
+                      soup=BeautifulSoup(get(path),'html.parser')
+                      assert soup.select_one('script[src="/assets/verticals.js"]'),path
+          print('LIVE MOBILE UX QA PASSED: mobile icon/menu bundles, language switch, 3 locales and detail routes')
+          PY_LIVE
       - name: Explain disabled live publishing
         if: steps.commit.outputs.changed == 'true' && env.ENABLE_WORKER_DEPLOY != 'true'
         run: echo "::warning::Generated and committed, but ENABLE_WORKER_DEPLOY is not true."
