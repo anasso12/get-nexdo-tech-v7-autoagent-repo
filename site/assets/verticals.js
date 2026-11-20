@@ -20,3 +20,5 @@ input.addEventListener('input',update);
 select.addEventListener('change',update);
 update();
 })();
+/* Shared language-first mobile header. Load once on any PC catalog page. */
+(()=>{if(document.querySelector('script[data-nexdo-mobile-navigation]'))return;const s=document.createElement('script');s.src='/assets/mobile-nav.js';s.dataset.nexdoMobileNavigation='1';document.head.appendChild(s)})();
