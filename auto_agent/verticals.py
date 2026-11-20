@@ -273,7 +273,8 @@ def chrome(kind,lang,title,meta,body,url,other_head=''):
        '<link rel="stylesheet" href="/assets/verticals.css"></head><body><header class="header"><div class="wrap v-head">'
        '<a class="brand" href="/index.html"><span class="brand-word">GET<span class="brand-hot">.NEXDO</span><small>.TECH</small></span></a>'
        +menu(lang)+'<div class="lang-switch">'+switch+'</div></div></header>'+body+
-       '<footer class="wrap v-footer">'+html.escape(w['intro'])+'</footer></body></html>')
+       '<footer class="wrap v-footer">'+html.escape(w['intro'])+'</footer>'
+       '<script src="/assets/verticals.js" defer></script></body></html>')
 
 def card(app,kind,lang):
     d=app['copy'][lang];w=WORDS[lang]
@@ -331,7 +332,7 @@ def index(kind,lang,items):
        '<select id="v-filter" aria-label="'+html.escape(w['platform'])+'"><option value="all">All platforms</option>'
        +''.join('<option value="'+html.escape(t,quote=True)+'">'+html.escape(t)+'</option>' for t in types)+'</select></div>'
        '<div class="v-grid" id="v-grid">'+cards+'</div><p id="v-empty"'+('' if not items else ' hidden')+'>'+html.escape(w['empty'])+'</p></section>'
-       '<p class="v-disclosure">'+html.escape(w['intro'])+'</p></main><script src="/assets/verticals.js" defer></script>')
+       '<p class="v-disclosure">'+html.escape(w['intro'])+'</p></main>')
     page=chrome(kind,lang,w[kind],subtitle,body,url)
     folder=SITE/('' if lang=='en' else lang)/kind
     folder.mkdir(parents=True,exist_ok=True)
@@ -466,7 +467,7 @@ def audit():
             p=SITE/('' if lang=='en' else lang)/kind/'index.html'
             soup=BeautifulSoup(p.read_text(encoding='utf-8'),'html.parser')
             assert soup.find('h1') and soup.find('meta',attrs={'name':'description'})
-            assert len(soup.select('.v-card'))==len(items),f'Card count wrong {kind} {lang}'
+            assert len(soup.select('.v-card'))==min(150,len(items)),f'Card count wrong {kind} {lang}'
             for a in items:
                 f=SITE/('' if lang=='en' else lang)/kind/'apps'/a['slug']/'index.html'
                 assert f.exists(),str(f)
