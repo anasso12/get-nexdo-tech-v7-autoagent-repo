@@ -56,59 +56,82 @@
 @media(max-width:380px){.v-grid{grid-template-columns:1fr}.v-image{height:170px}.v-image img{max-height:130px}}
 
 
-/* V9: readable thumb-first Mobile AI and Games cards on phones. */
-@media(min-width:961px){
- .v-head{height:76px;flex-wrap:nowrap;padding-block:0;gap:16px}
- .v-links{gap:13px}
-}
-@media(max-width:960px){
- .v-head .brand{max-width:none!important}
- .v-main{padding-top:22px}
+/* V10 — compact responsive, editorial-style Mobile AI and Games catalog. */
+.v-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.v-card{display:flex;flex-direction:column;gap:13px;padding:17px;min-height:245px;border-radius:16px;border:1px solid rgba(196,207,227,.13);background:linear-gradient(160deg,#131a27,#0e141f);box-shadow:0 9px 24px rgba(0,0,0,.12)}
+.v-card-top{display:flex;align-items:center;gap:13px;min-width:0}
+.v-card-intro{flex:1;min-width:0}
+.v-image{display:flex;align-items:center;justify-content:center;flex:0 0 74px;width:74px;height:74px;min-height:0;background:transparent;border:0;border-radius:16px;overflow:hidden}
+.v-image img{width:70px;height:70px;max-width:70px;max-height:70px;object-fit:contain;border-radius:15px}
+.v-platform{display:block;font-size:11px;line-height:1.35;color:#ecc185;font-weight:650}
+.v-card h2{font-size:18px;line-height:1.22;letter-spacing:-.025em;margin:4px 0 3px;overflow-wrap:anywhere}
+.v-card h2 a{color:#f2f5fa;text-decoration:none}
+.v-card h2 a:hover{color:#fbd08f}
+.v-card-meta{display:flex;align-items:center;gap:7px;margin:0}
+.v-card-meta span{color:#8493ad;background:none;border:0;padding:0;border-radius:0;font-size:11px;line-height:1.35}
+.v-card p.v-summary{color:#b6c0d1;font-size:13px;line-height:1.55;min-height:0;margin:0;flex:none;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.v-card-foot{margin-top:auto;display:flex;flex-direction:column;gap:9px}
+.v-verify{display:block;margin:0;font-size:11px;line-height:1.4;color:#8493a8;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.v-actions{display:flex;align-items:center;gap:12px;margin:0;flex-wrap:wrap}
+.v-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 14px;border-radius:10px;font-weight:750;line-height:1.25}
+.v-more{display:inline-flex;align-items:center;min-height:44px;font-size:12px;font-weight:600;color:#d5dce9;text-decoration:none}
+.v-more:hover{text-decoration:underline;color:#fff}
+.v-toolbox input,.v-toolbox select{outline:none}
+.v-toolbox input:focus-visible,.v-toolbox select:focus-visible{border-color:#e9b676;box-shadow:0 0 0 3px #e9b67624}
+.v-one-platform select{display:none}
+.v-one-platform input{width:100%}
+[dir="rtl"] .v-card,[dir="rtl"] .v-hero,[dir="rtl"] .v-card-intro{text-align:right}
+[dir="rtl"] .v-kicker{letter-spacing:0}
+@media(max-width:980px){
+  .v-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
 }
 @media(max-width:700px){
- .v-main{padding-block:16px 40px}
- .v-hero{padding:29px 19px 24px;border-radius:20px}
- .v-hero h1{font-size:clamp(27px,7.5vw,39px);line-height:1.13;overflow-wrap:anywhere;margin-block:10px}
- .v-hero p{font-size:14px;line-height:1.65}
- .v-counts{margin-top:15px;gap:6px}
- .v-count{padding:6px 10px;font-size:11px}
- .v-directory{padding-top:20px}
- .v-toolbox{display:grid;grid-template-columns:minmax(0,1fr) 144px;gap:8px;margin-bottom:14px}
- .v-toolbox input,.v-toolbox select{min-width:0!important;width:100%;min-height:45px;padding:10px;border-radius:11px;font-size:13px}
- .v-grid{grid-template-columns:1fr;gap:12px}
- .v-card{display:grid;grid-template-columns:110px minmax(0,1fr);border-radius:17px;min-height:190px;transition:none}
- .v-card:hover{transform:none}
- .v-image{height:100%!important;min-height:190px;padding:12px;background:radial-gradient(circle at 45% 30%,#32364d,#171d2b 73%)}
- .v-image img{max-width:100%;max-height:100px;object-fit:contain;border-radius:17px}
- .v-card-copy{padding:14px 13px;min-width:0}
- .v-card h2{font-size:17px;line-height:1.28;margin:6px 0 6px;overflow-wrap:anywhere}
- .v-card p{font-size:12.5px;line-height:1.48;margin-bottom:6px;min-height:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
- .v-card-meta{margin-bottom:4px}
- .v-card-meta span{padding:3px 6px;font-size:10px}
- .v-verify{font-size:10px;line-height:1.3;margin-top:4px}
- .v-actions{gap:9px;margin-top:10px;align-items:center}
- .v-btn{width:auto;min-height:44px;padding:9px 12px;font-size:12px;border-radius:10px}
- .v-more{font-size:12px;display:inline-flex;align-items:center;min-height:40px}
- .v-detail{gap:16px;padding:17px;border-radius:18px}
- .v-detail-image{min-height:170px}
- .v-detail-image img{max-height:135px}
- .v-detail h1{font-size:clamp(26px,8vw,38px);overflow-wrap:anywhere}
- .v-lead{font-size:14px;line-height:1.65}
- .v-article{grid-template-columns:1fr;gap:10px;margin-top:13px}
- .v-article section{padding:18px}
- .v-article h2{font-size:17px}
- .v-article p{font-size:13px}
- .v-disclosure,.v-footer{font-size:11px;line-height:1.6}
+  .v-main{padding:14px 0 38px}
+  .v-hero{border:0;border-bottom:1px solid rgba(211,219,233,.11);border-radius:0;padding:16px 0 23px;background:transparent;box-shadow:none}
+  .v-hero .v-kicker{display:block;font-size:10px;letter-spacing:.095em;color:#d9ab71;line-height:1.5}
+  .v-hero h1{font-size:clamp(28px,8vw,37px);line-height:1.13;letter-spacing:-.035em;margin:11px 0 10px}
+  .v-hero p{font-size:13.5px;line-height:1.65;margin:0;color:#aebacf}
+  .v-counts{margin-top:14px;gap:14px;align-items:center}
+  .v-count{background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;font-size:11px;color:#95a1b4}
+  .v-count:first-child{color:#eab979;font-weight:700}
+  .v-directory{padding-top:16px}
+  .v-toolbox{display:grid;grid-template-columns:minmax(0,1fr) 139px;gap:9px;margin-bottom:15px}
+  .v-one-platform{grid-template-columns:minmax(0,1fr)}
+  .v-toolbox input,.v-toolbox select{height:46px;min-height:46px;width:100%;min-width:0;padding:10px 13px;font-size:13px;border-radius:12px;background:#151b28;border-color:#30384a}
+  .v-grid{grid-template-columns:1fr;gap:12px}
+  .v-card{display:flex;flex-direction:column;padding:15px;min-height:0;gap:11px;border-radius:15px;transform:none!important}
+  .v-card-top{gap:13px;align-items:center}
+  .v-image{width:69px;flex-basis:69px;height:69px;min-height:0;padding:0}
+  .v-image img{width:65px;height:65px;max-height:65px;max-width:65px;object-fit:contain;border-radius:14px}
+  .v-card h2{font-size:17px;margin:4px 0 4px}
+  .v-platform{font-size:11px}
+  .v-card-meta span{font-size:11px}
+  .v-card p.v-summary{-webkit-line-clamp:2;font-size:13px;line-height:1.55;min-height:0}
+  .v-verify{font-size:10.5px}
+  .v-actions{gap:10px;display:grid;grid-template-columns:minmax(0,1fr) auto}
+  .v-btn{width:100%;min-height:44px;padding:10px 12px;font-size:12px;text-align:center}
+  .v-more{min-height:44px;font-size:12px;white-space:nowrap}
+  .v-crumb{margin-bottom:16px}
+  .v-detail{grid-template-columns:1fr;gap:16px;padding:18px;border-radius:17px}
+  .v-detail-image{min-height:155px}
+  .v-detail-image img{width:auto;max-height:120px;max-width:80%}
+  .v-detail h1{font-size:clamp(27px,7.5vw,39px);margin:9px 0 14px}
+  .v-lead{font-size:14px;line-height:1.65}
+  .v-article{grid-template-columns:1fr;gap:12px;margin-top:17px}
+  .v-article section{padding:17px;border-radius:13px}
+  .v-article h2{font-size:16px}
+  .v-article p{font-size:13px}
+  .v-disclosure,.v-footer{font-size:11px;line-height:1.7}
 }
 @media(max-width:390px){
- .v-card{grid-template-columns:92px minmax(0,1fr);min-height:172px}
- .v-image{min-height:172px;padding:7px}
- .v-image img{max-height:80px}
- .v-card-copy{padding:12px 10px}
- .v-card h2{font-size:16px}
- .v-card p{-webkit-line-clamp:2}
- .v-toolbox{grid-template-columns:minmax(0,1fr) 118px}
- .v-btn{font-size:11px;padding-inline:9px}
+  .v-toolbox:not(.v-one-platform){grid-template-columns:minmax(0,1fr)}
+  .v-card{padding:13px}
+  .v-image{width:62px;flex-basis:62px;height:62px}
+  .v-image img{width:60px;height:60px;max-width:60px;max-height:60px}
+  .v-card h2{font-size:16px}
+  .v-actions{gap:8px}
+  .v-btn{font-size:11.5px;padding-inline:8px}
+  .v-more{font-size:11px}
 }
 @media(prefers-reduced-motion:reduce){
  .v-card,.v-btn{transition:none!important}
