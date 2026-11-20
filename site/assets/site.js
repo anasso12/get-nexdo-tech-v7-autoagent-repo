@@ -51,3 +51,6 @@ if(off)off.addEventListener('click',e=>{e.stopImmediatePropagation();tell(i18n[0
 if(ver)ver.addEventListener('click',e=>{e.stopImmediatePropagation();tell(i18n[1]||'No verification backend.');},true);
 const search=document.getElementById('searchInput');if(search){search.addEventListener('input',()=>{const empty=document.getElementById('emptyState');if(empty)empty.textContent=b.dataset.noTools||'';});}
 })();
+
+/* Shared language-first mobile header. Load once on any PC catalog page. */
+(()=>{if(document.querySelector('script[data-nexdo-mobile-navigation]'))return;const s=document.createElement('script');s.src='/assets/mobile-nav.js';s.dataset.nexdoMobileNavigation='1';document.head.appendChild(s)})();
