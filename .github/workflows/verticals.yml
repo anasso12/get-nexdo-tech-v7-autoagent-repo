@@ -98,7 +98,7 @@ jobs:
           nav_source=Path('site/assets/mobile-nav.js').read_text()
           assert 'site-lang-dropdown' in nav_source and 'root.append(language,menu)' in nav_source, 'Header language icon must sit outside navigation menu'
           assert 'site-category-dropdown' in nav_source and 'panel.append(categoryDetails)' in nav_source, 'Menu must have a category accordion'
-          assert "root.append(menu)" in nav_source and 'site-mobile-shortcut' not in nav_source, 'Only hamburger belongs in mobile header'
+          assert "root.append(language,menu)" in nav_source and 'site-mobile-shortcut' not in nav_source, 'Header must contain globe language icon and hamburger only'
           assert nav_source.index("['mobile','/mobile/']") < nav_source.index("['pc','/index.html']"), 'Mobile section must appear before PC'
           assert all(item in nav_source for item in ("['security','/security-tools.html']", "['productivity','/productivity-apps.html']", "['creative','/creative-software.html']", "['utilities','/system-utilities.html']", "['developer','/developer-tools.html']")), 'Some header sections are missing'
           css=Path('site/assets/site.css').read_text()
