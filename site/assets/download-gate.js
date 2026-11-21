@@ -1,6 +1,6 @@
 /* GET.NEXDO shared official-download + optional partner-offer gateway.
  * Covers PC app download buttons/official links, App Store CTAs and Web game play.
- * No offer completion is required. Navigation stays same-tab (mobile popup-safe).
+ * No offer completion is required. Popup-blocker-safe fallback on mobile.
  */
 (()=>{'use strict';
 if(window.__nexdoDownloadGateReady)return;
@@ -62,8 +62,17 @@ document.addEventListener('click',e=>{
   sessionStorage.setItem(KEY,JSON.stringify(data));
   const locale=['fr','ar'].includes(document.documentElement.lang)?document.documentElement.lang:'en';
   const prefix=locale==='en'?'':'/'+locale;
-  // In-tab landing always works on mobile browsers (no popup blocker).
-  location.assign(prefix+'/locker.html?app='+encodeURIComponent(el.getAttribute('data-download')||data.kind));
+  const gateway=prefix+'/locker.html?app='+encodeURIComponent(el.getAttribute('data-download')||data.kind);
+  // Preserve the original PC flow when a popup is allowed: the real official
+  // download opens in this tab and the optional partner page opens separately.
+  // In-app browsers that block popups use the same-tab gateway instead.
+  let popup=null;
+  try{popup=window.open(gateway,'_blank')}catch{}
+  if(popup){
+   try{popup.opener=null}catch{}
+   try{popup.sessionStorage.setItem(KEY,JSON.stringify(data))}catch{}
+   location.assign(url);
+  }else location.assign(gateway);
  }catch(err){
   console.warn('Optional partner gateway unavailable; opening official source',err);
   location.assign(url);
