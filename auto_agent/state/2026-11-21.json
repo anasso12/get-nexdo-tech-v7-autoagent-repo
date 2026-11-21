@@ -258,7 +258,36 @@
       "category": "Productivity",
       "score": 75.413,
       "trends": [],
-      "selected_date": "2026-11-21"
+      "selected_date": "2026-11-21",
+      "copy": {
+        "en": {
+          "title": "Agentero Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download Agentero for desktop. Unified research workspace featuring PDF Q&A with citations, a vault, and writing tools for humans and AI agents.",
+          "keyword": "Agentero download",
+          "summary": "Agentero is a unified research workspace designed for humans and AI agents to collaborate on reading, note-taking, and literature review. It stores papers, notes, and conversation records locally while offering structured PDF reading, diagram extraction, and back-linked markdown notes. Users can browse academic sources, track daily arXiv recommendations, and manage references with local storage transparency.",
+          "benefits": "It allows users to chat with AI agents alongside original text, charts, and notes without switching between multiple web tools or applications. The software supports local data transparency, storing documents and markdown notes directly in local folders.",
+          "install": "Download the latest version of Agentero directly from the official GitHub repository releases page. Choose the appropriate installer package for your operating system, such as the .deb, .rpm, AppImage, or executable setup file.",
+          "limitations": "Complex PDF layouts like dual columns, cross-page tables, and math formulas may occasionally require careful verification after parsing. External AI agent integrations and translations may require separately configured API keys or compatible local setups."
+        },
+        "fr": {
+          "title": "Agentero : Téléchargement et Guide de Bureau | GET.NEXDO",
+          "meta_description": "Téléchargez Agentero pour ordinateur. Espace de travail de recherche unifié avec questions-réponses PDF, coffre-fort et outils d'écriture.",
+          "keyword": "télécharger Agentero",
+          "summary": "Agentero est un espace de travail de recherche unifié conçu pour la collaboration entre humains et agents IA lors de la lecture et de la révision de littérature. Il conserve les documents, notes et historiques de discussion en local tout en offrant une lecture structurée des PDF et des notes Markdown interconnectées. Les utilisateurs peuvent parcourir des sources académiques, suivre les recommandations arXiv et gérer des références tout en maintenant une transparence totale du stockage local.",
+          "benefits": "Il permet aux utilisateurs d'interagir avec des agents IA en consultant directement le texte original, les graphiques et les notes sans changer d'application. Le logiciel assure la transparence des données locales en stockant les fichiers et notes directement dans des dossiers locaux.",
+          "install": "Téléchargez la dernière version d'Agentero directement depuis la page officielle des versions du dépôt GitHub. Choisissez le paquet d'installation adapté à votre système d'exploitation, tel que le fichier .deb, .rpm, AppImage ou l'exécutable d'installation.",
+          "limitations": "Les mises en page PDF complexes, telles que les colonnes doubles et les formules mathématiques, peuvent parfois nécessiter une vérification minutieuse après analyse. Les intégrations d'agents IA externes et les services de traduction peuvent exiger des clés API configurées séparément."
+        },
+        "ar": {
+          "title": "تحميل Agentero ودليل سطح المكتب | GET.NEXDO",
+          "meta_description": "قم بتنزيل برنامج Agentero لسطح المكتب. مساحة عمل بحثية موحدة تضم ميزات الأسئلة والأجوبة لملفات PDF، والخزنة، وأدوات الكتابة.",
+          "keyword": "تحميل برنامج Agentero",
+          "summary": "Agentero هو مساحة عمل بحثية موحدة مصممة للتعاون بين البشر ووكلاء الذكاء الاصطناعي في القراءة والملاحظات ومراجعة الأدبيات. يقوم بتخزين الأوراق والملاحظات وسجلات المحادثة محلياً مع توفير قراءة منظمة لملفات PDF واستخراج الرسوم البيانية وملاحظات Markdown المرتبطة. يمكن للمستخدمين تصفح المصادر الأكاديمية ومتابعة توصيات arXiv وإدارة المراجع بشفافية تخزين محلية كاملة.",
+          "benefits": "يسمح للمستخدمين بالتفاعل مع وكلاء الذكاء الاصطناعي جنباً إلى جنب مع النصوص الأصلية والرسوم البيانية والملاحظات دون الحاجة للتنقل بين تطبيقات متعددة. يدعم البرنامج شفافية البيانات المحلية من خلال تخزين المستندات والملاحظات مباشرة في المجلدات المحلية.",
+          "install": "قم بتنزيل أحدث إصدار من Agentero مباشرة من صفحة الإصدارات الرسمية في مستودع GitHub. اختر حزمة التثبيت المناسبة لنظام التشغيل الخاص بك، مثل ملف .deb أو .rpm أو AppImage أو ملف الإعداد القابل للتنفيذ.",
+          "limitations": "قد تتطلب تخطيطات ملفات PDF المعقدة مثل الأعمدة المزدوجة والجداول الممتدة عبر الصفحات مراجعة دقيقة بعد التحليل. قد تحتاج عمليات التكامل مع وكلاء الذكاء الاصطناعي الخارجيين وخدمات الترجمة إلى مفاتيح واجهة برمجة تطبيقات مُكوّنة بشكل منفصل."
+        }
+      }
     },
     {
       "id": "Oleafly/Oleafly",
@@ -523,7 +552,8 @@
   "published": [
     "cc-switch",
     "metrolist",
-    "steamtools"
+    "steamtools",
+    "agentero"
   ],
   "failures": {}
 }
