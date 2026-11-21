@@ -134,3 +134,28 @@
  .header .nav,.header .v-head{direction:ltr!important}
  [dir="rtl"] .site-menu-panel{direction:rtl;text-align:right}
 }
+
+
+/* V11: one complete header directory on all PC / Mobile / Games pages. */
+.nexdo-global-links{display:flex;align-items:center;gap:clamp(8px,1.25vw,17px);min-width:0;justify-content:flex-end;flex:1}
+.nexdo-global-links>a{color:#bac7d8;text-decoration:none;font-weight:700;font-size:12px;white-space:nowrap}
+.nexdo-global-links>a[aria-current="page"]{color:#ffcf98}
+.nexdo-global-links>a:hover{color:#fff}
+.nexdo-desktop-more{position:relative;flex:none}
+.nexdo-desktop-more>summary{list-style:none;min-height:40px;display:inline-flex;align-items:center;cursor:pointer;gap:7px;padding:8px 9px;color:#bfcadb;font-size:12px;font-weight:700;white-space:nowrap}
+.nexdo-desktop-more>summary::-webkit-details-marker{display:none}
+.nexdo-desktop-more>summary:after{content:"";width:6px;height:6px;border-right:1.7px solid currentColor;border-bottom:1.7px solid currentColor;transform:rotate(45deg);margin-top:-3px}
+.nexdo-desktop-more-panel{position:absolute;inset-block-start:100%;inset-inline-end:0;z-index:220;min-width:220px;display:flex;flex-direction:column;gap:3px;padding:9px;border:1px solid #343d4d;background:#151c2a;border-radius:13px;box-shadow:0 18px 40px #0009}
+.nexdo-desktop-more-panel a{display:flex;align-items:center;min-height:41px;padding:9px 12px;border-radius:8px;text-decoration:none;color:#c6d2e1;font-size:12px;font-weight:650}
+.nexdo-desktop-more-panel a:hover,.nexdo-desktop-more-panel a[aria-current="page"]{background:#253042;color:#ffe0ba}
+.nexdo-desktop-more>summary:focus-visible,.nexdo-desktop-more-panel a:focus-visible{outline:2px solid #efc086;outline-offset:2px}
+@media(min-width:961px){
+  .header .nav,.header .v-head{display:flex;align-items:center;flex-wrap:nowrap!important;justify-content:space-between;gap:12px;max-width:none}
+  .header .brand{font-size:clamp(18px,2vw,25px);flex:none}
+  .header .lang-switch{margin-inline-start:0;padding-inline-start:8px;flex:none}
+  .header .v-links{width:auto;order:0;overflow:visible;display:flex}
+}
+@media(max-width:960px){
+  .header .nexdo-global-links{display:none!important}
+  .nexdo-desktop-more{display:none!important}
+}
