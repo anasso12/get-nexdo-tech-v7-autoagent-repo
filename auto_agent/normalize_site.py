@@ -34,6 +34,9 @@ def normalize():
         if not re.search(r'<header\b',old,re.I):
             raise RuntimeError('No header to normalize: '+str(file))
         new=old
+        # Repair historical PC detail locale labels accidentally rendered as {l.upper()}.
+        new=re.sub(r'(<a\\b[^>]*\\blang=["\\\'](en|fr|ar)["\\\'][^>]*>)\\{l\\.upper\\(\\)\\}(</a>)',
+            lambda m:m.group(1)+m.group(2).upper()+m.group(3),new)
         for src in ASSETS:
             new=inject(new,src)
         if new!=old:
