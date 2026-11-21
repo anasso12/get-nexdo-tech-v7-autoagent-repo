@@ -1,7 +1,73 @@
 /* Accessible 100-tool filtering and flip cards. */
 (()=>{'use strict';const $=id=>document.getElementById(id);const cards=Array.from(document.querySelectorAll('[data-card]'));const list=$('toolsGrid');let selected=null;let lastFocused=null;
 const search=$('searchInput'),os=$('osFilter'),sort=$('sortFilter');
-function filter(){if(!list)return;const q=(search?.value||'').trim().toLowerCase(),v=os?.value||'all';let shown=0;for(const c of cards){const yes=c.dataset.search.includes(q)&&(v==='all'||c.dataset.os.includes(v));c.hidden=!yes;if(yes)shown++;}if(sort?.value==='az'||sort?.value==='za'){const sorted=cards.slice().sort((a,b)=>(sort.value==='az'?1:-1)*a.dataset.name.localeCompare(b.dataset.name));sorted.forEach(c=>list.appendChild(c));}else cards.forEach(c=>list.appendChild(c));$('resultCount').textContent=shown+(document.documentElement.lang==='fr'?' outils':document.documentElement.lang==='ar'?' أداة':' tools');$('emptyState').style.display=shown?'none':'block';}
+// The homepage is a five-category slider catalog; category pages retain their grid.
+const isHome=/^\/(?:(?:fr|ar)\/)?(?:index\.html)?$/.test(location.pathname);
+const lang=document.documentElement.lang||'en';
+const categoryMeta={
+ Security:{en:'Security & Privacy',fr:'Sécurité et confidentialité',ar:'الأمان والخصوصية',path:'security-tools.html'},
+ Productivity:{en:'Work & Productivity',fr:'Travail et productivité',ar:'العمل والإنتاجية',path:'productivity-apps.html'},
+ Creative:{en:'Creative Software',fr:'Logiciels créatifs',ar:'برامج التصميم والإبداع',path:'creative-software.html'},
+ Utilities:{en:'System & Utilities',fr:'Système et utilitaires',ar:'النظام والأدوات',path:'system-utilities.html'},
+ Developer:{en:'Developer Tools',fr:'Outils développeur',ar:'أدوات المطورين',path:'developer-tools.html'}
+};
+const order=['Security','Productivity','Creative','Utilities','Developer'];
+const viewAll={en:'View category',fr:'Voir la catégorie',ar:'عرض القسم'};
+const prev={en:'Previous applications',fr:'Applications précédentes',ar:'التطبيقات السابقة'};
+const next={en:'Next applications',fr:'Applications suivantes',ar:'التطبيقات التالية'};
+function filter(){
+ if(!list)return;
+ const q=(search?.value||'').trim().toLowerCase(),v=os?.value||'all';
+ const matched=cards.filter(c=>((c.dataset.search||'').includes(q))&&(v==='all'||(c.dataset.os||'').includes(v)));
+ const direction=sort?.value==='az'?1:sort?.value==='za'?-1:0;
+ if(direction)matched.sort((a,b)=>direction*(a.dataset.name||'').localeCompare(b.dataset.name||''));
+ for(const c of cards)c.hidden=!matched.includes(c);
+ if(isHome){
+  list.classList.add('home-category-catalog');
+  const fragment=document.createDocumentFragment();
+  for(const cat of order){
+   const group=matched.filter(c=>c.dataset.cat===cat);
+   if(!group.length)continue;
+   const meta=categoryMeta[cat];
+   const section=document.createElement('section');
+   section.className='home-category-row';
+   section.dataset.category=cat;
+   const head=document.createElement('div');head.className='home-category-heading';
+   const heading=document.createElement('div');heading.className='home-category-heading-text';
+   const eyebrow=document.createElement('span');eyebrow.className='home-category-eyebrow';
+   eyebrow.textContent='GET.NEXDO / '+cat.toUpperCase();
+   const title=document.createElement('h3');title.textContent=meta[lang]||meta.en;
+   const count=document.createElement('span');count.className='home-category-count';
+   count.textContent=String(group.length).padStart(2,'0');
+   heading.append(eyebrow,title,count);
+   const actions=document.createElement('div');actions.className='home-category-actions';
+   const path=(lang==='en'?'':'/'+lang+'/')+(lang==='en'?'': '')+meta.path;
+   const see=document.createElement('a');see.className='home-category-view';
+   see.href=path.startsWith('/')?path:'/'+path;
+   see.textContent=viewAll[lang]||viewAll.en;
+   const left=document.createElement('button');left.type='button';left.className='home-slider-arrow home-slider-prev';
+   left.setAttribute('aria-label',prev[lang]||prev.en);left.textContent='‹';
+   const right=document.createElement('button');right.type='button';right.className='home-slider-arrow home-slider-next';
+   right.setAttribute('aria-label',next[lang]||next.en);right.textContent='›';
+   actions.append(see,left,right);head.append(heading,actions);
+   const track=document.createElement('div');track.className='home-category-track';
+   track.setAttribute('role','group');track.setAttribute('aria-label',title.textContent);
+   for(const c of group)track.append(c);
+   left.addEventListener('click',()=>track.scrollBy({left:-track.clientWidth*.96,behavior:'smooth'}));
+   right.addEventListener('click',()=>track.scrollBy({left:track.clientWidth*.96,behavior:'smooth'}));
+   section.append(head,track);fragment.append(section);
+  }
+  list.replaceChildren(fragment);
+  document.body.classList.add('nexdo-home-sliders');
+ }else{
+  document.body.classList.remove('nexdo-home-sliders');
+  list.classList.remove('home-category-catalog');
+  const shown=direction?matched:cards.filter(c=>matched.includes(c));
+  list.replaceChildren(...shown);
+ }
+ if($('resultCount'))$('resultCount').textContent=matched.length+(lang==='fr'?' outils':lang==='ar'?' أداة':' tools');
+ if($('emptyState'))$('emptyState').style.display=matched.length?'none':'block';
+}
 search?.addEventListener('input',filter);os?.addEventListener('change',filter);sort?.addEventListener('change',filter);if(list)filter();
 // Entire front face is a tap target. Native click (not touchstart) avoids accidental flips while scrolling.
 for (const c of cards) {
