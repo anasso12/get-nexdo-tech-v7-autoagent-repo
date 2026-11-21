@@ -76,6 +76,7 @@ function cta(file,url,selector,expectedKind,popupAllowed=false){
 const pc=cta('site/index.html','/index.html','.flip-card .unlock-action','pc',true);
 const pcDetail=cta('site/apps/pake/index.html','/apps/pake/','.detail-buttons [data-download]','pc');
 cta('site/fr/apps/pake/index.html','/fr/apps/pake/','.detail-buttons .back-link','pc');
+cta('site/apps/notion/index.html','/apps/notion/','.detail-content a.detail-secondary:not(.back-link)','pc');
 const mobile=cta('site/mobile/index.html','/mobile/','.v-card .v-btn','mobile',true);
 cta('site/fr/mobile/index.html','/fr/mobile/','.v-card .v-btn','mobile');
 cta('site/mobile/apps/wechat-414478124/index.html','/mobile/apps/wechat-414478124/','.v-detail .v-primary','mobile');
