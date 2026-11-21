@@ -36,19 +36,47 @@ for(const [file,url] of navCases){
  const dom=page(file,url);
  dom.window.eval(navJS);
  const d=dom.window.document;
- const first=d.querySelector('.site-menu-panel > section:first-child');
- assert(first?.classList.contains('site-menu-language-section'),file+' languages not first');
- assert.deepEqual([...d.querySelectorAll('.site-menu-languages a')].map(a=>a.lang),['en','fr','ar'],file);
+ assert(d.querySelector('.site-lang-dropdown'),file+' missing header language dropdown');
+ assert(d.querySelector('.site-category-dropdown'),file+' missing category accordion');
+ assert.equal(d.querySelector('.site-menu-panel .site-lang-options'),null,file+' language switch must be outside menu');
+ assert.deepEqual([...d.querySelectorAll('.site-lang-dropdown .site-lang-options a')].map(a=>a.lang),['en','fr','ar'],file);
  assert.equal(d.querySelectorAll('.site-menu-links a').length,4,file+' primary sections');
- assert.equal(d.querySelectorAll('.site-menu-extra-links a').length,6,file+' categories/privacies');
+ assert.equal(d.querySelectorAll('.site-category-dropdown .site-menu-extra-links a').length,5,file+' category links');
+ assert.equal(d.querySelectorAll('.site-menu-footer a').length,1,file+' footer/legal link');
  assert.equal(d.querySelectorAll('.nexdo-global-links > a').length,4,file+' desktop primary');
  assert.equal(d.querySelectorAll('.nexdo-desktop-more-panel a').length,6,file+' desktop categories');
  assert(d.querySelector('.site-menu-links a[href$="/mobile/"]'),file+' missing Mobile');
  assert(d.querySelector('.site-menu-links a[href$="/games/"]'),file+' missing Games');
- assert(d.querySelector('.site-menu-extra-links a[href$="/developer-tools.html"]'),file+' missing Developer');
- assert(d.querySelector('.site-menu-extra-links a[href$="/productivity-apps.html"]'),file+' missing Productivity');
+ assert(d.querySelector('.site-category-dropdown a[href$="/developer-tools.html"]'),file+' missing Developer');
+ assert(d.querySelector('.site-category-dropdown a[href$="/productivity-apps.html"]'),file+' missing Productivity');
  dom.window.close();
 }
+// Home pages are no longer an endless flat grid: five independent carousels.
+const homeJS=fs.readFileSync('site/assets/site.js','utf8');
+for(const [file,route] of [['site/index.html','/index.html'],['site/fr/index.html','/fr/index.html'],['site/ar/index.html','/ar/index.html']]){
+ const dom=page(file,route);
+ const w=dom.window;
+ w.matchMedia=()=>({matches:false,addEventListener(){},removeEventListener(){}});
+ w.eval(homeJS);
+ const d=w.document;
+ const rails=[...d.querySelectorAll('#toolsGrid .home-category-row')];
+ assert.equal(rails.length,5,file+' missing five category carousels');
+ assert.equal(rails.reduce((n,el)=>n+el.querySelectorAll('.flip-card').length,0),120,file+' missing catalog items');
+ assert.equal(d.querySelectorAll('#toolsGrid .home-category-track').length,5,file);
+ assert.equal(d.querySelectorAll('#toolsGrid .home-slider-arrow').length,10,file+' missing previous/next controls');
+ assert(rails.every(el=>el.querySelector('h3')&&el.querySelector('.home-category-view')),file+' heading or browse category link missing');
+ const query=d.querySelector('#searchInput');
+ query.value='steamtools';
+ query.dispatchEvent(new w.Event('input',{bubbles:true}));
+ assert(d.querySelectorAll('#toolsGrid .home-category-row').length>=1,file+' search removed all relevant rows');
+ query.value='';
+ query.dispatchEvent(new w.Event('input',{bubbles:true}));
+ assert.equal(d.querySelectorAll('#toolsGrid .home-category-row').length,5,file+' search restoration failed');
+ w.close();
+}
+const css=fs.readFileSync('site/assets/site.css','utf8');
+assert(css.includes('grid-auto-columns:calc((100% - 48px)/4)'), 'Desktop 4-card width missing');
+assert(css.includes('grid-auto-columns:calc((100% - 10px)/2)'), 'Mobile 2-card width missing');
 function cta(file,url,selector,expectedKind,popupAllowed=false){
  const dom=page(file,url);
  let launched=null;
