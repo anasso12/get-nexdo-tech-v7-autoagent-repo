@@ -110,6 +110,8 @@ jobs:
               assert "data-nexdo-gateway" in content, src+' missing future-app optional locker loader'
           for page in Path('site').rglob('*.html'):
               html=page.read_text(encoding='utf-8')
+              assert html.count('https://www.googletagmanager.com/gtm.js?id=GTM-WLFJN7N3')==1, 'GTM missing or duplicated: '+str(page)
+              assert "gtag('js', new Date());" in html, 'GTM dataLayer setup missing: '+str(page)
               if page.name=='locker.html':
                   assert 'locker-continue.js' in html and 'official-continue' in html, str(page)
               else:
@@ -199,6 +201,11 @@ jobs:
                   except Exception:
                       if attempt==4:raise
                       time.sleep(3)
+          for path in ('/index.html','/mobile/','/fr/mobile/','/ar/games/','/locker.html','/fr/locker.html','/ar/locker.html'):
+              html=get(path)
+              assert html.count('https://www.googletagmanager.com/gtm.js?id=GTM-WLFJN7N3')==1, 'Live GTM missing or duplicated: '+path
+              assert "gtag('js', new Date());" in html, 'Live dataLayer init missing: '+path
+          print('LIVE GTM QA PASSED: home, mobile, games and locker pages in EN/FR/AR')
           nav=get('/assets/mobile-nav.js')
           assert 'site-menu-language-section' in nav and 'root.append(menu)' in nav, 'Mobile menu bundle incomplete'
           assert "['security','/security-tools.html']" in nav and "['developer','/developer-tools.html']" in nav, 'Header sections missing in deployed script'
