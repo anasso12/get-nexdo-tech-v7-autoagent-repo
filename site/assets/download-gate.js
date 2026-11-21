@@ -28,6 +28,10 @@ function isCTA(el){
  if(el.matches('a.v-btn[href]')){
   return !!el.closest('.v-card, .v-detail');
  }
+ if(el.matches('a.detail-secondary[href]')){
+  // Also cover alternative official installer links inside PC detail articles.
+  return !!el.closest('.detail-buttons, .detail-content, .detail-hero');
+ }
  return !!el.matches('a[data-nexdo-official][href]');
 }
 function selectedUrl(el){
@@ -52,7 +56,7 @@ document.addEventListener('click',e=>{
  if(e.defaultPrevented||e.button!==0)return;
  const target=e.target;
  if(!(target instanceof Element))return;
- const el=target.closest('button[data-download], .unlock-action[data-download], a.back-link[href], a.v-btn[href], a[data-nexdo-official][href]');
+ const el=target.closest('button[data-download], .unlock-action[data-download], a.back-link[href], a.detail-secondary[href], a.v-btn[href], a[data-nexdo-official][href]');
  if(!el||!isCTA(el)||el.closest('#nexdo-offer-gateway'))return;
  const url=selectedUrl(el);
  if(!valid(url))return;
