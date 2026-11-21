@@ -96,7 +96,8 @@ jobs:
           from pathlib import Path
           from bs4 import BeautifulSoup
           nav_source=Path('site/assets/mobile-nav.js').read_text()
-          assert 'site-menu-language-section' in nav_source and 'panel.append(first)' in nav_source, 'Languages must be first'
+          assert 'site-lang-dropdown' in nav_source and 'root.append(language,menu)' in nav_source, 'Header language icon must sit outside navigation menu'
+          assert 'site-category-dropdown' in nav_source and 'panel.append(categoryDetails)' in nav_source, 'Menu must have a category accordion'
           assert "root.append(menu)" in nav_source and 'site-mobile-shortcut' not in nav_source, 'Only hamburger belongs in mobile header'
           assert nav_source.index("['mobile','/mobile/']") < nav_source.index("['pc','/index.html']"), 'Mobile section must appear before PC'
           assert all(item in nav_source for item in ("['security','/security-tools.html']", "['productivity','/productivity-apps.html']", "['creative','/creative-software.html']", "['utilities','/system-utilities.html']", "['developer','/developer-tools.html']")), 'Some header sections are missing'
@@ -132,7 +133,7 @@ jobs:
                   if detail:
                       detail_html=BeautifulSoup(detail.read_text(encoding='utf-8'),'html.parser')
                       assert detail_html.select_one('script[src="/assets/verticals.js"]'),str(detail)
-          print('Mobile navigation JS and localized layout checks passed')
+          print('Premium header language dropdown, category accordion and responsive sliders passed')
           PY_CHECK
       - name: Interactive navigation and optional locker tests
         shell: bash
@@ -209,7 +210,7 @@ jobs:
               assert html.count("gtag('js', new Date());")==2, 'Live GTM initialization missing or duplicated: '+path
           print('LIVE GTM QA PASSED: home, mobile, games and locker pages in EN/FR/AR')
           nav=get('/assets/mobile-nav.js')
-          assert 'site-menu-language-section' in nav and 'root.append(menu)' in nav, 'Mobile menu bundle incomplete'
+          assert 'site-lang-dropdown' in nav and 'root.append(language,menu)' in nav and 'site-category-dropdown' in nav, 'Mobile premium menu bundle incomplete'
           assert "['security','/security-tools.html']" in nav and "['developer','/developer-tools.html']" in nav, 'Header sections missing in deployed script'
           gate=get('/assets/download-gate.js')
           assert "window.open(gateway" in gate and "sessionStorage.setItem(KEY" in gate, 'Locker gateway missing or not popup-safe'
@@ -223,7 +224,8 @@ jobs:
               js=get('/assets/'+asset)
               assert 'data-nexdo-mobile-navigation' in js, 'Navigation loader not served: '+asset
           css=get('/assets/site.css')
-          assert 'site-menu-languages' in css and '.site-menu-toggle' in css and 'background:transparent!important' in css
+          assert 'site-language-panel' in css and 'site-category-dropdown' in css and '.site-menu-toggle' in css and 'background:transparent!important' in css
+          assert 'grid-auto-columns:calc((100% - 48px)/4)' in css and 'grid-auto-columns:calc((100% - 10px)/2)' in css, 'Slider 4 desktop / 2 mobile columns missing'
           for path in ('/mobile/','/fr/mobile/','/ar/mobile/','/games/','/fr/games/','/ar/games/'):
               soup=BeautifulSoup(get(path),'html.parser')
               assert soup.select_one('.header .v-head .lang-switch'),path
