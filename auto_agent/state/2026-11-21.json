@@ -51,7 +51,36 @@
       "category": "Developer",
       "score": 100.823,
       "trends": [],
-      "selected_date": "2026-11-21"
+      "selected_date": "2026-11-21",
+      "copy": {
+        "en": {
+          "title": "cc-switch Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download cc-switch, a cross-platform desktop manager for Claude Code, Codex, and other AI assistants. Read setup guides, official repository releases, and usage constraints.",
+          "keyword": "cc-switch download",
+          "summary": "cc-switch is a cross-platform desktop manager designed to handle API providers, MCP, Skills, and Prompts for multiple assistants such as Claude Code, Codex, and DeepSeek Harness in one centralized location. It aims to eliminate the need for manual configuration edits across JSON, TOML, and YAML files. The software operates under an MIT license and is accessible via official repository releases.",
+          "benefits": "Users can switch API providers in one click and manage configurations without manually editing complex settings files. The application consolidates multiple developer environments into a single desktop interface.",
+          "install": "Obtain the installation files directly from the official GitHub repository releases page. Select the appropriate asset package, such as AppImage, deb, rpm, dmg, or msi, matching your operating system architecture.",
+          "limitations": "Users must ensure they configure their underlying provider credentials properly. The software depends on external API services functioning correctly."
+        },
+        "fr": {
+          "title": "cc-switch Téléchargement et Guide de Bureau",
+          "meta_description": "Téléchargez cc-switch, un gestionnaire de bureau multiplateforme pour les assistants de codage. Consultez les versions officielles du dépôt et les instructions.",
+          "keyword": "cc-switch télécharger",
+          "summary": "cc-switch est un assistant de bureau multiplateforme tout-en-un pour Claude Code, Codex, OpenCode et d'autres outils, permettant de centraliser la gestion des fournisseurs d'API, des MCP, des compétences et des invites. Il permet d'éviter l'édition manuelle des fichiers de configuration JSON, TOML et YAML. L'application est distribuée sous licence MIT et gérée via son dépôt officiel.",
+          "benefits": "Permet de basculer entre les fournisseurs d'API en un seul clic et de regrouper la gestion des configurations en un seul endroit. Évite les modifications manuelles répétitives des fichiers de configuration complexes.",
+          "install": "Récupérez les fichiers d'installation directement depuis la page officielle des versions du dépôt GitHub. Choisissez le paquet d'actifs adapté à votre système d'exploitation, qu'il s'agisse d'AppImage, deb, rpm, dmg ou msi.",
+          "limitations": "Les utilisateurs doivent s'assurer de configurer correctement les identifiants de leurs fournisseurs tiers. Le bon fonctionnement dépend de la disponibilité des services d'API externes."
+        },
+        "ar": {
+          "title": "تحميل برنامج cc-switch ودليل سطح المكتب",
+          "meta_description": "قم بتنزيل cc-switch، مدير سطح المكتب متعدد المنصات لمساعدي الذكاء الاصطناعي والمزيد. اطلع على الإصدارات الرسمية من المستودع وقيود الاستخدام.",
+          "keyword": "تحميل cc-switch",
+          "summary": "برنامج cc-switch هو مساعد سطح مكتب متكامل متعدد المنصات مخصص لإدارة موفري واجهات برمجة التطبيقات و MCP والمهارات والأوامر لمساعدين متعددين مثل Claude Code و Codex و DeepSeek Harness في مكان واحد. يهدف البرنامج إلى الاستغناء عن التحرير اليدوي لملفات التكوين بصيغ JSON و TOML و YAML. يتم توفير البرنامج تحت رخصة MIT ومن خلال إصدارات المستودع الرسمي.",
+          "benefits": "يمكن المستخدمين من تبديل موفري واجهات برمجة التطبيقات بنقرة واحدة وإدارة الإعدادات من واجهة سطح مكتب موحدة. يجمع بيئات المطورين المتعددة لتسهيل إدارة الملفات التنظيمية.",
+          "install": "احصل على ملفات التثبيت مباشرة من صفحة إصدارات مستودع GitHub الرسمي. اختر حزمة الأصول المناسبة لنظام تشغيلك، مثل AppImage أو deb أو rpm أو dmg أو msi.",
+          "limitations": "يجب على المستخدمين التأكد من صحة بيانات اعتماد موفري الخدمات الأساسيين لديهم. يعتمد البرنامج في عمله على استقرار خدمات واجهات برمجة التطبيقات الخارجية."
+        }
+      }
     },
     {
       "id": "MetrolistGroup/Metrolist",
@@ -433,6 +462,8 @@
       "selected_date": "2026-11-21"
     }
   ],
-  "published": [],
+  "published": [
+    "cc-switch"
+  ],
   "failures": {}
 }
