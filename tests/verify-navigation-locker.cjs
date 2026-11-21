@@ -49,8 +49,15 @@ for(const [file,url] of navCases){
  assert(d.querySelector('.site-menu-extra-links a[href$="/productivity-apps.html"]'),file+' missing Productivity');
  dom.window.close();
 }
-function cta(file,url,selector,expectedKind){
+function cta(file,url,selector,expectedKind,popupAllowed=false){
  const dom=page(file,url);
+ let launched=null;
+ let clonedContext=null;
+ dom.window.open=(route)=>{
+  launched=route;
+  if(!popupAllowed)return null;
+  return {opener:{},sessionStorage:{setItem:(k,v)=>{if(k===KEY)clonedContext=JSON.parse(v)}}};
+ };
  dom.window.eval(gateJS);
  const d=dom.window.document;
  const button=d.querySelector(selector);
@@ -61,13 +68,15 @@ function cta(file,url,selector,expectedKind){
  const ctx=JSON.parse(dom.window.sessionStorage.getItem(KEY)||'null');
  assert(ctx&&ctx.url.startsWith('https://'),file+' context not stored');
  assert.equal(ctx.kind,expectedKind,file+' wrong type');
+ assert(launched&&launched.includes('locker.html?app='),file+' never opened optional locker');
+ if(popupAllowed)assert(clonedContext&&clonedContext.url===ctx.url,file+' popup lost official context');
  dom.window.close();
  return ctx;
 }
-const pc=cta('site/index.html','/index.html','.flip-card .unlock-action','pc');
+const pc=cta('site/index.html','/index.html','.flip-card .unlock-action','pc',true);
 const pcDetail=cta('site/apps/pake/index.html','/apps/pake/','.detail-buttons [data-download]','pc');
 cta('site/fr/apps/pake/index.html','/fr/apps/pake/','.detail-buttons .back-link','pc');
-const mobile=cta('site/mobile/index.html','/mobile/','.v-card .v-btn','mobile');
+const mobile=cta('site/mobile/index.html','/mobile/','.v-card .v-btn','mobile',true);
 cta('site/fr/mobile/index.html','/fr/mobile/','.v-card .v-btn','mobile');
 cta('site/mobile/apps/wechat-414478124/index.html','/mobile/apps/wechat-414478124/','.v-detail .v-primary','mobile');
 const games=cta('site/games/index.html','/games/','.v-card .v-btn','game');
