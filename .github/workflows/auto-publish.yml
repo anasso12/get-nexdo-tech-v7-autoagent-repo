@@ -131,6 +131,8 @@ jobs:
           else
             python auto_agent/agent.py --mode "$MODE"
           fi
+      - name: Normalize shared header and optional locker across all pages
+        run: python auto_agent/normalize_site.py
       - name: Commit generated site and queue changes
         id: commit
         shell: bash
