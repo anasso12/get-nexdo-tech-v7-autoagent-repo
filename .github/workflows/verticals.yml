@@ -205,10 +205,10 @@ jobs:
           gate=get('/assets/download-gate.js')
           assert "window.open(gateway" in gate and "sessionStorage.setItem(KEY" in gate, 'Locker gateway missing or not popup-safe'
           cont=get('/assets/locker-continue.js')
-          assert "official-continue" in cont and "window._CJ" in cont, 'Official continuation and optional provider hook missing'
+          assert "official-continue" in cont and "window._CJ" in cont and "window.addEventListener('load',autoLaunch" in cont, 'Automatic partner attempt and fallback missing'
           for locale in ('','fr/','ar/'):
               offer=get('/'+locale+'locker.html')
-              assert 'id="official-continue"' in offer and 'id="locker-view-offer"' in offer, 'Locker landing missing in '+locale
+              assert 'id="official-continue"' in offer and 'id="locker-view-offer"' not in offer, 'Unexpected second locker button in '+locale
           assert 'site-mobile-shortcut' not in nav, 'Redundant mobile phone icon remains in header'
           for asset in ('site.js','downloads-v4.js','verticals.js'):
               js=get('/assets/'+asset)
