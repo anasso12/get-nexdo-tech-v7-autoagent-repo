@@ -201,6 +201,14 @@ jobs:
                       time.sleep(3)
           nav=get('/assets/mobile-nav.js')
           assert 'site-menu-language-section' in nav and 'root.append(menu)' in nav, 'Mobile menu bundle incomplete'
+          assert "['security','/security-tools.html']" in nav and "['developer','/developer-tools.html']" in nav, 'Header sections missing in deployed script'
+          gate=get('/assets/download-gate.js')
+          assert "window.open(gateway" in gate and "sessionStorage.setItem(KEY" in gate, 'Locker gateway missing or not popup-safe'
+          cont=get('/assets/locker-continue.js')
+          assert "official-continue" in cont and "window._CJ" in cont, 'Official continuation and optional provider hook missing'
+          for locale in ('','fr/','ar/'):
+              offer=get('/'+locale+'locker.html')
+              assert 'id="official-continue"' in offer and 'id="locker-view-offer"' in offer, 'Locker landing missing in '+locale
           assert 'site-mobile-shortcut' not in nav, 'Redundant mobile phone icon remains in header'
           for asset in ('site.js','downloads-v4.js','verticals.js'):
               js=get('/assets/'+asset)
@@ -220,7 +228,7 @@ jobs:
                       path='/'+locale+kind+'/apps/'+slug+'/'
                       soup=BeautifulSoup(get(path),'html.parser')
                       assert soup.select_one('script[src="/assets/verticals.js"]'),path
-          print('LIVE MOBILE UX QA PASSED: mobile icon/menu bundles, language switch, 3 locales and detail routes')
+          print('LIVE NAVIGATION + LOCKER QA PASSED: all sections, PC/mobile/games routes, optional provider and official continue in EN/FR/AR')
           PY_LIVE
       - name: Explain disabled live publishing
         if: (steps.commit.outputs.changed == 'true' || github.event_name == 'push') && env.ENABLE_WORKER_DEPLOY != 'true'
