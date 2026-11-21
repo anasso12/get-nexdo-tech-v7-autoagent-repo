@@ -335,7 +335,36 @@
       "category": "Creative",
       "score": 75.109,
       "trends": [],
-      "selected_date": "2026-11-21"
+      "selected_date": "2026-11-21",
+      "copy": {
+        "en": {
+          "title": "Oleafly Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download Oleafly for Mac, Windows, and Linux. Open-source LaTeX and Typst editor with live collaboration, Git integration, and AI agents.",
+          "keyword": "Oleafly desktop editor",
+          "summary": "Oleafly is an open-source IDE and editor for LaTeX, Typst, and Markdown designed for scientific research writing. It provides live collaboration features, integrated AI agents, reference management tools, and automated compilation with zero setup required. Projects are stored locally as Git repositories with automatic checkpoints, operating under the AGPL-3.0 license.",
+          "benefits": "Enables real-time collaborative writing with coauthors and supports offline work with local Git tracking. Integrates research toolsets such as Zotero, reference checks, and background AI agents directly into the desktop workspace.",
+          "install": "Download the official software packages directly from the Oleafly GitHub repository releases. Choose the appropriate installer for your operating system, such as the .dmg for macOS, .exe for Windows, or AppImage, .deb, and .rpm files for Linux.",
+          "limitations": "Live collaboration requires setting up and hosting an Oleafly server for your lab. AI features require your own API keys or sign-in details to function properly."
+        },
+        "fr": {
+          "title": "Télécharger Oleafly et Guide Bureau | GET.NEXDO",
+          "meta_description": "Téléchargez Oleafly pour Mac, Windows et Linux. Éditeur LaTeX et Typst open-source avec collaboration en direct et agents IA.",
+          "keyword": "éditeur Oleafly bureau",
+          "summary": "Oleafly est un environnement de développement open-source pour LaTeX, Typst et Markdown axé sur la rédaction de recherche scientifique. Il intègre des outils de collaboration en direct, des agents IA et une gestion des références sans configuration complexe requise. Chaque projet est conservé localement sous forme de dépôt Git sous licence AGPL-3.0.",
+          "benefits": "Permet une collaboration en temps réel avec des co-auteurs et un suivi Git local complet. Intègre des outils de recherche bibliographique et des agents d'assistance directement dans l'espace de travail.",
+          "install": "Téléchargez les paquets officiels directement depuis les versions des dépôts GitHub d'Oleafly. Sélectionnez l'installateur correspondant à votre système, comme le fichier .dmg pour macOS, .exe pour Windows, ou AppImage, .deb et .rpm pour Linux.",
+          "limitations": "La collaboration en direct nécessite l'installation et l'hébergement d'un serveur Oleafly dédié. Les agents IA requièrent vos propres clés d'API ou identifiants pour fonctionner."
+        },
+        "ar": {
+          "title": "تحميل برنامج Oleafly ودليل سطح المكتب | GET.NEXDO",
+          "meta_description": "قم بتنزيل Oleafly لنظام التشغيل Mac و Windows و Linux. محرر LaTeX و Typst مفتوح المصدر مع تعاون مباشر.",
+          "keyword": "محرر Oleafly سطح المكتب",
+          "summary": "برنامج Oleafly هو بيئة تطوير ومحرر مفتوح المصدر لملفات LaTeX و Typst و Markdown مصمم لكتابة الأبحاث العلمية. يتيح ميزات التعاون الحي، ووكلاء الذكاء الاصطناعي، وأدوات المراجع، والتجميع التلقائي دون إعداد معقد. يتم تخزين المشاريع محلياً كمستودعات Git تحت رخصة AGPL-3.0.",
+          "benefits": "يتيح التعاون في الوقت الفعلي مع المؤلفين المشاركين ودعم العمل دون اتصال بالإنترنت باستخدام تتبع Git المحلي. يدمج أدوات المراجع والبحث العلمي والذكاء الاصطناعي ضمن مساحة عمل واحدة.",
+          "install": "قم بتنزيل الحزم الرسمية مباشرة من إصدارات مستودع GitHub الخاص بـ Oleafly. اختر مثبت الملف المناسب لنظام التشغيل لديك، مثل .dmg لنظام macOS أو .exe لنظام Windows أو ملفات AppImage و .deb و .rpm لنظام Linux.",
+          "limitations": "يتطلب التعاون الحي إعداد واستضافة سرّف خاص بـ Oleafly لمختبرك. تتطلب ميزات الذكاء الاصطناعي توفير مفاتيح واجهة برمجة التطبيقات الخاصة بك للعمل بشكل صحيح."
+        }
+      }
     },
     {
       "id": "mumu-lhl/Ciyue",
@@ -553,7 +582,8 @@
     "cc-switch",
     "metrolist",
     "steamtools",
-    "agentero"
+    "agentero",
+    "oleafly"
   ],
   "failures": {}
 }
