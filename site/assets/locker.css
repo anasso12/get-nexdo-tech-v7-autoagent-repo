@@ -1,0 +1,18 @@
+/* Clear optional partner step: official download never gated by completing an offer. */
+body.locker-page{margin:0;min-height:100vh;background:radial-gradient(circle at 80% 8%,rgba(230,135,71,.09),transparent 44%),#090b11;color:#f1f4fb}
+.locker-page .locker-layout{width:min(630px,calc(100% - 32px));margin:clamp(28px,7vw,80px) auto 56px}
+.locker-page .locker-kicker{font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#efbb83}
+.locker-page .locker-layout h1{font-size:clamp(27px,6vw,43px);line-height:1.1;letter-spacing:-.04em;margin:13px 0 15px}
+.locker-page .locker-layout p{color:#adbacd;line-height:1.75;font-size:14px}
+.locker-page .locker-app-name{font-weight:750;color:#f4d8af;margin-bottom:10px;overflow-wrap:anywhere}
+.locker-page .locker-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:23px 0 18px}
+.locker-page .locker-continue{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 19px;border-radius:12px;background:linear-gradient(110deg,#ffd090,#efaa70);color:#24170e;font-size:13px;font-weight:800;text-decoration:none}
+.locker-page .locker-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:11px 18px;border:1px solid #485063;border-radius:12px;background:transparent;color:#e1e8f2;font-size:13px;font-weight:700;cursor:pointer}
+.locker-page .locker-continue:hover{filter:brightness(1.1)}
+.locker-page .locker-secondary:hover{border-color:#d0a16b}
+.locker-page .locker-note{border-top:1px solid rgba(221,228,241,.13);padding-top:16px;margin-top:19px}
+.locker-page .locker-return{color:#f0c18b;text-decoration:underline;text-underline-offset:3px;font-size:13px}
+.locker-page .locker-layout a:focus-visible,.locker-page .locker-layout button:focus-visible{outline:2px solid #ffc686;outline-offset:3px}
+.locker-page .locker-status{font-size:12px;color:#9cabc0;margin:12px 0}
+@media(max-width:520px){.locker-page .locker-layout{width:calc(100% - 28px);margin:30px auto 50px}.locker-page .locker-actions{flex-direction:column;align-items:stretch}.locker-page .locker-actions>*{width:100%}}
+@media(prefers-reduced-motion:reduce){.locker-page *{transition:none!important;animation:none!important}}
