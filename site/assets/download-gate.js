@@ -53,7 +53,7 @@ function kind(el){
  return 'pc';
 }
 document.addEventListener('click',e=>{
- if(e.defaultPrevented||e.button!==0)return;
+ if(e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
  const target=e.target;
  if(!(target instanceof Element))return;
  const el=target.closest('button[data-download], .unlock-action[data-download], a.back-link[href], a.detail-secondary[href], a.v-btn[href], a[data-nexdo-official][href]');
@@ -63,7 +63,7 @@ document.addEventListener('click',e=>{
  e.preventDefault();e.stopImmediatePropagation();
  const data={url,name:appName(el),kind:kind(el),created:Date.now()};
  try{
-  sessionStorage.setItem(KEY,JSON.stringify(data));
+  sessionStorage.setItem(KEY,JSON.stringify({...data,popupMode:true}));
   const locale=['fr','ar'].includes(document.documentElement.lang)?document.documentElement.lang:'en';
   const prefix=locale==='en'?'':'/'+locale;
   const gateway=prefix+'/locker.html?app='+encodeURIComponent(el.getAttribute('data-download')||data.kind);
@@ -73,10 +73,14 @@ document.addEventListener('click',e=>{
   let popup=null;
   try{popup=window.open(gateway,'_blank')}catch{}
   if(popup){
+   try{popup.sessionStorage.setItem(KEY,JSON.stringify({...data,popupMode:true}))}catch{}
    try{popup.opener=null}catch{}
-   try{popup.sessionStorage.setItem(KEY,JSON.stringify(data))}catch{}
    location.assign(url);
-  }else location.assign(gateway);
+  }else{
+   // Popup blocked: the same-tab locker has a SINGLE official continue button.
+   sessionStorage.setItem(KEY,JSON.stringify({...data,popupMode:false}));
+   location.assign(gateway);
+  }
  }catch(err){
   console.warn('Optional partner gateway unavailable; opening official source',err);
   location.assign(url);
