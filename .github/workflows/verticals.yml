@@ -2,7 +2,7 @@ name: GET.NEXDO — Daily Mobile AI and Games
 
 on:
   push:
-    paths: ['auto_agent/verticals.py', '.github/workflows/verticals.yml', 'site/assets/site.css', 'site/assets/verticals.css', 'site/assets/mobile-nav.js', 'site/assets/site.js', 'site/assets/verticals.js', 'site/assets/downloads-v4.js']
+    paths: ['auto_agent/verticals.py', 'auto_agent/normalize_site.py', '.github/workflows/verticals.yml', 'site/assets/site.css', 'site/assets/verticals.css', 'site/assets/mobile-nav.js', 'site/assets/download-gate.js', 'site/assets/locker-continue.js', 'site/assets/locker.css', 'site/assets/site.js', 'site/assets/verticals.js', 'site/assets/downloads-v4.js', 'site/locker.html', 'site/fr/locker.html', 'site/ar/locker.html']
   workflow_dispatch:
     inputs:
       mode:
@@ -81,10 +81,14 @@ jobs:
       - name: Write 10 mobile and browser games
         if: steps.choice.outputs.mode == 'publish'
         run: python auto_agent/verticals.py --mode publish --kind games
+      - name: Normalize every HTML page to shared navigation and optional locker
+        run: python auto_agent/normalize_site.py
       - name: Check mobile menu scripts and accessibility hooks
         shell: bash
         run: |
           node --check site/assets/mobile-nav.js
+          node --check site/assets/download-gate.js
+          node --check site/assets/locker-continue.js
           node --check site/assets/site.js
           node --check site/assets/verticals.js
           node --check site/assets/downloads-v4.js
@@ -92,15 +96,25 @@ jobs:
           from pathlib import Path
           from bs4 import BeautifulSoup
           nav_source=Path('site/assets/mobile-nav.js').read_text()
-          assert 'site-menu-language-section' in nav_source and 'panel.append(langSection)' in nav_source, 'Languages must be first'
+          assert 'site-menu-language-section' in nav_source and 'panel.append(first)' in nav_source, 'Languages must be first'
           assert "root.append(menu)" in nav_source and 'site-mobile-shortcut' not in nav_source, 'Only hamburger belongs in mobile header'
-          assert nav_source.index("[w.mobile,pathFor('mobile/')") < nav_source.index("[w.pc,pathFor('index.html')"), 'Mobile section should precede PC in menu'
+          assert nav_source.index("['mobile','/mobile/']") < nav_source.index("['pc','/index.html']"), 'Mobile section must appear before PC'
+          assert all(item in nav_source for item in ("['security','/security-tools.html']", "['productivity','/productivity-apps.html']", "['creative','/creative-software.html']", "['utilities','/system-utilities.html']", "['developer','/developer-tools.html']")), 'Some header sections are missing'
           css=Path('site/assets/site.css').read_text()
           assert 'background:transparent!important' in css and '.site-menu-toggle' in css, 'Menu icon must be background-free'
           visual_css=Path('site/assets/verticals.css').read_text()
           assert '.v-card-top' in visual_css and '.v-summary' in visual_css, 'Missing compact responsive card styles'
           for src in ('site/assets/site.js','site/assets/downloads-v4.js','site/assets/verticals.js'):
-              assert "data-nexdo-mobile-navigation" in Path(src).read_text(), src+' missing mobile nav loader'
+              content=Path(src).read_text()
+              assert "data-nexdo-mobile-navigation" in content, src+' missing mobile nav loader'
+              assert "data-nexdo-gateway" in content, src+' missing future-app optional locker loader'
+          for page in Path('site').rglob('*.html'):
+              html=page.read_text(encoding='utf-8')
+              if page.name=='locker.html':
+                  assert 'locker-continue.js' in html and 'official-continue' in html, str(page)
+              else:
+                  assert '/assets/download-gate.js' in html and '/assets/mobile-nav.js' in html, str(page)
+          print('Navigation/locker included on every site HTML page')
           for lang in ('en','fr','ar'):
               folder=Path('site')/('' if lang=='en' else lang)
               for kind in ('mobile','games'):
