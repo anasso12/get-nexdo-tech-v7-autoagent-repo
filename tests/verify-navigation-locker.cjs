@@ -69,7 +69,7 @@ function cta(file,url,selector,expectedKind,popupAllowed=false){
  assert(ctx&&ctx.url.startsWith('https://'),file+' context not stored');
  assert.equal(ctx.kind,expectedKind,file+' wrong type');
  assert(launched&&launched.includes('locker.html?app='),file+' never opened optional locker');
- if(popupAllowed)assert(clonedContext&&clonedContext.url===ctx.url,file+' popup lost official context');
+ if(popupAllowed)assert(clonedContext&&clonedContext.url===ctx.url&&clonedContext.popupMode===true,file+' popup lost official context');
  dom.window.close();
  return ctx;
 }
@@ -85,23 +85,28 @@ const browserGame=cta('site/games/apps/dream-arcade-demo-ritrls/index.html','/ga
 assert(browserGame.url.includes('github.io'));
 for(const [loc,context] of [['en',pc],['fr',mobile],['ar',browserGame]]){
  const prefix=loc==='en'?'':loc+'/';
- const dom=page('site/'+prefix+'locker.html','/'+prefix+'locker.html');
- const w=dom.window;
- w.sessionStorage.setItem(KEY,JSON.stringify(context));
- let providerLaunches=0;
- w._CJ=()=>{providerLaunches++};
- w.eval(lockerJS);
- const next=w.document.getElementById('official-continue');
- assert.equal(next.href,context.url,'Official URL mismatch on '+loc);
- assert.equal(next.hidden,false,'Continue button hidden on '+loc);
- assert.equal(providerLaunches,0,'Provider must not force an offer on '+loc);
- w.document.getElementById('locker-view-offer').click();
- assert.equal(providerLaunches,1,'Optional provider button not working on '+loc);
- dom.window.close();
+ const path='site/'+prefix+'locker.html';
+ assert(!fs.readFileSync(path,'utf8').includes('locker-view-offer'),loc+' must not have two CTAs');
+ for(const popupMode of [true,false]){
+  const dom=page(path,'/'+prefix+'locker.html');
+  const w=dom.window;
+  w.sessionStorage.setItem(KEY,JSON.stringify({...context,popupMode}));
+  let launched=0;
+  w._CJ=()=>{launched++};
+  w.eval(lockerJS);
+  w.dispatchEvent(new w.Event('load'));
+  const next=w.document.getElementById('official-continue');
+  assert.equal(next.hidden,popupMode,'Wrong CTA visibility on '+loc+' mode '+popupMode);
+  if(!popupMode)assert.equal(next.href,context.url,'Fallback official URL incorrect on '+loc);
+  assert.equal(w.document.querySelectorAll('.locker-actions a:not([hidden]), .locker-actions button:not([hidden])').length,
+    popupMode?0:1,'Locker must show zero popup CTAs or one fallback CTA on '+loc);
+  assert.equal(launched,1,'Optional provider should auto-start on '+loc);
+  dom.window.close();
+ }
 }
 const noSelection=page('site/locker.html','/locker.html');
 noSelection.window.eval(lockerJS);
 assert(noSelection.window.document.getElementById('official-continue').hidden,'Missing selection must never redirect');
 noSelection.window.close();
 assert.deepEqual(errors,[],'Unexpected DOM errors');
-console.log('PASS: 14 localized header routes; PC/home/detail, Mobile/list/detail, Games/list/play click; EN/FR/AR optional locker continuation.');
+console.log('PASS: 14 localized navigation routes, single download CTA, automatic optional locker in new tab, official same-tab link and one-button blocked-popup fallback.');
