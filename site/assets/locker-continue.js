@@ -1,40 +1,58 @@
-/* Optional partner display is always skippable; official destination is stored in this tab, not in a redirect URL. */
+/* Auto-open partner content in a separate tab; downloads continue in the original.
+   If popups are blocked: one official Continue button, never two competing CTAs. */
 (()=>{'use strict';
-const link=document.getElementById('official-continue');
-const name=document.getElementById('locker-app-name');
-const state=document.getElementById('locker-status');
-const launch=document.getElementById('locker-view-offer');
-if(!link||!state||!launch)return;
-const locale=['fr','ar'].includes(document.documentElement.lang)?document.documentElement.lang:'en';
-const texts={
- en:{continue:'Continue to official source',download:'Continue to official download',store:'Open App Store listing',play:'Play on official website',missing:'No app selected. Return to GET.NEXDO and choose an app.',unavailable:'Partner offer is unavailable. You can still continue to the official source.',ready:'Partner offers are optional; no task, registration or payment is required to access the publisher.'},
- fr:{continue:'Continuer vers la source officielle',download:'Continuer vers le téléchargement officiel',store:'Ouvrir la fiche App Store',play:'Jouer sur le site officiel',missing:'Aucune application sélectionnée. Retournez à GET.NEXDO et choisissez une application.',unavailable:'Offre partenaire indisponible. Vous pouvez accéder à la source officielle.',ready:"L'offre partenaire est facultative. Aucun achat ou inscription n'est nécessaire pour accéder à l'éditeur."},
- ar:{continue:'المتابعة إلى المصدر الرسمي',download:'المتابعة إلى التحميل الرسمي',store:'فتح صفحة App Store',play:'اللعب على الموقع الرسمي',missing:'لم يتم اختيار تطبيق. ارجع إلى GET.NEXDO واختر تطبيقاً.',unavailable:'عرض الشريك غير متاح. يمكنك متابعة الرابط الرسمي دون أي عرض.',ready:'عروض الشركاء اختيارية. لا يشترط إتمام عرض أو تسجيل أو دفع للوصول إلى المطور.'}
-};
-const t=texts[locale];
-function safe(url){
+const official=document.getElementById('official-continue');
+const title=document.getElementById('locker-app-name');
+const status=document.getElementById('locker-status');
+if(!official||!status)return;
+const lang=['fr','ar'].includes(document.documentElement.lang)?document.documentElement.lang:'en';
+const msg={
+ en:{pc:'Continue official download',mobile:'Open App Store',game:'Play or download from official source',
+  popup:'Your official download or app page is opening in the original tab. This partner offer is optional; you may close this tab.',
+  fallback:'Your browser blocked the new tab. Use the button to continue to the official app or game without completing an offer.',
+  missing:'No app selected. Return to GET.NEXDO and choose an app.',
+  unavailable:'Partner panel unavailable. The official source remains accessible.'},
+ fr:{pc:'Continuer le téléchargement officiel',mobile:'Ouvrir l’App Store',game:'Jouer ou télécharger depuis la source officielle',
+  popup:'Votre téléchargement ou page officielle s’ouvre dans l’onglet initial. Cette offre est facultative et vous pouvez fermer cet onglet.',
+  fallback:'Votre navigateur a bloqué le nouvel onglet. Utilisez le bouton pour ouvrir la source officielle sans offre obligatoire.',
+  missing:'Aucune application sélectionnée. Revenez à GET.NEXDO.',
+  unavailable:'Le panneau partenaire est indisponible. La source officielle reste accessible.'},
+ ar:{pc:'متابعة التحميل الرسمي',mobile:'فتح App Store',game:'اللعب أو التحميل من المصدر الرسمي',
+  popup:'يُفتح التحميل أو المصدر الرسمي في التبويب الأصلي. عرض الشريك اختياري ويمكن إغلاق هذا التبويب.',
+  fallback:'المتصفح منع فتح تبويب جديد. استخدم الزر للانتقال إلى المصدر الرسمي دون إتمام أي عرض.',
+  missing:'لم يتم اختيار تطبيق. ارجع إلى GET.NEXDO.',
+  unavailable:'عرض الشريك غير متاح. يظل المصدر الرسمي متوفراً.'}
+}[lang];
+function valid(url){
  try{
-  const u=new URL(url);
-  return u.protocol==='https:'&&!u.username&&!u.password&&u.hostname&&u.hostname!=='get.nexdo.tech'&&!u.hostname.endsWith('.localhost')&&u.hostname!=='localhost';
+  const u=new URL(url);const h=u.hostname.toLowerCase();
+  return u.protocol==='https:'&&!u.username&&!u.password&&h!=='get.nexdo.tech'&&h!=='localhost'&&h!=='127.0.0.1'&&!h.endsWith('.local')&&!h.endsWith('.internal')&&!h.endsWith('.localhost');
  }catch{return false}
 }
-let data=null;
-try{data=JSON.parse(sessionStorage.getItem('get.nexdo.download.v1')||'null')}catch{}
-if(data && safe(data.url) && typeof data.created==='number' && Date.now()-data.created<24*60*60*1000){
- link.href=data.url;
- link.textContent=data.kind==='mobile'?t.store:data.kind==='game'?(data.url.includes('apps.apple.com')?t.store:t.play):t.download;
- link.removeAttribute('aria-disabled');
- link.hidden=false;
- if(name)name.textContent=String(data.name||'').slice(0,110);
- state.textContent=t.ready;
-}else{
- link.hidden=true;
- state.textContent=t.missing;
- if(name)name.textContent='';
+let data;
+try{data=JSON.parse(sessionStorage.getItem('get.nexdo.download.v1')||'null')}catch{data=null}
+if(!data||!valid(data.url)||typeof data.created!=='number'||Date.now()-data.created>86400000){
+ official.hidden=true;if(title)title.textContent='';
+ status.textContent=msg.missing;return;
 }
-launch.addEventListener('click',()=>{
- if(typeof window._CJ!=='function'){state.textContent=t.unavailable;return}
- try{window._CJ();state.textContent=t.ready}
- catch{state.textContent=t.unavailable}
-});
+if(title)title.textContent=String(data.name||'').slice(0,110);
+if(data.popupMode===true){
+ official.hidden=true;
+ status.textContent=msg.popup;
+}else{
+ official.href=data.url;
+ official.textContent=msg[data.kind]||msg.pc;
+ official.hidden=false;
+ status.textContent=msg.fallback;
+}
+// Best effort: browsers may restrict third-party modal invocation on load.
+function launch(){
+ if(typeof window._CJ!=='function')return false;
+ try{window._CJ();return true}catch{return false}
+}
+function autoLaunch(){
+ if(!launch())status.textContent=(data.popupMode===true?msg.popup+' ':'')+msg.unavailable;
+}
+if(document.readyState==='complete')autoLaunch();
+else window.addEventListener('load',autoLaunch,{once:true});
 })();
