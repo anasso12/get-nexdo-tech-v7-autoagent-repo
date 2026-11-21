@@ -2,7 +2,7 @@ name: GET.NEXDO — Daily Mobile AI and Games
 
 on:
   push:
-    paths: ['auto_agent/verticals.py', 'auto_agent/normalize_site.py', '.github/workflows/verticals.yml', 'site/assets/site.css', 'site/assets/verticals.css', 'site/assets/mobile-nav.js', 'site/assets/download-gate.js', 'site/assets/locker-continue.js', 'site/assets/locker.css', 'site/assets/site.js', 'site/assets/verticals.js', 'site/assets/downloads-v4.js', 'site/locker.html', 'site/fr/locker.html', 'site/ar/locker.html']
+    paths: ['auto_agent/verticals.py', 'auto_agent/normalize_site.py', '.github/workflows/verticals.yml', 'site/assets/site.css', 'site/assets/verticals.css', 'site/assets/mobile-nav.js', 'site/assets/download-gate.js', 'site/assets/locker-continue.js', 'site/assets/locker.css', 'site/assets/site.js', 'site/assets/verticals.js', 'site/assets/downloads-v4.js', 'site/locker.html', 'site/fr/locker.html', 'site/ar/locker.html', 'tests/verify-navigation-locker.cjs']
   workflow_dispatch:
     inputs:
       mode:
@@ -131,6 +131,11 @@ jobs:
                       assert detail_html.select_one('script[src="/assets/verticals.js"]'),str(detail)
           print('Mobile navigation JS and localized layout checks passed')
           PY_CHECK
+      - name: Interactive navigation and optional locker tests
+        shell: bash
+        run: |
+          npm install --prefix /tmp/get-nexdo-qa --no-save --silent jsdom@26
+          NODE_PATH=/tmp/get-nexdo-qa/node_modules node tests/verify-navigation-locker.cjs
       - name: Quality gate
         run: python auto_agent/verticals.py --mode audit
       - name: Commit generated sites and sitemap
