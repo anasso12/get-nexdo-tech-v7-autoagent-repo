@@ -11,26 +11,35 @@ ROOT=Path(__file__).resolve().parents[1]
 SITE=ROOT/'site'
 ASSETS=('/assets/mobile-nav.js','/assets/download-gate.js')
 SKIP={'locker.html'}
-GTM_ID='GTM-WLFJN7N3'
-GTM_SNIPPET='''<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WLFJN7N3"></script>
+GTM_IDS=('GTM-WLFJN7N3','GTM-W49R76XL')
+GTM_SNIPPETS={
+    gtm_id: '''<script async src="https://www.googletagmanager.com/gtm.js?id='''+gtm_id+'''"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
 '''
+    for gtm_id in GTM_IDS
+}
 
 def inject_gtm(html):
-    """Insert the user's Google Tag Manager snippet once, in every <head>."""
-    marker='https://www.googletagmanager.com/gtm.js?id='+GTM_ID
-    if marker in html:
-        if html.count(marker)!=1 or "gtag('js', new Date());" not in html:
-            raise RuntimeError('Incomplete or duplicate GTM snippet')
-        return html
-    matches=list(re.finditer(r'<head\b[^>]*>',html,re.I))
-    if len(matches)!=1:
-        raise RuntimeError('Expected exactly one <head> to insert GTM')
-    return html[:matches[0].end()]+GTM_SNIPPET+html[matches[0].end():]
+    """Keep both requested GTM containers, once each, in every HTML <head>."""
+    for gtm_id in GTM_IDS:
+        marker='https://www.googletagmanager.com/gtm.js?id='+gtm_id
+        count=html.count(marker)
+        if count>1:
+            raise RuntimeError('Duplicate Google Tag Manager container: '+gtm_id)
+        if count==0:
+            matches=list(re.finditer(r'<head\b[^>]*>',html,re.I))
+            if len(matches)!=1:
+                raise RuntimeError('Expected exactly one <head> to insert GTM')
+            html=html[:matches[0].end()]+GTM_SNIPPETS[gtm_id]+html[matches[0].end():]
+        if html.count(marker)!=1:
+            raise RuntimeError('Google Tag Manager container missing: '+gtm_id)
+    if html.count("gtag('js', new Date());")!=len(GTM_IDS):
+        raise RuntimeError('GTM dataLayer initializers missing or duplicated')
+    return html
 
 def inject(html,src):
     check=re.compile(r'<script\b[^>]*\bsrc\s*=\s*["\']'+re.escape(src)+r'["\'][^>]*>',re.I)
@@ -61,7 +70,7 @@ def normalize():
         if new!=old:
             file.write_text(new,encoding='utf-8')
             changed.append(str(file.relative_to(ROOT)))
-    print(f'NORMALIZED {len(changed)} of {count} HTML pages with GTM {GTM_ID}; locker pages included')
+    print(f'NORMALIZED {len(changed)} of {count} HTML pages with GTM {", ".join(GTM_IDS)}; locker pages included')
     return count,len(changed)
 
 if __name__=='__main__':

@@ -110,8 +110,9 @@ jobs:
               assert "data-nexdo-gateway" in content, src+' missing future-app optional locker loader'
           for page in Path('site').rglob('*.html'):
               html=page.read_text(encoding='utf-8')
-              assert html.count('https://www.googletagmanager.com/gtm.js?id=GTM-WLFJN7N3')==1, 'GTM missing or duplicated: '+str(page)
-              assert "gtag('js', new Date());" in html, 'GTM dataLayer setup missing: '+str(page)
+              for gtm_id in ('GTM-WLFJN7N3','GTM-W49R76XL'):
+                  assert html.count('https://www.googletagmanager.com/gtm.js?id='+gtm_id)==1, 'GTM '+gtm_id+' missing or duplicated: '+str(page)
+              assert html.count("gtag('js', new Date());")==2, 'Both GTM dataLayer initializers required: '+str(page)
               if page.name=='locker.html':
                   assert 'locker-continue.js' in html and 'official-continue' in html, str(page)
               else:
@@ -203,8 +204,9 @@ jobs:
                       time.sleep(3)
           for path in ('/index.html','/mobile/','/fr/mobile/','/ar/games/','/locker.html','/fr/locker.html','/ar/locker.html'):
               html=get(path)
-              assert html.count('https://www.googletagmanager.com/gtm.js?id=GTM-WLFJN7N3')==1, 'Live GTM missing or duplicated: '+path
-              assert "gtag('js', new Date());" in html, 'Live dataLayer init missing: '+path
+              for gtm_id in ('GTM-WLFJN7N3','GTM-W49R76XL'):
+                  assert html.count('https://www.googletagmanager.com/gtm.js?id='+gtm_id)==1, 'Live GTM '+gtm_id+' missing or duplicated: '+path
+              assert html.count("gtag('js', new Date());")==2, 'Live GTM initialization missing or duplicated: '+path
           print('LIVE GTM QA PASSED: home, mobile, games and locker pages in EN/FR/AR')
           nav=get('/assets/mobile-nav.js')
           assert 'site-menu-language-section' in nav and 'root.append(menu)' in nav, 'Mobile menu bundle incomplete'
