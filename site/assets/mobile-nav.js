@@ -1,87 +1,99 @@
-/* GET.NEXDO unified responsive header: shared by PC, Mobile and Games. */
+/* GET.NEXDO shared navigation: same sections on every page; languages first on mobile. */
 (()=>{'use strict';
 if(window.__nexdoMobileNavReady)return;
-window.__nexdoMobileNavReady=true;
 const header=document.querySelector('.header');
 const root=header?.querySelector('.nav, .v-head');
 if(!header||!root)return;
-const lang=(document.documentElement.lang||'en').toLowerCase().slice(0,2);
-const locale=['fr','ar'].includes(lang)?lang:'en';
-const prefixes={en:'',fr:'/fr',ar:'/ar'};
-const pathFor=(suffix)=>prefixes[locale]+'/'+suffix;
-const strings={
- en:{menu:'Open navigation menu',close:'Close menu',language:'Language',explore:'Explore',mobile:'Mobile Apps',games:'Games',pc:'PC Apps',latest:'Latest PC',categories:'More categories'},
- fr:{menu:'Ouvrir le menu',close:'Fermer le menu',language:'Langue',explore:'Explorer',mobile:'Applications mobiles',games:'Jeux',pc:'Applications PC',latest:'Nouveautés PC',categories:'Autres catégories'},
- ar:{menu:'افتح القائمة',close:'أغلق القائمة',language:'اللغة',explore:'استكشف',mobile:'تطبيقات الجوال',games:'الألعاب',pc:'برامج الكمبيوتر',latest:'أحدث برامج الكمبيوتر',categories:'أقسام أخرى'}
+window.__nexdoMobileNavReady=true;
+const locale=['en','fr','ar'].includes((document.documentElement.lang||'en').toLowerCase().slice(0,2))
+  ?document.documentElement.lang.toLowerCase().slice(0,2):'en';
+const p=locale==='en'?'':'/'+locale;
+const words={
+ en:{menu:'Open navigation menu',close:'Close menu',language:'Language',explore:'Explore',categories:'All categories',pc:'PC Apps',mobile:'Mobile Apps',games:'Games',latest:'Latest PC',security:'Security',productivity:'Productivity',creative:'Creative',utilities:'Utilities',developer:'Developer',disclosure:'About & Disclosure'},
+ fr:{menu:'Ouvrir le menu',close:'Fermer le menu',language:'Langue',explore:'Explorer',categories:'Toutes les catégories',pc:'Applications PC',mobile:'Applications mobiles',games:'Jeux',latest:'Nouveautés PC',security:'Sécurité',productivity:'Productivité',creative:'Création',utilities:'Utilitaires',developer:'Développement',disclosure:'À propos et mentions'},
+ ar:{menu:'افتح القائمة',close:'أغلق القائمة',language:'اللغة',explore:'استكشف',categories:'جميع الأقسام',pc:'برامج الكمبيوتر',mobile:'تطبيقات الجوال',games:'الألعاب',latest:'أحدث برامج الكمبيوتر',security:'الأمان',productivity:'الإنتاجية',creative:'الإبداع',utilities:'الأدوات',developer:'البرمجة',disclosure:'حول الموقع والإفصاح'}
 };
-const w=strings[locale];
-const hamburger='<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
-const normalize=(a)=>{const l=a.getAttribute('lang');if(l&&['en','fr','ar'].includes(l)){a.textContent=l.toUpperCase();if(l===locale)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}};
-header.querySelectorAll('.lang-switch a[lang]').forEach(normalize);
-const nav=root.querySelector('.navlinks, .v-links');
+const w=words[locale];
+const entries=[
+ ['mobile','/mobile/'],['games','/games/'],['pc','/index.html'],['latest','/latest/'],
+ ['security','/security-tools.html'],['productivity','/productivity-apps.html'],
+ ['creative','/creative-software.html'],['utilities','/system-utilities.html'],
+ ['developer','/developer-tools.html'],['disclosure','/disclosure.html']
+];
+const fullpath=(path,lang=locale)=>(lang==='en'?'':'/'+lang)+path;
+const currentPath=location.pathname.replace(/^\/(?:fr|ar)(?=\/)/,'');
+function currentMatches(key){
+ if(key==='pc')return currentPath==='/'||currentPath==='/index.html'||currentPath.startsWith('/apps/');
+ if(key==='mobile'||key==='games')return currentPath==='/'+key+'/'||currentPath.startsWith('/'+key+'/apps/');
+ if(key==='latest')return currentPath.startsWith('/latest/');
+ return currentPath==='/'+entries.find(x=>x[0]===key)?.[1].slice(1);
+}
+function link(key,path,cls=''){
+ const a=document.createElement('a');
+ a.href=fullpath(path);
+ a.textContent=w[key];if(cls)a.className=cls;
+ if(currentMatches(key))a.setAttribute('aria-current','page');
+ return a;
+}
+// Rebuild the desktop navigation so it has the same catalog everywhere,
+// including individual app pages, category pages and localized directories.
+let desktop=root.querySelector('.navlinks, .v-links');
+if(!desktop){
+ desktop=document.createElement('nav');desktop.className='navlinks';
+ desktop.setAttribute('aria-label',w.explore);
+ const langSwitch=root.querySelector('.lang-switch');
+ if(langSwitch)langSwitch.before(desktop);else root.append(desktop);
+}
+desktop.replaceChildren();
+desktop.classList.add('nexdo-global-links');
+for(const [key,path] of entries.slice(0,4))desktop.append(link(key,path));
+const more=document.createElement('details');more.className='nexdo-desktop-more';
+const moreToggle=document.createElement('summary');
+moreToggle.textContent=w.categories;
+more.append(moreToggle);
+const morePanel=document.createElement('div');morePanel.className='nexdo-desktop-more-panel';
+for(const [key,path] of entries.slice(4))morePanel.append(link(key,path));
+more.append(morePanel);desktop.append(more);
+desktop.setAttribute('aria-label',w.explore);
+document.addEventListener('pointerdown',e=>{if(more.open&&!more.contains(e.target))more.open=false});
+// Preserve each page's exact translated path when available.
+// Fallback is the same relative route in the selected locale.
 const langGroup=document.createElement('div');langGroup.className='site-menu-languages';
+const originalLinks=header.querySelectorAll('.lang-switch a[lang]');
 for(const l of ['en','fr','ar']){
- const src=header.querySelector('.lang-switch a[lang="'+l+'"]');
+ const src=[...originalLinks].find(a=>a.getAttribute('lang')===l);
  const a=document.createElement('a');a.textContent=l.toUpperCase();a.lang=l;
- const currentPath=location.pathname.replace(/^\/(fr|ar)(?=\/)/,'');
- a.href=src?.getAttribute('href')||((l==='en'?'':'/'+l)+(currentPath==='/'?'/index.html':currentPath));
+ a.href=src?.href||fullpath(currentPath==='/'?'/index.html':currentPath,l);
  if(l===locale)a.setAttribute('aria-current','page');
  langGroup.append(a);
 }
+const hamburger='<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
 const menu=document.createElement('details');menu.className='site-mobile-menu';
-const toggle=document.createElement('summary');toggle.className='site-menu-toggle';toggle.innerHTML=hamburger+'<span class="sr-only">'+w.menu+'</span>';
-toggle.setAttribute('aria-label',w.menu);toggle.setAttribute('aria-haspopup','true');
+const toggle=document.createElement('summary');toggle.className='site-menu-toggle';
+toggle.setAttribute('aria-label',w.menu);
+toggle.innerHTML=hamburger+'<span class="sr-only">'+w.menu+'</span>';
 const panel=document.createElement('div');panel.className='site-menu-panel';
-const langSection=document.createElement('section');langSection.className='site-menu-section site-menu-language-section';
-const langLabel=document.createElement('div');langLabel.className='site-menu-caption';langLabel.textContent=w.language;
-langSection.append(langLabel,langGroup);panel.append(langSection);
-const main=document.createElement('nav');main.className='site-menu-links';main.setAttribute('aria-label',w.explore);
-const important=[
- [w.mobile,pathFor('mobile/'),'mobile'],
- [w.games,pathFor('games/'),'games'],
- [w.pc,pathFor('index.html'),'desktop'],
- [w.latest,pathFor('latest/'),'latest']
-];
-const seen=new Set();
-function addLink(text,href,extra){
- if(!href)return;
- const url=new URL(href,location.href);if(url.origin!==location.origin)return;
- const key=url.pathname.replace(/index\.html$/,'').replace(/\/$/,'').toLowerCase();
- if(seen.has(key))return;seen.add(key);
- const a=document.createElement('a');a.href=url.pathname+url.search+url.hash;
- a.textContent=text.trim();if(extra)a.className=extra;
- const active=location.pathname.replace(/index\.html$/,'').replace(/\/$/,'').toLowerCase()===key;
- if(active)a.setAttribute('aria-current','page');
- main.append(a);
-}
-important.forEach(([label,url,cls])=>addLink(label,url,'site-menu-primary site-menu-'+cls));
-const extras=document.createElement('div');extras.className='site-menu-extra';
-const extraLabel=document.createElement('div');extraLabel.className='site-menu-caption';extraLabel.textContent=w.categories;
-extras.append(extraLabel);
+const first=document.createElement('section');first.className='site-menu-language-section';
+const caption=document.createElement('div');caption.className='site-menu-caption';caption.textContent=w.language;
+first.append(caption,langGroup);panel.append(first);
+const links=document.createElement('nav');links.className='site-menu-links';links.setAttribute('aria-label',w.explore);
+for(const [key,path] of entries.slice(0,4))links.append(link(key,path,'site-menu-primary site-menu-'+key));
+panel.append(links);
+const extras=document.createElement('section');extras.className='site-menu-extra';
+const extraTitle=document.createElement('div');extraTitle.className='site-menu-caption';extraTitle.textContent=w.categories;
 const extraLinks=document.createElement('div');extraLinks.className='site-menu-extra-links';
-if(nav)for(const a of nav.querySelectorAll('a[href]')){
- const href=a.getAttribute('href'),label=(a.textContent||'').trim();
- if(!label||!href||a.classList.contains('nav-cta'))continue;
- const url=new URL(href,location.href);if(url.origin!==location.origin)continue;
- const key=url.pathname.replace(/index\.html$/,'').replace(/\/$/,'').toLowerCase();
- if(seen.has(key))continue;
- const clone=document.createElement('a');clone.href=url.pathname+url.search+url.hash;clone.textContent=label;
- extraLinks.append(clone);seen.add(key);
-}
-panel.append(main);
-if(extraLinks.children.length){extras.append(extraLinks);panel.append(extras)}
-menu.append(toggle,panel);
-root.append(menu);
-toggle.addEventListener('click',()=>{toggle.setAttribute('aria-label',menu.open?w.menu:w.close)});
+for(const [key,path] of entries.slice(4))extraLinks.append(link(key,path));
+extras.append(extraTitle,extraLinks);panel.append(extras);
+menu.append(toggle,panel);root.append(menu);
 menu.addEventListener('toggle',()=>{
- const opened=menu.open;
- toggle.setAttribute('aria-label',opened?w.close:w.menu);
- document.documentElement.classList.toggle('site-menu-open',opened&&window.matchMedia('(max-width: 960px)').matches);
+ toggle.setAttribute('aria-label',menu.open?w.close:w.menu);
+ document.documentElement.classList.toggle('site-menu-open',menu.open&&window.matchMedia('(max-width: 960px)').matches);
 });
 document.addEventListener('pointerdown',e=>{if(menu.open&&!menu.contains(e.target))menu.open=false});
-document.addEventListener('keydown',e=>{
- if(e.key==='Escape'&&menu.open){menu.open=false;toggle.focus()}
-});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){
+ if(menu.open){menu.open=false;toggle.focus()}
+ if(more.open)more.open=false;
+}});
 menu.addEventListener('click',e=>{if(e.target.closest('a'))menu.open=false});
-window.addEventListener('resize',()=>{if(window.innerWidth>960)menu.open=false},{passive:true});
+window.addEventListener('resize',()=>{if(innerWidth>960)menu.open=false},{passive:true});
 })();
