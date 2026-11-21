@@ -1,0 +1,97 @@
+/* Integration checks for GET.NEXDO shared navigation & optional locker. */
+'use strict';
+const fs=require('node:fs');
+const assert=require('node:assert/strict');
+const {JSDOM,VirtualConsole}=require('jsdom');
+const navJS=fs.readFileSync('site/assets/mobile-nav.js','utf8');
+const gateJS=fs.readFileSync('site/assets/download-gate.js','utf8');
+const lockerJS=fs.readFileSync('site/assets/locker-continue.js','utf8');
+const KEY='get.nexdo.download.v1';
+const errors=[];
+function page(file,url){
+ const virtualConsole=new VirtualConsole();
+ virtualConsole.on('jsdomError',err=>{
+  if(String(err.message).includes('Not implemented: navigation'))return;
+  errors.push(file+' '+err.message);
+ });
+ return new JSDOM(fs.readFileSync(file,'utf8'),{
+  url:'https://get.nexdo.tech'+url,runScripts:'outside-only',virtualConsole
+ });
+}
+const navCases=[
+ ['site/index.html','/index.html'],['site/fr/index.html','/fr/index.html'],
+ ['site/ar/security-tools.html','/ar/security-tools.html'],
+ ['site/apps/pake/index.html','/apps/pake/'],
+ ['site/fr/apps/pake/index.html','/fr/apps/pake/'],
+ ['site/mobile/index.html','/mobile/'],
+ ['site/ar/mobile/index.html','/ar/mobile/'],
+ ['site/games/index.html','/games/'],
+ ['site/fr/games/index.html','/fr/games/'],
+ ['site/mobile/apps/wechat-414478124/index.html','/mobile/apps/wechat-414478124/'],
+ ['site/games/apps/dream-arcade-demo-ritrls/index.html','/games/apps/dream-arcade-demo-ritrls/'],
+ ['site/locker.html','/locker.html'],['site/fr/locker.html','/fr/locker.html'],
+ ['site/ar/locker.html','/ar/locker.html']
+];
+for(const [file,url] of navCases){
+ const dom=page(file,url);
+ dom.window.eval(navJS);
+ const d=dom.window.document;
+ const first=d.querySelector('.site-menu-panel > section:first-child');
+ assert(first?.classList.contains('site-menu-language-section'),file+' languages not first');
+ assert.deepEqual([...d.querySelectorAll('.site-menu-languages a')].map(a=>a.lang),['en','fr','ar'],file);
+ assert.equal(d.querySelectorAll('.site-menu-links a').length,4,file+' primary sections');
+ assert.equal(d.querySelectorAll('.site-menu-extra-links a').length,6,file+' categories/privacies');
+ assert.equal(d.querySelectorAll('.nexdo-global-links > a').length,4,file+' desktop primary');
+ assert.equal(d.querySelectorAll('.nexdo-desktop-more-panel a').length,6,file+' desktop categories');
+ assert(d.querySelector('.site-menu-links a[href$="/mobile/"]'),file+' missing Mobile');
+ assert(d.querySelector('.site-menu-links a[href$="/games/"]'),file+' missing Games');
+ assert(d.querySelector('.site-menu-extra-links a[href$="/developer-tools.html"]'),file+' missing Developer');
+ assert(d.querySelector('.site-menu-extra-links a[href$="/productivity-apps.html"]'),file+' missing Productivity');
+ dom.window.close();
+}
+function cta(file,url,selector,expectedKind){
+ const dom=page(file,url);
+ dom.window.eval(gateJS);
+ const d=dom.window.document;
+ const button=d.querySelector(selector);
+ assert(button,file+' missing CTA selector '+selector);
+ const evt=new dom.window.MouseEvent('click',{bubbles:true,cancelable:true,button:0});
+ button.dispatchEvent(evt);
+ assert(evt.defaultPrevented,file+' failed to intercept CTA');
+ const ctx=JSON.parse(dom.window.sessionStorage.getItem(KEY)||'null');
+ assert(ctx&&ctx.url.startsWith('https://'),file+' context not stored');
+ assert.equal(ctx.kind,expectedKind,file+' wrong type');
+ dom.window.close();
+ return ctx;
+}
+const pc=cta('site/index.html','/index.html','.flip-card .unlock-action','pc');
+const pcDetail=cta('site/apps/pake/index.html','/apps/pake/','.detail-buttons [data-download]','pc');
+cta('site/fr/apps/pake/index.html','/fr/apps/pake/','.detail-buttons .back-link','pc');
+const mobile=cta('site/mobile/index.html','/mobile/','.v-card .v-btn','mobile');
+cta('site/fr/mobile/index.html','/fr/mobile/','.v-card .v-btn','mobile');
+cta('site/mobile/apps/wechat-414478124/index.html','/mobile/apps/wechat-414478124/','.v-detail .v-primary','mobile');
+const games=cta('site/games/index.html','/games/','.v-card .v-btn','game');
+const browserGame=cta('site/games/apps/dream-arcade-demo-ritrls/index.html','/games/apps/dream-arcade-demo-ritrls/','.v-detail .v-primary','game');
+assert(browserGame.url.includes('github.io'));
+for(const [loc,context] of [['en',pc],['fr',mobile],['ar',browserGame]]){
+ const prefix=loc==='en'?'':loc+'/';
+ const dom=page('site/'+prefix+'locker.html','/'+prefix+'locker.html');
+ const w=dom.window;
+ w.sessionStorage.setItem(KEY,JSON.stringify(context));
+ let providerLaunches=0;
+ w._CJ=()=>{providerLaunches++};
+ w.eval(lockerJS);
+ const next=w.document.getElementById('official-continue');
+ assert.equal(next.href,context.url,'Official URL mismatch on '+loc);
+ assert.equal(next.hidden,false,'Continue button hidden on '+loc);
+ assert.equal(providerLaunches,0,'Provider must not force an offer on '+loc);
+ w.document.getElementById('locker-view-offer').click();
+ assert.equal(providerLaunches,1,'Optional provider button not working on '+loc);
+ dom.window.close();
+}
+const noSelection=page('site/locker.html','/locker.html');
+noSelection.window.eval(lockerJS);
+assert(noSelection.window.document.getElementById('official-continue').hidden,'Missing selection must never redirect');
+noSelection.window.close();
+assert.deepEqual(errors,[],'Unexpected DOM errors');
+console.log('PASS: 14 localized header routes; PC/home/detail, Mobile/list/detail, Games/list/play click; EN/FR/AR optional locker continuation.');
