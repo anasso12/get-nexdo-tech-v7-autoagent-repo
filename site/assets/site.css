@@ -159,3 +159,11 @@
   .header .nexdo-global-links{display:none!important}
   .nexdo-desktop-more{display:none!important}
 }
+
+
+/* V12 — one primary Download action per PC card/detail (secondary link kept as
+   an accessible source in page metadata, not a competing download CTA). */
+.flip-card .back-link,.detail-buttons>.back-link,.detail-content section a.detail-secondary[href]{display:none!important}
+.detail-buttons{display:flex;gap:10px;flex-wrap:wrap}
+.detail-buttons [data-download]{min-height:44px;min-width:145px}
+@media(max-width:520px){.detail-buttons [data-download]{width:100%;max-width:100%}}
