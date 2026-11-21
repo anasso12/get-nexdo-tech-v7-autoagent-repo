@@ -35,7 +35,7 @@ def normalize():
             raise RuntimeError('No header to normalize: '+str(file))
         new=old
         # Repair historical PC detail locale labels accidentally rendered as {l.upper()}.
-        new=re.sub(r'(<a\\b[^>]*\\blang=["\\\'](en|fr|ar)["\\\'][^>]*>)\\{l\\.upper\\(\\)\\}(</a>)',
+        new=re.sub(r'(<a[^>]+lang="(en|fr|ar)"[^>]*>)'+re.escape('{l.upper()}')+r'(</a>)',
             lambda m:m.group(1)+m.group(2).upper()+m.group(3),new)
         for src in ASSETS:
             new=inject(new,src)
