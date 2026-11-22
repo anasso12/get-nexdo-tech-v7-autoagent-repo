@@ -52,7 +52,36 @@
       "category": "Developer",
       "score": 88.843,
       "trends": [],
-      "selected_date": "2026-11-22"
+      "selected_date": "2026-11-22",
+      "copy": {
+        "en": {
+          "title": "electerm Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download electerm for desktop. Access open-source terminal, SSH, SFTP, FTP, Telnet, RDP, VNC, Spice, and serial port client releases.",
+          "keyword": "electerm desktop client",
+          "summary": "electerm is an open-source terminal, file manager, and remote connection client supporting SSH, SFTP, FTP, Telnet, RDP, VNC, Spice, and serial ports. Distributed under the MIT license, it functions across multiple desktop and mobile operating systems. The software integrates terminal operations with remote file management capabilities.",
+          "benefits": "Users can manage remote server connections and edit small remote files directly via double-click. It provides authentication options including public keys, passwords, and SSH age.",
+          "install": "Download the official desktop application packages directly from the GitHub repository releases page. Choose the correct installation format matching your operating system architecture, such as DEB, RPM, or AppImage files.",
+          "limitations": "Direct editing is intended for small remote files, and system requirements depend on the chosen release package architecture."
+        },
+        "fr": {
+          "title": "Télécharger electerm - Guide de Bureau",
+          "meta_description": "Téléchargez electerm pour le bureau. Client open-source pour terminal, SSH, SFTP, FTP, Telnet, RDP, VNC, Spice et port série.",
+          "keyword": "client bureau electerm",
+          "summary": "electerm est un client open-source de terminal, de gestion de fichiers et de connexion à distance prenant en charge SSH, SFTP, FTP, Telnet, RDP, VNC, Spice et les ports série. Distribué sous licence MIT, il fonctionne sur plusieurs systèmes d'exploitation de bureau et mobiles. Le logiciel combine des opérations de terminal avec des fonctionnalités de gestion de fichiers distants.",
+          "benefits": "Les utilisateurs peuvent gérer les connexions de serveurs distants et modifier de petits fichiers distants directement par un double-clic. Il offre des options d'authentification comprenant les clés publiques, les mots de passe et SSH age.",
+          "install": "Téléchargez les paquets officiels de l'application de bureau directement depuis la page des versions du dépôt GitHub. Choisissez le format d'installation correspondant à l'architecture de votre système d'exploitation, tel que les fichiers DEB, RPM ou AppImage.",
+          "limitations": "L'édition directe est conçue pour les petits fichiers distants, et les exigences système dépendent de l'architecture du paquet choisi."
+        },
+        "ar": {
+          "title": "تنزيل electerm ودليل سطح المكتب",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب electerm. عميل مفتوح المصدر لمحطة الطرفية، وSSH، وSFTP، وFTP، وTelnet، وRDP، وVNC، وSpice، ومن منفذ التسلسلي.",
+          "keyword": "electerm برنامج سطح المكتب",
+          "summary": "electerm هو عميل طرفي ومدير ملفات وعميل اتصال عن بعد مفتوح المصدر يدعم SSH و SFTP و FTP و Telnet و RDP و VNC و Spice والمنافذ التسلسلية. يتم توزيعه بموجب رخصة MIT، وهو يعمل عبر أنظمة تشغيل سطح المكتب والجوال المختلفة. يجمع البرنامج بين عمليات الطرفية وإمكانيات إدارة الملفات عن بعد.",
+          "benefits": "يمكن للمستخدمين إدارة اتصالات الخوادم البعيدة وتعديل الملفات البعيدة الصغيرة مباشرة عبر النقر المزدوج. يوفر خيارات مصادقة تشمل المفاتيح العامة وكلمات المرور و SSH age.",
+          "install": "قم بتنزيل حزم تطبيقات سطح المكتب الرسمية مباشرة من صفحة الإصدارات في مستودع GitHub. اختر تنسيق التثبيت الصحيح المطابق لبنية نظام التشغيل الخاص بك، مثل ملفات DEB أو RPM أو AppImage.",
+          "limitations": "التعديل المباشر مخصص للمفلات البعيدة الصغيرة، وتتوقف متطلبات النظام على بنية حزمة الإصدار المختارة."
+        }
+      }
     },
     {
       "id": "aardappel/treesheets",
@@ -448,6 +477,8 @@
       "selected_date": "2026-11-22"
     }
   ],
-  "published": [],
+  "published": [
+    "electerm"
+  ],
   "failures": {}
 }
