@@ -351,7 +351,36 @@
       "category": "Creative",
       "score": 77.751,
       "trends": [],
-      "selected_date": "2026-11-22"
+      "selected_date": "2026-11-22",
+      "copy": {
+        "en": {
+          "title": "MarkFlowy Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download MarkFlowy for Windows, macOS, and Linux. Read local-first Markdown editor features, installation steps, and constraints.",
+          "keyword": "MarkFlowy desktop download",
+          "summary": "MarkFlowy is a high-performance, local-first Markdown and general-purpose text editor built for Windows, macOS, and Linux. It supports WYSIWYG, Markdown source editing, reading modes, and local folder organization without requiring an account. Users can optionally configure AI providers like Ollama or OpenAI-compatible services for tasks such as summarizing and translation.",
+          "benefits": "Provides flexible workspace organization with split editors, tabs, and local history tracking. Enables local-first editing so files remain stored on your machine.",
+          "install": "Download the appropriate installation package for your operating system from the official GitHub repository releases page. Follow the platform-specific installation steps to set up MarkFlowy on your desktop.",
+          "limitations": "Cloud AI features and remote endpoints will receive the specific context sent to them. Local inference requires a properly configured local Ollama endpoint and model."
+        },
+        "fr": {
+          "title": "Télécharger MarkFlowy et Guide de Bureau | GET.NEXDO",
+          "meta_description": "Téléchargez MarkFlowy pour Windows, macOS et Linux. Découvrez les fonctionnalités de l'éditeur Markdown local, l'installation et les limites.",
+          "keyword": "télécharger MarkFlowy bureau",
+          "summary": "MarkFlowy est un éditeur de texte et de Markdown local haute performance conçu pour Windows, macOS et Linux. Il prend en charge l'édition WYSIWYG, le code source Markdown et l'organisation de dossiers locaux sans nécessiter de compte. Les utilisateurs peuvent également configurer des services d'IA compatibles pour des tâches de résumé ou de traduction.",
+          "benefits": "Offre une organisation flexible de l'espace de travail avec des éditeurs partagés et un suivi de l'historique local. Permet une édition axée sur le stockage local pour garder le contrôle de vos fichiers.",
+          "install": "Téléchargez le paquet d'installation adapté à votre plateforme depuis la page officielle des versions du dépôt GitHub. Suivez ensuite les étapes d'installation spécifiques à votre système d'exploitation.",
+          "limitations": "Les fonctionnalités d'IA cloud et les points de terminaison distants reçoivent le contexte qui leur est transmis. L'inférence locale nécessite un point de terminaison Ollama configuré."
+        },
+        "ar": {
+          "title": "تحميل برنامج MarkFlowy ودليل سطح المكتب | GET.NEXDO",
+          "meta_description": "قم بتنزيل MarkFlowy لنظام التشغيل Windows وmacOS وLinux. تعرف على ميزات محرر Markdown المحلي، خطوات التثبيت، والقيود.",
+          "keyword": "تحميل برنامج MarkFlowy",
+          "summary": "تطبيق MarkFlowy هو محرر نصوص وMarkdown عالي الأداء ويعتمد على التخزين المحلي ومصمم لأنظمة Windows وmacOS وLinux. يدعم التحرير المرئي ومصدر Markdown وتنظيم المجلدات المحلية دون الحاجة إلى إنشاء حساب. يمكن للمستخدمين اختيارياً تكوين خدمات الذكاء الاصطناعي للمهام المختلفة مثل التلخيص والترجمة.",
+          "benefits": "يوفر تنظيماً مرناً لمساحة العمل مع محررين مقسمين وتتبع السجل المحلي. يتيح التحرير المحلي بالكامل بحيث تبقى الملفات على جهازك.",
+          "install": "قم بتنزيل حزمة التثبيت المناسبة لنظام التشغيل الخاص بك من صفحة الإصدارات الرسمية على مستودع GitHub. اتبع خطوات التثبيت الخاصة بنظامك لإعداد التطبيق على سطح المكتب.",
+          "limitations": "ميزات الذكاء الاصطناعي السحابية والنقاط الطرفية البعيدة ستتلقى السياق المرسل إليها. يتطلب التشغيل المحلي وجود نقطة نهاية محلية لـ Ollama ونموذج مدعوم."
+        }
+      }
     },
     {
       "id": "jhlee0409/omnilogue",
@@ -568,7 +597,8 @@
     "electerm",
     "treesheets",
     "lap",
-    "tokentracker"
+    "tokentracker",
+    "markflowy"
   ],
   "failures": {}
 }
