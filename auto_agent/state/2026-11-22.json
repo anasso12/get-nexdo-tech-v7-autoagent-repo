@@ -567,7 +567,36 @@
       "category": "Utilities",
       "score": 72.745,
       "trends": [],
-      "selected_date": "2026-11-22"
+      "selected_date": "2026-11-22",
+      "copy": {
+        "en": {
+          "title": "Pagekin Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download Pagekin, a free open-source AI novel writing desktop app for Windows and macOS. Features local-first storage and custom API keys.",
+          "keyword": "Pagekin download",
+          "summary": "Pagekin is a free, open-source AI novel writing application designed for Windows and macOS to help authors manage long-form fiction projects. It assists with everything from world-building and character timelines to chapter blueprints, drafting, reviewing, and finalization. The software operates on a local-first basis, keeping your work stored directly on your computer without bundling any default AI models.",
+          "benefits": "Users can bring their own API keys or connect to local models via Ollama for privacy-focused writing workflows. The app supports comprehensive project tracking including chapter breakdowns, plot outlines, and character state timelines.",
+          "install": "Download the correct installer package for your operating system from the official GitHub repository releases page. Execute the setup file on Windows or the DMG installer on macOS to complete the installation.",
+          "limitations": "No AI models are bundled with the software, requiring users to supply their own API keys or configure local instances manually."
+        },
+        "fr": {
+          "title": "Télécharger Pagekin et Guide de Bureau",
+          "meta_description": "Téléchargez Pagekin, une application de bureau gratuite et open-source pour l'écriture de romans assistée par IA sur Windows et macOS.",
+          "keyword": "télécharger Pagekin",
+          "summary": "Pagekin est une application de bureau gratuite et open-source d'écriture de romans par IA pour Windows et macOS, conçue pour aider les auteurs à rédiger des fictions longues. Elle prend en charge la planification, la création de chapitres, la révision et le suivi des personnages tout en conservant les données localement sur votre ordinateur. L'outil ne comprend aucun modèle intégré et nécessite une configuration externe.",
+          "benefits": "Vos projets restent stockés localement sur votre machine pour une meilleure confidentialité des données. Vous pouvez connecter vos propres clés API ou utiliser des modèles locaux via Ollama pour alimenter l'assistant d'écriture.",
+          "install": "Téléchargez le programme d'installation adapté à votre système d'exploitation depuis la page officielle des versions du dépôt GitHub. Exécutez ensuite le fichier d'installation pour configurer l'application sur votre bureau.",
+          "limitations": "Aucun modèle d'intelligence artificielle n'est inclus par défaut, vous devez donc configurer manuellement vos propres clés ou connexions d'API."
+        },
+        "ar": {
+          "title": "تحميل برنامج Pagekin ودليل سطح المكتب",
+          "meta_description": "قم بتنزيل Pagekin، وهو تطبيق سطح مكتب مجاني ومفتوح المصدر لكتابة الروايات بالذكاء الاصطناعي لأنظمة ويندوز وماك.",
+          "keyword": "تحميل Pagekin",
+          "summary": "بيغكين (Pagekin) هو تطبيق مجاني ومفتوح المصدر لكتابة الروايات الطويلة باستخدام الذكاء الاصطناعي لنظامي ويندوز وماك. يساعد المؤلفين في إدارة الحبكات الشخصية، والخطط التفصيلية للفصول، ومراجعة النصوص وتنقيحها محلياً على جهاز الكمبيوتر الخاص بك. يعتمد التطبيق على نهج الأولوية المحلية مع عدم وجود نماذج ذكاء اصطناعي مدمجة مسبقاً.",
+          "benefits": "تبقى أعمالك مخزنة بالكامل على حاسوبك الشخصي لضمان الخصوصية وسرية البيانات. يتيح لك التطبيق ربط مفاتيح واجهة برمجة التطبيقات الخاصة بك أو استخدام نماذج محلية عبر Ollama.",
+          "install": "قم بتنزيل ملف التثبيت المناسب لنظام التشغيل الخاص بك من صفحة الإصدارات الرسمية على مستودع جيثب. ثم قم بتشغيل ملف الإعداد على ويندوز أو حزمة DMG على ماك لإتمام التثبيت.",
+          "limitations": "لا يأتي البرنامج مرفقاً بأي نماذج ذكاء اصطناعي، مما يتطلب من المستخدمين توفير مفاتيح واجهة برمجة التطبيقات الخاصة بهم أو إعداد النماذج المحلية يدويًا."
+        }
+      }
     },
     {
       "id": "oipoistar/tinta",
@@ -658,7 +687,8 @@
     "tokentracker",
     "markflowy",
     "omnilogue",
-    "fly-island"
+    "fly-island",
+    "pagekin"
   ],
   "failures": {}
 }
