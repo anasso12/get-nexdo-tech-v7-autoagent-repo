@@ -1915,5 +1915,81 @@
         "limitations": "على نظام macOS، التطبيق غير موقع بمعرف مطور أפל، مما يتطلب خطوات أمان يدوية لفتح لأول مرة. تتطلب حزم Linux مكتبات نظام حديثة تعادل إصدار Ubuntu 22.04."
       }
     }
+  },
+  {
+    "id": "julyx10/lap",
+    "slug": "lap",
+    "name": "lap",
+    "description": "An offline-first photo manager for large local libraries",
+    "stars": 4481,
+    "last_release": "2026-11-20T07:54:17Z",
+    "last_push": "2026-11-22T09:03:19Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "Lap_0.4.1_aarch64.AppImage",
+      "Lap_0.4.1_aarch64.dmg",
+      "Lap_0.4.1_amd64.AppImage",
+      "Lap_0.4.1_amd64.deb",
+      "Lap_0.4.1_arm64.deb",
+      "Lap_0.4.1_arm64_en-US.msi",
+      "Lap_0.4.1_x64.dmg",
+      "Lap_0.4.1_x64_en-US.msi"
+    ],
+    "repo_url": "https://github.com/julyx10/lap",
+    "release_url": "https://github.com/julyx10/lap/releases/tag/v0.4.1",
+    "topics": [
+      "desktop-app",
+      "digital-asset-manager",
+      "duplicate-detection",
+      "face-recognition",
+      "image-search",
+      "large-photo-collections",
+      "linux-app",
+      "local-first",
+      "macos-app",
+      "offline",
+      "open-source",
+      "photo-library",
+      "photo-management",
+      "photo-organizer",
+      "privacy",
+      "rust",
+      "tauri",
+      "vue",
+      "windows-app"
+    ],
+    "category": "Security",
+    "score": 79.766,
+    "trends": [],
+    "selected_date": "2026-11-22",
+    "copy": {
+      "en": {
+        "title": "Lap Download & Desktop Guide | GET.NEXDO",
+        "meta_description": "Download Lap, an offline-first open-source photo manager for large local libraries. Get secure installation instructions for macOS, Windows, and Linux.",
+        "keyword": "Lap photo manager download",
+        "summary": "Lap is an open-source, local-first photo manager designed to handle large local photo libraries across macOS, Windows, and Linux. It allows users to browse existing folders and search files using on-device AI capabilities without requiring a cloud account or subscription. Powered by a native Rust core, the software supports metadata reading and XMP sidecar writebacks.",
+        "benefits": "Organize large local photo collections securely without uploading files to the cloud. Utilize local AI tools for search, visual similarity, and metadata management without subscriptions.",
+        "install": "Visit the official GitHub releases page to download the correct package for your operating system. Follow platform-specific installation steps, such as running the MSI installer on Windows or using AppImage packages on Linux.",
+        "limitations": "Windows installation files are unsigned, which may trigger SmartScreen warnings requiring manual override. Certain platforms may require manual steps like granting executable permissions to AppImage files."
+      },
+      "fr": {
+        "title": "Télécharger Lap & Guide de Bureau | GET.NEXDO",
+        "meta_description": "Téléchargez Lap, un gestionnaire de photos open-source axé sur le local pour grandes bibliothèques. Instructions d'installation pour macOS, Windows et Linux.",
+        "keyword": "télécharger gestionnaire de photos Lap",
+        "summary": "Lap est un gestionnaire de photos local et open-source conçu pour macOS, Windows et Linux, adapté aux bibliothèques importantes. Il permet d'explorer des dossiers existants et d'effectuer des recherches via une IA sur l'appareil, sans compte cloud ni abonnement. Propulsé par un noyau natif en Rust, l'outil gère les métadonnées et la lecture d'fichiers sidecar XMP.",
+        "benefits": "Gérez vos collections de photos locales en toute confidentialité sans aucun transfert cloud requis. Profitez d'une recherche locale par IA et d'outils de tri adaptés aux photographes.",
+        "install": "Accédez à la page officielle des versions sur GitHub pour télécharger le fichier correspondant à votre système d'exploitation. Procédez ensuite à l'installation en suivant les consignes adaptées à votre plateforme, qu'il s'agisse de macOS, Windows ou Linux.",
+        "limitations": "Les installateurs Windows ne sont pas signés, ce qui peut déclencher un avertissement de sécurité nécessitant une validation manuelle. Les paquets AppImage sous Linux nécessitent l'attribution préalable de permissions d'exécution."
+      },
+      "ar": {
+        "title": "تحميل برنامج Lap ودليل سطح المكتب | GET.NEXDO",
+        "meta_description": "قم بتنزيل Lap، وهو برنامج إدارة صور محلي مفتوح المصدر للمكتبات الكبيرة. احصل على تعليمات التثبيت الآمنة لنظام التشغيل macOS وWindows وLinux.",
+        "keyword": "تحميل برنامج Lap لإدارة الصور",
+        "summary": "برنامج Lap هو مدير صور محلي مفتوح المصدر مصمم للتعامل مع مكتبات الصور المحلية الكبيرة على أنظمة macOS وWindows وLinux. يتيح للمستخدمين تصفح المجلدات الحالية والبحث باستخدام الذكاء الاصطناعي على الجهاز دون الحاجة إلى حساب سحابي أو اشتراك. مدعوم بنواة Rust، ويدعم قراءة بيانات EXIF والكتابة إلى ملفات XMP الجانبية.",
+        "benefits": "نظم مجموعات الصور المحلية الخاصة بك بأمان دون الحاجة لرفع الملفات إلى السحابة. استفد من أدوات البحث المحلية والذكاء الاصطناعي دون أي رسوم اشتراك.",
+        "install": "قم بزيارة صفحة الإصدارات الرسمية على GitHub لتنزيل الحزمة المناسبة لنظام تشغيلك. اتبع خطوات التثبيت الخاصة بمنصتك، مثل استخدام ملفات التثبيت على ويندوز أو حزم AppImage على لينكس.",
+        "limitations": "ملفات التثبيت لنظام ويندوز غير موقعة، مما قد يظهر تحذيرات أمان تتطلب التخطي اليدوي. قد تتطلب حزم AppImage على لينكس منح أذونات التشغيل قبل الاستخدام."
+      }
+    }
   }
 ]
