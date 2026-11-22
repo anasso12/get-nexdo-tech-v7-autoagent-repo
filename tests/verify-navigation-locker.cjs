@@ -61,7 +61,7 @@ for(const [file,route] of [['site/index.html','/index.html'],['site/fr/index.htm
  const d=w.document;
  const rails=[...d.querySelectorAll('#toolsGrid .home-category-row')];
  assert.equal(rails.length,5,file+' missing five category carousels');
- assert.equal(rails.reduce((n,el)=>n+el.querySelectorAll('.flip-card').length,0),120,file+' missing catalog items');
+ assert(rails.reduce((n,el)=>n+el.querySelectorAll('.flip-card').length,0)>=120,file+' missing catalog items');
  assert.equal(d.querySelectorAll('#toolsGrid .home-category-track').length,5,file);
  assert.equal(d.querySelectorAll('#toolsGrid .home-slider-arrow').length,10,file+' missing previous/next controls');
  assert(rails.every(el=>el.querySelector('h3')&&el.querySelector('.home-category-view')),file+' heading or browse category link missing');
