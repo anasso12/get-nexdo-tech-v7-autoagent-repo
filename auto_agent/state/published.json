@@ -1991,5 +1991,79 @@
         "limitations": "ملفات التثبيت لنظام ويندوز غير موقعة، مما قد يظهر تحذيرات أمان تتطلب التخطي اليدوي. قد تتطلب حزم AppImage على لينكس منح أذونات التشغيل قبل الاستخدام."
       }
     }
+  },
+  {
+    "id": "xiufengsun/TokenTracker",
+    "slug": "tokentracker",
+    "name": "TokenTracker",
+    "description": "Local-first AI token usage & cost tracker for 31 coding tools incl. Claude Code, Codex, Cursor, Gemini & DeepSeek Harness—with native apps. Never reads prompts.",
+    "stars": 2261,
+    "last_release": "2026-11-22T03:12:21Z",
+    "last_push": "2026-11-22T03:05:27Z",
+    "license": "MIT",
+    "assets": [
+      "TokenTracker-linux-x86_64.AppImage",
+      "TokenTracker-linux-x86_64.deb",
+      "TokenTracker-linux-x86_64.rpm",
+      "TokenTracker-Setup.exe",
+      "TokenTrackerBar.dmg"
+    ],
+    "repo_url": "https://github.com/xiufengsun/TokenTracker",
+    "release_url": "https://github.com/xiufengsun/TokenTracker/releases/tag/v1.5.25",
+    "topics": [
+      "ai-coding-tools",
+      "ai-tools",
+      "antigravity",
+      "claude-code",
+      "cli",
+      "codex-cli",
+      "cost-tracker",
+      "cursor",
+      "dashboard",
+      "desktop-pet",
+      "desktop-widget",
+      "developer-tools",
+      "gemini-cli",
+      "local-first",
+      "macos-app",
+      "observability",
+      "privacy-first",
+      "token-tracker",
+      "usage-tracker",
+      "windows-app"
+    ],
+    "category": "Security",
+    "score": 78.752,
+    "trends": [],
+    "selected_date": "2026-11-22",
+    "copy": {
+      "en": {
+        "title": "TokenTracker Download & Desktop Guide | GET.NEXDO",
+        "meta_description": "Download TokenTracker for Windows, macOS, and Linux. Track local AI token usage and costs across coding tools without cloud accounts.",
+        "keyword": "TokenTracker desktop app",
+        "summary": "TokenTracker is a local-first token usage and cost tracking dashboard designed for multiple AI coding tools. It parses logs directly on your machine without requiring a cloud account, external API keys, or prompt reading. The software includes desktop widgets, achievement tracks, and a local web interface accessible via localhost.",
+        "benefits": "Provides an offline dashboard to monitor usage trends, model breakdowns, and cost analysis across supported coding assistants. Operates locally on your machine to parse activity logs securely without sending data to external servers.",
+        "install": "Download the appropriate installer package from the official GitHub repository releases page for your operating system. Execute the installer file or run the setup utility following standard desktop application procedures.",
+        "limitations": "Requires Node.js 20 or higher for command-line usage. Cursor token reading depends on the availability of the system sqlite3 CLI or compatible node:sqlite releases."
+      },
+      "fr": {
+        "title": "Télécharger TokenTracker | Guide de bureau",
+        "meta_description": "Téléchargez TokenTracker pour Windows, macOS et Linux. Suivez l'utilisation locale des jetons d'IA et les coûts associés.",
+        "keyword": "application de bureau TokenTracker",
+        "summary": "TokenTracker est un tableau de bord local de suivi de l'utilisation des jetons et des coûts pour divers outils de codage IA. Il analyse les journaux directement sur votre machine sans nécessiter de compte cloud, de clés API externes ou de lecture de invites. Le logiciel intègre des widgets de bureau et une interface web locale accessible via localhost.",
+        "benefits": "Offre un tableau de bord hors ligne pour surveiller les tendances d'utilisation, la répartition des modèles et l'analyse des coûts. Fonctionne localement pour analyser les journaux d'activité en toute sécurité sans envoi vers des serveurs externes.",
+        "install": "Téléchargez le paquet d'installation correspondant depuis la page officielle des versions du dépôt GitHub pour votre système d'exploitation. Exécutez le fichier d'installation en suivant les procédures standard.",
+        "limitations": "Requiert Node.js 20 ou supérieur pour l'utilisation en ligne de commande. La lecture des jetons Cursor dépend de la disponibilité de la CLI sqlite3 du système."
+      },
+      "ar": {
+        "title": "تحميل برنامج TokenTracker ودليل سطح المكتب",
+        "meta_description": "قم بتنزيل TokenTracker لنظام التشغيل Windows وmacOS وLinux لتتبع استخدام رموز الذكاء الاصطناعي والتكاليف محلياً.",
+        "keyword": "تطبيق سطح المكتب TokenTracker",
+        "summary": "TokenTracker هو لوحة تحكم محلية لتتبع استخدام وتكلفة رموز الذكاء الاصطناعي لأدوات البرمجة المختلفة. يقوم بتحليل السجلات مباشرة على جهازك دون الحاجة إلى حساب سحابي أو مفاتيح واجهة برمجة تطبيقات خارجية. يتضمن البرنامج أدوات سطح المكتب وواجهة ويب محلية يمكن الوصول إليها عبر الخادم المحلي.",
+        "benefits": "يوفر لوحة تحكم غير متصلة بالإنترنت لمراقبة اتجاهات الاستخدام وتوزيع النماذج وتحليل التكاليف عبر مساعدي البرمجة المدعومين. يعمل محلياً على جهازك لتحليل سجلات النشاط بأمان دون إرسال البيانات إلى خوادم خارجية.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة من صفحة الإصدارات الرسمية لمستودع GitHub لنظام تشغيلك. شغّل ملف التثبيت باتباع الإجراءات القياسية لتطبيقات سطح المكتب.",
+        "limitations": "يتطلب تشغيل سطر الأوامر إصدار Node.js 20 أو أعلى. تعتمد قراءة رموز Cursor على توفر واجهة سطر أوامر sqlite3 في النظام."
+      }
+    }
   }
 ]
