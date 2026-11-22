@@ -2138,5 +2138,78 @@
         "limitations": "ميزات الذكاء الاصطناعي السحابية والنقاط الطرفية البعيدة ستتلقى السياق المرسل إليها. يتطلب التشغيل المحلي وجود نقطة نهاية محلية لـ Ollama ونموذج مدعوم."
       }
     }
+  },
+  {
+    "id": "jhlee0409/omnilogue",
+    "slug": "omnilogue",
+    "name": "omnilogue",
+    "description": "Desktop app and web server to browse, search and analyze your AI coding assistant history — Claude Code, Codex CLI, GitHub Copilot, Gemini CLI, Cursor, OpenCode and more. 100% offline.",
+    "stars": 2335,
+    "last_release": "2026-11-22T12:34:58Z",
+    "last_push": "2026-11-22T13:49:05Z",
+    "license": "MIT",
+    "assets": [
+      "Claude.Code.History.Viewer-2.1.0-1.x86_64.rpm",
+      "Claude.Code.History.Viewer_2.1.0_amd64.AppImage",
+      "Claude.Code.History.Viewer_2.1.0_amd64.deb",
+      "Claude.Code.History.Viewer_2.1.0_universal.dmg",
+      "Claude.Code.History.Viewer_2.1.0_x64-setup.exe",
+      "Claude.Code.History.Viewer_2.1.0_x64_en-US.msi"
+    ],
+    "repo_url": "https://github.com/jhlee0409/omnilogue",
+    "release_url": "https://github.com/jhlee0409/omnilogue/releases/tag/v2.1.0",
+    "topics": [
+      "ai-coding-assistant",
+      "chat-history",
+      "claude",
+      "claude-code",
+      "codex",
+      "conversation-history",
+      "copilot-cli",
+      "cursor",
+      "desktop-app",
+      "developer-tools",
+      "gemini-cli",
+      "github-copilot",
+      "offline-first",
+      "opencode",
+      "react",
+      "rust",
+      "session-viewer",
+      "tauri"
+    ],
+    "category": "Developer",
+    "score": 76.869,
+    "trends": [],
+    "selected_date": "2026-11-22",
+    "copy": {
+      "en": {
+        "title": "omnilogue Download & Desktop Guide | GET.NEXDO",
+        "meta_description": "Download omnilogue to browse, search, and analyze your local AI coding assistant history offline. View sessions from Claude Code, Cursor, and more.",
+        "keyword": "omnilogue desktop app",
+        "summary": "Omnilogue is a desktop application and optional web server designed to browse, search, and analyze your local AI coding assistant history. It runs completely offline, reading existing session files on your machine without requiring an account or uploading data. Supported assistants include Claude Code, Codex CLI, Cursor, GitHub Copilot, and numerous others.",
+        "benefits": "Review conversation branches, inspect tool calls, check file edits, and understand token usage and estimated API costs locally. Keep all history private on your device with no external uploads.",
+        "install": "Download the official release binaries from the GitHub repository matching your operating system. Alternatively, macOS users can install via Homebrew using the command line.",
+        "limitations": "Startup scans only Claude Code by default; other assistants must be manually loaded via the sidebar menu or settings."
+      },
+      "fr": {
+        "title": "omnilogue Téléchargement et Guide Bureau | GET.NEXDO",
+        "meta_description": "Téléchargez omnilogue pour parcourir, rechercher et analyser l'historique de vos assistants de code IA en local et hors ligne. Compatible Cursor, Claude Code.",
+        "keyword": "application bureau omnilogue",
+        "summary": "Omnilogue est une application de bureau et un serveur web optionnel permettant de consulter, rechercher et analyser l'historique de vos assistants de codage IA. L'application fonctionne entièrement hors ligne en lisant les fichiers de session présents sur votre machine, sans nécessiter de compte. Elle prend en charge de nombreux assistants tels que Claude Code, Codex CLI, Cursor et GitHub Copilot.",
+        "benefits": "Examinez les branches de conversation, suivez les modifications de fichiers et évaluez l'utilisation des jetons ainsi que les coûts API estimés. Vos données historiques restent strictement sur votre appareil sans téléchargement externe.",
+        "install": "Téléchargez les paquets officiels depuis le dépôt GitHub correspondant à votre système d'exploitation. Les utilisateurs de macOS peuvent également procéder à l'installation via Homebrew.",
+        "limitations": "Le démarrage analyse uniquement Claude Code par défaut ; les autres assistants doivent être activés manuellement via le menu latéral."
+      },
+      "ar": {
+        "title": "omnilogue تنزيل ودليل سطح المكتب | GET.NEXDO",
+        "meta_description": "قم بتنزيل omnilogue لتصفح والبحث وتحليل سجل مساعد البرمجة بالذكاء الاصطناعي محلياً. اعرض الجلسات من Claude Code وCursor والمزيد دون اتصال.",
+        "keyword": "تطبيق سطح المكتب omnilogue",
+        "summary": "أومنيلوغ هو تطبيق سطح المكتب وخادم ويب اختياري لتصفح والبحث وتحليل سجل مساعد البرمجة بالذكاء الاصطناعي الخاص بك. يعمل التطبيق دون اتصال بالإنترنت بشكل كامل لقراءة ملفات الجلسات المخزنة على جهازك دون الحاجة لإنشاء حساب أو رفع البيانات. يدعم العديد من المساعدين مثل Claude Code وCodex CLI وCursor وGitHub Copilot.",
+        "benefits": "راجع مسارات المحادثة وتعديلات الملفات وافحص استخدام الرموز وتكاليف واجهة برمجة التطبيقات المقدرة محلياً. حافظ على خصوصية سجلك بالكامل على جهازك بدون أي تحميل خارجي.",
+        "install": "قم بتنزيل ملفات الإصدار الرسمي من مستودع GitHub المناسب لنظام تشغيلك. بدلاً من ذلك، يمكن لمستخدمي نظام macOS التثبيت عبر Homebrew.",
+        "limitations": "يقوم بدء التشغيل بفحص Claude Code فقط افتراضياً؛ يجب تحميل المساعدين الآخرين يدويًا عبر القائمة الجانبية."
+      }
+    }
   }
 ]
