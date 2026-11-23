@@ -1,0 +1,53 @@
+/* Global GET.NEXDO experience: accessible persistent theme + reference-image homepage sections. */
+(()=>{'use strict';
+if(window.__nexdoExperienceReady)return;window.__nexdoExperienceReady=true;
+const doc=document.documentElement,lang=['fr','ar'].includes(doc.lang)?doc.lang:'en';
+const dict={
+en:{light:'Switch to light mode',dark:'Switch to dark mode',all:'All',apps:'Apps',tools:'Tools',offers:'Offers',utilities:'Utilities',featured:'Featured Downloads',view:'View All',download:'Explore',deal:'Discover Premium Tech Deals',offerDesc:'Explore useful apps, tools and optional partner offers.',offerAction:'View Offers',fast:'Fast access',fastDesc:'Find the right tools quickly.',safe:'Official links',safeDesc:'Sources from publishers and stores.',easy:'Easy to use',easyDesc:'Made for mobile and desktop.',explore:'Explore All Downloads'},
+fr:{light:'Passer en mode clair',dark:'Passer en mode sombre',all:'Tout',apps:'Applications',tools:'Outils',offers:'Offres',utilities:'Utilitaires',featured:'Téléchargements à découvrir',view:'Tout voir',download:'Découvrir',deal:'Découvrez les offres Tech',offerDesc:'Découvrez des applications, outils et offres partenaires facultatives.',offerAction:'Voir les offres',fast:'Accès rapide',fastDesc:'Trouvez vos outils plus rapidement.',safe:'Liens officiels',safeDesc:'Sources des éditeurs et boutiques.',easy:'Facile à utiliser',easyDesc:'Sur mobile et ordinateur.',explore:'Explorer les téléchargements'},
+ar:{light:'التبديل إلى الوضع الفاتح',dark:'التبديل إلى الوضع الداكن',all:'الكل',apps:'التطبيقات',tools:'الأدوات',offers:'العروض',utilities:'الخدمات',featured:'تطبيقات مختارة',view:'عرض الكل',download:'استكشف',deal:'اكتشف أفضل العروض التقنية',offerDesc:'تطبيقات وأدوات وعروض شركاء اختيارية.',offerAction:'عرض العروض',fast:'وصول سريع',fastDesc:'تصفح الأدوات بسرعة وسهولة.',safe:'روابط رسمية',safeDesc:'المصادر الرسمية للمطورين والمتاجر.',easy:'سهل الاستخدام',easyDesc:'مصمم للهاتف والكمبيوتر.',explore:'استكشف جميع التطبيقات'}
+};
+const t=dict[lang],base=lang==='en'?'':'/'+lang;
+let theme='light';try{const saved=localStorage.getItem('nexdo-theme');if(saved==='dark'||saved==='light')theme=saved;else if(saved==='system')theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch{}
+function applyTheme(value){theme=value;doc.dataset.theme=value;doc.style.colorScheme=value;const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=value==='light'?'#f7f9fe':'#0a1223';if(toggle){toggle.setAttribute('aria-label',theme==='light'?t.dark:t.light);toggle.title=theme==='light'?t.dark:t.light;toggle.setAttribute('aria-pressed',String(theme==='dark'));}}
+let toggle=null;applyTheme(theme);
+const language=document.querySelector('.site-lang-dropdown');
+if(language){
+ toggle=document.createElement('button');toggle.type='button';toggle.className='nexdo-theme-toggle';
+ toggle.innerHTML='<svg class="theme-sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="theme-moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14A8.5 8.5 0 0 1 10 3.5 8.7 8.7 0 1 0 20.5 14Z"/></svg>';
+ language.after(toggle);toggle.addEventListener('click',()=>{const next=theme==='light'?'dark':'light';try{localStorage.setItem('nexdo-theme',next)}catch{}applyTheme(next)});applyTheme(theme);
+}
+const isHome=/^\/(?:(?:fr|ar)\/)?(?:index\.html)?$/.test(location.pathname);
+if(!isHome)return;
+const hero=document.querySelector('main .hero');if(!hero||document.querySelector('.nexdo-showcase'))return;
+const section=document.createElement('section');section.className='wrap nexdo-showcase';section.setAttribute('aria-label',t.featured);
+const links=[
+ {name:'Visual Studio Code',description:{en:'Code editor for developers',fr:'Éditeur de code',ar:'محرر برمجي للمطورين'},slug:'visual-studio-code',symbol:'⌘',bg:'#e3efff'},
+ {name:'7-Zip',description:{en:'File compression & extraction',fr:'Compression de fichiers',ar:'ضغط وفك الملفات'},slug:'7-zip',symbol:'7z',bg:'#ecf7e9'},
+ {name:'Blender',description:{en:'3D modeling & animation',fr:'Modélisation et animation 3D',ar:'تصميم وتحريك ثلاثي الأبعاد'},slug:'blender',symbol:'◈',bg:'#fff1e2'},
+ {name:'Bitwarden',description:{en:'Password manager',fr:'Gestionnaire de mots de passe',ar:'مدير كلمات المرور'},slug:'bitwarden',symbol:'◆',bg:'#e9f1ff'}
+];
+function el(tag,cls,text){const node=document.createElement(tag);if(cls)node.className=cls;if(text!=null)node.textContent=text;return node}
+const tags=el('div','nexdo-quick-tags');
+for(const [name,href] of [[t.all,'#library'],[t.apps,base+'/mobile/'],[t.tools,'#library'],[t.offers,base+'/disclosure.html'],[t.utilities,base+'/system-utilities.html']]){
+ const a=el('a',null,name);a.href=href;tags.append(a);
+}
+const heading=el('div','nexdo-showcase-head'),h2=el('h2',null,t.featured),all=el('a',null,t.view+' →');all.href='#library';heading.append(h2,all);
+const grid=el('div','nexdo-featured-grid');
+for(const app of links){
+ const a=el('a','nexdo-featured-card');a.href=base+'/apps/'+app.slug+'/';a.setAttribute('aria-label',app.name+' — '+t.download);
+ const icon=el('span','nexdo-featured-icon',app.symbol);icon.style.background=app.bg;
+ const copy=el('span','nexdo-featured-copy');copy.append(el('strong',null,app.name),el('span',null,app.description[lang]));
+ const action=el('span','nexdo-download-tag','↓ '+t.download);a.append(icon,copy,action);grid.append(a);
+}
+const banner=el('div','nexdo-offer-banner'),copy=el('div'),title=el('strong',null,'🎁  '+t.deal),description=el('p',null,t.offerDesc),offer=el('a',null,t.offerAction+' →');
+offer.href=base+'/disclosure.html';copy.append(title,description);banner.append(copy,offer);
+const trust=el('div','nexdo-trust-row');
+for(const [svg,label,desc] of [
+ ['<path d="m13 2-9 11h7l-1 9 10-12h-7z"/>',t.fast,t.fastDesc],
+ ['<path d="M12 2 3 6v6c0 5.5 3.3 8.5 9 10 5.7-1.5 9-4.5 9-10V6z"/><path d="m8 12 3 3 5-6"/>',t.safe,t.safeDesc],
+ ['<path d="m12 2 9 5-9 5-9-5zM3 12l9 5 9-5M3 17l9 5 9-5"/>',t.easy,t.easyDesc]
+ ]){const box=el('div'),symbol=document.createElementNS('http://www.w3.org/2000/svg','svg');symbol.setAttribute('viewBox','0 0 24 24');symbol.innerHTML=svg;box.append(symbol,el('strong',null,label),el('span',null,desc));trust.append(box)}
+const explore=el('a','nexdo-explore-all','↓  '+t.explore+' →');explore.href='#library';
+section.append(tags,heading,grid,banner,trust,explore);hero.insertAdjacentElement('afterend',section);
+})();
