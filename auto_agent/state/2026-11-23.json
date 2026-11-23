@@ -40,7 +40,36 @@
       "category": "Creative",
       "score": 76.955,
       "trends": [],
-      "selected_date": "2026-11-23"
+      "selected_date": "2026-11-23",
+      "copy": {
+        "en": {
+          "title": "clash-verge-rev Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download clash-verge-rev, a Tauri-based GUI client for tailored proxy experiences on Windows, macOS, and Linux. Read setup and limitations.",
+          "keyword": "clash-verge-rev desktop client",
+          "summary": "clash-verge-rev is a modern desktop GUI client built using Tauri and Rust, functioning as a Clash Meta GUI with an integrated mihomo kernel. It provides configuration management, system proxy controls, and a TUN virtual network card mode for tailored proxy experiences. The software operates locally without collecting user data, keeping configurations and logs strictly on the user device.",
+          "benefits": "Users can manage proxy profiles through visual editors, configure CSS injection, and utilize WebDAV for configuration backup and synchronization. It supports multi-platform usage across Windows, macOS, and Linux with open-source licensing under GPL-3.0.",
+          "install": "Go to the official GitHub releases page to download the corresponding installation package for your operating system architecture. Choose the stable release asset matching your environment, such as Windows setup files, macOS DMG packages, or Linux DEB and RPM packages.",
+          "limitations": "AutoBuild versions are rolling updates intended for testing and may contain defects. Unverified external setup files from third-party links or promotional channels are outside official release guarantees."
+        },
+        "fr": {
+          "title": "clash-verge-rev Téléchargement et Guide Bureau | GET.NEXDO",
+          "meta_description": "Téléchargez clash-verge-rev, un client GUI basé sur Tauri pour Windows, macOS et Linux. Consultez les étapes d'installation et les limites.",
+          "keyword": "clash-verge-rev client bureau",
+          "summary": "clash-verge-rev est un client graphique de bureau moderne conçu avec Tauri et Rust, servant d'interface GUI Clash Meta intégrant le noyau mihomo. Il propose la gestion de profils, des modes de proxy système, ainsi qu'une carte réseau virtuelle TUN pour des configurations personnalisées. L'application fonctionne entièrement en local et ne collecte aucune donnée utilisateur.",
+          "benefits": "Les utilisateurs profitent d'une interface personnalisable avec des thèmes, de l'injection CSS et d'une synchronisation WebDAV pour les sauvegardes de configuration. L'outil prend en charge plusieurs plates-formes dont Windows, Linux et macOS avec une licence GPL-3.0.",
+          "install": "Rendez-vous sur la page officielle des versions sur GitHub pour télécharger le paquet d'installation correspondant à votre système. Sélectionnez la version stable adaptée à votre architecture, qu'il s'agisse d'exécutables Windows, de DMG macOS ou de paquets DEB et RPM Linux.",
+          "limitations": "Les versions AutoBuild correspondent à des canaux de test continus pouvant présenter des défauts. Les liens promotionnels tiers ne font pas partie des circuits de distribution officiels de l'application."
+        },
+        "ar": {
+          "title": "تحميل clash-verge-rev ودليل سطح المكتب | GET.NEXDO",
+          "meta_description": "قم بتنزيل clash-verge-rev، واجهة تعامل رسومية للبروكسي مبنية على تقنية Tauri لأنظمة ويندوز وماك ولينكس. تعرف على خطوات التثبيت.",
+          "keyword": "برنامج clash-verge-rev لسطح المكتب",
+          "summary": "برنامج clash-verge-rev هو عميل رسومي حديث لسطح المكتب مُصمم باستخدام إطار عمل Tauri ولغة Rust، ويعمل كواجهة لـ Clash Meta مع نواة mihomo مدمجة. يتيح إدارة ملفات التخصيص، والتحكم في وكيل النظام، ووضع بطاقة الشبكة الافتراضية TUN لتجربة وكيل مخصصة. يعمل البرنامج محلياً ولا يجمع أي بيانات للمستخدم، حيث تبقى الملفات والسجلات على الجهاز الشخصي.",
+          "benefits": "يمكن للمستخدمين إدارة ملفات التكوين عبر أدوات تحرير مرئية، وتخصيص السمات، واستخدام WebDAV للنسخ الاحتياطي والمزامنة. يدعم البرنامج أنظمة تشغيل متعددة تشمل ويندوز وماك ولينكس تحت رخصة GPL-3.0 المفتوحة المصدر.",
+          "install": "انتقل إلى صفحة الإصدارات الرسمية على جيت هب لتنزيل حزمة التثبيت المقابلة لبنية نظام التشغيل الخاص بك. اختر إصدار الاستقرار المناسب لبيئتك مثل ملفات التثبيت الخاصة بويندوز أو حزم ماك أو حزم لينكس المتوفرة.",
+          "limitations": "تعتبر إصدارات التحديث التلقائي (AutoBuild) نسخ اختبارية قد تحتوي على عيوب برمجية. الروابط الترويجية الخارجية لا تمثل القنوات الرسمية لتنزيل البرنامج."
+        }
+      }
     },
     {
       "id": "PurpleDoubleD/locally-uncensored",
@@ -392,6 +421,8 @@
       "selected_date": "2026-11-23"
     }
   ],
-  "published": [],
+  "published": [
+    "clash-verge-rev"
+  ],
   "failures": {}
 }
