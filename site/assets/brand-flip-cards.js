@@ -1,0 +1,112 @@
+/* GET.NEXDO — accessible click/tap-only flip cards with real branded artwork.
+ * Preserves official download gateway; no hover handler or stock imagery.
+ */
+(()=>{'use strict';
+if(window.__nexdoBrandFlip)return;window.__nexdoBrandFlip=true;
+const locale=document.documentElement.lang?.slice(0,2)||'en';
+const lang={
+ en:{download:'Download',back:'Return to app',show:'Show download for',image:'Official app artwork'},
+ fr:{download:'Télécharger',back:"Revenir à l’application",show:'Afficher le téléchargement de',image:"Visuel officiel de l’application"},
+ ar:{download:'تحميل',back:'العودة للتطبيق',show:'عرض تحميل',image:'الشعار الرسمي للتطبيق'}
+}[locale]||{download:'Download',back:'Return to app',show:'Show download for',image:'Official app artwork'};
+function el(tag,klass,content){
+ const v=document.createElement(tag);if(klass)v.className=klass;if(content!==undefined)v.textContent=content;return v;
+}
+function brandArt(original){
+ const image=original?.cloneNode(true)||document.createElement('img');
+ image.removeAttribute('onerror');image.removeAttribute('data-fallback');
+ image.className='nexdo-brand-img';image.loading='lazy';image.decoding='async';
+ image.setAttribute('alt',lang.image);
+ image.addEventListener('error',()=>{image.classList.add('nexdo-brand-missing');}, {once:true});
+ return image;
+}
+function makeFace(img,name,which){
+ const face=el('div','nexdo-flip-face nexdo-flip-'+which);
+ const media=el('div','nexdo-flip-image');media.append(img);
+ const veil=el('div','nexdo-flip-veil');
+ face.append(media,veil);
+ if(which==='front')face.append(el('span','nexdo-flip-title',name));
+ return face;
+}
+function setFlip(card,value){
+ const was=card.classList.contains('nexdo-is-flipped');
+ card.classList.toggle('nexdo-is-flipped',value);
+ card.setAttribute('aria-pressed',String(value));
+ card.setAttribute('aria-label',(value?lang.back:lang.show)+' '+(card.dataset.appTitle||''));
+ if(was!==value)card.dispatchEvent(new CustomEvent('nexdo:flip',{bubbles:false,detail:{flipped:value}}));
+}
+function bind(card,name){
+ card.dataset.appTitle=name;card.classList.add('nexdo-brand-flip');
+ card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-pressed','false');
+ card.setAttribute('aria-label',lang.show+' '+name);
+ card.addEventListener('click',event=>{
+  if(event.target.closest('a,button'))return;
+  setFlip(card,!card.classList.contains('nexdo-is-flipped'));
+ });
+ card.addEventListener('keydown',event=>{
+  if(event.target!==card||!['Enter',' '].includes(event.key))return;
+  event.preventDefault();setFlip(card,!card.classList.contains('nexdo-is-flipped'));
+ });
+}
+function buildPC(card){
+ if(card.dataset.brandFlip==='1')return;
+ const front=card.querySelector('.front'),picture=front?.querySelector('.front-preview img');
+ const heading=front?.querySelector('h3'),action=card.querySelector('.unlock-action[data-download]');
+ if(!picture||!heading||!action)return;
+ const name=heading.textContent.trim();
+ const official=card.querySelector('a.back-link[href]');
+ const detail=front.querySelector('.app-detail-link[href]');
+ const shell=el('div','nexdo-flip-shell');
+ const fore=makeFace(brandArt(picture),name,'front');
+ const back=makeFace(brandArt(picture),name,'back');
+ const button=el('button','nexdo-flip-download','↓ '+lang.download);
+ button.type='button';button.dataset.download=action.dataset.download;
+ button.setAttribute('aria-label',lang.download+' '+name);
+ back.append(button);
+ if(detail){const link=detail.cloneNode(true);link.className='nexdo-brand-detail';link.textContent='ⓘ';link.setAttribute('aria-label',name+' details');back.append(link);}
+ if(official){const link=official.cloneNode(true);link.className='back-link nexdo-hidden-source';link.tabIndex=-1;link.setAttribute('aria-hidden','true');back.append(link);}
+ shell.append(fore,back);card.replaceChildren(shell);
+ card.dataset.brandFlip='1';card.classList.remove('flipped');card.dataset.compactReady='1';bind(card,name);
+}
+function buildVertical(card){
+ if(card.dataset.brandFlip==='1')return;
+ const title=card.querySelector('.v-card h2 a, h2 a');
+ const artwork=card.querySelector('.v-image img');
+ const download=card.querySelector('.v-actions .v-btn[href]');
+ if(!title||!artwork||!download)return;
+ const name=title.textContent.trim(),shell=el('div','nexdo-flip-shell');
+ const fore=makeFace(brandArt(artwork),name,'front');
+ const back=makeFace(brandArt(artwork),name,'back');
+ const a=download.cloneNode(true);a.className='v-btn nexdo-flip-download';a.textContent='↓ '+lang.download;
+ a.setAttribute('aria-label',lang.download+' '+name);
+ back.append(a);
+ const details=title.cloneNode(true);details.className='nexdo-brand-detail';details.textContent='ⓘ';details.setAttribute('aria-label',name+' details');back.append(details);
+ shell.append(fore,back);card.replaceChildren(shell);card.dataset.brandFlip='1';bind(card,name);
+}
+function enhance(){
+ document.querySelectorAll('.flip-card[data-card]').forEach(buildPC);
+ document.querySelectorAll('.v-card').forEach(buildVertical);
+ const featured=document.querySelectorAll('.nexdo-featured-card:not([data-brand-flip])');
+ for(const card of featured){
+  const image=card.querySelector('img'),name=card.querySelector('strong')?.textContent;
+  if(!image||!name)continue;
+  const href=card.href;
+  const shell=el('div','nexdo-flip-shell');
+  const fore=makeFace(brandArt(image),name,'front');
+  const back=makeFace(brandArt(image),name,'back');
+  const link=el('a','nexdo-flip-download','↓ '+lang.download);link.href=href;back.append(link);
+  shell.append(fore,back);
+  const wrapper=el('div','nexdo-brand-featured');
+  wrapper.append(shell);card.replaceWith(wrapper);bind(wrapper,name);
+  wrapper.dataset.brandFlip='1';
+ }
+}
+enhance();
+let scheduled=false;
+const observer=new MutationObserver(records=>{
+ if(!records.some(x=>x.addedNodes.length))return;
+ if(scheduled)return;scheduled=true;
+ queueMicrotask(()=>{scheduled=false;enhance();});
+});
+observer.observe(document.body,{childList:true,subtree:true});
+})();
