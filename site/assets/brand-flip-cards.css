@@ -111,3 +111,42 @@ html[data-theme] .nexdo-flip-back .nexdo-flip-veil{
   -webkit-line-clamp:3!important;max-height:3.9em!important;
  }
 }
+
+/* V19 — Show complete real app logo centered without cropping on every listing.
+   The entire brand image is visible on both flip faces, all categories/locales. */
+html[data-theme] :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexdo-flip-image{
+ display:flex!important;
+ align-items:center!important;
+ justify-content:center!important;
+ padding:14px 18px 37px!important;
+ background:linear-gradient(145deg,var(--glass-body),var(--panel))!important;
+ overflow:hidden!important;
+}
+html[data-theme] :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexdo-flip-image .nexdo-brand-img{
+ display:block!important;
+ width:100%!important;
+ height:100%!important;
+ max-width:76%!important;
+ max-height:100%!important;
+ object-fit:contain!important;
+ object-position:center center!important;
+ border-radius:0!important;
+ flex:0 1 auto;
+}
+html[data-theme] :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexdo-flip-back .nexdo-flip-image{
+ padding-bottom:77px!important;
+}
+html[data-theme] :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexdo-flip-back .nexdo-brand-img{
+ max-width:63%!important;
+}
+@media(max-width:520px){
+ html[data-theme] :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexdo-flip-image{
+  padding:12px 12px 32px!important;
+ }
+ html[data-theme] :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexdo-flip-image .nexdo-brand-img{
+  max-width:83%!important;
+ }
+ html[data-theme] :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexdo-flip-back .nexdo-flip-image{
+  padding-bottom:73px!important;
+ }
+}
