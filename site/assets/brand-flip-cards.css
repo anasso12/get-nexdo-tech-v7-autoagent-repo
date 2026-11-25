@@ -92,3 +92,22 @@ html[data-theme] .v-card.nexdo-brand-flip[hidden],html[data-theme] .flip-card.ne
 /* Disable all hover-only styling; color change belongs only to explicit mode. */
 html[data-theme] .nexdo-brand-flip:hover,html[data-theme] .nexdo-brand-featured:hover{border-color:var(--glass-stroke)!important;background:var(--glass-body)!important;transition:none!important}
 html[data-theme] .nexdo-brand-flip .nexdo-flip-image,html[data-theme] .nexdo-brand-featured .nexdo-flip-image{transition:none!important}
+
+/* Back-of-card copy is readable above the download action on both themes. */
+html[data-theme] .nexdo-flip-description{
+ position:absolute!important;z-index:3;left:12px;right:12px;bottom:65px;
+ display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:3!important;
+ overflow:hidden!important;margin:0!important;padding:0!important;
+ color:#fff!important;font-size:12px!important;font-weight:600!important;line-height:1.4!important;
+ text-align:center!important;text-shadow:0 1px 5px rgba(0,0,0,.85)!important;
+ max-height:4.2em!important;pointer-events:none;
+}
+html[data-theme] .nexdo-flip-back .nexdo-flip-veil{
+ background:linear-gradient(180deg,rgba(0,0,0,.17) 0%,rgba(0,0,0,.4) 36%,rgba(0,0,0,.85) 100%)!important;
+}
+@media(max-width:520px){
+ html[data-theme] .nexdo-flip-description{
+  left:8px;right:8px;bottom:53px;font-size:10px!important;line-height:1.3!important;
+  -webkit-line-clamp:3!important;max-height:3.9em!important;
+ }
+}
