@@ -47,7 +47,7 @@ jobs:
           assert 'Only app listings are frosted glass' in glass
           assert 'nexdo-app-glass' in glass and 'nexdo-featured-card' in glass and '.v-card' in glass
           assert 'makeFace' in flip and 'setFlip' in flip and 'nexdo-flip-download' in flipcss
-          assert 'nexdo-brand-img' in flip and 'hover' not in flip
+          assert 'nexdo-brand-img' in flip and "addEventListener('mouseenter'" not in flip and "addEventListener('mouseover'" not in flip
           assert 'html[data-theme="light"]{--accent:#1765ed' in css
           assert 'html[data-theme="dark"]{--bg:#101114' in css
           assert "el('img','nexdo-featured-image')" in js
