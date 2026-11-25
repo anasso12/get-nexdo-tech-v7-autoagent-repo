@@ -1,0 +1,18 @@
+name: GET.NEXDO — Daily 10-per-category audit
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 22 * * *'
+permissions:
+  contents: read
+jobs:
+  quota-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify actual new publications in 5 PC categories, Mobile and Games
+        run: python auto_agent/daily_quota_audit.py
