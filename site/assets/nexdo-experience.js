@@ -17,6 +17,25 @@ if(language){
  toggle.innerHTML='<svg class="theme-sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="theme-moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14A8.5 8.5 0 0 1 10 3.5 8.7 8.7 0 1 0 20.5 14Z"/></svg>';
  language.after(toggle);toggle.addEventListener('click',()=>{const next=theme==='light'?'dark':'light';try{localStorage.setItem('nexdo-theme',next)}catch{}applyTheme(next)});applyTheme(theme);
 }
+
+/* Compact PC cards; real supplied media and original gateway metadata remain intact. */
+function compactPc(){
+ const label=lang==='fr'?'Télécharger':lang==='ar'?'تحميل':'Download';
+ for(const card of document.querySelectorAll('.flip-card[data-card]:not([data-compact-ready])')){
+  const front=card.querySelector('.front'),picture=front?.querySelector('.front-preview img'),heading=front?.querySelector('h3'),link=front?.querySelector('.app-detail-link[href]'),download=card.querySelector('.unlock-action[data-download]');
+  if(!picture||!heading||!link||!download)continue;
+  const surface=document.createElement('div');surface.className='nexdo-app-glass';
+  const artwork=document.createElement('a');artwork.className='nexdo-app-art';artwork.href=link.href;artwork.setAttribute('aria-label',heading.textContent.trim());artwork.append(picture.cloneNode(true));
+  const info=document.createElement('div');info.className='nexdo-app-copy';
+  const name=document.createElement('a');name.className='nexdo-app-name';name.href=link.href;name.textContent=heading.textContent.trim();
+  const desc=document.createElement('p');desc.className='nexdo-app-summary';desc.textContent=front.querySelector('.card-info p')?.textContent||'';
+  const button=document.createElement('button');button.type='button';button.className='nexdo-app-download';button.dataset.download=download.dataset.download;button.textContent='↓ '+label;button.setAttribute('aria-label',label+' '+name.textContent);
+  info.append(name,desc,button);surface.append(artwork,info);
+  const official=card.querySelector('.back-link[href]');if(official){const source=official.cloneNode(true);source.className='back-link nexdo-hidden-source';source.tabIndex=-1;source.setAttribute('aria-hidden','true');surface.append(source);}
+  card.replaceChildren(surface);card.dataset.compactReady='1';
+ }
+}
+compactPc();
 const isHome=/^\/(?:(?:fr|ar)\/)?(?:index\.html)?$/.test(location.pathname);
 if(!isHome)return;
 const hero=document.querySelector('main .hero');if(!hero||document.querySelector('.nexdo-showcase'))return;
