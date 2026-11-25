@@ -254,10 +254,9 @@ def fetch_readme(c):
     except Exception as e:
         print('WARN no README for '+c['id']+': '+str(e)[:100]);return ''
 
-def official_readme_screenshot(c):
-    """Find a software-interface screenshot explicitly linked by its own repository.
-    Never substitute a GitHub social card, generic icon or unrelated preview.
-    Return None when no credible screenshot can be verified.
+def official_readme_brand_art(c):
+    """Verify a real app logo/icon from the upstream publisher's own README.
+    Reject generic screenshots, GitHub social cards and unverified imagery.
     """
     try:
         obj=getjson('https://api.github.com/repos/'+c['id']+'/readme')
@@ -271,9 +270,9 @@ def official_readme_screenshot(c):
         for alt,url in images:
             url=html.unescape(url.strip().split(' ')[0]).strip('<>')
             name=(alt+' '+urllib.parse.urlsplit(url).path).lower()
-            if not re.search(r'screenshot|screen-shot|preview|interface|demo[-_ ]|app[-_ ]view|main[-_ ]window',name):
+            if not re.search(r'logo|app[-_ ]icon|brand(?:ing)?|\\bicon\\b',name):
                 continue
-            if re.search(r'logo|icon|badge|banner|social|cover|avatar',name):
+            if re.search(r'screenshot|screen-shot|preview|interface|demo[-_ ]|main[-_ ]window|badge|social|avatar',name):
                 continue
             if url.startswith('http://'):
                 continue
@@ -295,10 +294,10 @@ def official_readme_screenshot(c):
                         continue
                 return url
             except Exception as e:
-                print('WARN screenshot URL',c['id'],str(e)[:100],file=sys.stderr)
+                print('WARN brand artwork URL',c['id'],str(e)[:100],file=sys.stderr)
                 continue
     except Exception as e:
-        print('WARN screenshot lookup',c['id'],str(e)[:120],file=sys.stderr)
+        print('WARN brand artwork lookup',c['id'],str(e)[:120],file=sys.stderr)
     return None
 
 def write_copy(c):
@@ -341,8 +340,8 @@ def validate_copy(copy,c):
 
 def generate_card(c,loc):
     t=COPY[loc]; data=c['copy'][loc]; name=c['name'];slug=c['slug'];cat=c['category']
-    image=c.get('screenshot_url') or 'https://opengraph.githubassets.com/1/'+c['id']
-    img=f'<img src="{html.escape(image,quote=True)}" data-fallback="" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="{html.escape(name,quote=True)} verified software interface screenshot" width="880" height="610">'
+    image=c.get('logo_url') or 'https://opengraph.githubassets.com/1/'+c['id']
+    img=f'<img src="{html.escape(image,quote=True)}" data-fallback="" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="{html.escape(name,quote=True)} official application brand artwork" width="880" height="610">'
     rel=html.escape(c['release_url'],quote=True)
     out=f'''<article class="flip-card" data-card data-cat="{cat}" data-os="Windows Mac Linux" data-name="{html.escape(name.lower(),quote=True)}" data-search="{html.escape((name+' '+data['summary']+' '+cat).lower(),quote=True)}" id="{slug}">
 <div class="flip-shell"><div class="face front"><div class="front-preview">{img}</div><div class="card-info">
@@ -377,7 +376,7 @@ def add_card_to_list(c,loc,filename):
 
 def make_page(c,loc):
     t=COPY[loc]; d=c['copy'][loc]; n=c['name'];slug=c['slug']; url=BASE+href_for(loc,slug)
-    official=c['release_url']; rep=c['repo_url']; img=c['screenshot_url']
+    official=c['release_url']; rep=c['repo_url']; img=c['logo_url']
     alts=''.join(f'<link rel="alternate" hreflang="{l}" href="{BASE+href_for(l,slug)}">' for l in LOCALES)
     alts+=f'<link rel="alternate" hreflang="x-default" href="{BASE+href_for("en",slug)}">'
     langprefix='' if loc=='en' else '/'+loc
@@ -415,7 +414,7 @@ def make_page(c,loc):
 <p class="detail-lead">{html.escape(d['summary'])}</p><p class="detail-os">{html.escape(t['status'])}</p><div class="detail-buttons">
 <button type="button" class="btn-primary" data-download="{slug}">{t['download']}</button>
 <a class="detail-secondary back-link" href="{html.escape(official,quote=True)}" target="_blank" rel="noopener noreferrer">{t['open']}</a></div></div>
-<div class="detail-media"><img src="{img}" width="880" height="610" alt="{html.escape(n,quote=True)} verified application interface screenshot" loading="eager" decoding="async"><small>{t['disclosure']}</small></div></section>
+<div class="detail-media"><img src="{img}" width="880" height="610" alt="{html.escape(n,quote=True)} official application logo" loading="eager" decoding="async"><small>{t['disclosure']}</small></div></section>
 <div class="detail-content"><div class="detail-copy">
 {sec(t['what'],d['summary'])}{sec(t['features'],d['benefits'])}{sec(t['install'],d['install'])}{sec(t['limits'],d['limitations'])}
 {sec(t['source'],evidence)}<p><a href="{html.escape(rep,quote=True)}" rel="noopener noreferrer" target="_blank">GitHub publisher repository ↗</a> · <a href="{html.escape(official,quote=True)}" rel="noopener noreferrer" target="_blank">Official releases ↗</a></p>
@@ -499,10 +498,10 @@ def quality_gate(c):
 
 def publish(c):
     if not guard_url(c['release_url']):raise RuntimeError('Publisher release URL not verified')
-    screenshot=official_readme_screenshot(c)
-    if not screenshot:
-        raise RuntimeError('No verified app interface screenshot in upstream README')
-    c['screenshot_url']=screenshot
+    logo=official_readme_brand_art(c)
+    if not logo:
+        raise RuntimeError('No verified app logo in publisher README')
+    c['logo_url']=logo
     c['copy']=write_copy(c)
     for l in LOCALES:
         make_page(c,l)
