@@ -1,0 +1,97 @@
+name: GET.NEXDO — SEO Audit and Cloudflare Publish
+on:
+  push:
+    paths:
+      - 'auto_agent/seo_enhance.py'
+      - '.github/workflows/seo-publish.yml'
+  workflow_dispatch:
+concurrency:
+  group: get-nexdo-auto-publish
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  seo-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      ENABLE_WORKER_DEPLOY: ${{ (vars.ENABLE_WORKER_DEPLOY == 'true' || secrets.ENABLE_WORKER_DEPLOY == 'true') && 'true' || 'false' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install HTML parser
+        run: python -m pip install beautifulsoup4
+      - name: Compile and run SEO enhancer across full site
+        run: |
+          python -m py_compile auto_agent/seo_enhance.py auto_agent/normalize_site.py
+          python auto_agent/seo_enhance.py
+      - name: Validate category snippets, image alt, real structured data and canonical
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from bs4 import BeautifulSoup
+          root=Path('site')
+          paths=[p for p in root.rglob('*.html') if p.name!='locker.html']
+          errors=[];categories=0;schema_count=0
+          for p in paths:
+              html=p.read_text(encoding='utf-8')
+              soup=BeautifulSoup(html,'html.parser')
+              if not soup.title or not soup.title.get_text(strip=True):errors.append(f'{p}: missing title')
+              for key in ['description','robots']:
+                  if not soup.find('meta',attrs={'name':key}):errors.append(f'{p}: missing {key}')
+              if not soup.find('link',rel='canonical'):errors.append(f'{p}: missing canonical')
+              imgs=soup.select('img')
+              if any(not i.has_attr('alt') for i in imgs):errors.append(f'{p}: missing alt')
+              own=soup.select('script[data-getnexdo-seo="v1"]')
+              if len(own)!=1:errors.append(f'{p}: expected exactly one SEO schema')
+              else:
+                  data=json.loads(own[0].string or own[0].get_text())
+                  schema_count+=1
+                  if 'aggregateRating' in str(data) or 'ratingCount' in str(data):errors.append(f'{p}: unsupported ratings')
+              if p.name in ('security-tools.html','productivity-apps.html','creative-software.html','system-utilities.html','developer-tools.html'):
+                  categories+=1
+                  if not soup.find('meta',attrs={'name':'keywords'}):errors.append(f'{p}: category keywords missing')
+          print('SEO audit pages',len(paths),'categories',categories,'schemas',schema_count,'errors',len(errors))
+          if errors:raise SystemExit('\n'.join(errors[:40]))
+          assert len(paths)>750 and categories>=15
+          PY
+      - name: Commit updated SEO pages without overwriting concurrent work
+        id: commit
+        shell: bash
+        run: |
+          git config user.name 'get-nexdo-seo-bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site
+          if git diff --cached --quiet; then echo 'changed=false' >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -m 'SEO: optimize sitewide metadata, app alt text and structured data [skip ci]'
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+      - name: Require configured live Cloudflare deployment
+        if: steps.commit.outputs.changed == 'true'
+        run: |
+          test "$ENABLE_WORKER_DEPLOY" = 'true'
+          test -n "$CLOUDFLARE_ACCOUNT_ID"
+          test -n "$CLOUDFLARE_API_TOKEN"
+      - name: Publish SEO changes
+        if: steps.commit.outputs.changed == 'true'
+        run: npx --yes wrangler@4 deploy --config wrangler.jsonc
+      - name: Verify updated live page SEO
+        if: steps.commit.outputs.changed == 'true'
+        run: |
+          curl -fsSL --max-time 35 -o /tmp/nexdo-seo-category.html 'https://get.nexdo.tech/security-tools.html'
+          grep -q 'application/ld+json' /tmp/nexdo-seo-category.html
+          grep -q 'data-getnexdo-seo="v1"' /tmp/nexdo-seo-category.html
+          curl -fsSL --max-time 35 -o /tmp/nexdo-seo-home.html 'https://get.nexdo.tech/'
+          grep -q 'data-getnexdo-seo="v1"' /tmp/nexdo-seo-home.html
+          echo 'Live SEO schema verified'
