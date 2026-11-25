@@ -49,10 +49,10 @@ if(!isHome)return;
 const hero=document.querySelector('main .hero');if(!hero||document.querySelector('.nexdo-showcase'))return;
 const section=document.createElement('section');section.className='wrap nexdo-showcase';section.setAttribute('aria-label',t.featured);
 const links=[
- {name:'Visual Studio Code',description:{en:'Code editor for developers',fr:'Éditeur de code',ar:'محرر برمجي للمطورين'},slug:'visual-studio-code',image:'https://l2capp-production.s3.amazonaws.com/uploads/uploaded_image/image/1120/vscode-dev.png'},
- {name:'7-Zip',description:{en:'File compression & extraction',fr:'Compression de fichiers',ar:'ضغط وفك الملفات'},slug:'7-zip',image:'https://s3.softexpo.com/posts/2025-12/thumbs/d9cfc6057c_7-zip-main-menu.webp'},
- {name:'Blender',description:{en:'3D modeling & animation',fr:'Modélisation et animation 3D',ar:'تصميم وتحريك ثلاثي الأبعاد'},slug:'blender',image:'https://soccergaming.com/forums/attachments/0-png.117898/'},
- {name:'Bitwarden',description:{en:'Password manager',fr:'Gestionnaire de mots de passe',ar:'مدير كلمات المرور'},slug:'bitwarden',image:'https://us1.discourse-cdn.com/flex001/uploads/bitwarden1/original/3X/8/6/862e2cd6a8392cf075356279ec1ede5077780b41.jpeg'}
+ {name:'Visual Studio Code',description:{en:'Code editor for developers',fr:'Éditeur de code',ar:'محرر برمجي للمطورين'},slug:'visual-studio-code',image:'https://www.google.com/s2/favicons?domain=code.visualstudio.com&sz=256'},
+ {name:'7-Zip',description:{en:'File compression & extraction',fr:'Compression de fichiers',ar:'ضغط وفك الملفات'},slug:'7-zip',image:'https://www.google.com/s2/favicons?domain=7-zip.org&sz=256'},
+ {name:'Blender',description:{en:'3D modeling & animation',fr:'Modélisation et animation 3D',ar:'تصميم وتحريك ثلاثي الأبعاد'},slug:'blender',image:'https://www.google.com/s2/favicons?domain=blender.org&sz=256'},
+ {name:'Bitwarden',description:{en:'Password manager',fr:'Gestionnaire de mots de passe',ar:'مدير كلمات المرور'},slug:'bitwarden',image:'https://www.google.com/s2/favicons?domain=bitwarden.com&sz=256'}
 ];
 function el(tag,cls,text){const node=document.createElement(tag);if(cls)node.className=cls;if(text!=null)node.textContent=text;return node}
 const tags=el('div','nexdo-quick-tags');
@@ -63,7 +63,7 @@ const heading=el('div','nexdo-showcase-head'),h2=el('h2',null,t.featured),all=el
 const grid=el('div','nexdo-featured-grid');
 for(const app of links){
  const a=el('a','nexdo-featured-card');a.href=base+'/apps/'+app.slug+'/';a.setAttribute('aria-label',app.name+' — '+t.download);
- const icon=el('img','nexdo-featured-image');icon.src=app.image;icon.alt=app.name+' software interface preview';icon.loading='lazy';icon.decoding='async';icon.addEventListener('error',()=>{icon.removeAttribute('src');icon.alt=app.name+' preview unavailable';},{once:true});
+ const icon=el('img','nexdo-featured-image');icon.src=app.image;icon.alt=app.name+' official website brand icon';icon.loading='lazy';icon.decoding='async';icon.addEventListener('error',()=>{icon.removeAttribute('src');icon.alt=app.name+' preview unavailable';},{once:true});
  const copy=el('span','nexdo-featured-copy');copy.append(el('strong',null,app.name),el('span',null,app.description[lang]));
  const action=el('span','nexdo-download-tag','↓ '+t.download);a.append(icon,copy,action);grid.append(a);
 }
