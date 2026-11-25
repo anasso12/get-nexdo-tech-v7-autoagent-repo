@@ -115,7 +115,7 @@ def normalized_apple(r,kind,rank=None,genre=None):
     title=(r.get('trackName') or '').strip()
     developer=(r.get('sellerName') or r.get('artistName') or '').strip()
     store=r.get('trackViewUrl','')
-    picture=r.get('artworkUrl512') or r.get('artworkUrl100') or ''
+    picture=next((u for u in (r.get('screenshotUrls') or [])+(r.get('ipadScreenshotUrls') or []) if safeurl(u,'image')), '')
     detail=(r.get('description') or '').strip()
     if not aid.isdigit() or not title or len(detail)<70 or not safeurl(store) or not safeurl(picture,'image'):return None
     if r.get('price',1)!=0 or BLOCK.search(title+' '+developer+' '+detail[:500]):return None
@@ -130,7 +130,7 @@ def normalized_apple(r,kind,rank=None,genre=None):
         elif CHAT_TITLE.search(title):score+=95
         else:score-=150
     return {'id':'apple-'+aid,'slug':slug(title)+'-'+aid,'name':title[:85],'publisher':developer[:110],
-            'description':detail[:1800],'image':picture,'url':store,'platform':'iOS / iPadOS','source':'Apple App Store',
+            'description':detail[:1800],'image':picture,'image_kind':'app_screenshot','url':store,'platform':'iOS / iPadOS','source':'Apple App Store',
             'source_url':store,'source_type':'apple_chart' if rank else 'apple_search',
             'chart_rank':int(rank) if rank else None,'chart_country':'US' if rank else None,
             'rating_count':int(r.get('userRatingCount') or 0),'category':r.get('primaryGenreName','')[:50],
@@ -249,7 +249,7 @@ def html_image(app):
     src=app['image']
     if not (safeurl(src,'image') or (app['source_type']=='github_web' and src.startswith('https://opengraph.githubassets.com/1/'))):
         return ''
-    caption=('App Store artwork' if app['source_type'].startswith('apple') else 'GitHub social preview (not a gameplay screenshot)')
+    caption=('Real App Store screenshot' if app.get('image_kind')=='app_screenshot' else 'Verified product preview; screenshot not confirmed')
     return '<img src="'+html.escape(src,quote=True)+'" alt="'+html.escape(app['name']+' — '+caption,quote=True)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer">'
 
 def menu(lang):
@@ -393,6 +393,32 @@ def inject_nav():
                     nav.append(a)
             f.write_text(str(soup),encoding='utf-8')
 
+def refresh_apple_screenshots(kind):
+    """Backfill first-party interface screenshots for existing App Store entries.
+    Keep history intact if an upstream screenshot is unavailable.
+    """
+    file=STATE/(kind+'-published.json')
+    items=history(kind)
+    apple=[a for a in items if str(a.get('id','')).startswith('apple-')]
+    records={str(r.get('trackId')):r for r in apple_lookup(
+        [a['id'].removeprefix('apple-') for a in apple])}
+    changed=0;missing=0
+    for a in apple:
+        r=records.get(a['id'].removeprefix('apple-'),{})
+        candidates=(r.get('screenshotUrls') or [])+(r.get('ipadScreenshotUrls') or [])
+        picture=next((u for u in candidates if safeurl(u,'image')),None)
+        if picture:
+            if a.get('image')!=picture:
+                a['image']=picture
+                changed+=1
+            a['image_kind']='app_screenshot'
+        else:
+            missing+=1
+    if changed:
+        file.write_text(json.dumps(items,ensure_ascii=False,indent=2),encoding='utf-8')
+    print('SCREENSHOT AUDIT',kind,'updated',changed,'missing',missing,'of',len(apple),flush=True)
+
+
 def rebuild(kind):
     items=history(kind)
     # Avoid mixing mobile/game apps with the PC directory.
@@ -467,6 +493,7 @@ def publish(kind):
         (STATE/(kind+'-published.json')).write_text(json.dumps(hist,ensure_ascii=False,indent=2),encoding='utf-8')
         q.write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
     # Ensures pages are rendered even if no new valid items or quota is exhausted.
+    refresh_apple_screenshots(kind)
     rebuild(kind)
     print('COMPLETED',kind,'new this run',done,'total today',len(daily),'catalog total',len(hist),flush=True)
 
