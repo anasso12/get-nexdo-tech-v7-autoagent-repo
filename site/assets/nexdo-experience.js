@@ -35,7 +35,7 @@ function compactPc(){
   card.replaceChildren(surface);card.dataset.compactReady='1';
  }
 }
-compactPc();
+/* Legacy compact renderer disabled: unified brand-flip-cards.js handles all app cards. */
 /* Keep a short genuine app description visible on mobile and games glass cards. */
 for(const card of document.querySelectorAll('.v-card')){
  const intro=card.querySelector('.v-card-intro'),summary=card.querySelector(':scope > .v-summary');
