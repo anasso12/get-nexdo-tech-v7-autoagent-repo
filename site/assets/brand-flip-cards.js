@@ -20,6 +20,23 @@ function brandArt(original){
  image.addEventListener('error',()=>{image.classList.add('nexdo-brand-missing');}, {once:true});
  return image;
 }
+/* For legacy PC catalog entries, use the icon served for the verified official
+   publisher website rather than an unrelated screenshot of a download page.
+   Repository-readme brand logos already resolved to raw.githubusercontent.com
+   remain untouched. Never treat GitHub/SourceForge favicon as an app logo. */
+function publisherArtwork(picture,official){
+ const src=picture?.getAttribute('src')||'';
+ if(/raw\.githubusercontent\.com|user-images\.githubusercontent\.com/i.test(src))return picture;
+ if(!official?.href)return picture;
+ let host='';
+ try{const url=new URL(official.href,location.href);if(url.protocol!=='https:')return picture;host=url.hostname.toLowerCase();}catch{return picture}
+ if(!host||/(^|\.)(github\.com|githubusercontent\.com|sourceforge\.net|gitlab\.com|bitbucket\.org|itch\.io)$/.test(host))return picture;
+ const image=picture.cloneNode(true);
+ image.src='https://www.google.com/s2/favicons?domain='+encodeURIComponent(host)+'&sz=256';
+ image.alt='Publisher website brand icon';
+ image.removeAttribute('data-fallback');
+ return image;
+}
 function makeFace(img,name,which){
  const face=el('div','nexdo-flip-face nexdo-flip-'+which);
  const media=el('div','nexdo-flip-image');media.append(img);
@@ -57,8 +74,9 @@ function buildPC(card){
  const official=card.querySelector('a.back-link[href]');
  const detail=front.querySelector('.app-detail-link[href]');
  const shell=el('div','nexdo-flip-shell');
- const fore=makeFace(brandArt(picture),name,'front');
- const back=makeFace(brandArt(picture),name,'back');
+ const artwork=publisherArtwork(picture,official);
+ const fore=makeFace(brandArt(artwork),name,'front');
+ const back=makeFace(brandArt(artwork),name,'back');
  const button=el('button','nexdo-flip-download','↓ '+lang.download);
  button.type='button';button.dataset.download=action.dataset.download;
  button.setAttribute('aria-label',lang.download+' '+name);
