@@ -267,6 +267,7 @@ def official_readme_screenshot(c):
                    re.finditer(r'<img[^>]*alt=["\\\']([^"\\\']*)["\\\'][^>]*src=["\\\']([^"\\\']+)',source,re.I)]
         images += [(m.group(2),m.group(1)) for m in
                    re.finditer(r'<img[^>]*src=["\\\']([^"\\\']+)["\\\'][^>]*alt=["\\\']([^"\\\']*)',source,re.I)]
+        readme_base=(obj.get('download_url') or '').rsplit('/',1)[0]+'/'
         for alt,url in images:
             url=html.unescape(url.strip().split(' ')[0]).strip('<>')
             name=(alt+' '+urllib.parse.urlsplit(url).path).lower()
@@ -274,23 +275,28 @@ def official_readme_screenshot(c):
                 continue
             if re.search(r'logo|icon|badge|banner|social|cover|avatar',name):
                 continue
-            if url.startswith('/'):
-                url=url.lstrip('/')
+            if url.startswith('http://'):
+                continue
             if not url.startswith('https://'):
-                if url.startswith('http://'):
-                    continue
-                url='https://raw.githubusercontent.com/'+c['id']+'/'+c.get('default_branch','main')+'/'+url.lstrip('./')
+                if readme_base.startswith('https://raw.githubusercontent.com/'):
+                    url=urllib.parse.urljoin(readme_base,url)
+                else:
+                    url='https://raw.githubusercontent.com/'+c['id']+'/'+c.get('default_branch','main')+'/'+url.lstrip('./')
             host=urllib.parse.urlsplit(url).hostname or ''
             if not (host in ('raw.githubusercontent.com','github.com','user-images.githubusercontent.com')
                     or host.endswith('.githubusercontent.com')):
                 continue
             if not re.search(r'\\.(png|jpe?g|webp)(?:\\?|$)',url,re.I):
                 continue
-            req=urllib.request.Request(url,headers={'User-Agent':USER_AGENT},method='HEAD')
-            with urllib.request.urlopen(req,timeout=12) as response:
-                if not response.headers.get('Content-Type','').lower().startswith('image/'):
-                    continue
-            return url
+            try:
+                req=urllib.request.Request(url,headers={'User-Agent':USER_AGENT},method='HEAD')
+                with urllib.request.urlopen(req,timeout=12) as response:
+                    if not response.headers.get('Content-Type','').lower().startswith('image/'):
+                        continue
+                return url
+            except Exception as e:
+                print('WARN screenshot URL',c['id'],str(e)[:100],file=sys.stderr)
+                continue
     except Exception as e:
         print('WARN screenshot lookup',c['id'],str(e)[:120],file=sys.stderr)
     return None
