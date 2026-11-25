@@ -1,0 +1,88 @@
+/* V17 — branded artwork edge-to-edge, click/tap flips, no hover animations.
+   App cards are the only surfaces with glass treatment. Other sections remain flat. */
+html[data-theme] .nexdo-brand-flip,
+html[data-theme] .nexdo-brand-featured{
+ position:relative!important;display:block!important;height:164px!important;min-height:164px!important;max-height:164px!important;
+ padding:0!important;margin:0!important;min-width:0!important;overflow:hidden!important;cursor:pointer;
+ border-radius:20px!important;isolation:isolate;perspective:950px;transform:none!important;
+ background:var(--glass-body)!important;border:1px solid var(--glass-stroke)!important;
+ box-shadow:var(--glass-shadow)!important;
+}
+html[data-theme] .nexdo-brand-flip:focus-visible,
+html[data-theme] .nexdo-brand-featured:focus-visible{outline:3px solid var(--accent)!important;outline-offset:3px}
+html[data-theme] .nexdo-brand-flip:hover,
+html[data-theme] .nexdo-brand-flip:active,
+html[data-theme] .nexdo-brand-featured:hover,
+html[data-theme] .nexdo-brand-featured:active{
+ transform:none!important;filter:none!important;box-shadow:var(--glass-shadow)!important;
+}
+html[data-theme] .nexdo-flip-shell{
+ position:relative!important;display:block!important;width:100%!important;height:100%!important;
+ min-height:0!important;transform-style:preserve-3d!important;
+ transition:transform .55s cubic-bezier(.2,.75,.3,1)!important;
+ pointer-events:auto;
+}
+html[data-theme] .nexdo-is-flipped>.nexdo-flip-shell{transform:rotateY(180deg)!important}
+html[data-theme] .nexdo-flip-face{
+ position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+ display:block!important;padding:0!important;overflow:hidden!important;
+ backface-visibility:hidden!important;-webkit-backface-visibility:hidden!important;
+ background:var(--bg)!important;border:0!important;border-radius:inherit!important;box-shadow:none!important;
+}
+html[data-theme] .nexdo-flip-back{transform:rotateY(180deg)!important}
+html[data-theme] .nexdo-flip-image{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;background:var(--panel)!important}
+html[data-theme] .nexdo-flip-image .nexdo-brand-img{
+ display:block!important;width:100%!important;height:100%!important;
+ max-width:none!important;max-height:none!important;object-fit:cover!important;object-position:center!important;border-radius:0!important;
+}
+html[data-theme] .nexdo-brand-img.nexdo-brand-missing{opacity:0!important}
+html[data-theme] .nexdo-flip-veil{
+ position:absolute!important;inset:0!important;pointer-events:none;
+ background:linear-gradient(180deg,rgba(0,0,0,.06) 0%,transparent 38%,rgba(0,0,0,.70) 100%)!important;
+}
+html[data-theme] .nexdo-flip-back .nexdo-flip-veil{
+ background:linear-gradient(180deg,rgba(0,0,0,.23),rgba(0,0,0,.55))!important;
+}
+html[data-theme] .nexdo-flip-title{
+ position:absolute!important;inset:auto 12px 14px!important;z-index:3;
+ display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:2!important;
+ overflow:hidden!important;text-align:center!important;color:#fff!important;font-size:17px!important;
+ font-weight:800!important;line-height:1.22!important;letter-spacing:-.02em;
+ text-shadow:0 2px 8px rgba(0,0,0,.75)!important;
+}
+html[data-theme] .nexdo-flip-download{
+ position:absolute!important;z-index:3;inset:auto 12px 15px!important;min-height:41px!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ background:var(--accent)!important;color:var(--accent-contrast)!important;border:0!important;
+ border-radius:999px!important;box-shadow:none!important;padding:9px 12px!important;
+ font-size:13px!important;font-weight:800!important;letter-spacing:0!important;text-decoration:none!important;
+ cursor:pointer;opacity:1!important;pointer-events:auto;
+}
+html[data-theme] .nexdo-brand-detail{
+ position:absolute!important;z-index:4;top:10px;right:10px;display:grid!important;place-items:center;
+ width:32px!important;height:32px!important;border-radius:50%!important;
+ color:#fff!important;background:rgba(0,0,0,.5)!important;
+ font-size:17px!important;text-decoration:none!important;
+}
+html[data-theme] .nexdo-brand-flip .nexdo-hidden-source{display:none!important}
+html[data-theme] .nexdo-brand-flip *{box-sizing:border-box}
+html[data-theme] .v-card.nexdo-brand-flip{display:block!important;grid-template-columns:none!important;grid-template-rows:none!important;gap:0!important}
+html[data-theme] .nexdo-featured-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+html[data-theme] .nexdo-brand-featured{width:100%!important}
+html[data-theme] .nexdo-home-sliders .home-category-track>.nexdo-brand-flip{width:100%!important}
+html[data-theme] .nexdo-brand-flip .nexdo-flip-face:before,
+html[data-theme] .nexdo-brand-featured .nexdo-flip-face:before{content:none!important}
+@media(max-width:1050px){
+ html[data-theme] .nexdo-featured-grid,
+ html[data-theme] .v-grid,
+ html[data-theme] #toolsGrid:not(.home-category-catalog){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:520px){
+ html[data-theme] .nexdo-brand-flip,
+ html[data-theme] .nexdo-brand-featured{height:168px!important;min-height:168px!important;max-height:168px!important;border-radius:17px!important}
+ html[data-theme] .nexdo-flip-title{font-size:13px!important;inset:auto 8px 12px!important}
+ html[data-theme] .nexdo-flip-download{font-size:11px!important;inset:auto 8px 10px!important;min-height:36px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ html[data-theme] .nexdo-flip-shell{transition:none!important}
+}
