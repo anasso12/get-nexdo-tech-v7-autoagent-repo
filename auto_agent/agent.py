@@ -169,7 +169,7 @@ def discover():
                 'assets':assets[:8],'repo_url':r['html_url'],
                 'release_url':latest.get('html_url',r['html_url']+'/releases'),
                 'topics':r.get('topics',[])[:20],'category':category(r),
-                'score':round(score,3),'trends':hits, 'selected_date':DATE})
+                'score':round(score,3),'trends':hits, 'selected_date':DATE,'default_branch':r.get('default_branch','main')})
             if len(candidates)>=MAX_CANDIDATES:break
         if len(candidates)>=MAX_CANDIDATES:break
     candidates.sort(key=lambda x:-x['score'])
@@ -254,6 +254,47 @@ def fetch_readme(c):
     except Exception as e:
         print('WARN no README for '+c['id']+': '+str(e)[:100]);return ''
 
+def official_readme_screenshot(c):
+    """Find a software-interface screenshot explicitly linked by its own repository.
+    Never substitute a GitHub social card, generic icon or unrelated preview.
+    Return None when no credible screenshot can be verified.
+    """
+    try:
+        obj=getjson('https://api.github.com/repos/'+c['id']+'/readme')
+        source=base64.b64decode(obj['content']).decode('utf-8','replace')
+        images=re.findall(r'!\\[([^\\]]*)\\]\\(([^)]+)\\)',source)
+        images += [(m.group(1),m.group(2)) for m in
+                   re.finditer(r'<img[^>]*alt=["\\\']([^"\\\']*)["\\\'][^>]*src=["\\\']([^"\\\']+)',source,re.I)]
+        images += [(m.group(2),m.group(1)) for m in
+                   re.finditer(r'<img[^>]*src=["\\\']([^"\\\']+)["\\\'][^>]*alt=["\\\']([^"\\\']*)',source,re.I)]
+        for alt,url in images:
+            url=html.unescape(url.strip().split(' ')[0]).strip('<>')
+            name=(alt+' '+urllib.parse.urlsplit(url).path).lower()
+            if not re.search(r'screenshot|screen-shot|preview|interface|demo[-_ ]|app[-_ ]view|main[-_ ]window',name):
+                continue
+            if re.search(r'logo|icon|badge|banner|social|cover|avatar',name):
+                continue
+            if url.startswith('/'):
+                url=url.lstrip('/')
+            if not url.startswith('https://'):
+                if url.startswith('http://'):
+                    continue
+                url='https://raw.githubusercontent.com/'+c['id']+'/'+c.get('default_branch','main')+'/'+url.lstrip('./')
+            host=urllib.parse.urlsplit(url).hostname or ''
+            if not (host in ('raw.githubusercontent.com','github.com','user-images.githubusercontent.com')
+                    or host.endswith('.githubusercontent.com')):
+                continue
+            if not re.search(r'\\.(png|jpe?g|webp)(?:\\?|$)',url,re.I):
+                continue
+            req=urllib.request.Request(url,headers={'User-Agent':USER_AGENT},method='HEAD')
+            with urllib.request.urlopen(req,timeout=12) as response:
+                if not response.headers.get('Content-Type','').lower().startswith('image/'):
+                    continue
+            return url
+    except Exception as e:
+        print('WARN screenshot lookup',c['id'],str(e)[:120],file=sys.stderr)
+    return None
+
 def write_copy(c):
     readme=fetch_readme(c)
     if len(readme)<350:raise RuntimeError('Publisher README too sparse for useful page')
@@ -295,7 +336,7 @@ def validate_copy(copy,c):
 def generate_card(c,loc):
     t=COPY[loc]; data=c['copy'][loc]; name=c['name'];slug=c['slug'];cat=c['category']
     image=c.get('screenshot_url') or 'https://opengraph.githubassets.com/1/'+c['id']
-    img=f'<img src="{html.escape(image,quote=True)}" data-fallback="/assets/previews/23.webp" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="{html.escape(name,quote=True)} GitHub repository preview, not an app screenshot" width="880" height="610">'
+    img=f'<img src="{html.escape(image,quote=True)}" data-fallback="" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="{html.escape(name,quote=True)} GitHub repository preview, not an app screenshot" width="880" height="610">'
     rel=html.escape(c['release_url'],quote=True)
     out=f'''<article class="flip-card" data-card data-cat="{cat}" data-os="Windows Mac Linux" data-name="{html.escape(name.lower(),quote=True)}" data-search="{html.escape((name+' '+data['summary']+' '+cat).lower(),quote=True)}" id="{slug}">
 <div class="flip-shell"><div class="face front"><div class="front-preview">{img}</div><div class="card-info">
@@ -452,6 +493,10 @@ def quality_gate(c):
 
 def publish(c):
     if not guard_url(c['release_url']):raise RuntimeError('Publisher release URL not verified')
+    screenshot=official_readme_screenshot(c)
+    if not screenshot:
+        raise RuntimeError('No verified app interface screenshot in upstream README')
+    c['screenshot_url']=screenshot
     c['copy']=write_copy(c)
     for l in LOCALES:
         make_page(c,l)
