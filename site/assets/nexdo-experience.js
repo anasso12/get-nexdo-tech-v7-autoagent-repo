@@ -36,6 +36,14 @@ function compactPc(){
  }
 }
 compactPc();
+/* Keep a short genuine app description visible on mobile and games glass cards. */
+for(const card of document.querySelectorAll('.v-card')){
+ const intro=card.querySelector('.v-card-intro'),summary=card.querySelector(':scope > .v-summary');
+ if(intro&&summary&&!intro.querySelector('.nexdo-v-short')){
+  const short=document.createElement('p');short.className='nexdo-v-short';
+  short.textContent=summary.textContent.trim();intro.append(short);
+ }
+}
 const isHome=/^\/(?:(?:fr|ar)\/)?(?:index\.html)?$/.test(location.pathname);
 if(!isHome)return;
 const hero=document.querySelector('main .hero');if(!hero||document.querySelector('.nexdo-showcase'))return;
