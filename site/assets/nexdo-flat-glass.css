@@ -1,0 +1,171 @@
+/* GET.NEXDO V15: Only app listings are frosted glass. Other sections are open, flat content. */
+html[data-theme] {
+ --glass-stroke: color-mix(in srgb,var(--accent) 14%,transparent);
+ --glass-body: color-mix(in srgb,var(--panel) 63%,transparent);
+ --glass-shadow: 0 8px 23px rgba(17,33,60,.10);
+}
+html[data-theme="dark"] {--glass-body:rgba(255,255,255,.055);--glass-stroke:rgba(235,187,84,.21);--glass-shadow:0 10px 24px rgba(0,0,0,.24)}
+/* No boxed outer sections. Preserve interactive fields and dropdown menus. */
+html[data-theme] .hero,
+html[data-theme] .v-hero,
+html[data-theme] .section,
+html[data-theme] .metrics,
+html[data-theme] .metric,
+html[data-theme] .v-main,
+html[data-theme] .v-directory,
+html[data-theme] .v-detail,
+html[data-theme] .v-article,
+html[data-theme] .v-article section,
+html[data-theme] .detail-hero,
+html[data-theme] .detail-content,
+html[data-theme] .detail-content section,
+html[data-theme] .detail-media,
+html[data-theme] .locker-layout,
+html[data-theme] .faq details,
+html[data-theme] .nexdo-offer-banner,
+html[data-theme] .nexdo-trust-row>div,
+html[data-theme] .nexdo-showcase,
+html[data-theme] .nexdo-showcase-head,
+html[data-theme] .footer,
+html[data-theme] .v-footer,
+html[data-theme] .home-category-row,
+html[data-theme] .nexdo-home-sliders .hero {
+ background:transparent!important;border:0!important;box-shadow:none!important;
+}
+html[data-theme] .hero:before,
+html[data-theme] .hero:after,
+html[data-theme] .nexdo-home-sliders .hero:before,
+html[data-theme] .v-hero:before,
+html[data-theme] .nexdo-offer-banner:before {background:none!important;box-shadow:none!important}
+html[data-theme] .nexdo-offer-banner {padding-inline:0!important;border-radius:0!important}
+html[data-theme] .v-article section,html[data-theme] .detail-content section {padding-inline:0!important}
+html[data-theme] .metric,html[data-theme] .v-count,
+html[data-theme] .badge,html[data-theme] .card-os,
+html[data-theme] .eyebrow,html[data-theme] .kicker,
+html[data-theme] .v-kicker,html[data-theme] .result-count,
+html[data-theme] .v-card-meta span,html[data-theme] .hero-mini,
+html[data-theme] .detail-kicker,html[data-theme] .nexdo-quick-tags a,
+html[data-theme] .category-link,
+html[data-theme] .nexdo-home-sliders .home-category-eyebrow,
+html[data-theme] .nexdo-verify {
+ background:transparent!important;border:0!important;box-shadow:none!important;
+}
+html[data-theme] .badge,html[data-theme] .v-count,html[data-theme] .card-os,
+html[data-theme] .nexdo-quick-tags a,html[data-theme] .result-count{padding-inline:0!important}
+html[data-theme] .nexdo-quick-tags a,html[data-theme] .category-link{border-radius:0!important}
+html[data-theme] .category-link.current,html[data-theme] .category-link:hover,
+html[data-theme] .nexdo-quick-tags a:first-child,
+html[data-theme] .nexdo-quick-tags a:hover{background:transparent!important;color:var(--accent)!important;border-color:transparent!important}
+html[data-theme] .categories{gap:clamp(10px,2vw,25px)!important}
+html[data-theme] .nexdo-trust-row>div{border-inline:0!important}
+html[data-theme] .nexdo-showcase-head h2{color:var(--ink)!important}
+html[data-theme] .nexdo-home-sliders .home-category-heading,
+html[data-theme] .nexdo-home-sliders .section-head{border:0!important;background:none!important}
+html[data-theme] .nexdo-home-sliders .home-slider-arrow{border:0!important;background:transparent!important;box-shadow:none!important}
+html[data-theme] .nexdo-offer-banner>a{background:var(--accent)!important;color:var(--accent-contrast)!important}
+/* Compact PC listing replaces flipping tiles, preserving real artwork and download action. */
+html[data-theme] #toolsGrid{gap:14px!important}
+html[data-theme] #toolsGrid:not(.home-category-catalog){display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important}
+html[data-theme] .nexdo-home-sliders .home-category-track{grid-auto-columns:calc((100% - 42px)/4)!important;gap:14px!important}
+html[data-theme] .flip-card[data-compact-ready] ,
+html[data-theme] .nexdo-home-sliders .home-category-track>.flip-card[data-compact-ready]{
+ position:relative!important;display:block!important;width:100%!important;min-width:0!important;
+ height:162px!important;min-height:162px!important;max-height:162px!important;perspective:none!important;
+ transform:none!important;isolation:isolate!important;overflow:visible!important;
+}
+html[data-theme] .flip-card[data-compact-ready] .nexdo-app-glass,
+html[data-theme] .nexdo-featured-card,
+html[data-theme] .v-card{
+ position:relative!important;overflow:hidden!important;isolation:isolate!important;
+ background:var(--glass-body)!important;border:1px solid var(--glass-stroke)!important;
+ border-radius:21px!important;box-shadow:var(--glass-shadow)!important;
+ backdrop-filter:blur(18px) saturate(125%);-webkit-backdrop-filter:blur(18px) saturate(125%);
+}
+html[data-theme] .flip-card[data-compact-ready] .nexdo-app-glass:before,
+html[data-theme] .nexdo-featured-card:before,
+html[data-theme] .v-card:before{
+ content:"";position:absolute;pointer-events:none;z-index:-1;
+ left:-13%;right:-16%;bottom:-47px;height:78px;
+ background:radial-gradient(ellipse at 14% 5%,color-mix(in srgb,var(--accent) 26%,transparent),transparent 60%),
+ linear-gradient(11deg,color-mix(in srgb,var(--accent) 15%,transparent),transparent 75%);
+ border-radius:65% 48% 0 0;transform:rotate(4deg);
+}
+html[data-theme] .flip-card[data-compact-ready] .nexdo-app-glass{
+ height:100%!important;display:flex!important;align-items:flex-start!important;
+ padding:16px 13px!important;gap:12px!important;min-width:0!important;
+}
+html[data-theme] .nexdo-app-art{display:block;flex:none;width:72px;height:72px;overflow:hidden;border-radius:18px;background:transparent}
+html[data-theme] .nexdo-app-art img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:top center!important;border-radius:16px!important;display:block}
+html[data-theme] .nexdo-app-copy{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;height:100%;position:relative;z-index:1}
+html[data-theme] .nexdo-app-name{color:var(--ink)!important;font-size:15px!important;font-weight:800;text-decoration:none!important;line-height:1.25;letter-spacing:-.02em;
+ overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;max-width:100%;overflow-wrap:anywhere}
+html[data-theme] .nexdo-app-summary{font-size:10.5px!important;color:var(--muted)!important;margin:5px 0 8px!important;line-height:1.35!important;
+ overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;max-width:100%}
+html[data-theme] .nexdo-app-download{margin-top:auto;align-self:flex-end;min-width:112px;min-height:36px;border:0!important;border-radius:999px!important;
+ background:var(--accent)!important;color:var(--accent-contrast)!important;font-size:12px;font-weight:800;white-space:nowrap;cursor:pointer;padding:8px 13px!important}
+html[data-theme] .nexdo-app-download:hover,html[data-theme] .nexdo-app-download:focus-visible{filter:brightness(1.08);outline-offset:2px}
+html[data-theme] .nexdo-hidden-source{display:none!important}
+html[data-theme] .flip-card[data-compact-ready]:hover .nexdo-app-glass{transform:translateY(-2px);transition:transform .2s}
+html[data-theme] .nexdo-featured-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:14px!important}
+html[data-theme] .nexdo-featured-card{min-height:162px!important;height:162px!important;display:grid!important;grid-template-columns:72px minmax(0,1fr);grid-template-rows:1fr auto;
+ padding:16px 13px!important;gap:8px 12px!important;text-decoration:none!important}
+html[data-theme] .nexdo-featured-card .nexdo-featured-image{width:72px!important;height:72px!important;grid-column:1;grid-row:1/3;object-fit:cover!important;object-position:top center!important;border-radius:17px!important}
+html[data-theme] .nexdo-featured-card .nexdo-featured-copy{grid-column:2;grid-row:1;min-width:0;overflow:hidden}
+html[data-theme] .nexdo-featured-card .nexdo-featured-copy strong{font-size:15px!important;line-height:1.25}
+html[data-theme] .nexdo-featured-card .nexdo-featured-copy span{font-size:11px!important;line-height:1.35}
+html[data-theme] .nexdo-featured-card .nexdo-download-tag{grid-column:2;grid-row:2;justify-self:end;align-self:end;
+ border:0!important;background:var(--accent)!important;color:var(--accent-contrast)!important;border-radius:999px!important;
+ font-size:12px!important;padding:8px 13px!important;min-height:36px;box-shadow:none!important}
+/* Mobile + Games listing: same horizontal glass card language. */
+html[data-theme] .v-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:14px!important}
+html[data-theme] .v-card{display:grid!important;grid-template-columns:72px minmax(0,1fr)!important;
+ grid-template-rows:minmax(0,1fr) auto!important;gap:8px 12px!important;
+ height:162px!important;min-height:162px!important;padding:16px 13px!important}
+html[data-theme] .v-card-top{display:contents!important}
+html[data-theme] .v-card .v-image{grid-column:1;grid-row:1/3;display:block!important;width:72px!important;height:72px!important;min-height:72px!important;
+ border-radius:17px!important;overflow:hidden!important;background:transparent!important}
+html[data-theme] .v-card .v-image img{width:72px!important;height:72px!important;max-width:100%!important;max-height:100%!important;
+ object-fit:cover!important;object-position:top center!important;border-radius:16px!important}
+html[data-theme] .v-card-intro{grid-column:2;grid-row:1;min-width:0;overflow:hidden}
+html[data-theme] .v-card h2{font-size:15px!important;line-height:1.22!important;margin:2px 0 5px!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+html[data-theme] .v-card .v-summary{display:none!important}
+html[data-theme] .v-card .v-platform{font-size:10px!important;color:var(--muted)!important}
+html[data-theme] .v-card-meta{display:none!important}
+html[data-theme] .v-card-foot{grid-column:2;grid-row:2;min-width:0;margin:0!important}
+html[data-theme] .v-card-foot .v-verify,html[data-theme] .v-card .v-more{display:none!important}
+html[data-theme] .v-card .v-actions{display:block!important;margin:0!important}
+html[data-theme] .v-card .v-btn{display:inline-flex!important;align-items:center;justify-content:center;
+ border:0!important;border-radius:999px!important;background:var(--accent)!important;color:var(--accent-contrast)!important;
+ min-width:0!important;width:100%!important;min-height:36px!important;padding:8px 10px!important;font-size:11.5px!important;
+ text-decoration:none!important;font-weight:800;white-space:nowrap}
+/* Only actual app cards are glass: detail content, information, badges remain unboxed. */
+html[data-theme] .detail-buttons,.detail-content,.detail-content article,
+html[data-theme] .v-detail-image,html[data-theme] .detail-hero .detail-media{background:transparent!important;border:0!important;box-shadow:none!important}
+@media(max-width:1050px){
+ html[data-theme] #toolsGrid:not(.home-category-catalog),html[data-theme] .v-grid,html[data-theme] .nexdo-featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ html[data-theme] .nexdo-home-sliders .home-category-track{grid-auto-columns:calc((100% - 14px)/2)!important}
+}
+@media(max-width:520px){
+ html[data-theme] #toolsGrid:not(.home-category-catalog),html[data-theme] .v-grid,html[data-theme] .nexdo-featured-grid{gap:9px!important}
+ html[data-theme] .nexdo-home-sliders .home-category-track{grid-auto-columns:calc((100% - 9px)/2)!important;gap:9px!important}
+ html[data-theme] .flip-card[data-compact-ready],html[data-theme] .nexdo-home-sliders .home-category-track>.flip-card[data-compact-ready],
+ html[data-theme] .nexdo-featured-card,html[data-theme] .v-card{height:168px!important;min-height:168px!important;max-height:168px!important}
+ html[data-theme] .flip-card[data-compact-ready] .nexdo-app-glass,html[data-theme] .nexdo-featured-card,
+ html[data-theme] .v-card{padding:10px 8px!important;gap:6px!important;grid-template-columns:45px minmax(0,1fr)!important;border-radius:16px!important}
+ html[data-theme] .nexdo-app-art,html[data-theme] .nexdo-featured-card .nexdo-featured-image,
+ html[data-theme] .v-card .v-image,html[data-theme] .v-card .v-image img{width:44px!important;height:44px!important;min-height:44px!important;border-radius:11px!important}
+ html[data-theme] .nexdo-app-name,html[data-theme] .nexdo-featured-card .nexdo-featured-copy strong,
+ html[data-theme] .v-card h2{font-size:12px!important}
+ html[data-theme] .nexdo-app-summary,html[data-theme] .nexdo-featured-card .nexdo-featured-copy span{font-size:9px!important;line-height:1.3!important}
+ html[data-theme] .nexdo-app-download,html[data-theme] .nexdo-featured-card .nexdo-download-tag,
+ html[data-theme] .v-card .v-btn{min-height:32px!important;min-width:0!important;font-size:10px!important;padding:7px 8px!important}
+ html[data-theme] .nexdo-app-download{align-self:stretch;width:100%}
+ html[data-theme] .v-card .v-platform{font-size:9px!important}
+ html[data-theme] .nexdo-featured-card .nexdo-download-tag{justify-self:stretch;text-align:center}
+}
+@media(max-width:355px){
+ html[data-theme] .nexdo-app-art,html[data-theme] .nexdo-featured-card .nexdo-featured-image,
+ html[data-theme] .v-card .v-image,html[data-theme] .v-card .v-image img{width:38px!important;height:38px!important}
+ html[data-theme] .flip-card[data-compact-ready] .nexdo-app-glass,html[data-theme] .nexdo-featured-card,html[data-theme] .v-card{grid-template-columns:38px minmax(0,1fr)!important}
+}
+@media(prefers-reduced-motion:reduce){html[data-theme] .flip-card[data-compact-ready]:hover .nexdo-app-glass{transform:none!important}}
