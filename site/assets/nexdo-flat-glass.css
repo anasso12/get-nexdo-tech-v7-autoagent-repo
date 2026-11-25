@@ -169,3 +169,6 @@ html[data-theme] .v-detail-image,html[data-theme] .detail-hero .detail-media{bac
  html[data-theme] .flip-card[data-compact-ready] .nexdo-app-glass,html[data-theme] .nexdo-featured-card,html[data-theme] .v-card{grid-template-columns:38px minmax(0,1fr)!important}
 }
 @media(prefers-reduced-motion:reduce){html[data-theme] .flip-card[data-compact-ready]:hover .nexdo-app-glass{transform:none!important}}
+
+html[data-theme] .v-card .nexdo-v-short{display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:10.5px!important;line-height:1.3!important;color:var(--muted)!important;margin:4px 0 0!important}
+@media(max-width:520px){html[data-theme] .v-card .nexdo-v-short{font-size:9px!important;line-height:1.25!important}}
