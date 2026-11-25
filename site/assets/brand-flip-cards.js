@@ -1,5 +1,5 @@
-/* GET.NEXDO — accessible click/tap-only flip cards with real branded artwork.
- * Preserves official download gateway; no hover handler or stock imagery.
+/* GET.NEXDO — desktop pointer-hover / mobile tap flip cards.
+ * Official download links and keyboard accessibility are preserved.
  */
 (()=>{'use strict';
 if(window.__nexdoBrandFlip)return;window.__nexdoBrandFlip=true;
@@ -37,6 +37,13 @@ function publisherArtwork(picture,official){
  image.removeAttribute('data-fallback');
  return image;
 }
+function shortDescription(value){
+ return String(value||'').replace(/\s+/g,' ').trim().slice(0,190);
+}
+function addBackDescription(face,value){
+ const desc=shortDescription(value);
+ if(desc){const p=el('p','nexdo-flip-description',desc);face.append(p);}
+}
 function makeFace(img,name,which){
  const face=el('div','nexdo-flip-face nexdo-flip-'+which);
  const media=el('div','nexdo-flip-image');media.append(img);
@@ -52,13 +59,20 @@ function setFlip(card,value){
  card.setAttribute('aria-label',(value?lang.back:lang.show)+' '+(card.dataset.appTitle||''));
  if(was!==value)card.dispatchEvent(new CustomEvent('nexdo:flip',{bubbles:false,detail:{flipped:value}}));
 }
+const finePointer=window.matchMedia('(hover: hover) and (pointer: fine)');
 function bind(card,name){
  card.dataset.appTitle=name;card.classList.add('nexdo-brand-flip');
  card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-pressed','false');
  card.setAttribute('aria-label',lang.show+' '+name);
+ card.addEventListener('pointerenter',event=>{
+  if(finePointer.matches && event.pointerType==='mouse')setFlip(card,true);
+ });
+ card.addEventListener('pointerleave',event=>{
+  if(finePointer.matches && event.pointerType==='mouse')setFlip(card,false);
+ });
  card.addEventListener('click',event=>{
   if(event.target.closest('a,button'))return;
-  setFlip(card,!card.classList.contains('nexdo-is-flipped'));
+  if(!finePointer.matches)setFlip(card,!card.classList.contains('nexdo-is-flipped'));
  });
  card.addEventListener('keydown',event=>{
   if(event.target!==card||!['Enter',' '].includes(event.key))return;
@@ -77,6 +91,7 @@ function buildPC(card){
  const artwork=publisherArtwork(picture,official);
  const fore=makeFace(brandArt(artwork),name,'front');
  const back=makeFace(brandArt(artwork),name,'back');
+ addBackDescription(back,front.querySelector('.card-info p')?.textContent);
  const button=el('button','nexdo-flip-download','↓ '+lang.download);
  button.type='button';button.dataset.download=action.dataset.download;
  button.setAttribute('aria-label',lang.download+' '+name);
@@ -95,6 +110,7 @@ function buildVertical(card){
  const name=title.textContent.trim(),shell=el('div','nexdo-flip-shell');
  const fore=makeFace(brandArt(artwork),name,'front');
  const back=makeFace(brandArt(artwork),name,'back');
+ addBackDescription(back,card.querySelector('.v-summary')?.textContent||card.querySelector('.nexdo-v-short')?.textContent);
  const a=download.cloneNode(true);a.className='v-btn nexdo-flip-download';a.textContent='↓ '+lang.download;
  a.setAttribute('aria-label',lang.download+' '+name);
  back.append(a);
@@ -112,6 +128,7 @@ function enhance(){
   const shell=el('div','nexdo-flip-shell');
   const fore=makeFace(brandArt(image),name,'front');
   const back=makeFace(brandArt(image),name,'back');
+  addBackDescription(back,card.querySelector('.nexdo-featured-copy span')?.textContent);
   const link=el('a','nexdo-flip-download','↓ '+lang.download);link.href=href;back.append(link);
   shell.append(fore,back);
   const wrapper=el('div','nexdo-brand-featured');
