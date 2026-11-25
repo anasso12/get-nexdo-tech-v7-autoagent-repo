@@ -172,3 +172,54 @@ html[data-theme] .v-detail-image,html[data-theme] .detail-hero .detail-media{bac
 
 html[data-theme] .v-card .nexdo-v-short{display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:10.5px!important;line-height:1.3!important;color:var(--muted)!important;margin:4px 0 0!important}
 @media(max-width:520px){html[data-theme] .v-card .nexdo-v-short{font-size:9px!important;line-height:1.25!important}}
+
+/* V16 LIGHT MODE LEGIBILITY — fix legacy white text on transparent site sections.
+   Keep glass app cards and action button contrast intact; dark palette unchanged. */
+html[data-theme="light"] .faq,
+html[data-theme="light"] .faq details,
+html[data-theme="light"] .faq summary,
+html[data-theme="light"] .faq h2,
+html[data-theme="light"] .faq h3,
+html[data-theme="light"] .faq details[open] summary,
+html[data-theme="light"] .faq details:not([open]) summary{
+  color:var(--ink)!important;
+}
+html[data-theme="light"] .faq details p,
+html[data-theme="light"] .faq details li,
+html[data-theme="light"] .faq details span{
+  color:var(--muted)!important;
+}
+html[data-theme="light"] .faq details{
+  background:transparent!important;border:0!important;box-shadow:none!important;
+  padding:16px 0!important;
+}
+html[data-theme="light"] .faq summary{
+  display:list-item!important;cursor:pointer;min-height:30px;
+  font-weight:750!important;opacity:1!important;text-shadow:none!important;
+}
+html[data-theme="light"] .faq summary::marker{color:var(--accent)}
+html[data-theme="light"] .faq p{opacity:1!important;text-shadow:none!important}
+html[data-theme="light"] main :is(.v-article,.detail-content,.detail-hero,.faq,.section,.v-main,.v-hero,.hero,.download-explain,.home-category-heading,.nexdo-trust-row,.nexdo-offer-banner)
+  :is(h1,h2,h3,h4,h5,h6,summary,strong):not(.nexdo-download-tag):not(.badge){
+  color:var(--ink)!important;
+}
+html[data-theme="light"] main :is(.v-article,.detail-content,.detail-hero,.faq,.section,.v-main,.v-hero,.hero,.download-explain,.home-category-heading,.nexdo-trust-row,.nexdo-offer-banner)
+  :is(p,li,small):not(.nexdo-app-summary):not(.v-summary){
+  color:var(--muted)!important;
+}
+html[data-theme="light"] main :is(.faq,.detail-content,.v-article,.section) a:not(.btn-primary):not(.v-btn):not(.nexdo-app-download):not(.unlock-action):not(.nexdo-explore-all){
+  color:var(--accent)!important;
+}
+html[data-theme="light"] .footer,
+html[data-theme="light"] .footer span,
+html[data-theme="light"] .v-footer,
+html[data-theme="light"] .detail-note{
+  color:var(--muted)!important;
+}
+html[data-theme="light"] .footer a,
+html[data-theme="light"] .v-footer a{color:var(--accent)!important}
+html[data-theme="light"] :is(input,textarea,select){color:var(--ink)!important}
+html[data-theme="light"] :is(input,textarea)::placeholder{color:var(--muted)!important}
+html[data-theme="light"] .nexdo-global-links a,
+html[data-theme="light"] .nexdo-desktop-more>summary{color:var(--muted)!important}
+html[data-theme="light"] :is(.site-category-dropdown>summary,.site-menu-heading strong){color:var(--ink)!important}
