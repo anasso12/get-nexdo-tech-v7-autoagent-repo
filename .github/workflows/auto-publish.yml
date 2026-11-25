@@ -65,7 +65,7 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
           EVENT_NAME: ${{ github.event_name }}
         run: |
-          if [ "${EVENT_NAME}" = 'push' ] || [ "${REQUESTED}" = 'publish_today' ]; then
+          if [ "${EVENT_NAME}" = 'schedule' ] || [ "${EVENT_NAME}" = 'push' ] || [ "${REQUESTED}" = 'publish_today' ]; then
             echo 'mode=publish_today' >> "$GITHUB_OUTPUT"
           elif [ "${REQUESTED}" = 'discover' ] || [ "${SCHEDULE}" = '17 6 * * *' ]; then
             echo 'mode=discover' >> "$GITHUB_OUTPUT"
@@ -108,7 +108,7 @@ jobs:
           if [ "$MODE" = 'publish_today' ]; then
             TODAY="$(TZ=Africa/Casablanca date +%F)"
             QUEUE="auto_agent/state/${TODAY}.json"
-            echo "Publishing up to ten validated apps from ${QUEUE}"
+            echo "Publishing a verified batch toward 10 apps/category (50 PC max per day) from ${QUEUE}"
             successful=0
             for i in $(seq 1 10); do
               echo "::group::Publish attempt ${i}/10"
