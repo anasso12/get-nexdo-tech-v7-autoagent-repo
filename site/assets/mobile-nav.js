@@ -92,9 +92,11 @@ menu.append(menuButton,panel);root.append(language,menu);
 if(!document.querySelector('link[data-nexdo-design]')){
  const style=document.createElement('link');style.rel='stylesheet';style.href='/assets/nexdo-design-system.css';style.dataset.nexdoDesign='1';document.head.appendChild(style);
  const flat=document.createElement('link');flat.rel='stylesheet';flat.href='/assets/nexdo-flat-glass.css';flat.dataset.nexdoFlatGlass='1';document.head.appendChild(flat);
+ const brandStyle=document.createElement('link');brandStyle.rel='stylesheet';brandStyle.href='/assets/brand-flip-cards.css';brandStyle.dataset.nexdoBrandStyle='1';document.head.appendChild(brandStyle);
 }
 if(!document.querySelector('script[data-nexdo-experience]')){
  const experience=document.createElement('script');experience.src='/assets/nexdo-experience.js';experience.dataset.nexdoExperience='1';document.head.appendChild(experience);
+ const cards=document.createElement('script');cards.src='/assets/brand-flip-cards.js';cards.defer=true;cards.dataset.nexdoBrandFlip='1';document.head.appendChild(cards);
 }
 function closeDropdowns(except){
  for(const d of [language,menu,more])if(d!==except&&d.open)d.open=false;
