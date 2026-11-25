@@ -3,7 +3,7 @@
 
 Discovery uses public Google Trends RSS + GitHub repository and release evidence.
 Github activity is not a proxy for measured Google search volume.
-One valid Github desktop application gets a three-language static listing per publish run.
+Verified listings are curated in five categories, up to ten per category per calendar day.
 """
 import argparse
 import base64
@@ -36,6 +36,8 @@ HEADERS = {'User-Agent': USER_AGENT, 'Accept':'application/vnd.github+json'}
 if os.environ.get('GH_TOKEN'):
     HEADERS['Authorization'] = 'Bearer ' + os.environ['GH_TOKEN']
 CATS = ['Security', 'Productivity', 'Creative', 'Utilities', 'Developer']
+DAILY_PER_CATEGORY = 10
+MAX_CANDIDATES = 250
 CATS_PAGES = {'Security':'security-tools.html','Productivity':'productivity-apps.html','Creative':'creative-software.html','Utilities':'system-utilities.html','Developer':'developer-tools.html'}
 LOCALES = ('en','fr','ar')
 COPY = {
@@ -117,11 +119,16 @@ def discover():
              f'topic:tauri-app stars:>350 pushed:>{since}',
              f'topic:windows-app stars:>400 pushed:>{since}',
              f'topic:macos-app stars:>400 pushed:>{since}',
-             f'topic:linux-app stars:>400 pushed:>{since}']
+             f'topic:linux-app stars:>400 pushed:>{since}',
+              f'topic:password-manager stars:>350 pushed:>{since}',
+              f'topic:note-taking stars:>350 pushed:>{since}',
+              f'topic:video-editor stars:>350 pushed:>{since}',
+              f'topic:developer-tools stars:>350 pushed:>{since}',
+              f'topic:system-utilities stars:>350 pushed:>{since}']
     trends=gather_trends(); candidates=[]; seen=set(); existing=known_slugs()
     for q in queries:
         try:
-            url='https://api.github.com/search/repositories?'+urllib.parse.urlencode({'q':q,'sort':'updated','order':'desc','per_page':40})
+            url='https://api.github.com/search/repositories?'+urllib.parse.urlencode({'q':q,'sort':'updated','order':'desc','per_page':70})
             data=getjson(url)
         except Exception as e:
             print('WARN GitHub search: '+str(e)[:200],file=sys.stderr);continue
@@ -163,8 +170,8 @@ def discover():
                 'release_url':latest.get('html_url',r['html_url']+'/releases'),
                 'topics':r.get('topics',[])[:20],'category':category(r),
                 'score':round(score,3),'trends':hits, 'selected_date':DATE})
-            if len(candidates)>=45:break
-        if len(candidates)>=45:break
+            if len(candidates)>=MAX_CANDIDATES:break
+        if len(candidates)>=MAX_CANDIDATES:break
     candidates.sort(key=lambda x:-x['score'])
     return candidates, {'rss_items':len(trends),'checked_on':DATE,'source':'Google Trends RSS / GitHub public API'}
 
@@ -214,22 +221,25 @@ def request_post(url,data,key):
     with urllib.request.urlopen(req,timeout=85) as res:return res.read()
 
 def rank_with_gemini(candidates):
-    safe=[{'id':c['id'],'description':c['description'],'stars':c['stars'],'last_release':c['last_release'],
-           'trend_mentions':c['trends'],'category':c['category'],'license':c['license']} for c in candidates[:30]]
-    prompt=('You are an editor for a legitimate independent desktop software directory. '
-        'Choose up to 10 distinct GENUINE desktop applications from the JSON candidates. '
-        'Use only listed IDs. Prefer useful, safe software with evidence of active releases and genuine practical value. '
-        'Do not invent search volumes: GitHub stars and recent releases are NOT Google search popularity. '
-        'Exclude risky software, piracy, duplicate functions, misleading pitches, and weak descriptions. '
-        'Return ONLY JSON {"selected":["owner/repo",...]}. No other keys.\nEVIDENCE:\n'+json.dumps(safe,ensure_ascii=False))
-    result=gemini(prompt,1800)
-    ids=result.get('selected',[])
-    if not isinstance(ids,list):raise RuntimeError('Gemini selection invalid')
-    lookup={c['id']:c for c in candidates}
+    """Choose evidence-backed candidates, balanced by category; never invent items.
+
+    Gemini remains responsible for localized content generation, but ranking is
+    deterministic to avoid single-list output limits and category starvation.
+    """
     chosen=[]
-    for rid in ids[:10]:
-        if rid in lookup and rid not in [a['id'] for a in chosen]: chosen.append(lookup[rid])
-    if not chosen:raise RuntimeError('Gemini selected no validated apps')
+    per_category={}
+    for app in sorted(candidates,key=lambda a:-a['score']):
+        cat=app['category']
+        if cat not in CATS or per_category.get(cat,0)>=DAILY_PER_CATEGORY:
+            continue
+        chosen.append(app)
+        per_category[cat]=per_category.get(cat,0)+1
+    if not chosen:
+        raise RuntimeError('No verified PC candidates available')
+    for cat in CATS:
+        if per_category.get(cat,0)<DAILY_PER_CATEGORY:
+            print('CAPACITY WARNING',cat,per_category.get(cat,0),
+                  'of',DAILY_PER_CATEGORY,'verified candidates; never fabricate',file=sys.stderr)
     return chosen
 
 def fetch_readme(c):
@@ -284,7 +294,7 @@ def validate_copy(copy,c):
 
 def generate_card(c,loc):
     t=COPY[loc]; data=c['copy'][loc]; name=c['name'];slug=c['slug'];cat=c['category']
-    image='https://opengraph.githubassets.com/1/'+c['id']
+    image=c.get('screenshot_url') or 'https://opengraph.githubassets.com/1/'+c['id']
     img=f'<img src="{html.escape(image,quote=True)}" data-fallback="/assets/previews/23.webp" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="{html.escape(name,quote=True)} GitHub repository preview, not an app screenshot" width="880" height="610">'
     rel=html.escape(c['release_url'],quote=True)
     out=f'''<article class="flip-card" data-card data-cat="{cat}" data-os="Windows Mac Linux" data-name="{html.escape(name.lower(),quote=True)}" data-search="{html.escape((name+' '+data['summary']+' '+cat).lower(),quote=True)}" id="{slug}">
@@ -482,7 +492,7 @@ def main():
         print('Discovery candidate count:',len(candidates),'Trends RSS items:',signals['rss_items'])
         if not candidates:raise RuntimeError('No qualifying desktop apps. Publishing zero rather than fabricating trends.')
         chosen=rank_with_gemini(candidates)
-        document={'date':args.date,'sources':signals,'queue':chosen,'published':[],'failures':{}}
+        document={'date':args.date,'sources':signals,'queue':chosen,'published':[],'failures':{},'target_per_category':DAILY_PER_CATEGORY,'available_by_category':{cat:sum(x['category']==cat for x in chosen) for cat in CATS}}
         state.write_text(json.dumps(document,ensure_ascii=False,indent=2),encoding='utf8')
         print('Queued',len(chosen),'evidence-backed candidate apps')
         return
