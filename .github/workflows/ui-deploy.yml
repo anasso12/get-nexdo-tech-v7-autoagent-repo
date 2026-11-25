@@ -55,8 +55,8 @@ jobs:
         shell: bash
         run: |
           for attempt in 1 2 3 4 5; do
-            if curl -fsSL --max-time 25 "https://get.nexdo.tech/assets/nexdo-design-system.css" | grep -q 'strict brand segmentation'; then
-              if curl -fsSL --max-time 25 "https://get.nexdo.tech/assets/nexdo-experience.js" | grep -q 'nexdo-featured-image'; then
+            if curl -fsSL --max-time 25 -o /tmp/nexdo-live-design.css "https://get.nexdo.tech/assets/nexdo-design-system.css" && grep -q 'strict brand segmentation' /tmp/nexdo-live-design.css; then
+              if curl -fsSL --max-time 25 -o /tmp/nexdo-live-experience.js "https://get.nexdo.tech/assets/nexdo-experience.js" && grep -q 'nexdo-featured-image' /tmp/nexdo-live-experience.js; then
                 echo "Live theme and image resources verified."
                 exit 0
               fi
