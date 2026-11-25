@@ -86,3 +86,5 @@ html[data-theme] .nexdo-brand-featured .nexdo-flip-face:before{content:none!impo
 @media(prefers-reduced-motion:reduce){
  html[data-theme] .nexdo-flip-shell{transition:none!important}
 }
+/* Preserve search/filter state after app-card enhancement. */
+html[data-theme] .v-card.nexdo-brand-flip[hidden],html[data-theme] .flip-card.nexdo-brand-flip[hidden]{display:none!important}
