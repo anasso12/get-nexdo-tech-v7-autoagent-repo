@@ -1,0 +1,67 @@
+name: GET.NEXDO — Deploy UI and themes to Cloudflare
+on:
+  push:
+    paths:
+      - '.github/workflows/ui-deploy.yml'
+      - 'site/assets/nexdo-design-system.css'
+      - 'site/assets/nexdo-experience.js'
+      - 'site/assets/mobile-nav.js'
+  workflow_dispatch:
+concurrency:
+  group: get-nexdo-auto-publish
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  design-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      ENABLE_WORKER_DEPLOY: ${{ (vars.ENABLE_WORKER_DEPLOY == 'true' || secrets.ENABLE_WORKER_DEPLOY == 'true') && 'true' || 'false' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check shared experience and screen-verified publishing code
+        shell: bash
+        run: |
+          node --check site/assets/nexdo-experience.js
+          node --check site/assets/mobile-nav.js
+          python -m py_compile auto_agent/agent.py auto_agent/verticals.py auto_agent/real_images.py auto_agent/daily_quota_audit.py
+          python - <<'PY'
+          from pathlib import Path
+          css=Path('site/assets/nexdo-design-system.css').read_text()
+          js=Path('site/assets/nexdo-experience.js').read_text()
+          nav=Path('site/assets/mobile-nav.js').read_text()
+          assert 'strict brand segmentation' in css
+          assert 'html[data-theme="light"]{--accent:#1765ed' in css
+          assert 'html[data-theme="dark"]{--bg:#101114' in css
+          assert "el('img','nexdo-featured-image')" in js
+          assert '/assets/nexdo-design-system.css' in nav
+          assert '/assets/nexdo-experience.js' in nav
+          print('Design token, real featured-image, and shared header checks passed.')
+          PY
+      - name: Require owner-enabled Worker deployment
+        run: |
+          test "$ENABLE_WORKER_DEPLOY" = 'true'
+          test -n "$CLOUDFLARE_ACCOUNT_ID"
+          test -n "$CLOUDFLARE_API_TOKEN"
+      - name: Deploy existing nexdo Worker assets
+        run: npx --yes wrangler@4 deploy --config wrangler.jsonc
+      - name: Verify live design and theme resources
+        shell: bash
+        run: |
+          for attempt in 1 2 3 4 5; do
+            if curl -fsSL --max-time 25 "https://get.nexdo.tech/assets/nexdo-design-system.css" | grep -q 'strict brand segmentation'; then
+              if curl -fsSL --max-time 25 "https://get.nexdo.tech/assets/nexdo-experience.js" | grep -q 'nexdo-featured-image'; then
+                echo "Live theme and image resources verified."
+                exit 0
+              fi
+            fi
+            sleep 6
+          done
+          echo "Cloudflare did not return updated theme resources." >&2
+          exit 1
