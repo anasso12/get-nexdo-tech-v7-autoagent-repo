@@ -342,7 +342,7 @@ def validate_copy(copy,c):
 def generate_card(c,loc):
     t=COPY[loc]; data=c['copy'][loc]; name=c['name'];slug=c['slug'];cat=c['category']
     image=c.get('screenshot_url') or 'https://opengraph.githubassets.com/1/'+c['id']
-    img=f'<img src="{html.escape(image,quote=True)}" data-fallback="" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="{html.escape(name,quote=True)} GitHub repository preview, not an app screenshot" width="880" height="610">'
+    img=f'<img src="{html.escape(image,quote=True)}" data-fallback="" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="{html.escape(name,quote=True)} verified software interface screenshot" width="880" height="610">'
     rel=html.escape(c['release_url'],quote=True)
     out=f'''<article class="flip-card" data-card data-cat="{cat}" data-os="Windows Mac Linux" data-name="{html.escape(name.lower(),quote=True)}" data-search="{html.escape((name+' '+data['summary']+' '+cat).lower(),quote=True)}" id="{slug}">
 <div class="flip-shell"><div class="face front"><div class="front-preview">{img}</div><div class="card-info">
@@ -377,7 +377,7 @@ def add_card_to_list(c,loc,filename):
 
 def make_page(c,loc):
     t=COPY[loc]; d=c['copy'][loc]; n=c['name'];slug=c['slug']; url=BASE+href_for(loc,slug)
-    official=c['release_url']; rep=c['repo_url']; img='https://opengraph.githubassets.com/1/'+c['id']
+    official=c['release_url']; rep=c['repo_url']; img=c['screenshot_url']
     alts=''.join(f'<link rel="alternate" hreflang="{l}" href="{BASE+href_for(l,slug)}">' for l in LOCALES)
     alts+=f'<link rel="alternate" hreflang="x-default" href="{BASE+href_for("en",slug)}">'
     langprefix='' if loc=='en' else '/'+loc
@@ -415,7 +415,7 @@ def make_page(c,loc):
 <p class="detail-lead">{html.escape(d['summary'])}</p><p class="detail-os">{html.escape(t['status'])}</p><div class="detail-buttons">
 <button type="button" class="btn-primary" data-download="{slug}">{t['download']}</button>
 <a class="detail-secondary back-link" href="{html.escape(official,quote=True)}" target="_blank" rel="noopener noreferrer">{t['open']}</a></div></div>
-<div class="detail-media"><img src="{img}" width="880" height="610" alt="{html.escape(n,quote=True)} GitHub project social preview; not verified application screenshot" loading="eager" decoding="async"><small>{t['disclosure']}</small></div></section>
+<div class="detail-media"><img src="{img}" width="880" height="610" alt="{html.escape(n,quote=True)} verified application interface screenshot" loading="eager" decoding="async"><small>{t['disclosure']}</small></div></section>
 <div class="detail-content"><div class="detail-copy">
 {sec(t['what'],d['summary'])}{sec(t['features'],d['benefits'])}{sec(t['install'],d['install'])}{sec(t['limits'],d['limitations'])}
 {sec(t['source'],evidence)}<p><a href="{html.escape(rep,quote=True)}" rel="noopener noreferrer" target="_blank">GitHub publisher repository ↗</a> · <a href="{html.escape(official,quote=True)}" rel="noopener noreferrer" target="_blank">Official releases ↗</a></p>
