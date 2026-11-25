@@ -255,24 +255,25 @@ def fetch_readme(c):
         print('WARN no README for '+c['id']+': '+str(e)[:100]);return ''
 
 def official_readme_brand_art(c):
-    """Verify a real app logo/icon from the upstream publisher's own README.
-    Reject generic screenshots, GitHub social cards and unverified imagery.
+    """Select an actual app logo from the verified publisher's own README.
+
+    Return None when there is no attributable logo; never claim that a project
+    social image or a screenshot is an official brand asset.
     """
     try:
         obj=getjson('https://api.github.com/repos/'+c['id']+'/readme')
         source=base64.b64decode(obj['content']).decode('utf-8','replace')
-        images=re.findall(r'!\\[([^\\]]*)\\]\\(([^)]+)\\)',source)
-        images += [(m.group(1),m.group(2)) for m in
-                   re.finditer(r'<img[^>]*alt=["\\\']([^"\\\']*)["\\\'][^>]*src=["\\\']([^"\\\']+)',source,re.I)]
-        images += [(m.group(2),m.group(1)) for m in
-                   re.finditer(r'<img[^>]*src=["\\\']([^"\\\']+)["\\\'][^>]*alt=["\\\']([^"\\\']*)',source,re.I)]
+        images=re.findall(r'!\[([^\]]*)\]\(([^)]+)\)',source)
+        soup=BeautifulSoup(source,'html.parser')
+        images.extend((img.get('alt',''),img.get('src',''))
+                      for img in soup.find_all('img') if img.get('src'))
         readme_base=(obj.get('download_url') or '').rsplit('/',1)[0]+'/'
         for alt,url in images:
-            url=html.unescape(url.strip().split(' ')[0]).strip('<>')
-            name=(alt+' '+urllib.parse.urlsplit(url).path).lower()
-            if not re.search(r'logo|app[-_ ]icon|brand(?:ing)?|\\bicon\\b',name):
+            url=html.unescape(str(url).strip().split(' ')[0]).strip('<>')
+            name=(str(alt)+' '+urllib.parse.urlsplit(url).path).lower()
+            if not re.search(r'logo|app[-_ ]icon|brand(?:ing)?|\bicon\b',name):
                 continue
-            if re.search(r'screenshot|screen-shot|preview|interface|demo[-_ ]|main[-_ ]window|badge|social|avatar',name):
+            if re.search(r'screenshot|screen-shot|preview|interface|demo|main[-_ ]window|badge|social|avatar',name):
                 continue
             if url.startswith('http://'):
                 continue
@@ -285,7 +286,7 @@ def official_readme_brand_art(c):
             if not (host in ('raw.githubusercontent.com','github.com','user-images.githubusercontent.com')
                     or host.endswith('.githubusercontent.com')):
                 continue
-            if not re.search(r'\\.(png|jpe?g|webp)(?:\\?|$)',url,re.I):
+            if not re.search(r'\.(png|jpe?g|webp)(?:\?|$)',url,re.I):
                 continue
             try:
                 req=urllib.request.Request(url,headers={'User-Agent':USER_AGENT},method='HEAD')
@@ -294,11 +295,11 @@ def official_readme_brand_art(c):
                         continue
                 return url
             except Exception as e:
-                print('WARN brand artwork URL',c['id'],str(e)[:100],file=sys.stderr)
-                continue
+                print('WARN brand asset',c['id'],str(e)[:100],file=sys.stderr)
     except Exception as e:
         print('WARN brand artwork lookup',c['id'],str(e)[:120],file=sys.stderr)
     return None
+
 
 def write_copy(c):
     readme=fetch_readme(c)
