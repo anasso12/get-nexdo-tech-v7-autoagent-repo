@@ -75,3 +75,38 @@ html[data-theme=dark] .nexdo-offer-banner p{color:#d1bc96}
 @media(max-width:960px){.header .site-lang-dropdown{order:2}.header .nexdo-theme-toggle{order:3}.header .site-mobile-menu{order:4}.header .brand{order:1}.site-language-toggle,.site-menu-toggle{color:var(--ink)!important}.site-language-panel{right:100px!important}.nexdo-featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nexdo-featured-card{flex-wrap:wrap;gap:8px;padding:12px}.nexdo-featured-icon{width:45px;height:45px;border-radius:13px}.nexdo-featured-copy{flex:1 1 calc(100% - 55px)}.nexdo-featured-copy strong{font-size:13px}.nexdo-featured-card .nexdo-download-tag{margin-inline-start:auto}.nexdo-showcase{margin-top:10px;gap:20px}.nexdo-offer-banner{padding:17px}.nexdo-offer-banner p{font-size:11px}.nexdo-offer-banner>a{font-size:11px;padding:9px 11px}}
 @media(max-width:520px){.wrap{width:calc(100% - 28px)}.header .brand{font-size:clamp(14px,4vw,18px)!important}.header .brand:before{margin-inline-end:3px}.site-language-toggle{min-width:51px!important;height:40px!important;padding:4px 6px!important}.site-language-toggle svg{width:17px;height:17px}.nexdo-theme-toggle{width:38px;height:38px;min-width:38px}.site-menu-toggle{min-width:38px!important;padding:5px!important}.nexdo-featured-icon{width:42px;height:42px}.nexdo-featured-copy strong{font-size:12px}.nexdo-featured-copy span{font-size:10px}.nexdo-offer-banner{gap:8px}.nexdo-offer-banner strong{font-size:15px}.nexdo-offer-banner>a{padding:9px 10px;font-size:10px}.nexdo-trust-row{gap:4px}.nexdo-trust-row>div{padding:7px 2px}.nexdo-trust-row strong{font-size:12px}.nexdo-trust-row span{font-size:10px}.nexdo-trust-row svg{height:23px;width:23px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* V14 strict brand segmentation: LIGHT=BLUE ONLY; DARK=GOLD ONLY.
+   Applied last so historic CSS cannot reintroduce cross-theme accents. */
+html[data-theme="light"]{--accent:#1765ed;--accent-strong:#094ec6;--accent-soft:#e6f0ff;--accent-contrast:#fff;--hot:var(--accent);--gold:var(--accent);--n-blue:var(--accent);--n-shadow:0 10px 30px rgba(20,60,130,.09)}
+html[data-theme="dark"]{--bg:#101114;--panel:#191b20;--line:#33353a;--ink:#f6f1e5;--muted:#b8b3a9;--accent:#e8b84e;--accent-strong:#f6ce70;--accent-soft:#39301d;--accent-contrast:#111111;--hot:var(--accent);--gold:var(--accent);--n-blue:var(--accent);--mint:var(--accent);--n-shadow:0 10px 30px rgba(0,0,0,.32)}
+html[data-theme] .header .brand:before{background:linear-gradient(130deg,var(--accent),var(--accent-strong))!important;background-clip:text!important}
+html[data-theme] .header .brand small{color:var(--accent)!important}
+html[data-theme] .hero h1 span,html[data-theme] .hero .eyebrow,html[data-theme] .v-kicker,html[data-theme] .kicker,html[data-theme] .nexdo-home-sliders .home-category-eyebrow{color:var(--accent)!important}
+html[data-theme] .nexdo-showcase-head h2:before{background:var(--accent)!important}
+html[data-theme] .category-link.current,html[data-theme] .category-link:hover,html[data-theme] .nexdo-quick-tags a:first-child{background:var(--accent)!important;color:var(--accent-contrast)!important;border-color:var(--accent)!important}
+html[data-theme] .btn-primary,html[data-theme] .v-btn,html[data-theme] .locker-continue,html[data-theme] .nexdo-explore-all{background:var(--accent)!important;color:var(--accent-contrast)!important;box-shadow:0 8px 20px color-mix(in srgb,var(--accent) 18%,transparent)!important}
+html[data-theme] .nexdo-offer-banner{background:var(--accent-soft)!important;color:var(--ink)!important;border:1px solid var(--line)!important}
+html[data-theme] .nexdo-offer-banner p{color:var(--muted)!important}
+html[data-theme] .nexdo-offer-banner>a{background:var(--accent)!important;color:var(--accent-contrast)!important}
+html[data-theme] .nexdo-featured-card .nexdo-download-tag{color:var(--accent)!important;border-color:var(--accent)!important}
+html[data-theme] .nexdo-trust-row svg{stroke:var(--accent)!important}
+html[data-theme] .nexdo-featured-icon{background:var(--bg)!important;color:var(--accent)!important}
+html[data-theme] .site-menu-panel a[aria-current="page"],html[data-theme] .site-lang-options a[aria-current="page"]{color:var(--accent)!important}
+html[data-theme] .badge,html[data-theme] .v-count,html[data-theme] .hero-mini{border-color:var(--line)}
+html[data-theme] .flip-open,html[data-theme] .unlock-action,html[data-theme] .v-actions .v-btn{border-color:var(--accent)!important}
+html[data-theme] .flip-open:hover,html[data-theme] .unlock-action:hover{background:var(--accent)!important;color:var(--accent-contrast)!important}
+html[data-theme] .nexdo-home-sliders .home-category-view,html[data-theme] .nexdo-showcase-head a,html[data-theme] .v-more{color:var(--accent)!important}
+html[data-theme] .nexdo-featured-image{display:block;flex:none;width:100%;height:115px;object-fit:cover;object-position:center;border-radius:13px;background:var(--bg)}
+html[data-theme] .nexdo-featured-card{display:flex;flex-direction:column;align-items:stretch;gap:8px;overflow:hidden}
+html[data-theme] .nexdo-featured-card .nexdo-featured-copy{display:block;flex:1}
+html[data-theme] .nexdo-featured-card .nexdo-download-tag{align-self:flex-start;margin:0}
+html[data-theme] .front-preview img,html[data-theme] .detail-media img{object-fit:cover;object-position:top center}
+html[data-theme] .v-image img,html[data-theme] .v-detail-image img{object-fit:contain}
+html[data-theme="light"] body:before{background:radial-gradient(ellipse at 80% 6%,rgba(27,100,224,.09),transparent 42%)!important}
+html[data-theme="dark"] body:before{background:radial-gradient(ellipse at 80% 6%,rgba(224,176,69,.09),transparent 42%)!important}
+html[data-theme="dark"] .hero,html[data-theme="dark"] .v-hero{background:radial-gradient(circle at 80% 9%,rgba(221,175,69,.12),transparent 48%),linear-gradient(140deg,#18191b,#111215)!important}
+html[data-theme="dark"] .nexdo-home-sliders .hero{background:radial-gradient(circle at 70% 12%,rgba(225,177,73,.08),transparent 40%)!important;border-bottom:1px solid var(--line)}
+html[data-theme="dark"] .site-menu-panel,html[data-theme="dark"] .site-language-panel,html[data-theme="dark"] .nexdo-desktop-more-panel{background:#202125!important}
+html[data-theme="dark"] .nexdo-featured-image{filter:none}
+@media(max-width:960px){html[data-theme] .nexdo-featured-image{height:95px}html[data-theme] .nexdo-featured-card{padding:10px;gap:7px}}
