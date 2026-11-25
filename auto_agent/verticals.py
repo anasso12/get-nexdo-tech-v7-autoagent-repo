@@ -32,7 +32,7 @@ DATE=datetime.now(ZoneInfo('Africa/Casablanca')).date().isoformat()
 LOCALES=('en','fr','ar')
 KINDS=('mobile','games')
 MAX_DAILY=10
-# Daily publication targets are per vertical; first-party Apple artwork is preferred over screenshots.
+# Daily publication targets are per vertical; official App Store logos are the card source of truth.
 UA='GET-NEXDO-Discovery/2.0 (public app catalog; respectful API client)'
 GHHEAD={'User-Agent':UA,'Accept':'application/vnd.github+json'}
 if os.environ.get('GH_TOKEN'):
