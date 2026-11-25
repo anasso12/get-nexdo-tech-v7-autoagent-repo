@@ -91,6 +91,7 @@ menu.append(menuButton,panel);root.append(language,menu);
 // Shared design system is loaded once for every existing and future page, including generated catalogs.
 if(!document.querySelector('link[data-nexdo-design]')){
  const style=document.createElement('link');style.rel='stylesheet';style.href='/assets/nexdo-design-system.css';style.dataset.nexdoDesign='1';document.head.appendChild(style);
+ const flat=document.createElement('link');flat.rel='stylesheet';flat.href='/assets/nexdo-flat-glass.css';flat.dataset.nexdoFlatGlass='1';document.head.appendChild(flat);
 }
 if(!document.querySelector('script[data-nexdo-experience]')){
  const experience=document.createElement('script');experience.src='/assets/nexdo-experience.js';experience.dataset.nexdoExperience='1';document.head.appendChild(experience);
