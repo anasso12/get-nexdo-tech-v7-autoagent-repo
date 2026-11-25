@@ -99,6 +99,7 @@ jobs:
           git add auto_agent/state/
           if ! git diff --cached --quiet; then
             git commit -m "auto: save discovery queue $(date -u +%F)"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
       - name: Discover or publish verified apps
@@ -148,6 +149,7 @@ jobs:
             echo 'changed=false' >> "$GITHUB_OUTPUT"
           else
             git commit -m "auto: ${{ steps.choose.outputs.mode }} apps $(date -u +%F)"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
             git push origin "HEAD:${GITHUB_REF_NAME}"
             echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi
