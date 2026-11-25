@@ -73,6 +73,7 @@ jobs:
           git add auto_agent/state/
           if ! git diff --cached --quiet; then
             git commit -m "auto: queue mobile apps and games"
+            git pull --rebase origin "$GITHUB_REF_NAME"
             git push origin "HEAD:$GITHUB_REF_NAME"
           fi
       - name: Write 10 mobile AI and chat pages
@@ -153,6 +154,7 @@ jobs:
             echo 'changed=false' >> "$GITHUB_OUTPUT"
           else
             git commit -m "auto: mobile and browser game catalog"
+            git pull --rebase origin "$GITHUB_REF_NAME"
             git push origin "HEAD:$GITHUB_REF_NAME"
             echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi
