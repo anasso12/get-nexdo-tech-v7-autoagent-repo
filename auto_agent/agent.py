@@ -544,24 +544,26 @@ def main():
     if not state.exists():
         print('No discovery queue yet; safe no-op');return
     document=json.loads(state.read_text());already=set(document.get('published',[]))
+    failed=document.setdefault('failures',{})
     for c in document['queue']:
-        if c['slug'] in already:continue
+        if c['slug'] in already or c['slug'] in failed:continue
         if c['slug'] in known_slugs():
             print('Already published:',c['slug']);document['published'].append(c['slug']);break
         try:
             publish(c)
         except Exception as e:
-            print('ERROR publishing '+c['slug']+': '+str(e),file=sys.stderr)
-            # Do not mark published. A later scheduled run may retry; do not silently create thin pages.
-            document.setdefault('failures',{})[c['slug']]=str(e)[:180]
+            msg=str(e)[:180]
+            print('ERROR publishing '+c['slug']+': '+msg,file=sys.stderr)
+            failed[c['slug']]=msg
             state.write_text(json.dumps(document,ensure_ascii=False,indent=2),encoding='utf8')
-            raise
-        else:
-            document['published'].append(c['slug'])
-            document.setdefault('failures',{}).pop(c['slug'],None)
-            print('Published:',c['name'],'in en/fr/ar')
+            if any(code in msg for code in ('429','401','403','quota','GEMINI_API_KEY')):
+                raise  # Retriable credential/quota blocker: stop batch safely.
+            continue # Skip an ineligible app and keep looking; never fabricate a screenshot.
+        document['published'].append(c['slug'])
+        failed.pop(c['slug'],None)
+        print('Published:',c['name'],'in en/fr/ar')
         break
-    else: print('All candidates already published')
+    else: print('No remaining eligible candidates for today')
     state.write_text(json.dumps(document,ensure_ascii=False,indent=2),encoding='utf8')
 
 if __name__=='__main__':main()
