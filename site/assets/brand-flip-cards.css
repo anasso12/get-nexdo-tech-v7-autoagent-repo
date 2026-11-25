@@ -88,3 +88,7 @@ html[data-theme] .nexdo-brand-featured .nexdo-flip-face:before{content:none!impo
 }
 /* Preserve search/filter state after app-card enhancement. */
 html[data-theme] .v-card.nexdo-brand-flip[hidden],html[data-theme] .flip-card.nexdo-brand-flip[hidden]{display:none!important}
+
+/* Disable all hover-only styling; color change belongs only to explicit mode. */
+html[data-theme] .nexdo-brand-flip:hover,html[data-theme] .nexdo-brand-featured:hover{border-color:var(--glass-stroke)!important;background:var(--glass-body)!important;transition:none!important}
+html[data-theme] .nexdo-brand-flip .nexdo-flip-image,html[data-theme] .nexdo-brand-featured .nexdo-flip-image{transition:none!important}
