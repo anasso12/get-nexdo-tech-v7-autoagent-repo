@@ -131,6 +131,9 @@ jobs:
           else
             python auto_agent/agent.py --mode "$MODE"
           fi
+      - name: Replace generic GitHub social cards with verified software interface screenshots
+        if: steps.choose.outputs.mode == 'publish' || steps.choose.outputs.mode == 'publish_today'
+        run: python auto_agent/real_images.py --max-projects 120
       - name: Normalize shared header and optional locker across all pages
         run: python auto_agent/normalize_site.py
       - name: Commit generated site and queue changes
