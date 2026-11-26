@@ -177,9 +177,9 @@ jobs:
           curl -fsSL --max-time 35 -o /tmp/nexdo-platform.css 'https://get.nexdo.tech/assets/platform-downloads.css'
           grep -q 'nexdo-platform-grid' /tmp/nexdo-platform.css
           grep -q 'nexdo-platform-grid' /tmp/nexdo-blender.html
-          grep -q 'Download Windows' /tmp/nexdo-blender.html
-          grep -q 'Download Linux' /tmp/nexdo-blender.html
-          grep -q 'Download Play Store' /tmp/nexdo-whatsapp.html
+          grep -q 'data-platform="windows"' /tmp/nexdo-blender.html
+          grep -q 'data-platform="linux"' /tmp/nexdo-blender.html
+          grep -q 'data-platform="android"' /tmp/nexdo-whatsapp.html
           grep -q 'nexdo-download-below-art' /tmp/nexdo-whatsapp.html
           grep -q 'nexdo-download-below-art' /tmp/nexdo-blender.html
           grep -q 'data-related-apps="v2"' /tmp/nexdo-whatsapp.html
