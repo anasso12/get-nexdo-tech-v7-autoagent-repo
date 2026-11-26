@@ -88,7 +88,7 @@ function catalogRoute(file,url,selector){
  const card=el.closest('.flip-card,.v-card');
  assert(card,file+' action not in catalog card');
  const detail=card.querySelector('.app-detail-link[href],.v-card-intro h2 a[href],h2 a[href]');
- assert(detail&&/^\\/(?:fr\\/|ar\\/)?(?:apps|mobile\\/apps|games\\/apps)\\//.test(new URL(detail.href).pathname),file+' missing same-site detail destination');
+ assert(detail&&/^\/(?:fr\/|ar\/)?(?:apps|mobile\/apps|games\/apps)\//.test(new URL(detail.href).pathname),file+' missing same-site detail destination');
  const click=new w.MouseEvent('click',{bubbles:true,cancelable:true,button:0});
  el.dispatchEvent(click);
  assert(click.defaultPrevented,file+' must route catalog download internally');
