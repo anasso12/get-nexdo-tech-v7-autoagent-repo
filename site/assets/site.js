@@ -55,6 +55,13 @@ function filter(){
    for(const c of group)track.append(c);
    left.addEventListener('click',()=>track.scrollBy({left:-track.clientWidth*.96,behavior:'smooth'}));
    right.addEventListener('click',()=>track.scrollBy({left:track.clientWidth*.96,behavior:'smooth'}));
+   let drag=null,suppressUntil=0;
+   track.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button!==0)return;drag={id:e.pointerId,x:e.clientX,left:track.scrollLeft,moved:false}});
+   track.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;const delta=e.clientX-drag.x;if(!drag.moved&&Math.abs(delta)>7){drag.moved=true;track.setPointerCapture?.(e.pointerId);track.classList.add('is-dragging')}if(drag.moved){e.preventDefault();track.scrollLeft=drag.left-delta}});
+   const endDrag=()=>{if(drag?.moved)suppressUntil=Date.now()+350;drag=null;track.classList.remove('is-dragging')};
+   track.addEventListener('pointerup',endDrag);track.addEventListener('pointercancel',endDrag);track.addEventListener('lostpointercapture',endDrag);
+   track.addEventListener('click',e=>{if(Date.now()<suppressUntil){e.preventDefault();e.stopImmediatePropagation()}},true);
+   track.addEventListener('dragstart',e=>e.preventDefault());
    section.append(head,track);fragment.append(section);
   }
   list.replaceChildren(fragment);

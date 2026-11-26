@@ -5,6 +5,8 @@ const header=document.querySelector('.header');
 const root=header?.querySelector('.nav,.v-head');
 if(!header||!root)return;
 window.__nexdoMobileNavReady=true;
+const syncHeader=()=>header.classList.toggle('nexdo-header-scrolled',window.scrollY>8);
+window.addEventListener('scroll',syncHeader,{passive:true});syncHeader();
 const locale=['fr','ar'].includes((document.documentElement.lang||'en').slice(0,2))?document.documentElement.lang.slice(0,2):'en';
 const words={
  en:{menu:'Menu',close:'Close menu',language:'Language',explore:'Explore GET.NEXDO',categories:'Categories',pc:'PC Apps',mobile:'Mobile Apps',games:'Games',latest:'Latest PC',security:'Security',productivity:'Productivity',creative:'Creative',utilities:'Utilities',developer:'Developer',disclosure:'About & Disclosure',browse:'Browse software and tools'},

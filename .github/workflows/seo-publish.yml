@@ -5,6 +5,9 @@ on:
       - 'auto_agent/seo_enhance.py'
       - 'auto_agent/page_quality.py'
       - 'auto_agent/hero_motion.py'
+      - 'auto_agent/latest_featured.py'
+      - 'auto_agent/site_policies.py'
+      - 'site/assets/consent.js'
       - 'auto_agent/catalog_metrics.py'
       - 'auto_agent/platform_marquee.py'
       - 'site/assets/page-quality.css'
@@ -42,7 +45,9 @@ jobs:
         run: git pull --ff-only origin "$GITHUB_REF_NAME"
       - name: Compile and run SEO enhancer across full site
         run: |
-          python -m py_compile auto_agent/seo_enhance.py auto_agent/normalize_site.py
+          python -m py_compile auto_agent/seo_enhance.py auto_agent/normalize_site.py auto_agent/latest_featured.py
+          node --check site/assets/nexdo-experience.js
+          node --check site/assets/site.js
           python auto_agent/seo_enhance.py
       - name: Validate category snippets, image alt, real structured data and canonical
         run: |

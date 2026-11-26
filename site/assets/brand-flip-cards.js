@@ -65,7 +65,7 @@ function bind(card,name){
  card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-pressed','false');
  card.setAttribute('aria-label',lang.show+' '+name);
  card.addEventListener('pointerenter',event=>{
-  if(finePointer.matches && event.pointerType==='mouse')setFlip(card,true);
+  if(finePointer.matches && event.pointerType==='mouse' && !event.buttons && !card.closest('.home-category-track.is-dragging'))setFlip(card,true);
  });
  card.addEventListener('pointerleave',event=>{
   if(finePointer.matches && event.pointerType==='mouse')setFlip(card,false);
@@ -122,7 +122,7 @@ function buildVertical(card){
 function enhance(){
  document.querySelectorAll('.flip-card[data-card]').forEach(buildPC);
  document.querySelectorAll('.v-card').forEach(buildVertical);
- const featured=document.querySelectorAll('.nexdo-featured-card:not([data-brand-flip])');
+ const featured=document.querySelectorAll('.nexdo-featured-card:not(.nexdo-featured-direct):not([data-brand-flip])');
  for(const card of featured){
   const image=card.querySelector('img'),name=card.querySelector('strong')?.textContent;
   if(!image||!name)continue;

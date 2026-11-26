@@ -48,22 +48,16 @@ const isHome=/^\/(?:(?:fr|ar)\/)?(?:index\.html)?$/.test(location.pathname);
 if(!isHome)return;
 const hero=document.querySelector('main .hero');if(!hero||document.querySelector('.nexdo-showcase'))return;
 const section=document.createElement('section');section.className='wrap nexdo-showcase';section.setAttribute('aria-label',t.featured);
-const links=[
- {name:'Visual Studio Code',description:{en:'Code editor for developers',fr:'Éditeur de code',ar:'محرر برمجي للمطورين'},slug:'visual-studio-code',image:'https://www.google.com/s2/favicons?domain=code.visualstudio.com&sz=256'},
- {name:'7-Zip',description:{en:'File compression & extraction',fr:'Compression de fichiers',ar:'ضغط وفك الملفات'},slug:'7-zip',image:'https://www.google.com/s2/favicons?domain=7-zip.org&sz=256'},
- {name:'Blender',description:{en:'3D modeling & animation',fr:'Modélisation et animation 3D',ar:'تصميم وتحريك ثلاثي الأبعاد'},slug:'blender',image:'https://www.google.com/s2/favicons?domain=blender.org&sz=256'},
- {name:'Bitwarden',description:{en:'Password manager',fr:'Gestionnaire de mots de passe',ar:'مدير كلمات المرور'},slug:'bitwarden',image:'https://www.google.com/s2/favicons?domain=bitwarden.com&sz=256'}
-];
+let links=[];try{links=JSON.parse(document.getElementById('nexdo-latest-data')?.textContent||'[]')}catch{}
 function el(tag,cls,text){const node=document.createElement(tag);if(cls)node.className=cls;if(text!=null)node.textContent=text;return node}
 const heading=el('div','nexdo-showcase-head'),h2=el('h2',null,t.featured),all=el('a',null,t.view+' →');all.href='#library';const intro=el('div','nexdo-featured-intro');
-const subtitles={en:'Hand-picked desktop software with official sources and quick access.',fr:'Des logiciels sélectionnés, des sources officielles et un accès rapide.',ar:'برامج مختارة بعناية، ومصادر رسمية ووصول سريع.'};
+const subtitles={en:'The latest nine apps and games published in our directory.',fr:'Les neuf dernières applications et jeux publiés dans notre annuaire.',ar:'أحدث تسعة تطبيقات وألعاب منشورة في دليلنا.'};
 intro.append(h2,el('p','nexdo-featured-subtitle',subtitles[lang]));heading.append(intro,all);
 const grid=el('div','nexdo-featured-grid');
 for(const app of links){
- const a=el('a','nexdo-featured-card');a.href=base+'/apps/'+app.slug+'/';a.setAttribute('aria-label',app.name+' — '+t.download);
+ const a=el('a','nexdo-featured-card nexdo-featured-direct');a.href=app.href;a.setAttribute('aria-label',app.name+' — '+t.download);
  const icon=el('img','nexdo-featured-image');icon.src=app.image;icon.alt=app.name+' official website brand icon';icon.loading='lazy';icon.decoding='async';icon.addEventListener('error',()=>{icon.removeAttribute('src');icon.alt=app.name+' preview unavailable';},{once:true});
- const copy=el('span','nexdo-featured-copy');copy.append(el('strong',null,app.name),el('span',null,app.description[lang]));
- const action=el('span','nexdo-download-tag','↓ '+t.download);a.append(icon,copy,action);grid.append(a);
+ const copy=el('span','nexdo-featured-copy');copy.append(el('strong',null,app.name));a.append(icon,copy);grid.append(a);
 }
 const banner=el('div','nexdo-offer-banner'),copy=el('div'),title=el('strong',null,'🎁  '+t.deal),description=el('p',null,t.offerDesc),offer=el('a',null,t.offerAction+' →');
 offer.href=base+'/disclosure.html';copy.append(title,description);banner.append(copy,offer);
