@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - 'auto_agent/detail_artwork.py'
+      - 'auto_agent/platform_downloads.py'
+      - 'site/assets/platform-downloads.css'
       - 'site/assets/detail-artwork.css'
       - '.github/workflows/detail-artwork-deploy.yml'
   workflow_dispatch:
@@ -37,6 +39,8 @@ jobs:
         run: |
           python -m py_compile auto_agent/detail_artwork.py
           python auto_agent/detail_artwork.py
+          python -m py_compile auto_agent/platform_downloads.py
+          python auto_agent/platform_downloads.py
       - name: Audit app detail images, positions, alt tags and unique sources
         run: |
           python - <<'PY'
@@ -64,6 +68,25 @@ jobs:
                 if not img or not img.get('alt'):bad+=1
           print('PC detail pages:',pc,'Mobile/Game detail pages:',mobile,'Errors:',bad)
           assert pc>250 and mobile>200 and bad==0
+          examples=[
+            ('site/apps/blender/index.html',3,{'windows','mac','linux'}),
+            ('site/apps/7-zip/index.html',1,{'windows'}),
+            ('site/mobile/apps/whatsapp-310633997/index.html',2,{'ios','android'}),
+            ('site/games/apps/candywrapper-harmonyhoney/index.html',1,{'browser'})
+          ]
+          for filename,count,want in examples:
+            page=BeautifulSoup(Path(filename).read_text(encoding='utf-8'),'html.parser')
+            grid=page.select_one('.nexdo-platform-grid')
+            assert grid is not None,filename
+            buttons=grid.select('a.nexdo-platform-download[data-nexdo-official][href]')
+            got={a['data-platform'] for a in buttons}
+            assert len(buttons)==count and got==want,(filename,got,want)
+            assert all(a['href'].startswith('https://') for a in buttons)
+          css=Path('site/assets/platform-downloads.css').read_text(encoding='utf-8')
+          assert 'data-count="3"' in css and 'repeat(3,minmax(0,1fr))' in css
+          assert 'data-count="4"' in css and 'repeat(2,minmax(0,1fr))' in css
+          assert 'max-width:700px' in css
+          print('Platform CTA audit: Blender 3, 7-Zip 1, WhatsApp 2, browser game 1; layout CSS passed')
           PY
       - name: Commit refreshed content
         id: commit
@@ -83,7 +106,7 @@ jobs:
           test -n "$CLOUDFLARE_API_TOKEN"
       - name: Deploy app pages and detail CSS
         run: npx --yes wrangler@4 deploy --config wrangler.jsonc
-      - name: Verify live individual detail images
+      - name: Verify live individual detail images and platform downloads
         shell: bash
         run: |
           curl -fsSL --max-time 35 -o /tmp/nexdo-blender.html 'https://get.nexdo.tech/apps/blender/'
@@ -93,4 +116,10 @@ jobs:
           grep -q 's2/favicons?domain=' /tmp/nexdo-blender.html
           grep -q 'is1-ssl.mzstatic.com' /tmp/nexdo-whatsapp.html
           grep -q 'grid-template-columns' /tmp/nexdo-detail.css
-          echo 'Live per-application images and left-side detail layout verified'
+          curl -fsSL --max-time 35 -o /tmp/nexdo-platform.css 'https://get.nexdo.tech/assets/platform-downloads.css'
+          grep -q 'nexdo-platform-grid' /tmp/nexdo-platform.css
+          grep -q 'nexdo-platform-grid' /tmp/nexdo-blender.html
+          grep -q 'Download Windows' /tmp/nexdo-blender.html
+          grep -q 'Download Linux' /tmp/nexdo-blender.html
+          grep -q 'Download Play Store' /tmp/nexdo-whatsapp.html
+          echo 'Live artwork and verified platform download buttons passed'
