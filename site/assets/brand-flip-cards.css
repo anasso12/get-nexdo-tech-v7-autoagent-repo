@@ -150,3 +150,44 @@ html[data-theme] :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexdo-flip-back .
   padding-bottom:73px!important;
  }
 }
+
+
+/* V26: rounded clipping on both flip faces; no gold or blue perimeter. */
+html[data-theme] body :is(.nexdo-brand-flip,.nexdo-brand-featured),
+html[data-theme] body :is(.nexdo-brand-flip,.nexdo-brand-featured):is(:hover,:active){
+ --glass-stroke:transparent;
+ border:0!important;outline-offset:3px;
+ border-radius:20px!important;overflow:hidden!important;
+ box-shadow:none!important;
+ clip-path:inset(0 round 20px);
+ padding:0!important;
+}
+html[data-theme] body :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexdo-flip-shell{
+ border-radius:inherit!important;min-width:0!important;min-height:0!important;
+}
+html[data-theme] body :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexdo-flip-face{
+ border-radius:20px!important;overflow:hidden!important;border:0!important;
+ clip-path:inset(0 round 20px);
+}
+html[data-theme] body :is(.nexdo-brand-flip,.nexdo-brand-featured) :is(.nexdo-flip-image,.nexdo-flip-veil){
+ border-radius:inherit!important;overflow:hidden!important;border:0!important;
+}
+html[data-theme] body :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexdo-flip-image{
+ box-sizing:border-box!important;min-width:0!important;min-height:0!important;
+ padding:14px 18px 40px!important;
+}
+html[data-theme] body :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexdo-flip-back .nexdo-flip-image{padding-bottom:77px!important}
+html[data-theme] body :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexdo-brand-img{
+ box-sizing:border-box!important;min-width:0!important;min-height:0!important;
+ width:auto!important;height:auto!important;max-width:100%!important;max-height:100%!important;
+ object-fit:contain!important;flex:0 1 auto!important;align-self:center!important;
+}
+html[data-theme] body :is(.nexdo-brand-flip,.nexdo-brand-featured):focus-visible{
+ outline:none!important;box-shadow:inset 0 0 0 2px var(--accent)!important;
+}
+@media(max-width:520px){
+ html[data-theme] body :is(.nexdo-brand-flip,.nexdo-brand-featured){border-radius:17px!important;clip-path:inset(0 round 17px)}
+ html[data-theme] body :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexdo-flip-face{border-radius:17px!important;clip-path:inset(0 round 17px)}
+ html[data-theme] body :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexdo-flip-image{padding:12px 12px 35px!important}
+ html[data-theme] body :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexdo-flip-back .nexdo-flip-image{padding-bottom:73px!important}
+}
