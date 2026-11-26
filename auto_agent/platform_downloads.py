@@ -23,16 +23,29 @@ VERIFIED_ANDROID={
 WORDS={
  'en':{'windows':'Download Windows','mac':'Download macOS','linux':'Download Linux',
        'ios':'Download iPhone','android':'Download Play Store','browser':'Play in browser',
-       'publisher':'Publisher downloads','note':'Official publisher page: choose the installer for your platform.'},
+       'publisher':'Publisher downloads','microsoft':'Microsoft Store','note':'Official publisher page: choose the installer for your platform.'},
  'fr':{'windows':'Télécharger Windows','mac':'Télécharger macOS','linux':'Télécharger Linux',
        'ios':'Télécharger iPhone','android':'Télécharger Play Store','browser':'Jouer dans le navigateur',
-       'publisher':"Page de l’éditeur",'note':"Choisissez la version adaptée sur le site officiel de l’éditeur."},
+       'publisher':"Page de l’éditeur",'microsoft':'Microsoft Store','note':"Choisissez la version adaptée sur le site officiel de l’éditeur."},
  'ar':{'windows':'تحميل Windows','mac':'تحميل macOS','linux':'تحميل Linux',
        'ios':'تحميل iPhone','android':'تحميل Play Store','browser':'اللعب عبر المتصفح',
-       'publisher':'التحميل من المطور','note':'اختر النسخة المناسبة لجهازك من الموقع الرسمي للمطور.'},
+       'publisher':'التحميل من المطور','microsoft':'Microsoft Store','note':'اختر النسخة المناسبة لجهازك من الموقع الرسمي للمطور.'},
 }
-ICONS={'windows':'⊞','mac':'⌘','linux':'🐧','ios':'','android':'▶','browser':'↗','publisher':'↓'}
-OS_ORDER=('windows','mac','linux','android','ios')
+BADGES={
+ 'ios':'https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83',
+ 'android':'https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png',
+ 'microsoft':'https://get.microsoft.com/images/en-us%20dark.svg',
+}
+# Simple Icons supply recognizable vendor marks only for generic publisher downloads.
+# These are NOT represented as Microsoft Store or App Store purchases.
+PLATFORM_MARKS={
+ 'windows':'https://cdn.simpleicons.org/windows11/FFFFFF',
+ 'mac':'https://cdn.simpleicons.org/apple/FFFFFF',
+ 'linux':'https://cdn.simpleicons.org/linux/FFFFFF',
+ 'browser':'',
+ 'publisher':'',
+}
+
 def valid_https(url):
     try:
         p=urlparse(url)
@@ -47,14 +60,38 @@ def link(soup,platform,url,name,locale):
     a['target']='_blank'
     a['rel']='noopener noreferrer'
     a['aria-label']=WORDS[locale][platform]+' — '+name
-    icon=soup.new_tag('span')
-    icon['class']=['nexdo-platform-icon']
-    icon['aria-hidden']='true'
-    icon.string=ICONS[platform]
-    label=soup.new_tag('span')
-    label.string=WORDS[locale][platform]
-    a.append(icon);a.append(label)
+    if platform in BADGES:
+        a['class'].append('nexdo-official-store-badge')
+        image=soup.new_tag('img',src=BADGES[platform])
+        image['class']=['nexdo-official-badge-img']
+        image['alt']=WORDS[locale][platform]
+        image['loading']='eager'
+        image['decoding']='async'
+        image['referrerpolicy']='no-referrer'
+        image['width']='180'
+        image['height']='54'
+        a.append(image)
+    else:
+        a['class'].append('nexdo-publisher-badge')
+        mark=PLATFORM_MARKS.get(platform)
+        if mark:
+            image=soup.new_tag('img',src=mark)
+            image['class']=['nexdo-platform-brand-mark']
+            image['alt']=''
+            image['aria-hidden']='true'
+            image['loading']='lazy'
+            image['width']='28'
+            image['height']='28'
+            a.append(image)
+        text=soup.new_tag('span')
+        text['class']=['nexdo-platform-label']
+        small=soup.new_tag('small')
+        small.string={'en':'DOWNLOAD FOR','fr':'TÉLÉCHARGER POUR','ar':'تحميل لنظام'}.get(locale,'DOWNLOAD FOR')
+        main=soup.new_tag('strong')
+        main.string=WORDS[locale][platform].replace('Download ','').replace('Télécharger ','').replace('تحميل ','')
+        text.append(small);text.append(main);a.append(text)
     return a
+
 
 def normalize_name(v):
     return re.sub(r'[^a-z0-9]+',' ',v.lower()).strip()
@@ -98,6 +135,8 @@ def run_pc(soup,locale):
     if 'windows' in stated:links.append(('windows',url))
     if 'macos' in stated or 'mac os' in stated:links.append(('mac',url))
     if 'linux' in stated:links.append(('linux',url))
+    if urlparse(url).hostname in {'apps.microsoft.com','www.microsoft.com'} and ('/store/' in urlparse(url).path or urlparse(url).hostname=='apps.microsoft.com'):
+        links=[('microsoft',url)]
     if not links:links=[('publisher',url)]
     for b in main.select('button[data-download]'):b.decompose()
     official['class']=['back-link','nexdo-publisher-source']
