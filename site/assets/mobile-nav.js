@@ -33,14 +33,15 @@ const words={
  ar:{menu:'القائمة',close:'إغلاق القائمة',language:'اللغة',explore:'استكشف GET.NEXDO',categories:'الأقسام',pc:'برامج الكمبيوتر',mobile:'تطبيقات الجوال',games:'الألعاب',latest:'أحدث برامج الكمبيوتر',security:'الأمان',productivity:'الإنتاجية',creative:'الإبداع',utilities:'الأدوات',developer:'البرمجة',disclosure:'حول الموقع والإفصاح',browse:'تصفح البرامج والأدوات'}
 };
 const w=words[locale];
-const primary=[['mobile','/mobile/'],['games','/games/'],['pc','/index.html'],['latest','/latest/']];
+const primary=[['mobile','/mobile/'],['games','/games/'],['latest','/latest/']];
 const categories=[['security','/security-tools.html'],['productivity','/productivity-apps.html'],['creative','/creative-software.html'],['utilities','/system-utilities.html'],['developer','/developer-tools.html']];
 const extra=['disclosure','/disclosure.html'];
 const prefix=l=>l==='en'?'':'/'+l;
 const full=(path,l=locale)=>prefix(l)+path;
+// The brand is the sole primary home link, in the current language.
+const brand=root.querySelector('a.brand');if(brand)brand.href=full('/');
 const current=location.pathname.replace(/^\/(?:fr|ar)(?=\/)/,'');
 function active(key){
- if(key==='pc')return current==='/'||current==='/index.html'||current.startsWith('/apps/');
  if(key==='mobile'||key==='games')return current==='/'+key+'/'||current.startsWith('/'+key+'/apps/');
  if(key==='latest')return current.startsWith('/latest/');
  const match=[...categories,extra].find(e=>e[0]===key);
