@@ -184,7 +184,7 @@ jobs:
         if: (steps.commit.outputs.changed == 'true' || github.event_name == 'push') && env.ENABLE_WORKER_DEPLOY == 'true'
         run: |
           for path in mobile/ games/ fr/mobile/ ar/mobile/ fr/games/ ar/games/; do
-            curl --retry 4 --retry-delay 3 --retry-all-errors --fail --silent --show-error -L "https://get.nexdo.tech/$path" | grep -q 'GET.NEXDO'
+            curl --retry 4 --retry-delay 3 --retry-all-errors --fail --silent --show-error -L "https://nexdo.tech/$path" | grep -q 'GET.NEXDO'
           done
       - name: Test live mobile navigation assets and locale pages
         if: env.ENABLE_WORKER_DEPLOY == 'true'
@@ -194,7 +194,7 @@ jobs:
           import json,time,urllib.request
           from pathlib import Path
           from bs4 import BeautifulSoup
-          base='https://get.nexdo.tech'
+          base='https://nexdo.tech'
           def get(path):
               for attempt in range(5):
                   try:

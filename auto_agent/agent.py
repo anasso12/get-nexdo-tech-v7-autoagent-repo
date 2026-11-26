@@ -27,7 +27,7 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / 'site'
 STATE = ROOT / 'auto_agent' / 'state'
-BASE = 'https://get.nexdo.tech'
+BASE = 'https://nexdo.tech'
 TIMEZONE = ZoneInfo('Africa/Casablanca')
 DATE = datetime.now(TIMEZONE).date().isoformat()
 MODEL = os.environ.get('GEMINI_MODEL', 'gemini-3.1-flash-lite')

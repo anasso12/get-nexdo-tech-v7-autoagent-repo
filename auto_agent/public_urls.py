@@ -6,7 +6,7 @@ import json,re,sys,xml.etree.ElementTree as ET
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 SITE=ROOT/'site'
-BASE='https://get.nexdo.tech'
+BASE='https://nexdo.tech'
 def public_map(site=SITE):
     fixed=json.loads((ROOT/'auto_agent/public-url-map.json').read_text())
     occupied={'/'+p.parent.relative_to(site).as_posix()+'/' for k in ('mobile','games') for p in (site/k/'apps').glob('*/index.html')}
@@ -53,11 +53,13 @@ def write_search_indexes(mapping):
         target.write_text(json.dumps(entries,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
 
 def stage():
+    from migrate_domain import migrate
+    migrate()
     mapping=public_map()
     if not mapping:raise RuntimeError('No numeric routes found; deploy only from source checkout')
     # Replace only site-relative or same-origin URL paths, never publisher URLs.
     keys=sorted((p.rstrip('/') for p in mapping),key=len,reverse=True)
-    rx=re.compile(r'(?<![A-Za-z0-9_./-])(?P<origin>https://get\.nexdo\.tech)?(?P<path>'+ '|'.join(map(re.escape,keys))+r')(?P<tail>/index\.html|/)?(?=$|[\s"\'<>?#),;])')
+    rx=re.compile(r'(?<![A-Za-z0-9_./-])(?P<origin>https://nexdo\.tech)?(?P<path>'+ '|'.join(map(re.escape,keys))+r')(?P<tail>/index\.html|/)?(?=$|[\s"\'<>?#),;])')
     def rewrite(text):
         return rx.sub(lambda m:(m['origin'] or '')+mapping[m['path']+'/'],text)
     rules=[]

@@ -14,7 +14,7 @@ function page(file,url){
   errors.push(file+' '+err.message);
  });
  return new JSDOM(fs.readFileSync(file,'utf8'),{
-  url:'https://get.nexdo.tech'+url,runScripts:'outside-only',virtualConsole
+  url:'https://nexdo.tech'+url,runScripts:'outside-only',virtualConsole
  });
 }
 const navCases=[

@@ -25,8 +25,8 @@ jobs:
           for path in / /latest/ /sitemap.xml; do
             name="$(printf '%s' "$path" | sed 's#^/##;s#/$##;s#/#_#g')"
             test -n "$name" || name=home
-            echo "CHECK https://get.nexdo.tech$path"
-            curl --retry 3 --retry-delay 3 --retry-all-errors --connect-timeout 10 --max-time 30 --fail --silent --show-error --location "https://get.nexdo.tech$path" --output "/tmp/get-nexdo-smoke/$name"
+            echo "CHECK https://nexdo.tech$path"
+            curl --retry 3 --retry-delay 3 --retry-all-errors --connect-timeout 10 --max-time 30 --fail --silent --show-error --location "https://nexdo.tech$path" --output "/tmp/get-nexdo-smoke/$name"
           done
           python3 - <<'PY_VERIFY'
           import json
@@ -51,7 +51,7 @@ jobs:
               assert '/apps/'+slug+'/' in latest, 'Latest page missing recent app: '+slug
               for loc in ('en','fr','ar'):
                   prefix='' if loc=='en' else loc+'/'
-                  url=f'https://get.nexdo.tech/{prefix}apps/{slug}/'
+                  url=f'https://nexdo.tech/{prefix}apps/{slug}/'
                   print('CHECK',url,flush=True)
                   p=subprocess.run(['curl','--retry','3','--retry-delay','3','--retry-all-errors',
                      '--connect-timeout','10','--max-time','30','--fail','--silent',
@@ -65,7 +65,7 @@ jobs:
               assert records, f'No {vertical} catalog records'
               for lang in ('en','fr','ar'):
                   prefix='' if lang=='en' else lang+'/'
-                  directory=f'https://get.nexdo.tech/{prefix}{vertical}/'
+                  directory=f'https://nexdo.tech/{prefix}{vertical}/'
                   response=subprocess.run(['curl','--retry','3','--retry-delay','3','--retry-all-errors',
                      '--connect-timeout','10','--max-time','30','--fail','--silent',
                      '--show-error','--location',directory],capture_output=True,text=True,timeout=125)
@@ -73,7 +73,7 @@ jobs:
                   assert 'v-card' in response.stdout and '<h1>' in response.stdout, 'Empty directory '+directory
                   for app in records[-10:]:
                       slug=app['slug']
-                      detail=f'https://get.nexdo.tech/{prefix}{vertical}/apps/{slug}/'
+                      detail=f'https://nexdo.tech/{prefix}{vertical}/apps/{slug}/'
                       assert urlmap.get(f'/{prefix}{vertical}/apps/{slug}/',f'/{prefix}{vertical}/apps/{slug}/') in sitemap, 'Sitemap missing '+detail
                       p=subprocess.run(['curl','--retry','3','--retry-delay','3','--retry-all-errors',
                          '--connect-timeout','10','--max-time','30','--fail','--silent',

@@ -26,7 +26,7 @@ const msg={
 function valid(url){
  try{
   const u=new URL(url);const h=u.hostname.toLowerCase();
-  return u.protocol==='https:'&&!u.username&&!u.password&&h!=='get.nexdo.tech'&&h!=='localhost'&&h!=='127.0.0.1'&&!h.endsWith('.local')&&!h.endsWith('.internal')&&!h.endsWith('.localhost');
+  return u.protocol==='https:'&&!u.username&&!u.password&&h!=='nexdo.tech'&&h!=='get.nexdo.tech'&&h!=='localhost'&&h!=='127.0.0.1'&&!h.endsWith('.local')&&!h.endsWith('.internal')&&!h.endsWith('.localhost');
  }catch{return false}
 }
 let data;

@@ -3,7 +3,7 @@
 import json,subprocess,tempfile,time,re
 from pathlib import Path
 from urllib.parse import urljoin
-BASE='https://get.nexdo.tech'
+BASE='https://nexdo.tech'
 def request(path):
     for attempt in range(5):
         with tempfile.TemporaryDirectory() as tmp:
@@ -18,6 +18,11 @@ def get(path):
     status,_,body=request(path)
     assert status==200,(path,status)
     return body
+# The old host must redirect directly to the corresponding path on the apex.
+for path in ('/', '/mobile/', '/games/', '/latest/?lang=fr'):
+    p=subprocess.run(['curl','-sS','--connect-timeout','10','--max-time','35','-o','/dev/null','-w','%{http_code} %{redirect_url}','https://get.nexdo.tech'+path],capture_output=True,text=True,check=True)
+    assert p.stdout.strip()=='301 '+BASE+path,(path,p.stdout)
+    print('DOMAIN MIGRATION 301:',path,flush=True)
 mapping=json.loads(Path('public-url-live-check.json').read_text())
 sitemap=get('/sitemap.xml')
 for old,new in mapping.items():

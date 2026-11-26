@@ -205,10 +205,10 @@ jobs:
           set -euo pipefail
           for attempt in {1..12}; do
             token="${GITHUB_SHA:0:12}-$attempt"
-            curl -fsSL --max-time 35 -H 'Cache-Control: no-cache' -o /tmp/nexdo-blender.html "https://get.nexdo.tech/apps/blender/?v=$token"
-            curl -fsSL --max-time 35 -H 'Cache-Control: no-cache' -o /tmp/nexdo-whatsapp.html "https://get.nexdo.tech/mobile/apps/whatsapp-310633997/?v=$token"
-            curl -fsSL --max-time 35 -H 'Cache-Control: no-cache' -o /tmp/nexdo-canva.html "https://get.nexdo.tech/apps/canva-desktop/?v=$token"
-            curl -fsSL --max-time 35 -H 'Cache-Control: no-cache' -o /tmp/nexdo-platform.css "https://get.nexdo.tech/assets/platform-downloads.css?v=$token"
+            curl -fsSL --max-time 35 -H 'Cache-Control: no-cache' -o /tmp/nexdo-blender.html "https://nexdo.tech/apps/blender/?v=$token"
+            curl -fsSL --max-time 35 -H 'Cache-Control: no-cache' -o /tmp/nexdo-whatsapp.html "https://nexdo.tech/mobile/apps/whatsapp-310633997/?v=$token"
+            curl -fsSL --max-time 35 -H 'Cache-Control: no-cache' -o /tmp/nexdo-canva.html "https://nexdo.tech/apps/canva-desktop/?v=$token"
+            curl -fsSL --max-time 35 -H 'Cache-Control: no-cache' -o /tmp/nexdo-platform.css "https://nexdo.tech/assets/platform-downloads.css?v=$token"
             if python - <<'PY'
           from pathlib import Path
           b=Path('/tmp/nexdo-blender.html').read_text(errors='replace')

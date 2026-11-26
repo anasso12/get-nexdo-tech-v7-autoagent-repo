@@ -27,7 +27,7 @@ from agent import gemini
 ROOT=Path(__file__).resolve().parents[1]
 SITE=ROOT/'site'
 STATE=ROOT/'auto_agent'/'state'
-BASE='https://get.nexdo.tech'
+BASE='https://nexdo.tech'
 DATE=datetime.now(ZoneInfo('Africa/Casablanca')).date().isoformat()
 LOCALES=('en','fr','ar')
 KINDS=('mobile','games')

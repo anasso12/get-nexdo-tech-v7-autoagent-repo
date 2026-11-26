@@ -153,7 +153,7 @@ def guide_artwork(home_soup):
     for card in home_soup.select('.flip-card[data-card],.v-card'):
         data=card_data(card)
         if not data:continue
-        path=urlparse(urljoin('https://get.nexdo.tech/',data['href'])).path
+        path=urlparse(urljoin('https://nexdo.tech/',data['href'])).path
         if not path.startswith('/') or '..' in path.split('/'):continue
         item=dict(data,href=path)
         official=card.select_one('.back-link[href],.v-btn[href]')

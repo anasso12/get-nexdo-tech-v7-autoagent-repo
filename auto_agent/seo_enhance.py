@@ -14,7 +14,7 @@ from bs4 import BeautifulSoup
 
 ROOT=Path(__file__).resolve().parents[1]
 SITE=ROOT/'site'
-BASE='https://get.nexdo.tech'
+BASE='https://nexdo.tech'
 LOCALES=('en','fr','ar')
 CATEGORY={
  'security-tools.html':{
@@ -201,6 +201,8 @@ def enhance(file):
     return False
 
 def run():
+    from migrate_domain import migrate
+    migrate()
     from site_policies import prepare,finish
     prepare()
     changed=0;total=0

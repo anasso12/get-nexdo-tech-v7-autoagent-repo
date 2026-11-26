@@ -65,7 +65,7 @@ PC_VERIFIED_EXTRA={
 def valid_url(url):
     try:
         p=urlparse(url)
-        return p.scheme=='https' and p.hostname not in ('get.nexdo.tech','localhost',None) and not p.username
+        return p.scheme=='https' and p.hostname not in ('nexdo.tech','get.nexdo.tech','localhost',None) and not p.username
     except (TypeError,ValueError):
         return False
 

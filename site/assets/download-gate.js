@@ -10,7 +10,7 @@ function officialUrl(url){
   const u=new URL(url,location.href);
   const host=u.hostname.toLowerCase();
   if(u.protocol!=='https:'||u.username||u.password||!host||
-     host==='get.nexdo.tech'||host==='localhost'||host.endsWith('.localhost')||
+     host==='nexdo.tech'||host==='get.nexdo.tech'||host==='localhost'||host.endsWith('.localhost')||
      host.endsWith('.internal')||host.endsWith('.local'))return null;
   if(host==='127.0.0.1'||host==='0.0.0.0'||/^10\./.test(host)||
      /^192\.168\./.test(host)||/^172\.(1[6-9]|2\d|3[01])\./.test(host))return null;
