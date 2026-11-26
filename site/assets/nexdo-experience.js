@@ -11,6 +11,14 @@ const t=dict[lang],base=lang==='en'?'':'/'+lang;
 let theme='light';try{const saved=localStorage.getItem('nexdo-theme');if(saved==='dark'||saved==='light')theme=saved;else if(saved==='system')theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch{}
 function applyTheme(value){theme=value;doc.dataset.theme=value;doc.style.colorScheme=value;const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=value==='light'?'#f7f9fe':'#0a1223';if(toggle){toggle.setAttribute('aria-label',theme==='light'?t.dark:t.light);toggle.title=theme==='light'?t.dark:t.light;toggle.setAttribute('aria-pressed',String(theme==='dark'));}}
 let toggle=null;applyTheme(theme);
+/* Preserve the announcement copy verbatim; animate only its presentation. */
+for(const bar of document.querySelectorAll('.announce')){
+ if(bar.querySelector('.nexdo-announce-copy'))continue;
+ const span=document.createElement('span');span.className='nexdo-announce-copy';
+ while(bar.firstChild)span.append(bar.firstChild);
+ bar.append(span);
+}
+
 const language=document.querySelector('.site-lang-dropdown');
 if(language){
  toggle=document.createElement('button');toggle.type='button';toggle.className='nexdo-theme-toggle';

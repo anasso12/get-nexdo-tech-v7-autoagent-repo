@@ -198,3 +198,44 @@ html[data-theme] .v-card-meta span{color:var(--muted)!important}
  html body .header .site-lang-options>a[lang="en"]{order:1}
  html body .header .site-lang-options>a[lang="fr"]{order:2}
 }
+
+/* V39: compact announcement with independent animated light ribbon and readable text. */
+html[data-theme] body .announce{
+ --announce-base:color-mix(in srgb,var(--bg) 92%,var(--accent));
+ --announce-text:var(--ink);
+ --announce-glow:color-mix(in srgb,var(--accent) 28%,transparent);
+ position:relative;isolation:isolate;overflow:hidden;
+ box-sizing:border-box;width:100%;max-width:none;
+ padding:10px 16px!important;text-align:center;
+ background:var(--announce-base)!important;color:var(--announce-text)!important;
+ border:0!important;box-shadow:none!important;
+ font-size:clamp(11px,1vw,13px)!important;line-height:1.55;
+}
+html[data-theme] body .announce::before{
+ content:'';position:absolute;z-index:-1;inset:-110% -35%;pointer-events:none;
+ background:linear-gradient(112deg,transparent 24%,var(--announce-glow) 44%,color-mix(in srgb,var(--accent) 10%,transparent) 55%,transparent 73%);
+ animation:nexdo-announce-ribbon 4.8s ease-in-out both;
+}
+html[data-theme] body .announce .nexdo-announce-copy{
+ display:inline-block;max-width:1200px;position:relative;
+ color:var(--announce-text)!important;font-weight:650;
+ animation:nexdo-announce-text 4.8s ease-in-out both;
+ overflow-wrap:anywhere;
+}
+@keyframes nexdo-announce-ribbon{
+ 0%{transform:translate3d(-36%,0,0) rotate(-3deg);opacity:.35}
+ 50%{transform:translate3d(4%,0,0) rotate(2deg);opacity:1}
+ 100%{transform:translate3d(27%,0,0) rotate(-1deg);opacity:.6}
+}
+@keyframes nexdo-announce-text{
+ 0%{transform:translateY(2px);text-shadow:none}
+ 25%{transform:translateY(0);text-shadow:0 0 10px var(--announce-glow)}
+ 70%{text-shadow:0 0 5px var(--announce-glow)}
+ 100%{transform:none;text-shadow:none}
+}
+@media(max-width:690px){
+ html[data-theme] body .announce{padding:8px 12px!important;font-size:11px!important;line-height:1.5}
+}
+@media(prefers-reduced-motion:reduce){
+ html[data-theme] body .announce::before,html[data-theme] body .announce .nexdo-announce-copy{animation:none!important;transform:none!important}
+}
