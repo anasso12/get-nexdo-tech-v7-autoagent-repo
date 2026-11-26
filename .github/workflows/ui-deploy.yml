@@ -8,6 +8,9 @@ on:
       - 'site/assets/brand-flip-cards.css'
       - 'site/assets/site-detail.css'
       - 'site/assets/brand-flip-cards.js'
+      - 'site/assets/download-gate.js'
+      - 'site/assets/downloads-v4.js'
+      - 'tests/verify-navigation-locker.cjs'
       - 'site/assets/nexdo-experience.js'
       - 'site/assets/mobile-nav.js'
   workflow_dispatch:
@@ -34,6 +37,9 @@ jobs:
         run: |
           node --check site/assets/nexdo-experience.js
           node --check site/assets/brand-flip-cards.js
+          node --check site/assets/download-gate.js
+          node --check site/assets/downloads-v4.js
+          node --check tests/verify-navigation-locker.cjs
           node --check site/assets/mobile-nav.js
           python -m py_compile auto_agent/agent.py auto_agent/verticals.py auto_agent/real_images.py auto_agent/daily_quota_audit.py
           python - <<'PY'
@@ -49,6 +55,13 @@ jobs:
           assert 'Only app listings are frosted glass' in glass
           assert 'nexdo-app-glass' in glass and 'nexdo-featured-card' in glass and '.v-card' in glass
           assert 'makeFace' in flip and 'setFlip' in flip and 'nexdo-flip-download' in flipcss
+          gate=Path('site/assets/download-gate.js').read_text()
+          legacy=Path('site/assets/downloads-v4.js').read_text()
+          assert 'internalAppPage(card)' in gate
+          assert 'a.nexdo-platform-download[data-nexdo-official][href]' in gate
+          assert 'location.assign(gateway)' not in gate
+          assert 'navigate(url.href)' in legacy
+          assert 'window.open(lockerPath+' not in legacy
           assert 'nexdo-brand-img' in flip and "addEventListener('pointerenter'" in flip and "addEventListener('pointerleave'" in flip
           assert "(hover: hover) and (pointer: fine)" in flip and "addBackDescription" in flip
           assert 'nexdo-flip-description' in flipcss and 'bottom:65px' in flipcss
@@ -63,6 +76,10 @@ jobs:
           assert '/assets/brand-flip-cards.css' in nav
           print('Design token, real featured-image, and shared header checks passed.')
           PY
+      - name: Test catalog-to-detail and detail-only locker flows
+        run: |
+          npm install --prefix /tmp/get-nexdo-qa --no-save --silent jsdom@26
+          NODE_PATH=/tmp/get-nexdo-qa/node_modules node tests/verify-navigation-locker.cjs
       - name: Require owner-enabled Worker deployment
         run: |
           test "$ENABLE_WORKER_DEPLOY" = 'true'
@@ -77,7 +94,11 @@ jobs:
             if curl -fsSL --max-time 25 -o /tmp/nexdo-live-design.css "https://get.nexdo.tech/assets/nexdo-design-system.css" && grep -q 'strict brand segmentation' /tmp/nexdo-live-design.css; then
               if curl -fsSL --max-time 25 -o /tmp/nexdo-live-flip.js "https://get.nexdo.tech/assets/brand-flip-cards.js" && grep -q 'setFlip' /tmp/nexdo-live-flip.js && curl -fsSL --max-time 25 -o /tmp/nexdo-live-flip.css "https://get.nexdo.tech/assets/brand-flip-cards.css" && grep -q 'nexdo-flip-download' /tmp/nexdo-live-flip.css && curl -fsSL --max-time 25 -o /tmp/nexdo-live-glass.css "https://get.nexdo.tech/assets/nexdo-flat-glass.css" && grep -q 'Only app listings are frosted glass' /tmp/nexdo-live-glass.css && curl -fsSL --max-time 25 -o /tmp/nexdo-live-experience.js "https://get.nexdo.tech/assets/nexdo-experience.js" && grep -q 'nexdo-featured-image' /tmp/nexdo-live-experience.js; then
                 if curl -fsSL --max-time 25 -o /tmp/nexdo-related.css "https://get.nexdo.tech/assets/site-detail.css" && grep -q 'V20: compact square related-app cards' /tmp/nexdo-related.css; then
-                  echo "Live theme, flip cards, and compact related cards verified."
+                  curl -fsSL --max-time 25 -o /tmp/nexdo-live-gate.js "https://get.nexdo.tech/assets/download-gate.js"
+                  grep -q 'internalAppPage(card)' /tmp/nexdo-live-gate.js
+                  curl -fsSL --max-time 25 -o /tmp/nexdo-live-legacy.js "https://get.nexdo.tech/assets/downloads-v4.js"
+                  grep -q 'navigate(url.href)' /tmp/nexdo-live-legacy.js
+                  echo "Live catalog-to-detail and detail-only locker flows verified."
                   exit 0
                 fi
               fi
