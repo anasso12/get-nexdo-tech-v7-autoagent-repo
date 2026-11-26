@@ -155,6 +155,32 @@ def enhance_home_faq(soup,faq,i):
         body=soup.new_tag('p');body.string=answer;item.append(title);item.append(body);grid.append(item)
     faq.append(grid)
 
+TOPBAR_MESSAGES={
+'en':('Discover new apps every day','Official developer & store links','PC software, mobile apps & games'),
+'fr':('De nouvelles apps chaque jour','Liens officiels des éditeurs','Logiciels PC, apps mobiles et jeux'),
+'ar':('اكتشف تطبيقات جديدة كل يوم','روابط رسمية للناشرين والمتاجر','برامج الكمبيوتر وتطبيقات وألعاب')}
+TOPBAR_SOCIAL=(
+('Facebook','https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fget.nexdo.tech%2F','M14 8h3V4h-3c-3 0-5 2-5 5v3H6v4h3v8h4v-8h4l1-4h-5V9c0-1 .3-1 1-1z'),
+('X','https://twitter.com/intent/tweet?url=https%3A%2F%2Fget.nexdo.tech%2F&text=GET.NEXDO.TECH','M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-7.4L5.5 22H2.3l7.3-8.4L1.8 2h6.5l4.4 6.8L18.9 2ZM17.8 20h1.7L7.4 4H5.5l12.3 16Z'),
+('WhatsApp','https://wa.me/?text=GET.NEXDO.TECH%20https%3A%2F%2Fget.nexdo.tech%2F','M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.2-1.2l-.4-.2-2.6.7.7-2.5-.3-.4A8 8 0 0 1 12 4zm-3.2 3.1c-.3 0-.6.1-.9.4-.5.6-.8 1.2-.8 2 0 1.5 1.1 3 2.5 4.3 1.4 1.3 3.2 2.4 4.7 2.8 1 .2 2-.3 2.5-1 .3-.5.4-1 .3-1.2-.2-.2-1.8-1-2.1-1.1-.3-.1-.5-.1-.7.2l-.8.9c-.2.2-.4.2-.7 0-1.5-.7-2.6-1.8-3.3-3-.2-.3-.2-.5 0-.7l.6-.7c.2-.2.2-.4.1-.6l-.9-2.1c-.1-.3-.3-.3-.5-.3z'))
+def build_social_topbar(soup,header,lang):
+    for old in soup.select('body > .nexdo-social-topbar'):old.decompose()
+    bar=soup.new_tag('div',attrs={'class':'nexdo-social-topbar'})
+    inner=soup.new_tag('div',attrs={'class':'wrap nexdo-social-topbar-inner','dir':'ltr'})
+    ticker=soup.new_tag('div',attrs={'class':'nexdo-topbar-ticker','dir':'rtl' if lang=='ar' else 'ltr'})
+    for i,message in enumerate(TOPBAR_MESSAGES[lang]):
+        span=soup.new_tag('span',attrs={'class':'nexdo-topbar-message','data-index':str(i)})
+        span.string=message;ticker.append(span)
+    group=soup.new_tag('div',attrs={'class':'nexdo-topbar-controls'})
+    pause=soup.new_tag('button',attrs={'class':'nexdo-topbar-pause','type':'button','aria-pressed':'false','aria-label':{'en':'Pause announcements','fr':'Mettre les annonces en pause','ar':'إيقاف حركة الإعلانات'}[lang]})
+    pause.string='Ⅱ';group.append(pause)
+    for name,url,path_data in TOPBAR_SOCIAL:
+        label={'en':'Share on ','fr':'Partager sur ','ar':'مشاركة على '}[lang]+name
+        a=soup.new_tag('a',attrs={'class':'nexdo-social-icon','href':url,'target':'_blank','rel':'noopener noreferrer','aria-label':label,'title':label})
+        svg=soup.new_tag('svg',attrs={'viewBox':'0 0 24 24','aria-hidden':'true','focusable':'false','xmlns':'http://www.w3.org/2000/svg'})
+        svg.append(soup.new_tag('path',attrs={'d':path_data,'fill':'currentColor'}));a.append(svg);group.append(a)
+    inner.append(ticker);inner.append(group);bar.append(inner);header.insert_before(bar)
+
 def finish():
     from normalize_site import inject_gtm
     for p in SITE.rglob('*.html'):
@@ -165,16 +191,18 @@ def finish():
             script['type']='text/plain';script['data-nexdo-consent-tag']='1'
         if soup.body and not soup.select_one('script[src="/assets/consent.js"]'):
             s=soup.new_tag('script',attrs={'src':'/assets/consent.js','defer':''});soup.body.append(s)
-        # Place existing announcement before the sticky navigation in static HTML.
+        # Original announcement remains between header and hero; independent top bar.
         header=soup.select_one('header.header')
         announcement=soup.select_one('body > .announce')
         if header and announcement:
-            if announcement.find_next_sibling() is not header:
-                header.insert_before(announcement.extract())
+            if header.find_next_sibling() is not announcement:
+                header.insert_after(announcement.extract())
             if not announcement.select_one('.nexdo-announce-copy'):
                 copy=soup.new_tag('span',attrs={'class':'nexdo-announce-copy'})
                 for child in list(announcement.contents):copy.append(child.extract())
                 announcement.append(copy)
+        if header and p.name!='locker.html':
+            build_social_topbar(soup,header,lang)
         footer=soup.select_one('footer')
         if footer and p.name!='locker.html':
             footer.clear();footer['class']=['footer','nexdo-pro-footer']

@@ -5,9 +5,16 @@ const header=document.querySelector('.header');
 const root=header?.querySelector('.nav,.v-head');
 if(!header||!root)return;
 window.__nexdoMobileNavReady=true;
-/* V43: legacy generated pages are upgraded too; the announcement is not sticky. */
+/* V44: keep the original announcement below navigation. */
 const announcement=header.parentElement?.querySelector(':scope > .announce');
-if(announcement&&announcement.nextElementSibling!==header)header.before(announcement);
+if(announcement&&header.nextElementSibling!==announcement)header.after(announcement);
+const topbar=header.previousElementSibling?.matches('.nexdo-social-topbar')?header.previousElementSibling:null;
+const pause=topbar?.querySelector('.nexdo-topbar-pause');
+if(pause){
+ const l=document.documentElement.lang.slice(0,2);
+ const labels=({en:['Pause announcements','Resume announcements'],fr:['Mettre les annonces en pause','Reprendre les annonces'],ar:['إيقاف حركة الإعلانات','استئناف حركة الإعلانات']})[l]||['Pause announcements','Resume announcements'];
+ pause.addEventListener('click',()=>{const stopped=topbar.classList.toggle('is-paused');pause.setAttribute('aria-pressed',String(stopped));pause.setAttribute('aria-label',labels[stopped?1:0]);pause.textContent=stopped?'▶':'Ⅱ'});
+}
 
 const syncHeader=()=>header.classList.toggle('nexdo-header-scrolled',window.scrollY>8);
 window.addEventListener('scroll',syncHeader,{passive:true});syncHeader();
