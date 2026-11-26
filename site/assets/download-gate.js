@@ -49,7 +49,7 @@ function internalAppPage(card){
   const url=new URL(link.getAttribute('href'),location.href);
   if(url.origin!==location.origin)return null;
   const path=url.pathname;
-  return /^\\/(?:fr\\/|ar\\/)?(?:apps|mobile\\/apps|games\\/apps)\\/[^/]+\\/?(?:index\\.html)?$/.test(path)?path+url.search:null;
+  return /^\/(?:fr\/|ar\/)?(?:apps|mobile\/apps|games\/apps)\/[^/]+\/?(?:index\.html)?$/.test(path)?path+url.search:null;
  }catch{return null}
 }
 document.addEventListener('click',e=>{
