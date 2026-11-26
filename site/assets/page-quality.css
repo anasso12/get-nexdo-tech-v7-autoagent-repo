@@ -11,3 +11,30 @@ html[data-theme="light"]{color-scheme:light;background:#f7f9fe}
 .nexdo-guide-faq p{margin:.5rem 0 0}
 .detail-copy section,.v-article section{scroll-margin-top:100px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+
+
+/* V24: animated perspective app icon wall, actual store artwork. */
+html body .hero.nexdo-motion-hero{
+ position:relative!important;isolation:isolate;overflow:hidden!important;
+ display:flex!important;align-items:center!important;min-height:440px;
+ padding-block:clamp(54px,8vw,110px)!important;border:0!important;
+ background:transparent!important;box-shadow:none!important;
+}
+html body .hero.nexdo-motion-hero .hero-collage{display:none!important}
+.nexdo-motion-copy{position:relative;z-index:2;width:min(100%,740px)}
+.nexdo-hero-wall{position:absolute!important;inset:0;z-index:0;overflow:hidden;pointer-events:none;perspective:650px;direction:ltr;contain:strict;opacity:.9}
+.nexdo-hero-plane{position:absolute;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px;width:max(105%,820px);height:950px;left:50%;top:49%;transform:translate(-50%,-50%) rotateX(39deg) rotateZ(-7deg) scale(1.2);transform-origin:center center;overflow:hidden}
+.nexdo-hero-column{min-width:0;display:flex;flex-direction:column;animation:nexdo-wall-scroll 32s linear infinite;animation-delay:calc(var(--column) * -2.7s);will-change:transform}
+.nexdo-hero-column:nth-child(even){animation-direction:reverse;animation-duration:37s}
+.nexdo-hero-track{display:flex;flex-direction:column;gap:12px;padding-bottom:12px;flex:none}
+.nexdo-hero-track img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:22%;box-shadow:0 5px 0 rgba(0,0,0,.25),0 12px 14px rgba(0,0,0,.17);background:transparent}
+@keyframes nexdo-wall-scroll{from{transform:translate3d(0,0,0)}to{transform:translate3d(0,-50%,0)}}
+.nexdo-hero-wall::after{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--bg) 0%,color-mix(in srgb,var(--bg) 96%,transparent) 16%,color-mix(in srgb,var(--bg) 82%,transparent) 43%,color-mix(in srgb,var(--bg) 25%,transparent) 100%),linear-gradient(0deg,var(--bg),transparent 24%,transparent 80%,var(--bg))}
+[dir="rtl"] .nexdo-hero-wall::after{background:linear-gradient(270deg,var(--bg) 0%,color-mix(in srgb,var(--bg) 96%,transparent) 16%,color-mix(in srgb,var(--bg) 82%,transparent) 43%,color-mix(in srgb,var(--bg) 25%,transparent) 100%),linear-gradient(0deg,var(--bg),transparent 24%,transparent 80%,var(--bg))}
+@media(max-width:690px){
+ html body .hero.nexdo-motion-hero{min-height:390px;padding-block:55px!important}
+ .nexdo-hero-plane{width:720px;gap:9px;transform:translate(-50%,-50%) rotateX(34deg) rotateZ(-8deg) scale(.91)}
+ .nexdo-hero-track{gap:9px;padding-bottom:9px}
+ .nexdo-hero-wall::after,[dir="rtl"] .nexdo-hero-wall::after{background:linear-gradient(90deg,color-mix(in srgb,var(--bg) 94%,transparent),color-mix(in srgb,var(--bg) 72%,transparent)),linear-gradient(0deg,var(--bg),transparent 22%,transparent 80%,var(--bg))}
+}
+@media(prefers-reduced-motion:reduce){.nexdo-hero-column{animation:none!important;will-change:auto}}

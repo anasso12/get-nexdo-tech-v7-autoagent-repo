@@ -79,5 +79,7 @@ def enhance(p):
 def run():
     pages=[p for p in SITE.rglob('*.html') if p.name!='locker.html']
     changed=sum(enhance(p) for p in pages)
+    from hero_motion import render as render_hero
+    render_hero()
     print(f'PAGE QUALITY: {changed}/{len(pages)} pages; localized static guides and first-paint CSS')
 if __name__=='__main__':run()

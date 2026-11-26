@@ -3,6 +3,9 @@ on:
   push:
     paths:
       - 'auto_agent/seo_enhance.py'
+      - 'auto_agent/page_quality.py'
+      - 'auto_agent/hero_motion.py'
+      - 'site/assets/page-quality.css'
       - 'auto_agent/public_urls.py'
       - 'auto_agent/public-url-map.json'
       - 'auto_agent/verify_public_urls.py'
@@ -108,4 +111,7 @@ jobs:
           grep -q 'data-getnexdo-seo="v1"' /tmp/nexdo-seo-category.html
           curl -fsSL --max-time 35 -o /tmp/nexdo-seo-home.html 'https://get.nexdo.tech/'
           grep -q 'data-getnexdo-seo="v1"' /tmp/nexdo-seo-home.html
-          echo 'Live SEO schema verified'
+          grep -q 'nexdo-hero-wall' /tmp/nexdo-seo-home.html
+          curl -fsSL --max-time 35 -o /tmp/nexdo-hero-motion.css 'https://get.nexdo.tech/assets/page-quality.css'
+          grep -q 'V24: animated perspective app icon wall' /tmp/nexdo-hero-motion.css
+          echo 'Live SEO schema and motion hero verified'
