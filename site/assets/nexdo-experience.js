@@ -53,12 +53,13 @@ for(const card of document.querySelectorAll('.v-card')){
  }
 }
 const isHome=/^\/(?:(?:fr|ar)\/)?(?:index\.html)?$/.test(location.pathname);
-if(!isHome)return;
-const hero=document.querySelector('main .hero');if(!hero||document.querySelector('.nexdo-showcase'))return;
+const directory=document.querySelector('.nexdo-category-shell');
+if(!isHome&&!directory)return;
+const hero=document.querySelector('main .hero');if((isHome&&!hero)||document.querySelector('.nexdo-showcase'))return;
 const section=document.createElement('section');section.className='wrap nexdo-showcase';section.setAttribute('aria-label',t.featured);
 let links=[];try{links=JSON.parse(document.getElementById('nexdo-latest-data')?.textContent||'[]')}catch{}
 function el(tag,cls,text){const node=document.createElement(tag);if(cls)node.className=cls;if(text!=null)node.textContent=text;return node}
-const heading=el('div','nexdo-showcase-head'),h2=el('h2',null,t.featured),all=el('a',null,t.view+' →');all.href='#library';const intro=el('div','nexdo-featured-intro');
+const heading=el('div','nexdo-showcase-head'),h2=el('h2',null,t.featured),all=el('a',null,t.view+' →');all.href=isHome?'#library':base+'/#library';const intro=el('div','nexdo-featured-intro');
 const subtitles={en:'Discover the latest published PC software, mobile apps and games.',fr:'Découvrez les derniers logiciels PC, applications mobiles et jeux publiés.',ar:'اكتشف أحدث برامج الكمبيوتر وتطبيقات الهاتف والألعاب المنشورة.'};
 intro.append(h2,el('p','nexdo-featured-subtitle',subtitles[lang]));heading.append(intro,all);
 const grid=el('div','nexdo-featured-grid nexdo-featured-rails');
@@ -153,6 +154,14 @@ for(const [kind,names,url] of categories){
  }
  rail.append(track);row.append(head,rail);grid.append(row);
  bindFeaturedRail(rail,track,kind,apps.length<8);
+}
+if(!isHome){
+ if(!links.length)return;
+ section.classList.add('nexdo-aura-showcase','nexdo-category-featured');
+ section.append(heading,grid);
+ const pager=directory.nextElementSibling?.matches('.nexdo-directory-pagination')?directory.nextElementSibling:null;
+ (pager||directory).after(section);
+ return;
 }
 const banner=el('div','nexdo-offer-banner'),copy=el('div'),title=el('strong',null,'🎁  '+t.deal),description=el('p',null,t.offerDesc),offer=el('a',null,t.offerAction+' →');
 offer.href=base+'/disclosure.html';copy.append(title,description);banner.append(copy,offer);

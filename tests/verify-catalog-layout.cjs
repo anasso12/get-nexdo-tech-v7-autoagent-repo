@@ -5,11 +5,18 @@ for(const path of ['/security-tools.html','/productivity-apps.html','/creative-s
  await page.goto('http://127.0.0.1:8765'+path);const side=page.locator('.nexdo-category-sidebar');await side.waitFor();
  const card=page.locator('.nexdo-directory-tile').first();await card.waitFor();assert.equal(await card.locator('.nexdo-app-rating').count(),1);assert.equal(await card.locator('.nexdo-directory-desc').count(),1);
  await page.locator('.nexdo-directory-row').first().waitFor({state:'attached'});
+ await page.locator('.nexdo-category-featured .nexdo-featured-row').first().waitFor();
+ assert.equal(await page.locator('.nexdo-category-featured .nexdo-featured-row').count(),3);
+ assert(await page.locator('.nexdo-category-featured').evaluate(e=>{const s=document.querySelector('.nexdo-category-shell');return !!(s.compareDocumentPosition(e)&Node.DOCUMENT_POSITION_FOLLOWING)}));
+ assert(await page.locator('.nexdo-directory-row:not(.nexdo-page-hidden)').count()<=8);
  for(const theme of ['light','dark']){
  await page.evaluate(t=>document.documentElement.dataset.theme=t,theme);
  const pos=await page.locator('.nexdo-category-shell').evaluate(e=>{const a=e.querySelector('#toolsGrid,#v-grid'),b=document.querySelector('.nexdo-category-sidebar'),x=a.getBoundingClientRect(),y=b.getBoundingClientRect(),tile=a.querySelector('.nexdo-directory-tile'),row=a.querySelector('.nexdo-directory-row'),c=tile.closest('.nexdo-directory-card'),img=tile.querySelector('img'),copy=tile.querySelector('.nexdo-directory-copy');return {right:y.left>=x.right-2,below:y.top>=x.bottom-2,atEnd:b===b.closest('main').lastElementChild,columns:getComputedStyle(a).gridTemplateColumns.split(' ').length,rows:[...a.querySelectorAll('.nexdo-directory-row')].map(r=>r.children.length),visibleWidth:row.clientWidth,cardWidth:c.getBoundingClientRect().width,background:getComputedStyle(c).backgroundColor,pseudo:getComputedStyle(c,'::before').content,left:img.getBoundingClientRect().left<copy.getBoundingClientRect().left,desc:getComputedStyle(copy.querySelector('p')).color,overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+1}});
  assert(pos.rows.every(n=>n<=10&&n>0),JSON.stringify(pos));assert.equal(pos.background,'rgba(0, 0, 0, 0)');assert.equal(pos.pseudo,'none');assert(pos.left);assert(!pos.overflow,JSON.stringify(pos));
  assert(mobile?pos.below&&pos.atEnd&&Math.abs(pos.cardWidth*2+10-pos.visibleWidth)<3:pos.right&&pos.columns===4,JSON.stringify(pos));
+ }
+ if(!mobile&&path==='/games/'){
+ const next=page.locator('.nexdo-page-next');if(await next.isEnabled()&&await next.isVisible()){const first=await page.locator('.nexdo-directory-row:not(.nexdo-page-hidden) a').first().getAttribute('href');await next.click();assert(await page.locator('.nexdo-directory-row:not(.nexdo-page-hidden)').count()<=8);assert.notEqual(await page.locator('.nexdo-directory-row:not(.nexdo-page-hidden) a').first().getAttribute('href'),first);await page.locator('.nexdo-page-prev').click();assert.equal(await page.locator('.nexdo-directory-row:not(.nexdo-page-hidden) a').first().getAttribute('href'),first)}
  }
  if(mobile&&path==='/games/'){
  const row=page.locator('.nexdo-directory-row').first();await row.scrollIntoViewIfNeeded();

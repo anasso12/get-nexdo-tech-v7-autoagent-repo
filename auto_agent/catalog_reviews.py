@@ -101,6 +101,16 @@ def layout(soup,main,listing,lang,ratings,rows):
     shell.append(side)
 def run():
     rows=records();ratings=refresh(rows)
+    # Reuse the same locale-specific featured selection generated for the homepage.
+    featured={}
+    for locale in TEXT:
+        home_path=SITE/('' if locale=='en' else locale)/'index.html'
+        home_soup=BeautifulSoup(home_path.read_text(encoding='utf-8'),'html.parser')
+        source=home_soup.select_one('#nexdo-latest-data')
+        if source:
+            data=json.loads(source.string or '[]')
+            for item in data:item['rating']=ratings.get(canonical(item['href']))
+            featured[locale]=data
     for p in SITE.rglob('*.html'):
         if p.name=='locker.html':continue
         old=p.read_text(encoding='utf-8');soup=BeautifulSoup(old,'html.parser')
@@ -131,6 +141,12 @@ def run():
             if heading:heading.insert_after(badge(soup,'/'+path.removesuffix('index.html'),lang,ratings,True))
         for card in main.select('.detail-related-card[href],.v-related-card[href]'):
             card.append(badge(soup,card['href'],lang,ratings))
+        if listing and not home:
+            for old_featured in soup.select('#nexdo-latest-data'):old_featured.decompose()
+            if lang in featured:
+                node=soup.new_tag('script',attrs={'type':'application/json','id':'nexdo-latest-data'})
+                node.string=json.dumps(featured[lang],ensure_ascii=False).replace('</','<\\/')
+                soup.body.append(node)
         if home:
             node=soup.select_one('#nexdo-latest-data')
             if node:

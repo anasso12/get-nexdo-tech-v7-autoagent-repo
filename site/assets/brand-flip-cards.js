@@ -102,10 +102,10 @@ function bindDirectoryRow(row){
  row.addEventListener('click',e=>{if(performance.now()<suppress){e.preventDefault();e.stopImmediatePropagation()}},true);
  row.addEventListener('dragstart',e=>e.preventDefault());
 }
+const directoryPages=new WeakMap();
 function arrangeDirectory(){
  for(const shell of document.querySelectorAll('.nexdo-category-shell')){
-  const grid=shell.querySelector('#toolsGrid,#v-grid');
-  const main=shell.closest('main');
+  const grid=shell.querySelector('#toolsGrid,#v-grid'),main=shell.closest('main');
   if(!grid||!main)continue;
   const side=shell.querySelector('.nexdo-category-sidebar')||main.querySelector('.nexdo-category-sidebar');
   if(side){
@@ -113,20 +113,34 @@ function arrangeDirectory(){
    else{if(side.parentElement!==shell)shell.append(side);side.classList.remove('nexdo-sidebar-mobile-end')}
   }
   const all=[...grid.querySelectorAll('.nexdo-directory-card')];
-  if(!all.length)continue;
-  const visible=all.filter(c=>!c.hidden),hidden=all.filter(c=>c.hidden);
-  const groups=[...grid.querySelectorAll(':scope > .nexdo-directory-row')];
-  const count=Math.ceil(visible.length/10);
+  const visible=all.filter(c=>!c.hidden),hidden=all.filter(c=>c.hidden),size=mobileDirectory.matches?10:4;
+  let state=directoryPages.get(grid);
+  if(!state){
+   const labels=({en:['Previous','Next','Page','of','Catalog pages'],fr:['Précédent','Suivant','Page','sur','Pages du catalogue'],ar:['السابق','التالي','صفحة','من','صفحات الدليل']})[document.documentElement.lang.slice(0,2)]||['Previous','Next','Page','of','Catalog pages'];
+   const pager=el('nav','nexdo-directory-pagination');pager.setAttribute('aria-label',labels[4]);
+   const prev=el('button','nexdo-page-prev',labels[0]),next=el('button','nexdo-page-next',labels[1]),status=el('span','nexdo-page-status');prev.type=next.type='button';status.setAttribute('aria-live','polite');
+   pager.append(prev,status,next);shell.after(pager);
+   state={page:0,visible:[],size:0,pager,prev,next,status,labels};directoryPages.set(grid,state);
+   const move=delta=>{state.page+=delta;arrangeDirectory();grid.scrollIntoView({block:'start',behavior:'auto'})};
+   prev.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  }
+  if(state.size!==size||state.visible.length!==visible.length||state.visible.some((c,i)=>c!==visible[i]))state.page=0;
+  state.visible=visible;state.size=size;
+  const groups=[...grid.querySelectorAll(':scope > .nexdo-directory-row')],count=Math.ceil(visible.length/size);
   const correct=groups.length===count&&groups.every((group,i)=>{
-   const want=visible.slice(i*10,i*10+10),have=[...group.children];
+   const want=visible.slice(i*size,i*size+size),have=[...group.children];
    return have.length===want.length&&have.every((c,j)=>c===want[j])
   })&&[...grid.children].every(c=>c.classList.contains('nexdo-directory-row')||c.hidden);
-  if(correct)continue;
-  const fragment=document.createDocumentFragment();
-  for(let i=0;i<visible.length;i+=10){
-   const row=el('div','nexdo-directory-row');row.append(...visible.slice(i,i+10));bindDirectoryRow(row);fragment.append(row)
+  if(!correct){
+   const fragment=document.createDocumentFragment();
+   for(let i=0;i<visible.length;i+=size){const row=el('div','nexdo-directory-row');row.append(...visible.slice(i,i+size));bindDirectoryRow(row);fragment.append(row)}
+   fragment.append(...hidden);grid.replaceChildren(fragment);
   }
-  fragment.append(...hidden);grid.replaceChildren(fragment);
+  const pages=Math.max(1,Math.ceil(count/8));state.page=Math.max(0,Math.min(state.page,pages-1));
+  [...grid.querySelectorAll(':scope > .nexdo-directory-row')].forEach((row,i)=>row.classList.toggle('nexdo-page-hidden',i<state.page*8||i>=state.page*8+8));
+  state.pager.hidden=pages<=1;state.prev.disabled=state.page===0;state.next.disabled=state.page===pages-1;
+  const label=state.labels[2]+' '+(state.page+1)+' '+state.labels[3]+' '+pages;
+  if(state.status.textContent!==label)state.status.textContent=label;
  }
 }
 mobileDirectory.addEventListener?.('change',arrangeDirectory);
