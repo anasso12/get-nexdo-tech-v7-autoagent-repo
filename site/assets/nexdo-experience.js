@@ -55,11 +55,9 @@ const links=[
  {name:'Bitwarden',description:{en:'Password manager',fr:'Gestionnaire de mots de passe',ar:'مدير كلمات المرور'},slug:'bitwarden',image:'https://www.google.com/s2/favicons?domain=bitwarden.com&sz=256'}
 ];
 function el(tag,cls,text){const node=document.createElement(tag);if(cls)node.className=cls;if(text!=null)node.textContent=text;return node}
-const tags=el('div','nexdo-quick-tags');
-for(const [name,href] of [[t.all,'#library'],[t.apps,base+'/mobile/'],[t.tools,'#library'],[t.offers,base+'/disclosure.html'],[t.utilities,base+'/system-utilities.html']]){
- const a=el('a',null,name);a.href=href;tags.append(a);
-}
-const heading=el('div','nexdo-showcase-head'),h2=el('h2',null,t.featured),all=el('a',null,t.view+' →');all.href='#library';heading.append(h2,all);
+const heading=el('div','nexdo-showcase-head'),h2=el('h2',null,t.featured),all=el('a',null,t.view+' →');all.href='#library';const intro=el('div','nexdo-featured-intro');
+const subtitles={en:'Hand-picked desktop software with official sources and quick access.',fr:'Des logiciels sélectionnés, des sources officielles et un accès rapide.',ar:'برامج مختارة بعناية، ومصادر رسمية ووصول سريع.'};
+intro.append(h2,el('p','nexdo-featured-subtitle',subtitles[lang]));heading.append(intro,all);
 const grid=el('div','nexdo-featured-grid');
 for(const app of links){
  const a=el('a','nexdo-featured-card');a.href=base+'/apps/'+app.slug+'/';a.setAttribute('aria-label',app.name+' — '+t.download);
@@ -86,6 +84,16 @@ const candles=art.querySelector('.nexdo-market-candles');
 const data=[[25,155,132],[70,132,148],[115,148,110],[160,110,128],[205,128,90],[250,90,114],[295,114,70],[340,70,92],[385,92,48],[430,48,75],[475,75,36],[520,36,62],[565,62,25],[610,25,48],[655,48,19]];
 for(const [x,open,close] of data){const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.setAttribute('class',close<open?'market-up':'market-down');const wick=document.createElementNS(g.namespaceURI,'path');wick.setAttribute('d','M'+x+' '+(Math.min(open,close)-12)+'V'+(Math.max(open,close)+12));const body=document.createElementNS(g.namespaceURI,'rect');body.setAttribute('x',String(x-6));body.setAttribute('y',String(Math.min(open,close)));body.setAttribute('width','12');body.setAttribute('height',String(Math.abs(open-close)));body.setAttribute('rx','2');g.append(wick,body);candles.append(g)}
 banner.prepend(art);
-section.append(banner,tags,heading,grid,trust,explore);
+const metrics=document.querySelector('main .metrics');
+if(metrics){
+ metrics.classList.add('nexdo-aura-metrics');
+ for(const item of metrics.querySelectorAll('.metric')){
+  if(item.querySelector('strong'))continue;
+  const value=item.textContent.trim(),match=value.match(/^(\d+%?)\s*(.*)$/);
+  if(match)item.replaceChildren(el('strong',null,match[1]),el('span',null,match[2]));
+ }
+}
+section.classList.add('nexdo-aura-showcase');
+section.append(banner,heading,grid,trust,explore);
 (marquee||hero).insertAdjacentElement('afterend',section);
 })();

@@ -120,5 +120,5 @@ jobs:
           grep -q 'V27: seamless platform marquee' /tmp/nexdo-hero-motion.css
           grep -q 'V28: hero' /tmp/nexdo-hero-motion.css
           curl -fsSL --max-time 35 -o /tmp/nexdo-experience-live.js 'https://get.nexdo.tech/assets/nexdo-experience.js'
-          grep -Fq 'section.append(banner,tags,heading,grid,trust,explore)' /tmp/nexdo-experience-live.js
+          grep -Fq 'section.append(banner,heading,grid,trust,explore)' /tmp/nexdo-experience-live.js
           echo 'Live SEO, hero, marquee and deals layout verified'
