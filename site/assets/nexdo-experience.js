@@ -19,16 +19,15 @@ if(location.pathname===waitingPath){
  const preferred=params.get('lang');
  const language=['fr','ar'].includes(preferred)?preferred:'en';
  const label={
-  en:'Open optional partner offer',
-  fr:'Ouvrir l’offre partenaire facultative',
-  ar:'فتح عرض الشريك الاختياري'
+  en:'Loading partner offer…',
+  fr:'Chargement de l’offre partenaire…',
+  ar:'جارٍ تحميل عرض الشريك…'
  }[language];
  doc.lang=language;
  doc.dir=language==='ar'?'rtl':'ltr';
  document.title=label;
- const link=document.querySelector('main a');
- link.href=partnerOffer;
- link.textContent=label;
+ const status=document.querySelector('main [role="status"]');
+ if(status)status.textContent=label;
  if(!waitingToken||!/^[0-9a-f-]{36}$/.test(waitingToken)||!('BroadcastChannel' in window))return;
  const channel=offerChannel(waitingToken);
  const expiry=setTimeout(()=>channel.close(),60000);
@@ -36,8 +35,7 @@ if(location.pathname===waitingPath){
   if(event.data?.type!=='disclosure-ready')return;
   channel.close();
   clearTimeout(expiry);
-  const remaining=Math.max(0,event.data.openAt-Date.now());
-  window.setTimeout(()=>location.replace(partnerOffer),remaining);
+  location.replace(partnerOffer);
  };
  channel.postMessage({type:'waiting'});
  return;
@@ -49,7 +47,7 @@ if(location.pathname===disclosurePath){
   landing.searchParams.delete(offerParameter);
   history.replaceState(history.state,'',landing);
   const channel=offerChannel(token);
-  const message={type:'disclosure-ready',openAt:Date.now()+3000};
+  const message={type:'disclosure-ready'};
   channel.onmessage=event=>{if(event.data?.type==='waiting')channel.postMessage(message)};
   channel.postMessage(message);
   setTimeout(()=>channel.close(),60000);
