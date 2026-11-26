@@ -99,7 +99,7 @@ jobs:
           css=Path('site/assets/platform-downloads.css').read_text(encoding='utf-8')
           assert 'data-count="3"' in css and 'repeat(3,minmax(0,1fr))' in css
           assert 'data-count="4"' in css and 'repeat(2,minmax(0,1fr))' in css
-          assert 'max-width:700px' in css
+          assert 'max-width:760px' in css
           assert 'V24 — Equal-size store badges' in css
           assert 'nexdoStoreHoverPulse 2s' in css
           assert 'hover:hover' in css and 'pointer:fine' in css
@@ -115,8 +115,8 @@ jobs:
           assert android and 'com.canva.editor' in android['href']
           assert 'nexdo-download-after-description' in android.parent.get('class',[])
           assert 'V25 - Store badges are the same WHITE surface' in css
-          assert '#fff!important;color:#090909!important' in css
-          assert 'nexdo-official-store-badge' in css and 'nexdo-platform-brand-mark' in css
+          assert '--nexdo-download-bg:#fff' in css and '--nexdo-download-bg:#101010' in css
+          assert 'nexdo-official-store-badge' in css and 'nexdo-platform-brand-svg' in css
           # Ensure every indexed app detail includes relevant internal, square cards.
           detail_files=list(Path('site').glob('**/apps/*/index.html'))
           related_count=0
