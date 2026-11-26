@@ -1,14 +1,30 @@
 const {chromium}=require('playwright');const assert=require('node:assert/strict');
 (async()=>{const browser=await chromium.launch();try{
-for(const width of [390,1366]){const ctx=await browser.newContext({viewport:{width,height:900},reducedMotion:'reduce'});const page=await ctx.newPage();await page.route('**/*',r=>new URL(r.request().url()).hostname==='127.0.0.1'?r.continue():r.abort());
-for(const path of ['/security-tools.html','/mobile/','/games/','/latest/']){
+for(const width of [390,1366]){const mobile=width<961;const ctx=await browser.newContext({viewport:{width,height:900},isMobile:mobile,hasTouch:mobile,reducedMotion:'reduce'});const page=await ctx.newPage();await page.route('**/*',r=>new URL(r.request().url()).hostname==='127.0.0.1'?r.continue():r.abort());
+for(const path of ['/security-tools.html','/productivity-apps.html','/creative-software.html','/system-utilities.html','/developer-tools.html','/mobile/','/games/','/latest/']){
  await page.goto('http://127.0.0.1:8765'+path);const side=page.locator('.nexdo-category-sidebar');await side.waitFor();
- const card=page.locator('.nexdo-directory-tile').first();await card.waitFor();assert.equal(await card.locator('.nexdo-app-rating').count(),1);
- const pos=await page.locator('.nexdo-category-shell').evaluate(e=>{const [a,b]=e.children;const x=a.getBoundingClientRect(),y=b.getBoundingClientRect();return {right:y.left>=x.right-2,below:y.top>=x.bottom-2,columns:getComputedStyle(a).gridTemplateColumns.split(' ').length}});
- assert(width>960?pos.right&&pos.columns===8:pos.below&&pos.columns===3,JSON.stringify(pos));
+ const card=page.locator('.nexdo-directory-tile').first();await card.waitFor();assert.equal(await card.locator('.nexdo-app-rating').count(),1);assert.equal(await card.locator('.nexdo-directory-desc').count(),1);
+ await page.locator('.nexdo-directory-row').first().waitFor({state:'attached'});
+ for(const theme of ['light','dark']){
+ await page.evaluate(t=>document.documentElement.dataset.theme=t,theme);
+ const pos=await page.locator('.nexdo-category-shell').evaluate(e=>{const a=e.querySelector('#toolsGrid,#v-grid'),b=document.querySelector('.nexdo-category-sidebar'),x=a.getBoundingClientRect(),y=b.getBoundingClientRect(),tile=a.querySelector('.nexdo-directory-tile'),row=a.querySelector('.nexdo-directory-row'),c=tile.closest('.nexdo-directory-card'),img=tile.querySelector('img'),copy=tile.querySelector('.nexdo-directory-copy');return {right:y.left>=x.right-2,below:y.top>=x.bottom-2,atEnd:b===b.closest('main').lastElementChild,columns:getComputedStyle(a).gridTemplateColumns.split(' ').length,rows:[...a.querySelectorAll('.nexdo-directory-row')].map(r=>r.children.length),visibleWidth:row.clientWidth,cardWidth:c.getBoundingClientRect().width,background:getComputedStyle(c).backgroundColor,pseudo:getComputedStyle(c,'::before').content,left:img.getBoundingClientRect().left<copy.getBoundingClientRect().left,desc:getComputedStyle(copy.querySelector('p')).color,overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+1}});
+ assert(pos.rows.every(n=>n<=10&&n>0),JSON.stringify(pos));assert.equal(pos.background,'rgba(0, 0, 0, 0)');assert.equal(pos.pseudo,'none');assert(pos.left);assert(!pos.overflow,JSON.stringify(pos));
+ assert(mobile?pos.below&&pos.atEnd&&Math.abs(pos.cardWidth*2+10-pos.visibleWidth)<3:pos.right&&pos.columns===4,JSON.stringify(pos));
+ }
+ if(mobile&&path==='/games/'){
+ const row=page.locator('.nexdo-directory-row').first();await row.scrollIntoViewIfNeeded();
+ const r=await row.boundingBox(),x=r.x+r.width*.8,y=r.y+r.height*.5,cdp=await ctx.newCDPSession(page);
+ await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x,y}]});
+ for(let k=1;k<=12;k++){await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:x-r.width*.045*k,y}]});await page.waitForTimeout(18)}
+ await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});await cdp.detach();
+ await page.waitForFunction(()=>document.querySelector('.nexdo-directory-row').scrollLeft>10);
+ assert.equal(new URL(page.url()).pathname,path);
+ const search=page.locator('#v-search');await search.fill('Word Search');await page.waitForFunction(()=>[...document.querySelectorAll('.nexdo-directory-row')].every(r=>[...r.children].every(c=>!c.hidden)));
+ await search.fill('');
+ }
  }
  await page.goto('http://127.0.0.1:8765/');await page.locator('.nexdo-featured-direct .nexdo-app-rating').first().waitFor();assert.equal(await page.locator('.nexdo-category-sidebar').count(),0);
  const link=await page.locator('.nexdo-featured-direct').first().getAttribute('href');await page.goto('http://127.0.0.1:8765'+link);await page.locator('h1 + .nexdo-app-rating').waitFor();
  await ctx.close();
-}console.log('Category sidebar layout, review labels, featured links, detail ratings verified');
+}console.log('Flat rectangular directory tiles, four desktop columns, two mobile visible, ten per swipe row, footer sidebar and ratings verified');
 }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});

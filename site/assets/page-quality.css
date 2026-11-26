@@ -573,3 +573,60 @@ html[data-theme] body :is(.detail-related-card,.v-related-card) .nexdo-app-ratin
 @media(min-width:1200px){html[data-theme] body .nexdo-category-shell :is(#toolsGrid,#v-grid){grid-template-columns:repeat(8,minmax(0,1fr))!important}}
 @media(max-width:960px){html[data-theme] body .nexdo-category-page .nexdo-category-shell{grid-template-columns:minmax(0,1fr);gap:20px}html[data-theme] body .nexdo-category-shell :is(#toolsGrid,#v-grid){grid-template-columns:repeat(4,minmax(0,1fr))!important}.nexdo-sidebar-app.nexdo-sidebar-lead img{height:92px;width:92px}.nexdo-category-sidebar{padding:12px}}
 @media(max-width:600px){html[data-theme] body .nexdo-category-shell :is(#toolsGrid,#v-grid){grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px 8px!important}.nexdo-directory-tile img{max-width:82px}.nexdo-sidebar-app.nexdo-sidebar-lead{flex-direction:row!important;align-items:center!important}}
+
+/* V46: flat horizontal directory tiles; ten apps per mobile swipe row. */
+html[data-theme] body .nexdo-category-shell :is(#toolsGrid,#v-grid){
+ grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px 12px!important;
+}
+html[data-theme] body .nexdo-category-shell .nexdo-directory-row{display:contents}
+html[data-theme] body .nexdo-category-shell .nexdo-directory-card,
+html[data-theme] body .nexdo-category-shell .nexdo-directory-card:hover{
+ background:transparent!important;background-image:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+ padding:0!important;margin:0!important;min-width:0!important;min-height:0!important;height:auto!important;max-height:none!important;
+ overflow:visible!important;filter:none!important;transform:none!important;
+}
+html[data-theme] body .nexdo-category-shell .nexdo-directory-card::before,
+html[data-theme] body .nexdo-category-shell .nexdo-directory-card::after,
+html[data-theme] body .nexdo-category-shell .nexdo-directory-tile::before,
+html[data-theme] body .nexdo-category-shell .nexdo-directory-tile::after{content:none!important;display:none!important;background:none!important}
+html[data-theme] body .nexdo-category-shell .nexdo-directory-tile{
+ display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:center;direction:ltr;
+ min-height:96px;width:100%;padding:2px 0!important;background:none!important;border:0!important;box-shadow:none!important;
+}
+html[data-theme] body .nexdo-category-shell .nexdo-directory-tile img{
+ width:100%!important;max-width:96px!important;height:auto!important;aspect-ratio:1;object-fit:contain!important;display:block!important;
+ border-radius:11px!important;background:none!important;user-select:none;-webkit-user-drag:none;
+}
+.nexdo-directory-copy{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0;text-align:left}
+html[dir="rtl"] .nexdo-directory-copy{direction:rtl;text-align:right}
+html[data-theme] body .nexdo-category-shell .nexdo-directory-name{
+ display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;
+ min-height:0!important;text-align:inherit;font-size:12px!important;line-height:1.3!important;overflow-wrap:anywhere;
+}
+html[data-theme] body .nexdo-category-shell .nexdo-directory-desc{
+ display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;
+ color:var(--muted)!important;text-align:inherit;font-size:11px!important;line-height:1.35!important;margin:0!important;overflow-wrap:anywhere;
+}
+html[data-theme] body .nexdo-category-shell .nexdo-directory-copy .nexdo-app-rating{justify-content:flex-start;font-size:11px!important;background:none!important;padding:0!important;position:static!important}
+html[data-theme] body .nexdo-category-shell .nexdo-directory-copy .nexdo-app-rating::before,
+html[data-theme] body .nexdo-category-shell .nexdo-directory-copy .nexdo-app-rating::after{content:none!important}
+html[data-theme] body .nexdo-category-shell .nexdo-directory-tile:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(min-width:961px) and (max-width:1199px){
+ html[data-theme] body .nexdo-category-page .nexdo-category-shell{grid-template-columns:minmax(0,1fr) minmax(200px,23%);gap:14px}
+}
+@media(max-width:960px){
+ html[data-theme] body .nexdo-category-page .nexdo-category-shell{display:block!important;min-width:0}
+ html[data-theme] body .nexdo-category-shell :is(#toolsGrid,#v-grid){display:flex!important;flex-direction:column;gap:12px!important;min-width:0}
+ html[data-theme] body .nexdo-category-shell .nexdo-directory-row{
+  display:flex!important;gap:10px;overflow-x:auto!important;overflow-y:hidden!important;width:100%;min-width:0;max-width:100%;
+  scroll-snap-type:x proximity;scrollbar-width:none;touch-action:pan-x pan-y!important;overscroll-behavior-x:contain;padding-block:4px
+ }
+ .nexdo-directory-row::-webkit-scrollbar{display:none}
+ html[data-theme] body .nexdo-category-shell .nexdo-directory-row>.nexdo-directory-card{flex:0 0 calc((100% - 10px)/2)!important;width:calc((100% - 10px)/2)!important;scroll-snap-align:start;touch-action:pan-x pan-y!important}
+ html[data-theme] body .nexdo-category-shell .nexdo-directory-tile{min-height:82px;gap:5px;touch-action:pan-x pan-y!important}
+ html[data-theme] body .nexdo-category-shell .nexdo-directory-tile *{touch-action:pan-x pan-y!important}
+ html[data-theme] body .nexdo-category-shell .nexdo-directory-name{font-size:11px!important}
+ html[data-theme] body .nexdo-category-shell .nexdo-directory-desc{font-size:10px!important}
+ html[data-theme] body .nexdo-category-shell .nexdo-directory-copy .nexdo-app-rating{font-size:10px!important}
+ html[data-theme] body .nexdo-category-page>.nexdo-sidebar-mobile-end{margin:20px auto 16px!important;width:min(100%,var(--max,1200px));max-width:calc(100% - 24px);box-sizing:border-box}
+}
