@@ -1,11 +1,10 @@
-/* Integration checks for GET.NEXDO shared navigation & optional locker. */
+/* Integration checks for GET.NEXDO app-detail-only Smart Link and catalog routing. */
 'use strict';
 const fs=require('node:fs');
 const assert=require('node:assert/strict');
 const {JSDOM,VirtualConsole}=require('jsdom');
 const navJS=fs.readFileSync('site/assets/mobile-nav.js','utf8');
 const gateJS=fs.readFileSync('site/assets/download-gate.js','utf8');
-const lockerJS=fs.readFileSync('site/assets/locker-continue.js','utf8');
 const KEY='get.nexdo.download.v1';
 const errors=[];
 function page(file,url){
@@ -103,53 +102,26 @@ catalogRoute('site/fr/mobile/index.html','/fr/mobile/','.v-card .v-btn');
 catalogRoute('site/games/index.html','/games/','.v-card .v-btn');
 function detailCTA(file,url,platform,kind){
  const dom=page(file,url),w=dom.window;
- let opened=null,clonedContext=null;
- w.open=route=>{
-  opened=route;
-  return {opener:{},sessionStorage:{setItem:(k,v)=>{if(k===KEY)clonedContext=JSON.parse(v)}}};
- };
+ let opened=null;
+ w.open=route=>{opened=route;return {opener:{}}};
  w.eval(gateJS);
  const btn=w.document.querySelector('.nexdo-platform-grid a.nexdo-platform-download[data-platform="'+platform+'"]');
  assert(btn,file+' missing verified '+platform+' CTA');
- const clicked=new w.MouseEvent('click',{bubbles:true,cancelable:true,button:0});
- btn.dispatchEvent(clicked);
- assert(clicked.defaultPrevented,file+' not gated on app detail');
- const context=JSON.parse(w.sessionStorage.getItem(KEY)||'null');
- assert(context&&context.url===btn.href&&context.kind===kind,file+' wrong official URL or app type');
- assert(opened&&opened.includes('locker.html?app='),file+' did not open optional locker in new tab');
- assert(clonedContext&&clonedContext.url===btn.href&&clonedContext.popupMode===true,file+' popup context missing');
+ const click=new w.MouseEvent('click',{bubbles:true,cancelable:true,button:0});
+ btn.dispatchEvent(click);
+ assert(click.defaultPrevented,file+' platform CTA not intercepted');
+ assert.equal(opened,'https://hub.hoprly.com/s?p=o0J6y2e3W0TU7Js',file+' wrong Smart Link destination');
+ assert.equal(w.sessionStorage.getItem(KEY),null,file+' should not create any locker context');
+ assert(btn.href.startsWith('https://'),file+' original official download must stay available');
  w.close();
- return context;
+ return btn.href;
 }
-const pc=detailCTA('site/apps/blender/index.html','/apps/blender/','windows','pc');
+detailCTA('site/apps/blender/index.html','/apps/blender/','windows','pc');
 detailCTA('site/fr/apps/blender/index.html','/fr/apps/blender/','linux','pc');
-const mobile=detailCTA('site/mobile/apps/whatsapp-310633997/index.html','/mobile/apps/whatsapp-310633997/','ios','mobile');
+detailCTA('site/mobile/apps/whatsapp-310633997/index.html','/mobile/apps/whatsapp-310633997/','ios','mobile');
 detailCTA('site/mobile/apps/whatsapp-310633997/index.html','/mobile/apps/whatsapp-310633997/','android','mobile');
-const browserGame=detailCTA('site/games/apps/candywrapper-harmonyhoney/index.html','/games/apps/candywrapper-harmonyhoney/','browser','game');
-for(const [loc,context] of [['en',pc],['fr',mobile],['ar',browserGame]]){
- const prefix=loc==='en'?'':loc+'/';
- const path='site/'+prefix+'locker.html';
- assert(!fs.readFileSync(path,'utf8').includes('locker-view-offer'),loc+' must not have two CTAs');
- for(const popupMode of [true,false]){
-  const dom=page(path,'/'+prefix+'locker.html');
-  const w=dom.window;
-  w.sessionStorage.setItem(KEY,JSON.stringify({...context,popupMode}));
-  let launched=0;
-  w._CJ=()=>{launched++};
-  w.eval(lockerJS);
-  w.dispatchEvent(new w.Event('load'));
-  const next=w.document.getElementById('official-continue');
-  assert.equal(next.hidden,popupMode,'Wrong CTA visibility on '+loc+' mode '+popupMode);
-  if(!popupMode)assert.equal(next.href,context.url,'Fallback official URL incorrect on '+loc);
-  assert.equal(w.document.querySelectorAll('.locker-actions a:not([hidden]), .locker-actions button:not([hidden])').length,
-    popupMode?0:1,'Locker must show zero popup CTAs or one fallback CTA on '+loc);
-  assert.equal(launched,1,'Optional provider should auto-start on '+loc);
-  dom.window.close();
- }
-}
-const noSelection=page('site/locker.html','/locker.html');
-noSelection.window.eval(lockerJS);
-assert(noSelection.window.document.getElementById('official-continue').hidden,'Missing selection must never redirect');
-noSelection.window.close();
+detailCTA('site/games/apps/candywrapper-harmonyhoney/index.html','/games/apps/candywrapper-harmonyhoney/','browser','game');
+assert(!gateJS.includes("locker.html?app="),'old Locker route still active in download gateway');
+assert(!gateJS.includes('sessionStorage.setItem'),'Smart Link gateway must not require locker session');
 assert.deepEqual(errors,[],'Unexpected DOM errors');
-console.log('PASS: catalog actions go to internal app detail with no locker; only verified app detail platform badges open optional locker in new tab and official source in the original tab.');
+console.log('PASS: catalog CTAs open app detail only; app detail platform buttons open Hoprly Smart Link in new tab and official source stays in original tab.');
