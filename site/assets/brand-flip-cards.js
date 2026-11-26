@@ -84,16 +84,18 @@ function buildPC(card){
  const front=card.querySelector('.front'),picture=front?.querySelector('.front-preview img');
  const heading=front?.querySelector('h3'),action=card.querySelector('.unlock-action[data-download]');
  if(!picture||!heading||!action)return;
+ const path=front.querySelector('.app-detail-link[href]');
+ if(!path?.href)return;
  const name=heading.textContent.trim();
  const official=card.querySelector('a.back-link[href]');
- const detail=front.querySelector('.app-detail-link[href]');
+ const detail=path;
  const shell=el('div','nexdo-flip-shell');
  const artwork=publisherArtwork(picture,official);
  const fore=makeFace(brandArt(artwork),name,'front');
  const back=makeFace(brandArt(artwork),name,'back');
  addBackDescription(back,front.querySelector('.card-info p')?.textContent);
- const button=el('button','nexdo-flip-download','↓ '+lang.download);
- button.type='button';button.dataset.download=action.dataset.download;
+ const button=el('a','nexdo-flip-download','↓ '+lang.download);
+ button.href=detail.href;
  button.setAttribute('aria-label',lang.download+' '+name);
  back.append(button);
  if(detail){const link=detail.cloneNode(true);link.className='nexdo-brand-detail';link.textContent='ⓘ';link.setAttribute('aria-label',name+' details');back.append(link);}
@@ -106,12 +108,12 @@ function buildVertical(card){
  const title=card.querySelector('.v-card h2 a, h2 a');
  const artwork=card.querySelector('.v-image img');
  const download=card.querySelector('.v-actions .v-btn[href]');
- if(!title||!artwork||!download)return;
+ if(!title||!artwork||!download||!title.href)return;
  const name=title.textContent.trim(),shell=el('div','nexdo-flip-shell');
  const fore=makeFace(brandArt(artwork),name,'front');
  const back=makeFace(brandArt(artwork),name,'back');
  addBackDescription(back,card.querySelector('.v-summary')?.textContent||card.querySelector('.nexdo-v-short')?.textContent);
- const a=download.cloneNode(true);a.className='v-btn nexdo-flip-download';a.textContent='↓ '+lang.download;
+ const a=el('a','v-btn nexdo-flip-download','↓ '+lang.download);a.href=title.href;
  a.setAttribute('aria-label',lang.download+' '+name);
  back.append(a);
  const details=title.cloneNode(true);details.className='nexdo-brand-detail';details.textContent='ⓘ';details.setAttribute('aria-label',name+' details');back.append(details);
