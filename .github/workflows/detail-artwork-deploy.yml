@@ -76,8 +76,12 @@ jobs:
           ]
           for filename,count,want in examples:
             page=BeautifulSoup(Path(filename).read_text(encoding='utf-8'),'html.parser')
-            grid=page.select_one('.nexdo-platform-grid')
-            assert grid is not None,filename
+            art=page.select_one('.detail-hero > .detail-media.nexdo-download-below-art, .v-detail > .v-detail-image.nexdo-download-below-art')
+            assert art is not None,('store badges not under image',filename)
+            grid=art.select_one(':scope > .nexdo-platform-grid')
+            assert grid is not None,('store badges absent under image',filename)
+            assert art.find('img') is not None,('app image missing',filename)
+            assert page.select_one('.detail-buttons > .nexdo-platform-grid, .v-detail > div:not(.v-detail-image) > .nexdo-platform-grid') is None,('old buttons above title',filename)
             buttons=grid.select('a.nexdo-platform-download[data-nexdo-official][href]')
             got={a['data-platform'] for a in buttons}
             assert len(buttons)==count and got==want,(filename,got,want)
@@ -143,4 +147,6 @@ jobs:
           grep -q 'Download Windows' /tmp/nexdo-blender.html
           grep -q 'Download Linux' /tmp/nexdo-blender.html
           grep -q 'Download Play Store' /tmp/nexdo-whatsapp.html
+          grep -q 'nexdo-download-below-art' /tmp/nexdo-whatsapp.html
+          grep -q 'nexdo-download-below-art' /tmp/nexdo-blender.html
           echo 'Live artwork and verified platform download buttons passed'
