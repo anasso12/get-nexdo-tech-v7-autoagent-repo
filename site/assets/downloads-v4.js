@@ -5,14 +5,17 @@ const translations={"en": {"download": "Download free ↗", "note": "Free offici
 const msg=translations[lang]||translations.en;
 function allowed(u){try{const url=new URL(u);return url.protocol==='https:';}catch{return false}}
 function navigate(url){if(!allowed(url))return;window.location.assign(url)}
-function download(card){const official=card.querySelector('.back-link')?.href;const id=card.id;const entry=direct[id];let directUrl=entry?.[OS]||null;const target=allowed(directUrl)?directUrl:official;
-if(!target||!allowed(target))return;
-// The optional new tab is opened synchronously during user gesture; never block official download.
-const popup=window.open(lockerPath+'?app='+encodeURIComponent(id),'_blank');
-if(popup){try{popup.opener=null;}catch(e){}}else{console.info('Partner tab was blocked by browser; official download continues.');}
-// Navigation to direct software response ordinarily keeps original page open while file saves.
-// When publisher download is a landing page, original tab navigates there as requested.
-navigate(target);
+function download(card){
+ // Catalog entries are discovery only. The publisher/locker flow lives
+ // exclusively on the dedicated application detail page.
+ const link=card.querySelector('.app-detail-link[href],.nexdo-brand-detail[href]');
+ if(!link)return;
+ try{
+  const url=new URL(link.getAttribute('href'),location.href);
+  if(url.origin!==location.origin)return;
+  if(!/^\\/(?:fr\\/|ar\\/)?apps\\/[^/]+\\/?(?:index\\.html)?$/.test(url.pathname))return;
+  navigate(url.href);
+ }catch(err){console.warn('App detail link unavailable',err);}
 }
 document.addEventListener('click',function(e){const btn=e.target.closest('[data-download]');if(!btn)return;const card=btn.closest('[data-card]');if(card){e.preventDefault();download(card)}});
 })();
