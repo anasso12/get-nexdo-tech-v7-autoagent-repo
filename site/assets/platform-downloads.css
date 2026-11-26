@@ -1,283 +1,160 @@
-/* Evidence-based platform downloads on PC, Mobile and Game detail pages.
-   Only verified platform options are rendered. Theme colors inherit global tokens. */
-html[data-theme] .detail-buttons:has(.nexdo-platform-grid){
- display:block!important;max-width:100%!important;width:100%!important;
+/* GET.NEXDO V26 — single authoritative platform button theme + hover system.
+   Shared by every PC, mobile and games detail page; no legacy overrides.
+   Buttons are light on dark theme, dark on light theme; SVG/logo/text inherit
+   readable foreground colors, with a 2-second hover loop only for mouse. */
+html[data-theme="dark"]{
+ --nexdo-download-bg:#fff;--nexdo-download-ink:#101010;
+ --nexdo-download-hover:#e6b340;--nexdo-download-hover-ink:#121212;
 }
-html[data-theme] .nexdo-platform-grid{
- width:100%!important;max-width:680px;
- display:grid!important;grid-template-columns:minmax(0,1fr)!important;
- gap:10px!important;margin:13px 0 0!important;align-items:stretch!important;
+html[data-theme="light"]{
+ --nexdo-download-bg:#101010;--nexdo-download-ink:#fff;
+ --nexdo-download-hover:#1768f5;--nexdo-download-hover-ink:#fff;
 }
-html[data-theme] .nexdo-platform-grid[data-count="2"]{
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid{
+ display:grid!important;
+ grid-template-columns:minmax(0,1fr)!important;
+ gap:10px!important;width:100%!important;max-width:680px!important;
+ margin:12px 0 0!important;padding:0!important;
+ align-items:stretch!important;justify-items:stretch!important;
+}
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid[data-count="2"],
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid[data-count="4"],
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid[data-count="5"]{
  grid-template-columns:repeat(2,minmax(0,1fr))!important;
 }
-html[data-theme] .nexdo-platform-grid[data-count="3"]{
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid[data-count="3"]{
  grid-template-columns:repeat(3,minmax(0,1fr))!important;
 }
-html[data-theme] .nexdo-platform-grid[data-count="4"],
-html[data-theme] .nexdo-platform-grid[data-count="5"]{
- grid-template-columns:repeat(2,minmax(0,1fr))!important;
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-download-below-art .nexdo-platform-grid[data-count="2"]{
+ max-width:min(100%,440px)!important;
+}
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid[data-count="4"],
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid[data-count="5"]{
  max-width:450px!important;
 }
-html[data-theme] .nexdo-platform-download{
- display:inline-flex!important;align-items:center!important;justify-content:center!important;
- gap:8px!important;min-width:0!important;min-height:46px!important;
- padding:11px 13px!important;border:0!important;border-radius:999px!important;
- background:var(--accent)!important;color:var(--accent-contrast)!important;
- font-size:13px!important;font-weight:800!important;text-align:center!important;
- text-decoration:none!important;line-height:1.25!important;white-space:normal!important;
- box-shadow:0 5px 17px color-mix(in srgb,var(--accent) 18%,transparent)!important;
- transition:filter .18s ease!important;
-}
-html[data-theme] .nexdo-platform-download:visited{color:var(--accent-contrast)!important}
-html[data-theme] .nexdo-platform-download:hover{filter:brightness(1.07)!important}
-html[data-theme] .nexdo-platform-download:focus-visible{outline:3px solid var(--accent)!important;outline-offset:3px}
-html[data-theme] .nexdo-platform-icon{font-size:19px!important;line-height:1!important;flex:none}
-html[data-theme] .nexdo-platform-note{
- margin:9px 0 0!important;max-width:620px!important;
- font-size:11px!important;line-height:1.55!important;color:var(--muted)!important;
-}
-html[data-theme] .nexdo-publisher-source{display:none!important}
-html[data-theme] .v-detail .nexdo-platform-grid{margin-top:17px!important}
-html[data-theme] .v-detail .nexdo-platform-download{
- border:0!important;background:var(--accent)!important;
- color:var(--accent-contrast)!important;width:100%!important;
-}
-@media(max-width:700px){
- html[data-theme] .nexdo-platform-grid{gap:9px!important}
- html[data-theme] .nexdo-platform-grid[data-count="2"],
- html[data-theme] .nexdo-platform-grid[data-count="3"],
- html[data-theme] .nexdo-platform-grid[data-count="4"],
- html[data-theme] .nexdo-platform-grid[data-count="5"]{
-  grid-template-columns:repeat(2,minmax(0,1fr))!important;
-  max-width:100%!important;
- }
- html[data-theme] .nexdo-platform-download{
-  padding:10px 8px!important;min-height:44px!important;
-  font-size:11px!important;gap:5px!important;
- }
- html[data-theme] .nexdo-platform-icon{font-size:16px!important}
-}
-@media(max-width:350px){
- html[data-theme] .nexdo-platform-download{font-size:10px!important;padding:8px 5px!important}
-}
-@media(prefers-reduced-motion:reduce){
- html[data-theme] .nexdo-platform-download{transition:none!important}
-}
-
-/* Official branded download badges: source artwork is never edited or re-typeset.
-   No generic blue/gold pill behind an Apple/Google/Microsoft store badge. */
-html[data-theme] .nexdo-platform-grid:has(.nexdo-official-store-badge){align-items:center!important}
-html[data-theme] .nexdo-platform-download.nexdo-official-store-badge{
- display:flex!important;align-items:center!important;justify-content:center!important;
- background:transparent!important;color:inherit!important;border:0!important;
- border-radius:0!important;box-shadow:none!important;padding:0!important;
- overflow:visible!important;width:100%!important;min-height:54px!important;
- filter:none!important;transition:none!important;
-}
-html[data-theme] .nexdo-platform-download.nexdo-official-store-badge:hover{
- transform:none!important;filter:none!important;background:transparent!important;box-shadow:none!important;
-}
-html[data-theme] .nexdo-official-badge-img{
- display:block!important;object-fit:contain!important;object-position:center!important;
- width:100%!important;max-width:200px!important;min-width:0!important;
- height:56px!important;max-height:56px!important;
- border:0!important;box-shadow:none!important;border-radius:0!important;
- background:transparent!important;
-}
-html[data-theme] .nexdo-platform-download.nexdo-publisher-badge{
- display:flex!important;justify-content:center!important;align-items:center!important;
- gap:9px!important;min-height:56px!important;padding:8px 12px!important;
- background:#090909!important;color:#fff!important;
- border:1px solid #777!important;border-radius:8px!important;
- box-shadow:none!important;text-align:left!important;
- text-decoration:none!important;filter:none!important;transition:none!important;
-}
-html[data-theme="light"] .nexdo-platform-download.nexdo-publisher-badge{
- background:#fff!important;color:#090909!important;border-color:#222!important;
-}
-html[data-theme] .nexdo-platform-download.nexdo-publisher-badge:hover{
- transform:none!important;filter:none!important;box-shadow:none!important;
-}
-html[data-theme] .nexdo-platform-brand-mark{
- flex:none!important;display:block!important;
- width:27px!important;height:27px!important;object-fit:contain!important;
- max-width:27px!important;max-height:27px!important;
- border:0!important;border-radius:0!important;background:transparent!important;
-}
-html[data-theme="light"] .nexdo-platform-brand-mark{filter:invert(1)!important}
-html[data-theme] .nexdo-platform-label{display:flex!important;flex-direction:column!important;gap:1px!important;min-width:0!important}
-html[data-theme] .nexdo-platform-label small{
- color:inherit!important;opacity:.85!important;font-size:8px!important;
- line-height:1.05!important;letter-spacing:.05em!important;
- font-weight:600!important;white-space:nowrap!important;
-}
-html[data-theme] .nexdo-platform-label strong{
- color:inherit!important;font-size:clamp(12px,1.2vw,17px)!important;
- line-height:1.12!important;font-weight:800!important;white-space:nowrap!important;
-}
-@media(max-width:700px){
- html[data-theme] .nexdo-platform-grid[data-count="2"],
- html[data-theme] .nexdo-platform-grid[data-count="3"],
- html[data-theme] .nexdo-platform-grid[data-count="4"],
- html[data-theme] .nexdo-platform-grid[data-count="5"]{gap:8px!important}
- html[data-theme] .nexdo-official-badge-img{height:48px!important;max-height:48px!important}
- html[data-theme] .nexdo-platform-download.nexdo-publisher-badge{min-height:48px!important;padding:6px 7px!important;gap:5px!important}
- html[data-theme] .nexdo-platform-brand-mark{width:20px!important;height:20px!important;max-width:20px!important;max-height:20px!important}
- html[data-theme] .nexdo-platform-label strong{font-size:12px!important}
- html[data-theme] .nexdo-platform-label small{font-size:7px!important}
-}
-
-/* Publisher options never mimic a store. Genuine SVG platform marks including
-   GitHub render in currentColor, without the unreliable remote icon CDN. */
-html[data-theme] .nexdo-platform-brand-svg{
-  display:block!important;flex:0 0 28px!important;
-  width:28px!important;height:28px!important;
-  max-width:28px!important;max-height:28px!important;
-  color:inherit!important;fill:currentColor!important;
-  overflow:visible!important;vertical-align:middle!important;
-}
-html[data-theme] .nexdo-platform-brand-symbol{
-  flex:0 0 26px!important;font-size:24px!important;line-height:1!important;
-}
-html[data-theme] .nexdo-platform-download[data-nexdo-secondary]{
-  border-style:solid!important;
-}
-html[data-theme="dark"] .nexdo-platform-download.nexdo-publisher-badge{
-  background:#fff!important;color:#000!important;border:1px solid #fff!important;
-}
-html[data-theme="light"] .nexdo-platform-download.nexdo-publisher-badge{
-  background:#000!important;color:#fff!important;border:1px solid #000!important;
-}
-html[data-theme] .nexdo-platform-download.nexdo-publisher-badge :is(strong,small,span){
-  color:inherit!important;
-}
-@media(max-width:700px){
- html[data-theme] .nexdo-platform-brand-svg{width:20px!important;height:20px!important;flex-basis:20px!important}
- html[data-theme] .nexdo-platform-brand-symbol{flex-basis:20px!important;font-size:20px!important}
-}
-
-/* V24 — Equal-size store badges and desktop-only repeating 2s hover pulse.
-   The underlying licensed App Store/Play badge artwork stays unmodified. */
-html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid[data-count="2"]{
- align-items:stretch!important;justify-items:stretch!important;
- gap:10px!important;
-}
-html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid[data-count="2"] > .nexdo-platform-download{
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download{
  box-sizing:border-box!important;
  display:flex!important;align-items:center!important;justify-content:center!important;
- width:100%!important;max-width:none!important;
- height:58px!important;min-height:58px!important;max-height:58px!important;
- margin:0!important;flex:1 1 0!important;
+ gap:9px!important;min-width:0!important;width:100%!important;max-width:none!important;
+ height:56px!important;min-height:56px!important;max-height:56px!important;
+ margin:0!important;padding:7px 10px!important;
+ background:var(--nexdo-download-bg)!important;
+ color:var(--nexdo-download-ink)!important;
+ border:1px solid var(--nexdo-download-bg)!important;
+ border-radius:8px!important;
+ box-shadow:none!important;filter:none!important;opacity:1!important;
+ text-align:center!important;text-decoration:none!important;
+ text-shadow:none!important;transform:none!important;
+ font:inherit!important;font-weight:700!important;line-height:1.1!important;
+ white-space:normal!important;overflow:hidden!important;
+ transition:none!important;
 }
-html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid[data-count="2"] > .nexdo-official-store-badge{
- background:#050505!important;
- border:3px solid transparent!important;
- border-radius:9px!important;
- padding:2px!important;
- box-shadow:none!important;
- overflow:hidden!important;
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download:is(:visited,:link,:active){
+ color:var(--nexdo-download-ink)!important;
 }
-html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid[data-count="2"] > .nexdo-official-store-badge > .nexdo-official-badge-img{
- display:block!important;width:100%!important;height:100%!important;
- max-width:none!important;max-height:none!important;
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download :is(.nexdo-platform-label,.nexdo-platform-label strong,.nexdo-platform-label small,.nexdo-platform-brand-svg,.nexdo-platform-brand-symbol){
+ color:inherit!important;opacity:1!important;text-shadow:none!important;
+}
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-label{
+ display:flex!important;flex-direction:column!important;align-items:flex-start!important;
+ justify-content:center!important;gap:2px!important;
+ text-align:start!important;min-width:0!important;max-width:100%!important;
+}
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-label small{
+ display:block!important;font-size:9px!important;font-weight:650!important;
+ line-height:1.05!important;white-space:nowrap!important;
+}
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-label strong{
+ display:block!important;font-size:clamp(12px,1.15vw,17px)!important;
+ font-weight:800!important;line-height:1.1!important;white-space:normal!important;
+ overflow-wrap:normal!important;
+}
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-brand-svg,
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-store-brand-svg{
+ display:block!important;flex:0 0 27px!important;
+ width:27px!important;height:27px!important;
+ max-width:27px!important;max-height:27px!important;
+ fill:currentColor!important;overflow:visible!important;
+}
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-brand-symbol{
+ font-size:23px!important;line-height:1!important;flex:none!important;
+}
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-official-badge-img{
+ display:block!important;max-width:100%!important;max-height:100%!important;
+ width:100%!important;height:100%!important;
  object-fit:contain!important;object-position:center!important;
- margin:0!important;padding:0!important;
- border:0!important;box-shadow:none!important;background:transparent!important;
+ background:transparent!important;border:0!important;
 }
-/* Desktop hover only. Accent strip pulses with a 2-second period and
-   is removed immediately when pointer leaves; store artwork is untouched. */
+/* Existing legacy source links are kept for data integrity, not duplicated as buttons. */
+html[data-theme] .nexdo-publisher-source{display:none!important}
+html[data-theme] .nexdo-platform-note{
+ font-size:11px!important;line-height:1.5!important;
+ margin:7px auto!important;color:var(--muted)!important;
+}
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download:focus-visible{
+ outline:3px solid var(--nexdo-download-hover)!important;outline-offset:3px!important;
+}
 @keyframes nexdoStoreHoverPulse{
-  0%,100%{opacity:0}
-  40%,65%{opacity:1}
+ 0%,100%{background-color:var(--nexdo-download-bg);border-color:var(--nexdo-download-bg)}
+ 50%{background-color:var(--nexdo-download-hover);border-color:var(--nexdo-download-hover)}
 }
-html[data-theme="dark"] .nexdo-platform-download{--nexdo-store-hover:#e6b340}
-html[data-theme="light"] .nexdo-platform-download{--nexdo-store-hover:#1768f5}
-@media (hover:hover) and (pointer:fine){
- html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download{
-  position:relative!important;isolation:isolate;
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download:hover{
+  animation:nexdoStoreHoverPulse 2s ease-in-out infinite!important;
+  color:var(--nexdo-download-hover-ink)!important;
  }
- html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download::after{
-  content:"";position:absolute;inset:0;pointer-events:none;
-  z-index:2;border:3px solid var(--nexdo-store-hover);
-  border-radius:inherit;opacity:0;
- }
- html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download:hover::after{
-  animation:nexdoStoreHoverPulse 2s ease-in-out infinite;
- }
- html[data-theme] :is(.detail-hero,.v-detail) .nexdo-official-store-badge:hover{
-  background:var(--nexdo-store-hover)!important;
-  border-color:var(--nexdo-store-hover)!important;
- }
- html[data-theme] :is(.detail-hero,.v-detail) .nexdo-publisher-badge:hover{
-  background:var(--nexdo-store-hover)!important;
-  border-color:var(--nexdo-store-hover)!important;color:#111!important;
- }
- html[data-theme] :is(.detail-hero,.v-detail) .nexdo-publisher-badge:hover :is(span,small,strong,svg){
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download:hover :is(.nexdo-platform-label,.nexdo-platform-label strong,.nexdo-platform-label small,.nexdo-platform-brand-svg,.nexdo-platform-brand-symbol){
   color:inherit!important;
  }
 }
-@media (prefers-reduced-motion:reduce){
- html[data-theme] .nexdo-platform-download{animation:none!important;transition:none!important}
+/* Light theme retains white text on both black base and blue hover.
+   Dark theme retains near-black text on both white base and gold hover. */
+html[data-theme="light"] :is(.detail-hero,.v-detail) .nexdo-platform-download:hover{
+ color:#fff!important;
+}
+html[data-theme="dark"] :is(.detail-hero,.v-detail) .nexdo-platform-download:hover{
+ color:#101010!important;
+}
+@media (hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download{
+  animation:none!important;
+ }
 }
 @media(max-width:760px){
- html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid[data-count="2"] > .nexdo-platform-download{
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid{
+  gap:8px!important;max-width:100%!important;
+ }
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid[data-count="3"],
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid[data-count="4"],
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid[data-count="5"]{
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ }
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download{
   height:52px!important;min-height:52px!important;max-height:52px!important;
+  gap:6px!important;padding:6px!important;
  }
-}
-
-/* V25 - Store badges are the same WHITE surface as Windows/macOS on dark,
-   and the same BLACK surface on light, with both logos fully readable. */
-html[data-theme="dark"] :is(.detail-hero,.v-detail) .nexdo-platform-download.nexdo-official-store-badge,
-html[data-theme="dark"] :is(.detail-hero,.v-detail) .nexdo-platform-download.nexdo-publisher-badge{
- background:#fff!important;color:#090909!important;border:1px solid #fff!important;
-}
-html[data-theme="light"] :is(.detail-hero,.v-detail) .nexdo-platform-download.nexdo-official-store-badge,
-html[data-theme="light"] :is(.detail-hero,.v-detail) .nexdo-platform-download.nexdo-publisher-badge{
- background:#090909!important;color:#fff!important;border:1px solid #090909!important;
-}
-html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download.nexdo-official-store-badge{
- display:flex!important;align-items:center!important;justify-content:center!important;
- flex-direction:row!important;gap:9px!important;
- padding:8px 13px!important;border-radius:8px!important;
- min-height:56px!important;max-height:56px!important;
- overflow:hidden!important;box-shadow:none!important;
-}
-html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download.nexdo-official-store-badge :is(.nexdo-platform-label,.nexdo-platform-label strong,.nexdo-platform-label small,.nexdo-store-brand-svg){
- color:inherit!important;
-}
-html[data-theme] .nexdo-store-brand-svg{
- width:30px!important;height:30px!important;flex:0 0 30px!important;
- max-width:30px!important;max-height:30px!important;
- display:block!important;fill:currentColor!important;
-}
-html[data-theme] .nexdo-official-store-badge .nexdo-platform-label{
- display:flex!important;flex-direction:column!important;align-items:flex-start!important;
- justify-content:center!important;text-align:left!important;min-width:0!important;
-}
-html[data-theme] .nexdo-official-store-badge .nexdo-platform-label small{
- display:block!important;font-size:9px!important;font-weight:600!important;line-height:1!important;
- color:inherit!important;opacity:1!important;white-space:nowrap!important;
-}
-html[data-theme] .nexdo-official-store-badge .nexdo-platform-label strong{
- display:block!important;font-size:clamp(13px,1.2vw,18px)!important;
- font-weight:800!important;line-height:1.1!important;
- color:inherit!important;white-space:nowrap!important;
-}
-html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid[data-count="2"] > .nexdo-official-store-badge{
- border:1px solid currentColor!important;
-}
-@media(max-width:760px){
- html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download.nexdo-official-store-badge{
-  gap:6px!important;padding:6px!important;min-height:52px!important;max-height:52px!important;
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-brand-svg,
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-store-brand-svg{
+  flex-basis:22px!important;width:22px!important;height:22px!important;
+  max-width:22px!important;max-height:22px!important;
  }
- html[data-theme] .nexdo-store-brand-svg{
-  width:23px!important;height:23px!important;flex:0 0 23px!important;
- }
- html[data-theme] .nexdo-official-store-badge .nexdo-platform-label small{
-  font-size:7px!important;
- }
- html[data-theme] .nexdo-official-store-badge .nexdo-platform-label strong{
-  font-size:clamp(11px,2.9vw,15px)!important;
- }
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-label small{font-size:7.5px!important}
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-label strong{font-size:clamp(10px,3vw,13px)!important}
 }
+@media(max-width:350px){
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-label strong{font-size:10px!important}
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-brand-svg{flex-basis:18px!important;width:18px!important;height:18px!important}
+}
+/* Defensive theme contrast for content around buttons on all detail pages. */
+html[data-theme="light"] .v-detail :is(h1,.v-lead,.v-rank),
+html[data-theme="light"] .v-article :is(h2,p),
+html[data-theme="light"] .detail-hero :is(h1,.detail-lead,.detail-os),
+html[data-theme="light"] .detail-main :is(.detail-related h2,.detail-related-card strong){
+ color:var(--ink)!important;
+}
+html[data-theme="dark"] .v-detail :is(h1,.v-lead),
+html[data-theme="dark"] .v-article :is(h2,p){
+ color:var(--ink)!important;
+}
+/* V24 — Equal-size store badges; V25 - Store badges are the same WHITE surface.
+   V26 canonical theme replaces contradictory earlier badge styles entirely. */
