@@ -5,6 +5,13 @@ for(const path of ['/security-tools.html','/productivity-apps.html','/creative-s
  await page.goto('http://127.0.0.1:8765'+path);const side=page.locator('.nexdo-category-sidebar');await side.waitFor();
  const card=page.locator('.nexdo-directory-tile').first();await card.waitFor();assert.equal(await card.locator('.nexdo-app-rating').count(),1);assert.equal(await card.locator('.nexdo-directory-desc').count(),1);
  await page.locator('.nexdo-directory-row').first().waitFor({state:'attached'});
+ const hero=page.locator('main .nexdo-category-hero');
+ await hero.waitFor();assert.equal(await hero.locator('h1').count(),1);
+ assert.equal(await hero.locator('.nexdo-hero-column').count(),8);
+ assert.equal(await page.locator('main .section-head h2').count(),0);
+ const banner=await hero.evaluate(e=>({height:e.getBoundingClientRect().height,width:e.getBoundingClientRect().width,viewport:document.documentElement.clientWidth,wall:e.querySelector('.nexdo-hero-wall').getBoundingClientRect().width}));
+ assert(Math.abs(banner.width-banner.viewport)<3,JSON.stringify(banner));assert(Math.abs(banner.wall-banner.width)<3,JSON.stringify(banner));
+ assert(banner.height>=200&&banner.height<=330,JSON.stringify(banner));
  await page.locator('.nexdo-category-featured .nexdo-featured-row').first().waitFor();
  assert.equal(await page.locator('.nexdo-category-featured .nexdo-featured-row').count(),3);
  assert(await page.locator('.nexdo-category-featured').evaluate(e=>{const s=document.querySelector('.nexdo-category-shell');return !!(s.compareDocumentPosition(e)&Node.DOCUMENT_POSITION_FOLLOWING)}));

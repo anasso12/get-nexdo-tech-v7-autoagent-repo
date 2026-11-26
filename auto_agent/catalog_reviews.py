@@ -99,13 +99,62 @@ def layout(soup,main,listing,lang,ratings,rows):
             p=soup.new_tag('p');p.string=item['desc'][:100];copy.append(p)
         copy.append(badge(soup,item['href'],lang,ratings));a.append(img);a.append(copy);side.append(a)
     shell.append(side)
+def category_hero(soup,main,wall):
+    """Reuse the homepage wall without repeating the category heading or changing catalog data."""
+    if not wall:return
+    from copy import deepcopy
+    hero=main.select_one('.nexdo-category-hero, .hero, .v-hero')
+    if not hero:
+        # Latest PC uses a section head rather than a separate hero.
+        head=main.select_one('.section-head')
+        title=head.select_one('h1') if head else None
+        if not title:return
+        hero=soup.new_tag('section',attrs={'class':'hero'})
+        main.insert(0,hero)
+        content=soup.new_tag('div',attrs={'class':'nexdo-motion-copy'})
+        hero.append(content)
+        source=title.parent
+        if source is not head:
+            for child in list(source.contents):content.append(child.extract())
+            source.decompose()
+        else:
+            for child in list(head.contents):
+                if getattr(child,'name',None) in ('h1','p') or 'kicker' in getattr(child,'attrs',{}).get('class',[]):content.append(child.extract())
+    hero['class']=list(dict.fromkeys(hero.get('class',[])+['hero','nexdo-motion-hero','nexdo-category-hero']))
+    hero.attrs.pop('style',None)
+    for old in hero.select('.hero-collage,.nexdo-hero-wall,.hero-actions'):old.decompose()
+    content=hero.select_one(':scope > .nexdo-motion-copy')
+    if not content:
+        first=hero.find('div',recursive=False)
+        if first and first.find('h1'):
+            content=first
+            content['class']=list(dict.fromkeys(content.get('class',[])+['nexdo-motion-copy']))
+        else:
+            content=soup.new_tag('div',attrs={'class':'nexdo-motion-copy'})
+            for child in list(hero.contents):content.append(child.extract())
+            hero.append(content)
+    # Preserve counts, search, filters and #library. Remove only redundant descriptive heading.
+    for head in main.select('.section-head'):
+        for block in head.find_all('div',recursive=False):
+            if block.find('h2') and not block.select_one('#resultCount'):
+                block.decompose()
+        if not head.get_text(strip=True) and not head.find(True):head.decompose()
+        else:head['class']=list(dict.fromkeys(head.get('class',[])+['nexdo-count-only']))
+    if 'wrap' in main.get('class',[]):
+        main['class']=list(dict.fromkeys(main.get('class',[])+['nexdo-wide-directory']))
+    cloned=deepcopy(wall)
+    for img in cloned.select('img'):
+        img['loading']='lazy';img['fetchpriority']='low'
+    hero.insert(0,cloned)
+
 def run():
     rows=records();ratings=refresh(rows)
     # Reuse the same locale-specific featured selection generated for the homepage.
-    featured={}
+    featured={};walls={}
     for locale in TEXT:
         home_path=SITE/('' if locale=='en' else locale)/'index.html'
         home_soup=BeautifulSoup(home_path.read_text(encoding='utf-8'),'html.parser')
+        walls[locale]=home_soup.select_one('.nexdo-hero-wall')
         source=home_soup.select_one('#nexdo-latest-data')
         if source:
             data=json.loads(source.string or '[]')
@@ -131,6 +180,7 @@ def run():
             if previous:
                 previous.insert_before(listing.extract());previous.decompose()
             layout(soup,main,listing,lang,ratings,rows)
+            category_hero(soup,main,walls.get(lang))
         for card in main.select('.flip-card[data-card],.v-card'):
             data=card_data(card)
             if not data:continue
