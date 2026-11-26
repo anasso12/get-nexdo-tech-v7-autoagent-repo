@@ -94,6 +94,7 @@ if(!document.querySelector('link[data-nexdo-design]')){
  const flat=document.createElement('link');flat.rel='stylesheet';flat.href='/assets/nexdo-flat-glass.css';flat.dataset.nexdoFlatGlass='1';document.head.appendChild(flat);
  const brandStyle=document.createElement('link');brandStyle.rel='stylesheet';brandStyle.href='/assets/brand-flip-cards.css';brandStyle.dataset.nexdoBrandStyle='1';document.head.appendChild(brandStyle);
  const detailStyle=document.createElement('link');detailStyle.rel='stylesheet';detailStyle.href='/assets/detail-artwork.css';detailStyle.dataset.nexdoDetailArtwork='1';document.head.appendChild(detailStyle);
+ const platformStyle=document.createElement('link');platformStyle.rel='stylesheet';platformStyle.href='/assets/platform-downloads.css';platformStyle.dataset.nexdoPlatformStyle='1';document.head.appendChild(platformStyle);
 }
 if(!document.querySelector('script[data-nexdo-experience]')){
  const experience=document.createElement('script');experience.src='/assets/nexdo-experience.js';experience.dataset.nexdoExperience='1';document.head.appendChild(experience);
