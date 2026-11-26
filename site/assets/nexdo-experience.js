@@ -73,8 +73,63 @@ motion.addEventListener('click',()=>{const paused=grid.classList.toggle('is-paus
 heading.append(motion);
 function featuredLink(app,duplicate){
  const a=el('a','nexdo-featured-card nexdo-featured-direct');a.href=app.href;a.setAttribute('aria-label',app.name+' — '+t.download);if(duplicate)a.tabIndex=-1;
- const icon=el('img','nexdo-featured-image');icon.src=app.image;icon.alt='';icon.width=96;icon.height=96;icon.loading='lazy';icon.decoding='async';icon.addEventListener('error',()=>{icon.hidden=true;},{once:true});
+ const icon=el('img','nexdo-featured-image');icon.src=app.image;icon.alt='';icon.width=96;icon.height=96;icon.loading='lazy';icon.decoding='async';icon.draggable=false;icon.addEventListener('error',()=>{icon.hidden=true;},{once:true});
  const copy=el('span','nexdo-featured-copy');copy.append(el('strong',null,app.name));a.append(icon,copy);return a;
+}
+/* Native scroll is the single source of truth for autoplay and manual navigation. */
+function bindFeaturedRail(rail,track,kind,short){
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ const dir=kind==='mobile'?-1:1;
+ let inView=false,drag=null,held=false,until=0,suppress=0,frame=0,last=0,position=0,initialized=false;
+ const width=()=>track.firstElementChild?.getBoundingClientRect().width||0;
+ const pause=(ms=4500)=>{until=performance.now()+ms;position=rail.scrollLeft};
+ const stop=()=>{if(frame)cancelAnimationFrame(frame);frame=0;last=0};
+ function tick(now){
+  frame=0;
+  if(!inView||document.hidden||reduced.matches||short){last=0;return}
+  const cycle=width();
+  if(cycle>rail.clientWidth){
+   if(!initialized){position=dir<0?cycle:0;rail.scrollLeft=position;initialized=true}
+   if(!held&&!drag&&!grid.classList.contains('is-paused')&&!rail.matches(':focus-within')&&now>=until){
+    const dt=last?Math.min(50,now-last):0;
+    // Keep fractional motion even on browsers that round scrollLeft.
+    if(Math.abs(rail.scrollLeft-position)>2)position=rail.scrollLeft;
+    position+=dir*dt*(kind==='games'?.024:.022);
+    if(position>=cycle)position-=cycle;
+    if(position<0)position+=cycle;
+    rail.scrollLeft=position;
+   }else position=rail.scrollLeft;
+  }
+  last=now;frame=requestAnimationFrame(tick);
+ }
+ const start=()=>{if(!frame&&inView&&!document.hidden&&!reduced.matches&&!short)frame=requestAnimationFrame(tick)};
+ if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{inView=entries.some(e=>e.isIntersecting);if(inView)start();else stop()});observer.observe(rail)}else{inView=true;start()}
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else start()});
+ reduced.addEventListener?.('change',()=>{if(reduced.matches)stop();else{pause(0);start()}});
+ rail.addEventListener('pointerdown',e=>{
+  if(e.pointerType==='mouse'&&e.button!==0)return;
+  held=true;pause();
+  if(e.pointerType==='mouse')drag={id:e.pointerId,x:e.clientX,left:rail.scrollLeft,moved:false};
+ });
+ rail.addEventListener('pointermove',e=>{
+  if(!drag||drag.id!==e.pointerId)return;
+  const delta=e.clientX-drag.x;
+  if(!drag.moved&&Math.abs(delta)>6){drag.moved=true;rail.setPointerCapture?.(e.pointerId);rail.classList.add('is-dragging')}
+  if(drag.moved){e.preventDefault();rail.scrollLeft=drag.left-delta;pause()}
+ });
+ function release(){if(drag?.moved)suppress=performance.now()+400;drag=null;held=false;rail.classList.remove('is-dragging');pause()}
+ rail.addEventListener('pointerup',release);rail.addEventListener('pointercancel',release);rail.addEventListener('lostpointercapture',release);
+ window.addEventListener('pointerup',()=>{if(held)release()});
+ let touch=null;
+ rail.addEventListener('touchstart',e=>{const t=e.touches[0];touch=t?{x:t.clientX,y:t.clientY}:null;held=true;pause()},{passive:true});
+ rail.addEventListener('touchmove',e=>{const t=e.touches[0];if(touch&&t&&Math.abs(t.clientX-touch.x)>8&&Math.abs(t.clientX-touch.x)>Math.abs(t.clientY-touch.y)){suppress=performance.now()+500;pause()}},{passive:true});
+ const touchEnd=()=>{touch=null;release()};rail.addEventListener('touchend',touchEnd,{passive:true});rail.addEventListener('touchcancel',touchEnd,{passive:true});
+ rail.addEventListener('wheel',()=>pause(),{passive:true});
+ rail.addEventListener('scroll',()=>{if(held||performance.now()<until){position=rail.scrollLeft;if(!held)until=performance.now()+4500}},{passive:true});
+ rail.addEventListener('dragstart',e=>e.preventDefault());
+ rail.addEventListener('click',e=>{if(performance.now()<suppress){e.preventDefault();e.stopImmediatePropagation()}},true);
+ rail.addEventListener('focusin',()=>pause());
+ rail.addEventListener('focusout',()=>pause());
 }
 for(const [kind,names,url] of categories){
  const apps=links.filter(a=>(a.category||(/\/mobile\/apps\//.test(a.href)?'mobile':/\/games\/apps\//.test(a.href)?'games':'pc'))===kind);
@@ -90,6 +145,7 @@ for(const [kind,names,url] of categories){
   track.append(group);
  }
  rail.append(track);row.append(head,rail);grid.append(row);
+ bindFeaturedRail(rail,track,kind,apps.length<8);
 }
 const banner=el('div','nexdo-offer-banner'),copy=el('div'),title=el('strong',null,'🎁  '+t.deal),description=el('p',null,t.offerDesc),offer=el('a',null,t.offerAction+' →');
 offer.href=base+'/disclosure.html';copy.append(title,description);banner.append(copy,offer);

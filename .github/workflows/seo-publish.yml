@@ -129,6 +129,7 @@ jobs:
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-card-scroll.cjs
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-signal-strips.cjs
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-faq-consent.cjs
+          NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-featured-manual.cjs
       - name: Stage public URLs and verify local sitemap
         run: python3 auto_agent/public_urls.py
       - name: Publish SEO changes
@@ -160,6 +161,8 @@ jobs:
           grep -q 'V37: full-bleed animated signal strips' /tmp/nexdo-hero-motion.css
           grep -q 'nexdo-signal-strip' /tmp/nexdo-experience-live.js
           grep -q 'nexdo-featured-rails' /tmp/nexdo-experience-live.js
+          grep -q 'bindFeaturedRail' /tmp/nexdo-experience-live.js
+          grep -q 'V40: native swipe/drag' /tmp/nexdo-hero-motion.css
           grep -q 'nexdo-pro-footer' /tmp/nexdo-seo-home.html
           grep -q 'nexdo-faq-grid' /tmp/nexdo-seo-home.html
           grep -q 'V38: nine homepage FAQs' /tmp/nexdo-hero-motion.css
