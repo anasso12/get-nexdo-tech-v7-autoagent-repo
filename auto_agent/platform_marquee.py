@@ -44,4 +44,4 @@ def insert(soup,hero,locale):
             label=soup.new_tag('span',attrs={'class':'nexdo-platform-marquee-label'})
             label.string=names[idx];li.append(label);group.append(li)
         track.append(group)
-    hero.insert_before(section)
+    hero.insert_after(section)
