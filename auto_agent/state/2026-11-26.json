@@ -86,7 +86,37 @@
       "score": 91.065,
       "trends": [],
       "selected_date": "2026-11-26",
-      "default_branch": "dev"
+      "default_branch": "dev",
+      "logo_url": "https://raw.githubusercontent.com/coleam00/Archon/dev/assets/logo.png",
+      "copy": {
+        "en": {
+          "title": "Archon Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download Archon desktop software to build reproducible AI coding workflows using YAML. Review features, release assets, and get installation guidance.",
+          "keyword": "Archon desktop download",
+          "summary": "Archon is an open-source harness builder designed to make AI coding deterministic and repeatable through YAML workflows. It acts as a factory builder, allowing users to define processes where AI agents handle tasks, queues manage progression, and human decisions are requested only when necessary. The software operates self-hosted using SQLite or PostgreSQL, running established agents like Claude Code, Codex, and Pi through their respective CLIs.",
+          "benefits": "Enables consistent software development processes by fixing steps, checks, and approval gates into repeatable workflows. Minimizes manual supervision by routing tasks through automated queues and only pausing for human decisions when required.",
+          "install": "Retrieve the official Windows x64 binaries from the designated GitHub repository releases page. Execute the downloaded files on your local machine to set up your self-hosted instance.",
+          "limitations": "Requires familiarity with YAML configuration and command-line interfaces to properly structure workflows and manage agent integrations."
+        },
+        "fr": {
+          "title": "Télécharger Archon | Guide de bureau",
+          "meta_description": "Téléchargez le logiciel de bureau Archon pour configurer des flux de travail de codage IA reproductibles en YAML. Consultez les fonctionnalités et l'installation.",
+          "keyword": "Archon bureau télécharger",
+          "summary": "Archon est un outil open source de création de harnais conçu pour rendre le codage par IA déterministe et répétable à l'aide de flux de travail YAML. Il fonctionne comme un constructeur d'usine, permettant aux utilisateurs de définir des processus où les agents IA exécutent des tâches et où les interventions humaines ne se produisent qu'en cas de besoin. Le logiciel est auto-hébergé et utilise SQLite par défaut, s'intégrant aux abonnements d'agents existants via leurs interfaces en ligne de commande.",
+          "benefits": "Permet d'appliquer des processus de développement logiciels cohérents grâce à des flux de travail structurés et des portes d'approbation. Réduit la surveillance manuelle en automatisant les files d'attente et en ne sollicitant l'attention humaine que pour les décisions clés.",
+          "install": "Téléchargez les fichiers binaires Windows x64 officiels directement depuis la page des versions du dépôt GitHub. Exécutez le programme sur votre machine pour lancer l'instance auto-hébergée.",
+          "limitations": "Nécessite des connaissances en configuration YAML et en utilisation d'interfaces en ligne de commande pour configurer correctement les processus."
+        },
+        "ar": {
+          "title": "تحميل برنامج Archon ودليل سطح المكتب",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب Archon لبناء سير عمل برمجي متكرر للذكاء الاصطناعي باستخدام YAML. مراجعة الميزات وإرشادات التثبيت الرسمية.",
+          "keyword": "تحميل برنامج Archon",
+          "summary": "برنامج Archon هو أداة مفتوحة المصدر مصممة لجعل عملية البرمجة بمساعدة الذكاء الاصطناعي محددة وقابلة للتكرار من خلال مسارات عمل تعتمد على لغة YAML. يعمل البرنامج كمنظومة تحكم حيث تنفذ وكلاء الذكاء الاصطناعي المهام، بينما تتولى قوائم الانتظار إدارة التقدم وتطلب التدخل البشري فقط عند اتخاذ القرارات الأساسية. يعمل البرنامج بشكل ذاتي الاستضافة مع دعم قواعد بيانات SQLite أو PostgreSQL.",
+          "benefits": "يوفر عمليات تطوير برمجيات متسقة وثابتة من خلال تثبيت الخطوات وخطوات التحقق في مسارات عمل قابلة للتكرار. يقلل من الإشراف اليدوي المستمر من خلال توجيه المهام تلقائياً والتوقف فقط لطلب القرار البشري عند الحاجة.",
+          "install": "احصل على ملفات التشغيل الرسمية الخاصة بنظام ويندوز 64 بت من صفحة الإصدارات الرسمية على مستودع جيت هاب. قم بتشغيل الملفات على جهازك المحلي لإعداد المثيل المستضاف ذاتياً.",
+          "limitations": "يتطلب البرنامج الإلمام بملفات تكوين YAML واستخدام واجهات سطر الأوامر لتنظيم مسارات العمل بشكل صحيح."
+        }
+      }
     },
     {
       "id": "qier222/YesPlayMusic",
@@ -227,7 +257,37 @@
       "score": 87.464,
       "trends": [],
       "selected_date": "2026-11-26",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/OrchestratorInc/agent-orchestrator/main/docs/assets/readme/logo.png",
+      "copy": {
+        "en": {
+          "title": "agent-orchestrator Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download agent-orchestrator to plan, run, and supervise fleets of coding agents on macOS, Windows, and Linux. Read instructions and version limits.",
+          "keyword": "agent-orchestrator desktop",
+          "summary": "agent-orchestrator is a local desktop workspace designed to plan, run, and supervise fleets of coding agents from task execution to merged pull requests. It supports over 35 coding agents including Claude Code and Codex, allocating each task to its own dedicated branch and worktree. The software provides a Kanban board interface to track sessions through development, CI, reviews, and merging.",
+          "benefits": "Enables developers to manage multiple coding agents concurrently while keeping branches separated and organized locally. Automatically routes CI failures, review comments, and merge conflicts back to the specific worker owning the branch.",
+          "install": "Download the latest version installers or packages directly from the official GitHub releases page. Follow the standard setup instructions for macOS, Windows, or Linux to complete the desktop installation.",
+          "limitations": "Worker, chat, and reviewer capabilities differ depending on the specific coding agent chosen. Requires careful management when operating multiple concurrent agent fleets on a local machine."
+        },
+        "fr": {
+          "title": "agent-orchestrator Téléchargement et Guide Bureau | GET.NEXDO",
+          "meta_description": "Téléchargez agent-orchestrator pour planifier et superviser des flottes d'agents de code sur macOS, Windows et Linux. Consultez les limites.",
+          "keyword": "agent-orchestrator bureau",
+          "summary": "agent-orchestrator est un espace de travail de bureau local conçu pour planifier, exécuter et superviser des flottes d'agents de code, de la tâche jusqu'à la fusion des demandes d'extraction. Il prend en charge plus de 35 agents de codage, attribuant à chaque tâche sa propre branche et son propre arbre de travail. L'application intègre un tableau Kanban pour suivre les sessions de développement, d'intégration continue et de révision.",
+          "benefits": "Permet aux développeurs de gérer plusieurs agents de codage simultanément tout en maintenant les branches locales séparées et organisées. Réachemine automatiquement les échecs d'intégration continue et les commentaires vers l'agent responsable.",
+          "install": "Téléchargez les installateurs ou paquets de la dernière version directement depuis la page officielle des versions GitHub. Suivez la configuration standard pour votre système d'exploitation macOS, Windows ou Linux.",
+          "limitations": "Les fonctionnalités de chat, de révision et de travail varient selon l'agent de codage sélectionné. L'utilisation simultanée de nombreux agents nécessite des ressources locales adaptées."
+        },
+        "ar": {
+          "title": "agent-orchestrator تنزيل ودليل سطح المكتب | GET.NEXDO",
+          "meta_description": "قم بتنزيل agent-orchestrator لتخطيط وإدارة أساطيل وكلاء البرمجة على أنظمة macOS وWindows وLinux. اقرأ متطلبات التثبيت.",
+          "keyword": "agent-orchestrator سطح المكتب",
+          "summary": "برنامج agent-orchestrator هو مساحة عمل مكتبية محلية مصممة لتخطيط وتشغيل والإشراف على أساطيل وكلاء البرمجة من المهمة إلى دمج طلبات السحب. يدعم التطبيق أكثر من 35 وكيل برمجة مع تخصيص كل مهمة لفرعها وشجرة عملها الخاصة. توفر المنصة واجهة لوحة كانبان لتتبع جلسات العمل عبر مراحل التطوير والمراجعة والدمج.",
+          "benefits": "يمكن المطورين من إدارة وكلاء برمجة متعددين في نفس الوقت مع الحفاظ على الفروع منظمة ومنفصلة محلياً. يقوم البرنامج تلقائياً بإعادة توجيه اخفاقات التكامل المستمر وتعليقات المراجعة إلى العامل المسؤول عن الفرع.",
+          "install": "قم بتنزيل حزم الإصدار الأحدث مباشرة من صفحة الإصدارات الرسمية على جيثب. اتبع خطوات التثبيت القياسية لنظام التشغيل الخاص بك على macOS أو Windows أو Linux.",
+          "limitations": "تختلف قدرات الدردشة والمراجعة والعمل اعتماداً على وكيل البرمجة المحدد. تتطلب إدارة أساطيل الوكلاء المتعددة انتباهاً لموارد الجهاز المحلي."
+        }
+      }
     },
     {
       "id": "streetwriters/notesnook",
@@ -275,7 +335,37 @@
       "score": 86.202,
       "trends": [],
       "selected_date": "2026-11-26",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/streetwriters/notesnook/master/resources/icon.png",
+      "copy": {
+        "en": {
+          "title": "notesnook Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download notesnook desktop application for secure, open-source note-taking. Read installation steps, requirements, and GPL-3.0 licensing details.",
+          "keyword": "notesnook desktop download",
+          "summary": "Notesnook is an open-source, end-to-end encrypted note-taking application designed as an alternative to Evernote. It utilizes client-side encryption algorithms including XChaCha20-Poly1305 and Argon2 to keep user data private. The project source code is available under the GPL-3.0 license via its public repository.",
+          "benefits": "Provides an open-source alternative for structured note-taking with a focus on local encryption. Enables zero-knowledge data protection directly on supported desktop environments.",
+          "install": "Obtain the official desktop client installer or portable binary directly from the GitHub releases repository. Run the downloaded package for your specific operating system architecture to complete setup.",
+          "limitations": "Ensure you verify your operating system compatibility before selecting an installer asset, as separate binaries exist for Windows, macOS, and Linux architectures."
+        },
+        "fr": {
+          "title": "notesnook Téléchargement et Guide Bureau | GET.NEXDO",
+          "meta_description": "Téléchargez l'application de bureau notesnook pour la prise de notes sécurisée et open-source. Consultez les étapes d'installation et la licence GPL-3.0.",
+          "keyword": "notesnook telecharger bureau",
+          "summary": "Notesnook est une application de prise de notes open-source chiffrée de bout en bout, conçue comme alternative à Evernote. Elle applique un chiffrement côté client via XChaCha20-Poly1305 et Argon2 pour préserver la confidentialité des données. Le code source est accessible sous licence GPL-3.0 sur le dépôt officiel.",
+          "benefits": "Offre une solution alternative pour la gestion de notes axée sur le chiffrement local. Garantit le respect de la vie privée grâce à une architecture zéro connaissance.",
+          "install": "Récupérez l'installateur officiel ou le fichier portable depuis le dépôt des versions GitHub. Exécutez le fichier correspondant à l'architecture de votre système d'exploitation.",
+          "limitations": "Vérifiez la compatibilité de votre système d'exploitation avant de choisir le fichier binaire approprié parmi les versions disponibles."
+        },
+        "ar": {
+          "title": "notesnook تحميل وتطبيق سطح المكتب | GET.NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب notesnook لتدوين الملاحظات المشفرة ومفتوحة المصدر. اقرأ خطوات التثبيت وترخيص GPL-3.0.",
+          "keyword": "تحميل برنامج notesnook",
+          "summary": "Notesnook هو تطبيق تدوين ملاحظات مفتوح المصدر ومشفر بالكامل من النهاية إلى النهاية كبديل لـ Evernote. يعتمد على خوارزميات تشفير تعتمد على الجهاز مثل XChaCha20-Poly1305 وArgon2 للحفاظ على خصوصية المستخدم. يتوفر كود المصدر بموجب ترخيص GPL-3.0 عبر مستودع GitHub الرسمي.",
+          "benefits": "يوفر بديلًا مفتوح المصدر لتدوين الملاحظات مع التركيز على الخصوصية وحماية البيانات محليًا. يدعم مبادئ الأمان الصارمة لتأمين معلومات المستخدمين على أجهزة سطح المكتب.",
+          "install": "قم بتنزيل ملف التثبيت الرسمي أو النسخة المحمولة مباشرة من مستودع إصدارات GitHub. شغل الحزمة المناسبة لنظام تشغيل جهازك لإتمام التثبيت.",
+          "limitations": "تأكد من توافق نظام التشغيل لديك قبل اختيار حزمة التثبيت نظرًا لتعدد النسخ المتاحة لأنظمة ويندوز وماك ولينكس."
+        }
+      }
     },
     {
       "id": "vnotex/vnote",
@@ -346,7 +436,37 @@
       "score": 85.057,
       "trends": [],
       "selected_date": "2026-11-26",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/binaricat/Netcatty/main/public/icon.png",
+      "copy": {
+        "en": {
+          "title": "Netcatty Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download Netcatty for desktop. Explore an Electron-based SSH workspace, SFTP workflows, and terminal manager via official GitHub releases.",
+          "keyword": "Netcatty desktop client",
+          "summary": "Netcatty is an Electron-based SSH workspace, terminal manager, and SFTP browser designed for macOS, Windows, and Linux. Built with React and xterm.js, it incorporates split terminals, vault views, and an integrated AI assistant named Catty Agent. Users can manage single hosts or handle multi-host operations through natural language commands and workspace views.",
+          "benefits": "It provides a unified interface combining SSH management, SFTP workflows, and a built-in AI agent for diagnostics. The workspace supports customized themes, vault views, and split terminals for parallel tasks.",
+          "install": "Obtain the correct installation assets for your system directly from the official GitHub repository releases page. Verify your platform architecture before executing the downloaded package.",
+          "limitations": "Ensure you verify platform compatibility and dependencies prior to installation. The software relies on third-party runtime components inherent to Electron applications."
+        },
+        "fr": {
+          "title": "Netcatty - Téléchargement et Guide de Bureau",
+          "meta_description": "Téléchargez Netcatty pour le bureau. Découvrez un espace de travail SSH, des flux SFTP et un gestionnaire de terminaux via GitHub.",
+          "keyword": "client bureau Netcatty",
+          "summary": "Netcatty est un espace de travail SSH moderne, un gestionnaire de terminaux et un navigateur SFTP conçu pour macOS, Windows et Linux. Développé avec Electron, React et xterm.js, il intègre des terminaux divisés, des vues de coffre-fort et un agent IA nommé Catty Agent. Il permet de gérer des serveurs uniques ou multiples via des commandes textuelles et des flux de travail unifiés.",
+          "benefits": "Il offre une interface unifiée combinant la gestion SSH, les flux de travail SFTP et des outils de diagnostic intégrés. L'espace de travail prend en charge les thèmes personnalisés et les terminaux divisés pour le multitâche.",
+          "install": "Téléchargez les paquets d'installation adaptés à votre système directement depuis la page officielle des versions du dépôt GitHub. Vérifiez l'architecture de votre plateforme avant l'installation.",
+          "limitations": "Vérifiez la compatibilité de votre plateforme et les dépendances requises avant utilisation. Le logiciel intègre des composants d'exécution propres aux applications Electron."
+        },
+        "ar": {
+          "title": "تحميل برنامج Netcatty ودليل سطح المكتب",
+          "meta_description": "قم بتنزيل Netcatty لسطح المكتب. استكشف مساحة عمل SSH، وتصفح ملفات SFTP، وإدارة المحطات الطرفية عبر إصدارات GitHub الرسمية.",
+          "keyword": "برنامج Netcatty لسطح المكتب",
+          "summary": "برنامج Netcatty هو مساحة عمل حديثة لبروتوكول SSH ومدير للمحطات الطرفية ومتصفح SFTP لأنظمة macOS و Windows و Linux. تم بناؤه باستخدام Electron و React و xterm.js، ويحتوي على محطات طرفية مقسمة وعروض خزنة ومساعد ذكي مدمج يسمى Catty Agent. يمكن للمستخدمين إدارة المضيفين أو التعامل مع العمليات عبر أوامر المحادثة.",
+          "benefits": "يوفر واجهة موحدة تجمع بين إدارة SSH وتدفقات عمل SFTP ووكيل ذكي مدمج لتشخيص الخوادم. تدعم مساحة العمل المظهر المخصص والمحطات الطرفية المقسمة للمهام المتوازية.",
+          "install": "احصل على حزم التثبيت المناسبة لنظامك مباشرة من صفحة الإصدارات الرسمية على مستودع GitHub. تحقق من توافق بنية نظامك قبل تشغيل الحزمة التي تم تنزيلها.",
+          "limitations": "تأكد من التحقق من توافق منصة التشغيل والمتطلبات الأساسية قبل البدء في التثبيت. يعتمد البرنامج على مكونات تشغيلية مرتبطة بتطبيقات Electron."
+        }
+      }
     },
     {
       "id": "aandrew-me/ytDownloader",
@@ -478,7 +598,37 @@
       "score": 82.995,
       "trends": [],
       "selected_date": "2026-11-26",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/getopenscreen/openscreen/main/public/openscreen.png",
+      "copy": {
+        "en": {
+          "title": "openscreen Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download openscreen for Windows, macOS, and Linux. Free open-source GPU-accelerated desktop screen recorder and product demo creation software.",
+          "keyword": "openscreen desktop",
+          "summary": "openscreen is a free and open-source desktop application designed for recording screens and creating product demos or walkthroughs. It features GPU acceleration, on-device audio transcription, and an editing assistant compatible with various AI endpoints. The software is released under the MIT license and is actively maintained for Windows, macOS, and Linux platforms.",
+          "benefits": "Users can record specific windows or full screens along with microphone and system audio without watermarks. The application supports webcam overlays, automatic captions, and an editing timeline controlled via chat commands.",
+          "install": "Download the official installation assets directly from the GitHub repository releases page. Choose the appropriate installer package for your Windows, macOS, or Linux operating system.",
+          "limitations": "The project is under active development, meaning users should expect rough edges and occasional breaking changes to project formats or the CLI."
+        },
+        "fr": {
+          "title": "Télécharger openscreen et Guide de Bureau | GET.NEXDO",
+          "meta_description": "Téléchargez openscreen pour Windows, macOS et Linux. Logiciel libre d'enregistrement d'écran accéléré par GPU et de création de démonstrations.",
+          "keyword": "openscreen bureau",
+          "summary": "openscreen est une application de bureau gratuite et open source conçue pour enregistrer l'écran et créer des démonstrations de produits. Elle intègre une accélération GPU, une transcription audio locale et un assistant d'édition compatible avec plusieurs modèles d'intelligence artificielle. Le logiciel est distribué sous licence MIT et pris en charge sur Windows, macOS et Linux.",
+          "benefits": "Il permet d'enregistrer des fenêtres spécifiques ou l'écran entier avec l'audio du microphone sans filigrane. L'outil prend en charge les incrustations de webcam, les sous-titres automatiques et une chronologie d'édition pilotée par texte.",
+          "install": "Téléchargez les paquets officiels directement depuis la page des versions du dépôt GitHub. Sélectionnez le fichier d'installation correspondant à votre système d'exploitation Windows, macOS ou Linux.",
+          "limitations": "Le projet étant en cours de développement actif, des modifications de structure et des instabilités occasionnelles sont possibles."
+        },
+        "ar": {
+          "title": "تحميل برنامج openscreen ودليل سطح المكتب | GET.NEXDO",
+          "meta_description": "قم بتنزيل openscreen لنظام التشغيل ويندوز، ماك، وليناكس. برنامج مجاني ومفتوح المصدر لتسجيل الشاشة وإنشاء العروض التوضيحية.",
+          "keyword": "openscreen سطح المكتب",
+          "summary": "تطبيق openscreen هو برنامج مجاني ومفتوح المصدر لسطح المكتب مخصص لتسجيل الشاشة وإنشاء عروض المنتجات التوضيحية. يتضمن تسريع وحدة معالجة الرسوميات، والنسخ الصوتي على الجهاز، ومساعد تحرير متوافقاً مع عدة واجهات برمجة تطبيقات. يتم إصدار البرنامج برخصة MIT ويتم تطويره لأنظمة ويندوز وماك وليناكس.",
+          "benefits": "يسمح للمستخدمين بتسجيل نوافذ محددة أو الشاشة بأكملها مع تسجيل صوت الميكروفون والنظام بدون علامات مائية. يدعم التطبيق تراكب كاميرا الويب، التسميات التوضيحية التلقائية، وخط زمني للتحرير عبر الأوامر.",
+          "install": "قم بتنزيل حزم التثبيت الرسمية مباشرة من صفحة الإصدارات في مستودع جيت هاب. اختر ملف التثبيت المناسب لنظام التشغيل لديك سواء كان ويندوز أو ماك أو ليناكس.",
+          "limitations": "المشروع قيد التطوير النشط، مما يعني توقع حدوث تغييرات مفاجئة وعيوب عرضية في التنسيقات."
+        }
+      }
     },
     {
       "id": "pbek/QOwnNotes",
@@ -581,7 +731,37 @@
       "score": 82.214,
       "trends": [],
       "selected_date": "2026-11-26",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/f/textream/master/Textream/Textream/Assets.xcassets/AppIcon.appiconset/icon_256x256.png",
+      "copy": {
+        "en": {
+          "title": "Textream Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download Textream for macOS. Free open-source teleprompter with word tracking, classic auto-scroll, and voice-activated modes. Get official releases here.",
+          "keyword": "Textream download",
+          "summary": "Textream is a free, open-source macOS and iOS teleprompter application designed for streamers, interviewers, presenters, and podcasters. It guides you through scripts using word tracking, classic constant-speed auto-scroll, and voice-activated modes. On macOS, it displays text via a Dynamic Island-style overlay, a floating window, or fullscreen.",
+          "benefits": "Supports multiple reading guidance modes to match different presentation styles and pacing needs. Offers flexible display options including a Dynamic Island-style overlay and floating window on macOS.",
+          "install": "Download the latest Textream disk images directly from the official GitHub repository releases or use Homebrew with the command brew install textream. Requires macOS 15 Sequoia or later.",
+          "limitations": "Speech recognition features for word tracking and voice-activated modes depend on system availability and may process microphone audio locally or via Apple."
+        },
+        "fr": {
+          "title": "Télécharger Textream & Guide Bureau | GET.NEXDO",
+          "meta_description": "Téléchargez Textream pour macOS. Téléprompteur libre et gratuit avec suivi des mots et défilement vocal. Obtenez les versions officielles ici.",
+          "keyword": "télécharger Textream",
+          "summary": "Textream est une application de téléprompteur gratuite et open-source pour macOS et iOS, conçue pour les diffuseurs, intervieweurs et présentateurs. Elle guide l'utilisateur à travers son script grâce à des modes de suivi des mots, de défilement classique et d'activation vocale. Sur macOS, le texte s'affiche via une superposition inspirée de la Dynamic Island, une fenêtre flottante ou en plein écran.",
+          "benefits": "Propose plusieurs modes de guidage de lecture pour s'adapter à différents styles de présentation. Offre des options d'affichage flexibles, notamment une superposition de type Dynamic Island sur macOS.",
+          "install": "Téléchargez les images disque de Textream directement depuis les versions officielles du dépôt GitHub ou utilisez Homebrew avec la commande brew install textream. Nécessite macOS 15 Sequoia ou version ultérieure.",
+          "limitations": "Les fonctionnalités de reconnaissance vocale pour le suivi des mots dépendent de la disponibilité du système et peuvent nécessiter un traitement audio."
+        },
+        "ar": {
+          "title": "تحميل برنامج Textream ودليل سطح المكتب | GET.NEXDO",
+          "meta_description": "قم بتنزيل Textream لنظام macOS. جهاز تلقين مجاني مفتوح المصدر مع تتبع الكلمات وأوضاع التمرير الصوتي. احصل على الإصدارات الرسمية.",
+          "keyword": "تحميل Textream",
+          "summary": "تطبيق Textream هو تطبيق تلقين مجاني ومفتوح المصدر لنظامي macOS وiOS مصمم للمصنفين والمحاورين والمقدمين. يوجهك خلال النصوص باستخدام تتبع الكلمات والتمرير الكلاسيكي والأوضاع المفعلة بالصوت. يعرض تطبيق macOS النص عبر تداخل يشبه Dynamic Island أو نافذة عائمة.",
+          "benefits": "يدعم أوضاع توجيه متعددة للقراءة لتناسب أساليب التقديم المختلفة. يوفر خيارات عرض مرنة تشمل تداخلاً يشبه Dynamic Island ونافذة عائمة على نظام macOS.",
+          "install": "قم بتنزيل ملفات التثبيت الخاصة بـ Textream مباشرة من إصدارات مستودع GitHub الرسمي أو استخدم Homebrew عبر الأمر brew install textream. يتطلب النظام macOS 15 Sequoia أو أحدث.",
+          "limitations": "تعتمد ميزات التعرف على الصوت لتتبع الكلمات على توفر النظام وقد تختلف حسب إعدادات الجهاز."
+        }
+      }
     },
     {
       "id": "massCodeIO/massCode",
@@ -624,7 +804,37 @@
       "score": 81.177,
       "trends": [],
       "selected_date": "2026-11-26",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/massCodeIO/massCode/main/.github/assets/logo.png",
+      "copy": {
+        "en": {
+          "title": "massCode Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download massCode for macOS, Windows, and Linux. Read the desktop workspace guide covering local-first snippets, notes, HTTP requests, and setup.",
+          "keyword": "massCode desktop workspace",
+          "summary": "massCode is a free, open-source local-first developer workspace that consolidates snippets, notes, HTTP requests, calculations, drawings, and development tools into a single desktop application. User data is stored locally as plain Markdown files, allowing compatibility with version control systems and file synchronization services. It also includes an MCP server to connect coding agents directly to your local vault.",
+          "benefits": "Organize code snippets with syntax highlighting, multi-level folders, and tags while managing linked Markdown notes locally. Execute saved HTTP requests and run calculations directly within a unified desktop environment without relying on cloud storage.",
+          "install": "Obtain the official installer assets such as DMG, EXE, AppImage, or portable packages from the GitHub releases page. Verify your operating system architecture before running the installation file.",
+          "limitations": "The application stores data locally, meaning synchronization across multiple devices requires external tools like Git, iCloud, or Syncthing. Advanced integrations such as coding agent connections depend on proper local network settings for the built-in MCP server."
+        },
+        "fr": {
+          "title": "Télécharger massCode - Guide de l'application de bureau",
+          "meta_description": "Téléchargez massCode pour macOS, Windows et Linux. Découvrez cet espace de travail local pour extraits de code, notes, requêtes HTTP et outils de développement.",
+          "keyword": "massCode application bureau",
+          "summary": "massCode est un espace de travail open source axé sur le stockage local qui rassemble extraits de code, notes, requêtes HTTP, calculs et outils de développement dans une seule application de bureau. Les données sont enregistrées sous forme de fichiers Markdown ordinaires sur le disque, facilitant l'utilisation de services de synchronisation. L'application intègre également un serveur MCP pour relier des assistants de codage au coffre-fort local.",
+          "benefits": "Gérez des fragments de code avec coloration syntaxique, dossiers et étiquettes tout en rédigeant des notes Markdown au même endroit. Exécutez des requêtes HTTP enregistrées et des calculs dans un environnement de bureau unifié sans dépendre du cloud.",
+          "install": "Récupérez les fichiers d'installation officiels, tels que les formats DMG, EXE, AppImage ou portables, directement depuis la page des versions GitHub. Assurez-vous de choisir l'exécutable compatible avec l'architecture de votre système d'exploitation.",
+          "limitations": "L'architecture locale implique que la synchronisation des données entre plusieurs appareils nécessite des solutions externes comme Git ou Syncthing. La configuration du serveur MCP requiert une attention particulière aux paramètres réseau locaux."
+        },
+        "ar": {
+          "title": "تحميل برنامج massCode ودليل سطح المكتب",
+          "meta_description": "قم بتنزيل برنامج massCode لأنظمة التشغيل macOS و Windows و Linux. تعرف على مساحة العمل المحلية للمقتطفات والملاحظات وطلبkات HTTP.",
+          "keyword": "massCode سطح المكتب",
+          "summary": "برنامج massCode هو مساحة عمل للمطورين مفتوحة المصدر وتركز على التخزين المحلي، حيث تجمع بين مقتطفات الشفرات، والملاحظات، وطلبات HTTP، وعمليات الحساب، وأدوات التطوير في تطبيق سطح مكتب واحد. يتم تخزين بيانات المستخدم محلياً كملفات Markdown عادية، مما يجعلها متوافقة مع أنظمة التحكم في الإصدارات وخدمات المزامنة. كما يتضمن خادم MCP لربط وكلاء البرمجة مباشرة بالمستودع المحلي.",
+          "benefits": "تنظيم مقتطفات الشفرات مع ميزات إبراز بناء الجملة والمجلدات المتعددة المستويات والعلامات أثناء إدارة ملاحظات Markdown المرتبطة محلياً. تنفيذ طلبات HTTP المخزنة وإجراء الحسابات مباشرة داخل بيئة سطح مكتب موحدة دون الاعتماد على التخزين السحابي.",
+          "install": "احصل على حزم التثبيت الرسمية مثل DMG أو EXE أو AppImage أو الإصدارات المحمولة من صفحة إصدارات GitHub. تحقق من توافق بنية نظام التشغيل لديك قبل تشغيل ملف التثبيت.",
+          "limitations": "يعتمد التطبيق على التخزين المحلي، مما يعني أن مزامنة البيانات عبر أجهزة متعددة تتطلب أدوات خارجية مثل Git أو iCloud أو Syncthing. تعتمد التكاملات المتقدمة مثل اتصال وكلاء البرمجة على الإعدادات المحلية الصحيحة لخادم MCP المدمج."
+        }
+      }
     },
     {
       "id": "Automattic/harper",
@@ -736,7 +946,37 @@
       "score": 80.833,
       "trends": [],
       "selected_date": "2026-11-26",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/gopasspw/gopass/master/docs/logo.png",
+      "copy": {
+        "en": {
+          "title": "gopass Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download gopass, the UNIX password manager for teams. Read about installation steps, offline use cases, and limitations for desktop systems.",
+          "keyword": "gopass download",
+          "summary": "gopass is a command-line password manager designed for individuals and distributed teams. It acts as an extension of the standard UNIX password manager, securing credentials using GPG encryption and version control. The software functions entirely offline without requiring network connectivity.",
+          "benefits": "Users can manage credentials across multiple devices and operating systems using a consistent command-line interface. It supports fully disconnected operation on air-gapped machines while optionally allowing integration with Git repositories.",
+          "install": "Acquire official repository releases directly from the GitHub releases page or utilize standard platform package managers. Manual installation involves downloading the appropriate build for your operating system and adding the binary to your system PATH.",
+          "limitations": "Operating gopass requires external dependencies such as GPG and Git for full functionality. Users must also configure an external text editor to utilize credential editing commands."
+        },
+        "fr": {
+          "title": "gopass Télécharger et Guide de Bureau | GET.NEXDO",
+          "meta_description": "Téléchargez gopass, le gestionnaire de mots de passe UNIX pour les équipes. Consultez les instructions d'installation et les contraintes techniques.",
+          "keyword": "gopass télécharger",
+          "summary": "gopass est un gestionnaire de mots de passe en ligne de commande destiné aux équipes réparties et aux utilisateurs individuels. Il s'agit d'une alternative au gestionnaire UNIX standard qui chiffre les informations d'identification via GPG et les versionne dans un dépôt. L'outil fonctionne de manière totalement autonome sans nécessiter de connexion réseau.",
+          "benefits": "Ce logiciel offre une expérience utilisateur uniforme sur différents systèmes d'exploitation pour la gestion des secrets. Il permet une autonomie complète sur des machines isolées hors ligne.",
+          "install": "Obtenez les versions officielles des dépôts directement depuis la page des versions GitHub ou via les gestionnaires de paquets pris en charge. L'installation manuelle consiste à télécharger le binaire correspondant et à l'ajouter au chemin d'accès du système.",
+          "limitations": "L'utilisation de l'application dépend de programmes externes comme GPG et Git pour assurer le chiffrement et le stockage. Un éditeur de texte externe est également requis pour modifier les mots de passe."
+        },
+        "ar": {
+          "title": "gopass تحميل ودليل سطح المكتب | GET.NEXDO",
+          "meta_description": "قم بتنزيل gopass، مدير كلمات المرور لأنظمة يونكس وفرق العمل. اقرأ خطوات التثبيت والقيود التقنية للاستخدام.",
+          "keyword": "gopass تحميل",
+          "summary": "برنامج gopass هو مدير كلمات مرور يعمل عبر سطر الأوامر مصمم للفرق الموزعة والأفراد. يعمل كبديل لمدير كلمات المرور القياسي في نظام يونكس، حيث يقوم بتشفير بيانات الاعتماد باستخدام GPG والتحكم في الإصدارات عبر نظام جيت. يعمل البرنامج بالكامل بدون الحاجة إلى اتصال بالشبكة.",
+          "benefits": "يتيح للمستخدمين إدارة بيانات الاعتماد عبر أجهزة وأنظمة تشغيل متعددة باستخدام واجهة سطر أوامر موحدة. يوفر استقلالية كاملة للعمل دون اتصال بالإنترنت على الأجهزة المعزولة.",
+          "install": "احصل على الإصدارات الرسمية للمستودع مباشرة من صفحة إصدارات جيت هب أو عبر مدير الحزم المعتمد. يتضمن التثبيت اليدوي تنزيل الملف الثنائي المناسب لنظام التشغيل الخاص بك وإضافته إلى مسار النظام.",
+          "limitations": "يتطلب تشغيل البرنامج الاعتماد على أدوات خارجية مثل GPG و Git لأداء وظائف التشفير والتخزين. كما يلزم وجود محرر نصوص خارجي لاستخدام أوامر التعديل."
+        }
+      }
     },
     {
       "id": "gaozhangmin/boxplayer",
@@ -902,7 +1142,37 @@
       "score": 79.225,
       "trends": [],
       "selected_date": "2026-11-26",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/netease-youdao/LobsterAI/main/public/logo.png",
+      "copy": {
+        "en": {
+          "title": "LobsterAI Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download LobsterAI, an open-source desktop AI agent for data analysis, document editing, and web research on macOS and Windows.",
+          "keyword": "LobsterAI desktop client",
+          "summary": "LobsterAI is an open-source, desktop-grade AI agent designed to execute real tasks like data analysis, slide creation, and web research on your computer. Built on OpenClaw, it interacts with local files, browses the web, and edits Office documents directly. Users can also control the desktop agent remotely via messaging platforms such as Telegram, WeChat, Feishu, and DingTalk.",
+          "benefits": "It provides native editing capabilities for Word, Excel, and PowerPoint files alongside local session storage under an MIT license. Users can schedule recurring tasks and review actions through a transparent tool timeline before execution.",
+          "install": "Obtain the official installer binaries from the official GitHub repository releases page. Choose between the macOS arm64/x64 DMG files or the Windows x64 executable to set up the software.",
+          "limitations": "Sessions require local storage management, and certain file or network actions request manual user approval before execution."
+        },
+        "fr": {
+          "title": "LobsterAI Téléchargement et Guide Bureau | GET.NEXDO",
+          "meta_description": "Téléchargez LobsterAI, un agent IA de bureau open source pour l'analyse de données, l'édition de documents et la recherche sur macOS et Windows.",
+          "keyword": "client de bureau LobsterAI",
+          "summary": "LobsterAI est un agent IA open source de niveau bureau conçu pour exécuter des tâches concrètes telles que l'analyse de données et la recherche web sur votre ordinateur. Construit sur OpenClaw, il lit les fichiers locaux, pilote un navigateur et modifie des documents Office. Les utilisateurs peuvent également envoyer des commandes à l'agent depuis leur téléphone via des applications de messagerie.",
+          "benefits": "Il prend en charge l'édition native de fichiers Word, Excel et PowerPoint tout en stockant les sessions localement sous licence MIT. Il permet d'automatiser des tâches récurrentes et d'afficher un historique des actions avec des invites d'approbation.",
+          "install": "Récupérez les binaires d'installation officiels depuis la page des versions du dépôt GitHub officiel. Sélectionnez le fichier DMG pour macOS ou l'exécutable x64 pour Windows.",
+          "limitations": "Les sessions nécessitent une gestion du stockage local, et certaines actions sur le réseau ou les fichiers requièrent une approbation manuelle."
+        },
+        "ar": {
+          "title": "تحميل برنامج LobsterAI ودليل سطح المكتب | GET.NEXDO",
+          "meta_description": "قم بتنزيل LobsterAI، وهو وكيل ذكاء اصطناعي مكتبي مفتوح المصدر لتحليل البيانات وتعديل المستندات على نظامي التشغيل macOS وWindows.",
+          "keyword": "عميل سطح المكتب LobsterAI",
+          "summary": "برنامج LobsterAI هو وكيل ذكاء اصطناعي مكتبي مفتوح المصدر مصمم لتنفيذ مهام حقيقية مثل تحليل البيانات، وإنشاء العروض التقديمية، والبحث عبر الويب على جهاز الكمبيوتر الخاص بك. يعتمد على نظام OpenClaw لقراءة الملفات المحلية وتشغيل الأدوات، مع إمكانية تلقي الأوامر عن بُعد عبر تطبيقات مراسلة متعددة.",
+          "benefits": "يوفر إمكانيات تحرير محلية لملفات أوفيس مع تخزين الجلسات محلياً بموجب رخصة MIT. يتيح للمستخدمين جدولة المهام المتكررة ومراجعة خط الزمن للأدوات قبل تنفيذ أي إجراءات حساسة.",
+          "install": "احصل على ملفات التثبيت الرسمية من صفحة الإصدارات في مستودع GitHub الرسمي. اختر ملفات DMG لأجهزة ماك أو ملف التنفيذ لنظام ويندوز.",
+          "limitations": "تتطلب الجلسات إدارة للتخزين المحلي، كما تتطلب بعض إجراءات الشبكة أو الملفات موافقة يدوية قبل التنفيذ."
+        }
+      }
     },
     {
       "id": "vitali87/code-graph-rag",
@@ -944,7 +1214,37 @@
       "score": 78.53,
       "trends": [],
       "selected_date": "2026-11-26",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/vitali87/code-graph-rag/main/assets/logo-light-any.png",
+      "copy": {
+        "en": {
+          "title": "code-graph-rag Download & Desktop Guide | GET.NEXDO",
+          "meta_description": "Download code-graph-rag for Windows to query, understand, and edit multi-language codebases using knowledge graphs and natural language.",
+          "keyword": "code-graph-rag desktop guide",
+          "summary": "code-graph-rag is a developer utility designed to parse multi-language monorepos into an embedded graph database using Tree-sitter and compiler-grade frontends. It allows users to query, edit, and optimize codebases using plain English and knowledge graphs. The tool operates locally via a unified graph schema without requiring an external database server.",
+          "benefits": "Enables natural language querying and structural AST-based editing across mixed-language monorepos. Facilitates dead code identification and local code optimization through an embedded graph structure.",
+          "install": "Obtain the Windows executable asset directly from the official GitHub repository releases page. Ensure you verify the file integrity before executing the binary on your desktop system.",
+          "limitations": "Relies heavily on correct tree-sitter parsing and graph creation; misconfigured repositories may yield inaccurate query results or edit previews."
+        },
+        "fr": {
+          "title": "code-graph-rag Téléchargement et Guide Bureau | GET.NEXDO",
+          "meta_description": "Téléchargez code-graph-rag pour Windows afin d'interroger, comprendre et modifier des bases de code multilingues via des graphes de connaissances.",
+          "keyword": "code-graph-rag guide bureau",
+          "summary": "code-graph-rag est un utilitaire de développement conçu pour analyser les monorepos multilingues dans une base de données de graphes intégrée grâce à Tree-sitter. Il permet aux utilisateurs d'interroger, d'éditer et d'optimiser du code en langage naturel et à l'aide de graphes de connaissances. L'outil fonctionne localement via un schéma de graphe unifié sans nécessiter de serveur de base de données externe.",
+          "benefits": "Permet des requêtes en langage naturel et des modifications structurelles basées sur l'AST sur des monorepos mixtes. Facilite l'identification du code mort et l'optimisation locale du code grâce à une structure de graphe intégrée.",
+          "install": "Téléchargez l'exécutable Windows directement depuis la page officielle des versions du dépôt GitHub. Veillez à vérifier l'intégrité du fichier avant d'exécuter le binaire sur votre système de bureau.",
+          "limitations": "Dépend fortement d'une analyse Tree-sitter correcte et de la création du graphe ; des dépôts mal configurés peuvent générer des résultats de requêtes imprécis."
+        },
+        "ar": {
+          "title": "code-graph-rag دليل التنزيل والسطح المكتب | GET.NEXDO",
+          "meta_description": "قم بتنزيل code-graph-rag لنظام ويندوز للاستعلام عن قواعد البرمجة متعددة اللغات وفهمها وتعديلها باستخدام رسم بياني للمستودعات.",
+          "keyword": "تنزيل code-graph-rag",
+          "summary": "تطبيق code-graph-rag هو أداة للمطورين مصممة لتحليل المستودعات البرمجية متعددة اللغات إلى قاعدة بيانات رسومية مدمجة باستخدام Tree-sitter. يتيح للمستخدمين الاستعلام عن التعليمات البرمجية وتعديلها وتحسينها باستخدام اللغة الطبيعية والرسوم البيانية المعرفية. تعمل الأداة محلياً عبر مخطط رسومي موحد دون الحاجة إلى خادم قاعدة بيانات خارجي.",
+          "benefits": "يمكّن من الاستعلام باللغة الطبيعية والتعديل الهيكلي القائم على AST عبر المستودعات المختلطة. يسهل تحديد التعليمات البرمجية الميتة وتحسين التعليمات البرمجية محلياً من خلال بنية رسومية مدمجة.",
+          "install": "احصل على ملف التنفيذ لنظام ويندوز مباشرة من صفحة الإصدارات الرسمية على مستودع GitHub. تأكد من التحقق من سلامة الملف قبل تشغيل البرنامج الثنائي على نظام سطح المكتب الخاص بك.",
+          "limitations": "يعتمد بشكل كبير على التحليل الصحيح لـ Tree-sitter وإنشاء الرسوم البيانية؛ قد تؤدي المستودعات التي تم تكوينها بشكل خاطئ إلى نتائج استعلام غير دقيقة."
+        }
+      }
     },
     {
       "id": "ShayanAbbas1/dbdelve",
@@ -2062,8 +2362,33 @@
       "default_branch": "master"
     }
   ],
-  "published": [],
-  "failures": {},
+  "published": [
+    "archon",
+    "agent-orchestrator",
+    "notesnook",
+    "netcatty",
+    "openscreen",
+    "textream",
+    "masscode",
+    "gopass",
+    "lobsterai",
+    "code-graph-rag"
+  ],
+  "failures": {
+    "open-design": "No verified app logo in publisher README",
+    "yesplaymusic": "No verified app logo in publisher README",
+    "paradev": "No verified app logo in publisher README",
+    "vnote": "No verified app logo in publisher README",
+    "ytdownloader": "No verified app logo in publisher README",
+    "app-store-connect-cli": "No verified app logo in publisher README",
+    "qownnotes": "No verified app logo in publisher README",
+    "mac-apk": "No verified app logo in publisher README",
+    "harper": "No verified app logo in publisher README",
+    "edgeever": "No verified app logo in publisher README",
+    "boxplayer": "No verified app logo in publisher README",
+    "nuclear": "No verified app logo in publisher README",
+    "agent-teams-ai": "No verified app logo in publisher README"
+  },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 10,
