@@ -284,3 +284,51 @@ html[data-theme] body .header :is(.brand,.nexdo-global-links>a,.nexdo-desktop-mo
  html[data-theme] body .header :is(.nav,.v-head){gap:4px!important}
  html[data-theme] body .header .brand small{font-size:8px!important}
 }
+
+/* V43: slim sticky header and animated announcement above navigation. */
+html[data-theme] body .header,
+html[data-theme] body .header.nexdo-header-scrolled,
+html[data-theme] body.site-menu-open .header,
+html[data-theme].site-menu-open body .header{
+ height:58px!important;min-height:58px!important;max-height:58px!important;
+}
+html[data-theme] body .header :is(.nav,.v-head){
+ height:100%!important;min-height:0!important;padding-block:0!important;align-items:center!important;
+}
+html[data-theme] body .header .brand{align-self:center;line-height:1!important}
+html[data-theme] body .header :is(.site-language-toggle,.site-menu-toggle,.nexdo-theme-toggle){
+ min-height:44px!important;height:44px!important;
+}
+html[data-theme] body>.announce{
+ padding:6px 14px!important;font-size:clamp(11px,.9vw,12px)!important;
+ line-height:1.5!important;position:relative!important;inset:auto!important;
+}
+html[data-theme] body>.announce .nexdo-announce-copy{
+ animation:nexdo-announce-reveal 3.8s cubic-bezier(.22,.65,.3,1) both;
+}
+html[data-theme] body>.announce::before{
+ animation:nexdo-announce-ribbon 4.8s ease-in-out both;
+}
+@keyframes nexdo-announce-reveal{
+ 0%{transform:translateX(-8px);text-shadow:0 0 0 transparent}
+ 25%{transform:translateX(0);text-shadow:0 0 8px var(--announce-glow)}
+ 65%{text-shadow:0 0 4px var(--announce-glow)}
+ 100%{transform:none;text-shadow:none}
+}
+html[dir="rtl"] body>.announce .nexdo-announce-copy{animation-name:nexdo-announce-reveal-rtl}
+@keyframes nexdo-announce-reveal-rtl{
+ 0%{transform:translateX(8px);text-shadow:none}
+ 25%{transform:translateX(0);text-shadow:0 0 8px var(--announce-glow)}
+ 100%{transform:none;text-shadow:none}
+}
+@media(max-width:960px){
+ html[data-theme] body .header,
+ html[data-theme] body .header.nexdo-header-scrolled,
+ html[data-theme] body.site-menu-open .header,
+ html[data-theme].site-menu-open body .header{height:54px!important;min-height:54px!important;max-height:54px!important}
+ html[data-theme] body>.announce{padding:6px 10px!important;font-size:11px!important;line-height:1.45!important}
+}
+@media(prefers-reduced-motion:reduce){
+ html[data-theme] body>.announce .nexdo-announce-copy,
+ html[data-theme] body>.announce::before{animation:none!important;transform:none!important}
+}

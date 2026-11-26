@@ -5,6 +5,10 @@ const header=document.querySelector('.header');
 const root=header?.querySelector('.nav,.v-head');
 if(!header||!root)return;
 window.__nexdoMobileNavReady=true;
+/* V43: legacy generated pages are upgraded too; the announcement is not sticky. */
+const announcement=header.parentElement?.querySelector(':scope > .announce');
+if(announcement&&announcement.nextElementSibling!==header)header.before(announcement);
+
 const syncHeader=()=>header.classList.toggle('nexdo-header-scrolled',window.scrollY>8);
 window.addEventListener('scroll',syncHeader,{passive:true});syncHeader();
 const locale=['fr','ar'].includes((document.documentElement.lang||'en').slice(0,2))?document.documentElement.lang.slice(0,2):'en';

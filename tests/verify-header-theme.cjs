@@ -11,8 +11,8 @@ function ratio(a,b){const x=lum(a),y=lum(b);return (Math.max(x,y)+.05)/(Math.min
  await page.evaluate(t=>document.documentElement.dataset.theme=t,theme);
  for(const y of [0,400]){
  await page.evaluate(y=>window.scrollTo(0,y),y);await page.waitForTimeout(80);
- const d=await page.locator('.header').evaluate(h=>({bg:getComputedStyle(h).backgroundColor,position:getComputedStyle(h).position,top:h.getBoundingClientRect().top,colors:[...h.querySelectorAll('.brand,.brand-word,.brand-hot,.brand small,.nexdo-global-links>a,.nexdo-desktop-more>summary,.site-language-toggle,.site-menu-toggle,.nexdo-theme-toggle')].filter(e=>e.getClientRects().length&&e.getBoundingClientRect().width>0).map(e=>({label:e.className,color:getComputedStyle(e).color})),logo:getComputedStyle(h.querySelector('.brand'),'::before').color}));
- assert.equal(d.bg,theme==='dark'?'rgb(232, 184, 78)':'rgb(18, 84, 206)');assert.equal(d.position,'sticky');assert(Math.abs(d.top)<2,JSON.stringify(d));
+ const d=await page.locator('.header').evaluate(h=>({bg:getComputedStyle(h).backgroundColor,position:getComputedStyle(h).position,top:h.getBoundingClientRect().top,height:h.getBoundingClientRect().height,announce:h.previousElementSibling?.matches('.announce')?h.previousElementSibling.getBoundingClientRect().bottom:null,colors:[...h.querySelectorAll('.brand,.brand-word,.brand-hot,.brand small,.nexdo-global-links>a,.nexdo-desktop-more>summary,.site-language-toggle,.site-menu-toggle,.nexdo-theme-toggle')].filter(e=>e.getClientRects().length&&e.getBoundingClientRect().width>0).map(e=>({label:e.className,color:getComputedStyle(e).color})),logo:getComputedStyle(h.querySelector('.brand'),'::before').color}));
+ assert.equal(d.bg,theme==='dark'?'rgb(232, 184, 78)':'rgb(18, 84, 206)');assert.equal(d.position,'sticky');assert.equal(d.height,width<=960?54:58);assert(d.announce!==null,'Announcement must precede header');assert(Math.abs(d.top-(y===0?d.announce:0))<2,JSON.stringify(d));
  for(const c of d.colors)assert(ratio(c.color,d.bg)>=4.5,JSON.stringify({theme,c,bg:d.bg}));assert(ratio(d.logo,d.bg)>=4.5);
  }
  }

@@ -131,6 +131,7 @@ jobs:
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-signal-strips.cjs
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-faq-consent.cjs
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-featured-manual.cjs
+          NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-header-theme.cjs
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-catalog-layout.cjs
       - name: Stage public URLs and verify local sitemap
         run: python3 auto_agent/public_urls.py

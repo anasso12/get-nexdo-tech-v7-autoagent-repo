@@ -165,6 +165,16 @@ def finish():
             script['type']='text/plain';script['data-nexdo-consent-tag']='1'
         if soup.body and not soup.select_one('script[src="/assets/consent.js"]'):
             s=soup.new_tag('script',attrs={'src':'/assets/consent.js','defer':''});soup.body.append(s)
+        # Place existing announcement before the sticky navigation in static HTML.
+        header=soup.select_one('header.header')
+        announcement=soup.select_one('body > .announce')
+        if header and announcement:
+            if announcement.find_next_sibling() is not header:
+                header.insert_before(announcement.extract())
+            if not announcement.select_one('.nexdo-announce-copy'):
+                copy=soup.new_tag('span',attrs={'class':'nexdo-announce-copy'})
+                for child in list(announcement.contents):copy.append(child.extract())
+                announcement.append(copy)
         footer=soup.select_one('footer')
         if footer and p.name!='locker.html':
             footer.clear();footer['class']=['footer','nexdo-pro-footer']
