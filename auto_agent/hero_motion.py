@@ -49,5 +49,7 @@ def render():
                 col.append(track)
             plane.append(col)
         hero.insert(0,wall)
+        from platform_marquee import insert as insert_marquee
+        insert_marquee(soup,hero,locale)
         p.write_text(str(soup),encoding='utf-8')
     print('Hero motion wall: 3 locales, actual store artwork, alternating columns')

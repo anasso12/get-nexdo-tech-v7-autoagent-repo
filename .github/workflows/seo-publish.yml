@@ -5,6 +5,7 @@ on:
       - 'auto_agent/seo_enhance.py'
       - 'auto_agent/page_quality.py'
       - 'auto_agent/hero_motion.py'
+      - 'auto_agent/platform_marquee.py'
       - 'site/assets/page-quality.css'
       - 'auto_agent/public_urls.py'
       - 'auto_agent/public-url-map.json'
@@ -115,4 +116,6 @@ jobs:
           curl -fsSL --max-time 35 -o /tmp/nexdo-hero-motion.css 'https://get.nexdo.tech/assets/page-quality.css'
           grep -q 'V24: animated perspective app icon wall' /tmp/nexdo-hero-motion.css
           grep -q 'V25: edge-to-edge motion hero' /tmp/nexdo-hero-motion.css
-          echo 'Live SEO schema and motion hero verified'
+          grep -q 'nexdo-platform-marquee' /tmp/nexdo-seo-home.html
+          grep -q 'V27: seamless platform marquee' /tmp/nexdo-hero-motion.css
+          echo 'Live SEO schema, motion hero and platform marquee verified'
