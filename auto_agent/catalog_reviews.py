@@ -198,6 +198,71 @@ RECENT_LABELS={
 'fr':('Applications récentes','Tout voir'),
 'ar':('أحدث التطبيقات','عرض الكل')
 }
+SOURCE_LABELS={
+'en':('Source & verification','Publisher','Source','Platform','License','Release date','Source details unavailable',
+      'Partner offers are optional. You can use official links without completing an offer.'),
+'fr':('Source et vérification','Éditeur','Source','Plateforme','Licence','Date de sortie','Source non renseignée',
+      'Les offres partenaires sont facultatives. Les liens officiels restent accessibles sans y participer.'),
+'ar':('المصدر والتحقق','الناشر','المصدر','المنصة','الترخيص','تاريخ الإصدار','بيانات المصدر غير متاحة',
+      'عروض الشركاء اختيارية. يمكنك استخدام الروابط الرسمية دون إكمال أي عرض.')
+}
+def source_verification_card(soup,column,lang,record):
+    title,publisher_label,source_label,platform_label,license_label,date_label,unavailable,note=SOURCE_LABELS[lang]
+    card=column.select_one(':scope > .detail-aside')
+    previous_link=card.select_one('a[href]') if card else None
+    source=record.get('repo_url') or record.get('source_url') or (previous_link['href'] if previous_link else '')
+    previous_fields={}
+    if card:
+        previous_fields={term.get_text(' ',strip=True):item.get_text(' ',strip=True)
+                         for term,item in zip(card.select('dl > dt'),card.select('dl > dd'))}
+    publisher=(record.get('publisher') or (record.get('id') if record.get('kind')=='pc' else '')
+               or previous_fields.get(publisher_label) or previous_fields.get('Publisher'))
+    if not source:
+        for script in soup.select('script[type="application/ld+json"]'):
+            try:data=json.loads(script.string or '')
+            except (TypeError,ValueError):continue
+            if isinstance(data,dict) and data.get('@type') in ('SoftwareApplication','WebApplication'):
+                candidate=data.get('sameAs')
+                if isinstance(candidate,str) and candidate.startswith('https://'):
+                    source=candidate
+                    break
+    parsed=urlparse(source)
+    source_name=({'apps.apple.com':'Apple App Store','itunes.apple.com':'Apple App Store',
+                  'play.google.com':'Google Play','github.com':'GitHub'}.get(parsed.hostname)
+                 or parsed.hostname) if parsed.scheme=='https' else None
+
+    if card is not None:
+        card.decompose()
+    card=soup.new_tag('aside',attrs={'class':'detail-aside','data-nexdo-source-card':'1',
+                                   'aria-labelledby':'app-source-verification-title'})
+    heading=soup.new_tag('h2',id='app-source-verification-title')
+    heading.string=title
+    card.append(heading)
+    details=soup.new_tag('dl')
+    link=None
+    if source_name:
+        link=soup.new_tag('a',href=source,target='_blank',rel='noopener noreferrer')
+        link.string=source_name+' ↗'
+    license_id=record.get('license') or previous_fields.get(license_label) or previous_fields.get('License identifier')
+    if license_id in ('NOASSERTION','NONE','OTHER','Unknown'):license_id=None
+    release=str(record.get('last_release') or record.get('release_date')
+                or previous_fields.get(date_label) or previous_fields.get('Release date') or '')[:10]
+    date=None
+    if re.fullmatch(r'\d{4}-\d{2}-\d{2}',release):
+        date=soup.new_tag('time',datetime=release)
+        date.string=release
+    for label,value in ((publisher_label,publisher),(source_label,link or unavailable),
+                        (platform_label,record.get('platform') or previous_fields.get(platform_label)),(license_label,license_id),(date_label,date)):
+        if not value:continue
+        term=soup.new_tag('dt');term.string=label
+        item=soup.new_tag('dd',dir='auto')
+        item.append(value)
+        details.extend((term,item))
+    card.append(details)
+    disclosure=soup.new_tag('p');disclosure.string=note
+    card.append(disclosure)
+    column.insert(0,card)
+
 def detail_recent_sidebar(soup,main,lang,current,featured,rows,ratings):
     kind='mobile' if current.startswith('/mobile/') else 'games' if current.startswith('/games/') else 'pc'
     prefix='' if lang=='en' else '/'+lang
@@ -223,6 +288,7 @@ def detail_recent_sidebar(soup,main,lang,current,featured,rows,ratings):
         layout.append(column)
     verification=layout.select_one('.detail-aside')
     if verification and verification.parent is not column:column.insert(0,verification.extract())
+    source_verification_card(soup,column,lang,rows.get(canonical(current),{}))
     for old in column.select('.nexdo-detail-recent'):old.decompose()
     recent=soup.new_tag('aside',attrs={'class':'nexdo-detail-recent','aria-label':RECENT_LABELS[lang][0]})
     title=soup.new_tag('h2');title.string=RECENT_LABELS[lang][0];recent.append(title)
