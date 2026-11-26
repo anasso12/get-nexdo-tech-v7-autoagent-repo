@@ -53,6 +53,14 @@ MARKS={
  'linux':('svg','M12 1.3c-3 0-4.4 2.6-4.4 6.7v2c0 1.7-.5 2.9-1.7 4.9l-2.3 3.5c-.9 1.3-.4 2.9.9 3.4 1.1.5 2.3 0 3.6-.2a10.8 10.8 0 0 0 7.8 0c1.3.2 2.5.7 3.6.2 1.3-.5 1.8-2.1.9-3.4L18.1 15c-1.2-2-1.7-3.2-1.7-4.9V8c0-4.1-1.4-6.7-4.4-6.7Z')
 }
 DOWNLOAD_KINDS={'windows','mac','linux','ios','android','microsoft','browser','publisher'}
+# Cross-platform additions are checked by exact application identity and
+# official publisher/store evidence, never inferred from category keywords.
+PC_VERIFIED_EXTRA={
+ 'canva-desktop':[
+  ('android','https://play.google.com/store/apps/details?id=com.canva.editor'),
+ ]
+}
+
 
 def valid_url(url):
     try:
@@ -105,7 +113,34 @@ def make_button(soup,platform,url,name,locale):
     a['data-platform']=platform
     a['target']='_blank';a['rel']='noopener noreferrer'
     a['aria-label']=WORDS[locale][platform]+' — '+name
-    if platform in BADGES:
+    if platform in ('ios','android'):
+        # Draw brand icon and localized text on the SAME native badge surface as
+        # Windows/macOS. A black store-badge bitmap cannot become a white button
+        # without making its white lettering disappear.
+        a['class'].append('nexdo-official-store-badge')
+        symbol=soup.new_tag('svg',xmlns='http://www.w3.org/2000/svg',viewBox='0 0 24 24')
+        symbol['class']=['nexdo-platform-brand-svg','nexdo-store-brand-svg']
+        symbol['aria-hidden']='true';symbol['focusable']='false'
+        if platform=='ios':
+            path=soup.new_tag('path',d=MARKS['mac'][1],fill='currentColor')
+            symbol.append(path)
+        else:
+            # Four official Google Play symbol colors, kept intact in both themes.
+            for d,color in [
+                ('M3.4 1.5 13 12 3.4 22.5Z','#34A853'),
+                ('M3.4 1.5 16.2 8.6 13 12Z','#4285F4'),
+                ('M13 12 16.2 8.6 21.8 11.6 21.8 12.4 16.2 15.4Z','#FBBC04'),
+                ('M3.4 22.5 13 12 16.2 15.4Z','#EA4335')
+            ]:
+                symbol.append(soup.new_tag('path',d=d,fill=color))
+        a.append(symbol)
+        caption=soup.new_tag('span');caption['class']=['nexdo-platform-label']
+        small=soup.new_tag('small');small.string=(
+            {'en':'Download on the','fr':'Télécharger sur','ar':'تنزيل من'}[locale] if platform=='ios'
+            else {'en':'GET IT ON','fr':'Disponible sur','ar':'متوفر على'}[locale])
+        strong=soup.new_tag('strong');strong.string='App Store' if platform=='ios' else 'Google Play'
+        caption.append(small);caption.append(strong);a.append(caption)
+    elif platform in BADGES:
         a['class'].append('nexdo-official-store-badge')
         image=soup.new_tag('img',src=BADGES[platform])
         image['class']=['nexdo-official-badge-img'];image['alt']=WORDS[locale][platform]
@@ -162,7 +197,7 @@ def build(soup,area,media,name,locale,options):
     return distinct
 
 
-def pc(soup,locale):
+def pc(soup,locale,slug=None):
     hero=soup.select_one('.detail-hero')
     if not hero:return None
     media=hero.select_one('.detail-media');source=hero.select_one('.detail-buttons .nexdo-publisher-source[href],.detail-buttons .back-link[href]')
@@ -179,6 +214,9 @@ def pc(soup,locale):
         if 'macos' in stated or 'mac os' in stated:options.append(('mac',url))
         if 'linux' in stated:options.append(('linux',url))
         if not options:options=[('publisher',url)]
+    for extra_platform,extra_url in PC_VERIFIED_EXTRA.get(slug or '',[]):
+        if not any(p==extra_platform for p,_ in options):
+            options.append((extra_platform,extra_url))
     # The repository icon links to code, *not* a false second installer.
     github=None
     for a in soup.select('a[href]'):
@@ -251,7 +289,7 @@ def run():
         soup=BeautifulSoup(old,'html.parser')
         loc=(soup.html.get('lang','en') if soup.html else 'en')
         if loc not in WORDS:loc='en'
-        result=pc(soup,loc) if soup.select_one('.detail-hero') else mobile(soup,loc,sites)
+        result=pc(soup,loc,file.parent.name) if soup.select_one('.detail-hero') else mobile(soup,loc,sites)
         if result is None:continue
         category='pc' if soup.select_one('.detail-hero') else 'games' if '/games/' in str(file) else 'mobile'
         options=result['platforms']
