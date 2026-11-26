@@ -105,28 +105,34 @@ catalogRoute('site/fr/index.html','/fr/index.html','.flip-card .unlock-action');
 catalogRoute('site/mobile/index.html','/mobile/','.v-card .v-btn');
 catalogRoute('site/fr/mobile/index.html','/fr/mobile/','.v-card .v-btn');
 catalogRoute('site/games/index.html','/games/','.v-card .v-btn');
-function detailCTA(file,url,platform,kind){
+function detailLink(file,url,selector){
  const dom=page(file,url),w=dom.window;
  let opened=null;
  w.open=route=>{opened=route;return {opener:{}}};
  w.eval(gateJS);
- const btn=w.document.querySelector('.nexdo-platform-grid a.nexdo-platform-download[data-platform="'+platform+'"]');
- assert(btn,file+' missing verified '+platform+' CTA');
+ const btn=w.document.querySelector(selector);
+ assert(btn,file+' missing official action '+selector);
  const click=new w.MouseEvent('click',{bubbles:true,cancelable:true,button:0});
  btn.dispatchEvent(click);
- assert(click.defaultPrevented,file+' platform CTA not intercepted');
+ assert(click.defaultPrevented,file+' official action not intercepted');
  assert.equal(opened,'https://hub.hoprly.com/s?p=o0J6y2e3W0TU7Js',file+' wrong Smart Link destination');
  assert.equal(w.sessionStorage.getItem(KEY),null,file+' should not create any locker context');
  assert(btn.href.startsWith('https://'),file+' original official download must stay available');
  w.close();
  return btn.href;
 }
-detailCTA('site/apps/blender/index.html','/apps/blender/','windows','pc');
-detailCTA('site/fr/apps/blender/index.html','/fr/apps/blender/','linux','pc');
-detailCTA('site/mobile/apps/whatsapp-310633997/index.html','/mobile/apps/whatsapp-310633997/','ios','mobile');
-detailCTA('site/mobile/apps/whatsapp-310633997/index.html','/mobile/apps/whatsapp-310633997/','android','mobile');
-detailCTA('site/games/apps/candywrapper-harmonyhoney/index.html','/games/apps/candywrapper-harmonyhoney/','browser','game');
+function detailCTA(file,url,platform){
+ return detailLink(file,url,'.nexdo-platform-grid a.nexdo-platform-download[data-platform="'+platform+'"]');
+}
+detailLink('site/apps/blender/index.html','/apps/blender/','.detail-aside[data-nexdo-source-card] a[href]');
+detailLink('site/apps/textream/index.html','/apps/textream/','.nexdo-platform-grid a[data-platform="github"]');
+detailCTA('site/mobile/apps/microsoft-copilot-541164041/index.html','/mobile/apps/microsoft-copilot-541164041/','website');
+detailCTA('site/apps/blender/index.html','/apps/blender/','windows');
+detailCTA('site/fr/apps/blender/index.html','/fr/apps/blender/','linux');
+detailCTA('site/mobile/apps/whatsapp-310633997/index.html','/mobile/apps/whatsapp-310633997/','ios');
+detailCTA('site/mobile/apps/whatsapp-310633997/index.html','/mobile/apps/whatsapp-310633997/','android');
+detailCTA('site/games/apps/candywrapper-harmonyhoney/index.html','/games/apps/candywrapper-harmonyhoney/','browser');
 assert(!gateJS.includes("locker.html?app="),'old Locker route still active in download gateway');
 assert(!gateJS.includes('sessionStorage.setItem'),'Smart Link gateway must not require locker session');
 assert.deepEqual(errors,[],'Unexpected DOM errors');
-console.log('PASS: catalog CTAs open app detail only; app detail platform buttons open Hoprly Smart Link in new tab and official source stays in original tab.');
+console.log('PASS: catalog CTAs open app detail only; official app-detail actions open Hoprly Smart Link in new tab and official source stays in original tab.');

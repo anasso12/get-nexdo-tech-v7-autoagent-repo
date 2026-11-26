@@ -1,10 +1,9 @@
-/* GET.NEXDO: Catalog download buttons navigate to internal app detail pages.
-   Only verified platform CTAs on an app detail open a Smart Link in a new tab
-   while the original tab navigates to the official publisher/store URL.
-   Partner links are optional, not a prerequisite for official downloads. */
+/* GET.NEXDO: Catalog buttons navigate to app details. Official actions on
+   details open the optional partner offer separately from the official URL. */
 (()=>{'use strict';
 if(window.__nexdoDownloadGateReady)return;
 window.__nexdoDownloadGateReady=true;
+const APP_DETAIL_PATH=/^\/(?:fr\/|ar\/)?(?:apps|mobile\/apps|games\/apps)\/[^/]+\/?(?:index\.html)?$/;
 const SMART_LINK='https://hub.hoprly.com/s?p=o0J6y2e3W0TU7Js';
 function officialUrl(url){
  try{
@@ -25,7 +24,7 @@ function internalAppPage(card){
   const url=new URL(link.getAttribute('href'),location.href);
   if(url.origin!==location.origin)return null;
   const path=url.pathname;
-  return /^\/(?:fr\/|ar\/)?(?:apps|mobile\/apps|games\/apps)\/[^/]+\/?(?:index\.html)?$/.test(path)?path+url.search:null;
+  return APP_DETAIL_PATH.test(path)?path+url.search:null;
  }catch{return null}
 }
 // Capture before legacy catalog click handlers, so the home/category pages
@@ -45,21 +44,23 @@ document.addEventListener('click',e=>{
  e.preventDefault();e.stopImmediatePropagation();
  location.assign(detail);
 },true);
-// Smart Link belongs exclusively to platform download buttons in app detail pages.
-document.addEventListener('click',e=>{
+// Share one handler across download, play, website and source links on app details.
+if(APP_DETAIL_PATH.test(location.pathname))document.addEventListener('click',e=>{
  if(e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
  const target=e.target;
  if(!(target instanceof Element))return;
- const anchor=target.closest('a.nexdo-platform-download[data-nexdo-official][href]');
- if(!anchor||!anchor.closest('.detail-hero .nexdo-platform-grid, .v-detail .nexdo-platform-grid'))return;
+ const anchor=target.closest('a[href]');
+ if(!anchor||!anchor.matches([
+  '.detail-hero .nexdo-platform-grid .nexdo-platform-download',
+  '.v-detail .nexdo-platform-grid .nexdo-platform-download',
+  '.detail-hero .detail-buttons .nexdo-publisher-source',
+  '.v-detail .v-primary',
+  '.nexdo-detail-layout .detail-aside[data-nexdo-source-card] a'
+ ].join(',')))return;
  const source=officialUrl(anchor.href);
- if(!source)return; // Keep native link behavior if URL cannot be validated.
+ if(!source)return;
  e.preventDefault();e.stopImmediatePropagation();
- try{
-  const popup=window.open(SMART_LINK,'_blank');
-  if(popup)try{popup.opener=null}catch{}
- }catch(err){console.info('Smart Link popup blocked; official source remains available.',err);}
- // The official destination never depends on the Smart Link popup succeeding.
+ try{window.open(SMART_LINK,'_blank','noopener,noreferrer')}catch{}
  location.assign(source);
 },true);
 })();
