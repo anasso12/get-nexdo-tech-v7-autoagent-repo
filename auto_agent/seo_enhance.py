@@ -206,6 +206,8 @@ def run():
         if file.name=='locker.html':continue # private optional offer pages are not search landing pages
         total+=1
         changed+=enhance(file)
+    from page_quality import run as improve_pages
+    improve_pages()
     print(f'SEO ENHANCED: {changed}/{total} indexable HTML pages; unique category intent, social metadata, real counts and image alts')
 
 if __name__=='__main__':run()

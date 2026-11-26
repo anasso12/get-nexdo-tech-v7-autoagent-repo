@@ -1,0 +1,13 @@
+/* Static app guides and stable first paint */
+html[data-theme="dark"]{color-scheme:dark;background:#101114}
+html[data-theme="light"]{color-scheme:light;background:#f7f9fe}
+.detail-media>img,.v-detail-image>img{aspect-ratio:1/1;object-fit:contain}
+.detail-related-card img,.v-related-card img,.nexdo-featured-image{aspect-ratio:1/1;object-fit:contain}
+.nexdo-guide-toc{margin-block:0 1.5rem;padding:1rem;border:1px solid color-mix(in srgb,currentColor 15%,transparent);border-radius:12px}
+.nexdo-guide-toc ol{padding-inline-start:1.5rem;line-height:1.8}
+.nexdo-guide-toc a{color:var(--accent,currentColor);text-decoration:underline;text-underline-offset:3px}
+.nexdo-guide-faq details{border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);padding:.8rem 0}
+.nexdo-guide-faq summary{cursor:pointer;font-weight:600;min-height:44px;align-content:center}
+.nexdo-guide-faq p{margin:.5rem 0 0}
+.detail-copy section,.v-article section{scroll-margin-top:100px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
