@@ -185,25 +185,33 @@ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid[data-count="2"
  margin:0!important;padding:0!important;
  border:0!important;box-shadow:none!important;background:transparent!important;
 }
-@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
- @keyframes nexdoStoreHoverPulse {
-  0%,100% { background-color:transparent; box-shadow:0 0 0 0 transparent; }
-  40%,65% { background-color:var(--nexdo-store-hover);box-shadow:0 0 0 3px var(--nexdo-store-hover); }
+/* Desktop hover only. Accent strip pulses with a 2-second period and
+   is removed immediately when pointer leaves; store artwork is untouched. */
+@keyframes nexdoStoreHoverPulse{
+  0%,100%{opacity:0}
+  40%,65%{opacity:1}
+}
+html[data-theme="dark"] .nexdo-platform-download{--nexdo-store-hover:#e6b340}
+html[data-theme="light"] .nexdo-platform-download{--nexdo-store-hover:#1768f5}
+@media (hover:hover) and (pointer:fine){
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download{
+  position:relative!important;isolation:isolate;
  }
- html[data-theme="dark"] .nexdo-platform-download{--nexdo-store-hover:#e6b340}
- html[data-theme="light"] .nexdo-platform-download{--nexdo-store-hover:#1768f5}
- html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download:hover{
-  animation:nexdoStoreHoverPulse 2s ease-in-out infinite!important;
-  outline:2px solid var(--nexdo-store-hover)!important;
-  outline-offset:2px!important;
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  z-index:2;border:3px solid var(--nexdo-store-hover);
+  border-radius:inherit;opacity:0;
+ }
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download:hover::after{
+  animation:nexdoStoreHoverPulse 2s ease-in-out infinite;
  }
  html[data-theme] :is(.detail-hero,.v-detail) .nexdo-official-store-badge:hover{
-  border-color:var(--nexdo-store-hover)!important;
   background:var(--nexdo-store-hover)!important;
+  border-color:var(--nexdo-store-hover)!important;
  }
  html[data-theme] :is(.detail-hero,.v-detail) .nexdo-publisher-badge:hover{
-  border-color:var(--nexdo-store-hover)!important;
-  background:var(--nexdo-store-hover)!important;color:#111!important;
+  background:var(--nexdo-store-hover)!important;
+  border-color:var(--nexdo-store-hover)!important;color:#111!important;
  }
  html[data-theme] :is(.detail-hero,.v-detail) .nexdo-publisher-badge:hover :is(span,small,strong,svg){
   color:inherit!important;
