@@ -4,6 +4,7 @@ on:
     paths:
       - 'auto_agent/detail_artwork.py'
       - 'auto_agent/platform_downloads.py'
+      - 'auto_agent/related_apps.py'
       - 'site/assets/platform-downloads.css'
       - 'site/assets/detail-artwork.css'
       - '.github/workflows/detail-artwork-deploy.yml'
@@ -41,6 +42,8 @@ jobs:
           python auto_agent/detail_artwork.py
           python -m py_compile auto_agent/platform_downloads.py
           python auto_agent/platform_downloads.py
+          python -m py_compile auto_agent/related_apps.py
+          python auto_agent/related_apps.py
       - name: Audit app detail images, positions, alt tags and unique sources
         run: |
           python - <<'PY'
@@ -95,6 +98,20 @@ jobs:
             badge=whatsapp.select_one('.nexdo-platform-download[data-platform="'+kind+'"] img.nexdo-official-badge-img')
             assert badge and source in badge.get('src',''),kind
           assert 'nexdo-official-store-badge' in css and 'nexdo-platform-brand-mark' in css
+          # Ensure every indexed app detail includes relevant internal, square cards.
+          detail_files=list(Path('site').glob('**/apps/*/index.html'))
+          related_count=0
+          for file in detail_files:
+            doc=BeautifulSoup(file.read_text(encoding='utf-8'),'html.parser')
+            section=doc.select_one('section[data-related-apps="v2"]')
+            if not section:
+              raise AssertionError('Related apps section missing: '+str(file))
+            cards=section.select('.detail-related-card[href],.v-related-card[href]')
+            assert len(cards)>=1 and len(cards)<=4,(file,len(cards))
+            assert all(a['href'].startswith('/') and a.find('img',src=True) for a in cards),file
+            related_count+=1
+          assert related_count>250,related_count
+          print('Related app sections passed on',related_count,'app details')
           print('Platform CTA audit: Blender 3, 7-Zip 1, WhatsApp 2, browser game 1; layout CSS passed')
           PY
       - name: Commit refreshed content against latest catalog branch
@@ -108,6 +125,7 @@ jobs:
             git reset --hard "origin/$GITHUB_REF_NAME"
             python auto_agent/detail_artwork.py
             python auto_agent/platform_downloads.py
+            python auto_agent/related_apps.py
             git add site
             if git diff --cached --quiet; then
               echo 'changed=false' >> "$GITHUB_OUTPUT"
@@ -149,4 +167,6 @@ jobs:
           grep -q 'Download Play Store' /tmp/nexdo-whatsapp.html
           grep -q 'nexdo-download-below-art' /tmp/nexdo-whatsapp.html
           grep -q 'nexdo-download-below-art' /tmp/nexdo-blender.html
+          grep -q 'data-related-apps="v2"' /tmp/nexdo-whatsapp.html
+          grep -q 'data-related-apps="v2"' /tmp/nexdo-blender.html
           echo 'Live artwork and verified platform download buttons passed'
