@@ -59,6 +59,102 @@ def prepare():
             links=f'<a href="{prefix}/contact.html">{esc(PAGES["contact"][i][0])}</a>' if slug!='contact' else f'<a href="{CONTACT}">NEXDO — Contact</a>'
             page=f'<!doctype html><html lang="{lang}" dir="{"rtl" if lang=="ar" else "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | GET.NEXDO</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{BASE+path(lang,slug)}">{alternatives}<link rel="stylesheet" href="/assets/site.css"><link rel="icon" href="/assets/favicon.svg"></head><body><header class="header"><nav class="wrap nav"><a class="brand" href="{prefix}/"><span class="brand-word">GET<span class="brand-hot">.NEXDO</span><small>.TECH</small></span></a><div class="navlinks"></div><div class="lang-switch">{langs}</div></nav></header><main class="wrap legal nexdo-policy" id="main"><h1>{esc(title)}</h1><p>{esc(desc)}</p><h2>{esc(heading)}</h2><p>{esc(body)}</p><p>{links}</p></main><footer class="footer"></footer><script defer src="/assets/mobile-nav.js"></script><script defer src="/assets/download-gate.js"></script></body></html>'
             p=SITE/path(lang,slug).strip('/');p.parent.mkdir(exist_ok=True,parents=True);p.write_text(page,encoding='utf-8')
+HOME_FAQ_EXTRA = [
+  [
+    [
+      "How do I download an app?",
+      "Open its listing and choose the official link for your device. The publisher or store handles the download."
+    ],
+    [
+      "Do I need an account to browse?",
+      "No. You can browse the public directory without creating an account. A third-party app may require its own account."
+    ],
+    [
+      "How often are new apps added?",
+      "The directory is updated as new listings are published. Featured Downloads shows recent additions."
+    ],
+    [
+      "Are apps checked for compatibility?",
+      "Listings provide platform information when available. Always confirm current system requirements with the publisher."
+    ],
+    [
+      "How can I report a broken link?",
+      "Use the Contact page and include the affected app URL and a short description of the issue."
+    ],
+    [
+      "How do I manage cookies?",
+      "Open Cookie preferences in the footer to allow or reject optional measurement and marketing tags."
+    ]
+  ],
+  [
+    [
+      "Comment télécharger une application ?",
+      "Ouvrez sa fiche et choisissez le lien officiel adapté à votre appareil. Le téléchargement est géré par l’éditeur ou la boutique."
+    ],
+    [
+      "Un compte est-il nécessaire pour consulter le site ?",
+      "Non. L’annuaire public est accessible sans compte. Une application tierce peut exiger son propre compte."
+    ],
+    [
+      "À quelle fréquence ajoutez-vous des applications ?",
+      "L’annuaire est actualisé lors de nouvelles publications. La sélection présente les ajouts récents."
+    ],
+    [
+      "La compatibilité est-elle vérifiée ?",
+      "Les fiches indiquent les plateformes lorsque ces informations sont disponibles. Vérifiez les exigences actuelles auprès de l’éditeur."
+    ],
+    [
+      "Comment signaler un lien cassé ?",
+      "Utilisez la page Contact et indiquez l’URL de la fiche concernée et une brève description du problème."
+    ],
+    [
+      "Comment gérer les cookies ?",
+      "Ouvrez les préférences de cookies dans le pied de page pour autoriser ou refuser les balises facultatives."
+    ]
+  ],
+  [
+    [
+      "كيف أنزّل تطبيقا؟",
+      "افتح صفحة التطبيق واختر الرابط الرسمي المناسب لجهازك. يتولى الناشر أو المتجر عملية التنزيل."
+    ],
+    [
+      "هل أحتاج إلى حساب لتصفح الموقع؟",
+      "لا. يمكنك تصفح الدليل العام دون حساب. قد يتطلب تطبيق خارجي حسابا خاصا به."
+    ],
+    [
+      "متى تتم إضافة تطبيقات جديدة؟",
+      "يتم تحديث الدليل عند نشر صفحات جديدة. يعرض قسم التطبيقات المختارة أحدث الإضافات."
+    ],
+    [
+      "هل يتم التحقق من توافق التطبيقات؟",
+      "نعرض معلومات المنصات عند توفرها. تحقق من متطلبات النظام الحالية لدى الناشر."
+    ],
+    [
+      "كيف أبلغ عن رابط معطل؟",
+      "استخدم صفحة التواصل وأرسل رابط التطبيق ووصفا مختصرا للمشكلة."
+    ],
+    [
+      "كيف أدير تفضيلات الكوكيز؟",
+      "افتح تفضيلات الكوكيز في التذييل للسماح بوسوم القياس والتسويق الاختيارية أو رفضها."
+    ]
+  ]
+]
+
+def enhance_home_faq(soup,faq,i):
+    existing=faq.select_one('.nexdo-faq-grid')
+    if existing:
+        original=existing.find_all('details',recursive=False)[:3]
+    else:
+        original=faq.find_all('details',recursive=False)[:3]
+    if len(original)!=3:raise RuntimeError('Expected three original homepage FAQs')
+    grid=soup.new_tag('div',attrs={'class':'nexdo-faq-grid'})
+    for item in original:grid.append(item.extract())
+    if existing:existing.decompose()
+    for question,answer in HOME_FAQ_EXTRA[i]:
+        item=soup.new_tag('details');title=soup.new_tag('summary');title.string=question
+        body=soup.new_tag('p');body.string=answer;item.append(title);item.append(body);grid.append(item)
+    faq.append(grid)
+
 def finish():
     from normalize_site import inject_gtm
     for p in SITE.rglob('*.html'):
@@ -88,6 +184,7 @@ def finish():
                 faq=soup.select_one('main section.faq, section.nexdo-prefooter-faq')
                 if faq:
                     faq['class']=list(dict.fromkeys(faq.get('class',[])+['nexdo-prefooter-faq']))
+                    enhance_home_faq(soup,faq,i)
                     footer.insert_before(faq.extract())
             d=soup.new_tag('p');d.string=PAGES['about'][i][1];brand.append(d)
             groups=[

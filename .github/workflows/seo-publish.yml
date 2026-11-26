@@ -128,6 +128,7 @@ jobs:
           python -m http.server 8765 --bind 127.0.0.1 --directory site >/tmp/nexdo-http.log 2>&1 &
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-card-scroll.cjs
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-signal-strips.cjs
+          NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-faq-consent.cjs
       - name: Stage public URLs and verify local sitemap
         run: python3 auto_agent/public_urls.py
       - name: Publish SEO changes
@@ -160,5 +161,7 @@ jobs:
           grep -q 'nexdo-signal-strip' /tmp/nexdo-experience-live.js
           grep -q 'nexdo-featured-rails' /tmp/nexdo-experience-live.js
           grep -q 'nexdo-pro-footer' /tmp/nexdo-seo-home.html
+          grep -q 'nexdo-faq-grid' /tmp/nexdo-seo-home.html
+          grep -q 'V38: nine homepage FAQs' /tmp/nexdo-hero-motion.css
           for p in privacy-policy terms cookie-policy contact editorial-policy copyright help; do curl -fsSL --max-time 25 "https://get.nexdo.tech/$p.html" | grep -q 'nexdo-policy'; done
           echo 'Live SEO, hero, marquee, counter, latest apps and policy pages verified'

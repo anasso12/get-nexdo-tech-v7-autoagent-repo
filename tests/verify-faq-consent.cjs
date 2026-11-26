@@ -1,0 +1,21 @@
+const {chromium}=require('playwright');const assert=require('node:assert/strict');
+(async()=>{const browser=await chromium.launch();try{
+ for(const width of [320,390,1366])for(const locale of ['','fr/','ar/']){
+  const context=await browser.newContext({viewport:{width,height:850},reducedMotion:'reduce'});
+  const page=await context.newPage();await page.route('**/*',r=>new URL(r.request().url()).hostname==='127.0.0.1'?r.continue():r.abort());
+  await page.goto('http://127.0.0.1:8765/'+locale);const faq=page.locator('.nexdo-faq-grid'),panel=page.locator('.nexdo-cookie-panel');
+  await faq.waitFor();await panel.waitFor();
+  assert.equal(await faq.locator('details').count(),9);
+  for(const theme of ['light','dark']){
+   await page.evaluate(t=>document.documentElement.dataset.theme=t,theme);
+   assert.equal(await faq.evaluate(e=>getComputedStyle(e).gridTemplateColumns.split(' ').length),width<=690?1:3);
+   const geometry=await panel.evaluate(e=>({left:e.getBoundingClientRect().left,right:e.getBoundingClientRect().right,viewport:document.documentElement.clientWidth,buttons:[...e.querySelectorAll('button')].map(b=>({whiteSpace:getComputedStyle(b).whiteSpace,scroll:b.scrollWidth,width:b.clientWidth}))}));
+   assert(geometry.left>=0&&geometry.left<=20&&geometry.right<=geometry.viewport,JSON.stringify(geometry));
+   for(const b of geometry.buttons){assert.equal(b.whiteSpace,'nowrap');assert(b.scroll<=b.width+1,JSON.stringify(b))}
+  }
+  await panel.locator('button').first().click();assert(await panel.isHidden());
+  await page.locator('[data-nexdo-cookie-preferences]').click();assert(await panel.isVisible());
+  await panel.locator('button').first().click();await faq.locator('summary').first().click();assert(await faq.locator('details').first().getAttribute('open')!==null);
+  await context.close();
+ }console.log('Nine FAQs, responsive grid, cookie positioning, label fit and consent controls verified');
+}finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
