@@ -7,6 +7,7 @@ on:
       - 'auto_agent/related_apps.py'
       - 'tests/visual-platform-buttons.cjs'
       - 'site/assets/platform-downloads.css'
+      - 'site/assets/nexdo-flat-glass.css'
       - 'site/assets/detail-artwork.css'
       - '.github/workflows/detail-artwork-deploy.yml'
   workflow_dispatch:
@@ -98,6 +99,8 @@ jobs:
               assert prev is not None and 'lead' in ' '.join(prev.get('class',[])),('buttons not immediately after description',filename)
             assert page.select_one('.detail-buttons > .nexdo-platform-grid') is None,('old buttons in toolbar',filename)
           css=Path('site/assets/platform-downloads.css').read_text(encoding='utf-8')
+          flat=Path('site/assets/nexdo-flat-glass.css').read_text(encoding='utf-8')
+          assert ':not(.nexdo-platform-label strong)' in flat and ':not(.nexdo-platform-label small)' in flat
           required=[
             'html[data-theme="dark"]','html[data-theme="light"]',
             '--nexdo-download-bg:','--nexdo-download-hover:',
