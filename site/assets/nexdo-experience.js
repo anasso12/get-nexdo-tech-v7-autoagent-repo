@@ -90,7 +90,7 @@ function bindFeaturedRail(rail,track,kind,short){
   const cycle=width();
   if(cycle>rail.clientWidth){
    if(!initialized){position=dir<0?cycle:0;rail.scrollLeft=position;initialized=true}
-   if(!held&&!drag&&!grid.classList.contains('is-paused')&&!rail.matches(':focus-within')&&now>=until){
+   if(!held&&!drag&&!grid.classList.contains('is-paused')&&!rail.querySelector(':focus-visible')&&now>=until){
     const dt=last?Math.min(50,now-last):0;
     // Keep fractional motion even on browsers that round scrollLeft.
     if(Math.abs(rail.scrollLeft-position)>2)position=rail.scrollLeft;
