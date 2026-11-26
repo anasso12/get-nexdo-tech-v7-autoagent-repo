@@ -99,6 +99,10 @@ jobs:
           assert 'data-count="3"' in css and 'repeat(3,minmax(0,1fr))' in css
           assert 'data-count="4"' in css and 'repeat(2,minmax(0,1fr))' in css
           assert 'max-width:700px' in css
+          assert 'V24 — Equal-size store badges' in css
+          assert 'nexdoStoreHoverPulse 2s' in css
+          assert 'hover:hover' in css and 'pointer:fine' in css
+          assert 'data-count="2"' in css and 'min-height:52px' in css
           whatsapp=BeautifulSoup(Path('site/mobile/apps/whatsapp-310633997/index.html').read_text(encoding='utf-8'),'html.parser')
           for kind,source in [('ios','tools.applemediaservices.com'),('android','play.google.com')]:
             badge=whatsapp.select_one('.nexdo-platform-download[data-platform="'+kind+'"] img.nexdo-official-badge-img')
@@ -191,4 +195,6 @@ jobs:
           grep -q 'data-related-apps="v2"' /tmp/nexdo-whatsapp.html
           grep -q 'data-related-apps="v2"' /tmp/nexdo-blender.html
           grep -q 'nexdo-platform-brand-svg' /tmp/nexdo-platform.css
+          grep -q 'nexdoStoreHoverPulse' /tmp/nexdo-platform.css
+          grep -q 'V24 — Equal-size store badges' /tmp/nexdo-platform.css
           echo 'Live artwork and verified platform download buttons passed'
