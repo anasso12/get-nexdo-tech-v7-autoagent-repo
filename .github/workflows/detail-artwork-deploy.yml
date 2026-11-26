@@ -115,7 +115,7 @@ jobs:
           canva=BeautifulSoup(Path('site/apps/canva-desktop/index.html').read_text(encoding='utf-8'),'html.parser')
           android=canva.select_one('.nexdo-platform-download[data-platform="android"][href]')
           assert android and 'com.canva.editor' in android['href']
-          assert 'nexdo-download-after-description' in android.parent.get('class',[])
+          assert 'nexdo-download-after-description' in android.parent.get('class',[]),('Canva platform grid not below description',str(android.parent)[:850])
           assert 'nexdo-official-store-badge' in css and 'nexdo-platform-brand-svg' in css
           # Ensure every indexed app detail includes relevant internal, square cards.
           detail_files=list(Path('site').glob('**/apps/*/index.html'))
