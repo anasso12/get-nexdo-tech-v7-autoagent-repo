@@ -32,6 +32,26 @@ def public_map(site=SITE):
     assert len(set(result.values()))==len(result),'Duplicate destination'
     assert not set(result)&set(result.values()),'Redirect cycle'
     return result
+def write_search_indexes(mapping):
+    source_paths={target:source for source,target in mapping.items()}
+    catalogs=(('apps','published.json'),('mobile/apps','mobile-published.json'),('games/apps','games-published.json'))
+    names={}
+    for folder,state_file in catalogs:
+        state=json.loads((ROOT/'auto_agent/state'/state_file).read_text(encoding='utf-8'))
+        for item in state:
+            if item.get('slug') and item.get('name'):
+                names[f"/{folder}/{item['slug']}/"]=item['name']
+    for locale,prefix in (('en',''),('fr','/fr'),('ar','/ar')):
+        entries=[]
+        for folder,_ in catalogs:
+            for page in sorted((SITE/prefix.lstrip('/')/folder).glob('*/index.html')):
+                url='/'+page.parent.relative_to(SITE).as_posix()+'/'
+                source=source_paths.get(url,url).removeprefix(prefix)
+                name=names.get(source) or page.parent.name.replace('-',' ')
+                entries.append([name,url])
+        target=SITE/'assets'/f'catalog-search-{locale}.json'
+        target.write_text(json.dumps(entries,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+
 def stage():
     mapping=public_map()
     if not mapping:raise RuntimeError('No numeric routes found; deploy only from source checkout')
@@ -80,6 +100,7 @@ def stage():
             alt=prefix+unlocalized
             if (SITE/alt.strip('/')/'index.html').is_file():ET.SubElement(entry,'{'+xhtml+'}link',{'rel':'alternate','hreflang':lang,'href':BASE+alt})
     tree.write(sitemap_path,encoding='utf-8',xml_declaration=True)
+    write_search_indexes(mapping)
     print('Sitemap includes every staged localized route:',len(mapping))
     print(f'SEO URL staging complete: {len(mapping)} localized routes; {len(rules)} permanent redirects')
     # Artifact for live smoke check; outside served site.

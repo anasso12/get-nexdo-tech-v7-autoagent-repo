@@ -113,6 +113,10 @@ panel.append(categoryDetails);
 const footer=document.createElement('div');footer.className='site-menu-footer';
 footer.append(item(...extra));panel.append(footer);
 menu.append(menuButton,panel);root.append(language,menu);
+import('/assets/catalog-search.js').then(({ mountCatalogSearch })=>{
+ mountCatalogSearch(desktop,panel,locale);
+}).catch(()=>{});
+
 // Shared design system is loaded once for every existing and future page, including generated catalogs.
 if(!document.querySelector('link[data-nexdo-design]')){
  const style=document.createElement('link');style.rel='stylesheet';style.href='/assets/nexdo-design-system.css';style.dataset.nexdoDesign='1';document.head.appendChild(style);
