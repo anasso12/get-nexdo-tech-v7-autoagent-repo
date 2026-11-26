@@ -2,7 +2,7 @@
 """Stage public SEO URLs only after source generation/commit.
 Source slugs and publisher IDs stay intact for existing agents and audits.
 """
-import json,re,sys
+import json,re,sys,xml.etree.ElementTree as ET
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 SITE=ROOT/'site'
@@ -59,9 +59,28 @@ def stage():
         html=dst.read_text(encoding='utf-8')
         if BASE+new not in html:raise RuntimeError(f'Canonical destination missing: {new}')
     redirects.write_text('\n'.join(rules)+'\n',encoding='utf-8')
-    sitemap=(SITE/'sitemap.xml').read_text(encoding='utf-8')
+    sitemap_path=SITE/'sitemap.xml'
+    ns='http://www.sitemaps.org/schemas/sitemap/0.9'; xhtml='http://www.w3.org/1999/xhtml'
+    ET.register_namespace('',ns); ET.register_namespace('xhtml',xhtml)
+    tree=ET.parse(sitemap_path); root=tree.getroot(); q=lambda n:'{'+ns+'}'+n
+    existing={}
+    for entry in list(root.findall(q('url'))):
+        loc=entry.find(q('loc'))
+        if loc is None or not loc.text:continue
+        if loc.text in existing:root.remove(entry)
+        else:existing[loc.text]=entry
     for old,new in mapping.items():
-        if '<loc>'+BASE+old+'</loc>' in sitemap:raise RuntimeError('Old sitemap URL '+old)
+        if BASE+old in existing:raise RuntimeError('Old sitemap URL '+old)
+        if BASE+new not in existing:
+            entry=ET.SubElement(root,q('url'));ET.SubElement(entry,q('loc')).text=BASE+new;existing[BASE+new]=entry
+        entry=existing[BASE+new]
+        unlocalized=re.sub(r'^/(fr|ar)(?=/)', '', new)
+        for link in list(entry.findall('{'+xhtml+'}link')):entry.remove(link)
+        for lang,prefix in [('en',''),('fr','/fr'),('ar','/ar'),('x-default','')]:
+            alt=prefix+unlocalized
+            if (SITE/alt.strip('/')/'index.html').is_file():ET.SubElement(entry,'{'+xhtml+'}link',{'rel':'alternate','hreflang':lang,'href':BASE+alt})
+    tree.write(sitemap_path,encoding='utf-8',xml_declaration=True)
+    print('Sitemap includes every staged localized route:',len(mapping))
     print(f'SEO URL staging complete: {len(mapping)} localized routes; {len(rules)} permanent redirects')
     # Artifact for live smoke check; outside served site.
     (ROOT/'public-url-live-check.json').write_text(json.dumps(mapping),encoding='utf-8')
