@@ -738,3 +738,12 @@ html[data-theme] body .nexdo-footer-trust.nexdo-signal-strip{
  box-sizing:border-box;clear:both;
 }
 html[data-theme] body .nexdo-footer-trust.nexdo-signal-strip + .nexdo-pro-footer{margin-top:0!important}
+
+/* V53: identical nine-question public FAQ on every normal footer page. */
+html[data-theme] body .nexdo-prefooter-faq{
+ box-sizing:border-box;width:min(1230px,calc(100% - 48px))!important;max-width:100%!important;
+ margin-inline:auto!important;
+}
+html[data-theme] body .nexdo-prefooter-faq h2{color:var(--ink)!important;font-size:clamp(22px,2.25vw,30px)!important;line-height:1.25;margin:8px 0 14px!important}
+html[data-theme] body .nexdo-prefooter-faq .kicker{color:var(--accent)!important}
+@media(max-width:690px){html[data-theme] body .nexdo-prefooter-faq{width:calc(100% - 28px)!important;padding-block:22px 26px!important}}

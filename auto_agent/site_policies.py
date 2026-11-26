@@ -206,8 +206,31 @@ def build_footer_benefits(soup,footer,lang):
         copy.append(strong);copy.append(span);item.append(svg);item.append(copy);strip.append(item)
     footer.insert_before(strip)
 
+def public_faq_templates():
+    """Use the localized homepage FAQ as the single canonical source."""
+    templates={}
+    for i,lang in enumerate(LOCALES):
+        home=SITE/('' if lang=='en' else lang)/'index.html'
+        soup=BeautifulSoup(home.read_text(encoding='utf-8'),'html.parser')
+        faq=soup.select_one('section.nexdo-prefooter-faq, main section.faq')
+        if not faq:raise RuntimeError('Missing homepage FAQ: '+lang)
+        faq['class']=['wrap','faq','nexdo-prefooter-faq']
+        enhance_home_faq(soup,faq,i)
+        if len(faq.select('.nexdo-faq-grid > details'))!=9:
+            raise RuntimeError('Expected nine public FAQs: '+lang)
+        templates[lang]=faq
+    return templates
+
+def build_public_faq(soup,footer,template):
+    # Remove legacy catalog FAQ and any earlier copy, but keep app-specific guides.
+    for old in soup.select('section.nexdo-prefooter-faq, section.wrap.faq'):
+        if old.has_attr('data-nexdo-guide') or 'nexdo-guide-faq' in old.get('class',[]):continue
+        old.decompose()
+    footer.insert_before(deepcopy(template))
+
 def finish():
     from normalize_site import inject_gtm
+    faq_templates=public_faq_templates()
     for p in SITE.rglob('*.html'):
         soup=BeautifulSoup(inject_gtm(p.read_text(encoding='utf-8')),'html.parser')
         lang=soup.html.get('lang','en') if soup.html else 'en';lang=lang if lang in LOCALES else 'en';i=LOCALES.index(lang);prefix='' if lang=='en' else '/'+lang
@@ -243,12 +266,7 @@ def finish():
                 a=soup.new_tag('a',href=prefix+'/',attrs={'class':'brand nexdo-footer-logo'})
                 a.append(BeautifulSoup('<span class="brand-word">GET<span class="brand-hot">.NEXDO</span><small>.TECH</small></span>','html.parser').span)
             brand.append(a)
-            if p.relative_to(SITE).as_posix() in ('index.html','fr/index.html','ar/index.html'):
-                faq=soup.select_one('main section.faq, section.nexdo-prefooter-faq')
-                if faq:
-                    faq['class']=list(dict.fromkeys(faq.get('class',[])+['nexdo-prefooter-faq']))
-                    enhance_home_faq(soup,faq,i)
-                    footer.insert_before(faq.extract())
+            build_public_faq(soup,footer,faq_templates[lang])
             build_footer_benefits(soup,footer,lang)
             d=soup.new_tag('p');d.string=PAGES['about'][i][1];brand.append(d)
             groups=[
