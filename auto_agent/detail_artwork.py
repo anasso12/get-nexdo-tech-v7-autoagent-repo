@@ -45,8 +45,8 @@ def update_pc(path):
         img['alt']=name+' — '+('publisher logo' if confirmed else 'publisher website icon' if 's2/favicons' in url else 'application image')
         img['decoding']='async'
         img['loading']='eager'
-        img.pop('onerror',None);img.pop('data-fallback',None)
-        img.pop('width',None);img.pop('height',None)
+        img.attrs.pop('onerror',None);img.attrs.pop('data-fallback',None)
+        img.attrs.pop('width',None);img.attrs.pop('height',None)
     else:
         img.decompose()
     for p in media.find_all('small'):p.decompose()
@@ -66,8 +66,8 @@ def update_mobile(path):
     name=section.select_one('h1')
     if name:
         img['alt']=name.get_text(' ',strip=True)+' — official app artwork or original publisher image'
-    img.pop('onerror',None)
-    img.pop('data-fallback',None)
+    img.attrs.pop('onerror',None)
+    img.attrs.pop('data-fallback',None)
     img['loading']='eager'
     new=str(soup)
     if new!=old:path.write_text(new,encoding='utf-8');return True
