@@ -134,7 +134,7 @@ def normalized_apple(r,kind,rank=None,genre=None):
             'description':detail[:1800],'image':picture,'image_kind':'official_app_artwork','url':store,'platform':'iOS / iPadOS','source':'Apple App Store',
             'source_url':store,'source_type':'apple_chart' if rank else 'apple_search',
             'chart_rank':int(rank) if rank else None,'chart_country':'US' if rank else None,
-            'rating_count':int(r.get('userRatingCount') or 0),'category':r.get('primaryGenreName','')[:50],
+            'rating_average':r.get('averageUserRating'),'rating_checked_at':datetime.now(timezone.utc).isoformat(),'rating_count':int(r.get('userRatingCount') or 0),'category':r.get('primaryGenreName','')[:50],
             'score':round(score,2),'discovered_at':DATE,'kind':kind}
 
 def mobile_candidates(existing):

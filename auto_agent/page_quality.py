@@ -81,5 +81,7 @@ def run():
     changed=sum(enhance(p) for p in pages)
     from hero_motion import render as render_hero
     render_hero()
+    from catalog_reviews import run as enrich_catalog
+    enrich_catalog()
     print(f'PAGE QUALITY: {changed}/{len(pages)} pages; localized static guides and first-paint CSS')
 if __name__=='__main__':run()

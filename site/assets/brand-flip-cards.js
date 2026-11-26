@@ -79,6 +79,12 @@ function bind(card,name){
   event.preventDefault();setFlip(card,!card.classList.contains('nexdo-is-flipped'));
  });
 }
+function catalogTile(card,name,artwork,href,rating){
+ const link=el('a','nexdo-directory-tile');link.href=href;
+ const image=brandArt(artwork);image.alt='';link.append(image,el('strong','nexdo-directory-name',name));
+ if(rating)link.append(rating);
+ card.replaceChildren(link);card.dataset.brandFlip='1';card.classList.add('nexdo-directory-card');
+}
 function buildPC(card){
  if(card.dataset.brandFlip==='1')return;
  const front=card.querySelector('.front'),picture=front?.querySelector('.front-preview img');
@@ -91,8 +97,11 @@ function buildPC(card){
  const detail=path;
  const shell=el('div','nexdo-flip-shell');
  const artwork=publisherArtwork(picture,official);
+ const rating=card.querySelector('[data-nexdo-rating]')?.cloneNode(true);
+ if(card.closest('.nexdo-category-page')){catalogTile(card,name,artwork,path.href,rating);return}
  const fore=makeFace(brandArt(artwork),name,'front');
  const back=makeFace(brandArt(artwork),name,'back');
+ if(rating){fore.append(rating);back.append(rating.cloneNode(true))}
  addBackDescription(back,front.querySelector('.card-info p')?.textContent);
  const button=el('a','nexdo-flip-download','↓ '+lang.download);
  button.href=detail.href;
@@ -110,8 +119,11 @@ function buildVertical(card){
  const download=card.querySelector('.v-actions .v-btn[href]');
  if(!title||!artwork||!download||!title.href)return;
  const name=title.textContent.trim(),shell=el('div','nexdo-flip-shell');
+ const rating=card.querySelector('[data-nexdo-rating]')?.cloneNode(true);
+ if(card.closest('.nexdo-category-page')){catalogTile(card,name,artwork,title.href,rating);return}
  const fore=makeFace(brandArt(artwork),name,'front');
  const back=makeFace(brandArt(artwork),name,'back');
+ if(rating){fore.append(rating);back.append(rating.cloneNode(true))}
  addBackDescription(back,card.querySelector('.v-summary')?.textContent||card.querySelector('.nexdo-v-short')?.textContent);
  const a=el('a','v-btn nexdo-flip-download','↓ '+lang.download);a.href=title.href;
  a.setAttribute('aria-label',lang.download+' '+name);

@@ -1,0 +1,142 @@
+"""Real store ratings and directory-only sidebar. No synthetic ratings."""
+from pathlib import Path
+from datetime import datetime,timezone,timedelta
+from urllib.parse import urlencode,urlparse
+from urllib.request import urlopen,Request
+from bs4 import BeautifulSoup
+import json,re
+ROOT=Path(__file__).resolve().parents[1];SITE=ROOT/'site'
+CACHE=SITE/'assets/catalog-ratings.json'
+KINDS=(('pc','apps','published.json'),('mobile','mobile/apps','mobile-published.json'),('games','games/apps','games-published.json'))
+TEXT={
+'en':('Rating unavailable','App Store rating (US)','ratings','Latest in this category','Explore more','No verified rating is available for this app.','Source: US App Store','GitHub stars are not user ratings.'),
+'fr':('Note indisponible','Note App Store (US)','évaluations','Nouveautés de cette catégorie','Découvrir plus','Aucune note vérifiée disponible pour cette application.','Source : App Store américain','Les étoiles GitHub ne sont pas des notes utilisateurs.'),
+'ar':('التقييم غير متاح','تقييم App Store (أمريكا)','تقييم','أحدث التطبيقات في هذا القسم','اكتشف المزيد','لا يوجد تقييم موثّق لهذا التطبيق.','المصدر: متجر App Store الأمريكي','نجوم GitHub ليست تقييمات المستخدمين.')}
+def records():
+    rows={}
+    for kind,folder,file in KINDS:
+        for r in json.loads((ROOT/'auto_agent/state'/file).read_text(encoding='utf-8')):
+            slug=r.get('slug')
+            if slug and (SITE/folder/slug/'index.html').is_file():rows['/'+folder+'/'+slug+'/']=dict(r,kind=kind)
+    return rows
+def valid(score,count):
+    return isinstance(score,(int,float)) and not isinstance(score,bool) and 0<score<=5 and isinstance(count,int) and count>0
+def read_cache():
+    try:return json.loads(CACHE.read_text(encoding='utf-8'))
+    except (OSError,ValueError):return {'items':{}}
+def refresh(rows):
+    old=read_cache();items=old.get('items',{});now=datetime.now(timezone.utc)
+    ids={}
+    for key,r in rows.items():
+        match=re.fullmatch(r'apple-(\d+)',str(r.get('id','')))
+        if not match:continue
+        aid=match[1];ids[aid]=key
+        if valid(r.get('rating_average'),r.get('rating_count')) and r.get('rating_checked_at'):
+            current=items.get(aid,{})
+            if r['rating_checked_at']>current.get('checked_at',''):
+                items[aid]={'score':round(r['rating_average'],2),'count':r['rating_count'],'checked_at':r['rating_checked_at']}
+    todo=[]
+    for aid in ids:
+        try:fresh=now-datetime.fromisoformat(items[aid]['checked_at'])<timedelta(days=2)
+        except (KeyError,ValueError,TypeError):fresh=False
+        if not fresh:todo.append(aid)
+    for offset in range(0,len(todo),30):
+        try:
+            url='https://itunes.apple.com/lookup?'+urlencode({'id':','.join(todo[offset:offset+30]),'country':'us','entity':'software'})
+            with urlopen(Request(url,headers={'User-Agent':'GET-NEXDO public catalog ratings/1.0'}),timeout=10) as res:data=json.load(res)
+            for r in data.get('results',[]):
+                aid=str(r.get('trackId',''));score=r.get('averageUserRating');count=r.get('userRatingCount')
+                if aid in ids and valid(score,count):
+                    items[aid]={'score':round(score,2),'count':count,'checked_at':now.isoformat()}
+                elif aid in ids and isinstance(count,int) and count==0:
+                    items.pop(aid,None)
+        except Exception as e:print('WARN store rating refresh:',str(e)[:160])
+    ratings={key:items[aid] for aid,key in ids.items() if aid in items and valid(items[aid].get('score'),items[aid].get('count'))}
+    CACHE.parent.mkdir(parents=True,exist_ok=True)
+    CACHE.write_text(json.dumps({'items':items,'ratings':ratings},ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+    return ratings
+def canonical(href):
+    path=urlparse(href or '').path
+    path=re.sub(r'^/(fr|ar)(?=/)','',path)
+    return '/'+path.strip('/').removesuffix('/index.html').strip('/')+'/'
+def badge(soup,href,lang,ratings,detail=False):
+    t=TEXT[lang];entry=ratings.get(canonical(href));node=soup.new_tag('span',attrs={'class':'nexdo-app-rating','data-nexdo-rating':'1'})
+    star=soup.new_tag('span',attrs={'class':'nexdo-rating-star','aria-hidden':'true'});star.string='★' if entry else '☆';node.append(star)
+    label=soup.new_tag('span',attrs={'class':'nexdo-rating-value'})
+    if entry:
+        label.string=f"{entry['score']:.1f}/5"
+        node['title']=f"{t[1]} · {entry['count']:,} {t[2]} · {entry['checked_at'][:10]}"
+        node['aria-label']=node['title']
+        if detail:label.string+=f" · {entry['count']:,} {t[2]} · {t[6]} · {entry['checked_at'][:10]}"
+    else:
+        label.string=t[5] if detail else '—'
+        node['title']=t[0];node['aria-label']=t[0]
+    node.append(label);return node
+def card_data(card):
+    link=card.select_one('.app-detail-link[href],.v-card-intro h2 a[href],a.v-image[href]')
+    image=card.select_one('.front-preview img,.v-image img')
+    name=card.select_one('.card-info h3,.v-card-intro h2')
+    desc=card.select_one('.card-info p,.v-summary')
+    if not link or not image or not name:return None
+    return {'href':link['href'],'image':image.get('src',''),'name':name.get_text(' ',strip=True),'desc':desc.get_text(' ',strip=True) if desc else ''}
+def layout(soup,main,listing,lang,ratings,rows):
+    if main.select_one('.nexdo-category-shell'):return
+    candidates=[x for c in listing.select('.flip-card[data-card],.v-card') if (x:=card_data(c))]
+    if not candidates:return
+    candidates.sort(key=lambda x:rows.get(canonical(x['href']),{}).get('selected_date') or rows.get(canonical(x['href']),{}).get('discovered_at') or '',reverse=True)
+    shell=soup.new_tag('div',attrs={'class':'nexdo-category-shell'})
+    # Preserve filter IDs and original cards. Wrap the listing only, keeping the original page heading and search controls.
+    listing.insert_before(shell);shell.append(listing.extract())
+    main['class']=list(dict.fromkeys(main.get('class',[])+['nexdo-category-page']))
+    side=soup.new_tag('aside',attrs={'class':'nexdo-category-sidebar','aria-label':TEXT[lang][3]})
+    h=soup.new_tag('h2');h.string=TEXT[lang][3];side.append(h)
+    for i,item in enumerate(candidates[:7]):
+        a=soup.new_tag('a',href=item['href'],attrs={'class':'nexdo-sidebar-app'+(' nexdo-sidebar-lead' if i==0 else '')})
+        img=soup.new_tag('img',src=item['image'],alt='',loading='lazy',decoding='async',width='72',height='72')
+        copy=soup.new_tag('div',attrs={'class':'nexdo-sidebar-copy'})
+        title=soup.new_tag('strong');title.string=item['name'];copy.append(title)
+        if item['desc']:
+            p=soup.new_tag('p');p.string=item['desc'][:100];copy.append(p)
+        copy.append(badge(soup,item['href'],lang,ratings));a.append(img);a.append(copy);side.append(a)
+    shell.append(side)
+def run():
+    rows=records();ratings=refresh(rows)
+    for p in SITE.rglob('*.html'):
+        if p.name=='locker.html':continue
+        old=p.read_text(encoding='utf-8');soup=BeautifulSoup(old,'html.parser')
+        lang=(soup.html.get('lang','en') if soup.html else 'en')[:2]
+        if lang not in TEXT:lang='en'
+        main=soup.select_one('main')
+        if not main:continue
+        relative=p.relative_to(SITE).as_posix()
+        path=re.sub(r'^(fr|ar)/','',relative)
+        home=path=='index.html'
+        listing=main.select_one('#toolsGrid,#v-grid')
+        detail='/apps/' in '/'+path and path.endswith('/index.html')
+        if not (listing or detail or home):continue
+        # Keep earlier generated sidebar intact only until rebuilding it from current listing.
+        for node in soup.select('[data-nexdo-rating]'):node.decompose()
+        if listing and not home:
+            previous=main.select_one('.nexdo-category-shell')
+            if previous:
+                previous.insert_before(listing.extract());previous.decompose()
+            layout(soup,main,listing,lang,ratings,rows)
+        for card in main.select('.flip-card[data-card],.v-card'):
+            data=card_data(card)
+            if not data:continue
+            target=card.select_one('.card-info,.v-card-intro')
+            if target:target.append(badge(soup,data['href'],lang,ratings))
+        if detail:
+            heading=main.select_one('.detail-hero h1,.v-detail h1')
+            if heading:heading.insert_after(badge(soup,'/'+path.removesuffix('index.html'),lang,ratings,True))
+        for card in main.select('.detail-related-card[href],.v-related-card[href]'):
+            card.append(badge(soup,card['href'],lang,ratings))
+        if home:
+            node=soup.select_one('#nexdo-latest-data')
+            if node:
+                data=json.loads(node.string or '[]')
+                for item in data:item['rating']=ratings.get(canonical(item['href']))
+                node.string=json.dumps(data,ensure_ascii=False).replace('</','<\\/')
+        new=str(soup)
+        if old!=new:p.write_text(new,encoding='utf-8')
+    print('Verified App Store scores:',len(ratings),'of',len(rows),'published state records; missing scores remain unavailable.')

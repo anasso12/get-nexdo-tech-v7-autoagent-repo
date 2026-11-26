@@ -96,6 +96,8 @@ def build_section(soup,app,choices):
             excerpt=soup.new_tag('span')
             excerpt.string=item['desc'][:105]
             anchor.append(excerpt)
+        from catalog_reviews import badge,read_cache
+        anchor.append(badge(soup,item['href'],app['locale'],read_cache().get('ratings',{})))
         grid.append(anchor)
     section.append(title);section.append(grid)
     return section

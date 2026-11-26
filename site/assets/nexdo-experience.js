@@ -74,7 +74,14 @@ heading.append(motion);
 function featuredLink(app,duplicate){
  const a=el('a','nexdo-featured-card nexdo-featured-direct');a.href=app.href;a.setAttribute('aria-label',app.name+' — '+t.download);if(duplicate)a.tabIndex=-1;
  const icon=el('img','nexdo-featured-image');icon.src=app.image;icon.alt='';icon.width=96;icon.height=96;icon.loading='lazy';icon.decoding='async';icon.draggable=false;icon.addEventListener('error',()=>{icon.hidden=true;},{once:true});
- const copy=el('span','nexdo-featured-copy');copy.append(el('strong',null,app.name));a.append(icon,copy);return a;
+ const copy=el('span','nexdo-featured-copy');copy.append(el('strong',null,app.name));
+ const rate=el('span','nexdo-app-rating');const value=app.rating;
+ const missing={en:'Rating unavailable',fr:'Note indisponible',ar:'التقييم غير متاح'}[lang];
+ const source={en:'US App Store rating',fr:'Note App Store US',ar:'تقييم متجر App Store الأمريكي'}[lang];
+ const star=el('span','nexdo-rating-star',value?'★':'☆');star.setAttribute('aria-hidden','true');
+ rate.append(star,el('span','nexdo-rating-value',value?Number(value.score).toFixed(1)+'/5':'—'));
+ rate.title=value?source+' · '+value.count+' · '+value.checked_at.slice(0,10):missing;rate.setAttribute('aria-label',rate.title);
+ a.append(icon,copy,rate);return a;
 }
 /* Native scroll is the single source of truth for autoplay and manual navigation. */
 function bindFeaturedRail(rail,track,kind,short){
