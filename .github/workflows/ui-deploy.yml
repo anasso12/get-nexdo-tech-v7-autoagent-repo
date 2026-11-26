@@ -76,10 +76,10 @@ jobs:
           for attempt in 1 2 3 4 5; do
             if curl -fsSL --max-time 25 -o /tmp/nexdo-live-design.css "https://get.nexdo.tech/assets/nexdo-design-system.css" && grep -q 'strict brand segmentation' /tmp/nexdo-live-design.css; then
               if curl -fsSL --max-time 25 -o /tmp/nexdo-live-flip.js "https://get.nexdo.tech/assets/brand-flip-cards.js" && grep -q 'setFlip' /tmp/nexdo-live-flip.js && curl -fsSL --max-time 25 -o /tmp/nexdo-live-flip.css "https://get.nexdo.tech/assets/brand-flip-cards.css" && grep -q 'nexdo-flip-download' /tmp/nexdo-live-flip.css && curl -fsSL --max-time 25 -o /tmp/nexdo-live-glass.css "https://get.nexdo.tech/assets/nexdo-flat-glass.css" && grep -q 'Only app listings are frosted glass' /tmp/nexdo-live-glass.css && curl -fsSL --max-time 25 -o /tmp/nexdo-live-experience.js "https://get.nexdo.tech/assets/nexdo-experience.js" && grep -q 'nexdo-featured-image' /tmp/nexdo-live-experience.js; then
-                curl -fsSL --max-time 25 -o /tmp/nexdo-related.css "https://get.nexdo.tech/assets/site-detail.css"
-          grep -q 'V20: compact square related-app cards' /tmp/nexdo-related.css
-          echo "Live theme and image resources verified."
-                exit 0
+                if curl -fsSL --max-time 25 -o /tmp/nexdo-related.css "https://get.nexdo.tech/assets/site-detail.css" && grep -q 'V20: compact square related-app cards' /tmp/nexdo-related.css; then
+                  echo "Live theme, flip cards, and compact related cards verified."
+                  exit 0
+                fi
               fi
             fi
             sleep 6
