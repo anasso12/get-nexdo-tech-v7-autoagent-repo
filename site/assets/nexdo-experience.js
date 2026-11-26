@@ -86,14 +86,39 @@ for(const [x,open,close] of data){const g=document.createElementNS('http://www.w
 banner.prepend(art);
 const metrics=document.querySelector('main .metrics');
 if(metrics){
- metrics.classList.add('nexdo-aura-metrics');
+ metrics.classList.add('nexdo-aura-metrics','nexdo-counter-strip');
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const counters=[];
  for(const item of metrics.querySelectorAll('.metric')){
-  if(item.querySelector('strong'))continue;
-  const value=item.textContent.trim(),match=value.match(/^(\d+%?)\s*(.*)$/);
-  if(match)item.replaceChildren(el('strong',null,match[1]),el('span',null,match[2]));
+  const value=item.textContent.trim(),match=value.match(/^(\d+)(%?)\s*(.*)$/);
+  if(!match){item.classList.add('metric-intro');continue}
+  const [,digits,suffix,label]=match;
+  const number=el('strong','nexdo-split-number');number.setAttribute('aria-label',digits+suffix);
+  const visual=el('span','nexdo-digit-group');visual.setAttribute('aria-hidden','true');
+  const reels=[];
+  for(const [index,digit] of [...digits].entries()){
+   const slot=el('span','nexdo-digit-slot'),reel=el('span','nexdo-digit-reel');
+   for(let n=0;n<=20+Number(digit);n++)reel.append(el('span','nexdo-digit',String(n%10)));
+   reel.style.transform='translateY(-'+((20+Number(digit))*100/(21+Number(digit)))+'%)';
+   if(!reduced)reel.style.transform='translateY(0)';
+   slot.append(reel);visual.append(slot);reels.push({reel,target:20+Number(digit),length:21+Number(digit),index});
+  }
+  if(suffix)visual.append(el('span','nexdo-digit-suffix',suffix));
+  number.append(visual);item.replaceChildren(number,el('span','metric-label',label));counters.push(reels);
  }
+ const roll=()=>{for(const reels of counters)for(const {reel,target,length,index} of reels){
+  reel.style.transition=reduced?'none':'transform '+(1.35+index*.17)+'s cubic-bezier(.15,.72,.15,1)';
+  reel.style.transform='translateY(-'+(target*100/length)+'%)';
+ }};
+ if(!reduced&&'IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){requestAnimationFrame(roll);observer.disconnect()}},{threshold:.15});observer.observe(metrics)}else roll();
 }
 section.classList.add('nexdo-aura-showcase');
-section.append(banner,heading,grid,trust,explore);
+section.append(banner,heading,grid,explore);
 (marquee||hero).insertAdjacentElement('afterend',section);
+trust.classList.add('wrap','nexdo-footer-trust');
+trust.setAttribute('role','group');
+trust.setAttribute('aria-label',lang==='fr'?'Nos engagements':lang==='ar'?'مزايا المنصة':'Platform benefits');
+for(const [i,item] of [...trust.children].entries()){item.style.setProperty('--trust-index',i);item.querySelector('svg')?.setAttribute('aria-hidden','true')}
+const footer=document.querySelector('footer,.footer,.v-footer');
+if(footer)footer.before(trust);else document.querySelector('main')?.append(trust);
 })();

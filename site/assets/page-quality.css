@@ -208,3 +208,45 @@ html[data-theme] body .nexdo-aura-metrics .metric strong{font-size:clamp(22px,3v
  html[data-theme] body .nexdo-aura-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 }
 @media(prefers-reduced-motion:reduce){html[data-theme] body .nexdo-aura-showcase::before{animation:none!important;transform:none!important}}
+
+/* V30: split digit odometer strip and flat animated pre-footer benefits. */
+html[data-theme] body .metrics.nexdo-counter-strip{
+ position:relative;isolation:isolate;overflow:hidden;display:grid!important;
+ grid-template-columns:1.2fr repeat(3,minmax(0,1fr));gap:0!important;align-items:stretch;
+ min-height:136px;margin:18px auto!important;padding:0!important;border:0!important;
+ border-radius:18px;background:color-mix(in srgb,var(--bg) 90%,var(--accent))!important;
+ box-shadow:none!important;
+}
+.nexdo-counter-strip::before,.nexdo-counter-strip::after{content:'';position:absolute;inset:0;pointer-events:none;z-index:-1}
+.nexdo-counter-strip::before{background:radial-gradient(ellipse at 25% 50%,color-mix(in srgb,var(--accent) 19%,transparent),transparent 60%);animation:nexdo-counter-aura 9s ease-in-out infinite alternate}
+.nexdo-counter-strip::after{background:linear-gradient(115deg,transparent 35%,color-mix(in srgb,var(--accent) 14%,transparent) 50%,transparent 65%);animation:nexdo-counter-sweep 7s linear infinite}
+@keyframes nexdo-counter-aura{from{transform:translateX(-20%)}to{transform:translateX(55%)}}
+@keyframes nexdo-counter-sweep{from{transform:translateX(-110%)}to{transform:translateX(110%)}}
+html[data-theme] body .metrics.nexdo-counter-strip .metric{position:relative;min-width:0;padding:20px 12px!important;gap:9px}
+html[data-theme] body .metrics.nexdo-counter-strip .metric:not(:last-child)::after{content:'';position:absolute;inset-inline-end:0;top:25%;bottom:25%;width:1px;background:color-mix(in srgb,var(--accent) 18%,transparent)}
+html[data-theme] body .metrics.nexdo-counter-strip .metric-intro{font-weight:750;color:var(--ink)!important;font-size:15px!important}
+html[data-theme] body .metrics.nexdo-counter-strip .nexdo-split-number{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:clamp(28px,4vw,48px)!important;font-weight:800;line-height:1.08!important;font-variant-numeric:tabular-nums}
+.nexdo-digit-group{display:inline-flex;align-items:center;gap:.075em;direction:ltr;vertical-align:middle}
+.nexdo-digit-slot{display:block;height:1.08em;width:.68em;overflow:hidden;position:relative;border-radius:.1em}
+.nexdo-digit-reel{display:flex;flex-direction:column;will-change:transform}
+.nexdo-digit{display:grid;place-items:center;flex:none;height:1.08em;line-height:1.08em}
+.nexdo-digit-slot::after{content:'';position:absolute;inset-inline:0;top:50%;height:1px;background:color-mix(in srgb,var(--bg) 27%,transparent);pointer-events:none}
+.nexdo-digit-suffix{font-size:.7em}
+html[data-theme] body .nexdo-footer-trust{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:center;margin:0 auto!important;padding:38px 0!important;background:none!important;border:0!important;box-shadow:none!important}
+html[data-theme] body .nexdo-footer-trust>div{display:grid;justify-items:center;text-align:center;align-content:center;gap:10px;padding:0!important;min-width:0;background:none!important;border:0!important;box-shadow:none!important}
+html[data-theme] body .nexdo-footer-trust svg{width:38px;height:38px;fill:none;stroke:var(--accent)!important;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;animation:nexdo-trust-icon 4s ease-in-out infinite;animation-delay:calc(var(--trust-index) * -.8s)}
+html[data-theme] body .nexdo-footer-trust strong{font-size:18px!important;font-weight:750;color:var(--ink)!important;animation:nexdo-trust-title 5s ease-in-out infinite;animation-delay:calc(var(--trust-index) * -.9s)}
+html[data-theme] body .nexdo-footer-trust span{font-size:13px!important;line-height:1.5;color:var(--muted)!important;animation:nexdo-trust-copy 5s ease-in-out infinite;animation-delay:calc(var(--trust-index) * -.9s)}
+@keyframes nexdo-trust-icon{0%,100%{transform:translateY(0);filter:drop-shadow(0 0 0 transparent)}50%{transform:translateY(-4px);filter:drop-shadow(0 0 8px color-mix(in srgb,var(--accent) 40%,transparent))}}
+@keyframes nexdo-trust-title{0%,100%{text-shadow:none}50%{text-shadow:0 0 12px color-mix(in srgb,var(--accent) 30%,transparent)}}
+@keyframes nexdo-trust-copy{0%,100%{opacity:.85}50%{opacity:1}}
+@media(max-width:690px){
+ html[data-theme] body .metrics.nexdo-counter-strip{grid-template-columns:repeat(2,minmax(0,1fr));min-height:0}
+ html[data-theme] body .metrics.nexdo-counter-strip .metric{min-height:94px;padding:14px 8px!important}
+ html[data-theme] body .metrics.nexdo-counter-strip .metric:nth-child(2)::after{display:none}
+ html[data-theme] body .nexdo-footer-trust{gap:10px;padding:28px 0!important}
+ html[data-theme] body .nexdo-footer-trust svg{width:28px;height:28px}
+ html[data-theme] body .nexdo-footer-trust strong{font-size:12px!important}
+ html[data-theme] body .nexdo-footer-trust span{font-size:10px!important}
+}
+@media(prefers-reduced-motion:reduce){.nexdo-counter-strip::before,.nexdo-counter-strip::after,html[data-theme] body .nexdo-footer-trust :is(svg,strong,span){animation:none!important}.nexdo-digit-reel{transition:none!important}}
