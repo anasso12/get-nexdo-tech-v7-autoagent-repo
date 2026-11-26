@@ -6,6 +6,7 @@ on:
       - 'site/assets/nexdo-design-system.css'
       - 'site/assets/nexdo-flat-glass.css'
       - 'site/assets/brand-flip-cards.css'
+      - 'site/assets/site-detail.css'
       - 'site/assets/brand-flip-cards.js'
       - 'site/assets/nexdo-experience.js'
       - 'site/assets/mobile-nav.js'
@@ -41,6 +42,7 @@ jobs:
           glass=Path('site/assets/nexdo-flat-glass.css').read_text()
           flip=Path('site/assets/brand-flip-cards.js').read_text()
           flipcss=Path('site/assets/brand-flip-cards.css').read_text()
+          related=Path('site/assets/site-detail.css').read_text()
           js=Path('site/assets/nexdo-experience.js').read_text()
           nav=Path('site/assets/mobile-nav.js').read_text()
           assert 'strict brand segmentation' in css
@@ -50,6 +52,7 @@ jobs:
           assert 'nexdo-brand-img' in flip and "addEventListener('pointerenter'" in flip and "addEventListener('pointerleave'" in flip
           assert "(hover: hover) and (pointer: fine)" in flip and "addBackDescription" in flip
           assert 'nexdo-flip-description' in flipcss and 'bottom:65px' in flipcss
+          assert 'V20: compact square related-app cards' in related and 'aspect-ratio:1 / 1!important' in related
           assert 'html[data-theme="light"]{--accent:#1765ed' in css
           assert 'html[data-theme="dark"]{--bg:#101114' in css
           assert "el('img','nexdo-featured-image')" in js
@@ -73,7 +76,9 @@ jobs:
           for attempt in 1 2 3 4 5; do
             if curl -fsSL --max-time 25 -o /tmp/nexdo-live-design.css "https://get.nexdo.tech/assets/nexdo-design-system.css" && grep -q 'strict brand segmentation' /tmp/nexdo-live-design.css; then
               if curl -fsSL --max-time 25 -o /tmp/nexdo-live-flip.js "https://get.nexdo.tech/assets/brand-flip-cards.js" && grep -q 'setFlip' /tmp/nexdo-live-flip.js && curl -fsSL --max-time 25 -o /tmp/nexdo-live-flip.css "https://get.nexdo.tech/assets/brand-flip-cards.css" && grep -q 'nexdo-flip-download' /tmp/nexdo-live-flip.css && curl -fsSL --max-time 25 -o /tmp/nexdo-live-glass.css "https://get.nexdo.tech/assets/nexdo-flat-glass.css" && grep -q 'Only app listings are frosted glass' /tmp/nexdo-live-glass.css && curl -fsSL --max-time 25 -o /tmp/nexdo-live-experience.js "https://get.nexdo.tech/assets/nexdo-experience.js" && grep -q 'nexdo-featured-image' /tmp/nexdo-live-experience.js; then
-                echo "Live theme and image resources verified."
+                curl -fsSL --max-time 25 -o /tmp/nexdo-related.css "https://get.nexdo.tech/assets/site-detail.css"
+          grep -q 'V20: compact square related-app cards' /tmp/nexdo-related.css
+          echo "Live theme and image resources verified."
                 exit 0
               fi
             fi
