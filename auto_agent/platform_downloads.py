@@ -127,11 +127,8 @@ def make_button(soup,platform,url,name,locale):
         label.append(small);label.append(strong);a.append(label)
     return a
 
-def build(soup,media,name,locale,options):
-    old=media.select_one('.nexdo-platform-grid')
-    if old:old.decompose()
-    note=media.select_one('.nexdo-platform-note')
-    if note:note.decompose()
+def build(soup,area,media,name,locale,options):
+    """One/two badges beneath art; three or more immediately below description."""
     distinct=[];seen=set()
     for platform,url in options:
         if platform not in WORDS[locale] or not valid_url(url):continue
@@ -139,12 +136,31 @@ def build(soup,media,name,locale,options):
         if key not in seen:
             distinct.append((platform,url));seen.add(key)
     if not distinct:return []
-    grid=soup.new_tag('div');grid['class']=['nexdo-platform-grid']
+
+    # Remove previous generation regardless of its original column. Prevent
+    # old duplicates when the number of verified platforms changes.
+    for previous in area.select('.nexdo-platform-grid,.nexdo-platform-note'):
+        previous.decompose()
+
+    grid=soup.new_tag('div')
+    grid['class']=['nexdo-platform-grid']
     grid['role']='group';grid['aria-label']=name+' official download destinations'
     grid['data-count']=str(len(distinct))
     for platform,url in distinct:grid.append(make_button(soup,platform,url,name,locale))
-    media.append(grid);media['class']=list(dict.fromkeys(media.get('class',[])+['nexdo-download-below-art']))
+
+    media['class']=list(dict.fromkeys(media.get('class',[])+['nexdo-download-below-art']))
+    # 3+ badges must not fight for space in the artwork column.
+    if len(distinct)>=3:
+        lead=area.select_one('.detail-lead,.v-lead')
+        if lead:
+            grid['class'].append('nexdo-download-after-description')
+            lead.insert_after(grid)
+        else:
+            media.append(grid)
+    else:
+        media.append(grid)
     return distinct
+
 
 def pc(soup,locale):
     hero=soup.select_one('.detail-hero')
@@ -178,7 +194,7 @@ def pc(soup,locale):
         if not github and not any(p=='website' for p,_ in options) and host not in ('github.com','www.github.com'):
             # Official download already points to same site; do not create duplicate.
             pass
-    built=build(soup,media,name,locale,options)
+    built=build(soup,hero,media,name,locale,options)
     for b in hero.select('.detail-buttons button[data-download]'):b.decompose()
     if source:source['class']=['back-link','nexdo-publisher-source']
     return {'name':name,'platforms':[p for p,_ in built], 'urls':[u for _,u in built]}
@@ -218,7 +234,7 @@ def mobile(soup,locale,apple_sites):
     if any(p=='browser' for p,_ in options):
         repo=next((repo_root(a.get('href','')) for a in soup.select('.v-article a[href]') if repo_root(a.get('href',''))),None)
         if repo and not any(p=='github' for p,_ in options):options.append(('github',repo))
-    built=build(soup,media,name,locale,options)
+    built=build(soup,area,media,name,locale,options)
     return {'name':name,'platforms':[p for p,_ in built], 'urls':[u for _,u in built]}
 
 def run():
