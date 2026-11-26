@@ -42,6 +42,31 @@ function kind(el){
  if(location.pathname.match(/\/mobile\//))return 'mobile';
  return 'pc';
 }
+function internalAppPage(card){
+ const link=card.querySelector('.app-detail-link[href], .nexdo-brand-detail[href], .v-card-intro h2 a[href], h2 a[href], a.v-image[href], .nexdo-flip-download[href]');
+ if(!link)return null;
+ try{
+  const url=new URL(link.getAttribute('href'),location.href);
+  if(url.origin!==location.origin)return null;
+  const path=url.pathname;
+  return /^\\/(?:fr\\/|ar\\/)?(?:apps|mobile\\/apps|games\\/apps)\\/[^/]+\\/?(?:index\\.html)?$/.test(path)?path+url.search:null;
+ }catch{return null}
+}
+document.addEventListener('click',e=>{
+ if(e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+ const target=e.target;
+ if(!(target instanceof Element))return;
+ const card=target.closest('.flip-card[data-card],.v-card,.nexdo-brand-featured,.nexdo-featured-card');
+ if(!card)return;
+ const clicked=target.closest('a,button');
+ if(!clicked||!clicked.matches('.unlock-action,[data-download],.nexdo-flip-download,.v-btn,.back-link'))return;
+ const detail=internalAppPage(card)||(
+    card.matches('.nexdo-brand-featured,.nexdo-featured-card')
+    ? card.querySelector('a.nexdo-flip-download[href]')?.getAttribute('href') :null);
+ if(!detail)return;
+ e.preventDefault();e.stopImmediatePropagation();
+ location.assign(detail);
+},true);
 document.addEventListener('click',e=>{
  if(e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
  const target=e.target;
