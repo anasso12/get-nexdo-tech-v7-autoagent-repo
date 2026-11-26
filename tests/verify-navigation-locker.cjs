@@ -124,7 +124,7 @@ function detailLink(file,url,selector){
 function detailCTA(file,url,platform){
  return detailLink(file,url,'.nexdo-platform-grid a.nexdo-platform-download[data-platform="'+platform+'"]');
 }
-detailLink('site/apps/blender/index.html','/apps/blender/','.detail-aside[data-nexdo-source-card] a[href]');
+detailLink('site/apps/textream/index.html','/apps/textream/','.detail-aside[data-nexdo-source-card] a[href]');
 detailLink('site/apps/textream/index.html','/apps/textream/','.nexdo-platform-grid a[data-platform="github"]');
 detailCTA('site/mobile/apps/microsoft-copilot-541164041/index.html','/mobile/apps/microsoft-copilot-541164041/','website');
 detailCTA('site/apps/blender/index.html','/apps/blender/','windows');
