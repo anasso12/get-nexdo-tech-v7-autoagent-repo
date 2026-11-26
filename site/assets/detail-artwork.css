@@ -39,3 +39,77 @@ html[dir="rtl"][data-theme] .v-detail>.v-detail-image{grid-column:1!important}
  html[data-theme] .v-detail>.v-detail-image{min-height:150px!important}
  html[data-theme] .v-detail .v-detail-image img{max-width:160px!important;max-height:160px!important}
 }
+
+/* Platform/store download badges sit directly below the actual app artwork.
+   Keep the image first and preserve the information column unobstructed. */
+html[data-theme] .detail-hero>.detail-media.nexdo-download-below-art,
+html[data-theme] .v-detail>.v-detail-image.nexdo-download-below-art{
+ display:flex!important;flex-direction:column!important;
+ align-items:center!important;justify-content:flex-start!important;
+ gap:14px!important;
+ width:100%!important;min-width:0!important;
+ padding:15px 0!important;height:auto!important;max-height:none!important;
+ overflow:visible!important;
+}
+html[data-theme] .detail-hero>.detail-media.nexdo-download-below-art>img,
+html[data-theme] .v-detail>.v-detail-image.nexdo-download-below-art>img{
+ display:block!important;width:auto!important;
+ max-width:min(100%,270px)!important;max-height:270px!important;
+ height:auto!important;object-fit:contain!important;
+ margin:0 auto!important;flex:none!important;
+}
+html[data-theme] .detail-hero .nexdo-download-below-art .nexdo-platform-grid,
+html[data-theme] .v-detail .nexdo-download-below-art .nexdo-platform-grid{
+ order:2!important;flex:none!important;
+ display:grid!important;gap:9px!important;
+ width:100%!important;max-width:460px!important;
+ margin:0 auto!important;
+ align-items:center!important;
+}
+html[data-theme] .detail-hero .nexdo-download-below-art .nexdo-platform-grid[data-count="1"],
+html[data-theme] .v-detail .nexdo-download-below-art .nexdo-platform-grid[data-count="1"]{
+ grid-template-columns:minmax(0,1fr)!important;max-width:210px!important;
+}
+html[data-theme] .detail-hero .nexdo-download-below-art .nexdo-platform-grid[data-count="2"],
+html[data-theme] .v-detail .nexdo-download-below-art .nexdo-platform-grid[data-count="2"],
+html[data-theme] .detail-hero .nexdo-download-below-art .nexdo-platform-grid[data-count="4"],
+html[data-theme] .v-detail .nexdo-download-below-art .nexdo-platform-grid[data-count="4"]{
+ grid-template-columns:repeat(2,minmax(0,1fr))!important;
+}
+html[data-theme] .detail-hero .nexdo-download-below-art .nexdo-platform-grid[data-count="3"],
+html[data-theme] .v-detail .nexdo-download-below-art .nexdo-platform-grid[data-count="3"]{
+ grid-template-columns:repeat(3,minmax(0,1fr))!important;
+}
+html[data-theme] .nexdo-download-below-art .nexdo-platform-download{
+ width:100%!important;min-width:0!important;
+}
+html[data-theme] .nexdo-download-below-art .nexdo-platform-note{
+ order:3!important;text-align:center!important;
+ margin:0 auto!important;max-width:420px!important;
+}
+html[data-theme] .v-detail>.v-detail-image.nexdo-download-below-art{
+ min-height:0!important;
+}
+html[data-theme] .v-detail>.v-detail-image.nexdo-download-below-art img.nexdo-official-badge-img{
+ width:100%!important;max-width:200px!important;
+ max-height:56px!important;height:56px!important;
+ object-fit:contain!important;
+}
+@media(max-width:760px){
+ html[data-theme] .detail-hero>.detail-media.nexdo-download-below-art,
+ html[data-theme] .v-detail>.v-detail-image.nexdo-download-below-art{
+  padding:10px 0 15px!important;gap:12px!important;
+ }
+ html[data-theme] .detail-hero>.detail-media.nexdo-download-below-art>img,
+ html[data-theme] .v-detail>.v-detail-image.nexdo-download-below-art>img{
+  max-width:min(65vw,210px)!important;max-height:210px!important;
+ }
+ html[data-theme] .detail-hero .nexdo-download-below-art .nexdo-platform-grid,
+ html[data-theme] .v-detail .nexdo-download-below-art .nexdo-platform-grid{
+  max-width:min(100%,460px)!important;
+ }
+ html[data-theme] .detail-hero .nexdo-download-below-art .nexdo-platform-grid[data-count="3"],
+ html[data-theme] .v-detail .nexdo-download-below-art .nexdo-platform-grid[data-count="3"]{
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ }
+}
