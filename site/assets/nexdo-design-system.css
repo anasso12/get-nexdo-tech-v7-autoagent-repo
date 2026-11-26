@@ -414,3 +414,65 @@ html[data-theme] body .nexdo-social-topbar .nexdo-topbar-pause{display:none!impo
 @media(prefers-reduced-motion:reduce){
  html[data-theme] body .nexdo-social-topbar .nexdo-topbar-ticker{cursor:default}
 }
+
+/* V48: unified accessible native search and filter controls, every directory. */
+html[data-theme="light"]{
+ --filter-accent:#1254ce;--filter-surface:#ffffff;--filter-border:#dbe3f0;
+ --filter-search:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23586882' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='10.8' cy='10.8' r='6.8'/%3E%3Cpath d='m16 16 4 4'/%3E%3C/svg%3E");
+ --filter-chevron:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231254ce' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E");
+}
+html[data-theme="dark"]{
+ --filter-accent:#e8b84e;--filter-surface:#191b20;--filter-border:#34373f;
+ --filter-search:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b8bdc9' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='10.8' cy='10.8' r='6.8'/%3E%3Cpath d='m16 16 4 4'/%3E%3C/svg%3E");
+ --filter-chevron:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e8b84e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E");
+}
+html[data-theme] body main :is(.toolbar,.v-toolbox){
+ display:grid!important;grid-template-columns:minmax(0,1fr) minmax(170px,210px) minmax(150px,180px);
+ align-items:center;gap:10px!important;margin:16px 0 20px!important;min-width:0;
+ background:none!important;border:0!important;box-shadow:none!important;padding:0!important;
+}
+html[data-theme] body main .v-toolbox{grid-template-columns:minmax(0,1fr) minmax(160px,220px)!important}
+html[data-theme] body main :is(.toolbar,.v-toolbox) :is(input,select){
+ display:block;box-sizing:border-box;width:100%!important;min-width:0!important;max-width:100%!important;
+ height:46px!important;min-height:46px!important;max-height:none!important;
+ font:inherit;font-size:13px!important;font-weight:550;line-height:1.4;
+ color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;
+ background-color:var(--filter-surface)!important;border:1px solid var(--filter-border)!important;border-radius:12px!important;
+ box-shadow:none!important;outline:none;transition:border-color .15s ease,box-shadow .15s ease;
+}
+html[data-theme] body main :is(.toolbar,.v-toolbox) input{
+ grid-column:auto;appearance:none;-webkit-appearance:none;padding:0 14px 0 41px!important;
+ background-image:var(--filter-search)!important;background-repeat:no-repeat!important;
+ background-position:14px center!important;background-size:17px!important;
+}
+html[data-theme] body main :is(.toolbar,.v-toolbox) input::placeholder{color:var(--muted)!important;-webkit-text-fill-color:var(--muted)!important;opacity:1;font-weight:450}
+html[data-theme] body main :is(.toolbar,.v-toolbox) select{
+ appearance:none;-webkit-appearance:none;cursor:pointer;padding:0 34px 0 13px!important;
+ background-image:var(--filter-chevron)!important;background-repeat:no-repeat!important;
+ background-position:right 12px center!important;background-size:17px!important;text-overflow:ellipsis;
+}
+html[data-theme] body main :is(.toolbar,.v-toolbox) select option{
+ background:var(--filter-surface);color:var(--ink);font-weight:500;
+}
+html[data-theme] body main :is(.toolbar,.v-toolbox) :is(input,select):hover{border-color:color-mix(in srgb,var(--filter-accent) 55%,var(--filter-border))!important}
+html[data-theme] body main :is(.toolbar,.v-toolbox) :is(input,select):focus-visible{
+ border-color:var(--filter-accent)!important;box-shadow:0 0 0 3px color-mix(in srgb,var(--filter-accent) 20%,transparent)!important;
+}
+html[data-theme][dir="rtl"] body main :is(.toolbar,.v-toolbox) input{padding:0 41px 0 14px!important;background-position:right 14px center!important}
+html[data-theme][dir="rtl"] body main :is(.toolbar,.v-toolbox) select{padding:0 13px 0 34px!important;background-position:left 12px center!important}
+/* Preserve the homepage's deliberately filter-only toolbar. */
+html[data-theme] body.nexdo-home-sliders main #library .toolbar{grid-template-columns:repeat(2,minmax(0,230px))!important;justify-content:start}
+html[data-theme] body.nexdo-home-sliders main #library .toolbar #searchInput{display:none!important}
+html[data-theme] body.nexdo-home-sliders main #library .toolbar select{padding-inline:13px 34px!important}
+@media(max-width:690px){
+ html[data-theme] body main .toolbar{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+ html[data-theme] body main .toolbar input{grid-column:1/-1}
+ html[data-theme] body main .v-toolbox{grid-template-columns:minmax(0,1fr)!important;gap:8px!important}
+ html[data-theme] body main :is(.toolbar,.v-toolbox){margin:12px 0 16px!important}
+ html[data-theme] body main :is(.toolbar,.v-toolbox) :is(input,select){height:44px!important;min-height:44px!important;font-size:12px!important}
+ html[data-theme] body main :is(.toolbar,.v-toolbox) select{padding:0 28px 0 10px!important;background-position:right 8px center!important;background-size:15px!important}
+ html[data-theme][dir="rtl"] body main :is(.toolbar,.v-toolbox) select{padding:0 10px 0 28px!important;background-position:left 8px center!important}
+ html[data-theme] body.nexdo-home-sliders main #library .toolbar{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ html[data-theme] body.nexdo-home-sliders main #library .toolbar select{padding-inline:10px 28px!important}
+}
+@media(prefers-reduced-motion:reduce){html[data-theme] body main :is(.toolbar,.v-toolbox) :is(input,select){transition:none!important}}

@@ -101,13 +101,14 @@ jobs:
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-featured-manual.cjs
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-header-theme.cjs
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-catalog-layout.cjs
+          NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-filter-design.cjs
       - name: Deploy existing nexdo Worker assets
         run: python3 auto_agent/public_urls.py && npx --yes wrangler@4 deploy --config wrangler.jsonc && python3 auto_agent/verify_public_urls.py
       - name: Verify live design and theme resources
         shell: bash
         run: |
           for attempt in 1 2 3 4 5; do
-            if curl -fsSL --max-time 25 -o /tmp/nexdo-live-design.css "https://get.nexdo.tech/assets/nexdo-design-system.css" && grep -q 'strict brand segmentation' /tmp/nexdo-live-design.css && grep -q 'V41: solid gold/blue sticky header' /tmp/nexdo-live-design.css && grep -q 'V43: slim sticky header' /tmp/nexdo-live-design.css && grep -q 'V44: separate social top bar' /tmp/nexdo-live-design.css && grep -q 'V45: sticky social announcement' /tmp/nexdo-live-design.css && grep -q 'V47: five social platforms' /tmp/nexdo-live-design.css; then
+            if curl -fsSL --max-time 25 -o /tmp/nexdo-live-design.css "https://get.nexdo.tech/assets/nexdo-design-system.css" && grep -q 'strict brand segmentation' /tmp/nexdo-live-design.css && grep -q 'V41: solid gold/blue sticky header' /tmp/nexdo-live-design.css && grep -q 'V43: slim sticky header' /tmp/nexdo-live-design.css && grep -q 'V44: separate social top bar' /tmp/nexdo-live-design.css && grep -q 'V45: sticky social announcement' /tmp/nexdo-live-design.css && grep -q 'V47: five social platforms' /tmp/nexdo-live-design.css && grep -q 'V48: unified accessible native search' /tmp/nexdo-live-design.css; then
               if curl -fsSL --max-time 25 -o /tmp/nexdo-live-flip.js "https://get.nexdo.tech/assets/brand-flip-cards.js" && grep -q 'setFlip' /tmp/nexdo-live-flip.js && grep -q 'arrangeDirectory' /tmp/nexdo-live-flip.js && curl -fsSL --max-time 25 -o /tmp/nexdo-live-flip.css "https://get.nexdo.tech/assets/brand-flip-cards.css" && grep -q 'nexdo-flip-download' /tmp/nexdo-live-flip.css && curl -fsSL --max-time 25 -o /tmp/nexdo-live-glass.css "https://get.nexdo.tech/assets/nexdo-flat-glass.css" && grep -q 'Only app listings are frosted glass' /tmp/nexdo-live-glass.css && curl -fsSL --max-time 25 -o /tmp/nexdo-live-experience.js "https://get.nexdo.tech/assets/nexdo-experience.js" && grep -q 'nexdo-featured-image' /tmp/nexdo-live-experience.js; then
                 if curl -fsSL --max-time 25 -o /tmp/nexdo-related.css "https://get.nexdo.tech/assets/site-detail.css" && grep -q 'V20: compact square related-app cards' /tmp/nexdo-related.css; then
                   curl -fsSL --max-time 25 -o /tmp/nexdo-live-gate.js "https://get.nexdo.tech/assets/download-gate.js"
