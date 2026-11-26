@@ -52,6 +52,19 @@ for(const card of document.querySelectorAll('.v-card')){
   short.textContent=summary.textContent.trim();intro.append(short);
  }
 }
+// Keep verification ahead of the guide in mobile reading and keyboard order.
+const detailLayout=document.querySelector('main .nexdo-detail-layout');
+const detailSide=detailLayout?.querySelector(':scope > .nexdo-detail-side-column');
+const verification=detailSide?.querySelector(':scope > .detail-aside');
+if(verification){
+ const compactLayout=matchMedia('(max-width: 960px)');
+ const placeVerification=()=>{
+  if(compactLayout.matches)detailLayout.prepend(verification);
+  else detailSide.prepend(verification);
+ };
+ placeVerification();
+ compactLayout.addEventListener('change',placeVerification);
+}
 const isHome=/^\/(?:(?:fr|ar)\/)?(?:index\.html)?$/.test(location.pathname);
 const directory=document.querySelector('.nexdo-category-shell');
 if(!isHome&&!directory)return;
