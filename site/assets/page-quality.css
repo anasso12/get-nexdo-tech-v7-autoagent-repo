@@ -38,3 +38,50 @@ html body .hero.nexdo-motion-hero .hero-collage{display:none!important}
  .nexdo-hero-wall::after,[dir="rtl"] .nexdo-hero-wall::after{background:linear-gradient(90deg,color-mix(in srgb,var(--bg) 94%,transparent),color-mix(in srgb,var(--bg) 72%,transparent)),linear-gradient(0deg,var(--bg),transparent 22%,transparent 80%,var(--bg))}
 }
 @media(prefers-reduced-motion:reduce){.nexdo-hero-column{animation:none!important;will-change:auto}}
+
+
+/* V25: edge-to-edge motion hero with two-line desktop headline. */
+html body main .hero.nexdo-motion-hero{
+ width:100%!important;max-width:none!important;margin-inline:0!important;
+ box-sizing:border-box;min-height:clamp(440px,43vw,600px);
+ padding-inline:max(24px,calc((100% - 1230px)/2))!important;
+ padding-block:clamp(45px,6vw,82px)!important;
+}
+html body .hero.nexdo-motion-hero .nexdo-motion-copy{
+ width:min(100%,900px);max-width:100%;padding:0!important;flex:0 1 900px;
+}
+html body .hero.nexdo-motion-hero .nexdo-motion-copy h1{
+ font-size:clamp(32px,3.75vw,54px)!important;line-height:1.08!important;
+ letter-spacing:-.045em;max-width:none!important;width:100%;margin-block:0 22px;
+ text-wrap:normal;
+}
+html body .hero.nexdo-motion-hero .nexdo-motion-copy h1 span{font-size:inherit!important;line-height:inherit!important}
+html body .hero.nexdo-motion-hero .nexdo-motion-copy p{max-width:640px}
+html body .hero.nexdo-motion-hero .nexdo-hero-wall{
+ inset:0!important;width:100%!important;height:100%!important;
+ opacity:1;perspective:1100px;
+}
+html body .hero.nexdo-motion-hero .nexdo-hero-plane{
+ width:max(150%,1400px);height:1400px;left:50%;top:50%;
+ gap:12px;transform:translate(-50%,-50%) rotateX(32deg) rotateZ(-7deg) scale(1.12);
+ grid-template-columns:repeat(8,minmax(0,1fr));
+}
+html body .hero.nexdo-motion-hero .nexdo-hero-column{align-self:start}
+html body .hero.nexdo-motion-hero .nexdo-hero-track{gap:12px;padding-bottom:12px}
+html body .hero.nexdo-motion-hero .nexdo-hero-wall::after{
+ background:linear-gradient(90deg,color-mix(in srgb,var(--bg) 94%,transparent) 0%,color-mix(in srgb,var(--bg) 87%,transparent) 22%,color-mix(in srgb,var(--bg) 72%,transparent) 50%,color-mix(in srgb,var(--bg) 18%,transparent) 100%),linear-gradient(0deg,color-mix(in srgb,var(--bg) 78%,transparent),transparent 24%,transparent 83%,color-mix(in srgb,var(--bg) 42%,transparent));
+}
+html[dir="rtl"] body .hero.nexdo-motion-hero .nexdo-hero-wall::after{
+ background:linear-gradient(270deg,color-mix(in srgb,var(--bg) 94%,transparent) 0%,color-mix(in srgb,var(--bg) 87%,transparent) 22%,color-mix(in srgb,var(--bg) 72%,transparent) 50%,color-mix(in srgb,var(--bg) 18%,transparent) 100%),linear-gradient(0deg,color-mix(in srgb,var(--bg) 78%,transparent),transparent 24%,transparent 83%,color-mix(in srgb,var(--bg) 42%,transparent));
+}
+@media(min-width:961px){
+ html body .hero.nexdo-motion-hero .nexdo-motion-copy h1{font-size:clamp(32px,3.65vw,53px)!important}
+ html body .hero.nexdo-motion-hero .nexdo-motion-copy h1 span[data-typewriter]{white-space:nowrap}
+}
+@media(max-width:690px){
+ html body main .hero.nexdo-motion-hero{min-height:390px;padding-inline:20px!important;padding-block:44px!important}
+ html body .hero.nexdo-motion-hero .nexdo-motion-copy h1{font-size:clamp(28px,6.5vw,42px)!important;line-height:1.12!important}
+ html body .hero.nexdo-motion-hero .nexdo-hero-plane{width:950px;height:1200px;gap:9px;transform:translate(-50%,-50%) rotateX(28deg) rotateZ(-7deg) scale(.95)}
+ html body .hero.nexdo-motion-hero .nexdo-hero-track{gap:9px;padding-bottom:9px}
+ html body .hero.nexdo-motion-hero .nexdo-hero-wall::after,html[dir="rtl"] body .hero.nexdo-motion-hero .nexdo-hero-wall::after{background:linear-gradient(90deg,color-mix(in srgb,var(--bg) 92%,transparent),color-mix(in srgb,var(--bg) 68%,transparent)),linear-gradient(0deg,var(--bg),transparent 22%,transparent 82%,color-mix(in srgb,var(--bg) 50%,transparent))}
+}

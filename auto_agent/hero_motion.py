@@ -42,7 +42,7 @@ def render():
             # Two identical tracks yield a seamless loop.
             for repeat in range(2):
                 track=soup.new_tag('div',attrs={'class':'nexdo-hero-track'})
-                for j in range(6):
+                for j in range(12):
                     url=images[(i*7+j*3)%len(images)]
                     img=soup.new_tag('img',attrs={'src':url,'alt':'','width':'128','height':'128','decoding':'async','loading':'eager','fetchpriority':'low','referrerpolicy':'no-referrer'})
                     track.append(img)
