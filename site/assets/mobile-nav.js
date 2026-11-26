@@ -38,7 +38,10 @@ function langs(){
  const holder=document.createElement('div');holder.className='site-lang-options';holder.setAttribute('role','group');holder.setAttribute('aria-label',w.language);
  for(const l of ['en','fr','ar']){
   const src=originalLinks.find(a=>a.lang===l);
-  const a=document.createElement('a');a.lang=l;a.textContent=l.toUpperCase();
+  const a=document.createElement('a');a.lang=l;a.setAttribute('aria-label',({en:'English',fr:'Français',ar:'العربية'})[l]);
+  const flag=document.createElement('span');flag.className='nexdo-lang-flag';flag.setAttribute('aria-hidden','true');
+  const flags={en:'<svg viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg"><path fill="#21468b" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 30 20M30 0 0 20"/><path stroke="#c8102e" stroke-width="1.7" d="m0 0 30 20M30 0 0 20"/><path stroke="#fff" stroke-width="7" d="M15 0v20M0 10h30"/><path stroke="#c8102e" stroke-width="4" d="M15 0v20M0 10h30"/></svg>',fr:'<svg viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg"><path fill="#0055a4" d="M0 0h10v20H0z"/><path fill="#fff" d="M10 0h10v20H10z"/><path fill="#ef4135" d="M20 0h10v20H20z"/></svg>',ar:'<svg viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg"><path fill="#c1272d" d="M0 0h30v20H0z"/><path fill="none" stroke="#006233" stroke-width="1" d="m15 5 3 9-8-5.5h10L12 14Z"/></svg>'};
+  flag.innerHTML=flags[l];const label=document.createElement('span');label.className='nexdo-lang-code';label.textContent=l.toUpperCase();a.append(flag,label);
   a.href=src?.href||full(current==='/'?'/index.html':current,l);
   if(l===locale)a.setAttribute('aria-current','page');
   holder.append(a);
