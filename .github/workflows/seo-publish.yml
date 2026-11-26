@@ -178,11 +178,12 @@ jobs:
           grep -q 'V54: recent published apps' /tmp/nexdo-hero-motion.css
           python - <<'PY'
           from bs4 import BeautifulSoup
-          from urllib.request import urlopen
+          import subprocess
           from pathlib import Path
           for route in ('/','/security-tools','/mobile/','/games/','/latest/','/about.html','/apps/avast-free-antivirus/','/fr/security-tools','/ar/security-tools'):
-              with urlopen('https://nexdo.tech'+route,timeout=25) as res:
-                  soup=BeautifulSoup(res.read(),'html.parser')
+              print('Checking live FAQ:',route,flush=True)
+              body=subprocess.check_output(['curl','--fail','--silent','--show-error','--location','--retry','3','--retry-all-errors','--connect-timeout','10','--max-time','35','https://nexdo.tech'+route])
+              soup=BeautifulSoup(body,'html.parser')
               faq=soup.select('section.nexdo-prefooter-faq')
               assert len(faq)==1 and len(faq[0].select('.nexdo-faq-grid > details'))==9,route
               strip=faq[0].find_next_sibling()
