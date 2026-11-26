@@ -708,3 +708,26 @@ html[data-theme] body main.nexdo-category-page .nexdo-category-hero .v-counts{ma
  html[data-theme="light"] body main.nexdo-category-page .nexdo-category-hero .nexdo-hero-wall::after{background:rgba(247,249,254,.79)}
  html[data-theme] body main.nexdo-wide-directory>:not(.nexdo-category-hero){width:calc(100% - 28px)}
 }
+
+/* V51: illustrated editorial guides, three desktop columns / two mobile. */
+html[data-theme] body .nexdo-editorial-grid{background:transparent!important;border:0!important;box-shadow:none!important;padding-block:24px 36px!important}
+html[data-theme] body .nexdo-editorial-grid>h2{font-size:clamp(20px,2.4vw,30px)!important;line-height:1.2!important;margin:7px 0 8px!important;color:var(--ink)!important}
+html[data-theme] body .nexdo-editorial-grid>.intro-copy{margin:0 0 18px!important;color:var(--muted)!important}
+html[data-theme] body .nexdo-editorial-grid .guide-list{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:20px 24px!important;align-items:stretch}
+html[data-theme] body .nexdo-editorial-grid .guide{display:flex!important;flex-direction:column;align-items:flex-start;min-width:0;gap:8px;padding:0 0 16px!important;margin:0!important;background:none!important;border:0!important;border-bottom:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important}
+html[data-theme] body .nexdo-editorial-grid .guide::before,html[data-theme] body .nexdo-editorial-grid .guide::after{content:none!important}
+html[data-theme] body .nexdo-editorial-grid .nexdo-editorial-media{display:flex!important;align-items:center;justify-content:center;width:100%;height:116px;background:transparent!important;overflow:hidden;box-shadow:none!important;border:0!important}
+html[data-theme] body .nexdo-editorial-grid .nexdo-editorial-media img{display:block!important;width:100%!important;height:100%!important;max-width:100%;object-fit:contain!important;border-radius:10px!important;background:none!important}
+html[data-theme] body .nexdo-editorial-grid .guide h3{font-size:clamp(14px,1.35vw,17px)!important;line-height:1.35!important;letter-spacing:-.018em;color:var(--ink)!important;margin:0!important;overflow-wrap:anywhere}
+html[data-theme] body .nexdo-editorial-grid .guide p{font-size:13px!important;line-height:1.6!important;color:var(--muted)!important;margin:0 0 5px!important;overflow-wrap:anywhere}
+html[data-theme] body .nexdo-editorial-grid .guide :is(.nexdo-editorial-detail,.nexdo-editorial-official){color:var(--accent)!important;font-size:12px!important;line-height:1.4!important;font-weight:650!important;text-decoration:none!important;overflow-wrap:anywhere}
+html[data-theme] body .nexdo-editorial-grid .guide .nexdo-editorial-detail{margin-top:auto}
+html[data-theme] body .nexdo-editorial-grid .guide a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:960px){
+ html[data-theme] body .nexdo-editorial-grid .guide-list{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px 12px!important}
+ html[data-theme] body .nexdo-editorial-grid .nexdo-editorial-media{height:86px}
+ html[data-theme] body .nexdo-editorial-grid .guide{gap:6px;padding-bottom:12px!important}
+ html[data-theme] body .nexdo-editorial-grid .guide h3{font-size:13px!important}
+ html[data-theme] body .nexdo-editorial-grid .guide p{font-size:12px!important;line-height:1.5!important}
+ html[data-theme] body .nexdo-editorial-grid .guide :is(.nexdo-editorial-detail,.nexdo-editorial-official){font-size:11px!important}
+}

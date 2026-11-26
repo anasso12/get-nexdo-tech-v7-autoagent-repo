@@ -147,14 +147,61 @@ def category_hero(soup,main,wall):
         img['loading']='lazy';img['fetchpriority']='low'
     hero.insert(0,cloned)
 
+def guide_artwork(home_soup):
+    from urllib.parse import urljoin
+    by_name={};by_url={}
+    for card in home_soup.select('.flip-card[data-card],.v-card'):
+        data=card_data(card)
+        if not data:continue
+        path=urlparse(urljoin('https://get.nexdo.tech/',data['href'])).path
+        if not path.startswith('/') or '..' in path.split('/'):continue
+        item=dict(data,href=path)
+        official=card.select_one('.back-link[href],.v-btn[href]')
+        if official:by_url[official['href'].rstrip('/')]=item
+        by_name[data['name'].strip().casefold()]=item
+    return by_name,by_url
+
+def enhance_editorial(soup,main,index,lang):
+    from urllib.parse import urljoin
+    by_name,by_url=index
+    labels={'en':'App details','fr':'Fiche de l’application','ar':'تفاصيل التطبيق'}
+    for section in main.select('.guide-section'):
+        for article in section.select('.guide-list > article.guide'):
+            title=article.select_one('h3')
+            official=article.select_one('a[href]:not(.nexdo-editorial-detail):not(.nexdo-editorial-media)')
+            if not title or not official:continue
+            name=re.split(r': practical overview| — guide d’utilisation| — دليل الاستخدام',title.get_text(' ',strip=True),maxsplit=1)[0].strip()
+            item=by_name.get(name.casefold()) or by_url.get(official['href'].rstrip('/'))
+            for old in article.select('.nexdo-editorial-media,.nexdo-editorial-detail'):old.decompose()
+            if not item:continue
+            path=SITE/item['href'].lstrip('/')
+            detail_path=path/'index.html' if path.is_dir() else path
+            src=urljoin('/' if lang=='en' else '/'+lang+'/',item['image']);alt=item['name']
+            if detail_path.is_file():
+                detail=BeautifulSoup(detail_path.read_text(encoding='utf-8'),'html.parser')
+                art=detail.select_one('.detail-media img[src],.v-detail-image img[src]')
+                if art:
+                    src=urljoin(item['href'],art['src'])
+                    alt=art.get('alt') or item['name']
+            if not src:continue
+            media=soup.new_tag('a',href=item['href'],attrs={'class':'nexdo-editorial-media','aria-label':item['name']})
+            img=soup.new_tag('img',attrs={'src':src,'alt':alt,'width':'320','height':'150','loading':'lazy','decoding':'async','referrerpolicy':'no-referrer'})
+            media.append(img);article.insert(0,media)
+            link=soup.new_tag('a',href=item['href'],attrs={'class':'nexdo-editorial-detail'})
+            link.string=labels[lang]+' →'
+            official.insert_before(link)
+            official['class']=list(dict.fromkeys(official.get('class',[])+['nexdo-editorial-official']))
+        section['class']=list(dict.fromkeys(section.get('class',[])+['nexdo-editorial-grid']))
+
 def run():
     rows=records();ratings=refresh(rows)
     # Reuse the same locale-specific featured selection generated for the homepage.
-    featured={};walls={}
+    featured={};walls={};editorial={}
     for locale in TEXT:
         home_path=SITE/('' if locale=='en' else locale)/'index.html'
         home_soup=BeautifulSoup(home_path.read_text(encoding='utf-8'),'html.parser')
         walls[locale]=home_soup.select_one('.nexdo-hero-wall')
+        editorial[locale]=guide_artwork(home_soup)
         source=home_soup.select_one('#nexdo-latest-data')
         if source:
             data=json.loads(source.string or '[]')
@@ -181,6 +228,7 @@ def run():
                 previous.insert_before(listing.extract());previous.decompose()
             layout(soup,main,listing,lang,ratings,rows)
             category_hero(soup,main,walls.get(lang))
+            if lang in editorial:enhance_editorial(soup,main,editorial[lang],lang)
         for card in main.select('.flip-card[data-card],.v-card'):
             data=card_data(card)
             if not data:continue

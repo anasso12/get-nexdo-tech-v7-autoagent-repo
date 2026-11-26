@@ -6,6 +6,12 @@ for(const path of ['/security-tools.html','/productivity-apps.html','/creative-s
  const card=page.locator('.nexdo-directory-tile').first();await card.waitFor();assert.equal(await card.locator('.nexdo-app-rating').count(),1);assert.equal(await card.locator('.nexdo-directory-desc').count(),1);
  await page.locator('.nexdo-directory-row').first().waitFor({state:'attached'});
  const hero=page.locator('main .nexdo-category-hero');
+ const editorial=page.locator('.nexdo-editorial-grid');
+ if(await page.locator('.guide-section .guide-list').count()){
+  assert.equal(await editorial.count(),1);
+  const result=await editorial.evaluate(e=>({columns:getComputedStyle(e.querySelector('.guide-list')).gridTemplateColumns.split(' ').length,all:[...e.querySelectorAll('.guide')].map(c=>({src:c.querySelector('.nexdo-editorial-media img')?.getAttribute('src'),detail:c.querySelector('.nexdo-editorial-detail')?.getAttribute('href'),official:c.querySelector('.nexdo-editorial-official')?.href,desc:c.querySelector('p')?.textContent}))}));
+  assert.equal(result.columns,mobile?2:3);assert(result.all.length>0);assert(result.all.every(c=>c.src&&c.detail&&c.official&&c.desc),JSON.stringify(result));
+ }
  await hero.waitFor();assert.equal(await hero.locator('h1').count(),1);
  assert.equal(await hero.locator('.nexdo-hero-column').count(),8);
  assert.equal(await page.locator('main .section-head h2').count(),0);

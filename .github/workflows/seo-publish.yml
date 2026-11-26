@@ -170,5 +170,6 @@ jobs:
           grep -q 'nexdo-faq-grid' /tmp/nexdo-seo-home.html
           grep -q 'V38: nine homepage FAQs' /tmp/nexdo-hero-motion.css
           grep -q 'V50: homepage motion wall in compact category heroes' /tmp/nexdo-hero-motion.css
+          grep -q 'V51: illustrated editorial guides' /tmp/nexdo-hero-motion.css
           for p in privacy-policy terms cookie-policy contact editorial-policy copyright help; do curl -fsSL --max-time 25 "https://get.nexdo.tech/$p.html" | grep -q 'nexdo-policy'; done
           echo 'Live SEO, hero, marquee, counter, latest apps and policy pages verified'
