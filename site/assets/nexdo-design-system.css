@@ -124,3 +124,30 @@ html[data-theme] .v-card-meta span{color:var(--muted)!important}
  html[data-theme] .v-card{gap:10px;padding:10px}
  html[data-theme] .v-card .v-image img{border-radius:10px}
 }
+
+
+/* V21: seamless mobile header, bare language and theme controls. */
+@media(max-width:960px){
+ html body .header,html body.site-menu-open .header,html.site-menu-open body .header{
+  background:transparent!important;background-image:none!important;border:0!important;
+  box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+  position:relative!important;top:auto!important;
+ }
+ html body .header .nav,html body .header .v-head{
+  background:transparent!important;border:0!important;box-shadow:none!important;
+ }
+ html body .header::before,html body .header::after{content:none!important}
+ html body .header .site-language-toggle,html body .header .nexdo-theme-toggle,
+ html body .header .site-language-toggle:hover,html body .header .nexdo-theme-toggle:hover,
+ html body .header .site-lang-dropdown[open] .site-language-toggle{
+  background:transparent!important;background-image:none!important;border:0!important;
+  border-radius:0!important;box-shadow:none!important;backdrop-filter:none!important;
+  color:var(--ink)!important;padding:0!important;width:44px!important;min-width:44px!important;
+  height:44px!important;min-height:44px!important;display:inline-grid!important;place-items:center!important;
+ }
+ html body .header .site-current-lang{display:none!important}
+ html body .header .site-language-toggle svg,html body .header .nexdo-theme-toggle svg{width:22px!important;height:22px!important}
+ html body .header .site-language-toggle:focus-visible,html body .header .nexdo-theme-toggle:focus-visible{
+  outline:2px solid var(--accent)!important;outline-offset:2px!important
+ }
+}
