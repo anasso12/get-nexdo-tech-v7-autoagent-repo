@@ -113,3 +113,53 @@ html[data-theme] .v-detail>.v-detail-image.nexdo-download-below-art img.nexdo-of
   grid-template-columns:repeat(2,minmax(0,1fr))!important;
  }
 }
+
+/* Adaptive placement: 1–2 platform actions directly under the image;
+   3+ sit immediately below descriptive copy in the text column. */
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid.nexdo-download-after-description{
+ display:grid!important;
+ position:relative!important;
+ grid-column:auto!important;grid-row:auto!important;
+ width:100%!important;max-width:min(100%,650px)!important;
+ margin:22px 0 10px!important;
+ padding:0!important;gap:10px!important;
+ align-items:stretch!important;justify-items:stretch!important;
+ clear:both!important;float:none!important;
+ overflow:visible!important;
+}
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-download-after-description[data-count="3"]{
+ grid-template-columns:repeat(3,minmax(0,1fr))!important;
+}
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-download-after-description[data-count="4"],
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-download-after-description[data-count="5"]{
+ grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ max-width:450px!important;
+}
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-download-after-description .nexdo-platform-download{
+ width:100%!important;min-width:0!important;max-width:100%!important;
+ height:56px!important;min-height:56px!important;
+ white-space:normal!important;box-sizing:border-box!important;
+}
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-download-after-description .nexdo-official-badge-img{
+ max-width:100%!important;height:52px!important;max-height:52px!important;
+}
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-download-below-art .nexdo-platform-grid[data-count="2"]{
+ grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ width:100%!important;max-width:min(100%,440px)!important;
+}
+@media(max-width:760px){
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-grid.nexdo-download-after-description{
+  margin:17px 0 8px!important;gap:8px!important;max-width:100%!important;
+ }
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-download-after-description[data-count="3"],
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-download-after-description[data-count="4"],
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-download-after-description[data-count="5"]{
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:100%!important;
+ }
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-download-after-description .nexdo-platform-download{
+  height:48px!important;min-height:48px!important;
+ }
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-download-after-description .nexdo-official-badge-img{
+  height:46px!important;max-height:46px!important;
+ }
+}
