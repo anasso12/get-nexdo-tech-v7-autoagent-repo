@@ -8,6 +8,25 @@ fr:{light:'Passer en mode clair',dark:'Passer en mode sombre',all:'Tout',apps:'A
 ar:{light:'التبديل إلى الوضع الفاتح',dark:'التبديل إلى الوضع الداكن',all:'الكل',apps:'التطبيقات',tools:'الأدوات',offers:'العروض',utilities:'الخدمات',featured:'تطبيقات مختارة',view:'عرض الكل',download:'استكشف',deal:'اكتشف أفضل العروض التقنية',offerDesc:'تطبيقات وأدوات وعروض شركاء اختيارية.',offerAction:'عرض العروض',fast:'وصول سريع',fastDesc:'تصفح الأدوات بسرعة وسهولة.',safe:'روابط رسمية',safeDesc:'المصادر الرسمية للمطورين والمتاجر.',easy:'سهل الاستخدام',easyDesc:'مصمم للهاتف والكمبيوتر.',explore:'استكشف جميع التطبيقات'}
 };
 const t=dict[lang],base=lang==='en'?'':'/'+lang;
+const disclosurePath=base+'/disclosure.html';
+const partnerOffer='https://hub.hoprly.com/s?p=o0J6y2e3W0TU7Js';
+const offerParameter='open-partner-offer';
+if(location.pathname===disclosurePath){
+ const waiting=new URL(location.href);
+ if(waiting.searchParams.get(offerParameter)==='1'){
+  waiting.searchParams.delete(offerParameter);
+  history.replaceState(history.state,'',waiting);
+  const notice=document.createElement('p');
+  notice.setAttribute('role','status');
+  notice.textContent={
+   en:'Opening the optional partner offer in 3 seconds…',
+   fr:'Ouverture de l’offre partenaire facultative dans 3 secondes…',
+   ar:'سيُفتح عرض الشريك الاختياري خلال 3 ثوانٍ…'
+  }[lang];
+  document.querySelector('main h1')?.after(notice);
+  window.setTimeout(()=>location.replace(partnerOffer),3000);
+ }
+}
 let theme='light';try{const saved=localStorage.getItem('nexdo-theme');if(saved==='dark'||saved==='light')theme=saved;else if(saved==='system')theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch{}
 function applyTheme(value){theme=value;doc.dataset.theme=value;doc.style.colorScheme=value;const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=value==='light'?'#f7f9fe':'#0a1223';if(toggle){toggle.setAttribute('aria-label',theme==='light'?t.dark:t.light);toggle.title=theme==='light'?t.dark:t.light;toggle.setAttribute('aria-pressed',String(theme==='dark'));}}
 let toggle=null;applyTheme(theme);
@@ -177,7 +196,14 @@ if(!isHome){
  return;
 }
 const banner=el('div','nexdo-offer-banner'),copy=el('div'),title=el('strong',null,'🎁  '+t.deal),description=el('p',null,t.offerDesc),offer=el('a',null,t.offerAction+' →');
-offer.href=base+'/disclosure.html';copy.append(title,description);banner.append(copy,offer);
+offer.href=disclosurePath;
+offer.addEventListener('click',event=>{
+ if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+ const waiting=new URL(offer.href);
+ waiting.searchParams.set(offerParameter,'1');
+ window.open(waiting.href,'_blank','noopener,noreferrer');
+});
+copy.append(title,description);banner.append(copy,offer);
 const explore=el('a','nexdo-explore-all','↓  '+t.explore+' →');explore.href='#library';
 // Keep the static marquee immediately after the hero, before every dynamic section.
 const marquee=hero.nextElementSibling?.matches('.nexdo-platform-marquee')?hero.nextElementSibling:document.querySelector('.nexdo-platform-marquee');
