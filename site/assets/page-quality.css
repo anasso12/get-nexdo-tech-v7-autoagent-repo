@@ -122,36 +122,49 @@ html[data-theme="dark"] .nexdo-platform-mark.mark-mono img{filter:invert(1)}
 }
 
 /* V28: hero -> platform marquee -> premium tech deals -> featured downloads. */
-html[data-theme] body .nexdo-showcase .nexdo-offer-banner.nexdo-deal-motion{
+html[data-theme] body .nexdo-showcase .nexdo-offer-banner.nexdo-deal-banner{
  position:relative;isolation:isolate;overflow:hidden!important;display:flex!important;
  align-items:center;justify-content:space-between;gap:24px;min-height:176px;
  padding:28px 32px!important;border:0!important;border-radius:18px!important;
- background:color-mix(in srgb,var(--panel) 88%,var(--accent) 12%)!important;
+ background:var(--panel)!important;
  box-shadow:none!important;
 }
-html[data-theme] body .nexdo-deal-motion>div:not(.nexdo-deal-market-art),html[data-theme] body .nexdo-deal-motion>a{position:relative;z-index:2}
-html[data-theme] body .nexdo-deal-motion strong{font-size:clamp(20px,2.4vw,30px)!important;line-height:1.2;color:var(--ink)!important}
-html[data-theme] body .nexdo-deal-motion p{font-size:14px!important;line-height:1.6;max-width:440px;margin:9px 0 0;color:var(--muted)!important}
-html[data-theme] body .nexdo-deal-motion>a{flex:none;padding:13px 21px!important;border-radius:999px!important;white-space:nowrap}
-.nexdo-deal-market-art{position:absolute!important;inset:0;z-index:0;pointer-events:none;color:var(--accent);opacity:.55;mask-image:linear-gradient(90deg,transparent 7%,transparent 30%,#000 100%)}
-[dir="rtl"] .nexdo-deal-market-art{mask-image:linear-gradient(270deg,transparent 7%,transparent 30%,#000 100%)}
-.nexdo-deal-market-art svg{width:100%;height:100%;display:block;animation:nexdo-market-drift 13s ease-in-out infinite alternate}
-.nexdo-market-grid{opacity:.16}
-.nexdo-market-candles g{stroke:currentColor;fill:currentColor;stroke-width:1.5;animation:nexdo-market-pulse 3.5s ease-in-out infinite alternate}
-.nexdo-market-candles .market-up{color:#19a67b}
-.nexdo-market-candles .market-down{color:#e16d76}
-.nexdo-market-candles g:nth-child(3n){animation-delay:-1.7s}
-.nexdo-market-line{stroke-dasharray:1100;stroke-dashoffset:0;animation:nexdo-market-line 8s ease-in-out infinite}
-@keyframes nexdo-market-drift{from{transform:scale(1.05) translateX(0)}to{transform:scale(1.12) translateX(-2%)}}
-@keyframes nexdo-market-pulse{from{opacity:.5}to{opacity:1}}
-@keyframes nexdo-market-line{0%,100%{stroke-dashoffset:0}45%{stroke-dashoffset:280}}
-@media(max-width:690px){
- html[data-theme] body .nexdo-showcase .nexdo-offer-banner.nexdo-deal-motion{min-height:156px;padding:20px!important;gap:13px;flex-wrap:wrap;border-radius:14px!important}
- html[data-theme] body .nexdo-deal-motion p{font-size:12px!important}
- html[data-theme] body .nexdo-deal-motion>a{font-size:12px!important;padding:10px 16px!important}
- .nexdo-deal-market-art{opacity:.35}
+html[data-theme] body .nexdo-deal-banner>div:not(.nexdo-deal-backgrounds),html[data-theme] body .nexdo-deal-banner>a{position:relative;z-index:2}
+html[data-theme] body .nexdo-deal-banner strong{font-size:clamp(20px,2.4vw,30px)!important;line-height:1.2;color:var(--ink)!important}
+html[data-theme] body .nexdo-deal-banner p{font-size:14px!important;line-height:1.6;max-width:440px;margin:9px 0 0;color:var(--muted)!important}
+html[data-theme] body .nexdo-deal-banner>a{flex:none;padding:13px 21px!important;border-radius:999px!important;white-space:nowrap}
+.nexdo-deal-backgrounds,.nexdo-deal-slide{
+ position:absolute;inset:0;pointer-events:none;
 }
-@media(prefers-reduced-motion:reduce){.nexdo-deal-market-art svg,.nexdo-market-candles g,.nexdo-market-line{animation:none!important}}
+.nexdo-deal-backgrounds{--deal-scrim:255 255 255;z-index:0}
+html[data-theme="dark"] .nexdo-deal-backgrounds{--deal-scrim:10 12 15}
+[dir="rtl"] .nexdo-deal-backgrounds{transform:scaleX(-1)}
+.nexdo-deal-slide{
+ background-image:var(--deal-light);background-size:cover;background-position:center;
+ opacity:0;
+}
+.nexdo-deal-slide:first-child{opacity:1}
+html[data-theme="dark"] .nexdo-deal-slide{background-image:var(--deal-dark)}
+.nexdo-deal-slide--gift{--deal-light:url('/assets/deal-backgrounds/light-gift.webp');--deal-dark:url('/assets/deal-backgrounds/dark-gift.webp')}
+.nexdo-deal-slide--chip{--deal-light:url('/assets/deal-backgrounds/light-chip.webp');--deal-dark:url('/assets/deal-backgrounds/dark-chip.webp')}
+.nexdo-deal-slide--rings{--deal-light:url('/assets/deal-backgrounds/light-rings.webp');--deal-dark:url('/assets/deal-backgrounds/dark-rings.webp')}
+.nexdo-deal-backgrounds::after{
+ content:'';position:absolute;inset:0;
+ background:linear-gradient(90deg,rgb(var(--deal-scrim) / .58) 0%,transparent 60%,transparent 77%,rgb(var(--deal-scrim) / .6) 100%);
+}
+@media(prefers-reduced-motion:no-preference){
+ .nexdo-deal-slide{animation:nexdo-deal-rotate 15s steps(1,end) infinite}
+ .nexdo-deal-slide--chip{animation-delay:-10s}
+ .nexdo-deal-slide--rings{animation-delay:-5s}
+}
+@media(prefers-reduced-motion:reduce){.nexdo-deal-slide:not(:first-child){display:none}}
+@keyframes nexdo-deal-rotate{0%{opacity:1}33.333333%,100%{opacity:0}}
+@media(max-width:690px){
+ html[data-theme] body .nexdo-showcase .nexdo-offer-banner.nexdo-deal-banner{min-height:156px;padding:20px!important;gap:13px;flex-wrap:wrap;border-radius:14px!important}
+ html[data-theme] body .nexdo-deal-banner p{font-size:12px!important}
+ html[data-theme] body .nexdo-deal-banner>a{font-size:12px!important;padding:10px 16px!important}
+ .nexdo-deal-backgrounds::after{background:linear-gradient(90deg,rgb(var(--deal-scrim) / .93),rgb(var(--deal-scrim) / .76) 63%,rgb(var(--deal-scrim) / .28))}
+}
 
 /* V29: flat premium aura, no section or child card surfaces. */
 html[data-theme] body .nexdo-showcase.nexdo-aura-showcase{
@@ -164,7 +177,7 @@ html[data-theme] body .nexdo-aura-showcase::before{
  animation:nexdo-aura-breathe 12s ease-in-out infinite alternate;
 }
 @keyframes nexdo-aura-breathe{from{opacity:.35;transform:translateX(-2%)}to{opacity:1;transform:translateX(2%)}}
-html[data-theme] body .nexdo-aura-showcase :is(.nexdo-showcase-head,.nexdo-featured-intro,.nexdo-featured-grid,.nexdo-featured-card,.nexdo-brand-featured,.nexdo-flip-shell,.nexdo-flip-face,.nexdo-flip-image,.nexdo-flip-veil,.nexdo-trust-row,.nexdo-trust-row>div,.nexdo-deal-motion){
+html[data-theme] body .nexdo-aura-showcase :is(.nexdo-showcase-head,.nexdo-featured-intro,.nexdo-featured-grid,.nexdo-featured-card,.nexdo-brand-featured,.nexdo-flip-shell,.nexdo-flip-face,.nexdo-flip-image,.nexdo-flip-veil,.nexdo-trust-row,.nexdo-trust-row>div){
  background:transparent!important;background-image:none!important;border:0!important;box-shadow:none!important;
 }
 html[data-theme] body .nexdo-aura-showcase .nexdo-brand-featured:is(:hover,:active){background:transparent!important;box-shadow:none!important;border:0!important}
