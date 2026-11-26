@@ -13,7 +13,7 @@ function download(card){
  try{
   const url=new URL(link.getAttribute('href'),location.href);
   if(url.origin!==location.origin)return;
-  if(!/^\\/(?:fr\\/|ar\\/)?apps\\/[^/]+\\/?(?:index\\.html)?$/.test(url.pathname))return;
+  if(!/^\/(?:fr\/|ar\/)?apps\/[^/]+\/?(?:index\.html)?$/.test(url.pathname))return;
   navigate(url.href);
  }catch(err){console.warn('App detail link unavailable',err);}
 }
