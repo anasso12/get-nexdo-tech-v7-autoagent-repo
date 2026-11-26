@@ -373,3 +373,26 @@ html[data-theme] body .nexdo-social-topbar :is(a,button):focus-visible{outline:2
  .nexdo-topbar-message:first-child{visibility:visible;opacity:1}
  html[data-theme] body .nexdo-social-topbar .nexdo-topbar-pause{display:none!important}
 }
+
+/* V45: sticky social announcement and navigation form a two-row stack. */
+html[data-theme]:has(body>.nexdo-social-topbar){
+ --nexdo-sticky-topbar-height:32px;
+ --nexdo-sticky-header-height:58px;
+ scroll-padding-top:calc(var(--nexdo-sticky-topbar-height) + var(--nexdo-sticky-header-height) + 8px)!important;
+}
+html[data-theme] body>.nexdo-social-topbar{
+ position:sticky!important;top:0!important;z-index:1001!important;
+ background:var(--topbar-bg)!important;
+}
+html[data-theme] body:has(>.nexdo-social-topbar)>.header,
+html[data-theme] body:has(>.nexdo-social-topbar)>.header.nexdo-header-scrolled,
+html[data-theme].site-menu-open body:has(>.nexdo-social-topbar)>.header,
+html[data-theme] body.site-menu-open:has(>.nexdo-social-topbar)>.header{
+ top:var(--nexdo-sticky-topbar-height)!important;
+}
+@media(max-width:960px){
+ html[data-theme]:has(body>.nexdo-social-topbar){--nexdo-sticky-header-height:54px}
+}
+@media(max-width:600px){
+ html[data-theme]:has(body>.nexdo-social-topbar){--nexdo-sticky-topbar-height:35px}
+}

@@ -9,6 +9,14 @@ window.__nexdoMobileNavReady=true;
 const announcement=header.parentElement?.querySelector(':scope > .announce');
 if(announcement&&header.nextElementSibling!==announcement)header.after(announcement);
 const topbar=header.previousElementSibling?.matches('.nexdo-social-topbar')?header.previousElementSibling:null;
+/* V45: measure the sticky social strip so the header never overlaps it. */
+if(topbar){
+ const syncTopbarHeight=()=>document.documentElement.style.setProperty('--nexdo-sticky-topbar-height',topbar.getBoundingClientRect().height+'px');
+ syncTopbarHeight();
+ if('ResizeObserver' in window){const resizeObserver=new ResizeObserver(syncTopbarHeight);resizeObserver.observe(topbar)}
+ window.addEventListener('resize',syncTopbarHeight,{passive:true});
+ document.fonts?.ready.then(syncTopbarHeight);
+}
 const pause=topbar?.querySelector('.nexdo-topbar-pause');
 if(pause){
  const l=document.documentElement.lang.slice(0,2);
