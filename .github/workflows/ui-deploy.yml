@@ -86,6 +86,10 @@ jobs:
           test "$ENABLE_WORKER_DEPLOY" = 'true'
           test -n "$CLOUDFLARE_ACCOUNT_ID"
           test -n "$CLOUDFLARE_API_TOKEN"
+      - name: Regenerate shared homepage and policies before deploy
+        run: |
+          python -m pip install beautifulsoup4
+          python auto_agent/seo_enhance.py
       - name: Deploy existing nexdo Worker assets
         run: python3 auto_agent/public_urls.py && npx --yes wrangler@4 deploy --config wrangler.jsonc && python3 auto_agent/verify_public_urls.py
       - name: Verify live design and theme resources

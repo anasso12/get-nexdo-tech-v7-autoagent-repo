@@ -201,6 +201,8 @@ def enhance(file):
     return False
 
 def run():
+    from site_policies import prepare,finish
+    prepare()
     changed=0;total=0
     for file in sorted(SITE.rglob('*.html')):
         if file.name=='locker.html':continue # private optional offer pages are not search landing pages
@@ -208,6 +210,7 @@ def run():
         changed+=enhance(file)
     from page_quality import run as improve_pages
     improve_pages()
+    finish()
     print(f'SEO ENHANCED: {changed}/{total} indexable HTML pages; unique category intent, social metadata, real counts and image alts')
 
 if __name__=='__main__':run()

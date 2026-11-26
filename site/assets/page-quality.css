@@ -294,3 +294,24 @@ html[data-theme] body .nexdo-aura-showcase .nexdo-featured-direct strong{display
 @media(min-width:961px){html[data-theme] body.nexdo-home-sliders .home-category-track{grid-auto-columns:calc((100% - 42px)/4)!important}}
 @media(max-width:690px){html[data-theme] body .metrics.nexdo-counter-strip{min-height:85px;margin:8px auto!important}html[data-theme] body .metrics.nexdo-counter-strip .metric{padding:12px 3px!important}html[data-theme] body.nexdo-home-sliders #library .toolbar{grid-template-columns:repeat(2,minmax(0,1fr))!important}html[data-theme] body .hero.nexdo-motion-hero .nexdo-hero-wall{opacity:1}}
 @media(prefers-reduced-motion:reduce){html[data-theme] body .metrics.nexdo-counter-strip::before,html[data-theme] body .metrics.nexdo-counter-strip::after{animation:none!important}}
+
+/* V33: global flat footer and optional-tag preferences. */
+html[data-theme] body .nexdo-pro-footer{background:transparent!important;border:0!important;box-shadow:none!important;padding:34px 0 20px!important}
+.nexdo-footer-layout{display:grid;grid-template-columns:1.25fr 1fr 1fr 1.2fr;gap:24px}
+.nexdo-footer-brand>a{font-weight:850;font-size:20px;color:var(--ink)!important}
+.nexdo-footer-brand p{font-size:13px;color:var(--muted);line-height:1.6;max-width:30ch}
+.nexdo-footer-layout nav{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-width:0}
+.nexdo-footer-layout nav h2{font-size:14px;margin:0 0 3px;color:var(--ink)}
+html[data-theme] body .nexdo-footer-layout nav a{font-size:13px;color:var(--muted)!important;text-decoration:none;line-height:1.4}
+.nexdo-footer-layout a:hover{text-decoration:underline}
+.nexdo-footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-top:26px;padding-top:16px;border-top:1px solid color-mix(in srgb,var(--ink) 12%,transparent);font-size:12px;color:var(--muted)}
+.nexdo-footer-bottom button{color:var(--accent);background:none;border:0;padding:8px 0;cursor:pointer;font:inherit}
+.nexdo-policy{max-width:800px;margin:0 auto;padding-block:42px!important;line-height:1.8;min-height:40vh}
+.nexdo-policy h1{font-size:clamp(28px,4vw,45px);color:var(--ink)}
+.nexdo-policy p{color:var(--muted);margin:12px 0 22px}
+.nexdo-cookie-panel[hidden]{display:none!important}
+.nexdo-cookie-panel{position:fixed;inset-inline:16px;bottom:16px;max-width:490px;margin-inline:auto;z-index:2000;padding:18px;border-radius:14px;background:var(--panel,#fff);color:var(--ink,#111);box-shadow:0 8px 40px #0003;border:1px solid var(--line,#ccc)}
+.nexdo-cookie-panel p{font-size:13px;line-height:1.5;margin:8px 0 12px}
+.nexdo-cookie-panel>div{display:flex;gap:9px;flex-wrap:wrap}
+.nexdo-cookie-panel button{flex:1;min-height:44px;border:1px solid var(--line,#888);border-radius:8px;background:transparent;color:var(--ink,#111);font-weight:700;cursor:pointer;padding:8px}
+@media(max-width:800px){.nexdo-footer-layout{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}.nexdo-footer-brand{grid-column:1/-1}.nexdo-footer-bottom{flex-wrap:wrap}.nexdo-footer-layout nav a{font-size:12px}}
