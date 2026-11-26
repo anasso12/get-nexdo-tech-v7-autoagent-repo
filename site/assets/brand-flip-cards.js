@@ -15,7 +15,7 @@ function el(tag,klass,content){
 function brandArt(original){
  const image=original?.cloneNode(true)||document.createElement('img');
  image.removeAttribute('onerror');image.removeAttribute('data-fallback');
- image.className='nexdo-brand-img';image.loading='lazy';image.decoding='async';
+ image.className='nexdo-brand-img';image.loading='lazy';image.decoding='async';image.draggable=false;
  image.setAttribute('alt',lang.image);
  image.addEventListener('error',()=>{image.classList.add('nexdo-brand-missing');}, {once:true});
  return image;

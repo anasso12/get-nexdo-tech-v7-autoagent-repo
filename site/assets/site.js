@@ -53,8 +53,20 @@ function filter(){
    const track=document.createElement('div');track.className='home-category-track';
    track.setAttribute('role','group');track.setAttribute('aria-label',title.textContent);
    for(const c of group)track.append(c);
-   left.addEventListener('click',()=>track.scrollBy({left:-track.clientWidth*.96,behavior:'smooth'}));
-   right.addEventListener('click',()=>track.scrollBy({left:track.clientWidth*.96,behavior:'smooth'}));
+   const advance=direction=>{
+    const first=track.firstElementChild;
+    const gap=parseFloat(getComputedStyle(track).columnGap)||0;
+    const step=first?first.getBoundingClientRect().width+gap:track.clientWidth;
+    track.scrollBy({left:direction*step,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+   };
+   left.addEventListener('click',()=>advance(-1));
+   right.addEventListener('click',()=>advance(1));
+   // Native touch scrolling remains enabled; suppress only the synthetic click after a swipe.
+   let touchStart=null;
+   track.addEventListener('touchstart',e=>{const t=e.touches[0];touchStart=t?{x:t.clientX,y:t.clientY}:null},{passive:true});
+   track.addEventListener('touchmove',e=>{const t=e.touches[0];if(touchStart&&t&&Math.abs(t.clientX-touchStart.x)>9&&Math.abs(t.clientX-touchStart.x)>Math.abs(t.clientY-touchStart.y)){suppressUntil=Date.now()+450}},{passive:true});
+   track.addEventListener('touchend',()=>{touchStart=null},{passive:true});
+   track.addEventListener('touchcancel',()=>{touchStart=null},{passive:true});
    let drag=null,suppressUntil=0;
    track.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button!==0)return;drag={id:e.pointerId,x:e.clientX,left:track.scrollLeft,moved:false}});
    track.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;const delta=e.clientX-drag.x;if(!drag.moved&&Math.abs(delta)>7){drag.moved=true;track.setPointerCapture?.(e.pointerId);track.classList.add('is-dragging')}if(drag.moved){e.preventDefault();track.scrollLeft=drag.left-delta}});

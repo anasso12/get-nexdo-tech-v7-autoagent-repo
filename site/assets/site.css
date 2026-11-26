@@ -39,7 +39,7 @@
 .unlock-action{display:flex;align-items:center;justify-content:center}
 
 /* V5: tap-anywhere cards respond instantly on touch; mouse hover remains intact. */
-.flip-card{cursor:pointer;touch-action:pan-y; -webkit-tap-highlight-color:transparent}
+.flip-card{cursor:pointer;touch-action:pan-x pan-y; -webkit-tap-highlight-color:transparent}
 @media (hover:none), (pointer:coarse){
   .flip-card .flip-shell{transition-duration:.10s;transition-timing-function:ease-out}
   .flip-card:hover .flip-shell{transform:none}
