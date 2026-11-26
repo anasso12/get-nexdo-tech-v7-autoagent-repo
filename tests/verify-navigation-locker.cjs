@@ -77,40 +77,55 @@ for(const [file,route] of [['site/index.html','/index.html'],['site/fr/index.htm
 const css=fs.readFileSync('site/assets/site.css','utf8');
 assert(css.includes('grid-auto-columns:calc((100% - 48px)/4)'), 'Desktop 4-card width missing');
 assert(css.includes('grid-auto-columns:calc((100% - 10px)/2)'), 'Mobile 2-card width missing');
-function cta(file,url,selector,expectedKind,popupAllowed=false){
+function catalogRoute(file,url,selector){
  const dom=page(file,url);
- let launched=null;
- let clonedContext=null;
- dom.window.open=(route)=>{
-  launched=route;
-  if(!popupAllowed)return null;
+ const w=dom.window;
+ let popupCount=0;
+ w.open=()=>{popupCount++;return null};
+ w.eval(gateJS);
+ const el=w.document.querySelector(selector);
+ assert(el,file+' missing catalog action '+selector);
+ const card=el.closest('.flip-card,.v-card');
+ assert(card,file+' action not in catalog card');
+ const detail=card.querySelector('.app-detail-link[href],.v-card-intro h2 a[href],h2 a[href]');
+ assert(detail&&/^\\/(?:fr\\/|ar\\/)?(?:apps|mobile\\/apps|games\\/apps)\\//.test(new URL(detail.href).pathname),file+' missing same-site detail destination');
+ const click=new w.MouseEvent('click',{bubbles:true,cancelable:true,button:0});
+ el.dispatchEvent(click);
+ assert(click.defaultPrevented,file+' must route catalog download internally');
+ assert.equal(popupCount,0,file+' must never open locker from catalog');
+ assert.equal(w.sessionStorage.getItem(KEY),null,file+' must never store download context from catalog');
+ w.close();
+}
+catalogRoute('site/index.html','/index.html','.flip-card .unlock-action');
+catalogRoute('site/fr/index.html','/fr/index.html','.flip-card .unlock-action');
+catalogRoute('site/mobile/index.html','/mobile/','.v-card .v-btn');
+catalogRoute('site/fr/mobile/index.html','/fr/mobile/','.v-card .v-btn');
+catalogRoute('site/games/index.html','/games/','.v-card .v-btn');
+function detailCTA(file,url,platform,kind){
+ const dom=page(file,url),w=dom.window;
+ let opened=null,clonedContext=null;
+ w.open=route=>{
+  opened=route;
   return {opener:{},sessionStorage:{setItem:(k,v)=>{if(k===KEY)clonedContext=JSON.parse(v)}}};
  };
- dom.window.eval(gateJS);
- const d=dom.window.document;
- const button=d.querySelector(selector);
- assert(button,file+' missing CTA selector '+selector);
- const evt=new dom.window.MouseEvent('click',{bubbles:true,cancelable:true,button:0});
- button.dispatchEvent(evt);
- assert(evt.defaultPrevented,file+' failed to intercept CTA');
- const ctx=JSON.parse(dom.window.sessionStorage.getItem(KEY)||'null');
- assert(ctx&&ctx.url.startsWith('https://'),file+' context not stored');
- assert.equal(ctx.kind,expectedKind,file+' wrong type');
- assert(launched&&launched.includes('locker.html?app='),file+' never opened optional locker');
- if(popupAllowed)assert(clonedContext&&clonedContext.url===ctx.url&&clonedContext.popupMode===true,file+' popup lost official context');
- dom.window.close();
- return ctx;
+ w.eval(gateJS);
+ const btn=w.document.querySelector('.nexdo-platform-grid a.nexdo-platform-download[data-platform="'+platform+'"]');
+ assert(btn,file+' missing verified '+platform+' CTA');
+ const clicked=new w.MouseEvent('click',{bubbles:true,cancelable:true,button:0});
+ btn.dispatchEvent(clicked);
+ assert(clicked.defaultPrevented,file+' not gated on app detail');
+ const context=JSON.parse(w.sessionStorage.getItem(KEY)||'null');
+ assert(context&&context.url===btn.href&&context.kind===kind,file+' wrong official URL or app type');
+ assert(opened&&opened.includes('locker.html?app='),file+' did not open optional locker in new tab');
+ assert(clonedContext&&clonedContext.url===btn.href&&clonedContext.popupMode===true,file+' popup context missing');
+ w.close();
+ return context;
 }
-const pc=cta('site/index.html','/index.html','.flip-card .unlock-action','pc',true);
-const pcDetail=cta('site/apps/pake/index.html','/apps/pake/','.detail-buttons [data-download]','pc');
-cta('site/fr/apps/pake/index.html','/fr/apps/pake/','.detail-buttons .back-link','pc');
-cta('site/apps/notion/index.html','/apps/notion/','.detail-content a.detail-secondary:not(.back-link)','pc');
-const mobile=cta('site/mobile/index.html','/mobile/','.v-card .v-btn','mobile',true);
-cta('site/fr/mobile/index.html','/fr/mobile/','.v-card .v-btn','mobile');
-cta('site/mobile/apps/wechat-414478124/index.html','/mobile/apps/wechat-414478124/','.v-detail .v-primary','mobile');
-const games=cta('site/games/index.html','/games/','.v-card .v-btn','game');
-const browserGame=cta('site/games/apps/dream-arcade-demo-ritrls/index.html','/games/apps/dream-arcade-demo-ritrls/','.v-detail .v-primary','game');
-assert(browserGame.url.includes('github.io'));
+const pc=detailCTA('site/apps/blender/index.html','/apps/blender/','windows','pc');
+detailCTA('site/fr/apps/blender/index.html','/fr/apps/blender/','linux','pc');
+const mobile=detailCTA('site/mobile/apps/whatsapp-310633997/index.html','/mobile/apps/whatsapp-310633997/','ios','mobile');
+detailCTA('site/mobile/apps/whatsapp-310633997/index.html','/mobile/apps/whatsapp-310633997/','android','mobile');
+const browserGame=detailCTA('site/games/apps/candywrapper-harmonyhoney/index.html','/games/apps/candywrapper-harmonyhoney/','browser','game');
 for(const [loc,context] of [['en',pc],['fr',mobile],['ar',browserGame]]){
  const prefix=loc==='en'?'':loc+'/';
  const path='site/'+prefix+'locker.html';
@@ -137,4 +152,4 @@ noSelection.window.eval(lockerJS);
 assert(noSelection.window.document.getElementById('official-continue').hidden,'Missing selection must never redirect');
 noSelection.window.close();
 assert.deepEqual(errors,[],'Unexpected DOM errors');
-console.log('PASS: 14 localized navigation routes, single download CTA, automatic optional locker in new tab, official same-tab link and one-button blocked-popup fallback.');
+console.log('PASS: catalog actions go to internal app detail with no locker; only verified app detail platform badges open optional locker in new tab and official source in the original tab.');
