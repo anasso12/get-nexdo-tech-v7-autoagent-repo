@@ -131,7 +131,10 @@ def run():
         related=build_section(soup,app,choices)
         main=soup.select_one('main')
         if not main:continue
-        if app['kind']!='pc':
+        primary=main.select_one('.nexdo-detail-primary')
+        if primary:
+            primary.append(related)
+        elif app['kind']!='pc':
             article=main.select_one('.v-article')
             if article:article.insert_after(related)
             else:main.append(related)

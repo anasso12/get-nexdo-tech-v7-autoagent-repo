@@ -193,6 +193,64 @@ def enhance_editorial(soup,main,index,lang):
             official['class']=list(dict.fromkeys(official.get('class',[])+['nexdo-editorial-official']))
         section['class']=list(dict.fromkeys(section.get('class',[])+['nexdo-editorial-grid']))
 
+RECENT_LABELS={
+'en':('Recent apps','View all'),
+'fr':('Applications récentes','Tout voir'),
+'ar':('أحدث التطبيقات','عرض الكل')
+}
+def detail_recent_sidebar(soup,main,lang,current,featured,rows,ratings):
+    kind='mobile' if current.startswith('/mobile/') else 'games' if current.startswith('/games/') else 'pc'
+    prefix='' if lang=='en' else '/'+lang
+    related=main.select_one('.detail-related,.v-related')
+    layout=main.select_one('.nexdo-detail-layout')
+    article=main.select_one('.detail-copy,.v-article')
+    if not article:return
+    if not layout:
+        layout=main.select_one('.detail-content')
+        if not layout:
+            layout=soup.new_tag('div')
+            article.insert_before(layout)
+        layout['class']=list(dict.fromkeys(layout.get('class',[])+['nexdo-detail-layout']))
+    primary=layout.select_one(':scope > .nexdo-detail-primary')
+    if not primary:
+        primary=soup.new_tag('div',attrs={'class':'nexdo-detail-primary'})
+        layout.insert(0,primary)
+    if article.parent is not primary:primary.append(article.extract())
+    if related and related.parent is not primary:primary.append(related.extract())
+    column=layout.select_one(':scope > .nexdo-detail-side-column')
+    if not column:
+        column=soup.new_tag('div',attrs={'class':'nexdo-detail-side-column'})
+        layout.append(column)
+    verification=layout.select_one('.detail-aside')
+    if verification and verification.parent is not column:column.insert(0,verification.extract())
+    for old in column.select('.nexdo-detail-recent'):old.decompose()
+    recent=soup.new_tag('aside',attrs={'class':'nexdo-detail-recent','aria-label':RECENT_LABELS[lang][0]})
+    title=soup.new_tag('h2');title.string=RECENT_LABELS[lang][0];recent.append(title)
+    listing=soup.new_tag('div',attrs={'class':'nexdo-detail-recent-list'})
+    # Most recent published apps in the same vertical first, then other recent apps.
+    ordered=sorted(featured,key=lambda item:item.get('category')!=kind)
+    seen={canonical(current)}
+    for item in ordered:
+        href=item.get('href','');key=canonical(href)
+        if key in seen or not href.startswith('/') or not item.get('image'):continue
+        if not (SITE/href.strip('/')/'index.html').is_file():continue
+        seen.add(key)
+        a=soup.new_tag('a',href=href,attrs={'class':'nexdo-sidebar-app nexdo-recent-app'})
+        img=soup.new_tag('img',attrs={'src':item['image'],'alt':'','loading':'lazy','decoding':'async','width':'64','height':'64','referrerpolicy':'no-referrer'})
+        copy=soup.new_tag('div',attrs={'class':'nexdo-sidebar-copy'})
+        name=soup.new_tag('strong');name.string=item['name'];copy.append(name)
+        record=rows.get(key,{})
+        desc=record.get('description','') if lang=='en' else ''
+        if isinstance(desc,str) and desc.strip():
+            p=soup.new_tag('p');p.string=desc[:120].rsplit(' ',1)[0]+'…' if len(desc)>120 else desc;copy.append(p)
+        copy.append(badge(soup,href,lang,ratings))
+        a.append(img);a.append(copy);listing.append(a)
+        if len(listing.find_all('a',recursive=False))>=20:break
+    if not listing.contents:return
+    recent.append(listing)
+    more=soup.new_tag('a',href=prefix+{'pc':'/latest/','mobile':'/mobile/','games':'/games/'}[kind],attrs={'class':'nexdo-recent-more'})
+    more.string=RECENT_LABELS[lang][1]+' →';recent.append(more);column.append(recent)
+
 def run():
     rows=records();ratings=refresh(rows)
     # Reuse the same locale-specific featured selection generated for the homepage.
@@ -237,6 +295,7 @@ def run():
         if detail:
             heading=main.select_one('.detail-hero h1,.v-detail h1')
             if heading:heading.insert_after(badge(soup,'/'+path.removesuffix('index.html'),lang,ratings,True))
+            detail_recent_sidebar(soup,main,lang,'/'+path.removesuffix('index.html'),featured.get(lang,[]),rows,ratings)
         for card in main.select('.detail-related-card[href],.v-related-card[href]'):
             card.append(badge(soup,card['href'],lang,ratings))
         if listing and not home:

@@ -747,3 +747,41 @@ html[data-theme] body .nexdo-prefooter-faq{
 html[data-theme] body .nexdo-prefooter-faq h2{color:var(--ink)!important;font-size:clamp(22px,2.25vw,30px)!important;line-height:1.25;margin:8px 0 14px!important}
 html[data-theme] body .nexdo-prefooter-faq .kicker{color:var(--accent)!important}
 @media(max-width:690px){html[data-theme] body .nexdo-prefooter-faq{width:calc(100% - 28px)!important;padding-block:22px 26px!important}}
+
+/* V54: recent published apps alongside every app detail guide and related apps. */
+html[data-theme] body main .nexdo-detail-layout{
+ display:grid!important;grid-template-columns:minmax(0,1.6fr) minmax(230px,.75fr);gap:clamp(18px,3vw,36px);
+ align-items:start;margin-top:30px;min-width:0;
+}
+html[data-theme] body main .nexdo-detail-primary,
+html[data-theme] body main .nexdo-detail-side-column{min-width:0;width:100%;max-width:100%}
+html[data-theme] body main .nexdo-detail-side-column{display:flex;flex-direction:column;gap:22px;align-self:stretch}
+html[data-theme] body main .nexdo-detail-side-column .detail-aside{width:100%;box-sizing:border-box;background:var(--panel)!important;border-color:var(--line)!important;color:var(--ink)!important}
+html[data-theme] body main .nexdo-detail-side-column .detail-aside h2{color:var(--ink)!important}
+html[data-theme] body main .nexdo-detail-side-column .detail-aside :is(p,dt){color:var(--muted)!important}
+html[data-theme] body main .nexdo-detail-side-column .detail-aside a{color:var(--accent)!important}
+html[data-theme] body main .nexdo-detail-primary .v-article{margin-top:0!important;grid-template-columns:minmax(0,1fr)}
+html[data-theme] body main .nexdo-detail-recent{background:none!important;border:0!important;box-shadow:none!important;min-width:0;padding:0!important}
+html[data-theme] body main .nexdo-detail-recent h2{font-size:clamp(18px,1.65vw,23px)!important;color:var(--ink)!important;margin:0 0 12px!important}
+html[data-theme] body main .nexdo-detail-recent-list{display:flex;flex-direction:column;min-width:0}
+html[data-theme] body main .nexdo-detail-recent .nexdo-recent-app{
+ display:flex!important;align-items:center;min-width:0;gap:12px;padding:10px 0!important;
+ background:none!important;border:0!important;border-bottom:1px solid var(--line)!important;box-shadow:none!important;border-radius:0!important;
+}
+html[data-theme] body main .nexdo-detail-recent .nexdo-recent-app img{width:60px!important;height:60px!important;flex:none;object-fit:contain!important;border-radius:10px!important}
+html[data-theme] body main .nexdo-detail-recent .nexdo-sidebar-copy{min-width:0}
+html[data-theme] body main .nexdo-detail-recent .nexdo-sidebar-copy strong{
+ color:var(--ink)!important;font-size:13px!important;line-height:1.4;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;
+}
+html[data-theme] body main .nexdo-detail-recent .nexdo-sidebar-copy p{color:var(--muted)!important;font-size:11px!important}
+html[data-theme] body main .nexdo-detail-recent .nexdo-recent-more{display:inline-block;color:var(--accent)!important;font-size:13px;font-weight:700;margin-top:12px}
+html[data-theme] body main .nexdo-detail-recent .nexdo-recent-app:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:960px){
+ html[data-theme] body main .nexdo-detail-layout{grid-template-columns:minmax(0,1fr);gap:24px;margin-top:20px}
+ html[data-theme] body main .nexdo-detail-side-column{gap:18px}
+ html[data-theme] body main .nexdo-detail-recent-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+ html[data-theme] body main .nexdo-detail-recent .nexdo-recent-app{gap:7px;padding:8px 0!important}
+ html[data-theme] body main .nexdo-detail-recent .nexdo-recent-app img{width:44px!important;height:44px!important}
+ html[data-theme] body main .nexdo-detail-recent .nexdo-sidebar-copy strong{font-size:11px!important}
+ html[data-theme] body main .nexdo-detail-recent .nexdo-sidebar-copy p{-webkit-line-clamp:1;font-size:10px!important}
+}

@@ -45,6 +45,20 @@ for(const path of ['/security-tools.html','/productivity-apps.html','/creative-s
  }
  await page.goto('http://127.0.0.1:8765/');await page.locator('.nexdo-featured-direct .nexdo-app-rating').first().waitFor();assert.equal(await page.locator('.nexdo-category-sidebar').count(),0);
  const link=await page.locator('.nexdo-featured-direct').first().getAttribute('href');await page.goto('http://127.0.0.1:8765'+link);await page.locator('h1 + .nexdo-app-rating').waitFor();
+ for(const detailLink of ['/apps/lobsterai/',...await (async()=>{await page.goto('http://127.0.0.1:8765/');return page.locator('.nexdo-featured-row[data-category="mobile"] a.nexdo-featured-direct,.nexdo-featured-row[data-category="games"] a.nexdo-featured-direct').evaluateAll(els=>[...new Map(els.map(a=>[a.closest('[data-category]').dataset.category,a.getAttribute('href')])).values()])})()]){
+  await page.goto('http://127.0.0.1:8765'+detailLink);
+  const recent=page.locator('.nexdo-detail-recent');await recent.waitFor();
+  assert.equal(await recent.count(),1);
+  for(const theme of ['light','dark']){
+   await page.evaluate(t=>document.documentElement.dataset.theme=t,theme);
+   const r=await recent.evaluate(e=>{
+    const layout=e.closest('.nexdo-detail-layout'),p=layout.querySelector('.nexdo-detail-primary'),side=layout.querySelector('.nexdo-detail-side-column'),a=p.getBoundingClientRect(),b=side.getBoundingClientRect();
+    return {count:e.querySelectorAll('.nexdo-recent-app').length,all:[...e.querySelectorAll('.nexdo-recent-app')].map(a=>({href:new URL(a.href).pathname,img:a.querySelector('img')?.getAttribute('src'),rating:!!a.querySelector('.nexdo-app-rating')})),right:b.left>=a.right-2,below:b.top>=a.bottom-2,related:!!p.querySelector('.detail-related,.v-related'),overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+1};
+   });
+   assert(r.count>=8&&r.count<=20,JSON.stringify(r));assert(r.all.every(a=>a.href!==detailLink&&a.img&&a.rating));assert.equal(new Set(r.all.map(a=>a.href)).size,r.count);
+   assert(r.related&&!r.overflow,JSON.stringify(r));assert(mobile?r.below:r.right,JSON.stringify(r));
+  }
+ }
  await ctx.close();
 }console.log('Flat rectangular directory tiles, four desktop columns, two mobile visible, ten per swipe row, footer sidebar and ratings verified');
 }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
