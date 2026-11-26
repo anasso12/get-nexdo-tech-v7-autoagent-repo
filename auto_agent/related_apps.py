@@ -58,7 +58,8 @@ def metadata(file,locale,kind,tags):
     if kind=='pc':
         name=re.split(r'(?:Download|Télécharger|تحميل)',name,maxsplit=1)[0].strip() or name
         image=area.select_one('.detail-media > img')
-        breadcrumb=soup.select_one('.detail-crumbs a[href$=".html"]')
+        breadcrumbs=soup.select('.detail-crumbs a[href$=".html"]')
+        breadcrumb=breadcrumbs[-1] if breadcrumbs else None
         cat=breadcrumb.get('href','') if breadcrumb else ''
         description=area.select_one('.detail-lead')
     else:
