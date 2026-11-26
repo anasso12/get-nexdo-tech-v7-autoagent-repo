@@ -125,6 +125,10 @@ def run_pc(soup,locale):
     if not main:return False
     name=hero.select_one('h1')
     name=(name.get_text(' ',strip=True).split('Download')[0].split('Télécharger')[0].strip() if name else 'Application')
+    current=main.select_one('.nexdo-platform-grid')
+    if current:
+        links=[(a.get('data-platform'),a.get('href')) for a in current.select('a.nexdo-platform-download[data-platform][href]')]
+        return create_grid(soup,name,locale,links,main)
     official=main.select_one('a.back-link[href]')
     if not official or not valid_https(official['href']):return False
     url=official['href']
@@ -148,6 +152,11 @@ def run_vertical(soup,locale):
     h1=section.select_one('h1')
     if not h1:return False
     name=h1.get_text(' ',strip=True)
+    target=section.find_all('div',recursive=False)[-1]
+    current=target.select_one('.nexdo-platform-grid')
+    if current:
+        links=[(a.get('data-platform'),a.get('href')) for a in current.select('a.nexdo-platform-download[data-platform][href]')]
+        return create_grid(soup,name,locale,links,target)
     action=section.select_one('a.v-primary[href], a.v-btn[href]')
     if not action or not valid_https(action['href']):return False
     url=action['href'];host=urlparse(url).hostname.lower()
