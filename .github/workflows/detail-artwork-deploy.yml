@@ -79,16 +79,22 @@ jobs:
           ]
           for filename,count,want in examples:
             page=BeautifulSoup(Path(filename).read_text(encoding='utf-8'),'html.parser')
-            art=page.select_one('.detail-hero > .detail-media.nexdo-download-below-art, .v-detail > .v-detail-image.nexdo-download-below-art')
-            assert art is not None,('store badges not under image',filename)
-            grid=art.select_one(':scope > .nexdo-platform-grid')
-            assert grid is not None,('store badges absent under image',filename)
-            assert art.find('img') is not None,('app image missing',filename)
-            assert page.select_one('.detail-buttons > .nexdo-platform-grid, .v-detail > div:not(.v-detail-image) > .nexdo-platform-grid') is None,('old buttons above title',filename)
-            buttons=grid.select('a.nexdo-platform-download[data-nexdo-official][href]')
-            got={a['data-platform'] for a in buttons}
-            assert len(buttons)==count and got==want,(filename,got,want)
-            assert all(a['href'].startswith('https://') for a in buttons)
+            area=page.select_one('.detail-hero,.v-detail')
+            art=area.select_one('.detail-media.nexdo-download-below-art,.v-detail-image.nexdo-download-below-art')
+            assert art is not None and art.find('img') is not None,('app image missing',filename)
+            grid=area.select_one('.nexdo-platform-grid')
+            assert grid is not None,('missing platform grid',filename)
+            actions=grid.select('a.nexdo-platform-download[data-platform][href]')
+            got={a['data-platform'] for a in actions if a.has_attr('data-nexdo-official')}
+            assert len(got)==count and got==want,(filename,got,want)
+            assert all(a['href'].startswith('https://') for a in actions)
+            if len(actions)<=2:
+              assert grid.parent is art,('two buttons must be below image',filename)
+            else:
+              assert 'nexdo-download-after-description' in grid.get('class',[]),('three+ buttons must be below description',filename)
+              prev=grid.find_previous_sibling()
+              assert prev is not None and 'lead' in ' '.join(prev.get('class',[])),('buttons not immediately after description',filename)
+            assert page.select_one('.detail-buttons > .nexdo-platform-grid') is None,('old buttons in toolbar',filename)
           css=Path('site/assets/platform-downloads.css').read_text(encoding='utf-8')
           assert 'data-count="3"' in css and 'repeat(3,minmax(0,1fr))' in css
           assert 'data-count="4"' in css and 'repeat(2,minmax(0,1fr))' in css
@@ -176,7 +182,7 @@ jobs:
           grep -q 'grid-template-columns' /tmp/nexdo-detail.css
           curl -fsSL --max-time 35 -o /tmp/nexdo-platform.css 'https://get.nexdo.tech/assets/platform-downloads.css'
           grep -q 'nexdo-platform-grid' /tmp/nexdo-platform.css
-          grep -q 'nexdo-platform-grid' /tmp/nexdo-blender.html
+          grep -q 'nexdo-download-after-description' /tmp/nexdo-blender.html
           grep -q 'data-platform="windows"' /tmp/nexdo-blender.html
           grep -q 'data-platform="linux"' /tmp/nexdo-blender.html
           grep -q 'data-platform="android"' /tmp/nexdo-whatsapp.html
