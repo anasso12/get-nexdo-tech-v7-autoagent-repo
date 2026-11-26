@@ -813,3 +813,6 @@ html[data-theme] body main .nexdo-detail-recent .nexdo-recent-app:focus-visible{
  html[data-theme] body main .nexdo-detail-recent .nexdo-sidebar-copy strong{font-size:11px!important}
  html[data-theme] body main .nexdo-detail-recent .nexdo-sidebar-copy p{-webkit-line-clamp:1;font-size:10px!important}
 }
+
+/* Hide visible app breadcrumbs across locales while retaining structured data. */
+main :is(.detail-crumbs,.v-crumb){display:none!important}
