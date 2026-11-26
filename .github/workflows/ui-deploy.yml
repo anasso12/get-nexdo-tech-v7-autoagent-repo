@@ -98,6 +98,8 @@ jobs:
                   grep -q 'internalAppPage(card)' /tmp/nexdo-live-gate.js
                   curl -fsSL --max-time 25 -o /tmp/nexdo-live-legacy.js "https://get.nexdo.tech/assets/downloads-v4.js"
                   grep -q 'navigate(url.href)' /tmp/nexdo-live-legacy.js
+                  grep -Fq "const button=el('a','nexdo-flip-download'" /tmp/nexdo-live-flip.js
+                  grep -Fq "return el.matches('a.nexdo-platform-download" /tmp/nexdo-live-gate.js
                   echo "Live catalog-to-detail and detail-only locker flows verified."
                   exit 0
                 fi
