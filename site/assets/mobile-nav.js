@@ -1,4 +1,4 @@
-/* GET.NEXDO V13 — shared premium header and compact responsive dropdowns. */
+/* NEXDO V13 — shared premium header and compact responsive dropdowns. */
 (()=>{'use strict';
 if(window.__nexdoMobileNavReady)return;
 const header=document.querySelector('.header');
@@ -28,9 +28,9 @@ const syncHeader=()=>header.classList.toggle('nexdo-header-scrolled',window.scro
 window.addEventListener('scroll',syncHeader,{passive:true});syncHeader();
 const locale=['fr','ar'].includes((document.documentElement.lang||'en').slice(0,2))?document.documentElement.lang.slice(0,2):'en';
 const words={
- en:{menu:'Menu',close:'Close menu',language:'Language',explore:'Explore GET.NEXDO',categories:'Categories',pc:'PC Apps',mobile:'Mobile Apps',games:'Games',latest:'Latest PC',security:'Security',productivity:'Productivity',creative:'Creative',utilities:'Utilities',developer:'Developer',disclosure:'About & Disclosure',browse:'Browse software and tools'},
- fr:{menu:'Menu',close:'Fermer le menu',language:'Langue',explore:'Explorer GET.NEXDO',categories:'Catégories',pc:'Applications PC',mobile:'Applications mobiles',games:'Jeux',latest:'Nouveautés PC',security:'Sécurité',productivity:'Productivité',creative:'Création',utilities:'Utilitaires',developer:'Développement',disclosure:'À propos et mentions',browse:'Parcourir les logiciels'},
- ar:{menu:'القائمة',close:'إغلاق القائمة',language:'اللغة',explore:'استكشف GET.NEXDO',categories:'الأقسام',pc:'برامج الكمبيوتر',mobile:'تطبيقات الجوال',games:'الألعاب',latest:'أحدث برامج الكمبيوتر',security:'الأمان',productivity:'الإنتاجية',creative:'الإبداع',utilities:'الأدوات',developer:'البرمجة',disclosure:'حول الموقع والإفصاح',browse:'تصفح البرامج والأدوات'}
+ en:{menu:'Menu',close:'Close menu',language:'Language',explore:'Explore NEXDO',categories:'Categories',pc:'PC Apps',mobile:'Mobile Apps',games:'Games',latest:'Latest PC',security:'Security',productivity:'Productivity',creative:'Creative',utilities:'Utilities',developer:'Developer',disclosure:'About & Disclosure',browse:'Browse software and tools'},
+ fr:{menu:'Menu',close:'Fermer le menu',language:'Langue',explore:'Explorer NEXDO',categories:'Catégories',pc:'Applications PC',mobile:'Applications mobiles',games:'Jeux',latest:'Nouveautés PC',security:'Sécurité',productivity:'Productivité',creative:'Création',utilities:'Utilitaires',developer:'Développement',disclosure:'À propos et mentions',browse:'Parcourir les logiciels'},
+ ar:{menu:'القائمة',close:'إغلاق القائمة',language:'اللغة',explore:'استكشف NEXDO',categories:'الأقسام',pc:'برامج الكمبيوتر',mobile:'تطبيقات الجوال',games:'الألعاب',latest:'أحدث برامج الكمبيوتر',security:'الأمان',productivity:'الإنتاجية',creative:'الإبداع',utilities:'الأدوات',developer:'البرمجة',disclosure:'حول الموقع والإفصاح',browse:'تصفح البرامج والأدوات'}
 };
 const w=words[locale];
 const primary=[['mobile','/mobile/'],['games','/games/'],['latest','/latest/']];

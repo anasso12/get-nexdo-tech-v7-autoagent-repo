@@ -35,7 +35,7 @@ function filter(){
    const head=document.createElement('div');head.className='home-category-heading';
    const heading=document.createElement('div');heading.className='home-category-heading-text';
    const eyebrow=document.createElement('span');eyebrow.className='home-category-eyebrow';
-   eyebrow.textContent='GET.NEXDO / '+cat.toUpperCase();
+   eyebrow.textContent='NEXDO / '+cat.toUpperCase();
    const title=document.createElement('h3');title.textContent=meta[lang]||meta.en;
    const count=document.createElement('span');count.className='home-category-count';
    count.textContent=String(group.length).padStart(2,'0');
@@ -118,7 +118,7 @@ $('verifyAction')?.addEventListener('click',async()=>{if(!CONFIG.live||!CONFIG.v
 if($('year'))$('year').textContent=new Date().getFullYear();
 })();
 
-// GET.NEXDO V3 locale-aware text and progressive title typewriter.
+// NEXDO V3 locale-aware text and progressive title typewriter.
 (()=>{'use strict';
 const b=document.body,lang=document.documentElement.lang||'en';
 const i18n=JSON.parse(b.getAttribute('data-js-text')||'[]');

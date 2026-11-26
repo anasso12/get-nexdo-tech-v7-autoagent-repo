@@ -50,6 +50,148 @@ PAGES={
 }
 def path(lang,slug):return ('/' +lang if lang!='en' else '')+'/'+slug+'.html'
 def esc(x):return html.escape(x,quote=True)
+POLICY_EXTRA = {
+  "about": [
+    [
+      "What you can find",
+      "Browse PC tools, mobile apps and games by category. Listings bring together platform information and links to original sources; compare requirements and prices before choosing."
+    ],
+    [
+      "Ce que vous trouverez",
+      "Parcourez les logiciels PC, applications mobiles et jeux par catégorie. Comparez les plateformes, les exigences et les tarifs à partir des sources officielles."
+    ],
+    [
+      "ماذا ستجد",
+      "تصفح برامج الكمبيوتر وتطبيقات الهاتف والألعاب حسب الفئة. قارن المنصات والمتطلبات والأسعار بالرجوع إلى المصادر الرسمية."
+    ]
+  ],
+  "help": [
+    [
+      "Before installing",
+      "Check the publisher name, supported operating system, permissions and license. On the official store or developer site, follow its instructions. If a partner tab appears, it is separate from the official download; you may close it."
+    ],
+    [
+      "Avant l’installation",
+      "Vérifiez l’éditeur, le système compatible, les autorisations et la licence. Suivez les instructions de la boutique ou du développeur. Une éventuelle offre partenaire est distincte du téléchargement officiel et peut être fermée."
+    ],
+    [
+      "قبل التثبيت",
+      "تحقق من الناشر ونظام التشغيل والأذونات والترخيص. اتبع إرشادات المتجر أو المطور. إذا ظهرت نافذة عرض شريك فهي منفصلة عن التنزيل الرسمي ويمكن إغلاقها."
+    ]
+  ],
+  "contact": [
+    [
+      "What to include",
+      "For a broken link, include the listing URL and the platform selected. For a correction, describe the inaccurate detail and provide an official source if possible. For a privacy request, state the right you wish to exercise; avoid sending unnecessary personal data."
+    ],
+    [
+      "Informations à fournir",
+      "Pour un lien cassé, indiquez l’URL et la plateforme. Pour une correction, précisez l’erreur et une source officielle si possible. Pour une demande de confidentialité, précisez votre droit sans transmettre de données inutiles."
+    ],
+    [
+      "المعلومات المطلوبة",
+      "للإبلاغ عن رابط معطل أرسل رابط الصفحة والمنصة. للتصحيح حدد الخطأ وأرفق مصدرا رسميا إن أمكن. لطلبات الخصوصية حدد الحق المطلوب دون إرسال بيانات شخصية غير ضرورية."
+    ]
+  ],
+  "editorial-policy": [
+    [
+      "Sources and limitations",
+      "Listings may be generated automatically using public publisher information. A listing is not proof of hands-on testing or an endorsement. Where available, consult the original source for release dates, supported platforms and current pricing. Corrections can be submitted by email."
+    ],
+    [
+      "Sources et limites",
+      "Les fiches peuvent être générées automatiquement à partir de sources publiques des éditeurs. Elles ne prouvent ni un test pratique ni une recommandation. Consultez les sources originales pour les versions, plateformes et prix. Les corrections peuvent être envoyées par courriel."
+    ],
+    [
+      "المصادر والحدود",
+      "قد تُنشأ الصفحات آليا من معلومات الناشرين العامة. لا يعني الإدراج إجراء اختبار عملي أو توصية. راجع المصدر الأصلي للإصدارات والمنصات والأسعار وأرسل التصحيحات بالبريد."
+    ]
+  ],
+  "privacy-policy": [
+    [
+      "Advertising and third-party data",
+      "If advertising services such as Google AdSense are enabled, third parties may use cookies, web beacons, IP addresses and other identifiers to serve or measure ads, subject to applicable consent requirements. Google explains its use of partner-site data at policies.google.com/technologies/partner-sites. You can use cookie preferences and contact us about applicable privacy rights."
+    ],
+    [
+      "Publicité et données de tiers",
+      "Si des services publicitaires comme Google AdSense sont activés, des tiers peuvent utiliser cookies, balises web, adresses IP et autres identifiants pour diffuser ou mesurer les annonces, selon les exigences de consentement applicables. Google explique cet usage sur policies.google.com/technologies/partner-sites. Gérez vos préférences et contactez-nous pour vos droits."
+    ],
+    [
+      "الإعلانات وبيانات الأطراف الثالثة",
+      "عند تفعيل خدمات إعلانية مثل Google AdSense قد تستخدم أطراف ثالثة ملفات تعريف الارتباط وإشارات الويب وعناوين IP ومعرفات أخرى لعرض الإعلانات وقياسها وفق متطلبات الموافقة. يشرح Google استخدام البيانات على policies.google.com/technologies/partner-sites. يمكنك إدارة تفضيلاتك والتواصل بشأن حقوقك."
+    ]
+  ],
+  "terms": [
+    [
+      "Third-party downloads",
+      "Software agreements are between you and the relevant publisher or store. Check the current license and avoid unauthorized copies. Do not use automated requests to disrupt the directory or impersonate the site."
+    ],
+    [
+      "Téléchargements tiers",
+      "Les contrats logiciels relèvent de l’éditeur ou de la boutique. Vérifiez la licence et évitez les copies non autorisées. N’utilisez pas de requêtes automatisées pour perturber le site ni usurper son identité."
+    ],
+    [
+      "تنزيلات الأطراف الثالثة",
+      "تخضع اتفاقيات البرامج للناشر أو المتجر. تحقق من الترخيص وتجنب النسخ غير المصرح بها. لا تستخدم الطلبات الآلية لتعطيل الموقع أو انتحال هويته."
+    ]
+  ],
+  "cookie-policy": [
+    [
+      "Managing your choices",
+      "Use Cookie preferences in the footer to change your selection. Browser settings can remove stored data. If advertising is enabled, additional consent controls may be required in certain regions; this policy does not certify compliance."
+    ],
+    [
+      "Gestion des choix",
+      "Utilisez les préférences de cookies du pied de page pour modifier votre choix. Le navigateur permet de supprimer les données stockées. Si la publicité est activée, des contrôles supplémentaires peuvent être requis selon la région."
+    ],
+    [
+      "إدارة اختياراتك",
+      "استخدم تفضيلات الكوكيز في التذييل لتعديل اختيارك. يمكنك حذف البيانات المخزنة من إعدادات المتصفح. قد تتطلب الإعلانات عند تفعيلها أدوات موافقة إضافية حسب المنطقة."
+    ]
+  ],
+  "disclosure": [
+    [
+      "Recognizing partner offers",
+      "An offer may involve a separate third-party website, its own eligibility rules and compensation to NEXDO. Do not confuse an offer with the software itself. You can decline the offer and use the official publisher destination. Never provide sensitive information unless you trust the provider."
+    ],
+    [
+      "Identifier les offres partenaires",
+      "Une offre peut mener vers un site tiers avec ses propres conditions et une rémunération pour NEXDO. Elle est distincte du logiciel. Vous pouvez la refuser et utiliser la destination officielle. Ne transmettez pas de données sensibles à un prestataire non fiable."
+    ],
+    [
+      "تمييز عروض الشركاء",
+      "قد يؤدي العرض إلى موقع طرف ثالث بشروط خاصة وتعويض لـ NEXDO. العرض منفصل عن البرنامج ويمكن رفضه واستخدام وجهة الناشر الرسمية. لا تقدم معلومات حساسة لمزود غير موثوق."
+    ]
+  ],
+  "copyright": [
+    [
+      "How to submit a notice",
+      "Email the exact page URL, identify the protected material and explain your authority and requested action. Include a reply address. Avoid sending unrelated personal documents; additional evidence may be requested if necessary."
+    ],
+    [
+      "Envoyer un signalement",
+      "Envoyez par courriel l’URL exacte, identifiez le contenu protégé, précisez votre qualité et l’action demandée. Ajoutez une adresse de réponse. Évitez les documents personnels sans rapport."
+    ],
+    [
+      "إرسال إشعار",
+      "أرسل الرابط الدقيق وحدد المادة المحمية وصفة مقدم الطلب والإجراء المطلوب وعنوانا للرد. تجنب المستندات الشخصية غير المرتبطة بالطلب."
+    ]
+  ],
+  "disclaimer": [
+    [
+      "Making informed decisions",
+      "Verify the publisher’s current instructions and system requirements. Scan downloaded files using reputable security tools and review permissions before installing. External content may change without notice."
+    ],
+    [
+      "Décisions éclairées",
+      "Vérifiez les instructions et exigences actuelles de l’éditeur. Analysez les fichiers avec des outils de sécurité fiables et examinez les autorisations avant installation. Les contenus externes peuvent évoluer."
+    ],
+    [
+      "اتخاذ قرار واع",
+      "تحقق من تعليمات الناشر ومتطلبات النظام الحالية. افحص الملفات بأدوات أمان موثوقة وراجع الأذونات قبل التثبيت. قد يتغير المحتوى الخارجي دون إشعار."
+    ]
+  ]
+}
 def policy_navigation(lang,slug):
     i=LOCALES.index(lang)
     label=('Related information','Informations utiles','معلومات ذات صلة')[i]
@@ -62,7 +204,10 @@ def prepare():
             alternatives=''.join(f'<link rel="alternate" hreflang="{l}" href="{BASE+path(l,slug)}">' for l in LOCALES)+f'<link rel="alternate" hreflang="x-default" href="{BASE+path("en",slug)}">'
             langs=''.join(f'<a lang="{l}" href="{path(l,slug)}">{l.upper()}</a>' for l in LOCALES)
             links=f'<a href="{prefix}/contact.html">{esc(PAGES["contact"][i][0])}</a>' if slug!='contact' else f'<a href="{CONTACT}">contact@nexdo.tech</a>'
-            page=f'<!doctype html><html lang="{lang}" dir="{"rtl" if lang=="ar" else "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | NEXDO</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{BASE+path(lang,slug)}">{alternatives}<link rel="stylesheet" href="/assets/site.css"><link rel="icon" href="/assets/favicon.svg"></head><body><header class="header"><nav class="wrap nav"><a class="brand" href="{prefix}/"><span class="brand-word"><span class="brand-hot">NEXDO</span><small>.TECH</small></span></a><div class="navlinks"></div><div class="lang-switch">{langs}</div></nav></header><main class="wrap legal nexdo-policy" id="main"><div class="nexdo-policy-intro"><h1>{esc(title)}</h1><p>{esc(desc)}</p></div><article class="nexdo-policy-content"><h2>{esc(heading)}</h2><p>{esc(body)}</p><p>{links}</p></article>{policy_navigation(lang,slug)}</main><footer class="footer"></footer><script defer src="/assets/mobile-nav.js"></script><script defer src="/assets/download-gate.js"></script></body></html>'
+            extra_heading,extra_body=POLICY_EXTRA[slug][i]
+            google_link='<p><a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">Google — partner-site data</a></p>' if slug=='privacy-policy' else ''
+            email_link=f'<p class="nexdo-policy-email"><a href="{CONTACT}">contact@nexdo.tech</a></p>'
+            page=f'<!doctype html><html lang="{lang}" dir="{"rtl" if lang=="ar" else "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | NEXDO</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{BASE+path(lang,slug)}">{alternatives}<link rel="stylesheet" href="/assets/site.css"><link rel="icon" href="/assets/favicon.svg"></head><body><header class="header"><nav class="wrap nav"><a class="brand" href="{prefix}/"><span class="brand-word"><span class="brand-hot">NEXDO</span><small>.TECH</small></span></a><div class="navlinks"></div><div class="lang-switch">{langs}</div></nav></header><main class="wrap legal nexdo-policy" id="main"><div class="nexdo-policy-intro"><h1>{esc(title)}</h1><p>{esc(desc)}</p></div><article class="nexdo-policy-content"><h2>{esc(heading)}</h2><p>{esc(body)}</p><section class="nexdo-policy-section"><h2>{esc(extra_heading)}</h2><p>{esc(extra_body)}</p>{google_link}</section><div class="nexdo-policy-actions">{email_link}<p>{links if slug!="contact" else ""}</p></div></article>{policy_navigation(lang,slug)}</main><footer class="footer"></footer><script defer src="/assets/mobile-nav.js"></script><script defer src="/assets/download-gate.js"></script></body></html>'
             p=SITE/path(lang,slug).strip('/');p.parent.mkdir(exist_ok=True,parents=True);p.write_text(page,encoding='utf-8')
 HOME_FAQ_EXTRA = [
   [

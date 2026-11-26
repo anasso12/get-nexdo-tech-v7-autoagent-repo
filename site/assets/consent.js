@@ -4,7 +4,7 @@ const t=({en:['Cookie preferences','Allow optional measurement and marketing tag
 let choice=null;try{choice=localStorage.getItem(key)}catch{}
 function activate(){for(const old of document.querySelectorAll('script[data-nexdo-consent-tag]')){if(old.dataset.loaded)continue;old.dataset.loaded='1';const s=document.createElement('script');s.async=true;s.src=old.src;document.head.append(s)}}
 if(choice==='allow')activate();
-document.querySelectorAll('[data-nexdo-year]').forEach(x=>x.textContent='© '+new Date().getFullYear()+' GET.NEXDO.TECH');
+document.querySelectorAll('[data-nexdo-year]').forEach(x=>x.textContent='© '+new Date().getFullYear()+' NEXDO.TECH');
 const panel=document.createElement('section');panel.className='nexdo-cookie-panel';panel.hidden=true;panel.setAttribute('role','region');panel.setAttribute('aria-label',t[0]);
 const title=document.createElement('strong');title.textContent=t[0];const p=document.createElement('p');p.textContent=t[1];const buttons=document.createElement('div');
 for(const [value,label] of [['reject',t[3]],['allow',t[2]]]){const b=document.createElement('button');b.type='button';b.textContent=label;b.addEventListener('click',()=>{const previous=choice;choice=value;try{localStorage.setItem(key,value)}catch{}panel.hidden=true;if(value==='allow')activate();else if(previous==='allow')location.reload()});buttons.append(b)}
