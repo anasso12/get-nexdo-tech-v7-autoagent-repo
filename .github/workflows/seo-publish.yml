@@ -157,7 +157,8 @@ jobs:
           grep -q 'V28: hero' /tmp/nexdo-hero-motion.css
           curl -fsSL --max-time 35 -o /tmp/nexdo-experience-live.js 'https://get.nexdo.tech/assets/nexdo-experience.js'
           grep -Fq 'section.append(banner,heading,grid,explore)' /tmp/nexdo-experience-live.js
-          grep -Fq 'nexdo-footer-trust' /tmp/nexdo-experience-live.js
+          grep -Fq 'nexdo-footer-trust' /tmp/nexdo-seo-home.html
+          grep -Fq 'nexdo-footer-trust' /tmp/nexdo-seo-category.html
           grep -Fq 'V30: split digit odometer' /tmp/nexdo-hero-motion.css
           grep -q 'nexdo-latest-data' /tmp/nexdo-seo-home.html
           grep -q 'V36: three independent' /tmp/nexdo-hero-motion.css
@@ -173,5 +174,19 @@ jobs:
           grep -q 'V51: illustrated editorial guides' /tmp/nexdo-hero-motion.css
           grep -q 'V52: shared full-width animated benefits' /tmp/nexdo-hero-motion.css
           grep -q 'V53: identical nine-question public FAQ' /tmp/nexdo-hero-motion.css
+          python - <<'PY'
+          from bs4 import BeautifulSoup
+          from urllib.request import urlopen
+          from pathlib import Path
+          for route in ('/','/security-tools','/mobile/','/games/','/latest/','/about.html','/apps/avast-free-antivirus/','/fr/security-tools','/ar/security-tools'):
+              with urlopen('https://get.nexdo.tech'+route,timeout=25) as res:
+                  soup=BeautifulSoup(res.read(),'html.parser')
+              faq=soup.select('section.nexdo-prefooter-faq')
+              assert len(faq)==1 and len(faq[0].select('.nexdo-faq-grid > details'))==9,route
+              strip=faq[0].find_next_sibling()
+              assert strip and 'nexdo-footer-trust' in strip.get('class',[]),route
+              assert strip.find_next_sibling().name=='footer',route
+              print('Live FAQ and footer strip verified:',route)
+          PY
           for p in privacy-policy terms cookie-policy contact editorial-policy copyright help; do curl -fsSL --max-time 25 "https://get.nexdo.tech/$p.html" | grep -q 'nexdo-policy'; done
           echo 'Live SEO, hero, marquee, counter, latest apps and policy pages verified'
