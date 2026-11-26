@@ -11,20 +11,48 @@ const t=dict[lang],base=lang==='en'?'':'/'+lang;
 const disclosurePath=base+'/disclosure.html';
 const partnerOffer='https://hub.hoprly.com/s?p=o0J6y2e3W0TU7Js';
 const offerParameter='open-partner-offer';
+const offerChannel=token=>new BroadcastChannel('nexdo-offer:'+token);
+const waitingPath='/assets/partner-offer.htm';
+if(location.pathname===waitingPath){
+ const params=new URLSearchParams(location.search);
+ const waitingToken=params.get(offerParameter);
+ const preferred=params.get('lang');
+ const language=['fr','ar'].includes(preferred)?preferred:'en';
+ const label={
+  en:'Open optional partner offer',
+  fr:'Ouvrir l’offre partenaire facultative',
+  ar:'فتح عرض الشريك الاختياري'
+ }[language];
+ doc.lang=language;
+ doc.dir=language==='ar'?'rtl':'ltr';
+ document.title=label;
+ const link=document.querySelector('main a');
+ link.href=partnerOffer;
+ link.textContent=label;
+ if(!waitingToken||!/^[0-9a-f-]{36}$/.test(waitingToken)||!('BroadcastChannel' in window))return;
+ const channel=offerChannel(waitingToken);
+ const expiry=setTimeout(()=>channel.close(),60000);
+ channel.onmessage=event=>{
+  if(event.data?.type!=='disclosure-ready')return;
+  channel.close();
+  clearTimeout(expiry);
+  const remaining=Math.max(0,event.data.openAt-Date.now());
+  window.setTimeout(()=>location.replace(partnerOffer),remaining);
+ };
+ channel.postMessage({type:'waiting'});
+ return;
+}
 if(location.pathname===disclosurePath){
- const waiting=new URL(location.href);
- if(waiting.searchParams.get(offerParameter)==='1'){
-  waiting.searchParams.delete(offerParameter);
-  history.replaceState(history.state,'',waiting);
-  const notice=document.createElement('p');
-  notice.setAttribute('role','status');
-  notice.textContent={
-   en:'Opening the optional partner offer in 3 seconds…',
-   fr:'Ouverture de l’offre partenaire facultative dans 3 secondes…',
-   ar:'سيُفتح عرض الشريك الاختياري خلال 3 ثوانٍ…'
-  }[lang];
-  document.querySelector('main h1')?.after(notice);
-  window.setTimeout(()=>location.replace(partnerOffer),3000);
+ const landing=new URL(location.href);
+ const token=landing.searchParams.get(offerParameter);
+ if(token&&/^[0-9a-f-]{36}$/.test(token)&&'BroadcastChannel' in window){
+  landing.searchParams.delete(offerParameter);
+  history.replaceState(history.state,'',landing);
+  const channel=offerChannel(token);
+  const message={type:'disclosure-ready',openAt:Date.now()+3000};
+  channel.onmessage=event=>{if(event.data?.type==='waiting')channel.postMessage(message)};
+  channel.postMessage(message);
+  setTimeout(()=>channel.close(),60000);
  }
 }
 let theme='light';try{const saved=localStorage.getItem('nexdo-theme');if(saved==='dark'||saved==='light')theme=saved;else if(saved==='system')theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch{}
@@ -199,9 +227,16 @@ const banner=el('div','nexdo-offer-banner'),copy=el('div'),title=el('strong',nul
 offer.href=disclosurePath;
 offer.addEventListener('click',event=>{
  if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
- const waiting=new URL(offer.href);
- waiting.searchParams.set(offerParameter,'1');
+ if(!('BroadcastChannel' in window)||!window.crypto?.randomUUID)return;
+ const token=window.crypto.randomUUID();
+ const waiting=new URL(waitingPath,location.origin);
+ waiting.searchParams.set(offerParameter,token);
+ waiting.searchParams.set('lang',lang);
  window.open(waiting.href,'_blank','noopener,noreferrer');
+ const landing=new URL(offer.href);
+ landing.searchParams.set(offerParameter,token);
+ event.preventDefault();
+ location.assign(landing.href);
 });
 copy.append(title,description);banner.append(copy,offer);
 const explore=el('a','nexdo-explore-all','↓  '+t.explore+' →');explore.href='#library';
