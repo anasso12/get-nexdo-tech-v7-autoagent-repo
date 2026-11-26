@@ -86,6 +86,11 @@ jobs:
           assert 'data-count="3"' in css and 'repeat(3,minmax(0,1fr))' in css
           assert 'data-count="4"' in css and 'repeat(2,minmax(0,1fr))' in css
           assert 'max-width:700px' in css
+          whatsapp=BeautifulSoup(Path('site/mobile/apps/whatsapp-310633997/index.html').read_text(encoding='utf-8'),'html.parser')
+          for kind,source in [('ios','tools.applemediaservices.com'),('android','play.google.com')]:
+            badge=whatsapp.select_one('.nexdo-platform-download[data-platform="'+kind+'"] img.nexdo-official-badge-img')
+            assert badge and source in badge.get('src',''),kind
+          assert 'nexdo-official-store-badge' in css and 'nexdo-platform-brand-mark' in css
           print('Platform CTA audit: Blender 3, 7-Zip 1, WhatsApp 2, browser game 1; layout CSS passed')
           PY
       - name: Commit refreshed content
