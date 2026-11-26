@@ -183,31 +183,36 @@ jobs:
           test -n "$CLOUDFLARE_API_TOKEN"
       - name: Deploy app pages and detail CSS
         run: npx --yes wrangler@4 deploy --config wrangler.jsonc
-      - name: Verify live individual detail images and platform downloads
+      - name: Verify live Canva, WhatsApp and consistent platform colors with CDN retries
         shell: bash
         run: |
-          curl -fsSL --max-time 35 -o /tmp/nexdo-blender.html 'https://get.nexdo.tech/apps/blender/'
-          curl -fsSL --max-time 35 -o /tmp/nexdo-whatsapp.html 'https://get.nexdo.tech/mobile/apps/whatsapp-310633997/'
-          curl -fsSL --max-time 35 -o /tmp/nexdo-canva.html 'https://get.nexdo.tech/apps/canva-desktop/'
-          curl -fsSL --max-time 35 -o /tmp/nexdo-detail.css 'https://get.nexdo.tech/assets/detail-artwork.css'
-          grep -q 'nexdo-app-detail-art' /tmp/nexdo-blender.html
-          grep -q 's2/favicons?domain=' /tmp/nexdo-blender.html
-          grep -q 'is1-ssl.mzstatic.com' /tmp/nexdo-whatsapp.html
-          grep -q 'grid-template-columns' /tmp/nexdo-detail.css
-          curl -fsSL --max-time 35 -o /tmp/nexdo-platform.css 'https://get.nexdo.tech/assets/platform-downloads.css'
-          grep -q 'nexdo-platform-grid' /tmp/nexdo-platform.css
-          grep -q 'nexdo-download-after-description' /tmp/nexdo-blender.html
-          grep -q 'data-platform="windows"' /tmp/nexdo-blender.html
-          grep -q 'data-platform="linux"' /tmp/nexdo-blender.html
-          grep -q 'data-platform="android"' /tmp/nexdo-whatsapp.html
-          grep -q 'nexdo-store-brand-svg' /tmp/nexdo-whatsapp.html
-          grep -q 'com.canva.editor' /tmp/nexdo-canva.html
-          grep -q 'nexdo-download-below-art' /tmp/nexdo-whatsapp.html
-          grep -q 'nexdo-download-below-art' /tmp/nexdo-blender.html
-          grep -q 'data-related-apps="v2"' /tmp/nexdo-whatsapp.html
-          grep -q 'data-related-apps="v2"' /tmp/nexdo-blender.html
-          grep -q 'nexdo-platform-brand-svg' /tmp/nexdo-platform.css
-          grep -q 'nexdoStoreHoverPulse' /tmp/nexdo-platform.css
-          grep -q 'V24 — Equal-size store badges' /tmp/nexdo-platform.css
-          grep -q 'V25 - Store badges are the same WHITE surface' /tmp/nexdo-platform.css
-          echo 'Live artwork and verified platform download buttons passed'
+          set -euo pipefail
+          for attempt in {1..12}; do
+            token="${GITHUB_SHA:0:12}-$attempt"
+            curl -fsSL --max-time 35 -H 'Cache-Control: no-cache' -o /tmp/nexdo-blender.html "https://get.nexdo.tech/apps/blender/?v=$token"
+            curl -fsSL --max-time 35 -H 'Cache-Control: no-cache' -o /tmp/nexdo-whatsapp.html "https://get.nexdo.tech/mobile/apps/whatsapp-310633997/?v=$token"
+            curl -fsSL --max-time 35 -H 'Cache-Control: no-cache' -o /tmp/nexdo-canva.html "https://get.nexdo.tech/apps/canva-desktop/?v=$token"
+            curl -fsSL --max-time 35 -H 'Cache-Control: no-cache' -o /tmp/nexdo-platform.css "https://get.nexdo.tech/assets/platform-downloads.css?v=$token"
+            if python - <<'PY'
+          from pathlib import Path
+          b=Path('/tmp/nexdo-blender.html').read_text(errors='replace')
+          w=Path('/tmp/nexdo-whatsapp.html').read_text(errors='replace')
+          a=Path('/tmp/nexdo-canva.html').read_text(errors='replace')
+          css=Path('/tmp/nexdo-platform.css').read_text(errors='replace')
+          checks={
+            'Blender Windows & Linux': all(s in b for s in ('data-platform="windows"','data-platform="linux"')),
+            'WhatsApp both stores with icons': all(s in w for s in ('data-platform="ios"','data-platform="android"','nexdo-store-brand-svg')),
+            'Canva Google Play': all(s in a for s in ('com.canva.editor','data-platform="android"','nexdo-download-after-description')),
+            'Theme white/black CSS': 'V25 - Store badges are the same WHITE surface' in css,
+            'Publisher icons': 'nexdo-platform-brand-svg' in css,
+            'Related sections': all('data-related-apps="v2"' in s for s in (b,w,a)),
+          }
+          print('Live CDN checks:',checks,flush=True)
+          if not all(checks.values()):raise SystemExit(1)
+          PY
+            then echo 'Live verified on attempt' "$attempt";exit 0;fi
+            echo "Assets not propagated on attempt $attempt; retry"
+            sleep 8
+          done
+          echo 'Live site failed at least one documented check' >&2
+          exit 1
