@@ -49,9 +49,9 @@ VERTICAL={
   'ar':('ألعاب الهاتف والمتصفح المجانية | GET.NEXDO','تصفح ألعاب الهاتف والمتصفح مع الروابط الرسمية ومعلومات المنصات وطريقة الوصول إلى الألعاب.','ألعاب الهاتف, ألعاب المتصفح, ألعاب مجانية, ألعاب آيفون')}
 }
 HOME={
- 'en':('Free PC Software, AI Apps & Games | GET.NEXDO','Discover PC tools, mobile AI apps and games in one directory. Explore categories, review publisher information and follow official app links.'),
- 'fr':('Logiciels PC, applications IA et jeux gratuits | GET.NEXDO','Découvrez les outils PC, applications IA mobiles et jeux, avec catégories dédiées et liens vers les éditeurs et boutiques officielles.'),
- 'ar':('برامج الكمبيوتر وتطبيقات الذكاء الاصطناعي والألعاب | GET.NEXDO','اكتشف برامج الكمبيوتر وتطبيقات الهاتف والألعاب مع التصنيفات وروابط الناشرين والمتاجر الرسمية.')
+ 'en':('Download Apps, PC Software, Web Apps & Games | GET.NEXDO','Discover a global platform for mobile apps, PC software, AI tools, web apps and games. Explore popular applications and access official downloads quickly.'),
+ 'fr':('Télécharger applications, logiciels PC et jeux | GET.NEXDO','Explorez une plateforme mondiale d’applications mobiles et web, de logiciels PC, d’outils IA et de jeux. Accédez rapidement aux sources officielles.'),
+ 'ar':('تحميل التطبيقات وبرامج الكمبيوتر وألعاب الويب | GET.NEXDO','اكتشف منصة عالمية لتطبيقات الهاتف والويب وبرامج الكمبيوتر وأدوات الذكاء الاصطناعي والألعاب، مع وصول سريع إلى روابط التحميل الرسمية.')
 }
 HEAD_CLOSE=re.compile(r'</head\s*>',re.I)
 TITLE=re.compile(r'<title\b[^>]*>.*?</title\s*>',re.I|re.S)
