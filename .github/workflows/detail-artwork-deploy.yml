@@ -73,6 +73,7 @@ jobs:
           assert pc>250 and mobile>200 and bad==0
           examples=[
             ('site/apps/blender/index.html',3,{'windows','mac','linux'}),
+            ('site/apps/canva-desktop/index.html',3,{'windows','mac','android'}),
             ('site/apps/7-zip/index.html',1,{'windows'}),
             ('site/mobile/apps/whatsapp-310633997/index.html',2,{'ios','android'}),
             ('site/games/apps/candywrapper-harmonyhoney/index.html',1,{'browser'})
@@ -104,9 +105,17 @@ jobs:
           assert 'hover:hover' in css and 'pointer:fine' in css
           assert 'data-count="2"' in css and 'min-height:52px' in css
           whatsapp=BeautifulSoup(Path('site/mobile/apps/whatsapp-310633997/index.html').read_text(encoding='utf-8'),'html.parser')
-          for kind,source in [('ios','tools.applemediaservices.com'),('android','play.google.com')]:
-            badge=whatsapp.select_one('.nexdo-platform-download[data-platform="'+kind+'"] img.nexdo-official-badge-img')
-            assert badge and source in badge.get('src',''),kind
+          for kind,store_label in [('ios','App Store'),('android','Google Play')]:
+            badge=whatsapp.select_one('.nexdo-platform-download[data-platform="'+kind+'"].nexdo-official-store-badge')
+            assert badge is not None,kind
+            assert badge.select_one('svg.nexdo-store-brand-svg path'),kind
+            assert store_label in badge.get_text(' ',strip=True),kind
+          canva=BeautifulSoup(Path('site/apps/canva-desktop/index.html').read_text(encoding='utf-8'),'html.parser')
+          android=canva.select_one('.nexdo-platform-download[data-platform="android"][href]')
+          assert android and 'com.canva.editor' in android['href']
+          assert 'nexdo-download-after-description' in android.parent.get('class',[])
+          assert 'V25 - Store badges are the same WHITE surface' in css
+          assert '#fff!important;color:#090909!important' in css
           assert 'nexdo-official-store-badge' in css and 'nexdo-platform-brand-mark' in css
           # Ensure every indexed app detail includes relevant internal, square cards.
           detail_files=list(Path('site').glob('**/apps/*/index.html'))
@@ -179,6 +188,7 @@ jobs:
         run: |
           curl -fsSL --max-time 35 -o /tmp/nexdo-blender.html 'https://get.nexdo.tech/apps/blender/'
           curl -fsSL --max-time 35 -o /tmp/nexdo-whatsapp.html 'https://get.nexdo.tech/mobile/apps/whatsapp-310633997/'
+          curl -fsSL --max-time 35 -o /tmp/nexdo-canva.html 'https://get.nexdo.tech/apps/canva-desktop/'
           curl -fsSL --max-time 35 -o /tmp/nexdo-detail.css 'https://get.nexdo.tech/assets/detail-artwork.css'
           grep -q 'nexdo-app-detail-art' /tmp/nexdo-blender.html
           grep -q 's2/favicons?domain=' /tmp/nexdo-blender.html
@@ -190,6 +200,8 @@ jobs:
           grep -q 'data-platform="windows"' /tmp/nexdo-blender.html
           grep -q 'data-platform="linux"' /tmp/nexdo-blender.html
           grep -q 'data-platform="android"' /tmp/nexdo-whatsapp.html
+          grep -q 'nexdo-store-brand-svg' /tmp/nexdo-whatsapp.html
+          grep -q 'com.canva.editor' /tmp/nexdo-canva.html
           grep -q 'nexdo-download-below-art' /tmp/nexdo-whatsapp.html
           grep -q 'nexdo-download-below-art' /tmp/nexdo-blender.html
           grep -q 'data-related-apps="v2"' /tmp/nexdo-whatsapp.html
@@ -197,4 +209,5 @@ jobs:
           grep -q 'nexdo-platform-brand-svg' /tmp/nexdo-platform.css
           grep -q 'nexdoStoreHoverPulse' /tmp/nexdo-platform.css
           grep -q 'V24 — Equal-size store badges' /tmp/nexdo-platform.css
+          grep -q 'V25 - Store badges are the same WHITE surface' /tmp/nexdo-platform.css
           echo 'Live artwork and verified platform download buttons passed'
