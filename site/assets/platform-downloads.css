@@ -1,0 +1,66 @@
+/* Evidence-based platform downloads on PC, Mobile and Game detail pages.
+   Only verified platform options are rendered. Theme colors inherit global tokens. */
+html[data-theme] .detail-buttons:has(.nexdo-platform-grid){
+ display:block!important;max-width:100%!important;width:100%!important;
+}
+html[data-theme] .nexdo-platform-grid{
+ width:100%!important;max-width:680px;
+ display:grid!important;grid-template-columns:minmax(0,1fr)!important;
+ gap:10px!important;margin:13px 0 0!important;align-items:stretch!important;
+}
+html[data-theme] .nexdo-platform-grid[data-count="2"]{
+ grid-template-columns:repeat(2,minmax(0,1fr))!important;
+}
+html[data-theme] .nexdo-platform-grid[data-count="3"]{
+ grid-template-columns:repeat(3,minmax(0,1fr))!important;
+}
+html[data-theme] .nexdo-platform-grid[data-count="4"],
+html[data-theme] .nexdo-platform-grid[data-count="5"]{
+ grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ max-width:450px!important;
+}
+html[data-theme] .nexdo-platform-download{
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ gap:8px!important;min-width:0!important;min-height:46px!important;
+ padding:11px 13px!important;border:0!important;border-radius:999px!important;
+ background:var(--accent)!important;color:var(--accent-contrast)!important;
+ font-size:13px!important;font-weight:800!important;text-align:center!important;
+ text-decoration:none!important;line-height:1.25!important;white-space:normal!important;
+ box-shadow:0 5px 17px color-mix(in srgb,var(--accent) 18%,transparent)!important;
+ transition:filter .18s ease!important;
+}
+html[data-theme] .nexdo-platform-download:visited{color:var(--accent-contrast)!important}
+html[data-theme] .nexdo-platform-download:hover{filter:brightness(1.07)!important}
+html[data-theme] .nexdo-platform-download:focus-visible{outline:3px solid var(--accent)!important;outline-offset:3px}
+html[data-theme] .nexdo-platform-icon{font-size:19px!important;line-height:1!important;flex:none}
+html[data-theme] .nexdo-platform-note{
+ margin:9px 0 0!important;max-width:620px!important;
+ font-size:11px!important;line-height:1.55!important;color:var(--muted)!important;
+}
+html[data-theme] .nexdo-publisher-source{display:none!important}
+html[data-theme] .v-detail .nexdo-platform-grid{margin-top:17px!important}
+html[data-theme] .v-detail .nexdo-platform-download{
+ border:0!important;background:var(--accent)!important;
+ color:var(--accent-contrast)!important;width:100%!important;
+}
+@media(max-width:700px){
+ html[data-theme] .nexdo-platform-grid{gap:9px!important}
+ html[data-theme] .nexdo-platform-grid[data-count="2"],
+ html[data-theme] .nexdo-platform-grid[data-count="3"],
+ html[data-theme] .nexdo-platform-grid[data-count="4"],
+ html[data-theme] .nexdo-platform-grid[data-count="5"]{
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  max-width:100%!important;
+ }
+ html[data-theme] .nexdo-platform-download{
+  padding:10px 8px!important;min-height:44px!important;
+  font-size:11px!important;gap:5px!important;
+ }
+ html[data-theme] .nexdo-platform-icon{font-size:16px!important}
+}
+@media(max-width:350px){
+ html[data-theme] .nexdo-platform-download{font-size:10px!important;padding:8px 5px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ html[data-theme] .nexdo-platform-download{transition:none!important}
+}
