@@ -3,6 +3,9 @@ on:
   push:
     paths:
       - 'auto_agent/seo_enhance.py'
+      - 'auto_agent/public_urls.py'
+      - 'auto_agent/public-url-map.json'
+      - 'auto_agent/verify_public_urls.py'
       - '.github/workflows/seo-publish.yml'
   workflow_dispatch:
 concurrency:
@@ -79,16 +82,16 @@ jobs:
           git push origin "HEAD:$GITHUB_REF_NAME"
           echo 'changed=true' >> "$GITHUB_OUTPUT"
       - name: Require configured live Cloudflare deployment
-        if: steps.commit.outputs.changed == 'true'
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         run: |
           test "$ENABLE_WORKER_DEPLOY" = 'true'
           test -n "$CLOUDFLARE_ACCOUNT_ID"
           test -n "$CLOUDFLARE_API_TOKEN"
       - name: Publish SEO changes
-        if: steps.commit.outputs.changed == 'true'
-        run: npx --yes wrangler@4 deploy --config wrangler.jsonc
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        run: python3 auto_agent/public_urls.py && npx --yes wrangler@4 deploy --config wrangler.jsonc && python3 auto_agent/verify_public_urls.py
       - name: Verify updated live page SEO
-        if: steps.commit.outputs.changed == 'true'
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         run: |
           curl -fsSL --max-time 35 -o /tmp/nexdo-seo-category.html 'https://get.nexdo.tech/security-tools.html'
           grep -q 'application/ld+json' /tmp/nexdo-seo-category.html

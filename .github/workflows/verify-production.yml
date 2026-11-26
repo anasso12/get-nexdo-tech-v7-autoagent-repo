@@ -33,6 +33,10 @@ jobs:
           import subprocess
           from pathlib import Path
           from html import unescape
+          import sys
+          sys.path.insert(0,'auto_agent')
+          from public_urls import public_map
+          urlmap=public_map()
           base=Path('/tmp/get-nexdo-smoke')
           latest=(base/'latest').read_text(encoding='utf-8')
           sitemap=(base/'sitemap.xml').read_text(encoding='utf-8')
@@ -70,7 +74,7 @@ jobs:
                   for app in records[-10:]:
                       slug=app['slug']
                       detail=f'https://get.nexdo.tech/{prefix}{vertical}/apps/{slug}/'
-                      assert f'/{prefix}{vertical}/apps/{slug}/' in sitemap, 'Sitemap missing '+detail
+                      assert urlmap.get(f'/{prefix}{vertical}/apps/{slug}/',f'/{prefix}{vertical}/apps/{slug}/') in sitemap, 'Sitemap missing '+detail
                       p=subprocess.run(['curl','--retry','3','--retry-delay','3','--retry-all-errors',
                          '--connect-timeout','10','--max-time','30','--fail','--silent',
                          '--show-error','--location',detail],capture_output=True,text=True,timeout=125)
