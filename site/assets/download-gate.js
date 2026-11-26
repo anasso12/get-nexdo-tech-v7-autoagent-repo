@@ -1,5 +1,5 @@
 /* GET.NEXDO shared official-download + optional partner-offer gateway.
- * Covers PC app download buttons/official links, App Store CTAs and Web game play.
+ * Only handles verified platform badges on app detail pages; catalog buttons navigate internally.
  * No offer completion is required. Popup-blocker-safe fallback on mobile.
  */
 (()=>{'use strict';
@@ -19,20 +19,10 @@ function valid(u){
  }catch{return false}
 }
 function isCTA(el){
- if(el.matches('button[data-download], .unlock-action[data-download]')){
-  return !!el.closest('[data-card], .detail-buttons, .flip-card, .detail-hero');
- }
- if(el.matches('a.back-link[href]')){
-  return !!el.closest('[data-card], .detail-buttons, .flip-card, .detail-hero');
- }
- if(el.matches('a.v-btn[href]')){
-  return !!el.closest('.v-card, .v-detail');
- }
- if(el.matches('a.detail-secondary[href]')){
-  // Also cover alternative official installer links inside PC detail articles.
-  return !!el.closest('.detail-buttons, .detail-content, .detail-hero');
- }
- return !!el.matches('a[data-nexdo-official][href]');
+ // Only platform buttons on a specific application's detail page are gated.
+ // Catalog/home/category cards must navigate internally to the app detail.
+ return el.matches('a.nexdo-platform-download[data-nexdo-official][href]') &&
+   !!el.closest('.detail-hero .nexdo-platform-grid, .v-detail .nexdo-platform-grid');
 }
 function selectedUrl(el){
  if(el.matches('a[href]'))return el.href;
@@ -56,7 +46,7 @@ document.addEventListener('click',e=>{
  if(e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
  const target=e.target;
  if(!(target instanceof Element))return;
- const el=target.closest('button[data-download], .unlock-action[data-download], a.back-link[href], a.detail-secondary[href], a.v-btn[href], a[data-nexdo-official][href]');
+ const el=target.closest('a.nexdo-platform-download[data-nexdo-official][href]');
  if(!el||!isCTA(el)||el.closest('#nexdo-offer-gateway'))return;
  const url=selectedUrl(el);
  if(!valid(url))return;
@@ -77,9 +67,9 @@ document.addEventListener('click',e=>{
    try{popup.opener=null}catch{}
    location.assign(url);
   }else{
-   // Popup blocked: the same-tab locker has a SINGLE official continue button.
-   sessionStorage.setItem(KEY,JSON.stringify({...data,popupMode:false}));
-   location.assign(gateway);
+   // Popup blocked: preserve official download in the original tab; the optional
+   // partner tab cannot be forced open by the browser and must not block access.
+   location.assign(url);
   }
  }catch(err){
   console.warn('Optional partner gateway unavailable; opening official source',err);
