@@ -1,216 +1,265 @@
 #!/usr/bin/env python3
-"""Build platform-specific download CTAs for every GET.NEXDO app detail page.
+"""Build truthful, locale-aware platform download buttons and auditable alternatives.
 
-Only emit platforms backed by existing publisher OS evidence, a verified
-App Store URL, a verified Google Play listing, or an authentic browser link.
-Never infer Android/iOS availability from a desktop listing or a similar name.
-All anchors retain the site's shared optional partner-offer flow.
+A Google Play badge requires an actual verified package listing. A GitHub badge
+means SOURCE CODE, not a second executable download. Apple seller websites are
+obtained by exact App Store ID from Apple's official Lookup API, never guessed.
+Every rerun audits *existing* pages and regenerates badges to correct old data.
 """
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urlencode, parse_qs
+from urllib.request import urlopen, Request
 from bs4 import BeautifulSoup
-import re
+from collections import Counter
 import json
+import re
 import html
 
 SITE=Path(__file__).resolve().parents[1]/'site'
-# These identifiers refer to independently checked official Google Play listings.
-VERIFIED_ANDROID={
-    'whatsapp':'https://play.google.com/store/apps/details?id=com.whatsapp',
-    'chatgpt':'https://play.google.com/store/apps/details?id=com.openai.chatgpt',
-    'canva':'https://play.google.com/store/apps/details?id=com.canva.editor',
-}
+ROOT=SITE.parent
+REPORT=ROOT/'auto_agent/state/platform-cta-audit.json'
 WORDS={
- 'en':{'windows':'Download Windows','mac':'Download macOS','linux':'Download Linux',
-       'ios':'Download iPhone','android':'Download Play Store','browser':'Play in browser',
-       'publisher':'Publisher downloads','microsoft':'Microsoft Store','note':'Official publisher page: choose the installer for your platform.'},
- 'fr':{'windows':'Télécharger Windows','mac':'Télécharger macOS','linux':'Télécharger Linux',
-       'ios':'Télécharger iPhone','android':'Télécharger Play Store','browser':'Jouer dans le navigateur',
-       'publisher':"Page de l’éditeur",'microsoft':'Microsoft Store','note':"Choisissez la version adaptée sur le site officiel de l’éditeur."},
- 'ar':{'windows':'تحميل Windows','mac':'تحميل macOS','linux':'تحميل Linux',
-       'ios':'تحميل iPhone','android':'تحميل Play Store','browser':'اللعب عبر المتصفح',
-       'publisher':'التحميل من المطور','microsoft':'Microsoft Store','note':'اختر النسخة المناسبة لجهازك من الموقع الرسمي للمطور.'},
+ 'en':{'windows':'Windows','mac':'macOS','linux':'Linux','ios':'Download on the App Store',
+       'android':'Get it on Google Play','microsoft':'Microsoft Store','browser':'Play in browser',
+       'publisher':'Publisher download','github':'GitHub source code','website':'Developer website'},
+ 'fr':{'windows':'Windows','mac':'macOS','linux':'Linux','ios':'Télécharger sur l’App Store',
+       'android':'Disponible sur Google Play','microsoft':'Microsoft Store','browser':'Jouer dans le navigateur',
+       'publisher':'Télécharger chez l’éditeur','github':'Code source GitHub','website':'Site du développeur'},
+ 'ar':{'windows':'Windows','mac':'macOS','linux':'Linux','ios':'تنزيل من App Store',
+       'android':'تنزيل من Google Play','microsoft':'Microsoft Store','browser':'العب عبر المتصفح',
+       'publisher':'تحميل من الناشر','github':'الكود المصدري GitHub','website':'موقع المطور'}
 }
 BADGES={
  'ios':'https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83',
  'android':'https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png',
- 'microsoft':'https://get.microsoft.com/images/en-us%20dark.svg',
+ 'microsoft':'https://get.microsoft.com/images/en-us%20dark.svg'
 }
-# Simple Icons supply recognizable vendor marks only for generic publisher downloads.
-# These are NOT represented as Microsoft Store or App Store purchases.
-PLATFORM_MARKS={
- 'windows':'https://cdn.simpleicons.org/windows11/FFFFFF',
- 'mac':'https://cdn.simpleicons.org/apple/FFFFFF',
- 'linux':'https://cdn.simpleicons.org/linux/FFFFFF',
- 'browser':'',
- 'publisher':'',
+# Exact cross-platform identities confirmed against publisher/store listings.
+ANDROID_BY_APPLE_ID={
+ '310633997':'com.whatsapp',   # WhatsApp
+ '985746746':'com.discord',    # Discord
+ '431946152':'com.roblox.client',  # Roblox
+ '6477489729':'com.google.android.apps.bard',  # Google Gemini
 }
+ANDROID_BY_EXACT_NAME={
+ 'whatsapp':'com.whatsapp',
+ 'chatgpt':'com.openai.chatgpt',
+ 'canva':'com.canva.editor',
+}
+MARKS={
+ 'windows':('svg','M1 3.5 10.5 2v9H1V3.5Zm10.5-1.3L23 0v11H11.5V2.2ZM1 13h9.5v9L1 20.5V13Zm10.5 0H23v11l-11.5-2.2V13Z'),
+ 'github':('svg','M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.11.76-.24.76-.54v-2.13c-3.09.67-3.74-1.31-3.74-1.31-.5-1.29-1.23-1.63-1.23-1.63-1.01-.69.07-.68.07-.68 1.12.08 1.7 1.15 1.7 1.15.99 1.69 2.6 1.2 3.23.92.1-.72.39-1.2.7-1.48-2.47-.28-5.06-1.23-5.06-5.49 0-1.21.44-2.2 1.15-2.98-.11-.28-.5-1.42.11-2.95 0 0 .94-.3 3.08 1.14A10.7 10.7 0 0 1 12 6.9c.95 0 1.9.13 2.79.38 2.14-1.45 3.08-1.14 3.08-1.14.61 1.53.22 2.67.11 2.95.72.78 1.15 1.77 1.15 2.98 0 4.27-2.6 5.21-5.08 5.48.4.35.75 1.04.75 2.1v3.14c0 .3.2.66.77.54A11.2 11.2 0 0 0 12 .8Z'),
+ 'mac':('svg','M16.9 12.6c0-2.3 1.9-3.4 2-3.5-1-1.5-2.6-1.7-3.2-1.7-1.3-.2-2.5.8-3.2.8s-1.7-.8-2.8-.8c-1.5 0-2.9.9-3.7 2.1-1.6 2.6-.4 6.6 1.1 8.7.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.8-.7 1.3 0 1.7.7 2.8.6 1.2 0 1.9-1 2.6-2.1.8-1.2 1.1-2.4 1.1-2.5-2-.8-2.1-2.9-2.1-3ZM14.8 5.8c.6-.8 1.1-1.9 1-3.1-1 .1-2.2.8-2.9 1.6-.6.7-1.1 1.8-.9 2.9 1 .1 2.1-.5 2.8-1.4Z'),
+ 'linux':('svg','M12 1.3c-3 0-4.4 2.6-4.4 6.7v2c0 1.7-.5 2.9-1.7 4.9l-2.3 3.5c-.9 1.3-.4 2.9.9 3.4 1.1.5 2.3 0 3.6-.2a10.8 10.8 0 0 0 7.8 0c1.3.2 2.5.7 3.6.2 1.3-.5 1.8-2.1.9-3.4L18.1 15c-1.2-2-1.7-3.2-1.7-4.9V8c0-4.1-1.4-6.7-4.4-6.7Z')
+}
+DOWNLOAD_KINDS={'windows','mac','linux','ios','android','microsoft','browser','publisher'}
 
-def valid_https(url):
+def valid_url(url):
     try:
         p=urlparse(url)
-        return p.scheme=='https' and bool(p.hostname) and p.hostname not in {'get.nexdo.tech','localhost'}
-    except ValueError:return False
+        return p.scheme=='https' and p.hostname not in ('get.nexdo.tech','localhost',None) and not p.username
+    except (TypeError,ValueError):
+        return False
 
-def link(soup,platform,url,name,locale):
+def repo_root(url):
+    try:
+        p=urlparse(url)
+        if p.hostname not in ('github.com','www.github.com'):return None
+        bits=[b for b in p.path.strip('/').split('/') if b]
+        if len(bits)<2 or bits[0].lower() in ('topics','orgs','settings','login','features'):return None
+        if bits[1].endswith('.git'):bits[1]=bits[1][:-4]
+        return 'https://github.com/'+bits[0]+'/'+bits[1]
+    except Exception:return None
+
+def resolve_apple_sites(ids):
+    """Apple's Lookup API is source-of-truth for an app's own seller website."""
+    result={}
+    ids=sorted(set(x for x in ids if str(x).isdigit()))
+    for i in range(0,len(ids),70):
+        batch=ids[i:i+70]
+        try:
+            req=Request('https://itunes.apple.com/lookup?'+urlencode({'id':','.join(batch),'country':'us','entity':'software'}),headers={'User-Agent':'GET-NEXDO-Directory/1.0'})
+            with urlopen(req,timeout=12) as response:
+                rows=json.load(response).get('results',[])
+            for row in rows:
+                id=str(row.get('trackId',''))
+                website=row.get('sellerUrl') or ''
+                host=urlparse(website).hostname or ''
+                if id in batch and valid_url(website) and not (
+                    host.endswith('apple.com') or host.endswith('itunes.apple.com')
+                    or host.endswith('facebook.com') or host.endswith('instagram.com')
+                    or host.endswith('twitter.com') or host.endswith('x.com')
+                ):
+                    result[id]=website
+        except Exception as exc:
+            print('WARN Apple website lookup:',str(exc)[:100])
+    return result
+
+def make_button(soup,platform,url,name,locale):
     a=soup.new_tag('a',href=url)
     a['class']=['nexdo-platform-download']
-    a['data-nexdo-official']=''
+    if platform in DOWNLOAD_KINDS:
+        a['data-nexdo-official']=''  # exclusively actual installation / store options
+    else:
+        a['data-nexdo-secondary']='' # informational, NEVER treated as download
     a['data-platform']=platform
-    a['target']='_blank'
-    a['rel']='noopener noreferrer'
+    a['target']='_blank';a['rel']='noopener noreferrer'
     a['aria-label']=WORDS[locale][platform]+' — '+name
     if platform in BADGES:
         a['class'].append('nexdo-official-store-badge')
         image=soup.new_tag('img',src=BADGES[platform])
-        image['class']=['nexdo-official-badge-img']
-        image['alt']=WORDS[locale][platform]
-        image['loading']='eager'
-        image['decoding']='async'
-        image['referrerpolicy']='no-referrer'
-        image['width']='180'
-        image['height']='54'
+        image['class']=['nexdo-official-badge-img'];image['alt']=WORDS[locale][platform]
+        image['width']='180';image['height']='54';image['loading']='eager'
         a.append(image)
     else:
         a['class'].append('nexdo-publisher-badge')
-        mark=PLATFORM_MARKS.get(platform)
+        mark=MARKS.get(platform)
         if mark:
-            image=soup.new_tag('img',src=mark)
-            image['class']=['nexdo-platform-brand-mark']
-            image['alt']=''
-            image['aria-hidden']='true'
-            image['loading']='lazy'
-            image['width']='28'
-            image['height']='28'
-            a.append(image)
-        text=soup.new_tag('span')
-        text['class']=['nexdo-platform-label']
-        small=soup.new_tag('small')
-        small.string={'en':'DOWNLOAD FOR','fr':'TÉLÉCHARGER POUR','ar':'تحميل لنظام'}.get(locale,'DOWNLOAD FOR')
-        main=soup.new_tag('strong')
-        main.string=WORDS[locale][platform].replace('Download ','').replace('Télécharger ','').replace('تحميل ','')
-        text.append(small);text.append(main);a.append(text)
+            svg=soup.new_tag('svg',xmlns='http://www.w3.org/2000/svg',viewBox='0 0 24 24')
+            svg['class']=['nexdo-platform-brand-svg']
+            svg['aria-hidden']='true';svg['focusable']='false'
+            path=soup.new_tag('path',d=mark[1],fill='currentColor');svg.append(path);a.append(svg)
+        elif platform=='website':
+            sym=soup.new_tag('span');sym['aria-hidden']='true';sym['class']=['nexdo-platform-brand-symbol'];sym.string='↗';a.append(sym)
+        label=soup.new_tag('span');label['class']=['nexdo-platform-label']
+        small=soup.new_tag('small');small.string={'en':'OFFICIAL','fr':'OFFICIEL','ar':'رسمي'}[locale]
+        strong=soup.new_tag('strong');strong.string=WORDS[locale][platform]
+        label.append(small);label.append(strong);a.append(label)
     return a
 
-
-def normalize_name(v):
-    return re.sub(r'[^a-z0-9]+',' ',v.lower()).strip()
-
-def create_grid(soup,name,locale,links,main):
-    old=main.select_one('.nexdo-platform-grid')
+def build(soup,media,name,locale,options):
+    old=media.select_one('.nexdo-platform-grid')
     if old:old.decompose()
-    old_note=main.select_one('.nexdo-platform-note')
-    if old_note:old_note.decompose()
-    container=soup.new_tag('div')
-    container['class']=['nexdo-platform-grid']
-    container['data-count']=str(len(links))
-    container['role']='group'
-    container['aria-label']=name+' download options'
-    for platform,url in links:
-        if valid_https(url):container.append(link(soup,platform,url,name,locale))
-    container['data-count']=str(len(container.find_all('a')))
-    if not container.find('a'):return False
-    main.insert(0,container)
-    if any(p in ('windows','mac','linux') for p,_ in links):
-        note=soup.new_tag('p')
-        note['class']=['nexdo-platform-note']
-        note.string=WORDS[locale]['note']
-        container.insert_after(note)
-    return True
+    note=media.select_one('.nexdo-platform-note')
+    if note:note.decompose()
+    distinct=[];seen=set()
+    for platform,url in options:
+        if platform not in WORDS[locale] or not valid_url(url):continue
+        key=(platform,url.rstrip('/'))
+        if key not in seen:
+            distinct.append((platform,url));seen.add(key)
+    if not distinct:return []
+    grid=soup.new_tag('div');grid['class']=['nexdo-platform-grid']
+    grid['role']='group';grid['aria-label']=name+' official download destinations'
+    grid['data-count']=str(len(distinct))
+    for platform,url in distinct:grid.append(make_button(soup,platform,url,name,locale))
+    media.append(grid);media['class']=list(dict.fromkeys(media.get('class',[])+['nexdo-download-below-art']))
+    return distinct
 
-def run_pc(soup,locale):
+def pc(soup,locale):
     hero=soup.select_one('.detail-hero')
-    if not hero:return False
-    media=hero.select_one('.detail-media')
-    main=hero.select_one('.detail-buttons')
-    if not media:return False
-    name=hero.select_one('h1')
-    name=(name.get_text(' ',strip=True).split('Download')[0].split('Télécharger')[0].strip() if name else 'Application')
-    current=hero.select_one('.nexdo-platform-grid')
-    if current:
-        note=hero.select_one('.nexdo-platform-note')
-        # Move the original official badges under the app image, without altering URLs.
-        if current.parent is not media:
-            current.extract()
-            media.append(current)
-        if note and note.parent is not media:
-            note.extract()
-            media.append(note)
-        media['class']=list(dict.fromkeys(media.get('class',[])+['nexdo-download-below-art']))
-        return True
-    if not main:return False
-    official=main.select_one('a.back-link[href]')
-    if not official or not valid_https(official['href']):return False
-    url=official['href']
-    strong=hero.select_one('.detail-os strong')
-    # Only original supported-OS labels count as platform evidence.
-    stated=strong.get_text(' ',strip=True).lower() if strong else ''
-    links=[]
-    if 'windows' in stated:links.append(('windows',url))
-    if 'macos' in stated or 'mac os' in stated:links.append(('mac',url))
-    if 'linux' in stated:links.append(('linux',url))
-    if urlparse(url).hostname in {'apps.microsoft.com','www.microsoft.com'} and ('/store/' in urlparse(url).path or urlparse(url).hostname=='apps.microsoft.com'):
-        links=[('microsoft',url)]
-    if not links:links=[('publisher',url)]
-    for b in main.select('button[data-download]'):b.decompose()
-    official['class']=['back-link','nexdo-publisher-source']
-    media['class']=list(dict.fromkeys(media.get('class',[])+['nexdo-download-below-art']))
-    return create_grid(soup,name,locale,links,media)
+    if not hero:return None
+    media=hero.select_one('.detail-media');source=hero.select_one('.detail-buttons .nexdo-publisher-source[href],.detail-buttons .back-link[href]')
+    if not media:return None
+    title=hero.select_one('h1')
+    name=(title.get_text(' ',strip=True).split('Download')[0].split('Télécharger')[0].strip() if title else 'Software')
+    existing=hero.select('.nexdo-platform-grid a[data-platform][href]')
+    options=[(a['data-platform'],a['href']) for a in existing]
+    if not options and source and valid_url(source['href']):
+        url=source['href']
+        strong=hero.select_one('.detail-os strong')
+        stated=strong.get_text(' ',strip=True).lower() if strong else ''
+        if 'windows' in stated:options.append(('windows',url))
+        if 'macos' in stated or 'mac os' in stated:options.append(('mac',url))
+        if 'linux' in stated:options.append(('linux',url))
+        if not options:options=[('publisher',url)]
+    # The repository icon links to code, *not* a false second installer.
+    github=None
+    for a in soup.select('a[href]'):
+        href=a.get('href','')
+        root=repo_root(href)
+        if root:
+            github=root;break
+    if github and not any(p=='github' for p,_ in options):
+        options.append(('github',github))
+    if source and source.get('href') and valid_url(source['href']):
+        u=source['href']
+        host=urlparse(u).hostname or ''
+        if not github and not any(p=='website' for p,_ in options) and host not in ('github.com','www.github.com'):
+            # Official download already points to same site; do not create duplicate.
+            pass
+    built=build(soup,media,name,locale,options)
+    for b in hero.select('.detail-buttons button[data-download]'):b.decompose()
+    if source:source['class']=['back-link','nexdo-publisher-source']
+    return {'name':name,'platforms':[p for p,_ in built], 'urls':[u for _,u in built]}
 
-def run_vertical(soup,locale):
-    section=soup.select_one('.v-detail')
-    if not section:return False
-    h1=section.select_one('h1')
-    if not h1:return False
+def mobile(soup,locale,apple_sites):
+    area=soup.select_one('.v-detail')
+    if not area:return None
+    media=area.select_one('.v-detail-image')
+    h1=area.select_one('h1')
+    if not media or not h1:return None
     name=h1.get_text(' ',strip=True)
-    media=section.select_one('.v-detail-image')
-    if not media:return False
-    current=section.select_one('.nexdo-platform-grid')
-    if current:
-        if current.parent is not media:
-            current.extract()
-            media.append(current)
-        note=section.select_one('.nexdo-platform-note')
-        if note and note.parent is not media:
-            note.extract()
-            media.append(note)
-        media['class']=list(dict.fromkeys(media.get('class',[])+['nexdo-download-below-art']))
-        return True
-    action=section.select_one('a.v-primary[href], a.v-btn[href]')
-    if not action or not valid_https(action['href']):return False
-    url=action['href'];host=urlparse(url).hostname.lower()
-    platform=section.select_one('.v-kicker')
-    platform=platform.get_text(' ',strip=True).lower() if platform else ''
-    links=[]
-    if host=='apps.apple.com' and ('ios' in platform or 'ipados' in platform):
-        links.append(('ios',url))
-        # Only exact, externally verified product identity; never guess package ID.
-        andurl=VERIFIED_ANDROID.get(normalize_name(name))
-        if andurl:links.append(('android',andurl))
-    elif 'web browser' in platform or 'browser' in platform:
-        links.append(('browser',url))
-    else:
-        return False
-    action.decompose()
-    media['class']=list(dict.fromkeys(media.get('class',[])+['nexdo-download-below-art']))
-    return create_grid(soup,name,locale,links,media)
+    existing=area.select('.nexdo-platform-grid a[data-platform][href]')
+    options=[(a['data-platform'],a['href']) for a in existing]
+    if not options:
+        action=area.select_one('a.v-primary[href],a.v-btn[href]')
+        if action:
+            url=action['href'];host=urlparse(url).hostname or ''
+            if host=='apps.apple.com':options.append(('ios',url))
+            elif area.select_one('.v-kicker') and 'browser' in area.select_one('.v-kicker').get_text(' ',strip=True).lower():
+                options.append(('browser',url))
+            action.decompose()
+    apple=next((u for p,u in options if p=='ios'),None)
+    apple_id=None
+    if apple:
+        m=re.search(r'(?:/id|[?&]id=)(\d{6,15})',apple)
+        if m:apple_id=m.group(1)
+    if apple_id:
+        package=ANDROID_BY_APPLE_ID.get(apple_id)
+        if not package and re.fullmatch(r'[\w\s]+',name):
+            package=ANDROID_BY_EXACT_NAME.get(name.strip().lower())
+        if package and not any(p=='android' for p,_ in options):
+            options.append(('android','https://play.google.com/store/apps/details?id='+package))
+        website=apple_sites.get(apple_id)
+        if website and not any(p=='website' for p,_ in options):
+            options.append(('website',website))
+    # Browser games with a confirmed GitHub project can expose source separately.
+    if any(p=='browser' for p,_ in options):
+        repo=next((repo_root(a.get('href','')) for a in soup.select('.v-article a[href]') if repo_root(a.get('href',''))),None)
+        if repo and not any(p=='github' for p,_ in options):options.append(('github',repo))
+    built=build(soup,media,name,locale,options)
+    return {'name':name,'platforms':[p for p,_ in built], 'urls':[u for _,u in built]}
 
 def run():
-    changed_pc=changed_vertical=0
-    for file in sorted(SITE.glob('**/apps/*/index.html')):
+    paths=sorted(SITE.glob('**/apps/*/index.html'))
+    apple_ids=[]
+    for file in paths:
+        # Extract exact IDs only from already documented Apple store listing links.
+        source=file.read_text(encoding='utf-8')
+        apple_ids.extend(re.findall(r'https://apps\.apple\.com/[^"<> ]+/id(\d{6,15})',source))
+    sites=resolve_apple_sites(apple_ids)
+    counts=Counter();unresolved=[];report=[];changed=0
+    for file in paths:
         old=file.read_text(encoding='utf-8')
         soup=BeautifulSoup(old,'html.parser')
-        locale=(soup.html.get('lang','en') if soup.html else 'en')
-        locale=locale if locale in WORDS else 'en'
-        if soup.select_one('.detail-hero'):
-            changed=run_pc(soup,locale)
-            if changed:changed_pc+=1
-        elif soup.select_one('.v-detail'):
-            changed=run_vertical(soup,locale)
-            if changed:changed_vertical+=1
-        else:continue
-        if changed:
-            file.write_text(str(soup),encoding='utf-8')
-    print(f'PLATFORM CTA REBUILD: {changed_pc} desktop detail pages, {changed_vertical} mobile/game detail pages')
-
+        loc=(soup.html.get('lang','en') if soup.html else 'en')
+        if loc not in WORDS:loc='en'
+        result=pc(soup,loc) if soup.select_one('.detail-hero') else mobile(soup,loc,sites)
+        if result is None:continue
+        category='pc' if soup.select_one('.detail-hero') else 'games' if '/games/' in str(file) else 'mobile'
+        options=result['platforms']
+        counts[category]+=1
+        real=sum(p in DOWNLOAD_KINDS for p in options)
+        if real<2:
+            unresolved.append({'path':file.relative_to(SITE).as_posix(),'app':result['name'],
+                               'real_downloads':real,'available':options})
+        report.append({'path':file.relative_to(SITE).as_posix(),'app':result['name'],
+                       'kind':category,'locale':loc,'platforms':options,
+                       'download_count':real,'action_count':len(options)})
+        new=str(soup)
+        if new!=old:
+            file.write_text(new,encoding='utf-8');changed+=1
+    REPORT.parent.mkdir(parents=True,exist_ok=True)
+    REPORT.write_text(json.dumps({'pages':len(report),'by_category':dict(counts),
+        'with_two_or_more_downloads':sum(r['download_count']>=2 for r in report),
+        'with_two_or_more_total_actions':sum(r['action_count']>=2 for r in report),
+        'missing_second_download':len(unresolved),
+        'examples_missing_second':unresolved[:80],
+        'pages_detail':report},ensure_ascii=False,indent=2),encoding='utf-8')
+    print('PLATFORM AUDIT: pages',len(report),'category',dict(counts),
+          '>=2 true download platforms',sum(r['download_count']>=2 for r in report),
+          '>=2 total verified actions',sum(r['action_count']>=2 for r in report),
+          'need second verified download',len(unresolved),
+          'files updated',changed)
 if __name__=='__main__':run()
