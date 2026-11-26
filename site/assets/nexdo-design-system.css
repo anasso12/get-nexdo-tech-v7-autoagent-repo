@@ -239,3 +239,48 @@ html[data-theme] body .announce .nexdo-announce-copy{
 @media(prefers-reduced-motion:reduce){
  html[data-theme] body .announce::before,html[data-theme] body .announce .nexdo-announce-copy{animation:none!important;transform:none!important}
 }
+
+/* V41: solid gold/blue sticky header, independent high-contrast foreground. */
+html[data-theme="dark"]{--nexdo-header-bg:#e8b84e;--nexdo-header-ink:#101114}
+html[data-theme="light"]{--nexdo-header-bg:#1254ce;--nexdo-header-ink:#ffffff}
+html[data-theme] body .header,
+html[data-theme] body .header.nexdo-header-scrolled,
+html[data-theme] body.site-menu-open .header,
+html[data-theme].site-menu-open body .header{
+ position:sticky!important;top:0!important;z-index:1000!important;
+ background:var(--nexdo-header-bg)!important;background-image:none!important;
+ color:var(--nexdo-header-ink)!important;border:0!important;box-shadow:none!important;
+ backdrop-filter:none!important;-webkit-backdrop-filter:none!important;overflow:visible!important;
+}
+html[data-theme] body .header :is(.nav,.v-head){background:transparent!important;border:0!important;box-shadow:none!important}
+html[data-theme] body .header .brand,
+html[data-theme] body .header .brand :is(.brand-word,.brand-hot,small){
+ color:var(--nexdo-header-ink)!important;-webkit-text-fill-color:var(--nexdo-header-ink)!important;
+ background:none!important;filter:none!important;text-shadow:none!important;animation:none!important;
+}
+html[data-theme] body .header .brand::before{
+ background:none!important;color:var(--nexdo-header-ink)!important;-webkit-text-fill-color:var(--nexdo-header-ink)!important;
+ filter:none!important;text-shadow:none!important;
+}
+html[data-theme] body .header .nexdo-global-links>a,
+html[data-theme] body .header .nexdo-global-links>a:is(:hover,:active,[aria-current="page"]),
+html[data-theme] body .header .nexdo-desktop-more>summary,
+html[data-theme] body .header .nexdo-desktop-more[open]>summary,
+html[data-theme] body .header :is(.site-language-toggle,.site-menu-toggle,.nexdo-theme-toggle),
+html[data-theme] body .header :is(.site-language-toggle,.site-menu-toggle,.nexdo-theme-toggle):is(:hover,:active,:focus-visible),
+html[data-theme] body .header .site-lang-dropdown[open]>.site-language-toggle,
+html[data-theme] body .header .site-mobile-menu[open]>.site-menu-toggle{
+ color:var(--nexdo-header-ink)!important;-webkit-text-fill-color:var(--nexdo-header-ink)!important;
+ opacity:1!important;text-shadow:none!important;background:transparent!important;
+ border:0!important;box-shadow:none!important;
+}
+html[data-theme] body .header .nexdo-global-links>a[aria-current="page"]{text-decoration:underline!important;text-underline-offset:5px;text-decoration-thickness:2px;font-weight:850}
+html[data-theme] body .header :is(.site-language-toggle,.site-menu-toggle,.nexdo-theme-toggle) svg{stroke:currentColor!important}
+html[data-theme] body .header :is(.brand,.nexdo-global-links>a,.nexdo-desktop-more>summary,.site-language-toggle,.site-menu-toggle,.nexdo-theme-toggle):focus-visible{
+ outline:2px solid var(--nexdo-header-ink)!important;outline-offset:3px!important;
+}
+@media(max-width:520px){
+ html[data-theme] body .header .brand{font-size:clamp(13px,4.1vw,19px)!important}
+ html[data-theme] body .header :is(.nav,.v-head){gap:4px!important}
+ html[data-theme] body .header .brand small{font-size:8px!important}
+}

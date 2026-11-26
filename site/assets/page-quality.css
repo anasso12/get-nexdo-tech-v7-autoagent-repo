@@ -289,8 +289,8 @@ html[data-theme="light"] body :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexd
 html[data-theme="light"] body :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexdo-flip-description{color:#fff!important;text-shadow:0 1px 4px #000!important}
 html[data-theme="light"] body :is(.nexdo-brand-flip,.nexdo-brand-featured) .nexdo-flip-download{color:#fff!important;background:#1765ed!important;text-shadow:none!important}
 html[data-theme="light"] body .nexdo-brand-detail{color:#fff!important;background:#26364d!important}
-html[data-theme] body .header,html[data-theme] body.site-menu-open .header,html[data-theme].site-menu-open body .header{position:sticky!important;top:0!important;z-index:1000!important;border:0!important;box-shadow:none!important;background:transparent!important;overflow:visible!important}
-html[data-theme] body .header.nexdo-header-scrolled,html[data-theme].site-menu-open body .header{background:color-mix(in srgb,var(--bg) 94%,transparent)!important;backdrop-filter:blur(10px)!important}
+html[data-theme] body .header,html[data-theme] body.site-menu-open .header,html[data-theme].site-menu-open body .header{position:sticky!important;top:0!important;z-index:1000!important;border:0!important;box-shadow:none!important;background:var(--nexdo-header-bg,var(--accent))!important;overflow:visible!important}
+html[data-theme] body .header.nexdo-header-scrolled,html[data-theme].site-menu-open body .header{background:var(--nexdo-header-bg,var(--accent))!important;backdrop-filter:none!important}
 html{scroll-padding-top:90px}
 html[data-theme] body.nexdo-home-sliders #library .toolbar{grid-template-columns:repeat(2,minmax(0,230px))!important;justify-content:start}
 html[data-theme] body.nexdo-home-sliders #searchInput{display:none!important}
