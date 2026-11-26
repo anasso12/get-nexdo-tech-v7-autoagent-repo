@@ -94,17 +94,26 @@ html[data-theme] .nexdo-platform-note{
 html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download:focus-visible{
  outline:3px solid var(--nexdo-download-hover)!important;outline-offset:3px!important;
 }
+/* A pseudo-element animates ABOVE the base surface, BELOW the actual
+   icon/text. Unlike animated background-color, it is not blocked by the
+   button's !important theme background declaration. */
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download{
+ position:relative!important;isolation:isolate!important;
+}
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download::before{
+ content:"";display:block;position:absolute;inset:0;
+ border-radius:inherit;background:var(--nexdo-download-hover);
+ opacity:0;z-index:0;pointer-events:none;
+}
+html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download > *{
+ position:relative;z-index:1;
+}
 @keyframes nexdoStoreHoverPulse{
- 0%,100%{background-color:var(--nexdo-download-bg);border-color:var(--nexdo-download-bg)}
- 50%{background-color:var(--nexdo-download-hover);border-color:var(--nexdo-download-hover)}
+ 0%,100%{opacity:0}50%{opacity:1}
 }
 @media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
- html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download:hover{
+ html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download:hover::before{
   animation:nexdoStoreHoverPulse 2s ease-in-out infinite!important;
-  color:var(--nexdo-download-hover-ink)!important;
- }
- html[data-theme] :is(.detail-hero,.v-detail) .nexdo-platform-download:hover :is(.nexdo-platform-label,.nexdo-platform-label strong,.nexdo-platform-label small,.nexdo-platform-brand-svg,.nexdo-platform-brand-symbol){
-  color:inherit!important;
  }
 }
 /* Light theme retains white text on both black base and blue hover.
