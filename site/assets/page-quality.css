@@ -731,3 +731,10 @@ html[data-theme] body .nexdo-editorial-grid .guide a:focus-visible{outline:2px s
  html[data-theme] body .nexdo-editorial-grid .guide p{font-size:12px!important;line-height:1.5!important}
  html[data-theme] body .nexdo-editorial-grid .guide :is(.nexdo-editorial-detail,.nexdo-editorial-official){font-size:11px!important}
 }
+
+/* V52: shared full-width animated benefits immediately before the public footer. */
+html[data-theme] body .nexdo-footer-trust.nexdo-signal-strip{
+ width:100%!important;max-width:none!important;margin:20px 0 0!important;
+ box-sizing:border-box;clear:both;
+}
+html[data-theme] body .nexdo-footer-trust.nexdo-signal-strip + .nexdo-pro-footer{margin-top:0!important}

@@ -181,6 +181,31 @@ def build_social_topbar(soup,header,lang):
         svg.append(soup.new_tag('path',attrs={'d':path_data,'fill':'currentColor'}));a.append(svg);group.append(a)
     inner.append(ticker);inner.append(group);bar.append(inner);header.insert_before(bar)
 
+BENEFIT_COPY={
+ 'en':('Platform benefits',('Fast access','Find the right tools quickly.'),('Official links','Sources from publishers and stores.'),('Easy to use','Made for mobile and desktop.')),
+ 'fr':('Nos engagements',('Accès rapide','Trouvez vos outils plus rapidement.'),('Liens officiels','Sources des éditeurs et boutiques.'),('Facile à utiliser','Sur mobile et ordinateur.')),
+ 'ar':('مزايا المنصة',('وصول سريع','تصفح الأدوات بسرعة وسهولة.'),('روابط رسمية','المصادر الرسمية للمطورين والمتاجر.'),('سهل الاستخدام','مصمم للهاتف والكمبيوتر.'))
+}
+BENEFIT_ICONS=(
+ ('m13 2-9 11h7l-1 9 10-12h-7z',),
+ ('M12 2 3 6v6c0 5.5 3.3 8.5 9 10 5.7-1.5 9-4.5 9-10V6z','m8 12 3 3 5-6'),
+ ('m12 2 9 5-9 5-9-5zM3 12l9 5 9-5M3 17l9 5 9-5',)
+)
+def build_footer_benefits(soup,footer,lang):
+    # Static shared footer component, identical on all public pages.
+    for old in soup.select('.nexdo-footer-trust'):old.decompose()
+    labels=BENEFIT_COPY[lang]
+    strip=soup.new_tag('section',attrs={'class':'nexdo-trust-row nexdo-footer-trust nexdo-signal-strip','role':'group','aria-label':labels[0]})
+    for i,((title,description),paths) in enumerate(zip(labels[1:],BENEFIT_ICONS)):
+        item=soup.new_tag('div',attrs={'style':f'--trust-index:{i};--signal-index:{i}'})
+        svg=soup.new_tag('svg',attrs={'viewBox':'0 0 24 24','aria-hidden':'true','focusable':'false','xmlns':'http://www.w3.org/2000/svg'})
+        for d in paths:svg.append(soup.new_tag('path',attrs={'d':d}))
+        copy=soup.new_tag('div',attrs={'class':'nexdo-signal-copy'})
+        strong=soup.new_tag('strong');strong.string=title
+        span=soup.new_tag('span');span.string=description
+        copy.append(strong);copy.append(span);item.append(svg);item.append(copy);strip.append(item)
+    footer.insert_before(strip)
+
 def finish():
     from normalize_site import inject_gtm
     for p in SITE.rglob('*.html'):
@@ -224,6 +249,7 @@ def finish():
                     faq['class']=list(dict.fromkeys(faq.get('class',[])+['nexdo-prefooter-faq']))
                     enhance_home_faq(soup,faq,i)
                     footer.insert_before(faq.extract())
+            build_footer_benefits(soup,footer,lang)
             d=soup.new_tag('p');d.string=PAGES['about'][i][1];brand.append(d)
             groups=[
              (('Explore','Explorer','استكشف')[i],[(prefix+'/mobile/',('Mobile Apps','Applications mobiles','تطبيقات الهاتف')[i]),(prefix+'/games/',('Games','Jeux','الألعاب')[i]),(prefix+'/#library',('PC Software','Logiciels PC','برامج الكمبيوتر')[i]),(prefix+'/latest/',('Latest Apps','Nouveautés','أحدث التطبيقات')[i])]),

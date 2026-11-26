@@ -165,12 +165,6 @@ if(!isHome){
 }
 const banner=el('div','nexdo-offer-banner'),copy=el('div'),title=el('strong',null,'🎁  '+t.deal),description=el('p',null,t.offerDesc),offer=el('a',null,t.offerAction+' →');
 offer.href=base+'/disclosure.html';copy.append(title,description);banner.append(copy,offer);
-const trust=el('div','nexdo-trust-row');
-for(const [svg,label,desc] of [
- ['<path d="m13 2-9 11h7l-1 9 10-12h-7z"/>',t.fast,t.fastDesc],
- ['<path d="M12 2 3 6v6c0 5.5 3.3 8.5 9 10 5.7-1.5 9-4.5 9-10V6z"/><path d="m8 12 3 3 5-6"/>',t.safe,t.safeDesc],
- ['<path d="m12 2 9 5-9 5-9-5zM3 12l9 5 9-5M3 17l9 5 9-5"/>',t.easy,t.easyDesc]
- ]){const box=el('div'),symbol=document.createElementNS('http://www.w3.org/2000/svg','svg');symbol.setAttribute('viewBox','0 0 24 24');symbol.innerHTML=svg;box.append(symbol,el('strong',null,label),el('span',null,desc));trust.append(box)}
 const explore=el('a','nexdo-explore-all','↓  '+t.explore+' →');explore.href='#library';
 // Keep the static marquee immediately after the hero, before every dynamic section.
 const marquee=hero.nextElementSibling?.matches('.nexdo-platform-marquee')?hero.nextElementSibling:document.querySelector('.nexdo-platform-marquee');
@@ -228,10 +222,4 @@ if(metrics){
 section.classList.add('nexdo-aura-showcase');
 section.append(banner,heading,grid,explore);
 (marquee||hero).insertAdjacentElement('afterend',section);
-trust.classList.add('wrap','nexdo-footer-trust','nexdo-signal-strip');
-trust.setAttribute('role','group');
-trust.setAttribute('aria-label',lang==='fr'?'Nos engagements':lang==='ar'?'مزايا المنصة':'Platform benefits');
-for(const [i,item] of [...trust.children].entries()){item.style.setProperty('--trust-index',i);item.style.setProperty('--signal-index',i);const copy=el('div','nexdo-signal-copy');copy.append(item.querySelector('strong'),item.querySelector('span'));item.append(copy);item.querySelector('svg')?.setAttribute('aria-hidden','true')}
-const footer=document.querySelector('footer,.footer,.v-footer');
-if(footer){const faq=document.querySelector('.nexdo-prefooter-faq')||document.querySelector('main section.faq');if(faq){footer.before(faq);faq.before(trust)}else footer.before(trust)}else document.querySelector('main')?.append(trust);
 })();
