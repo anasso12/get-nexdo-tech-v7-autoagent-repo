@@ -828,3 +828,30 @@ html[data-theme] body main .nexdo-detail-recent .nexdo-recent-app:focus-visible{
 
 /* Hide visible app breadcrumbs across locales while retaining structured data. */
 main :is(.detail-crumbs,.v-crumb){display:none!important}
+
+/* Compact NEW labels in the footer and rotating announcements. */
+.nexdo-new-badge{
+ display:inline-block;flex:none;padding:1px 4px;border-radius:3px;
+ background:linear-gradient(110deg,#a73413,#a20873);color:#fff;
+ font-size:9px;font-weight:800;line-height:1.25;letter-spacing:.015em;white-space:nowrap;
+ vertical-align:.12em;text-decoration:none;
+}
+html[data-theme="dark"] .nexdo-pro-footer .nexdo-new-badge{
+ background:linear-gradient(110deg,#f47643,#ff5db9);color:#24121b;
+}
+.nexdo-footer-brand p .nexdo-new-badge{margin-inline-start:.45em}
+html[data-theme] body .nexdo-footer-layout .nexdo-footer-explore-link{
+ display:inline-flex;align-items:baseline;max-width:100%;min-width:0;gap:5px;
+}
+.nexdo-footer-explore-link>span:first-child{min-width:0}
+.nexdo-topbar-message{
+ display:flex;align-items:center;justify-content:flex-start;gap:5px;
+}
+.nexdo-topbar-copy{min-width:0}
+html[data-theme] .nexdo-social-topbar .nexdo-new-badge{
+ background:#1556dc;color:#fff;box-shadow:0 0 8px #286aff55;
+}
+html[data-theme="dark"] .nexdo-social-topbar .nexdo-new-badge{
+ background:#f2c657;color:#271900;box-shadow:0 0 8px #f2c65755;
+}
+html[dir="rtl"] .nexdo-new-badge{letter-spacing:0}
