@@ -127,6 +127,7 @@ jobs:
           /tmp/nexdo-browser/node_modules/.bin/playwright install --with-deps chromium
           python -m http.server 8765 --bind 127.0.0.1 --directory site >/tmp/nexdo-http.log 2>&1 &
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-card-scroll.cjs
+          NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-signal-strips.cjs
       - name: Stage public URLs and verify local sitemap
         run: python3 auto_agent/public_urls.py
       - name: Publish SEO changes
@@ -155,6 +156,8 @@ jobs:
           grep -Fq 'V30: split digit odometer' /tmp/nexdo-hero-motion.css
           grep -q 'nexdo-latest-data' /tmp/nexdo-seo-home.html
           grep -q 'V36: three independent' /tmp/nexdo-hero-motion.css
+          grep -q 'V37: full-bleed animated signal strips' /tmp/nexdo-hero-motion.css
+          grep -q 'nexdo-signal-strip' /tmp/nexdo-experience-live.js
           grep -q 'nexdo-featured-rails' /tmp/nexdo-experience-live.js
           grep -q 'nexdo-pro-footer' /tmp/nexdo-seo-home.html
           for p in privacy-policy terms cookie-policy contact editorial-policy copyright help; do curl -fsSL --max-time 25 "https://get.nexdo.tech/$p.html" | grep -q 'nexdo-policy'; done

@@ -104,40 +104,54 @@ for(const [x,open,close] of data){const g=document.createElementNS('http://www.w
 banner.prepend(art);
 const metrics=document.querySelector('main .metrics');
 if(metrics){
- metrics.classList.add('nexdo-aura-metrics','nexdo-counter-strip');
+ metrics.classList.add('nexdo-aura-metrics','nexdo-counter-strip','nexdo-signal-strip');
  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const counters=[];
- for(const item of metrics.querySelectorAll('.metric')){
-  if(item.hasAttribute('data-download-unavailable'))continue;
-  const value=item.textContent.trim(),match=value.match(/^(\d+)(%?)\s*(.*)$/);
-  if(!match){item.classList.add('metric-intro');continue}
-  const [,digits,suffix,label]=match;
-  const number=el('strong','nexdo-split-number');number.setAttribute('aria-label',digits+suffix);
+ for(const [i,item] of [...metrics.querySelectorAll('.metric')].entries()){
+  const goal=item.dataset.metricKind==='future-goal';
+  const match=goal?null:item.textContent.trim().match(/^(\d+)\s*(.*)$/);
+  if(!goal&&!match)continue;
+  const digits=goal?'8':match[1],label=goal?item.querySelector('.metric-label').textContent:match[2];
+  const accessible=goal?item.querySelector('strong').getAttribute('aria-label'):digits;
+  item.style.setProperty('--signal-index',i);
+  const number=el('strong','nexdo-split-number');number.setAttribute('aria-label',accessible);
   const visual=el('span','nexdo-digit-group');visual.setAttribute('aria-hidden','true');
+  if(goal)visual.append(el('span','nexdo-digit-affix','+'));
   const reels=[];
   for(const [index,digit] of [...digits].entries()){
    const slot=el('span','nexdo-digit-slot'),reel=el('span','nexdo-digit-reel');
-   for(let n=0;n<=20+Number(digit);n++)reel.append(el('span','nexdo-digit',String(n%10)));
-   reel.style.transform='translateY(-'+((20+Number(digit))*100/(21+Number(digit)))+'%)';
-   if(!reduced)reel.style.transform='translateY(0)';
-   slot.append(reel);visual.append(slot);reels.push({reel,target:20+Number(digit),length:21+Number(digit),index});
+   const target=20+Number(digit);
+   for(let n=0;n<=target;n++)reel.append(el('span','nexdo-digit',String(n%10)));
+   reel.style.transform='translateY(-'+(target*100/(target+1))+'%)';
+   slot.append(reel);visual.append(slot);reels.push({reel,target,length:target+1,index});
   }
-  if(suffix)visual.append(el('span','nexdo-digit-suffix',suffix));
-  number.append(visual);item.replaceChildren(number,el('span','metric-label',label));counters.push(reels);
+  if(goal)visual.append(el('span','nexdo-digit-affix','M'));
+  number.append(visual);
+  const copy=el('span','metric-label',label);
+  if(goal){
+   const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');svg.setAttribute('class','nexdo-signal-download');svg.innerHTML='<path d="M12 3v13m-5-5 5 5 5-5M4 20h16"/>';
+   const value=el('span','nexdo-signal-value');value.append(svg,number);item.replaceChildren(value,copy);
+  }else item.replaceChildren(number,copy);
+  counters.push(reels);
  }
- const roll=()=>{for(const reels of counters)for(const {reel,target,length,index} of reels){
-  reel.style.transition=reduced?'none':'transform '+(1.35+index*.17)+'s cubic-bezier(.15,.72,.15,1)';
-  reel.style.transform='translateY(-'+(target*100/length)+'%)';
- }};
- if(!reduced&&'IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){requestAnimationFrame(roll);observer.disconnect()}},{threshold:.15});observer.observe(metrics)}else roll();
+ const roll=()=>{
+  metrics.classList.add('is-in-view');
+  if(reduced)return;
+  for(const reels of counters)for(const {reel} of reels){reel.style.transition='none';reel.style.transform='translateY(0)'}
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{for(const reels of counters)for(const {reel,target,length,index} of reels){
+   reel.style.transition='transform '+(1.15+index*.18)+'s cubic-bezier(.15,.72,.15,1)';
+   reel.style.transform='translateY(-'+(target*100/length)+'%)';
+  }}));
+ };
+ if(!reduced&&'IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){roll();observer.disconnect()}},{threshold:.12});observer.observe(metrics)}else roll();
 }
 section.classList.add('nexdo-aura-showcase');
 section.append(banner,heading,grid,explore);
 (marquee||hero).insertAdjacentElement('afterend',section);
-trust.classList.add('wrap','nexdo-footer-trust');
+trust.classList.add('wrap','nexdo-footer-trust','nexdo-signal-strip');
 trust.setAttribute('role','group');
 trust.setAttribute('aria-label',lang==='fr'?'Nos engagements':lang==='ar'?'مزايا المنصة':'Platform benefits');
-for(const [i,item] of [...trust.children].entries()){item.style.setProperty('--trust-index',i);item.querySelector('svg')?.setAttribute('aria-hidden','true')}
+for(const [i,item] of [...trust.children].entries()){item.style.setProperty('--trust-index',i);item.style.setProperty('--signal-index',i);const copy=el('div','nexdo-signal-copy');copy.append(item.querySelector('strong'),item.querySelector('span'));item.append(copy);item.querySelector('svg')?.setAttribute('aria-hidden','true')}
 const footer=document.querySelector('footer,.footer,.v-footer');
 if(footer){const faq=document.querySelector('.nexdo-prefooter-faq')||document.querySelector('main section.faq');if(faq){footer.before(faq);faq.before(trust)}else footer.before(trust)}else document.querySelector('main')?.append(trust);
 })();
