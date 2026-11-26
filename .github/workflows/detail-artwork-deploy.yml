@@ -93,17 +93,33 @@ jobs:
           assert 'nexdo-official-store-badge' in css and 'nexdo-platform-brand-mark' in css
           print('Platform CTA audit: Blender 3, 7-Zip 1, WhatsApp 2, browser game 1; layout CSS passed')
           PY
-      - name: Commit refreshed content
+      - name: Commit refreshed content against latest catalog branch
         id: commit
         shell: bash
         run: |
           git config user.name 'get-nexdo-artwork-bot'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add site
-          if git diff --cached --quiet; then echo 'changed=false' >> "$GITHUB_OUTPUT"; exit 0; fi
-          git commit -m 'App details: show publisher art per app, left-aligned, no shared preview [skip ci]'
-          git push origin "HEAD:$GITHUB_REF_NAME"
-          echo 'changed=true' >> "$GITHUB_OUTPUT"
+          for attempt in 1 2 3 4; do
+            git fetch origin "$GITHUB_REF_NAME"
+            git reset --hard "origin/$GITHUB_REF_NAME"
+            python auto_agent/detail_artwork.py
+            python auto_agent/platform_downloads.py
+            git add site
+            if git diff --cached --quiet; then
+              echo 'changed=false' >> "$GITHUB_OUTPUT"
+              echo 'Site already matches the verified generated catalog.'
+              exit 0
+            fi
+            git commit -m 'App detail: official store badges & publisher logos [skip ci]'
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo 'changed=true' >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "Remote publisher changed branch during upload; rebuilding against latest HEAD (attempt $attempt)"
+            sleep 3
+          done
+          echo 'Could not push after catalog moved repeatedly' >&2
+          exit 1
       - name: Require configured Cloudflare deploy
         run: |
           test "$ENABLE_WORKER_DEPLOY" = 'true'
