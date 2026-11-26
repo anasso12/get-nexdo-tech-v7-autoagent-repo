@@ -22,10 +22,13 @@ def part(file):
     seg=file.relative_to(SITE).parts
     locale=seg[0] if seg[0] in ('fr','ar') else 'en'
     fields=seg[1:] if locale!='en' else seg
-    if len(fields)!=4 or fields[-1]!='index.html' or fields[-3]!='apps':
+    if not fields or fields[-1]!='index.html':return None
+    if len(fields)==3 and fields[0]=='apps':
+        kind='pc'
+    elif len(fields)==4 and fields[0] in ('mobile','games') and fields[1]=='apps':
+        kind=fields[0]
+    else:
         return None
-    kind=fields[0] if fields[0] in ('mobile','games') else 'pc'
-    if kind=='pc' and fields[0]!='apps':return None
     return locale,kind
 
 def catalog_categories(locale,kind):
