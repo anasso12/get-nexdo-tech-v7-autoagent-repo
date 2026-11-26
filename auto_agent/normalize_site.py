@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Make all GET.NEXDO HTML pages use the same header menu and optional locker flow.
+"""Make all GET.NEXDO HTML pages share navigation and Smart Link integration.
 
 Idempotent by design. Run after each PC, mobile or games generator; content and
-external app URLs stay untouched. The locker landing pages handle themselves.
+external app URLs stay untouched. Only detail platform CTAs open the Smart Link.
 """
 from pathlib import Path
 import re
@@ -76,7 +76,9 @@ def normalize():
     refresh_detail_artwork()
     from platform_downloads import run as build_platform_downloads
     build_platform_downloads()
-    print(f'NORMALIZED {len(changed)} of {count} HTML pages with GTM {", ".join(GTM_IDS)}; locker pages included')
+    from related_apps import run as build_related_apps
+    build_related_apps()
+    print(f'NORMALIZED {len(changed)} of {count} HTML pages with GTM {", ".join(GTM_IDS)}; legacy locker routes excluded from app downloads')
     return count,len(changed)
 
 if __name__=='__main__':
