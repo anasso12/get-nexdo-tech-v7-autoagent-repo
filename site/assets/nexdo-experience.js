@@ -51,13 +51,37 @@ const section=document.createElement('section');section.className='wrap nexdo-sh
 let links=[];try{links=JSON.parse(document.getElementById('nexdo-latest-data')?.textContent||'[]')}catch{}
 function el(tag,cls,text){const node=document.createElement(tag);if(cls)node.className=cls;if(text!=null)node.textContent=text;return node}
 const heading=el('div','nexdo-showcase-head'),h2=el('h2',null,t.featured),all=el('a',null,t.view+' →');all.href='#library';const intro=el('div','nexdo-featured-intro');
-const subtitles={en:'The latest nine apps and games published in our directory.',fr:'Les neuf dernières applications et jeux publiés dans notre annuaire.',ar:'أحدث تسعة تطبيقات وألعاب منشورة في دليلنا.'};
+const subtitles={en:'Discover the latest published PC software, mobile apps and games.',fr:'Découvrez les derniers logiciels PC, applications mobiles et jeux publiés.',ar:'اكتشف أحدث برامج الكمبيوتر وتطبيقات الهاتف والألعاب المنشورة.'};
 intro.append(h2,el('p','nexdo-featured-subtitle',subtitles[lang]));heading.append(intro,all);
-const grid=el('div','nexdo-featured-grid');
-for(const app of links){
- const a=el('a','nexdo-featured-card nexdo-featured-direct');a.href=app.href;a.setAttribute('aria-label',app.name+' — '+t.download);
- const icon=el('img','nexdo-featured-image');icon.src=app.image;icon.alt=app.name+' official website brand icon';icon.loading='lazy';icon.decoding='async';icon.addEventListener('error',()=>{icon.removeAttribute('src');icon.alt=app.name+' preview unavailable';},{once:true});
- const copy=el('span','nexdo-featured-copy');copy.append(el('strong',null,app.name));a.append(icon,copy);grid.append(a);
+const grid=el('div','nexdo-featured-grid nexdo-featured-rails');
+const categories=[
+ ['pc',{en:'PC Software',fr:'Logiciels PC',ar:'برامج الكمبيوتر'},base+'/latest/'],
+ ['mobile',{en:'Mobile Apps',fr:'Applications mobiles',ar:'تطبيقات الهاتف'},base+'/mobile/'],
+ ['games',{en:'Games',fr:'Jeux',ar:'الألعاب'},base+'/games/']
+];
+const motionWords={en:['Pause animation','Resume animation'],fr:['Mettre en pause','Reprendre l’animation'],ar:['إيقاف الحركة','استئناف الحركة']}[lang];
+const motion=el('button','nexdo-featured-motion-toggle',motionWords[0]);motion.type='button';motion.setAttribute('aria-pressed','false');
+motion.addEventListener('click',()=>{const paused=grid.classList.toggle('is-paused');motion.textContent=motionWords[paused?1:0];motion.setAttribute('aria-pressed',String(paused))});
+heading.append(motion);
+function featuredLink(app,duplicate){
+ const a=el('a','nexdo-featured-card nexdo-featured-direct');a.href=app.href;a.setAttribute('aria-label',app.name+' — '+t.download);if(duplicate)a.tabIndex=-1;
+ const icon=el('img','nexdo-featured-image');icon.src=app.image;icon.alt='';icon.width=96;icon.height=96;icon.loading='lazy';icon.decoding='async';icon.addEventListener('error',()=>{icon.hidden=true;},{once:true});
+ const copy=el('span','nexdo-featured-copy');copy.append(el('strong',null,app.name));a.append(icon,copy);return a;
+}
+for(const [kind,names,url] of categories){
+ const apps=links.filter(a=>(a.category||(/\/mobile\/apps\//.test(a.href)?'mobile':/\/games\/apps\//.test(a.href)?'games':'pc'))===kind);
+ if(!apps.length)continue;
+ const row=el('section','nexdo-featured-row');row.dataset.category=kind;
+ const head=el('div','nexdo-featured-row-head');const title=el('h3',null,names[lang]);const view=el('a',null,t.view+' →');view.href=url;head.append(title,view);
+ const rail=el('div','nexdo-featured-rail');rail.setAttribute('aria-label',names[lang]);rail.setAttribute('role','group');
+ const track=el('div','nexdo-featured-track');
+ if(apps.length<8)row.classList.add('is-short');
+ for(let copy=0;copy<2;copy++){
+  const group=el('div','nexdo-featured-loop');if(copy)group.setAttribute('aria-hidden','true');
+  for(const app of apps)group.append(featuredLink(app,!!copy));
+  track.append(group);
+ }
+ rail.append(track);row.append(head,rail);grid.append(row);
 }
 const banner=el('div','nexdo-offer-banner'),copy=el('div'),title=el('strong',null,'🎁  '+t.deal),description=el('p',null,t.offerDesc),offer=el('a',null,t.offerAction+' →');
 offer.href=base+'/disclosure.html';copy.append(title,description);banner.append(copy,offer);

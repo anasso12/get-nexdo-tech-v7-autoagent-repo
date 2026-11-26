@@ -51,6 +51,22 @@ jobs:
           node --check site/assets/consent.js
           python -m py_compile auto_agent/site_policies.py
           python auto_agent/seo_enhance.py
+      - name: Verify featured category data in all languages
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from bs4 import BeautifulSoup
+          for p in [Path('site/index.html'),Path('site/fr/index.html'),Path('site/ar/index.html')]:
+              s=BeautifulSoup(p.read_text(encoding='utf-8'),'html.parser')
+              rows=json.loads(s.select_one('#nexdo-latest-data').string)
+              for k in ('pc','mobile','games'):
+                  apps=[a for a in rows if a['category']==k]
+                  assert 8<=len(apps)<=16,(p,k,len(apps))
+                  assert len({a['href'] for a in apps})==len(apps)
+                  assert all((Path('site')/a['href'].strip('/')/'index.html').is_file() for a in apps)
+          print('Three verified featured categories in EN/FR/AR')
+          PY
       - name: Validate category snippets, image alt, real structured data and canonical
         run: |
           python - <<'PY'
@@ -138,6 +154,8 @@ jobs:
           grep -Fq 'nexdo-footer-trust' /tmp/nexdo-experience-live.js
           grep -Fq 'V30: split digit odometer' /tmp/nexdo-hero-motion.css
           grep -q 'nexdo-latest-data' /tmp/nexdo-seo-home.html
+          grep -q 'V36: three independent' /tmp/nexdo-hero-motion.css
+          grep -q 'nexdo-featured-rails' /tmp/nexdo-experience-live.js
           grep -q 'nexdo-pro-footer' /tmp/nexdo-seo-home.html
           for p in privacy-policy terms cookie-policy contact editorial-policy copyright help; do curl -fsSL --max-time 25 "https://get.nexdo.tech/$p.html" | grep -q 'nexdo-policy'; done
           echo 'Live SEO, hero, marquee, counter, latest apps and policy pages verified'
