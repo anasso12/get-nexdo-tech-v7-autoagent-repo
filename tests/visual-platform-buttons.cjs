@@ -46,7 +46,7 @@ function contrast(a,b){
      for(const b of buttons){
       assert(b.w>=70&&b.h>=42,path+' '+b.name+' zero/undersized');
       assert(contrast(b.bg,b.fg)>=7,path+' '+theme+' '+b.name+' contrast '+contrast(b.bg,b.fg));
-      assert(contrast(b.bg,b.textFg)>=7,path+' '+theme+' '+b.name+' label contrast');
+      assert(contrast(b.bg,b.textFg)>=7,path+' '+theme+' '+b.name+' label contrast '+JSON.stringify({bg:b.bg,fg:b.fg,label:b.textFg,svg:b.svgFg}));
       if(b.svgFg)assert(contrast(b.bg,b.svgFg)>=3,path+' '+theme+' '+b.name+' icon contrast');
      }
      for(let i=0;i<buttons.length;i++)for(let k=i+1;k<buttons.length;k++){
