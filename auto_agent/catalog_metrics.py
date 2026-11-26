@@ -24,16 +24,17 @@ def insert(soup,locale):
     box=soup.select_one('main .metrics')
     if not box:return
     total,recent=stats()
-    labels={'':('Apps & games','New in last 7 days','Verified downloads','Not available'),'fr':('Applications et jeux','Ajouts des 7 derniers jours','Téléchargements vérifiés','Non disponible'),'ar':('التطبيقات والألعاب','إضافات آخر 7 أيام','التنزيلات الموثقة','غير متاح')}[locale]
+    labels={'':('Apps & games','New in last 7 days','Download goal for 2027','8 million downloads goal for 2027'),'fr':('Applications et jeux','Ajouts des 7 derniers jours','Objectif de téléchargements en 2027','Objectif de 8 millions de téléchargements en 2027'),'ar':('التطبيقات والألعاب','إضافات آخر 7 أيام','هدف التنزيلات في 2027','هدف 8 ملايين تنزيل في 2027')}[locale]
     box.clear()
     for value,label in zip((str(total),str(recent),None),labels[:3]):
         item=soup.new_tag('span',attrs={'class':'metric'})
         if value is not None:item.string=value+' '+label
         else:
             item['data-download-unavailable']='1'
+            item['data-metric-kind']='future-goal'
             mark=soup.new_tag('span',attrs={'class':'nexdo-download-metric-icon','aria-hidden':'true'})
             mark.string='↓'
-            title=soup.new_tag('strong');title.string='—';title['aria-label']=labels[3]
+            title=soup.new_tag('strong');title.string='+8M';title['aria-label']=labels[3]
             caption=soup.new_tag('span',attrs={'class':'metric-label'});caption.string=label
             item.append(mark);item.append(title);item.append(caption)
         box.append(item)
