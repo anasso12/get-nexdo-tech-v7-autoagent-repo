@@ -5,6 +5,7 @@ on:
       - 'auto_agent/detail_artwork.py'
       - 'auto_agent/platform_downloads.py'
       - 'auto_agent/related_apps.py'
+      - 'tests/visual-platform-buttons.cjs'
       - 'site/assets/platform-downloads.css'
       - 'site/assets/detail-artwork.css'
       - '.github/workflows/detail-artwork-deploy.yml'
@@ -148,6 +149,16 @@ jobs:
                 'unverified second download count:',audit['missing_second_download'])
           print('Platform CTA audit: Blender 3, 7-Zip 1, WhatsApp 2, browser game 1; layout CSS passed')
           PY
+      - name: Visual browser QA — both themes, desktop hover and mobile layouts
+        shell: bash
+        run: |
+          npm install --prefix /tmp/get-nexdo-browser --no-save --silent playwright@1.56.1
+          /tmp/get-nexdo-browser/node_modules/.bin/playwright install --with-deps chromium
+          python -m http.server 8899 --bind 127.0.0.1 --directory site >/tmp/nexdo-preview.log 2>&1 &
+          server_pid=$!
+          trap 'kill $server_pid 2>/dev/null || true' EXIT
+          sleep 2
+          NODE_PATH=/tmp/get-nexdo-browser/node_modules node tests/visual-platform-buttons.cjs
       - name: Commit refreshed content against latest catalog branch
         id: commit
         shell: bash
