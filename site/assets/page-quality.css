@@ -250,3 +250,13 @@ html[data-theme] body .nexdo-footer-trust span{font-size:13px!important;line-hei
  html[data-theme] body .nexdo-footer-trust span{font-size:10px!important}
 }
 @media(prefers-reduced-motion:reduce){.nexdo-counter-strip::before,.nexdo-counter-strip::after,html[data-theme] body .nexdo-footer-trust :is(svg,strong,span){animation:none!important}.nexdo-digit-reel{transition:none!important}}
+
+/* V31: measured catalog totals, recent additions and verified-download availability. */
+html[data-theme] body .metrics.nexdo-counter-strip{grid-template-columns:repeat(3,minmax(0,1fr))}
+html[data-theme] body .metrics.nexdo-counter-strip .metric[data-download-unavailable]{gap:6px}
+.nexdo-download-metric-icon{color:var(--accent);font-size:22px;line-height:1}
+@media(max-width:690px){
+ html[data-theme] body .metrics.nexdo-counter-strip{grid-template-columns:repeat(3,minmax(0,1fr))}
+ html[data-theme] body .metrics.nexdo-counter-strip .nexdo-split-number{font-size:clamp(21px,6vw,32px)!important}
+ html[data-theme] body .metrics.nexdo-counter-strip .metric-label{font-size:10px;overflow-wrap:anywhere}
+}

@@ -51,5 +51,7 @@ def render():
         hero.insert(0,wall)
         from platform_marquee import insert as insert_marquee
         insert_marquee(soup,hero,locale)
+        from catalog_metrics import insert as insert_metrics
+        insert_metrics(soup,locale)
         p.write_text(str(soup),encoding='utf-8')
     print('Hero motion wall: 3 locales, actual store artwork, alternating columns')

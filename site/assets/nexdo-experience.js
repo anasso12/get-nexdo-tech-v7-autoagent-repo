@@ -90,6 +90,7 @@ if(metrics){
  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const counters=[];
  for(const item of metrics.querySelectorAll('.metric')){
+  if(item.hasAttribute('data-download-unavailable'))continue;
   const value=item.textContent.trim(),match=value.match(/^(\d+)(%?)\s*(.*)$/);
   if(!match){item.classList.add('metric-intro');continue}
   const [,digits,suffix,label]=match;
