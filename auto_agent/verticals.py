@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""GET.NEXDO vertical catalog: verified iOS AI/chat apps and iOS/browser games.
+"""NEXDO vertical catalog: verified iOS AI/chat apps and iOS/browser games.
 
 Sources: Apple's public chart/lookup/search APIs and public GitHub game repositories.
 Apple chart rank is a chart signal, NOT measured Google search volume. No APK hosting,
@@ -268,11 +268,11 @@ def chrome(kind,lang,title,meta,body,url,other_head=''):
     return ('<!doctype html><html lang="'+lang+'" dir="'+('rtl' if lang=='ar' else 'ltr')+'"><head>'
        '<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
        '<meta name="robots" content="index,follow,max-image-preview:large">'
-       '<title>'+ld+' | GET.NEXDO</title><meta name="description" content="'+html.escape(meta,quote=True)+'">'
+       '<title>'+ld+' | NEXDO</title><meta name="description" content="'+html.escape(meta,quote=True)+'">'
        '<link rel="canonical" href="'+BASE+url+'">'+alts+other_head+
        '<link rel="icon" href="/assets/favicon.svg"><link rel="stylesheet" href="/assets/site.css">'
        '<link rel="stylesheet" href="/assets/verticals.css"></head><body><header class="header"><div class="wrap v-head">'
-       '<a class="brand" href="/index.html"><span class="brand-word">GET<span class="brand-hot">.NEXDO</span><small>.TECH</small></span></a>'
+       '<a class="brand" href="/index.html"><span class="brand-word"><span class="brand-hot">NEXDO</span><small>.TECH</small></span></a>'
        +menu(lang)+'<div class="lang-switch">'+switch+'</div></div></header>'+body+
        '<footer class="wrap v-footer">'+html.escape(w['intro'])+'</footer>'
        '<script src="/assets/verticals.js" defer></script></body></html>')
@@ -337,7 +337,7 @@ def index(kind,lang,items):
              'ar':{'mobile':'تطبيقات','games':'ألعاب'}}[lang][kind]
     all_platforms={'en':'All platforms','fr':'Toutes plateformes','ar':'كل الأنظمة'}[lang]
     toolbox_class='v-toolbox v-one-platform' if len(types)==1 else 'v-toolbox'
-    body=('<main class="wrap v-main"><div class="v-hero"><span class="v-kicker">GET.NEXDO / '+html.escape(w['recent'])+'</span>'
+    body=('<main class="wrap v-main"><div class="v-hero"><span class="v-kicker">NEXDO / '+html.escape(w['recent'])+'</span>'
        '<h1>'+html.escape(w[kind])+'</h1><p>'+html.escape(subtitle)+'</p><div class="v-counts"><span class="v-count">'+str(len(items))+' '+counter+'</span>'+counts+'</div></div>'
        '<section class="v-directory"><div class="'+toolbox_class+'"><input id="v-search" type="search" placeholder="'+html.escape(w['search'],quote=True)+'" aria-label="'+html.escape(w['search'])+'">'
        '<select id="v-filter" aria-label="'+html.escape(w['platform'])+'"><option value="all">'+all_platforms+'</option>'

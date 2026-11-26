@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""GET.NEXDO autonomous discovery and publishing. No secrets in website output.
+"""NEXDO autonomous discovery and publishing. No secrets in website output.
 
 Discovery uses public Google Trends RSS + GitHub repository and release evidence.
 Github activity is not a proxy for measured Google search volume.
@@ -316,7 +316,7 @@ def write_copy(c):
         'Natural French and Modern Standard Arabic; do NOT simply transliterate the English. '
         'Use cautiously qualified claims. Source is Github repository and release; an AI has not tested software. '
         'Do not claim Google Trends popularity unless an actual matching trend is included in evidence. '
-        'EN title format: NAME Download & Desktop Guide | GET.NEXDO. '
+        'EN title format: NAME Download & Desktop Guide | NEXDO. '
         'Target title under 75 chars and meta_description between 100 and 165 chars when practical.\n'
         'EVIDENCE '+json.dumps(evidence,ensure_ascii=False)+'\nPUBLISHER README '+readme)
     return validate_copy(gemini(prompt,7000),c)
@@ -386,7 +386,7 @@ def make_page(c,loc):
     schema={'@context':'https://schema.org','@graph':[
         {'@type':'WebPage','@id':url+'#webpage','url':url,'name':d['title'],
          'description':d['meta_description'],'inLanguage':loc,
-         'isPartOf':{'@type':'WebSite','name':'GET.NEXDO','url':BASE},
+         'isPartOf':{'@type':'WebSite','name':'NEXDO','url':BASE},
          'mainEntity':{'@id':url+'#app'}},
         {'@type':'SoftwareApplication','@id':url+'#app','name':n,'description':d['summary'],
          'url':url,'sameAs':rep,'image':img,'applicationCategory':c['category']+' software'},
@@ -404,10 +404,10 @@ def make_page(c,loc):
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large">
 <title>{html.escape(d['title'])}</title><meta name="description" content="{html.escape(d['meta_description'],quote=True)}">
 <meta name="keywords" content="{html.escape(d['keyword'],quote=True)}"><link rel="canonical" href="{url}">{alts}
-<meta property="og:type" content="article"><meta property="og:site_name" content="GET.NEXDO"><meta property="og:title" content="{html.escape(d['title'],quote=True)}"><meta property="og:description" content="{html.escape(d['meta_description'],quote=True)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{img}"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="article"><meta property="og:site_name" content="NEXDO"><meta property="og:title" content="{html.escape(d['title'],quote=True)}"><meta property="og:description" content="{html.escape(d['meta_description'],quote=True)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{img}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg"><link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/site-detail.css">
 <script type="application/ld+json">{js}</script></head><body><a class="skip" href="#main">{t['guide']}</a>
-<header class="header"><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="{home}"><span class="brand-word">GET<span class="brand-hot">.NEXDO</span><small>.TECH</small></span></a>
+<header class="header"><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="{home}"><span class="brand-word"><span class="brand-hot">NEXDO</span><small>.TECH</small></span></a>
 <div class="navlinks"><a href="{cats}">{html.escape(c['category'])}</a><a href="{langprefix}/latest/">{t['tag']}</a></div>
 <div class="lang-switch" aria-label="Language / Langue / اللغة">{alternates}</div></nav></header>
 <main id="main" class="wrap detail-main"><nav class="detail-crumbs" aria-label="Breadcrumb"><a href="{home}">{t['home']}</a><span>›</span><a href="{cats}">{html.escape(c['category'])}</a><span>›</span><span>{html.escape(n)}</span></nav>
@@ -431,7 +431,7 @@ def latest_page(loc,history):
     url=BASE+prefix+'/latest/'
     cards=''.join(str(generate_card(c,loc)) for c in reversed(history[-30:]))
     nav=''.join(f'<a href="/{l+"/" if l!="en" else ""}latest/" lang="{l}">{l.upper()}</a>' for l in LOCALES)
-    txt=f'''<!doctype html><html lang="{loc}" dir="{'rtl' if loc=='ar' else 'ltr'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><title>{html.escape(t['tag'])} | GET.NEXDO</title><meta name="description" content="{html.escape(t['meta'],quote=True)}"><link rel="canonical" href="{url}"><link rel="stylesheet" href="/assets/site.css"><link rel="icon" href="/assets/favicon.svg"></head><body><header class="header"><nav class="wrap nav"><a class="brand" href="{prefix}/index.html"><span class="brand-word">GET<span class="brand-hot">.NEXDO</span><small>.TECH</small></span></a><div class="lang-switch">{nav}</div></nav></header><main class="wrap section" id="main"><div class="section-head"><div><span class="kicker">GET.NEXDO</span><h1>{html.escape(t['tag'])}</h1><p>{html.escape(t['status'])}</p></div><span id="resultCount">{len(history)}</span></div><p class="download-explain">{html.escape(t['note'])}</p><div class="toolbar"><label for="searchInput" class="sr-only">Search</label><input id="searchInput" placeholder="Search apps"><label for="osFilter" class="sr-only">OS</label><select id="osFilter"><option value="all">All</option></select><select id="sortFilter"><option value="featured">Latest</option><option value="az">A-Z</option><option value="za">Z-A</option></select></div><div class="tools-grid" id="toolsGrid">{cards}</div><p id="emptyState" style="display:none">No results</p></main><footer class="wrap footer"><a href="{prefix}/index.html">{t['home']}</a></footer><script src="/assets/site.js" defer></script><script src="/assets/downloads-v4.js" defer></script></body></html>'''
+    txt=f'''<!doctype html><html lang="{loc}" dir="{'rtl' if loc=='ar' else 'ltr'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><title>{html.escape(t['tag'])} | NEXDO</title><meta name="description" content="{html.escape(t['meta'],quote=True)}"><link rel="canonical" href="{url}"><link rel="stylesheet" href="/assets/site.css"><link rel="icon" href="/assets/favicon.svg"></head><body><header class="header"><nav class="wrap nav"><a class="brand" href="{prefix}/index.html"><span class="brand-word"><span class="brand-hot">NEXDO</span><small>.TECH</small></span></a><div class="lang-switch">{nav}</div></nav></header><main class="wrap section" id="main"><div class="section-head"><div><span class="kicker">NEXDO</span><h1>{html.escape(t['tag'])}</h1><p>{html.escape(t['status'])}</p></div><span id="resultCount">{len(history)}</span></div><p class="download-explain">{html.escape(t['note'])}</p><div class="toolbar"><label for="searchInput" class="sr-only">Search</label><input id="searchInput" placeholder="Search apps"><label for="osFilter" class="sr-only">OS</label><select id="osFilter"><option value="all">All</option></select><select id="sortFilter"><option value="featured">Latest</option><option value="az">A-Z</option><option value="za">Z-A</option></select></div><div class="tools-grid" id="toolsGrid">{cards}</div><p id="emptyState" style="display:none">No results</p></main><footer class="wrap footer"><a href="{prefix}/index.html">{t['home']}</a></footer><script src="/assets/site.js" defer></script><script src="/assets/downloads-v4.js" defer></script></body></html>'''
     p=SITE/(loc if loc!='en' else '')/'latest'/'index.html';p.parent.mkdir(parents=True,exist_ok=True);p.write_text(txt,encoding='utf8')
 
 def add_latest_links(loc):
@@ -527,7 +527,7 @@ def main():
         import tempfile
         fake={'id':'verified/sample-desktop-app','slug':'sample-desktop-app','name':'Sample Desktop App','description':'A fictional verified GitHub app used exclusively for local integration tests.',
               'stars':1200,'last_release':'2026-11-17T00:00:00Z','release_url':'https://github.com/verified/sample-desktop-app/releases/tag/v1','repo_url':'https://github.com/verified/sample-desktop-app','license':'MIT','category':'Utilities','trends':[]}
-        fake['copy']={l:{'title':'Sample Desktop App Download & Guide | GET.NEXDO','meta_description':'Sample Desktop App demonstration listing, with a publisher repository link, installation context, and independently sourced documentation for the test.',
+        fake['copy']={l:{'title':'Sample Desktop App Download & Guide | NEXDO','meta_description':'Sample Desktop App demonstration listing, with a publisher repository link, installation context, and independently sourced documentation for the test.',
              'keyword':'Sample Desktop App download','summary':'Sample Desktop App is an example software listing used only to test the creation of static HTML pages. Its sample features and information are not intended for publication.',
              'benefits':'This demonstration entry validates the catalog cards and the link structure. It does not claim that any product exists.',
              'install':'Open the publisher repository release page and verify the file type before downloading it. Do not use this fictional entry in production.',

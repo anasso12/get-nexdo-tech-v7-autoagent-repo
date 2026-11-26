@@ -18,6 +18,9 @@ def migrate():
             continue
         old = p.read_bytes().decode('utf-8')
         new = URL.sub(lambda m: m[1]+NEW, old)
+        if p.suffix.lower() in {'.html','.htm'}:
+            new = new.replace('GET<span class="brand-hot">.NEXDO</span>', '<span class="brand-hot">NEXDO</span>')
+            new = new.replace('GET.NEXDO.TECH', 'NEXDO.TECH').replace('GET.NEXDO', 'NEXDO')
         if new != old:
             p.write_bytes(new.encode('utf-8'))
             count += 1

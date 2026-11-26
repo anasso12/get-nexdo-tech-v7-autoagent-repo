@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Idempotent, source-grounded SEO enhancement for all GET.NEXDO HTML.
+"""Idempotent, source-grounded SEO enhancement for all NEXDO HTML.
 
 Run *after* generators and before committing/deploying, on every publishing run.
 Never make up Google volumes, software ratings, reviews, prices, or downloads.
@@ -18,40 +18,40 @@ BASE='https://nexdo.tech'
 LOCALES=('en','fr','ar')
 CATEGORY={
  'security-tools.html':{
-  'en':('Free Security & Privacy Tools for PC | GET.NEXDO','Explore PC security, antivirus, password managers and privacy tools with publisher links, verified sources and practical app information.','security software, free antivirus, password manager, privacy tools, PC security'),
-  'fr':('Logiciels gratuits de sécurité et confidentialité PC | GET.NEXDO','Découvrez des antivirus, gestionnaires de mots de passe et outils de confidentialité pour PC, avec des liens vers les éditeurs.','logiciel sécurité PC, antivirus gratuit, gestionnaire mots de passe, confidentialité'),
-  'ar':('برامج الحماية والخصوصية للكمبيوتر | GET.NEXDO','تصفح أدوات الحماية والخصوصية ومكافحة الفيروسات وإدارة كلمات المرور للحاسوب مع روابط الناشرين الرسمية.','حماية الكمبيوتر, مكافحة الفيروسات, مدير كلمات المرور, الخصوصية')},
+  'en':('Free Security & Privacy Tools for PC | NEXDO','Explore PC security, antivirus, password managers and privacy tools with publisher links, verified sources and practical app information.','security software, free antivirus, password manager, privacy tools, PC security'),
+  'fr':('Logiciels gratuits de sécurité et confidentialité PC | NEXDO','Découvrez des antivirus, gestionnaires de mots de passe et outils de confidentialité pour PC, avec des liens vers les éditeurs.','logiciel sécurité PC, antivirus gratuit, gestionnaire mots de passe, confidentialité'),
+  'ar':('برامج الحماية والخصوصية للكمبيوتر | NEXDO','تصفح أدوات الحماية والخصوصية ومكافحة الفيروسات وإدارة كلمات المرور للحاسوب مع روابط الناشرين الرسمية.','حماية الكمبيوتر, مكافحة الفيروسات, مدير كلمات المرور, الخصوصية')},
  'productivity-apps.html':{
-  'en':('Best Productivity Apps & Free PC Tools | GET.NEXDO','Browse useful productivity software for notes, documents, tasks, workflow automation and collaboration with links to official publishers.','productivity apps, free PC tools, note taking, workflow automation, task management'),
-  'fr':('Applications de productivité et outils PC gratuits | GET.NEXDO','Explorez des logiciels pour les notes, documents, tâches et automatisations avec des liens directs vers les éditeurs officiels.','logiciels productivité, outils PC gratuits, prise de notes, gestion de tâches'),
-  'ar':('تطبيقات الإنتاجية وأدوات الكمبيوتر | GET.NEXDO','اكتشف برامج الملاحظات والمستندات وإدارة المهام وأتمتة العمل وروابط التحميل من الناشرين.','تطبيقات الإنتاجية, إدارة المهام, تدوين الملاحظات, برامج مجانية')},
+  'en':('Best Productivity Apps & Free PC Tools | NEXDO','Browse useful productivity software for notes, documents, tasks, workflow automation and collaboration with links to official publishers.','productivity apps, free PC tools, note taking, workflow automation, task management'),
+  'fr':('Applications de productivité et outils PC gratuits | NEXDO','Explorez des logiciels pour les notes, documents, tâches et automatisations avec des liens directs vers les éditeurs officiels.','logiciels productivité, outils PC gratuits, prise de notes, gestion de tâches'),
+  'ar':('تطبيقات الإنتاجية وأدوات الكمبيوتر | NEXDO','اكتشف برامج الملاحظات والمستندات وإدارة المهام وأتمتة العمل وروابط التحميل من الناشرين.','تطبيقات الإنتاجية, إدارة المهام, تدوين الملاحظات, برامج مجانية')},
  'creative-software.html':{
-  'en':('Free Design, Video Editing & Creative Software | GET.NEXDO','Find creative PC software for graphic design, video editing, animation, audio and 3D workflows from official developer sources.','free design software, video editing, 3D animation, audio editing, creative apps'),
-  'fr':('Logiciels créatifs gratuits : vidéo, design et 3D | GET.NEXDO','Parcourez des logiciels de design graphique, montage vidéo, animation, audio et création 3D depuis leurs sources officielles.','logiciel design gratuit, montage vidéo, création 3D, animation, audio'),
-  'ar':('برامج التصميم والمونتاج والإبداع للكمبيوتر | GET.NEXDO','تصفح برامج التصميم والمونتاج والصوت والرسوم المتحركة والتصميم ثلاثي الأبعاد من مصادر المطورين الرسمية.','برامج التصميم, المونتاج, الرسوم ثلاثية الأبعاد, تحرير الصوت')},
+  'en':('Free Design, Video Editing & Creative Software | NEXDO','Find creative PC software for graphic design, video editing, animation, audio and 3D workflows from official developer sources.','free design software, video editing, 3D animation, audio editing, creative apps'),
+  'fr':('Logiciels créatifs gratuits : vidéo, design et 3D | NEXDO','Parcourez des logiciels de design graphique, montage vidéo, animation, audio et création 3D depuis leurs sources officielles.','logiciel design gratuit, montage vidéo, création 3D, animation, audio'),
+  'ar':('برامج التصميم والمونتاج والإبداع للكمبيوتر | NEXDO','تصفح برامج التصميم والمونتاج والصوت والرسوم المتحركة والتصميم ثلاثي الأبعاد من مصادر المطورين الرسمية.','برامج التصميم, المونتاج, الرسوم ثلاثية الأبعاد, تحرير الصوت')},
  'system-utilities.html':{
-  'en':('Free PC Utilities & System Tools for Windows | GET.NEXDO','Explore archive managers, system monitoring, file utilities and maintenance tools for PC with clear publisher and download information.','PC utilities, Windows tools, file compression, system monitoring, free utilities'),
-  'fr':('Utilitaires PC et outils système gratuits | GET.NEXDO','Découvrez des outils de compression, gestion des fichiers, surveillance et maintenance système avec leurs liens officiels.','utilitaires PC, outils Windows, compression fichiers, maintenance système'),
-  'ar':('أدوات النظام والبرامج المساعدة للكمبيوتر | GET.NEXDO','تصفح أدوات إدارة الملفات والضغط ومراقبة النظام وصيانة الكمبيوتر مع روابط المصادر الرسمية.','أدوات ويندوز, ضغط الملفات, صيانة الكمبيوتر, أدوات النظام')},
+  'en':('Free PC Utilities & System Tools for Windows | NEXDO','Explore archive managers, system monitoring, file utilities and maintenance tools for PC with clear publisher and download information.','PC utilities, Windows tools, file compression, system monitoring, free utilities'),
+  'fr':('Utilitaires PC et outils système gratuits | NEXDO','Découvrez des outils de compression, gestion des fichiers, surveillance et maintenance système avec leurs liens officiels.','utilitaires PC, outils Windows, compression fichiers, maintenance système'),
+  'ar':('أدوات النظام والبرامج المساعدة للكمبيوتر | NEXDO','تصفح أدوات إدارة الملفات والضغط ومراقبة النظام وصيانة الكمبيوتر مع روابط المصادر الرسمية.','أدوات ويندوز, ضغط الملفات, صيانة الكمبيوتر, أدوات النظام')},
  'developer-tools.html':{
-  'en':('Developer Tools, Code Editors & AI Coding Apps | GET.NEXDO','Browse code editors, developer utilities, terminal tools and AI-assisted coding software with links to official release pages.','developer tools, code editor, AI coding assistant, terminal, programming software'),
-  'fr':('Outils développeur et éditeurs de code IA | GET.NEXDO','Explorez les éditeurs de code, terminaux, outils de programmation et assistants de développement IA depuis les éditeurs officiels.','outils développeur, éditeur code, assistant programmation IA, terminal'),
-  'ar':('أدوات المطورين ومحررات الأكواد والبرمجة بالذكاء الاصطناعي | GET.NEXDO','اكتشف محررات الأكواد وأدوات البرمجة والمساعدة بالذكاء الاصطناعي مع روابط الإصدارات الرسمية.','أدوات المطورين, محرر الأكواد, البرمجة بالذكاء الاصطناعي, الطرفية')}
+  'en':('Developer Tools, Code Editors & AI Coding Apps | NEXDO','Browse code editors, developer utilities, terminal tools and AI-assisted coding software with links to official release pages.','developer tools, code editor, AI coding assistant, terminal, programming software'),
+  'fr':('Outils développeur et éditeurs de code IA | NEXDO','Explorez les éditeurs de code, terminaux, outils de programmation et assistants de développement IA depuis les éditeurs officiels.','outils développeur, éditeur code, assistant programmation IA, terminal'),
+  'ar':('أدوات المطورين ومحررات الأكواد والبرمجة بالذكاء الاصطناعي | NEXDO','اكتشف محررات الأكواد وأدوات البرمجة والمساعدة بالذكاء الاصطناعي مع روابط الإصدارات الرسمية.','أدوات المطورين, محرر الأكواد, البرمجة بالذكاء الاصطناعي, الطرفية')}
 }
 VERTICAL={
  'mobile':{
-  'en':('Mobile AI Chat Apps & AI Assistants for iPhone | GET.NEXDO','Discover AI chat, virtual assistant and productivity apps for iPhone and iPad with authentic App Store listings and publisher links.','AI chat apps, AI assistant iPhone, iOS AI apps, chatbots, mobile productivity'),
-  'fr':('Applications IA et chat pour iPhone et iPad | GET.NEXDO','Découvrez les assistants IA, chatbots et applications de productivité iPhone et iPad à partir des fiches officielles App Store.','applications IA iPhone, chatbot, assistant IA, iOS'),
-  'ar':('تطبيقات الدردشة والمساعد الذكي للآيفون | GET.NEXDO','اكتشف تطبيقات الدردشة والمساعد الذكي للآيفون والآيباد مع روابط صفحات App Store الأصلية.','تطبيقات الذكاء الاصطناعي, مساعد ذكي, آيفون, شات بوت')},
+  'en':('Mobile AI Chat Apps & AI Assistants for iPhone | NEXDO','Discover AI chat, virtual assistant and productivity apps for iPhone and iPad with authentic App Store listings and publisher links.','AI chat apps, AI assistant iPhone, iOS AI apps, chatbots, mobile productivity'),
+  'fr':('Applications IA et chat pour iPhone et iPad | NEXDO','Découvrez les assistants IA, chatbots et applications de productivité iPhone et iPad à partir des fiches officielles App Store.','applications IA iPhone, chatbot, assistant IA, iOS'),
+  'ar':('تطبيقات الدردشة والمساعد الذكي للآيفون | NEXDO','اكتشف تطبيقات الدردشة والمساعد الذكي للآيفون والآيباد مع روابط صفحات App Store الأصلية.','تطبيقات الذكاء الاصطناعي, مساعد ذكي, آيفون, شات بوت')},
  'games':{
-  'en':('Free Mobile & Browser Games to Discover | GET.NEXDO','Browse mobile and browser games with original developer listings, official game links and useful platform details.','mobile games, browser games, free games, iPhone games, online games'),
-  'fr':('Jeux mobiles et jeux navigateur gratuits | GET.NEXDO','Découvrez des jeux pour mobile et navigateur avec leurs liens officiels et informations sur les plateformes compatibles.','jeux mobiles, jeux navigateur, jeux gratuits, jeux iPhone'),
-  'ar':('ألعاب الهاتف والمتصفح المجانية | GET.NEXDO','تصفح ألعاب الهاتف والمتصفح مع الروابط الرسمية ومعلومات المنصات وطريقة الوصول إلى الألعاب.','ألعاب الهاتف, ألعاب المتصفح, ألعاب مجانية, ألعاب آيفون')}
+  'en':('Free Mobile & Browser Games to Discover | NEXDO','Browse mobile and browser games with original developer listings, official game links and useful platform details.','mobile games, browser games, free games, iPhone games, online games'),
+  'fr':('Jeux mobiles et jeux navigateur gratuits | NEXDO','Découvrez des jeux pour mobile et navigateur avec leurs liens officiels et informations sur les plateformes compatibles.','jeux mobiles, jeux navigateur, jeux gratuits, jeux iPhone'),
+  'ar':('ألعاب الهاتف والمتصفح المجانية | NEXDO','تصفح ألعاب الهاتف والمتصفح مع الروابط الرسمية ومعلومات المنصات وطريقة الوصول إلى الألعاب.','ألعاب الهاتف, ألعاب المتصفح, ألعاب مجانية, ألعاب آيفون')}
 }
 HOME={
- 'en':('Download Apps, PC Software, Web Apps & Games | GET.NEXDO','Discover a global platform for mobile apps, PC software, AI tools, web apps and games. Explore popular applications and access official downloads quickly.'),
- 'fr':('Télécharger applications, logiciels PC et jeux | GET.NEXDO','Explorez une plateforme mondiale d’applications mobiles et web, de logiciels PC, d’outils IA et de jeux. Accédez rapidement aux sources officielles.'),
- 'ar':('تحميل التطبيقات وبرامج الكمبيوتر وألعاب الويب | GET.NEXDO','اكتشف منصة عالمية لتطبيقات الهاتف والويب وبرامج الكمبيوتر وأدوات الذكاء الاصطناعي والألعاب، مع وصول سريع إلى روابط التحميل الرسمية.')
+ 'en':('Download Apps, PC Software, Web Apps & Games | NEXDO','Discover a global platform for mobile apps, PC software, AI tools, web apps and games. Explore popular applications and access official downloads quickly.'),
+ 'fr':('Télécharger applications, logiciels PC et jeux | NEXDO','Explorez une plateforme mondiale d’applications mobiles et web, de logiciels PC, d’outils IA et de jeux. Accédez rapidement aux sources officielles.'),
+ 'ar':('تحميل التطبيقات وبرامج الكمبيوتر وألعاب الويب | NEXDO','اكتشف منصة عالمية لتطبيقات الهاتف والويب وبرامج الكمبيوتر وأدوات الذكاء الاصطناعي والألعاب، مع وصول سريع إلى روابط التحميل الرسمية.')
 }
 HEAD_CLOSE=re.compile(r'</head\s*>',re.I)
 TITLE=re.compile(r'<title\b[^>]*>.*?</title\s*>',re.I|re.S)
@@ -129,7 +129,7 @@ def enhance(file):
     if not HEAD_CLOSE.search(text):return False
     locale,kind,entry,parts=category_for(file)
     soup=BeautifulSoup(text,'html.parser')
-    title=soup.title.get_text(' ',strip=True) if soup.title else 'GET.NEXDO'
+    title=soup.title.get_text(' ',strip=True) if soup.title else 'NEXDO'
     desc_node=soup.find('meta',attrs={'name':'description'})
     desc=desc_node.get('content','').strip() if desc_node else ''
     if entry:
@@ -141,7 +141,7 @@ def enhance(file):
     if not soup.select_one('link[rel="canonical"]'):
         text=HEAD_CLOSE.sub(lambda _: '<link rel="canonical" href="'+html.escape(canonical,quote=True)+'"></head>',text,count=1)
     text=upsert_meta(text,'robots','index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1')
-    text=upsert_meta(text,'og:site_name','GET.NEXDO','property')
+    text=upsert_meta(text,'og:site_name','NEXDO','property')
     text=upsert_meta(text,'og:title',title,'property')
     text=upsert_meta(text,'og:description',desc,'property')
     text=upsert_meta(text,'og:url',canonical,'property')
@@ -159,11 +159,11 @@ def enhance(file):
     graph=[]
     if kind=='home':
         graph.extend([
-         {'@type':'Organization','@id':BASE+'/#organization','name':'GET.NEXDO','url':BASE+'/'},
-         {'@type':'WebSite','@id':BASE+'/#website','name':'GET.NEXDO','url':BASE+'/',
+         {'@type':'Organization','@id':BASE+'/#organization','name':'NEXDO','url':BASE+'/'},
+         {'@type':'WebSite','@id':BASE+'/#website','name':'NEXDO','url':BASE+'/',
           'inLanguage':list(LOCALES),'publisher':{'@id':BASE+'/#organization'}}])
     h1=soup.find('h1')
-    visible_title=h1.get_text(' ',strip=True) if h1 else title.replace(' | GET.NEXDO','')
+    visible_title=h1.get_text(' ',strip=True) if h1 else title.replace(' | NEXDO','')
     page_type='CollectionPage' if kind=='category' else 'WebPage'
     graph.append({'@type':page_type,'@id':canonical+'#webpage','url':canonical,'name':title,
                   'description':desc,'inLanguage':locale,'isPartOf':{'@id':BASE+'/#website'}})

@@ -856,3 +856,12 @@ html[data-theme="dark"] .nexdo-social-topbar .nexdo-new-badge{
  background:#f2c657;color:#271900;box-shadow:0 0 8px #f2c65755;
 }
 html[dir="rtl"] .nexdo-new-badge{letter-spacing:0}
+
+/* NEXDO policy pages: responsive readable editorial layout */
+.nexdo-policy{max-width:1080px!important;padding-inline:clamp(16px,4vw,48px)!important}
+.nexdo-policy-intro{padding:clamp(24px,5vw,54px) 0;border-bottom:1px solid var(--line, #8884);margin-bottom:28px}
+.nexdo-policy-intro p{font-size:1.1rem;max-width:68ch}
+.nexdo-policy-content{max-width:76ch;overflow-wrap:anywhere}
+.nexdo-policy-content h2,.nexdo-policy-links h2{font-size:clamp(19px,2.5vw,25px);color:var(--ink)}
+.nexdo-policy-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px 24px;border-top:1px solid var(--line,#8884);margin-top:36px;padding-top:24px}
+.nexdo-policy-links h2{grid-column:1/-1}.nexdo-policy-links a{color:var(--accent);padding-block:8px;text-decoration:underline;text-underline-offset:4px}

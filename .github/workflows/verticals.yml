@@ -185,7 +185,7 @@ jobs:
         if: (steps.commit.outputs.changed == 'true' || github.event_name == 'push') && env.ENABLE_WORKER_DEPLOY == 'true'
         run: |
           for path in mobile/ games/ fr/mobile/ ar/mobile/ fr/games/ ar/games/; do
-            curl --retry 4 --retry-delay 3 --retry-all-errors --fail --silent --show-error -L "https://nexdo.tech/$path" | grep -q 'GET.NEXDO'
+            curl --retry 4 --retry-delay 3 --retry-all-errors --fail --silent --show-error -L "https://nexdo.tech/$path" | grep -q 'NEXDO'
           done
       - name: Test live mobile navigation assets and locale pages
         if: env.ENABLE_WORKER_DEPLOY == 'true'
@@ -216,9 +216,9 @@ jobs:
           assert 'site-lang-dropdown' in nav and 'root.append(language,menu)' in nav and 'site-category-dropdown' in nav, 'Mobile premium menu bundle incomplete'
           assert "['security','/security-tools.html']" in nav and "['developer','/developer-tools.html']" in nav, 'Header sections missing in deployed script'
           gate=get('/assets/download-gate.js')
-          assert "window.open(gateway" in gate and "sessionStorage.setItem(KEY" in gate, 'Locker gateway missing or not popup-safe'
+          assert "window.open(SMART_LINK,'_blank','noopener,noreferrer')" in gate and "location.assign(source)" in gate and "internalAppPage(card)" in gate and "sessionStorage.setItem" not in gate, 'Smart Link gateway or official navigation missing'
           cont=get('/assets/locker-continue.js')
-          assert "official-continue" in cont and "window._CJ" in cont and "window.addEventListener('load',autoLaunch" in cont, 'Automatic partner attempt and fallback missing'
+          assert "official-continue" in cont and "autoLaunch" in cont, 'Legacy direct-visit fallback missing'
           for locale in ('','fr/','ar/'):
               offer=get('/'+locale+'locker.html')
               assert 'id="official-continue"' in offer and 'id="locker-view-offer"' not in offer, 'Unexpected second locker button in '+locale
@@ -242,7 +242,7 @@ jobs:
                       path='/'+locale+kind+'/apps/'+slug+'/'
                       soup=BeautifulSoup(get(path),'html.parser')
                       assert soup.select_one('script[src="/assets/verticals.js"]'),path
-          print('LIVE NAVIGATION + LOCKER QA PASSED: all sections, PC/mobile/games routes, optional provider and official continue in EN/FR/AR')
+          print('LIVE NAVIGATION + SMART LINK QA PASSED: all sections, PC/mobile/games routes and legacy fallback in EN/FR/AR')
           PY_LIVE
       - name: Explain disabled live publishing
         if: (steps.commit.outputs.changed == 'true' || github.event_name == 'push') && env.ENABLE_WORKER_DEPLOY != 'true'
