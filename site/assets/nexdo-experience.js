@@ -115,5 +115,5 @@ trust.setAttribute('role','group');
 trust.setAttribute('aria-label',lang==='fr'?'Nos engagements':lang==='ar'?'مزايا المنصة':'Platform benefits');
 for(const [i,item] of [...trust.children].entries()){item.style.setProperty('--trust-index',i);item.querySelector('svg')?.setAttribute('aria-hidden','true')}
 const footer=document.querySelector('footer,.footer,.v-footer');
-if(footer)footer.before(trust);else document.querySelector('main')?.append(trust);
+if(footer){const faq=document.querySelector('.nexdo-prefooter-faq')||document.querySelector('main section.faq');if(faq){footer.before(faq);faq.before(trust)}else footer.before(trust)}else document.querySelector('main')?.append(trust);
 })();

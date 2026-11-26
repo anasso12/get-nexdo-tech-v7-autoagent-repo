@@ -1,6 +1,7 @@
 """Localized public information, static footer, and opt-in tag loading."""
 from pathlib import Path
 import json,re,html,xml.etree.ElementTree as ET
+from copy import deepcopy
 from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parents[1];SITE=ROOT/'site';BASE='https://get.nexdo.tech'
 LOCALES=('en','fr','ar')
@@ -73,7 +74,21 @@ def finish():
             footer.clear();footer['class']=['footer','nexdo-pro-footer']
             outer=soup.new_tag('div',attrs={'class':'wrap nexdo-footer-layout'});footer.append(outer)
             brand=soup.new_tag('div',attrs={'class':'nexdo-footer-brand'});outer.append(brand)
-            a=soup.new_tag('a',href=prefix+'/');a.string='GET.NEXDO.TECH';brand.append(a)
+            original=soup.select_one('header .brand')
+            if original:
+                a=deepcopy(original)
+                a['href']=prefix+'/'
+                a['class']=list(dict.fromkeys(a.get('class',[])+['nexdo-footer-logo']))
+                a.attrs.pop('id',None)
+            else:
+                a=soup.new_tag('a',href=prefix+'/',attrs={'class':'brand nexdo-footer-logo'})
+                a.append(BeautifulSoup('<span class="brand-word">GET<span class="brand-hot">.NEXDO</span><small>.TECH</small></span>','html.parser').span)
+            brand.append(a)
+            if p.relative_to(SITE).as_posix() in ('index.html','fr/index.html','ar/index.html'):
+                faq=soup.select_one('main section.faq, section.nexdo-prefooter-faq')
+                if faq:
+                    faq['class']=list(dict.fromkeys(faq.get('class',[])+['nexdo-prefooter-faq']))
+                    footer.insert_before(faq.extract())
             d=soup.new_tag('p');d.string=PAGES['about'][i][1];brand.append(d)
             groups=[
              (('Explore','Explorer','استكشف')[i],[(prefix+'/mobile/',('Mobile Apps','Applications mobiles','تطبيقات الهاتف')[i]),(prefix+'/games/',('Games','Jeux','الألعاب')[i]),(prefix+'/#library',('PC Software','Logiciels PC','برامج الكمبيوتر')[i]),(prefix+'/latest/',('Latest Apps','Nouveautés','أحدث التطبيقات')[i])]),

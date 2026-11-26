@@ -315,3 +315,10 @@ html[data-theme] body .nexdo-footer-layout nav a{font-size:13px;color:var(--mute
 .nexdo-cookie-panel>div{display:flex;gap:9px;flex-wrap:wrap}
 .nexdo-cookie-panel button{flex:1;min-height:44px;border:1px solid var(--line,#888);border-radius:8px;background:transparent;color:var(--ink,#111);font-weight:700;cursor:pointer;padding:8px}
 @media(max-width:800px){.nexdo-footer-layout{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}.nexdo-footer-brand{grid-column:1/-1}.nexdo-footer-bottom{flex-wrap:wrap}.nexdo-footer-layout nav a{font-size:12px}}
+
+/* V34: shared header brand lockup in footer; homepage FAQ is last before footer. */
+html[data-theme] body .nexdo-footer-brand .nexdo-footer-logo{display:inline-flex!important;align-items:center;gap:0;white-space:nowrap;font-size:clamp(15px,2vw,21px);font-weight:900;letter-spacing:-.055em;text-decoration:none!important;color:var(--ink)!important}
+html[data-theme] body .nexdo-footer-logo::before{content:"N";font-style:italic;font-weight:950;font-size:1.25em;line-height:1;display:inline-grid;place-items:center;margin-inline-end:9px;background:linear-gradient(130deg,var(--accent),var(--accent-strong));color:transparent;background-clip:text}
+html[data-theme] body .nexdo-footer-logo :is(.brand-word,.brand-hot){color:var(--ink)!important;letter-spacing:-.055em}
+html[data-theme] body .nexdo-footer-logo small{color:var(--accent)!important;font-size:.55em;letter-spacing:.08em;vertical-align:super}
+html[data-theme] body .nexdo-prefooter-faq{margin-inline:auto;padding-block:24px 36px;background:transparent!important;border:0!important;box-shadow:none!important}
