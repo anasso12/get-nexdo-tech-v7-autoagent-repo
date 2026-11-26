@@ -121,14 +121,24 @@ def create_grid(soup,name,locale,links,main):
 def run_pc(soup,locale):
     hero=soup.select_one('.detail-hero')
     if not hero:return False
+    media=hero.select_one('.detail-media')
     main=hero.select_one('.detail-buttons')
-    if not main:return False
+    if not media:return False
     name=hero.select_one('h1')
     name=(name.get_text(' ',strip=True).split('Download')[0].split('Télécharger')[0].strip() if name else 'Application')
-    current=main.select_one('.nexdo-platform-grid')
+    current=hero.select_one('.nexdo-platform-grid')
     if current:
-        links=[(a.get('data-platform'),a.get('href')) for a in current.select('a.nexdo-platform-download[data-platform][href]')]
-        return create_grid(soup,name,locale,links,main)
+        note=hero.select_one('.nexdo-platform-note')
+        # Move the original official badges under the app image, without altering URLs.
+        if current.parent is not media:
+            current.extract()
+            media.append(current)
+        if note and note.parent is not media:
+            note.extract()
+            media.append(note)
+        media['class']=list(dict.fromkeys(media.get('class',[])+['nexdo-download-below-art']))
+        return True
+    if not main:return False
     official=main.select_one('a.back-link[href]')
     if not official or not valid_https(official['href']):return False
     url=official['href']
@@ -144,7 +154,8 @@ def run_pc(soup,locale):
     if not links:links=[('publisher',url)]
     for b in main.select('button[data-download]'):b.decompose()
     official['class']=['back-link','nexdo-publisher-source']
-    return create_grid(soup,name,locale,links,main)
+    media['class']=list(dict.fromkeys(media.get('class',[])+['nexdo-download-below-art']))
+    return create_grid(soup,name,locale,links,media)
 
 def run_vertical(soup,locale):
     section=soup.select_one('.v-detail')
@@ -152,11 +163,19 @@ def run_vertical(soup,locale):
     h1=section.select_one('h1')
     if not h1:return False
     name=h1.get_text(' ',strip=True)
-    target=section.find_all('div',recursive=False)[-1]
-    current=target.select_one('.nexdo-platform-grid')
+    media=section.select_one('.v-detail-image')
+    if not media:return False
+    current=section.select_one('.nexdo-platform-grid')
     if current:
-        links=[(a.get('data-platform'),a.get('href')) for a in current.select('a.nexdo-platform-download[data-platform][href]')]
-        return create_grid(soup,name,locale,links,target)
+        if current.parent is not media:
+            current.extract()
+            media.append(current)
+        note=section.select_one('.nexdo-platform-note')
+        if note and note.parent is not media:
+            note.extract()
+            media.append(note)
+        media['class']=list(dict.fromkeys(media.get('class',[])+['nexdo-download-below-art']))
+        return True
     action=section.select_one('a.v-primary[href], a.v-btn[href]')
     if not action or not valid_https(action['href']):return False
     url=action['href'];host=urlparse(url).hostname.lower()
@@ -173,8 +192,8 @@ def run_vertical(soup,locale):
     else:
         return False
     action.decompose()
-    target=section.find_all('div',recursive=False)[-1]
-    return create_grid(soup,name,locale,links,target)
+    media['class']=list(dict.fromkeys(media.get('class',[])+['nexdo-download-below-art']))
+    return create_grid(soup,name,locale,links,media)
 
 def run():
     changed_pc=changed_vertical=0
