@@ -74,6 +74,8 @@ def normalize():
     enhance_seo()
     from detail_artwork import run as refresh_detail_artwork
     refresh_detail_artwork()
+    from platform_downloads import run as build_platform_downloads
+    build_platform_downloads()
     print(f'NORMALIZED {len(changed)} of {count} HTML pages with GTM {", ".join(GTM_IDS)}; locker pages included')
     return count,len(changed)
 
