@@ -396,3 +396,21 @@ html[data-theme] body.site-menu-open:has(>.nexdo-social-topbar)>.header{
 @media(max-width:600px){
  html[data-theme]:has(body>.nexdo-social-topbar){--nexdo-sticky-topbar-height:35px}
 }
+
+/* V47: five social platforms, no separate pause icon; ticker itself controls motion. */
+html[data-theme] body .nexdo-social-topbar .nexdo-topbar-ticker{
+ border:0!important;background:none!important;box-shadow:none!important;padding:3px 0!important;
+ color:var(--topbar-fg)!important;font:inherit;cursor:pointer;min-width:0;min-height:30px;
+}
+html[data-theme] body .nexdo-social-topbar .nexdo-topbar-controls{gap:3px}
+html[data-theme] body .nexdo-social-topbar .nexdo-social-icon{width:28px;min-width:28px}
+html[data-theme] body .nexdo-social-topbar .nexdo-topbar-pause{display:none!important}
+@media(max-width:600px){
+ html[data-theme] body .nexdo-social-topbar .nexdo-topbar-controls{gap:0}
+ html[data-theme] body .nexdo-social-topbar .nexdo-social-icon{width:25px;min-width:25px;height:30px}
+ html[data-theme] body .nexdo-social-topbar .nexdo-topbar-ticker{min-width:0}
+ .nexdo-topbar-message{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){
+ html[data-theme] body .nexdo-social-topbar .nexdo-topbar-ticker{cursor:default}
+}

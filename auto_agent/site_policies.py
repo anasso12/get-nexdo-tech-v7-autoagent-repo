@@ -162,20 +162,20 @@ TOPBAR_MESSAGES={
 TOPBAR_SOCIAL=(
 ('Facebook','https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fget.nexdo.tech%2F','M14 8h3V4h-3c-3 0-5 2-5 5v3H6v4h3v8h4v-8h4l1-4h-5V9c0-1 .3-1 1-1z'),
 ('X','https://twitter.com/intent/tweet?url=https%3A%2F%2Fget.nexdo.tech%2F&text=GET.NEXDO.TECH','M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-7.4L5.5 22H2.3l7.3-8.4L1.8 2h6.5l4.4 6.8L18.9 2ZM17.8 20h1.7L7.4 4H5.5l12.3 16Z'),
-('WhatsApp','https://wa.me/?text=GET.NEXDO.TECH%20https%3A%2F%2Fget.nexdo.tech%2F','M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.2-1.2l-.4-.2-2.6.7.7-2.5-.3-.4A8 8 0 0 1 12 4zm-3.2 3.1c-.3 0-.6.1-.9.4-.5.6-.8 1.2-.8 2 0 1.5 1.1 3 2.5 4.3 1.4 1.3 3.2 2.4 4.7 2.8 1 .2 2-.3 2.5-1 .3-.5.4-1 .3-1.2-.2-.2-1.8-1-2.1-1.1-.3-.1-.5-.1-.7.2l-.8.9c-.2.2-.4.2-.7 0-1.5-.7-2.6-1.8-3.3-3-.2-.3-.2-.5 0-.7l.6-.7c.2-.2.2-.4.1-.6l-.9-2.1c-.1-.3-.3-.3-.5-.3z'))
+('Reddit','https://www.reddit.com/submit?url=https%3A%2F%2Fget.nexdo.tech%2F&title=GET.NEXDO.TECH','M24 12a12 12 0 0 1-24 0 12 12 0 0 1 24 0zm-4.1 0a1.8 1.8 0 0 0-3.1-1.2 9 9 0 0 0-4.4-1.4l.8-3.5 2.4.6a1.2 1.2 0 1 0 .2-.8l-3-.7a.5.5 0 0 0-.6.4l-.9 4a9 9 0 0 0-4.4 1.4 1.8 1.8 0 1 0-1.9 2.9l-.1.7c0 2.8 3.2 5.1 7.1 5.1s7.1-2.3 7.1-5.1l-.1-.7a1.8 1.8 0 0 0 .9-1.7zM8.3 14.4a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6zm7.5 2.3c-1.1 1.1-3.1 1.2-3.8 1.2s-2.7-.1-3.8-1.2a.5.5 0 0 1 .7-.7c.7.7 2 .9 3.1.9s2.4-.2 3.1-.9a.5.5 0 1 1 .7.7zm-.1-2.3a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6z'),
+('Discord','https://discord.com/app','M20.317 4.37a19.8 19.8 0 0 0-4.885-1.515.07.07 0 0 0-.076.035c-.21.375-.444.864-.608 1.25a18.3 18.3 0 0 0-5.488 0 12.6 12.6 0 0 0-.617-1.25.08.08 0 0 0-.076-.035A19.7 19.7 0 0 0 3.68 4.37a.07.07 0 0 0-.032.027C.533 9.05-.32 13.58.1 18.057c.002.022.014.043.031.057a19.9 19.9 0 0 0 5.993 3.03.08.08 0 0 0 .084-.027 14.2 14.2 0 0 0 1.225-1.993.07.07 0 0 0-.041-.104 13 13 0 0 1-1.872-.892.08.08 0 0 1-.008-.125c.126-.094.252-.192.372-.29a.08.08 0 0 1 .078-.01c3.928 1.793 8.18 1.793 12.061 0a.08.08 0 0 1 .079.009c.12.098.246.197.373.291a.08.08 0 0 1-.006.125c-.598.35-1.224.65-1.873.891a.08.08 0 0 0-.04.105c.36.699.77 1.365 1.224 1.993a.08.08 0 0 0 .084.028 19.8 19.8 0 0 0 6.002-3.03.08.08 0 0 0 .031-.056c.5-5.177-.838-9.67-3.548-13.66a.06.06 0 0 0-.032-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.211 0 2.176 1.096 2.157 2.42 0 1.333-.955 2.418-2.157 2.418zm7.974 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.211 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z'),
+('Telegram','https://t.me/share/url?url=https%3A%2F%2Fget.nexdo.tech%2F&text=GET.NEXDO.TECH','M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zm5.89 8.16-1.97 9.28c-.15.66-.54.82-1.1.51l-3-2.21-1.45 1.4c-.16.16-.3.3-.61.3l.22-3.06 5.56-5.03c.24-.22-.05-.34-.38-.12l-6.87 4.33-2.96-.92c-.64-.2-.65-.64.14-.95l11.57-4.46c.54-.2 1.01.13.85.93z'))
 def build_social_topbar(soup,header,lang):
     for old in soup.select('body > .nexdo-social-topbar'):old.decompose()
     bar=soup.new_tag('div',attrs={'class':'nexdo-social-topbar'})
     inner=soup.new_tag('div',attrs={'class':'wrap nexdo-social-topbar-inner','dir':'ltr'})
-    ticker=soup.new_tag('div',attrs={'class':'nexdo-topbar-ticker','dir':'rtl' if lang=='ar' else 'ltr'})
+    ticker=soup.new_tag('button',attrs={'class':'nexdo-topbar-ticker','type':'button','aria-pressed':'false','aria-label':{'en':'Pause announcements','fr':'Mettre les annonces en pause','ar':'إيقاف حركة الإعلانات'}[lang],'dir':'rtl' if lang=='ar' else 'ltr'})
     for i,message in enumerate(TOPBAR_MESSAGES[lang]):
         span=soup.new_tag('span',attrs={'class':'nexdo-topbar-message','data-index':str(i)})
         span.string=message;ticker.append(span)
     group=soup.new_tag('div',attrs={'class':'nexdo-topbar-controls'})
-    pause=soup.new_tag('button',attrs={'class':'nexdo-topbar-pause','type':'button','aria-pressed':'false','aria-label':{'en':'Pause announcements','fr':'Mettre les annonces en pause','ar':'إيقاف حركة الإعلانات'}[lang]})
-    pause.string='Ⅱ';group.append(pause)
     for name,url,path_data in TOPBAR_SOCIAL:
-        label={'en':'Share on ','fr':'Partager sur ','ar':'مشاركة على '}[lang]+name
+        label=({'en':'Open ','fr':'Ouvrir ','ar':'فتح '} if name=='Discord' else {'en':'Share on ','fr':'Partager sur ','ar':'مشاركة على '})[lang]+name
         a=soup.new_tag('a',attrs={'class':'nexdo-social-icon','href':url,'target':'_blank','rel':'noopener noreferrer','aria-label':label,'title':label})
         svg=soup.new_tag('svg',attrs={'viewBox':'0 0 24 24','aria-hidden':'true','focusable':'false','xmlns':'http://www.w3.org/2000/svg'})
         svg.append(soup.new_tag('path',attrs={'d':path_data,'fill':'currentColor'}));a.append(svg);group.append(a)
