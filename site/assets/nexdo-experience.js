@@ -76,5 +76,16 @@ for(const [svg,label,desc] of [
  ['<path d="m12 2 9 5-9 5-9-5zM3 12l9 5 9-5M3 17l9 5 9-5"/>',t.easy,t.easyDesc]
  ]){const box=el('div'),symbol=document.createElementNS('http://www.w3.org/2000/svg','svg');symbol.setAttribute('viewBox','0 0 24 24');symbol.innerHTML=svg;box.append(symbol,el('strong',null,label),el('span',null,desc));trust.append(box)}
 const explore=el('a','nexdo-explore-all','↓  '+t.explore+' →');explore.href='#library';
-section.append(tags,heading,grid,banner,trust,explore);hero.insertAdjacentElement('afterend',section);
+// Keep the static marquee immediately after the hero, before every dynamic section.
+const marquee=hero.nextElementSibling?.matches('.nexdo-platform-marquee')?hero.nextElementSibling:document.querySelector('.nexdo-platform-marquee');
+if(marquee&&hero.nextElementSibling!==marquee)hero.after(marquee);
+banner.classList.add('nexdo-deal-motion');
+const art=el('div','nexdo-deal-market-art');art.setAttribute('aria-hidden','true');
+art.innerHTML='<svg viewBox="0 0 680 210" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><g class="nexdo-market-grid" stroke="currentColor" fill="none"><path d="M0 42H680M0 84H680M0 126H680M0 168H680M85 0V210M170 0V210M255 0V210M340 0V210M425 0V210M510 0V210M595 0V210"/></g><g class="nexdo-market-candles"></g><path class="nexdo-market-line" d="M0 165 55 151 95 170 145 114 190 132 235 83 275 116 330 68 375 94 425 43 470 65 525 28 570 58 625 20 680 32" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>';
+const candles=art.querySelector('.nexdo-market-candles');
+const data=[[25,155,132],[70,132,148],[115,148,110],[160,110,128],[205,128,90],[250,90,114],[295,114,70],[340,70,92],[385,92,48],[430,48,75],[475,75,36],[520,36,62],[565,62,25],[610,25,48],[655,48,19]];
+for(const [x,open,close] of data){const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.setAttribute('class',close<open?'market-up':'market-down');const wick=document.createElementNS(g.namespaceURI,'path');wick.setAttribute('d','M'+x+' '+(Math.min(open,close)-12)+'V'+(Math.max(open,close)+12));const body=document.createElementNS(g.namespaceURI,'rect');body.setAttribute('x',String(x-6));body.setAttribute('y',String(Math.min(open,close)));body.setAttribute('width','12');body.setAttribute('height',String(Math.abs(open-close)));body.setAttribute('rx','2');g.append(wick,body);candles.append(g)}
+banner.prepend(art);
+section.append(banner,tags,heading,grid,trust,explore);
+(marquee||hero).insertAdjacentElement('afterend',section);
 })();
