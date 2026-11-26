@@ -200,11 +200,11 @@ html[data-theme="light"] .faq summary{
 html[data-theme="light"] .faq summary::marker{color:var(--accent)}
 html[data-theme="light"] .faq p{opacity:1!important;text-shadow:none!important}
 html[data-theme="light"] main :is(.v-article,.detail-content,.detail-hero,.faq,.section,.v-main,.v-hero,.hero,.download-explain,.home-category-heading,.nexdo-trust-row,.nexdo-offer-banner)
-  :is(h1,h2,h3,h4,h5,h6,summary,strong):not(.nexdo-download-tag):not(.badge){
+  :is(h1,h2,h3,h4,h5,h6,summary,strong):not(.nexdo-download-tag):not(.badge):not(.nexdo-platform-label strong){
   color:var(--ink)!important;
 }
 html[data-theme="light"] main :is(.v-article,.detail-content,.detail-hero,.faq,.section,.v-main,.v-hero,.hero,.download-explain,.home-category-heading,.nexdo-trust-row,.nexdo-offer-banner)
-  :is(p,li,small):not(.nexdo-app-summary):not(.v-summary){
+  :is(p,li,small):not(.nexdo-app-summary):not(.v-summary):not(.nexdo-platform-label small){
   color:var(--muted)!important;
 }
 html[data-theme="light"] main :is(.faq,.detail-content,.v-article,.section) a:not(.btn-primary):not(.v-btn):not(.nexdo-app-download):not(.unlock-action):not(.nexdo-explore-all){
