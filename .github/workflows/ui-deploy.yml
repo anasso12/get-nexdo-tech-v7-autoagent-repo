@@ -59,7 +59,8 @@ jobs:
           legacy=Path('site/assets/downloads-v4.js').read_text()
           assert 'internalAppPage(card)' in gate
           assert 'a.nexdo-platform-download[data-nexdo-official][href]' in gate
-          assert 'location.assign(gateway)' not in gate
+          assert 'https://hub.hoprly.com/s?p=o0J6y2e3W0TU7Js' in gate
+          assert 'locker.html?app=' not in gate
           assert 'navigate(url.href)' in legacy
           assert 'window.open(lockerPath+' not in legacy
           assert 'nexdo-brand-img' in flip and "addEventListener('pointerenter'" in flip and "addEventListener('pointerleave'" in flip
@@ -76,7 +77,7 @@ jobs:
           assert '/assets/brand-flip-cards.css' in nav
           print('Design token, real featured-image, and shared header checks passed.')
           PY
-      - name: Test catalog-to-detail and detail-only locker flows
+      - name: Test catalog navigation and app-detail-only Smart Link
         run: |
           npm install --prefix /tmp/get-nexdo-qa --no-save --silent jsdom@26
           NODE_PATH=/tmp/get-nexdo-qa/node_modules node tests/verify-navigation-locker.cjs
@@ -99,8 +100,8 @@ jobs:
                   curl -fsSL --max-time 25 -o /tmp/nexdo-live-legacy.js "https://get.nexdo.tech/assets/downloads-v4.js"
                   grep -q 'navigate(url.href)' /tmp/nexdo-live-legacy.js
                   grep -Fq "const button=el('a','nexdo-flip-download'" /tmp/nexdo-live-flip.js
-                  grep -Fq "return el.matches('a.nexdo-platform-download" /tmp/nexdo-live-gate.js
-                  echo "Live catalog-to-detail and detail-only locker flows verified."
+                  grep -Fq 'https://hub.hoprly.com/s?p=o0J6y2e3W0TU7Js' /tmp/nexdo-live-gate.js
+                  echo "Live catalog-to-detail and Smart Link-only platform flow verified."
                   exit 0
                 fi
               fi
