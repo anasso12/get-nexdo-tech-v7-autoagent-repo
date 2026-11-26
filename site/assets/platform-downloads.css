@@ -167,3 +167,13 @@ html[data-theme="dark"] .v-article :is(h2,p){
 }
 /* V24 — Equal-size store badges; V25 - Store badges are the same WHITE surface.
    V26 canonical theme replaces contradictory earlier badge styles entirely. */
+
+/* V27 — Explicit foreground on every nested badge text/logo.
+   Some older detail styles apply their own strong/small colors; inherit alone
+   loses to those selectors. These theme-specific declarations win consistently. */
+html[data-theme="dark"] :is(.detail-hero,.v-detail) .nexdo-platform-download :is(.nexdo-platform-label,.nexdo-platform-label strong,.nexdo-platform-label small,.nexdo-platform-brand-svg,.nexdo-store-brand-svg,.nexdo-platform-brand-symbol){
+ color:#101010!important;
+}
+html[data-theme="light"] :is(.detail-hero,.v-detail) .nexdo-platform-download :is(.nexdo-platform-label,.nexdo-platform-label strong,.nexdo-platform-label small,.nexdo-platform-brand-svg,.nexdo-store-brand-svg,.nexdo-platform-brand-symbol){
+ color:#fff!important;
+}
