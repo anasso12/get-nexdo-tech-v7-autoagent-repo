@@ -19,7 +19,7 @@ for(const path of ['/security-tools.html','/productivity-apps.html','/creative-s
  assert(Math.abs(banner.width-banner.viewport)<3,JSON.stringify(banner));assert(Math.abs(banner.wall-banner.width)<3,JSON.stringify(banner));
  assert(banner.height>=200&&banner.height<=330,JSON.stringify(banner));
  await page.locator('.nexdo-category-featured .nexdo-featured-row').first().waitFor();
- assert.equal(await page.locator('.nexdo-category-featured .nexdo-featured-row').count(),3);
+ assert.deepEqual(await page.locator('.nexdo-category-featured .nexdo-featured-row').evaluateAll(rows=>rows.map(r=>r.dataset.category)),['pc','mobile','games','wordpress-plugins','ai-tools','mcp','browser-extensions','tv-apps']);
  assert(await page.locator('.nexdo-category-featured').evaluate(e=>{const s=document.querySelector('.nexdo-category-shell');return !!(s.compareDocumentPosition(e)&Node.DOCUMENT_POSITION_FOLLOWING)}));
  assert(await page.locator('.nexdo-directory-row:not(.nexdo-page-hidden)').count()<=8);
  for(const theme of ['light','dark']){
