@@ -6215,5 +6215,712 @@
         "limitations": "يُشير الناشر صراحةً إلى أن تنزيلات ملفات DEB مباشرة من GitHub غير موصى بها للاستخدام العام. تتطلب بعض قنوات التثبيت مدير حزم تابع لجهة خارجية أو بيئات توزيع محددة."
       }
     }
+  },
+  {
+    "id": "michaelwilhelmsen/humla",
+    "slug": "humla",
+    "name": "humla",
+    "description": "Open-source AI meeting notes for Mac. Records mic + system audio with no bot, transcribes on-device or via OpenAI / Deepgram / Groq, identifies speakers offline, and writes summaries that fuse your notes with the transcript. Ask your notes and get cited answers. Tauri 2 + Rust + Swift.",
+    "stars": 357,
+    "last_release": "2026-11-27T09:09:06Z",
+    "last_push": "2026-11-27T09:08:47Z",
+    "license": "MIT",
+    "assets": [
+      "Humla_0.83.0_aarch64.dmg"
+    ],
+    "repo_url": "https://github.com/michaelwilhelmsen/humla",
+    "release_url": "https://github.com/michaelwilhelmsen/humla/releases/tag/v0.83.0",
+    "topics": [
+      "ai",
+      "apple-silicon",
+      "granola-alternative",
+      "local-first",
+      "local-llm",
+      "macos",
+      "meeting-minutes",
+      "meeting-notes",
+      "norwegian",
+      "note-taking",
+      "on-device",
+      "open-source",
+      "privacy",
+      "rag",
+      "rust",
+      "speaker-diarization",
+      "swift",
+      "tauri",
+      "transcription",
+      "whisper"
+    ],
+    "category": "Security",
+    "score": 67.632,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/michaelwilhelmsen/humla/main/src-tauri/icons/icon.png",
+    "copy": {
+      "en": {
+        "title": "humla Download & Desktop Guide | NEXDO",
+        "meta_description": "Download humla for macOS to record, transcribe, and summarize meetings locally. Review open-source desktop installation steps and system data.",
+        "keyword": "humla macOS desktop app",
+        "summary": "Humla is an open-source meeting-notes application for macOS designed to record microphone and system audio simultaneously without bots. It transcribes audio on-device or via external providers like OpenAI, Deepgram, and Groq, while identifying speakers offline. Users can write personal notes during meetings and generate structured summaries that fuse manual notes with the recorded transcript.",
+        "benefits": "Captures dual audio streams to separate your voice from other meeting participants cleanly. Operates on a local-first principle where audio and data remain on your machine unless sent to a chosen provider.",
+        "install": "Download the latest macOS installation asset, such as Humla_0.83.0_aarch64.dmg, directly from the official GitHub repository releases page. Open the downloaded disk image and follow standard macOS application installation procedures.",
+        "limitations": "Humla is an indie project developed for macOS rather than an enterprise SaaS platform. Hardware resource usage will vary depending on whether you process transcriptions locally or via cloud APIs."
+      },
+      "fr": {
+        "title": "humla Téléchargement & Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez humla pour macOS afin d'enregistrer, transcrire et résumer des réunions en local. Consultez les étapes d'installation et les données.",
+        "keyword": "humla application macOS",
+        "summary": "Humla est une application open-source de notes de réunion pour macOS conçue pour enregistrer le microphone et l'audio du système simultanément sans robot. Elle transcrit l'audio sur l'appareil ou via des fournisseurs externes comme OpenAI, Deepgram et Groq, tout en identifiant les interlocuteurs hors ligne. Les utilisateurs peuvent rédiger des notes personnelles et générer des résumés structurés.",
+        "benefits": "Capture deux flux audio distincts pour séparer clairement votre voix des autres participants. Fonctionne selon un principe local où vos données restent sur votre machine sauf en cas d'utilisation d'API externes.",
+        "install": "Téléchargez le fichier d'installation pour macOS, tel que Humla_0.83.0_aarch64.dmg, directement depuis la page des versions du dépôt GitHub officiel. Ouvrez l'image disque téléchargée et suivez la procédure d'installation habituelle sur macOS.",
+        "limitations": "Humla est un projet indépendant développé pour macOS et non une plateforme SaaS d'entreprise. L'utilisation des ressources matérielles varie selon le choix du traitement local ou via le cloud."
+      },
+      "ar": {
+        "title": "humla تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل humla لنظام التشغيل macOS لتسجيل وتنسيق و تلخيص الاجتماعات محلياً. راجع خطوات التثبيت من المصدر الرسمي.",
+        "keyword": "تطبيق humla لنظام ماك",
+        "summary": "هوملا (humla) هو تطبيق مفتوح المصدر لملاحظات الاجتماعات لنظام macOS مصمم لتسجيل الميكروفون وصوت النظام في نفس الوقت دون استخدام بوتات. يقوم بتفريغ الصوت محلياً أو عبر مزودين خارجيين مثل OpenAI وDeepgram وGroq، مع تحديد المتحدثين دون اتصال بالإنترنت. يتيح للمستخدمين كتابة ملاحظات شخصية وإنشاء ملخصات منظمة تدمج الملاحظات اليدوية مع النص المسجل.",
+        "benefits": "يلتقط تدفقين صوتيين مزدوجين لفصل صوتك عن بقية المشاركين بوضوح. يعمل على مبدأ الأولوية المحلية حيث تبقى بياناتك على جهازك ما لم يتم توجيهها لمزود خارجي.",
+        "install": "قم بتنزيل ملف تثبيت macOS المناسب، مثل Humla_0.83.0_aarch64.dmg، مباشرة من صفحة الإصدارات الرسمية على مستودع GitHub. افتح ملف القرص الناتج واتبع خطوات تثبيت تطبيقات ماك القياسية.",
+        "limitations": "هوملا هو مشروع مستقل مخصص لنظام macOS وليس منصة برمجية خدمية واسعة. قد تختلف موارد الجهاز المستخدمة اعتماداً على ما إذا كنت تقوم بالمعالجة محلياً أو عبر واجهات برمجة التطبيقات."
+      }
+    }
+  },
+  {
+    "id": "reekta92/clin-rs",
+    "slug": "clin-rs",
+    "name": "clin-rs",
+    "description": "Feature-packed TUI note management app inspired by Obsidian",
+    "stars": 592,
+    "last_release": "2026-11-23T11:47:30Z",
+    "last_push": "2026-11-23T11:47:34Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "clin-rs-0.14.2-1.aarch64.rpm",
+      "clin-rs-0.14.2-1.x86_64.rpm",
+      "clin-rs-0.14.2-x86_64.AppImage",
+      "clin-rs-aarch64-apple-darwin.dmg",
+      "clin-rs_0.14.2-1_amd64.deb",
+      "clin-rs_0.14.2-1_arm64.deb"
+    ],
+    "repo_url": "https://github.com/reekta92/clin-rs",
+    "release_url": "https://github.com/reekta92/clin-rs/releases/tag/v0.14.2",
+    "topics": [
+      "graf",
+      "markdown",
+      "note-managment",
+      "note-taking",
+      "notes-app",
+      "pinstar",
+      "ratatui",
+      "rust",
+      "tui-app"
+    ],
+    "category": "Productivity",
+    "score": 64.768,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/reekta92/clin-rs/main/assets/icon.svg",
+    "copy": {
+      "en": {
+        "title": "clin-rs Download & Desktop Guide | NEXDO",
+        "meta_description": "Download clin-rs, a free, open-source terminal-based Markdown note manager inspired by Obsidian and built in Rust. Explore its features and system releases.",
+        "keyword": "clin-rs download",
+        "summary": "clin-rs is a feature-packed terminal user interface note management application inspired by Obsidian and built in Rust. It enables users to write, connect, organize, and schedule notes directly within a terminal environment. The software includes a Markdown-first text editor, graph view, calendar integration, and canvas capabilities.",
+        "benefits": "Users can manage Markdown vaults directly in the terminal with support for keyboard and mouse workflows. It offers rich structural tools such as note templates, tags, links, and calendar scheduling.",
+        "install": "Obtain the correct package or installer from the official GitHub repository releases page. Select the suitable asset for your operating system environment such as AppImage, deb, rpm, or dmg files.",
+        "limitations": "Requires familiarity with terminal interfaces and command-line environments. Features depend on compatible local vault structures and external editor integrations."
+      },
+      "fr": {
+        "title": "Télécharger clin-rs & Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez clin-rs, un gestionnaire de notes Markdown gratuit et open source en terminal inspiré d'Obsidian et écrit en Rust. Découvrez ses fonctionnalités.",
+        "keyword": "clin-rs télécharger",
+        "summary": "clin-rs est une application de gestion de notes en interface terminal riche en fonctionnalités, inspirée d'Obsidian et développée en Rust. Elle permet aux utilisateurs d'écrire, lier, organiser et planifier des notes directement dans un environnement de terminal. Le logiciel intègre un éditeur de texte Markdown, une vue graphique, un calendrier et des fonctionnalités de canevas.",
+        "benefits": "Les utilisateurs peuvent gérer des coffres Markdown directement dans le terminal avec la prise en charge des flux de travail clavier et souris. Il propose des outils structurels avancés tels que des modèles de notes, des balises, des liens et la planification de calendrier.",
+        "install": "Téléchargez le paquet ou l'installateur approprié depuis la page officielle des versions du dépôt GitHub. Sélectionnez l'élément adapté à votre système d'exploitation, tel que les fichiers AppImage, deb, rpm ou dmg.",
+        "limitations": "Nécessite une familiarité avec les interfaces de terminal et les environnements en ligne de commande. Les fonctionnalités dépendent des structures de coffres locaux compatibles."
+      },
+      "ar": {
+        "title": "تحميل clin-rs ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل clin-rs، تطبيق إدارة ملاحظات Markdown مجاني ومفتوح المصدر في الطرفية مستوحى من Obsidian ومكتوب بلغة Rust. استعرض الميزات وروابط التنزيل الرسمية.",
+        "keyword": "تحميل clin-rs",
+        "summary": "تطبيق clin-rs هو برنامج لإدارة الملاحظات عبر واجهة الطرفية غني بالخصائص ومستوحى من Obsidian ومبرمج بلغة Rust. يمكن المستخدمين من كتابة الملاحظات وربطها وتنظيمها وجدولتها مباشرة داخل بيئة الطرفية. يتضمن البرنامج محرراً للنصوص يدعم Markdown، وعرض رسومي للروابط، وتكامل التقويم، وقدرات لوحة الرسم.",
+        "benefits": "يمكن للمستخدمين إدارة خزنات Markdown مباشرة في الطرفية مع دعم سير العمل بلوحة المفاتيح والفأرة. يوفر أدوات هيكلية غنية مثل قوالب الملاحظات، والوسوم، والروابط، وجدولة التقويم.",
+        "install": "احصل على الحزمة أو المثبت الصحيح من صفحة الإصدارات الرسمية لمستودع GitHub. حدد الملف المناسب لنظام التشغيل الخاص بك مثل ملفات AppImage أو deb أو rpm أو dmg.",
+        "limitations": "يتطلب الإلمام بواجهات الطرفية وبيئات سطر الأوامر. تعتمد الميزات على توافق هياكل الخزنات المحلية والتكامل الخارجي للمحررين."
+      }
+    }
+  },
+  {
+    "id": "nymtech/nym-vpn-client",
+    "slug": "nym-vpn-client",
+    "name": "nym-vpn-client",
+    "description": "Cross-platform open source VPN client built in Rust, with mixnet anonymity and WireGuard speed. Protects metadata, not just IP addresses. Zero-knowledge payments for unlinkable online activities.",
+    "stars": 629,
+    "last_release": "2026-11-19T09:50:37Z",
+    "last_push": "2026-11-27T18:08:19Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "NymVPN_2026.16.1_arm64-setup.exe",
+      "NymVPN_2026.16.1_x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/nymtech/nym-vpn-client",
+    "release_url": "https://github.com/nymtech/nym-vpn-client/releases/tag/nym-vpn-v2026.16.1",
+    "topics": [
+      "amneziawg",
+      "android-app",
+      "anonymous-payments",
+      "censorship-resistance",
+      "cross-platform",
+      "decentralized",
+      "decentralized-vpn",
+      "ios-app",
+      "linux-app",
+      "metadata-protection",
+      "mixnet",
+      "mobile-app",
+      "networking",
+      "open-source",
+      "privacy-tools",
+      "rust",
+      "vpn",
+      "windows-app",
+      "wireguard",
+      "zero-knowledge"
+    ],
+    "category": "Security",
+    "score": 62.484,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "develop",
+    "logo_url": "https://raw.githubusercontent.com/nymtech/nym-vpn-client/develop/nym-vpn-apple/SharedResources/AppIcon.icon/Assets/logo.svg",
+    "copy": {
+      "en": {
+        "title": "nym-vpn-client Download & Desktop Guide | NEXDO",
+        "meta_description": "Download nym-vpn-client to route your desktop traffic through a decentralized mixnet or multi-hop AmneziaWG tunnel for enhanced metadata protection.",
+        "keyword": "nym-vpn-client desktop",
+        "summary": "nym-vpn-client is an open-source, cross-platform VPN client built in Rust that offers both mixnet anonymity and WireGuard speed. It protects traffic patterns and metadata rather than just hiding IP addresses, utilizing decentralized routing to prevent single points of failure. Users can choose between a 5-hop mixnet mode for metadata privacy or a 2-hop AmneziaWG mode for low-latency browsing.",
+        "benefits": "The software provides multi-hop routing by default so that no single node observes both your origin IP and your destination. It also supports zero-knowledge credentials to unlink payment and authentication data from your actual network usage.",
+        "install": "To install the application, visit the official GitHub repository releases page. Download the appropriate setup asset for your system, such as the x64-setup.exe file, and execute the installer.",
+        "limitations": "Performance and latency depend heavily on the selected routing mode, with mixnet anonymity introducing significantly more latency than traditional tunneling methods."
+      },
+      "fr": {
+        "title": "Télécharger nym-vpn-client - Guide de bureau | NEXDO",
+        "meta_description": "Téléchargez nym-vpn-client pour acheminer votre trafic de bureau via un mixnet décentralisé ou un tunnel AmneziaWG à plusieurs sauts.",
+        "keyword": "nym-vpn-client bureau",
+        "summary": "nym-vpn-client est un client VPN open-source multiplateforme écrit en Rust qui combine anonymat via mixnet et rapidité WireGuard. Il protège les motifs de trafic et les métadonnées pour empêcher un nœud unique d'associer votre identité à vos activités. L'application propose un mode mixnet à 5 sauts pour la confidentialité ainsi qu'un mode AmneziaWG à 2 sauts pour la performance.",
+        "benefits": "L'architecture à plusieurs sauts par défaut garantit qu'aucun opérateur unique ne voit à la fois votre adresse IP et votre destination. De plus, les identifiants à divulgation nulle de connaissance permettent de dissocier les données de paiement de l'utilisation du réseau.",
+        "install": "Pour installer le logiciel, rendez-vous sur la page officielle des versions de GitHub. Téléchargez le fichier d'installation correspondant à votre configuration, tel que le fichier x64-setup.exe, puis lancez-le.",
+        "limitations": "Le mode mixnet à 5 sauts peut engendrer une latence importante en raison du chiffrement en oignon et du trafic de couverture."
+      },
+      "ar": {
+        "title": "تحميل nym-vpn-client ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل nym-vpn-client لتوجيه حركة مرور سطح المكتب عبر شبكة مزج لامركزية أو نفق AmneziaWG متعدد القفزات لحماية البيانات الوصفية.",
+        "keyword": "nym-vpn-client سطح المكتب",
+        "summary": "برنامج nym-vpn-client هو عميل شبكة افتراضية مفتوح المصدر ومبرمج بلغة Rust يوفر إخفاء الهوية عبر شبكة المزج وسرعة WireGuard. يحمي العميل أنماط حركة المرور والبيانات الوصفية بدلاً من عناوين IP فقط، مما يمنع أي عقدة فردية من ربط هويتك بنشاطك على الإنترنت. تتيح الأداة للمستخدمين الاختيار بين وضع شبكة المزج الخماسية القفزات أو وضع AmneziaWG الثنائي القفزات لتصفح منخفض التأخير.",
+        "benefits": "يوفر البرنامج توجيهاً متعدد القفزات افتراضياً بحيث لا تستطيع أي عقدة مفردة رؤية عنوان IP الخاص بك ووجهتك معاً. كما يدعم بيانات اعتماد المعرفة الصفرية لفصل بيانات الدفع والمصادقة عن الاستخدام الفعلي للشبكة.",
+        "install": "لتثبيت التطبيق، تفضل بزيارة صفحة الإصدارات الرسمية على مستودع GitHub. قم بتنزيل ملف الإعداد المناسب لنظامك مثل ملف x64-setup.exe ثم اتبع خطوات التثبيت.",
+        "limitations": "قد يؤدي استخدام وضع شبكة المزج إلى زيادة ملحوظة في زمن الوصول مقارنة بأساليب التوجيه التقليدية نظراً لطبيعة التشفير المتعدد."
+      }
+    }
+  },
+  {
+    "id": "stablyai/orca",
+    "slug": "orca",
+    "name": "orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "stars": 142238,
+    "last_release": "2026-11-27T11:33:37Z",
+    "last_push": "2026-11-27T18:16:49Z",
+    "license": "MIT",
+    "assets": [
+      "orca-ide-1.4.280.aarch64.rpm",
+      "orca-ide-1.4.280.x86_64.rpm",
+      "orca-ide_1.4.280_amd64.deb",
+      "orca-ide_1.4.280_arm64.deb",
+      "orca-linux-arm64.AppImage",
+      "orca-linux.AppImage",
+      "orca-macos-arm64.dmg",
+      "orca-macos-x64.dmg"
+    ],
+    "repo_url": "https://github.com/stablyai/orca",
+    "release_url": "https://github.com/stablyai/orca/releases/tag/v1.4.280",
+    "topics": [
+      "agent-ide",
+      "ai-agents",
+      "automation",
+      "bot",
+      "claude-code",
+      "codex",
+      "ghostty",
+      "grok-bot",
+      "hermes-agent",
+      "mobile-app",
+      "muse",
+      "openclaw",
+      "opencode",
+      "orchestration",
+      "pi",
+      "runtime",
+      "swarm",
+      "terminal",
+      "worktrees",
+      "yc-backed"
+    ],
+    "category": "Developer",
+    "score": 100.336,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/stablyai/orca/main/resources/build/icon.png",
+    "copy": {
+      "en": {
+        "title": "Orca Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Orca desktop client to manage bot fleets, run agent workflows using your own subscriptions, and orchestrate developer tools safely.",
+        "keyword": "Orca desktop download",
+        "summary": "Orca is an open source agent IDE enabling developers to run fleets of bots using their own subscriptions like Claude Code or Codex. Users can orchestrate tasks across local or remote runtimes, utilizing chat or terminal interfaces while keeping full control over tools and workspaces. The application is designed to coordinate multiple worker agents to handle complex workflows and present tested results.",
+        "benefits": "Enables execution of multiple coding bots in parallel across separate workspaces or remote runtimes. Integrates chat and raw terminal workflows so you can switch contexts without losing session history.",
+        "install": "Acquire the official installation package from the verified repository releases page or orca.dev/download. Select the appropriate desktop binary for your operating system and architecture.",
+        "limitations": "Requires your own active subscriptions and configurations for underlying agent services like Codex or Claude Code. Performance depends on host machine capabilities and network connectivity when running remote runtimes."
+      },
+      "fr": {
+        "title": "Orca Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez l'application de bureau Orca pour gérer des flottes de bots, exécuter des flux d'agents avec vos abonnements et orchestrer des tâches.",
+        "keyword": "Orca telecharger bureau",
+        "summary": "Orca est un environnement de développement open source permettant d'exécuter des flottes de bots à l'aide de vos propres abonnements tels que Claude Code ou Codex. Les utilisateurs peuvent orchestrer des tâches sur des environnements locaux ou distants via une interface de discussion ou un terminal. L'application coordonne plusieurs agents de travail pour traiter des flux de travail complexes.",
+        "benefits": "Permet l'exécution de plusieurs bots de codage en parallèle dans des espaces de travail séparés ou distants. Intègre des interfaces de discussion et de terminal brut pour basculer facilement sans perte de contexte.",
+        "install": "Obtenez le paquet d'installation officiel depuis la page des versions du dépôt vérifié ou sur orca.dev/download. Sélectionnez le fichier binaire correspondant à votre système d'exploitation.",
+        "limitations": "Nécessite vos propres abonnements et configurations pour les services d'agents sous-jacents comme Codex ou Claude Code. Les performances dépendent des capacités de votre machine hôte."
+      },
+      "ar": {
+        "title": "Orca تحميل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل عميل سطح المكتب Orca لإدارة أاساطيل الروبوتات، وتشغيل مسارات عمل الوكلاء باستخدام اشتراكاتك الخاصة، وتنسيق مهام المطورين.",
+        "keyword": "تحميل برنامج Orca",
+        "summary": "Orca هو بيئة تطوير مفتوحة المصدر تتيح للمطورين تشغيل أساطيل من الروبوتات باستخدام اشتراكاتهم الخاصة مثل Claude Code أو Codex. يمكن للمستخدمين تنسيق المهام عبر بيئات التشغيل المحلية أو البعيدة، واختيار واجهة الدردشة أو الطرفية مع الحفاظ على التحكم الكامل في الأدوات ومساحات العمل. تم تصميم التطبيق لتنسيق وكلاء متعددين للتعامل مع سير العمل المعقد وإرجاع نتائج مختبرة.",
+        "benefits": "يمكن من تنفيذ عدة روبوتات برمجية بالتوازي عبر مساحات عمل منفصلة أو بيئات تشغيل بعيدة. يدمج بين واجهات الدردشة والطرفية الخام بحيث يمكنك تبديل السياق دون فقدان سجل الجلسة.",
+        "install": "احصل على حزمة التثبيت الرسمية من صفحة الإصدارات في المستودع المتحقق منه أو orca.dev/download. حدد الملف الثنائي المناسب لبيئة تشغيل نظامك المعماري.",
+        "limitations": "يتطلب اشتراكاتك الخاصة والإعدادات لخدمات الوكلاء الأساسية مثل Codex أو Claude Code. يعتمد الأداء على إمكانيات الجهاز المضيف والاتصال بالشبكة عند استخدام بيئات التشغيل البعيدة."
+      }
+    }
+  },
+  {
+    "id": "t8y2/dbx",
+    "slug": "dbx",
+    "name": "dbx",
+    "description": "25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+    "stars": 31703,
+    "last_release": "2026-11-26T02:23:32Z",
+    "last_push": "2026-11-27T17:53:46Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "DBX-0.6.75-1.x86_64.rpm",
+      "DBX-0.6.75-beta.20261125.2-1.x86_64.rpm",
+      "DBX_0.6.75-beta.20261125.2_amd64.AppImage",
+      "DBX_0.6.75-beta.20261125.2_amd64.deb",
+      "DBX_0.6.75-beta.20261125.2_arm64-setup.exe",
+      "DBX_0.6.75-beta.20261125.2_arm64.AppImage",
+      "DBX_0.6.75-beta.20261125.2_arm64.deb",
+      "DBX_0.6.75-beta.20261125.2_arm64.dmg"
+    ],
+    "repo_url": "https://github.com/t8y2/dbx",
+    "release_url": "https://github.com/t8y2/dbx/releases/tag/v0.6.75",
+    "topics": [
+      "ai",
+      "cli",
+      "clickhouse",
+      "database",
+      "database-client",
+      "database-management",
+      "docker",
+      "gui",
+      "mcp",
+      "mongodb",
+      "mysql",
+      "postgresql",
+      "redis",
+      "rust",
+      "sql-server",
+      "sqlite",
+      "tauri",
+      "vue"
+    ],
+    "category": "Developer",
+    "score": 91.313,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/t8y2/dbx/main/docs/logo.png",
+    "copy": {
+      "en": {
+        "title": "dbx Download & Desktop Guide | NEXDO",
+        "meta_description": "Download dbx, a lightweight cross-platform database client supporting 100+ databases with built-in AI, MCP Server, and CLI tools.",
+        "keyword": "dbx database client",
+        "summary": "dbx is a 25 MB lightweight cross-platform database management tool that supports over 100 databases including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. It provides multiple ways to interact with your data through a desktop application, Docker container, and command-line interface. Additionally, the client incorporates built-in AI assistant capabilities and an MCP Server for enhanced developer workflows.",
+        "benefits": "Connect to a vast array of database engines from a single, compact client interface. Utilize modern workflow integrations such as built-in AI assistance, CLI commands, and Docker support.",
+        "install": "Download the appropriate setup asset for your operating system directly from the official GitHub releases repository. Follow the standard installation prompts on your machine to complete the setup.",
+        "limitations": "Ensure your system architecture matches the downloaded installer package, such as choosing the correct arm64 or x86_64 build."
+      },
+      "fr": {
+        "title": "Guide de téléchargement et bureau dbx | NEXDO",
+        "meta_description": "Téléchargez dbx, un client de base de données multiplateforme léger prenant en charge plus de 100 bases de données avec IA intégrée.",
+        "keyword": "client de base de données dbx",
+        "summary": "dbx est un outil de gestion de bases de données multiplateforme léger de 25 Mo qui prend en charge plus de 100 bases de données, notamment MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server et Dameng. Il offre plusieurs modes d'interaction grâce à une application de bureau, un conteneur Docker et une interface en ligne de commande. De plus, le client intègre des capacités d'assistance par IA et un serveur MCP pour optimiser les flux de développement.",
+        "benefits": "Connectez-vous à une vaste gamme de moteurs de bases de données à partir d'une interface unique et compacte. Profitez d'intégrations de flux de travail modernes telles que l'assistance IA intégrée, les commandes CLI et la prise en charge de Docker.",
+        "install": "Téléchargez le fichier d'installation correspondant à votre système d'exploitation directement depuis le répertoire des versions officielles sur GitHub. Suivez les instructions d'installation standard sur votre machine pour terminer la configuration.",
+        "limitations": "Assurez-vous que l'architecture de votre système correspond au programme d'installation téléchargé, par exemple en choisissant la bonne version arm64 ou x86_64."
+      },
+      "ar": {
+        "title": "dbx Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل dbx، عميل قاعدة بيانات خفيف الوزن ومتعدد منصات التشغيل يدعم أكثر من 100 قاعدة بيانات مع ذكاء اصطناعي مدمج.",
+        "keyword": "عميل قاعدة بيانات dbx",
+        "summary": "برنامج dbx هو أداة خفيفة الوزن لإدارة قواعد البيانات متعددة المنصات بحجم 25 ميجابايت، وتدعم أكثر من 100 قاعدة بيانات بما في ذلك MySQL وPostgreSQL وSQLite وRedis وMongoDB وDuckDB وSQL Server وDameng. يوفر البرنامج طرقاً متعددة للتفاعل مع بياناتك من خلال تطبيق سطح المكتب وحاوية Docker واجهة سطر الأوامر. بالإضافة إلى ذلك، يتضمن العميل ميزات مساعد الذكاء الاصطناعي المدمج وخادم MCP لتحسين سير عمل المطورين.",
+        "benefits": "الاتصال بمجموعة واسعة من محركات قواعد البيانات من واجهة عميل واحدة مدمجة. الاستفادة من تكاملات سير العمل الحديثة مثل مساعد الذكاء الاصطناعي المدمج وأوامر واجهة سطر الأوامر ودعم Docker.",
+        "install": "قم بتنزيل ملف الإعداد المناسب لنظام تشغيلك مباشرة من مستودع الإصدارات الرسمي على GitHub. اتبع خطوات التثبيت القياسية على جهازك لإتمام الإعداد.",
+        "limitations": "تأكد من أن هندسة نظامك تتوافق مع حزمة المثبت التي تم تنزيلها، مثل اختيار إصدار arm64 أو x86_64 الصحيح."
+      }
+    }
+  },
+  {
+    "id": "can1357/oh-my-pi",
+    "slug": "oh-my-pi",
+    "name": "oh-my-pi",
+    "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+    "stars": 40035,
+    "last_release": "2026-11-25T17:10:03Z",
+    "last_push": "2026-11-27T18:01:24Z",
+    "license": "MIT",
+    "assets": [
+      "omp-windows-arm64.exe",
+      "omp-windows-x64.exe"
+    ],
+    "repo_url": "https://github.com/can1357/oh-my-pi",
+    "release_url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.2.1",
+    "topics": [
+      "ai-agent",
+      "ai-coding-agent",
+      "anthropic",
+      "bun",
+      "claude",
+      "cli",
+      "coding-assistant",
+      "llm",
+      "mcp",
+      "multi-provider",
+      "openai",
+      "rust",
+      "terminal",
+      "tui",
+      "typescript"
+    ],
+    "category": "Developer",
+    "score": 91.329,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/can1357/oh-my-pi/main/assets/icon.svg",
+    "copy": {
+      "en": {
+        "title": "oh-my-pi Download & Desktop Guide | NEXDO",
+        "meta_description": "Download oh-my-pi, a coding agent with the IDE wired in built by Stencil Labs. Review install steps, MIT license details, and system requirements.",
+        "keyword": "oh-my-pi desktop",
+        "summary": "oh-my-pi is a coding agent developed by Stencil Labs with the IDE wired directly into the application. It features a Rust-based core supporting multiple AI providers, built-in tools, LSP operations, and DAP operations. The software is available under the MIT license with releases hosted on GitHub.",
+        "benefits": "Provides integrated development environment capabilities and coding agent features within a single workflow. Offers extensive provider support and built-in developer tools for local management.",
+        "install": "Retrieve the official release files from the designated GitHub repository or authorized distribution channels. Follow the platform-specific installation instructions provided in the publisher documentation.",
+        "limitations": "Ensure compatibility with your operating system architecture before attempting setup. Review repository documentation carefully to handle dependencies correctly."
+      },
+      "fr": {
+        "title": "oh-my-pi Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez oh-my-pi, un agent de codage avec IDE intégré créé par Stencil Labs. Consultez les instructions d'installation et la licence MIT.",
+        "keyword": "oh-my-pi bureau",
+        "summary": "oh-my-pi est un agent de codage conçu par Stencil Labs qui intègre directement l'environnement de développement. Il intègre un noyau en Rust prenant en charge divers fournisseurs d'IA et des outils de développement intégrés. Le projet est distribué sous licence MIT via son dépôt officiel.",
+        "benefits": "Permet d'utiliser des fonctionnalités d'agent de codage directement connectées à votre environnement de travail. Offre une prise en charge variée de fournisseurs et d'opérations de débogage.",
+        "install": "Téléchargez les fichiers officiels depuis le dépôt GitHub ou les canaux de distribution autorisés. Suivez les instructions d'installation spécifiques à votre plateforme fournies par l'éditeur.",
+        "limitations": "Vérifiez la compatibilité de votre architecture système avant de procéder à l'installation. Consultez la documentation pour identifier d'éventuelles dépendances requises."
+      },
+      "ar": {
+        "title": "oh-my-pi تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل oh-my-pi، وهو وكيل برمجة مع بيئة تطوير مدمجة من Stencil Labs. اطلع على خطوات التثبيت وترخيص MIT.",
+        "keyword": "oh-my-pi سطح المكتب",
+        "summary": "oh-my-pi هو وكيل برمجة تم تطويره بواسطة Stencil Labs مع دمج بيئة التطوير مباشرة في التطبيق. يعتمد على نواة مكتوبة بلغة Rust مع دعم لمختلف موفري الذكاء الاصطناعي وأدوات المبرمجين المدمجة. البرنامج متوفر بموجب ترخيص MIT عبر المستودع الرسمي.",
+        "benefits": "يوفر إمكانيات بيئة التطوير المتكاملة وميزات وكيل البرمجة ضمن مسار عمل واحد. يقدم دعمًا واسع النطاق للموفرين وأدوات مطورين مدمجة.",
+        "install": "احصل على ملفات الإصدار الرسمية من مستودع GitHub المعين أو قنوات التوزيع المعتمدة. اتبع إلغاء أو تثبيت المنصة المحددة وفقًا لتوثيق الناشر.",
+        "limitations": "تأكد من توافق بنية نظام التشغيل الخاص بك قبل محاولة التثبيت. راجع وثائق المستودع بعناية للتعامل مع التبعيات بشكل صحيح."
+      }
+    }
+  },
+  {
+    "id": "codexu/note-gen",
+    "slug": "note-gen",
+    "name": "note-gen",
+    "description": "Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.",
+    "stars": 13064,
+    "last_release": "2026-11-27T02:38:07Z",
+    "last_push": "2026-11-27T02:38:07Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "NoteGen-0.40.0-1.x86_64.rpm",
+      "NoteGen_0.40.0_aarch64.dmg",
+      "NoteGen_0.40.0_amd64.AppImage",
+      "NoteGen_0.40.0_amd64.deb",
+      "NoteGen_0.40.0_x64-setup.exe",
+      "NoteGen_0.40.0_x64.dmg",
+      "NoteGen_0.40.0_x64_en-US.msi"
+    ],
+    "repo_url": "https://github.com/codexu/note-gen",
+    "release_url": "https://github.com/codexu/note-gen/releases/tag/note-gen-v0.40.0",
+    "topics": [
+      "agent",
+      "ai-notes",
+      "knowledge-base",
+      "knowledge-management",
+      "llm",
+      "local-first",
+      "markdown",
+      "markdown-editor",
+      "mcp",
+      "nextjs",
+      "note-taking",
+      "open-source",
+      "personal-knowledge-management",
+      "rag",
+      "tauri",
+      "webdav"
+    ],
+    "category": "Creative",
+    "score": 87.893,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "dev",
+    "logo_url": "https://raw.githubusercontent.com/codexu/note-gen/dev/public/app-icon.png",
+    "copy": {
+      "en": {
+        "title": "note-gen Download & Desktop Guide | NEXDO",
+        "meta_description": "Download note-gen for desktop to capture notes locally and organize Markdown files with AI. Get official packages from the repository.",
+        "keyword": "note-gen desktop app",
+        "summary": "note-gen is a local-first Markdown application designed to help you capture scattered information like text, screenshots, and links before organizing them into structured notes using AI. It separates the initial capture phase from the organization process so you can save raw thoughts instantly without interrupting your workflow. Your written notes are stored as ordinary Markdown files within your chosen workspace, preventing lock-in to proprietary formats.",
+        "benefits": "It allows you to record thoughts, links, and files instantly and later synthesize them into reports or summaries using templates or AI assistance. Because it operates on local Markdown files, you retain full ownership of your data and can open them with any compatible text editor.",
+        "install": "Visit the official GitHub repository releases page to find the appropriate desktop installer for your operating system. Download the matching executable asset provided in the latest release and follow your system prompts to complete installation.",
+        "limitations": "The application relies on external AI model services for its organizational features, which may require additional configuration or API connections depending on your setup."
+      },
+      "fr": {
+        "title": "Télécharger note-gen et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez l'application de bureau note-gen pour capturer vos notes localement et organiser des fichiers Markdown grâce à l'IA.",
+        "keyword": "note-gen application bureau",
+        "summary": "note-gen est une application Markdown locale conçue pour vous aider à capturer des informations fragmentées telles que des textes, des captures d'écran et des liens, puis à les organiser en notes structurées à l'aide de l'IA. Elle sépare la phase de capture initiale du processus d'organisation afin de sauvegarder vos pensées instantanément. Vos notes rédigées sont stockées sous forme de fichiers Markdown ordinaires dans l'espace de travail de votre choix.",
+        "benefits": "L'outil vous permet d'enregistrer rapidement des pensées et des fichiers pour ensuite les synthétiser en rapports ou en résumés structurés. En reposant sur des fichiers Markdown locaux, il vous garantit la pleine propriété de vos données sans format propriétaire.",
+        "install": "Accédez à la page des versions du dépôt GitHub officiel pour trouver le programme d'installation de bureau adapté à votre système d'exploitation. Téléchargez l'exécutable correspondant depuis la dernière version publiée et suivez les instructions.",
+        "limitations": "L'application dépend de services de modèles d'IA externes pour ses fonctionnalités d'organisation, ce qui peut nécessiter des configurations supplémentaires selon votre utilisation."
+      },
+      "ar": {
+        "title": "تنزيل note-gen ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل تطبيق سطح المكتب note-gen لالتقاط الملاحظات محلياً وتنظيم ملفات ماركداون باستخدام الذكاء الاصطناعي.",
+        "keyword": "تطبيق note-gen لسطح المكتب",
+        "summary": "تطبيق note-gen هو برنامج ماركداون محلي مصمم لمساعدتك على التقاط المعلومات المتناثرة مثل النصوص ولقطات الشاشة والروابط، ثم تنظيمها في ملاحظات منظمة بمساعدة الذكاء الاصطناعي. وهو يفصل مرحلة التقاط الأفكار الأولية عن عملية تنظيمها ليتيح لك حفظ الأفكار بسرعة دون مقاطعة تدفق عملك. يتم تخزين ملاحظاتك المكتوبة كملفاتي ماركداون عادية داخل مساحة العمل التي تحددها.",
+        "benefits": "يتيح لك حفظ الأفكار والروابط والملفات الفورية ومن ثم دمجها في تقارير أو ملخصات منظمة باستخدام قوالب جاهزة. ونظراً لأنه يعتمد على ملفات ماركداون محلية، فإنك تحتفظ بالملكية الكاملة لبياناتك دون الارتباط بصيغ مغلقة.",
+        "install": "تفضل بزيارة صفحة الإصدارات في مستودع GitHub الرسمي للعثور على مثبت سطح المكتب المناسب لنظام تشغيلك. قم بتنزيل ملف التثبيت المتوافق من أحدث إصدار واتبع التعليمات التي تظهر على شاشتك لإكمال العملية.",
+        "limitations": "يعتمد التطبيق على خدمات نماذج الذكاء الاصطناعي الخارجية لميزات التنظيم، مما قد يتطلب إعدادات إضافية أو اتصالات برمجية حسب تفضيلاتك."
+      }
+    }
+  },
+  {
+    "id": "MrLesk/Backlog.md",
+    "slug": "backlog-md",
+    "name": "Backlog.md",
+    "description": "Backlog.md - A tool for managing project collaboration between humans and AI Agents in a git ecosystem",
+    "stars": 7504,
+    "last_release": "2026-11-22T13:49:31Z",
+    "last_push": "2026-11-25T19:53:54Z",
+    "license": "MIT",
+    "assets": [
+      "backlog-bun-windows-arm64.exe",
+      "backlog-bun-windows-x64.exe"
+    ],
+    "repo_url": "https://github.com/MrLesk/Backlog.md",
+    "release_url": "https://github.com/MrLesk/Backlog.md/releases/tag/v1.57.4",
+    "topics": [
+      "agent",
+      "agentic-ai",
+      "management",
+      "markdown",
+      "project",
+      "task-manager",
+      "tasks"
+    ],
+    "category": "Productivity",
+    "score": 79.004,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/MrLesk/Backlog.md/main/.github/backlog-logo.png",
+    "copy": {
+      "en": {
+        "title": "Backlog.md Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Backlog.md, a Markdown-native task manager and Kanban visualizer for Git repositories. Read the installation guide and constraints.",
+        "keyword": "Backlog.md download",
+        "summary": "Backlog.md is a markdown-native task manager and Kanban visualizer designed for managing project collaboration between humans and AI agents within a Git ecosystem. It turns any folder into a self-contained project board powered by plain Markdown files, offering both a terminal Kanban view and a local web UI. The tool helps structure agent work through review checkpoints including specs, plans, and code diffs.",
+        "benefits": "It provides local-first project management with no required server, account, or telemetry, using plain files stored directly in your repository. It integrates with various CLI-compatible AI assistants and supports structured milestones, dependencies, and acceptance criteria.",
+        "install": "You can install Backlog.md globally using the official npm registry with the command npm i -g backlog.md. Alternatively, prebuilt Windows executables are available directly from the official GitHub releases page.",
+        "limitations": "Remote Git operations are optional, but managing the tool effectively requires familiarity with command-line operations and Git workflows."
+      },
+      "fr": {
+        "title": "Télécharger Backlog.md : Guide et Bureau | NEXDO",
+        "meta_description": "Téléchargez Backlog.md, un gestionnaire de tâches natif Markdown et visualiseur Kanban pour dépôts Git. Consultez le guide d'installation.",
+        "keyword": "télécharger Backlog.md",
+        "summary": "Backlog.md est un gestionnaire de tâches natif Markdown et un visualiseur Kanban conçu pour la collaboration entre humains et agents IA dans un écosystème Git. Il transforme n'importe quel dossier en tableau de projet autonome alimenté par des fichiers Markdown simples et une interface CLI. L'outil structure le travail des agents à travers des points de contrôle de révision pour les spécifications, les plans et les codes.",
+        "benefits": "Il offre une gestion de projet locale sans serveur requis, compte ou télémétrie, en utilisant des fichiers simples stockés dans votre dépôt. Il prend en charge les jalons structurés, les dépendances et les critères d'acceptation pour les assistants IA.",
+        "install": "Vous pouvez installer Backlog.md globalement en utilisant le registre npm officiel avec la commande npm i -g backlog.md. Vous pouvez également récupérer les exécutables Windows depuis la page officielle des versions GitHub.",
+        "limitations": "Les opérations Git distantes restent optionnelles, mais l'utilisation de l'outil nécessite de la familiarité avec les commandes en ligne et les flux de travail Git."
+      },
+      "ar": {
+        "title": "تنزيل Backlog.md ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Backlog.md، وهو مدير مهام يعتمد على Markdown وعارض لوحة كانبان لمستودعات Git. اقرأ دليل التثبيت والقيود.",
+        "keyword": "تحميل Backlog.md",
+        "summary": "برنامج Backlog.md هو مدير مهام يعتمد على ملفات Markdown وعارض لوحة كانبان مصمم لإدارة التعاون بين البشر ووكلاء الذكاء الاصطناعي ضمن بيئة Git. يحول أي مجلد إلى لوحة مشاريع مستقلة تعمل بملفات Markdown العادية وواجهة سطر الأوامر. يساعد الأداة في هيكلة عمل الوكلاء من خلال نقاط مراجعة للمواصفات والخطط وشفرات البرمجة.",
+        "benefits": "يوفر إدارة مشاريع محلية أولاً دون الحاجة إلى خادم أو حساب أو قياس عن بعد، باستخدام ملفات بسيطة مخزنة في المستودع. يدعم المعالم المنظمة والتبعية ومعايير القبول لمساعدي الذكاء الاصطناعي.",
+        "install": "يمكنك تثبيت Backlog.md عالمياً باستخدام سجِل npm الرسمي عبر الأمر npm i -g backlog.md. بدلاً من ذلك، تتوفر الملفات القابلة للتنفيذ لنظام التشغيل ويندوز مباشرة من صفحة الإصدارات الرسمية على GitHub.",
+        "limitations": "تعتبر عمليات Git البعيدة اختيارية، لكن الاستفادة من الأداة تتطلب الإلمام بعمليات سطر الأوامر ومسارات عمل Git."
+      }
+    }
+  },
+  {
+    "id": "Cisco-Talos/clamav",
+    "slug": "clamav",
+    "name": "clamav",
+    "description": "ClamAV - Documentation is here: https://docs.clamav.net",
+    "stars": 7756,
+    "last_release": "2026-11-18T16:09:58Z",
+    "last_push": "2026-11-25T16:48:15Z",
+    "license": "GPL-2.0",
+    "assets": [
+      "clamav-1.5.5.linux.aarch64.deb",
+      "clamav-1.5.5.linux.aarch64.rpm",
+      "clamav-1.5.5.linux.x86_64.deb",
+      "clamav-1.5.5.linux.x86_64.rpm",
+      "clamav-1.5.5.macos.universal.pkg",
+      "clamav-1.5.5.win.arm64.msi",
+      "clamav-1.5.5.win.win32.msi",
+      "clamav-1.5.5.win.x64.msi"
+    ],
+    "repo_url": "https://github.com/Cisco-Talos/clamav",
+    "release_url": "https://github.com/Cisco-Talos/clamav/releases/tag/clamav-1.5.5",
+    "topics": [
+      "antivirus",
+      "clamav",
+      "gplv2",
+      "open-source"
+    ],
+    "category": "Utilities",
+    "score": 74.376,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/Cisco-Talos/clamav/main/logo.png",
+    "copy": {
+      "en": {
+        "title": "clamav Download & Desktop Guide | NEXDO",
+        "meta_description": "Download clamav desktop software. Review open source antivirus engine use cases, installation steps via official releases, and GPL-2.0 license notes.",
+        "keyword": "clamav download",
+        "summary": "ClamAV is an open source antivirus engine designed for detecting trojans, viruses, malware, and other malicious threats. Distributed under the GPL-2.0 license, it provides utilities for various operating systems including Linux, macOS, and Windows. Users can manage virus definitions, write custom signatures, and utilize the engine via command-line tools or installers.",
+        "benefits": "It functions as a flexible open source utility for detecting malicious threats across multiple desktop operating systems. The software supports custom signature creation and provides official documentation and community channels for support.",
+        "install": "Download the appropriate installation package for your operating system from the official repository release page at https://github.com/Cisco-Talos/clamav/releases. Follow the platform-specific instructions provided in the online manual at https://docs.clamav.net to complete the setup.",
+        "limitations": "Some components within the package are licensed differently under third-party terms. Users must consult the documentation carefully for specific build and platform constraints."
+      },
+      "fr": {
+        "title": "clamav Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez le logiciel de bureau clamav. Consultez les cas d'usage du moteur antivirus open source, les étapes d'installation et la licence GPL-2.0.",
+        "keyword": "télécharger clamav",
+        "summary": "ClamAV est un moteur antivirus open source conçu pour détecter les chevaux de Troie, les virus, les logiciels malveillants et autres menaces. Distribué sous licence GPL-2.0, il propose des utilitaires pour divers systèmes d'exploitation, notamment Linux, macOS et Windows. Les utilisateurs peuvent gérer les définitions de virus, rédiger des signatures personnalisées et utiliser le moteur via des outils en ligne de commande ou des programmes d'installation.",
+        "benefits": "Il s'agit d'un utilitaire open source flexible pour la détection de menaces malveillantes sur plusieurs systèmes d'exploitation de bureau. Le logiciel prend en charge la création de signatures personnalisées et fournit une documentation officielle.",
+        "install": "Téléchargez le paquet d'installation approprié pour votre système d'exploitation depuis la page officielle des versions sur https://github.com/Cisco-Talos/clamav/releases. Suivez les instructions spécifiques à votre plateforme dans le manuel en ligne sur https://docs.clamav.net.",
+        "limitations": "Certains composants du paquet sont concédés sous des termes tiers différents. Les utilisateurs doivent consulter attentivement la documentation pour connaître les contraintes de compilation."
+      },
+      "ar": {
+        "title": "clamav تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب clamav. اطلع على حالات استخدام محرك مضاد الفيروسات مفتوح المصدر، خطوات التثبيت الرسمية، وترخيص GPL-2.0.",
+        "keyword": "تنزيل clamav",
+        "summary": "ClamAV هو محرك مضاد فيروسات مفتوح المصدر مخصص لاكتشاف أحصنة طروادة والفيروسات والبرمجيات الخبيثة والتهديدات الأخرى. يتم توزيعه بموجب ترخيص GPL-2.0، ويوفر أدوات مساعدة لمختلف أنظمة التشغيل بما في ذلك لينكس وماك وندوز. يمكن للمستخدمين إدارة تعريفات الفيروسات، وكتابة توقيعات مخصصة، واستخدام المحرك عبر أدوات سطر الأوامر أو مثبتات البرامج.",
+        "benefits": "يعمل كأداة مرنة مفتوحة المصدر لاكتشاف التهديدات الضارة عبر أنظمة تشغيل سطح المكتب المتعددة. يدعم البرنامج إنشاء توقيعات مخصصة ويقدم وثائق رسمية وقنوات مجتمعية للدعم.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة لنظام التشغيل الخاص بك من صفحة الإصدارات الرسمية على https://github.com/Cisco-Talos/clamav/releases. اتبع الإرشادات الخاصة بمنصتك الواردة في الدليل عبر الإنترنت على https://docs.clamav.net لإكمال الإعداد.",
+        "limitations": "بعض المكونات داخل الحزمة مرخصة بموجب شروط طرف ثالث مختلفة. يجب على المستخدمين مراجعة الوثائق بعناية لمعرفة قيود البناء والمنصة الخاصة."
+      }
+    }
+  },
+  {
+    "id": "BetterTyped/hyper-fetch",
+    "slug": "hyper-fetch",
+    "name": "hyper-fetch",
+    "description": "⚡ Fetching and realtime data exchange framework.",
+    "stars": 1341,
+    "last_release": "2026-11-24T12:13:43Z",
+    "last_push": "2026-11-26T09:16:44Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "HyperFlow-10.5.1-1.x86_64.rpm",
+      "HyperFlow.dmg",
+      "HyperFlow.exe",
+      "hyperflow_10.5.1_amd64.deb"
+    ],
+    "repo_url": "https://github.com/BetterTyped/hyper-fetch",
+    "release_url": "https://github.com/BetterTyped/hyper-fetch/releases/tag/v10.5.1",
+    "topics": [
+      "api-client",
+      "axios",
+      "cache",
+      "data-fetching",
+      "fetch",
+      "firebase",
+      "graphql",
+      "http-client",
+      "nextjs",
+      "offline",
+      "openapi",
+      "openapi3",
+      "react",
+      "react-hooks",
+      "react-query",
+      "realtime",
+      "sse",
+      "trpc",
+      "typescript",
+      "websockets"
+    ],
+    "category": "Utilities",
+    "score": 69.979,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/BetterTyped/hyper-fetch/main/documentation/static/img/logo.png",
+    "copy": {
+      "en": {
+        "title": "hyper-fetch Download & Desktop Guide | NEXDO",
+        "meta_description": "Explore hyper-fetch, a fetching and realtime data exchange framework utility. Review official download assets, installation steps, and constraints.",
+        "keyword": "hyper-fetch",
+        "summary": "hyper-fetch is a fetching and realtime data exchange framework distributed under the Apache-2.0 license. It provides built-in cache, retries, deduplication, offline support, and realtime capabilities for desktop and web applications. The software includes assets such as HyperFlow-10.5.1-1.x86_64.rpm, HyperFlow.dmg, HyperFlow.exe, and hyperflow_10.5.1_amd64.deb.",
+        "benefits": "It offers integrated features like caching, retries, and offline data exchange out of the box. The framework supports multiple package formats for deployment across different operating systems.",
+        "install": "Obtain the appropriate installation asset such as HyperFlow.dmg, HyperFlow.exe, or Linux packages from the official GitHub repository. Complete the installation according to your operating system standards.",
+        "limitations": "Ensure compatibility with your specific system environment by checking the provided release assets. Review the Apache-2.0 license terms before integrating the software into your projects."
+      },
+      "fr": {
+        "title": "hyper-fetch Téléchargement et Guide | NEXDO",
+        "meta_description": "Découvrez hyper-fetch, un utilitaire de cadre pour l'échange de données en temps réel. Consultez les fichiers de téléchargement officiels et les limites.",
+        "keyword": "hyper-fetch",
+        "summary": "hyper-fetch est un cadre d'échange de données en temps réel publié sous licence Apache-2.0. Il intègre des fonctions de mise en cache, de nouvelles tentatives, de déduplication et de gestion hors ligne pour diverses applications. Le projet propose des fichiers d'installation incluant HyperFlow.dmg, HyperFlow.exe, et des paquets pour Linux.",
+        "benefits": "Il intègre des fonctionnalités natives pour la gestion des requêtes et le cache de données. Il prend en charge plusieurs formats de distribution pour s'adapter à divers environnements.",
+        "install": "Téléchargez le fichier d'installation officiel correspondant à votre système, tel que HyperFlow.dmg ou HyperFlow.exe, depuis le dépôt vérifié. Suivez les étapes standard pour finaliser l'installation sur votre machine.",
+        "limitations": "Vérifiez la compatibilité des composants avec votre configuration avant utilisation. Consultez les conditions de la licence Apache-2.0 pour connaître les restrictions d'usage."
+      },
+      "ar": {
+        "title": "hyper-fetch دليل التنزيل والسطح المكتب | NEXDO",
+        "meta_description": "استكشف hyper-fetch، إطار عمل جلب البيانات وتبادلها في الوقت الفعلي. راجع ملفات التنزيل الرسمية خطوات التثبيت والقيود.",
+        "keyword": "hyper-fetch",
+        "summary": "إطار عمل hyper-fetch لجلب البيانات وتبادلها في الوقت الفعلي والمرخص بموجب رخصة Apache-2.0. يوفر ميزات مدمجة للتخزين المؤقت وإعادة المحاولة والدعم حال عدم الاتصال. يتضمن المستودع الرسمي ملفات تثبيت تشمل HyperFlow.dmg و HyperFlow.exe وحزم لينكس.",
+        "benefits": "يوفر إمكانيات مدمجة للتعامل مع البيانات والتخزين المؤقت وإدارة الاتصال. يدعم حزم تثبيت متنوعة لتتناسب مع أنظمة تشغيل مختلفة.",
+        "install": "قم بتنزيل ملف التثبيت الرسمي المناسب لنظامك مثل HyperFlow.dmg أو HyperFlow.exe من مستودع المصدر المعتمد. اتبع الإجراءات القياسية لتثبيت البرنامج على جهازك.",
+        "limitations": "تحقق من توافق ملفات التثبيت مع بيئة نظام التشغيل لديك. مراجعة شروط رخصة Apache-2.0 ضرورية قبل البدء في استخدام البرنامج."
+      }
+    }
   }
 ]
