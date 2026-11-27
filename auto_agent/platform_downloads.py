@@ -36,6 +36,20 @@ BADGES={
 }
 # Exact cross-platform identities confirmed against publisher/store listings.
 ANDROID_BY_APPLE_ID={
+ '1546176487':'com.siro.rep',
+ '6751056652':'com.loomgames.pixelflow',
+ '6783815362':'com.agavegames.wordtiles',
+ '6670175056':'io.labhouse.audioapp',
+ '6446197181':'com.crazylabs.fashion.squad',
+ '6793924927':'com.nebula.rotaterings',
+ '6498883328':'com.oakever.tiletrip',
+ '6461268224':'com.leonfiedler.voiceai',
+ '6744975195':'com.sled.surfers.game',
+ '6761760135':'com.oakever.meowdoku',
+ '6759763476':'jp.co.goodroid.hyper.busflow',
+ '6757140488':'com.uncosoft.wordpuzzle',
+ '6755183085':'com.combo.yarnflow',
+ '6752672568':'com.grandgames.catblockjam',
  '414478124':'com.tencent.mm',
  '1094930513':'com.ea.gp.fifamobile',
  '1450480822':'com.iMe.android',
