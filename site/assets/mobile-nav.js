@@ -32,7 +32,7 @@ const words={
  fr:{menu:'Menu',close:'Fermer le menu',language:'Langue',explore:'Explorer NEXDO',categories:'Catégories',pc:'Applications PC',mobile:'Applications mobiles',games:'Jeux',latest:'Nouveautés PC',security:'Sécurité',productivity:'Productivité',creative:'Création',utilities:'Utilitaires',developer:'Développement',disclosure:'À propos et mentions',browse:'Parcourir les logiciels'},
  ar:{menu:'القائمة',close:'إغلاق القائمة',language:'اللغة',explore:'استكشف NEXDO',categories:'الأقسام',pc:'برامج الكمبيوتر',mobile:'تطبيقات الجوال',games:'الألعاب',latest:'أحدث برامج الكمبيوتر',security:'الأمان',productivity:'الإنتاجية',creative:'الإبداع',utilities:'الأدوات',developer:'البرمجة',disclosure:'حول الموقع والإفصاح',browse:'تصفح البرامج والأدوات'}
 };
-const w=words[locale];
+const w=words[locale];w.blog=({en:'Blog',fr:'Blog',ar:'المدونة'})[locale];
 const primary=[['mobile','/mobile/'],['games','/games/'],['latest','/latest/']];
 Object.assign(w,({en:{"wordpress-plugins":"WordPress Plugins","ai-tools":"AI Tools","mcp":"MCP Servers","browser-extensions":"Browser Extensions","tv-apps":"TV Apps"},fr:{"wordpress-plugins":"Extensions WordPress","ai-tools":"Outils IA","mcp":"Serveurs MCP","browser-extensions":"Extensions navigateur","tv-apps":"Applications TV"},ar:{"wordpress-plugins":"إضافات ووردبريس","ai-tools":"أدوات الذكاء الاصطناعي","mcp":"خوادم MCP","browser-extensions":"إضافات المتصفح","tv-apps":"تطبيقات التلفاز"}})[locale]);
 const categories=[['security','/security-tools.html'],['productivity','/productivity-apps.html'],['creative','/creative-software.html'],['utilities','/system-utilities.html'],['developer','/developer-tools.html'],['wordpress-plugins','/wordpress-plugins/'],['ai-tools','/ai-tools/'],['mcp','/mcp/'],['browser-extensions','/browser-extensions/'],['tv-apps','/tv-apps/']];
@@ -44,6 +44,7 @@ const brand=root.querySelector('a.brand');if(brand)brand.href=full('/');
 const current=location.pathname.replace(/^\/(?:fr|ar)(?=\/)/,'');
 function active(key){
  if(key==='mobile'||key==='games')return current==='/'+key+'/'||current.startsWith('/'+key+'/apps/');
+ if(key==='blog')return current==='/blog/'||current.startsWith('/blog/');
  if(key==='latest')return current.startsWith('/latest/');
  const match=[...categories,extra].find(e=>e[0]===key);
  return !!match&&(current===match[1]||(match[1].endsWith('/')&&current.startsWith(match[1]+'apps/')));
@@ -102,7 +103,7 @@ for(const group of [categories.slice(0,5),[...categories.slice(5),extra]]){
  for(const [key,path] of group)column.append(item(key,path));textGrid.append(column);
 }
 morePanel.append(textGrid);
-more.append(morePanel);desktop.append(more);
+more.append(morePanel);desktop.append(more,item('blog','/blog/'));
 // Mobile header language icon, next to a separate menu icon (not inside the menu).
 const language=document.createElement('details');language.className='site-lang-dropdown';
 const languageButton=document.createElement('summary');languageButton.className='site-language-toggle';
@@ -131,7 +132,7 @@ categoryDetails.append(featureCards(),categoryLinks);
 if(categories.some(([key])=>active(key)))categoryDetails.open=true;
 panel.append(categoryDetails);
 const footer=document.createElement('div');footer.className='site-menu-footer';
-footer.append(item(...extra));panel.append(footer);
+footer.append(item(...extra),item('blog','/blog/'));panel.append(footer);
 menu.append(menuButton,panel);root.append(language,menu);
 import('/assets/catalog-search.js').then(({ mountCatalogSearch })=>{
  mountCatalogSearch(desktop,panel,locale);

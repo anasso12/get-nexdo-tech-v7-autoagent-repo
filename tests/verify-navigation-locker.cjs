@@ -41,8 +41,8 @@ for(const [file,url] of navCases){
  assert.deepEqual([...d.querySelectorAll('.site-lang-dropdown .site-lang-options a')].map(a=>a.lang),['en','fr','ar'],file);
  assert.equal(d.querySelectorAll('.site-menu-links a').length,3,file+' primary sections');
  assert.equal(d.querySelectorAll('.site-category-dropdown .site-menu-extra-links a').length,10,file+' category links');
- assert.equal(d.querySelectorAll('.site-menu-footer a').length,1,file+' footer/legal link');
- assert.equal(d.querySelectorAll('.nexdo-global-links > a').length,3,file+' desktop primary');
+ assert.equal(d.querySelectorAll('.site-menu-footer a').length,2,file+' footer/legal link');
+ assert.equal(d.querySelectorAll('.nexdo-global-links > a').length,4,file+' desktop primary');
  assert.equal(d.querySelectorAll('.nexdo-desktop-more-panel .nexdo-mega-column a').length,11,file+' desktop categories');
  assert(d.querySelector('.site-menu-links a[href$="/mobile/"]'),file+' missing Mobile');
  assert(d.querySelector('.site-menu-links a[href$="/games/"]'),file+' missing Games');
@@ -50,7 +50,8 @@ for(const [file,url] of navCases){
  const expected=[...(home?['/'+home]:[''])];
  const homePath=expected[0]+'/';
  assert.equal(new URL(d.querySelector('header a.brand').href).pathname,homePath,file+' wrong home logo');
- for(const menu of ['.site-menu-links','.nexdo-global-links'])assert.deepEqual([...d.querySelectorAll(menu+' > a')].map(a=>new URL(a.href).pathname),['mobile/','games/','latest/'].map(p=>homePath+p),file+' wrong primary navigation');
+ for(const menu of ['.site-menu-links','.nexdo-global-links'])assert.deepEqual([...d.querySelectorAll(menu+' > a')].map(a=>new URL(a.href).pathname),['mobile/','games/','latest/',...(menu==='.nexdo-global-links'?['blog/']:[])].map(p=>homePath+p),file+' wrong primary navigation');
+ assert.equal(new URL(d.querySelector('.site-menu-footer a:last-child').href).pathname,homePath+'blog/',file+' missing final Blog link');
  assert.equal(d.querySelectorAll('.nexdo-desktop-more-panel .nexdo-mega-card img[data-menu-art="dark"]').length,3,file+' illustrated categories');
  assert.equal(d.querySelectorAll('.nexdo-desktop-more-panel .nexdo-mega-column').length,2,file+' text columns');
  for(const kind of ['wordpress-plugins','ai-tools','mcp','browser-extensions','tv-apps'])for(const menu of ['.site-category-dropdown','.nexdo-desktop-more-panel'])assert(d.querySelector(menu+' a[href$="/'+kind+'/"]'),file+' missing '+kind+' in '+menu);
