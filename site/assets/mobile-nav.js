@@ -82,8 +82,27 @@ for(const [key,path] of primary)desktop.append(item(key,path));
 const more=document.createElement('details');more.className='nexdo-desktop-more';
 const summary=document.createElement('summary');summary.textContent=w.categories;more.append(summary);
 const morePanel=document.createElement('div');morePanel.className='nexdo-desktop-more-panel';
-for(const [key,path] of categories)morePanel.append(item(key,path));
-morePanel.append(item(...extra));more.append(morePanel);desktop.append(more);
+const featured=[['mobile','/mobile/','mobile'],['games','/games/','games'],['pc','/latest/','pc']];
+const featureDescriptions=({en:['Discover mobile apps','Find your next game','Explore desktop software'],fr:['Découvrez les applications mobiles','Trouvez votre prochain jeu','Explorez les logiciels PC'],ar:['اكتشف تطبيقات الهاتف','اكتشف لعبتك القادمة','استكشف برامج الكمبيوتر']})[locale];
+function featureCards(){
+ const group=document.createElement('div');group.className='nexdo-mega-featured';
+ featured.forEach(([key,path,img],i)=>{
+  const a=item(key,path,'nexdo-mega-card');a.textContent='';
+  const image=document.createElement('img');image.src='/assets/menu-'+img+'.svg';image.alt='';image.width=240;image.height=144;image.decoding='async';
+  const title=document.createElement('strong');title.textContent=w[key];
+  const desc=document.createElement('span');desc.textContent=featureDescriptions[i];
+  a.append(image,title,desc);group.append(a);
+ });
+ return group;
+}
+morePanel.append(featureCards());
+const textGrid=document.createElement('div');textGrid.className='nexdo-mega-links';
+for(const group of [categories.slice(0,5),[...categories.slice(5),extra]]){
+ const column=document.createElement('div');column.className='nexdo-mega-column';
+ for(const [key,path] of group)column.append(item(key,path));textGrid.append(column);
+}
+morePanel.append(textGrid);
+more.append(morePanel);desktop.append(more);
 // Mobile header language icon, next to a separate menu icon (not inside the menu).
 const language=document.createElement('details');language.className='site-lang-dropdown';
 const languageButton=document.createElement('summary');languageButton.className='site-language-toggle';
@@ -108,7 +127,7 @@ const categoryToggle=document.createElement('summary');categoryToggle.innerHTML=
 categoryDetails.append(categoryToggle);
 const categoryLinks=document.createElement('div');categoryLinks.className='site-menu-extra-links';
 for(const [key,path] of categories)categoryLinks.append(item(key,path));
-categoryDetails.append(categoryLinks);
+categoryDetails.append(featureCards(),categoryLinks);
 if(categories.some(([key])=>active(key)))categoryDetails.open=true;
 panel.append(categoryDetails);
 const footer=document.createElement('div');footer.className='site-menu-footer';
@@ -139,7 +158,15 @@ menu.addEventListener('toggle',()=>{if(menu.open)closeDropdowns(menu);
  document.documentElement.classList.toggle('site-menu-open',menu.open&&matchMedia('(max-width: 960px)').matches);
 });
 language.addEventListener('toggle',()=>{if(language.open)closeDropdowns(language)});
-more.addEventListener('toggle',()=>{if(more.open)closeDropdowns(more)});
+function positionMega(){
+ if(!more.open)return;
+ const rect=summary.getBoundingClientRect(),width=Math.min(1050,innerWidth-32);
+ morePanel.style.setProperty('--mega-left',Math.max(16,Math.min(rect.right-width,innerWidth-width-16))+'px');
+ morePanel.style.setProperty('--mega-top',Math.min(rect.bottom+8,innerHeight-120)+'px');
+}
+more.addEventListener('toggle',()=>{if(more.open){closeDropdowns(more);positionMega()}});
+window.addEventListener('scroll',positionMega,{passive:true});
+
 document.addEventListener('pointerdown',e=>{
  if(menu.open&&!menu.contains(e.target))menu.open=false;
  if(language.open&&!language.contains(e.target))language.open=false;
