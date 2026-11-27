@@ -49,6 +49,9 @@ def candidates(kind,existing):
     if kind=='tv-apps':
         try:out.extend(google_tv_apps(seen|{a['id'] for a in out}))
         except Exception as ex:print('WARN Google TV fallback',str(ex)[:150])
+        from independent_sources import apkpure_candidates
+        try:out.extend(apkpure_candidates(seen|{a['id'] for a in out},kind='tv-apps',tv=True))
+        except Exception as ex:print('WARN APKPure TV fallback',str(ex)[:150])
     return sorted(out,key=lambda a:a['score'],reverse=True)
 def quota():
     for kind in v.EXTRA_KINDS:
