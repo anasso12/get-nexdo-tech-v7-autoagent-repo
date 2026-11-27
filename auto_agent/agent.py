@@ -125,6 +125,8 @@ def discover():
               f'topic:video-editor stars:>350 pushed:>{since}',
               f'topic:developer-tools stars:>350 pushed:>{since}',
               f'topic:system-utilities stars:>350 pushed:>{since}']
+    # Search additional category-specific upstream repositories if general searches run short.
+    queries += [f'topic:{topic} stars:>=350 pushed:>{since}' for topic in ('antivirus','vpn','encryption','password-manager','task-manager','calendar','markdown-editor','photo-editor','audio-editor','screen-recorder','file-manager','backup','terminal','database-client','git-client','api-client')]
     trends=gather_trends(); candidates=[]; seen=set(); existing=known_slugs()
     for q in queries:
         try:
@@ -170,8 +172,8 @@ def discover():
                 'release_url':latest.get('html_url',r['html_url']+'/releases'),
                 'topics':r.get('topics',[])[:20],'category':category(r),
                 'score':round(score,3),'trends':hits, 'selected_date':DATE,'default_branch':r.get('default_branch','main')})
-            if len(candidates)>=MAX_CANDIDATES:break
-        if len(candidates)>=MAX_CANDIDATES:break
+            if all(sum(x['category']==cat for x in candidates)>=DAILY_PER_CATEGORY*4 for cat in CATS):break
+        if all(sum(x['category']==cat for x in candidates)>=DAILY_PER_CATEGORY*4 for cat in CATS):break
     candidates.sort(key=lambda x:-x['score'])
     return candidates, {'rss_items':len(trends),'checked_on':DATE,'source':'Google Trends RSS / GitHub public API'}
 

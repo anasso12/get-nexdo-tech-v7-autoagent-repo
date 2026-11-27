@@ -7,9 +7,11 @@ TOPICS={'ai-tools':['ai-tools','llm','generative-ai'],'mcp':['mcp-server','model
 def candidates(kind,existing):
     out=[];seen=set(existing)
     if kind=='wordpress-plugins':
-        for page in range(1,5):
-            params={'action':'query_plugins','request[browse]':'popular','request[page]':page,'request[per_page]':50,'request[fields][icons]':'true','request[fields][short_description]':'true'}
-            data=v.jget('https://api.wordpress.org/plugins/info/1.2/?'+urlencode(params))
+        for browse,page in [(b,p) for b in ('popular','updated','new') for p in range(1,5)]:
+            params={'action':'query_plugins','request[browse]':browse,'request[page]':page,'request[per_page]':50,'request[fields][icons]':'true','request[fields][short_description]':'true'}
+            try:data=v.jget('https://api.wordpress.org/plugins/info/1.2/?'+urlencode(params))
+            except Exception as ex:
+                print('WARN WordPress discovery',browse,page,str(ex)[:150]);continue
             for r in data.get('plugins',[]):
                 slug=r.get('slug','');name=html.unescape(r.get('name',''));desc=html.unescape(re.sub('<[^>]+>','',r.get('short_description','')))
                 if not re.fullmatch('[a-z0-9-]+',slug) or not name or len(desc)<35 or v.BLOCK.search(name+' '+desc):continue
@@ -20,8 +22,13 @@ def candidates(kind,existing):
                 seen.add(aid);url='https://wordpress.org/plugins/'+slug+'/'
                 out.append(dict(id=aid,slug=slug,name=name,description=desc,publisher=html.unescape(re.sub('<[^>]+>','',r.get('author',''))),platform='WordPress',source='WordPress.org',source_url=url,url=url,source_type='wordpress_directory',image=image,category='WordPress plugin',discovered_at=v.DATE,kind=kind,score=r.get('active_installs',0)))
     else:
-        for topic in TOPICS[kind]:
-            data=v.jget('https://api.github.com/search/repositories?'+urlencode({'q':'topic:'+topic+' archived:false fork:false stars:>=10','sort':'updated','order':'desc','per_page':50}),v.GHHEAD)
+        terms=TOPICS[kind]
+        queries=[('topic:'+t,sort) for t in terms for sort in ('updated','stars')]
+        queries += [(t+' in:name,description','updated') for t in terms]
+        for query,sort in queries:
+            try:data=v.jget('https://api.github.com/search/repositories?'+urlencode({'q':query+' archived:false fork:false stars:>=10','sort':sort,'order':'desc','per_page':50}),v.GHHEAD)
+            except Exception as ex:
+                print('WARN GitHub discovery',kind,query,str(ex)[:150]);continue
             for r in data.get('items',[]):
                 full=r.get('full_name','');name=r.get('name','');desc=r.get('description') or '';aid='github-'+str(r.get('id'))
                 if aid in seen or not re.fullmatch(r'[\w.-]+/[\w.-]+',full) or len(desc)<35 or v.BLOCK.search(name+' '+desc):continue

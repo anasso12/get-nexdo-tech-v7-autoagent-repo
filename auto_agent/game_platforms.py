@@ -100,9 +100,9 @@ def tv_candidates(existing):
     out=[];seen=set(existing)
     # Apple-supported devices explicitly include Apple TV; never infer compatibility from a title.
     terms=('apple tv games','tvos games','arcade games','racing games','puzzle games','family games','platform games','sports games')
-    for term in terms:
+    for country,term in [(c,t) for c in ('us','gb','ca','au','fr','de','jp') for t in terms]:
         try:
-            rows=get('https://itunes.apple.com/search?'+urlencode({'term':term,'country':'us','entity':'software','limit':100})).get('results',[])
+            rows=get('https://itunes.apple.com/search?'+urlencode({'term':term,'country':country,'entity':'software','limit':100})).get('results',[])
             for row in rows:
                 if not any('appletv' in str(x).lower().replace(' ','') for x in row.get('supportedDevices',[])):continue
                 a=v.normalized_apple(row,'games')

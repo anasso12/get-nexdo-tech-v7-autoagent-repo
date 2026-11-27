@@ -111,8 +111,8 @@ def apple_chart(genre):
         print('WARN Apple chart',genre,str(e)[:140],file=sys.stderr)
         return []
 
-def apple_search(term):
-    url='https://itunes.apple.com/search?'+urlencode({'term':term,'entity':'software','country':'us','limit':75})
+def apple_search(term,country='us'):
+    url='https://itunes.apple.com/search?'+urlencode({'term':term,'entity':'software','country':country,'limit':75})
     try:return jget(url).get('results',[])
     except Exception as e:print('WARN Apple search',term,str(e)[:140],file=sys.stderr);return []
 
@@ -155,6 +155,13 @@ def mobile_candidates(existing):
             x=normalized_apple(item,'mobile',ranks.get(str(item.get('trackId'))))
             if x and x['id'] not in existing:
                 if x['id'] not in found or x['score']>found[x['id']]['score']:found[x['id']]=x
+    if len(found)<40:
+        for country in ('gb','ca','au','fr','de','jp'):
+            for term in ('AI assistant','AI chatbot','AI chat companion','AI voice chat'):
+                for item in apple_search(term,country):
+                    x=normalized_apple(item,'mobile')
+                    if x and x['id'] not in existing and (AI_TITLE.search(x['name']) or CHAT_TITLE.search(x['name'])):found.setdefault(x['id'],x)
+            if len(found)>=40:break
     return sorted(found.values(),key=lambda x:-x['score'])
 
 def web_games(existing):
@@ -201,6 +208,15 @@ def games_candidates(existing):
         if x and x['id'] not in existing:
             x['daily_group']='mobile'
             mobile.append(x)
+    if len(mobile)<30:
+        seen={x['id'] for x in mobile}|set(existing)
+        for country in ('us','gb','ca','au','fr','de','jp'):
+            for term in ('puzzle games','racing games','arcade games','strategy games','simulation games','sports games'):
+                for item in apple_search(term,country):
+                    x=normalized_apple(item,'games')
+                    if x and x['id'] not in seen:
+                        seen.add(x['id']);x['daily_group']='mobile';mobile.append(x)
+            if len(mobile)>=40:break
     mobile.sort(key=lambda x:-x['score'])
     pc=pc_candidates(existing)+web_games(existing)
     for x in pc:x['daily_group']='pc'
@@ -223,7 +239,7 @@ def discover(kind):
         merged.update({a['id']:a for a in options})
         options=[]
         for group in ('mobile','pc','tv'):
-            options.extend([a for a in merged.values() if daily_group(a)==group][:30])
+            options.extend([a for a in merged.values() if daily_group(a)==group])
     else:
         merged={a['id']:a for a in prior.get('queue',[])}
         merged.update({a['id']:a for a in options[:40]})
