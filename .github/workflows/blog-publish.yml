@@ -1,0 +1,78 @@
+name: NEXDO — Daily editorial blog
+on:
+  push:
+    paths:
+      - 'auto_agent/blog_agent.py'
+      - '.github/workflows/blog-publish.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '43 8 * * *'
+    - cron: '43 13 * * *'
+    - cron: '43 20 * * *'
+concurrency:
+  group: get-nexdo-auto-publish
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  blog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      ENABLE_WORKER_DEPLOY: ${{ (vars.ENABLE_WORKER_DEPLOY == 'true' || secrets.ENABLE_WORKER_DEPLOY == 'true') && 'true' || 'false' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: git pull --ff-only origin "$GITHUB_REF_NAME"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install 'beautifulsoup4>=4.12,<5'
+      - name: Generate and verify five distinct editorial topics
+        run: python auto_agent/blog_agent.py --publish
+      - name: Commit article pages and sitemap
+        run: |
+          git config user.name 'NEXDO Editorial Agent'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site/ auto_agent/state/blog-published.json
+          if ! git diff --cached --quiet; then
+            git commit -m "auto: localized editorial blog"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+      - name: Deploy existing Worker
+        if: env.ENABLE_WORKER_DEPLOY == 'true'
+        run: |
+          python -c "import json; c=json.load(open('wrangler.jsonc')); assert c['name']=='nexdo' and c['assets']['directory']=='./site' and not any(k in c for k in ('main','route','routes'))"
+          python auto_agent/public_urls.py
+          npx --yes wrangler@4 deploy --config wrangler.jsonc
+      - name: Verify live article links
+        if: env.ENABLE_WORKER_DEPLOY == 'true'
+        run: |
+          python - <<'PY'
+          import json,urllib.request,time
+          from bs4 import BeautifulSoup
+          rows=json.load(open('auto_agent/state/blog-published.json'))
+          for lang in ('','fr/','ar/'):
+              for r in rows[-5:]:
+                  url='https://nexdo.tech/'+lang+'blog/'+r['slug']+'/'
+                  for i in range(4):
+                      try:
+                          with urllib.request.urlopen(url,timeout=25) as res:
+                              s=BeautifulSoup(res.read(),'html.parser')
+                              assert s.find('link',rel='canonical')['href']==url
+                              assert len(s.select('main figure'))==2
+                          break
+                      except Exception:
+                          if i==3:raise
+                          time.sleep(4)
+          print('Live localized blog article links verified')
+          PY
