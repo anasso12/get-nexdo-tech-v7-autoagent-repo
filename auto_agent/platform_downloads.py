@@ -36,6 +36,12 @@ BADGES={
 }
 # Exact cross-platform identities confirmed against publisher/store listings.
 ANDROID_BY_APPLE_ID={
+ '6758326278':'com.oakever.arrows',
+ '6757154335':'com.rotatelab.cubeblast',
+ '6755455500':'com.hollywood.merge',
+ '6766297786':'com.games.mergebubbles',
+ '6786206777':'com.combo.cubesmash',
+ '6779167923':'com.abi.colony.flow',
  '1546176487':'com.siro.rep',
  '6751056652':'com.loomgames.pixelflow',
  '6783815362':'com.agavegames.wordtiles',
