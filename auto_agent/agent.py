@@ -174,11 +174,13 @@ def discover():
                 'score':round(score,3),'trends':hits, 'selected_date':DATE,'default_branch':r.get('default_branch','main')})
             if all(sum(x['category']==cat for x in candidates)>=DAILY_PER_CATEGORY*4 for cat in CATS):break
         if all(sum(x['category']==cat for x in candidates)>=DAILY_PER_CATEGORY*4 for cat in CATS):break
-    from category_sources import flathub_pc
+    from category_sources import flathub_pc,snapcraft_pc
     if any(sum(x['category']==cat for x in candidates)<DAILY_PER_CATEGORY*4 for cat in CATS):
         candidates.extend(flathub_pc(existing|{x['slug'] for x in candidates}))
+    if any(sum(x['category']==cat for x in candidates)<DAILY_PER_CATEGORY*4 for cat in CATS):
+        candidates.extend(snapcraft_pc(existing|{x['slug'] for x in candidates}))
     candidates.sort(key=lambda x:-x['score'])
-    return candidates, {'rss_items':len(trends),'checked_on':DATE,'source':'Google Trends RSS / GitHub public API'}
+    return candidates, {'rss_items':len(trends),'checked_on':DATE,'source':'Google Trends RSS / GitHub / Flathub / Snap Store'}
 
 def gemini(prompt,max_tokens=7000):
     key=os.environ.get('GEMINI_API_KEY')
@@ -524,8 +526,9 @@ def quality_gate(c):
     return True
 
 def publish(c):
-    if c.get('source_type')=='flathub':
-        if urllib.parse.urlparse(c['release_url']).hostname!='flathub.org' or not c.get('source_readme'):raise RuntimeError('Flathub provenance missing')
+    if c.get('source_type') in ('flathub','snapcraft'):
+        expected={'flathub':'flathub.org','snapcraft':'snapcraft.io'}[c['source_type']]
+        if urllib.parse.urlparse(c['release_url']).hostname!=expected or not c.get('source_readme'):raise RuntimeError('Official store provenance missing')
         logo=c.get('logo_url')
     else:
         if not guard_url(c['release_url']):raise RuntimeError('Publisher release URL not verified')
