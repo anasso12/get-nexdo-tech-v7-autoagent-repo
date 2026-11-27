@@ -16,7 +16,7 @@ def group(a):
 def build():
     rows=[]
     def add(name,q,items,ids,target=10):
-        found={str(x.get('slug') if name.startswith('PC ') else x.get('id')) for x in items}
+        found={str(x.get('slug') if name in {'PC '+c for c in CATS} else x.get('id')) for x in items}
         done=len(found & set(ids));reasons=Counter(str(v) for k,v in q.get('failures',{}).items() if k in found and k not in ids)
         if done<target:
             if not q:reasons['Daily queue missing: discovery did not complete or run']+=1
