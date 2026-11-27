@@ -225,7 +225,13 @@ def editorial_review(soup,article,lang,record):
     section=soup.new_tag('section',attrs={'id':'app-review','data-nexdo-editorial-review':'1','class':'nexdo-editorial-review'})
     def add(tag,value):
         node=soup.new_tag(tag);node.string=value;section.append(node)
-    add('h2',t[0]);add('p',overview);add('h3',t[1]);add('p',features);add('h3',t[2]);add('p',caution);add('p',t[3])
+    add('h2',t[0])
+    repo_url=record.get('repo_url') or record.get('source_url') or ''
+    if urlparse(repo_url).hostname=='github.com' and isinstance(record.get('stars'),int) and record['stars']>=0:
+        metric=soup.new_tag('p',attrs={'class':'nexdo-review-github-stars','data-nexdo-github-stars':'1'})
+        metric.string=f"★ {record['stars']:,} — {t[8]}"
+        section.append(metric)
+    add('p',overview);add('h3',t[1]);add('p',features);add('h3',t[2]);add('p',caution);add('p',t[3])
     faq=article.find(id='faq')
     if faq:faq.insert_before(section)
     else:article.append(section)
