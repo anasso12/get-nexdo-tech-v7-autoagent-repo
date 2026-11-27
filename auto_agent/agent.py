@@ -230,7 +230,7 @@ def rank_with_gemini(candidates):
     per_category={}
     for app in sorted(candidates,key=lambda a:-a['score']):
         cat=app['category']
-        if cat not in CATS or per_category.get(cat,0)>=DAILY_PER_CATEGORY:
+        if cat not in CATS or per_category.get(cat,0)>=DAILY_PER_CATEGORY*4:
             continue
         chosen.append(app)
         per_category[cat]=per_category.get(cat,0)+1
@@ -300,6 +300,27 @@ def official_readme_brand_art(c):
         print('WARN brand artwork lookup',c['id'],str(e)[:120],file=sys.stderr)
     return None
 
+
+def repository_brand_art(c):
+    """Only select explicitly named app artwork from the publisher repository."""
+    try:
+        repo=getjson('https://api.github.com/repos/'+c['id'])
+        branch=repo.get('default_branch','main')
+        tree=getjson('https://api.github.com/repos/'+c['id']+'/git/trees/'+urllib.parse.quote(branch,safe='')+'?recursive=1')
+        options=[]
+        for item in tree.get('tree',[]):
+            p=item.get('path','');name=p.rsplit('/',1)[-1].lower()
+            if item.get('type')!='blob' or not re.fullmatch(r'(?:app[-_]?icon|icon|logo|app[-_]?logo|application[-_]?icon)(?:[-_](?:256|512|1024|light|dark))?\.(?:png|jpe?g|webp|svg)',name):continue
+            if re.search(r'(?:^|/)(?:node_modules|vendor|test[s]?|examples?|third.party|docs/examples|dependencies)(?:/|$)',p,re.I):continue
+            options.append(p)
+        for p in sorted(options,key=lambda p:(not bool(re.search(r'app[-_]?icon|app[-_]?logo',p,re.I)),len(p)))[:5]:
+            url='https://raw.githubusercontent.com/'+c['id']+'/'+urllib.parse.quote(branch,safe='')+'/'+urllib.parse.quote(p,safe='/')
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':USER_AGENT},method='HEAD'),timeout=12) as r:
+                    if r.headers.get('Content-Type','').lower().startswith('image/'):return url
+            except Exception as e:print('WARN repository logo',c['id'],str(e)[:100],file=sys.stderr)
+    except Exception as e:print('WARN repository logo search',c['id'],str(e)[:120],file=sys.stderr)
+    return None
 
 def write_copy(c):
     readme=fetch_readme(c)
@@ -499,9 +520,9 @@ def quality_gate(c):
 
 def publish(c):
     if not guard_url(c['release_url']):raise RuntimeError('Publisher release URL not verified')
-    logo=official_readme_brand_art(c)
+    logo=official_readme_brand_art(c) or repository_brand_art(c)
     if not logo:
-        raise RuntimeError('No verified app logo in publisher README')
+        raise RuntimeError('No verified app logo in publisher README or repository')
     c['logo_url']=logo
     c['copy']=write_copy(c)
     for l in LOCALES:
@@ -543,7 +564,10 @@ def main():
         print('Discovery candidate count:',len(candidates),'Trends RSS items:',signals['rss_items'])
         if not candidates:raise RuntimeError('No qualifying desktop apps. Publishing zero rather than fabricating trends.')
         chosen=rank_with_gemini(candidates)
-        document={'date':args.date,'sources':signals,'queue':chosen,'published':[],'failures':{},'target_per_category':DAILY_PER_CATEGORY,'available_by_category':{cat:sum(x['category']==cat for x in chosen) for cat in CATS}}
+        prior=json.loads(state.read_text()) if state.exists() else {}
+        merged={x['slug']:x for x in prior.get('queue',[])}
+        merged.update({x['slug']:x for x in chosen})
+        document={'date':args.date,'sources':signals,'queue':list(merged.values()),'published':prior.get('published',[]),'failures':prior.get('failures',{}),'attempts':prior.get('attempts',{}),'target_per_category':DAILY_PER_CATEGORY,'available_by_category':{cat:sum(x['category']==cat for x in merged.values()) for cat in CATS}}
         state.write_text(json.dumps(document,ensure_ascii=False,indent=2),encoding='utf8')
         print('Queued',len(chosen),'evidence-backed candidate apps')
         return
@@ -551,10 +575,16 @@ def main():
         print('No discovery queue yet; safe no-op');return
     document=json.loads(state.read_text());already=set(document.get('published',[]))
     failed=document.setdefault('failures',{})
+    attempts=document.setdefault('attempts',{})
+    totals={cat:sum(x['slug'] in already and x['category']==cat for x in document['queue']) for cat in CATS}
     for c in document['queue']:
-        if c['slug'] in already or c['slug'] in failed:continue
+        slug=c['slug'];reason=failed.get(slug,'')
+        if slug in already or totals.get(c['category'],0)>=DAILY_PER_CATEGORY:continue
+        # Retry old README-only failures after expanded official-logo discovery.
+        if reason and reason!='No verified app logo in publisher README' and attempts.get(slug,0)>=2:continue
+        attempts[slug]=attempts.get(slug,0)+1
         if c['slug'] in known_slugs():
-            print('Already published:',c['slug']);document['published'].append(c['slug']);break
+            print('Skipping pre-existing listing:',c['slug']);continue
         try:
             publish(c)
         except Exception as e:

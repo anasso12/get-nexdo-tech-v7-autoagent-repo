@@ -13,6 +13,7 @@ on:
   schedule:
     - cron: '27 7 * * *'
     - cron: '17 19 * * *'
+    - cron: '47 21 * * *'
 
 concurrency:
   group: get-nexdo-auto-publish
@@ -66,8 +67,8 @@ jobs:
       - name: Discover verified mobile apps and games
         if: steps.choice.outputs.mode == 'publish'
         run: |
-          python auto_agent/verticals.py --mode discover --kind mobile
-          python auto_agent/verticals.py --mode discover --kind games
+          python auto_agent/verticals.py --mode discover --kind mobile || echo '::warning::Mobile discovery incomplete'
+          python auto_agent/verticals.py --mode discover --kind games || echo '::warning::Games discovery incomplete'
           for k in wordpress-plugins ai-tools mcp browser-extensions tv-apps; do python auto_agent/verticals.py --mode discover --kind "$k" || echo "::warning::Discovery failed for $k"; done
       - name: Persist discovery before generation
         if: steps.choice.outputs.mode == 'publish'
@@ -83,10 +84,10 @@ jobs:
           fi
       - name: Write 10 mobile AI and chat pages
         if: steps.choice.outputs.mode == 'publish'
-        run: python auto_agent/verticals.py --mode publish --kind mobile
+        run: python auto_agent/verticals.py --mode publish --kind mobile || echo '::warning::Mobile publication incomplete'
       - name: Write up to 10 games per Mobile PC and TV group
         if: steps.choice.outputs.mode == 'publish'
-        run: python auto_agent/verticals.py --mode publish --kind games
+        run: python auto_agent/verticals.py --mode publish --kind games || echo '::warning::Games publication incomplete'
       - name: Publish ten verified items per new category
         if: steps.choice.outputs.mode == 'publish'
         run: |

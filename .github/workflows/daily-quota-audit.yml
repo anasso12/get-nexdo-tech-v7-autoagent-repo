@@ -2,7 +2,9 @@ name: GET.NEXDO — Daily 10-per-category audit
 on:
   workflow_dispatch:
   schedule:
-    - cron: '30 22 * * *'
+    - cron: '55 22 * * *'
+  push:
+    paths: ['auto_agent/daily_quota_audit.py', '.github/workflows/daily-quota-audit.yml']
 permissions:
   contents: read
 jobs:
@@ -14,5 +16,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Verify actual new publications in 5 PC categories, Mobile and Games
+      - name: Verify every PC, mobile, game, extra tools and blog quota
+        env:
+          REPORT_JSON: /tmp/nexdo-daily-report.json
         run: python auto_agent/daily_quota_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nexdo-daily-report
+          path: /tmp/nexdo-daily-report.json

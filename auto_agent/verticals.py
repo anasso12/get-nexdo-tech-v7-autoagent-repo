@@ -210,8 +210,7 @@ def games_candidates(existing):
 def discover(kind):
     STATE.mkdir(parents=True,exist_ok=True)
     q=queue_path(kind)
-    if q.exists() and kind!='games':
-        print(kind,'queue already exists:',q.name);return
+    # Refresh incomplete queues, while preserving publication counts and failure history.
     prior=json.loads(q.read_text()) if q.exists() else {}
     existing={x['id'] for x in history(kind)}
     if kind in EXTRA_KINDS:
@@ -225,8 +224,13 @@ def discover(kind):
         options=[]
         for group in ('mobile','pc','tv'):
             options.extend([a for a in merged.values() if daily_group(a)==group][:30])
-    else:options=options[:28]
-    if not options:raise RuntimeError('No verifiable '+kind+' candidates. Refusing fabricated listings.')
+    else:
+        merged={a['id']:a for a in prior.get('queue',[])}
+        merged.update({a['id']:a for a in options[:40]})
+        options=list(merged.values())
+    if not options:
+        q.write_text(json.dumps({'kind':kind,'date':DATE,'queue':[],'published':prior.get('published',[]),'failures':prior.get('failures',{}),'discovery_error':'No verifiable candidates from configured sources'},ensure_ascii=False,indent=2),encoding='utf-8')
+        raise RuntimeError('No verifiable '+kind+' candidates. Refusing fabricated listings.')
     q.write_text(json.dumps({'kind':kind,'date':DATE,'queue':options,'published':prior.get('published',[]),'failures':prior.get('failures',{}),'source_note':'Apple public charts, iTunes official app listings, GitHub projects'},ensure_ascii=False,indent=2),encoding='utf-8')
     print('Discovered',len(options),kind,'candidates; eligible today up to',MAX_DAILY)
 
