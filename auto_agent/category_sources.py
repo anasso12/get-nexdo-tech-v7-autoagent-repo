@@ -140,3 +140,39 @@ def google_tv_apps(existing):
                 except Exception as ex:print('WARN Google TV detail',ident,str(ex)[:140])
         except Exception as ex:print('WARN Google TV catalog',str(ex)[:140])
     return out
+
+
+def snapcraft_pc(existing):
+    """Independent Snap Store desktop catalog, with official listing metadata and artwork."""
+    import agent as a
+    import urllib.request
+    out=[];seen=set(existing);counts={}
+    for section in ('security','productivity','art-and-design','utilities','development'):
+        try:
+            url='https://api.snapcraft.io/v2/snaps/find?'+urlencode({'category':section,'fields':'name,title,summary,description,license,media,website,links,store-url','architecture':'amd64'})
+            req=urllib.request.Request(url,headers={'User-Agent':'NEXDO-Catalog/1.0','Snap-Device-Series':'16','Accept':'application/json'})
+            with urllib.request.urlopen(req,timeout=20) as response:data=json.load(response)
+            for row in data.get('results',[]):
+                try:
+                    snap=row.get('snap') or row
+                    ident=snap.get('name') or row.get('name') or ''
+                    if not re.fullmatch('[a-z0-9-]+',ident):continue
+                    name=clean(snap.get('title') or ident)
+                    slug=a.slugify(name)
+                    if not slug or slug in seen or ident in seen:continue
+                    desc=clean(snap.get('description'));summary=clean(snap.get('summary'))
+                    lic=snap.get('license') or ''
+                    if not isinstance(lic,str) or not lic or lic.lower() in ('proprietary','unset','unknown','none','other','noassertion'):continue
+                    if len(desc)<350 or len(summary)<35 or a.BLOCK_RE.search(name+' '+summary):continue
+                    icon=next((m.get('url','') for m in snap.get('media',[]) if isinstance(m,dict) and m.get('type')=='icon' and https(m.get('url')) and urlparse(m['url']).hostname in ('dashboard.snapcraft.io','api.snapcraft.io','snapcraft.io')), '')
+                    if not icon:continue
+                    # Require a desktop listing with explicit GUI evidence; exclude server-only packages.
+                    if not re.search(r'desktop|graphical|gui|window|editor|viewer|player|application',summary+' '+desc,re.I):continue
+                    cat=a.category({'description':summary+' '+desc[:300],'topics':[]})
+                    if counts.get(cat,0)>=25:continue
+                    listing='https://snapcraft.io/'+ident
+                    seen.update((slug,ident));counts[cat]=counts.get(cat,0)+1
+                    out.append(dict(id='snap:'+ident,slug=slug,name=name[:90],description=summary[:400],stars=0,last_release='',last_push='',license=lic,assets=['Snap package for Linux'],repo_url=listing,release_url=listing,topics=[section],category=cat,score=48,trends=[],selected_date=a.DATE,source_type='snapcraft',logo_url=icon,source_readme=desc[:4200]))
+                except Exception as ex:print('WARN Snap candidate',str(ex)[:120])
+        except Exception as ex:print('WARN Snap Store',section,str(ex)[:140])
+    return out
