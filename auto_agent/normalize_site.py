@@ -70,6 +70,8 @@ def normalize():
         if new!=old:
             file.write_text(new,encoding='utf-8')
             changed.append(str(file.relative_to(ROOT)))
+    from extra_logos import refresh
+    refresh()
     from seo_enhance import run as enhance_seo
     enhance_seo()
     from detail_artwork import run as refresh_detail_artwork

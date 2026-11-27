@@ -33,7 +33,7 @@ def candidates(kind,existing):
                     if not re.search(r'player|stream|media|app|client|remote|launcher| television|tv',name+' '+desc,re.I):continue
                     if re.search(r'pirat|crack|free paid|unlicensed|iptv.*(?:playlist|m3u)|(?:playlist|m3u).*iptv',evidence,re.I):continue
                 seen.add(aid);url='https://github.com/'+full
-                out.append(dict(id=aid,slug=v.slug(full)+'-'+str(r['id']),name=name,description=desc,publisher=full.split('/')[0],platform={'ai-tools':'Project / see requirements','mcp':'MCP / see setup','browser-extensions':'Browser / see compatibility','tv-apps':'TV / see publisher compatibility'}[kind],source='GitHub',source_url=url,url=url,source_type='github_project',image='https://opengraph.githubassets.com/1/'+full,category=kind,discovered_at=v.DATE,kind=kind,stars=int(r.get('stargazers_count') or 0),score=math.log10(1+int(r.get('stargazers_count') or 0))))
+                out.append(dict(id=aid,slug=v.slug(full)+'-'+str(r['id']),name=name,description=desc,publisher=full.split('/')[0],platform={'ai-tools':'Project / see requirements','mcp':'MCP / see setup','browser-extensions':'Browser / see compatibility','tv-apps':'TV / see publisher compatibility'}[kind],source='GitHub',source_url=url,url=url,source_type='github_project',image=(r.get('owner') or {}).get('avatar_url',''),homepage=r.get('homepage') or '',image_kind='publisher_avatar',category=kind,discovered_at=v.DATE,kind=kind,stars=int(r.get('stargazers_count') or 0),score=math.log10(1+int(r.get('stargazers_count') or 0))))
     return sorted(out,key=lambda a:a['score'],reverse=True)
 def quota():
     for kind in v.EXTRA_KINDS:

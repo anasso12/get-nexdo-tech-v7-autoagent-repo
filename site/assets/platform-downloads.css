@@ -177,3 +177,7 @@ html[data-theme="dark"] :is(.detail-hero,.v-detail) .nexdo-platform-download :is
 html[data-theme="light"] :is(.detail-hero,.v-detail) .nexdo-platform-download :is(.nexdo-platform-label,.nexdo-platform-label strong,.nexdo-platform-label small,.nexdo-platform-brand-svg,.nexdo-store-brand-svg,.nexdo-platform-brand-symbol){
  color:#fff!important;
 }
+
+/* Logo-only artwork in new catalog detail pages. */
+.v-detail[data-nexdo-logo-only] .v-detail-image > img{object-fit:contain!important;aspect-ratio:1!important;max-height:320px!important;object-position:center!important}
+.v-card[data-nexdo-logo-only] img,.nexdo-featured-card[data-nexdo-logo-only] img{object-fit:contain!important}

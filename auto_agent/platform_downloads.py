@@ -21,13 +21,13 @@ REPORT=ROOT/'auto_agent/state/platform-cta-audit.json'
 WORDS={
  'en':{'windows':'Windows','mac':'macOS','linux':'Linux','ios':'Download on the App Store',
        'android':'Get it on Google Play','microsoft':'Microsoft Store','browser':'Play in browser',
-       'publisher':'Publisher download','github':'GitHub source code','website':'Developer website'},
+       'publisher':'Publisher download','github':'GitHub source code','website':'Official website'},
  'fr':{'windows':'Windows','mac':'macOS','linux':'Linux','ios':'Télécharger sur l’App Store',
        'android':'Disponible sur Google Play','microsoft':'Microsoft Store','browser':'Jouer dans le navigateur',
-       'publisher':'Télécharger chez l’éditeur','github':'Code source GitHub','website':'Site du développeur'},
+       'publisher':'Télécharger chez l’éditeur','github':'Code source GitHub','website':'Site officiel'},
  'ar':{'windows':'Windows','mac':'macOS','linux':'Linux','ios':'تنزيل من App Store',
        'android':'تنزيل من Google Play','microsoft':'Microsoft Store','browser':'العب عبر المتصفح',
-       'publisher':'تحميل من الناشر','github':'الكود المصدري GitHub','website':'موقع المطور'}
+       'publisher':'تحميل من الناشر','github':'الكود المصدري GitHub','website':'الموقع الرسمي'}
 }
 BADGES={
  'ios':'https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83',
@@ -299,6 +299,8 @@ def extra(soup,locale,record,kind):
         platform=('android' if host=='play.google.com' else 'ios' if host=='apps.apple.com' else 'github' if repo_root(url) else 'website')
         if platform=='github':continue
         if not any(p==platform for p,_ in options):options.append((platform,url))
+    if not any(p=='website' for p,_ in options) and record.get('homepage') and valid_url(record['homepage']) and not repo_root(record['homepage']) and not any(record['homepage'].rstrip('/')==u.rstrip('/') for _,u in options):
+        options.append(('website',record['homepage']))
     built=build(soup,area,media,name,locale,options)
     if not built:raise RuntimeError('No verified official action for '+name)
     for old in area.select('a.v-primary,a.v-btn'):old.decompose()

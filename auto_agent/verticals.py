@@ -256,9 +256,9 @@ def copy_with_gemini(app,kind):
 
 def html_image(app):
     src=app['image']
-    if not (safeurl(src,'image') or (app['source_type'] in ('github_web','github_project') and src.startswith('https://opengraph.githubassets.com/1/')) or (app['source_type']=='wordpress_directory' and urlparse(src).hostname=='ps.w.org')):
+    if not (urlparse(src).hostname=='avatars.githubusercontent.com' or src.startswith('https://www.google.com/s2/favicons?domain=') or safeurl(src,'image') or (app['source_type'] in ('github_web','github_project') and src.startswith('https://opengraph.githubassets.com/1/')) or (app['source_type']=='wordpress_directory' and urlparse(src).hostname=='ps.w.org')):
         return ''
-    caption=('Official App Store artwork' if app.get('image_kind')=='official_app_artwork' else 'Publisher artwork')
+    caption=('Official App Store artwork' if app.get('image_kind')=='official_app_artwork' else 'Publisher avatar' if app.get('image_kind')=='publisher_avatar' else 'Publisher logo or icon' if app.get('kind') in EXTRA_KINDS else 'Publisher artwork')
     return '<img src="'+html.escape(src,quote=True)+'" alt="'+html.escape(app['name']+' — '+caption,quote=True)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer">'
 
 def menu(lang):
