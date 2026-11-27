@@ -101,3 +101,42 @@ def flathub_pc(existing):
             if len(out)>=100:break
     except Exception as ex:print('WARN Flathub catalog',str(ex)[:180])
     return out
+
+
+def google_tv_apps(existing):
+    """Discover non-game TV apps from the official TV-filtered Google Play catalog."""
+    import verticals as v
+    from independent_sources import structured
+    from urllib.parse import parse_qs
+    seen=set(existing);out=[]
+    pages=['https://play.google.com/store/apps?device=tv&hl=en-US']
+    for page in pages:
+        try:
+            soup=BeautifulSoup(fetch(page),'html.parser')
+            for link in soup.select('a[href*="/store/apps/details?"]'):
+                ident=parse_qs(urlparse(link['href']).query).get('id',[''])[0]
+                aid='play-'+ident
+                if aid in seen or not re.fullmatch(r'[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+',ident):continue
+                seen.add(aid)
+                try:
+                    url='https://play.google.com/store/apps/details?'+urlencode({'id':ident,'hl':'en-US','gl':'US'})
+                    detail=BeautifulSoup(fetch(url),'html.parser')
+                    d=next(structured(detail),{})
+                    name=clean(d.get('name'));desc=clean(d.get('description'));cat=str(d.get('applicationCategory') or '')
+                    if not cat or re.search('game',cat,re.I) or not name or len(desc)<70 or v.BLOCK.search(name+' '+desc[:500]):continue
+                    if re.search(r'pirat|crack|free paid|unlicensed|iptv.*(?:playlist|m3u)',name+' '+desc,re.I):continue
+                    if re.search(r'mature|adult|18\+|17\+',str(d.get('contentRating')),re.I):continue
+                    offers=d.get('offers') or []
+                    if isinstance(offers,dict):offers=[offers]
+                    if not any(str(o.get('price')) in ('0','0.0','0.00') for o in offers if isinstance(o,dict)):continue
+                    im=d.get('image') or ''
+                    if isinstance(im,list):im=im[0] if im else ''
+                    if isinstance(im,dict):im=im.get('url','')
+                    if not https(im) or urlparse(im).hostname not in ('play-lh.googleusercontent.com','lh3.googleusercontent.com'):continue
+                    author=d.get('author') or {}
+                    publisher=author.get('name','') if isinstance(author,dict) else str(author)
+                    out.append(dict(id=aid,slug=v.slug(name)+'-'+v.slug(ident),name=name[:85],description=desc[:1800],publisher=publisher[:110],platform='Android TV',source='Google Play',source_url=url,url=url,source_type='google_play',image=im,image_kind='official_app_artwork',category='TV app',kind='tv-apps',discovered_at=v.DATE,score=95,tv_verified=True,compatibility_source=page))
+                    if len(out)>=40:return out
+                except Exception as ex:print('WARN Google TV detail',ident,str(ex)[:140])
+        except Exception as ex:print('WARN Google TV catalog',str(ex)[:140])
+    return out
