@@ -36,6 +36,11 @@ BADGES={
 }
 # Exact cross-platform identities confirmed against publisher/store listings.
 ANDROID_BY_APPLE_ID={
+ '1158877342':'com.grammarly.android.keyboard',
+ '1668805457':'evolly.ai.chatbot.chatgpt',
+ '6802383216':'com.loop.packedloop',
+ '6761419783':'com.webyerim.game.word.jam',
+ '6450300197':'com.hmd.quickrecorder',
  '6758326278':'com.oakever.arrows',
  '6757154335':'com.rotatelab.cubeblast',
  '6755455500':'com.hollywood.merge',
