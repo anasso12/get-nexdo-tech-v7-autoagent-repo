@@ -36,6 +36,15 @@ BADGES={
 }
 # Exact cross-platform identities confirmed against publisher/store listings.
 ANDROID_BY_APPLE_ID={
+ '6780891673':'com.cyphergames.royalsmash',
+ '6818054527':'com.pg.slice',
+ '6758393788':'com.wowoo.chatbot.chatplus',
+ '6748977935':'ai.anirole.mobile',
+ '6448729671':'weappico.husby',
+ '6711347033':'ai.app.ai',
+ '6479236079':'com.connectinno.chataiultraapp',
+ '6476502171':'com.codespaceapps.aichat',
+ '6747601762':'com.shapes.shapesinc',
  '1158877342':'com.grammarly.android.keyboard',
  '1668805457':'evolly.ai.chatbot.chatgpt',
  '6802383216':'com.loop.packedloop',
