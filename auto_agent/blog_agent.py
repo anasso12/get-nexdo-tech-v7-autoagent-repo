@@ -42,7 +42,16 @@ def trend_signals():
             title=(item.findtext('title') or '').strip()
             if title:out.append(title[:120])
     except Exception as e:print('::warning::Daily Google Trends feed unavailable:',str(e)[:120])
-    return out
+    for source in ('https://hn.algolia.com/api/v1/search?tags=front_page','https://www.reddit.com/r/technology/.rss'):
+        try:
+            req=urllib.request.Request(source,headers={'User-Agent':'NEXDO Editorial/1.0'})
+            with urllib.request.urlopen(req,timeout=15) as r:raw=r.read(500000)
+            if 'algolia' in source:out.extend(str(x.get('title',''))[:120] for x in json.loads(raw).get('hits',[]) if x.get('title'))
+            else:
+                root=ET.fromstring(raw)
+                out.extend((x.text or '')[:120] for x in root.findall('.//{http://www.w3.org/2005/Atom}entry/{http://www.w3.org/2005/Atom}title'))
+        except Exception as e:print('::warning::Additional editorial signals unavailable:',str(e)[:120])
+    return list(dict.fromkeys(out))
 def pool(bucket):
     result=[]
     for kind in BUCKETS[bucket]:

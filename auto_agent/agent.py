@@ -174,6 +174,9 @@ def discover():
                 'score':round(score,3),'trends':hits, 'selected_date':DATE,'default_branch':r.get('default_branch','main')})
             if all(sum(x['category']==cat for x in candidates)>=DAILY_PER_CATEGORY*4 for cat in CATS):break
         if all(sum(x['category']==cat for x in candidates)>=DAILY_PER_CATEGORY*4 for cat in CATS):break
+    from category_sources import flathub_pc
+    if any(sum(x['category']==cat for x in candidates)<DAILY_PER_CATEGORY*4 for cat in CATS):
+        candidates.extend(flathub_pc(existing|{x['slug'] for x in candidates}))
     candidates.sort(key=lambda x:-x['score'])
     return candidates, {'rss_items':len(trends),'checked_on':DATE,'source':'Google Trends RSS / GitHub public API'}
 
@@ -325,7 +328,7 @@ def repository_brand_art(c):
     return None
 
 def write_copy(c):
-    readme=fetch_readme(c)
+    readme=c.get('source_readme') or fetch_readme(c)
     if len(readme)<350:raise RuntimeError('Publisher README too sparse for useful page')
     evidence={k:c[k] for k in ('id','name','description','category','license','last_release','assets','repo_url','release_url','trends')}
     prompt=('You write factual, useful and distinctly localized SEO content for a real desktop software directory. '
@@ -335,9 +338,9 @@ def write_copy(c):
         'No Markdown, HTML, hype, unverifiable claims, or promotional adjectives like viral/best. '
         'Return JSON object with EXACT keys en, fr, ar, each with strings: title (includes app name), '
         'meta_description, keyword, summary (2-3 detailed sentences), benefits (2 sentences), '
-        'install (2 sentences with official repository releases), limitations (1-2 useful cautions). '
+        'install (2 sentences using the supplied official source), limitations (1-2 useful cautions). '
         'Natural French and Modern Standard Arabic; do NOT simply transliterate the English. '
-        'Use cautiously qualified claims. Source is Github repository and release; an AI has not tested software. '
+        'Use cautiously qualified claims. Source is the verified publisher repository or official application catalog; an AI has not tested software. '
         'Do not claim Google Trends popularity unless an actual matching trend is included in evidence. '
         'EN title format: NAME Download & Desktop Guide | NEXDO. '
         'Target title under 75 chars and meta_description between 100 and 165 chars when practical.\n'
@@ -521,8 +524,12 @@ def quality_gate(c):
     return True
 
 def publish(c):
-    if not guard_url(c['release_url']):raise RuntimeError('Publisher release URL not verified')
-    logo=official_readme_brand_art(c) or repository_brand_art(c)
+    if c.get('source_type')=='flathub':
+        if urllib.parse.urlparse(c['release_url']).hostname!='flathub.org' or not c.get('source_readme'):raise RuntimeError('Flathub provenance missing')
+        logo=c.get('logo_url')
+    else:
+        if not guard_url(c['release_url']):raise RuntimeError('Publisher release URL not verified')
+        logo=official_readme_brand_art(c) or repository_brand_art(c)
     if not logo:
         raise RuntimeError('No verified app logo in publisher README or repository')
     c['logo_url']=logo
@@ -561,7 +568,7 @@ def main():
         for l in LOCALES:latest_page(l,[fake])
         print('TEST-FIXTURE (NOT LIVE): created sample detail + cards + sitemap + latest pages');return
     if args.mode=='discover':
-        if state.exists(): print('Today queue already exists; no rediscovery');return
+        # Refill today's queue without resetting previously published items.
         candidates,signals=discover()
         print('Discovery candidate count:',len(candidates),'Trends RSS items:',signals['rss_items'])
         if not candidates:raise RuntimeError('No qualifying desktop apps. Publishing zero rather than fabricating trends.')

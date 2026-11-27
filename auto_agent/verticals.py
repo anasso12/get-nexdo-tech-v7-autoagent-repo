@@ -272,6 +272,7 @@ def copy_with_gemini(app,kind):
       "Web games must be described as browser games, never mobile-native apps. "
       "No hype, no fake chart ranks. Category: "+kind+". EVIDENCE: "+json.dumps(evidence,ensure_ascii=False))
     result=gemini(prompt,5200)
+    if not isinstance(result,dict):raise ValueError('Gemini response is not a localized object')
     fields=('title','meta_description','summary','why','caution')
     for lang in LOCALES:
         row=result.get(lang)
@@ -285,7 +286,7 @@ def copy_with_gemini(app,kind):
 
 def html_image(app):
     src=app['image']
-    if not (urlparse(src).hostname in ('cdn.cloudflare.steamstatic.com','shared.cloudflare.steamstatic.com','cdn.akamai.steamstatic.com','store.akamai.steamstatic.com','shared.akamai.steamstatic.com') or (app['source_type']=='google_play' and urlparse(src).hostname in ('play-lh.googleusercontent.com','lh3.googleusercontent.com')) or (app['source_type']=='gog_store' and urlparse(src).hostname in ('images.gog-statics.com','images-1.gog.com','images-2.gog.com','images-3.gog.com','images-4.gog.com')) or urlparse(src).hostname=='avatars.githubusercontent.com' or src.startswith('https://www.google.com/s2/favicons?domain=') or safeurl(src,'image') or (app['source_type'] in ('github_web','github_project') and src.startswith('https://opengraph.githubassets.com/1/')) or (app['source_type']=='wordpress_directory' and urlparse(src).hostname=='ps.w.org')):
+    if not (urlparse(src).hostname in ('cdn.cloudflare.steamstatic.com','shared.cloudflare.steamstatic.com','cdn.akamai.steamstatic.com','store.akamai.steamstatic.com','shared.akamai.steamstatic.com') or (app['source_type']=='google_play' and urlparse(src).hostname in ('play-lh.googleusercontent.com','lh3.googleusercontent.com')) or (app['source_type']=='gog_store' and urlparse(src).hostname in ('images.gog-statics.com','images-1.gog.com','images-2.gog.com','images-3.gog.com','images-4.gog.com')) or (app['source_type']=='mozilla_addon' and urlparse(src).hostname=='addons.mozilla.org') or (app['source_type']=='mcp_registry' and urlparse(src).hostname=='raw.githubusercontent.com') or (app['source_type']=='hf_space' and urlparse(src).hostname=='huggingface.co') or urlparse(src).hostname=='avatars.githubusercontent.com' or src.startswith('https://www.google.com/s2/favicons?domain=') or safeurl(src,'image') or (app['source_type'] in ('github_web','github_project') and src.startswith('https://opengraph.githubassets.com/1/')) or (app['source_type']=='wordpress_directory' and urlparse(src).hostname=='ps.w.org')):
         return ''
     caption=('Official App Store artwork' if app.get('image_kind')=='official_app_artwork' else 'Publisher avatar' if app.get('image_kind')=='publisher_avatar' else 'Publisher logo or icon' if app.get('kind') in EXTRA_KINDS else 'Publisher artwork')
     return '<img src="'+html.escape(src,quote=True)+'" alt="'+html.escape(app['name']+' — '+caption,quote=True)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer">'

@@ -1,0 +1,103 @@
+"""Additional independently operated catalogs; validate identities and provenance."""
+import json,re,html
+from urllib.parse import urlencode,urlparse,quote
+from bs4 import BeautifulSoup
+from independent_sources import fetch
+def get(url):return json.loads(fetch(url))
+def https(u,host=None):
+    p=urlparse(str(u or ''));return p.scheme=='https' and not p.username and not p.password and bool(p.hostname) and (host is None or p.hostname==host)
+def clean(s):return BeautifulSoup(str(s or ''),'html.parser').get_text(' ',strip=True)
+def firefox(existing):
+    import verticals as v
+    out=[];seen=set(existing)
+    for term in ('productivity','privacy','developer','accessibility','tabs','search'):
+        try:
+            data=get('https://addons.mozilla.org/api/v5/addons/search/?'+urlencode({'q':term,'type':'extension','sort':'users','page_size':40}))
+            for r in data.get('results',[]):
+                slug=r.get('slug','');aid='amo-'+str(r.get('id',''))
+                name=r.get('name') or {};desc=r.get('summary') or {}
+                if isinstance(name,dict):name=name.get('en-US') or next(iter(name.values()),'')
+                if isinstance(desc,dict):desc=desc.get('en-US') or next(iter(desc.values()),'')
+                name=clean(name);desc=clean(desc);url=r.get('url','');image=r.get('icon_url','')
+                if aid in seen or not re.fullmatch('[a-z0-9_-]+',slug) or len(desc)<35 or not name or not https(url,'addons.mozilla.org') or not https(image,'addons.mozilla.org') or v.BLOCK.search(name+' '+desc):continue
+                seen.add(aid);out.append(dict(id=aid,slug='firefox-'+slug,name=name[:85],description=desc[:1800],publisher=', '.join(a.get('name','') for a in r.get('authors',[]) if isinstance(a,dict)),platform='Firefox',source='Mozilla Add-ons',source_url=url,url=url,source_type='mozilla_addon',image=image,image_kind='official_app_artwork',category='Browser extension',kind='browser-extensions',discovered_at=v.DATE,score=100+int(r.get('average_daily_users') or 0)/100000))
+                if len(out)>=40:return out
+        except Exception as ex:print('WARN Mozilla Add-ons',term,str(ex)[:140])
+    return out
+def registry(existing):
+    import verticals as v
+    out=[];seen=set(existing)
+    for term in ('filesystem','database','search','automation','developer','browser'):
+        try:
+            data=get('https://registry.modelcontextprotocol.io/v0.1/servers?'+urlencode({'search':term,'limit':50}))
+            for row in data.get('servers',[]):
+                r=row.get('server') or {};name=r.get('name','');desc=clean(r.get('description'));repo=(r.get('repository') or {}).get('url','')
+                aid='mcp-registry-'+name.lower()
+                if aid in seen or not re.fullmatch(r'[\w.-]+/[\w.-]+',name) or len(desc)<35 or not https(repo) or v.BLOCK.search(name+' '+desc):continue
+                # Registry identity plus an explicitly supplied project repository; no inferred package URLs.
+                icons=r.get('icons') or [];image=next((a.get('src') for a in icons if isinstance(a,dict) and https(a.get('src')) and urlparse(a['src']).hostname in ('raw.githubusercontent.com','avatars.githubusercontent.com')),'')
+                if not image:continue
+                seen.add(aid);out.append(dict(id=aid,slug=v.slug(name)+'-registry',name=name[:85],description=desc[:1800],publisher=name.split('/')[0],platform='MCP / see setup',source='Official MCP Registry',source_url=repo,url=repo,source_type='mcp_registry',image=image,image_kind='official_app_artwork',category='MCP server',kind='mcp',discovered_at=v.DATE,score=90))
+                if len(out)>=40:return out
+        except Exception as ex:print('WARN MCP Registry',term,str(ex)[:140])
+    return out
+def huggingface(existing):
+    import verticals as v
+    out=[];seen=set(existing)
+    for sort in ('likes','lastModified'):
+        try:
+            for r in get('https://huggingface.co/api/spaces?'+urlencode({'sort':sort,'direction':-1,'limit':100,'full':'true'})):
+                ident=r.get('id','');aid='hf-'+ident.lower()
+                if aid in seen or not re.fullmatch(r'[\w.-]+/[\w.-]+',ident) or r.get('private') or r.get('gated') or r.get('disabled'):continue
+                url='https://huggingface.co/spaces/'+ident
+                meta=get('https://huggingface.co/api/spaces/'+ident)
+                card=meta.get('cardData') or {};name=clean(card.get('title') or ident.split('/')[-1]);desc=clean(card.get('short_description') or meta.get('description'))
+                image=card.get('thumbnail') or ''
+                if isinstance(image,str) and image.startswith('/'):image='https://huggingface.co'+image
+                if not https(image,'huggingface.co') or len(desc)<35 or v.BLOCK.search(name+' '+desc):continue
+                seen.add(aid);out.append(dict(id=aid,slug=v.slug(ident)+'-hf',name=name[:85],description=desc[:1800],publisher=ident.split('/')[0],platform='Web browser / hosted Space',source='Hugging Face Spaces',source_url=url,url=url,source_type='hf_space',image=image,image_kind='official_app_artwork',category='AI tool',kind='ai-tools',discovered_at=v.DATE,score=80))
+                if len(out)>=30:return out
+        except Exception as ex:print('WARN Hugging Face Spaces',sort,str(ex)[:140])
+    return out
+def apple_tv_apps(existing):
+    import verticals as v
+    out=[];seen=set(existing)
+    for country in ('us','gb','ca','au','fr','de'):
+        for term in ('apple tv streaming','tvos media player','apple tv education','apple tv fitness','apple tv music','apple tv weather'):
+            try:
+                for r in v.apple_search(term,country):
+                    aid='apple-'+str(r.get('trackId',''));name=clean(r.get('trackName'));desc=clean(r.get('description'));url=r.get('trackViewUrl','');image=r.get('artworkUrl512') or r.get('artworkUrl100') or ''
+                    if aid in seen or not aid[6:].isdigit() or not any('appletv' in str(x).lower().replace(' ','') for x in r.get('supportedDevices',[])) or str(r.get('primaryGenreId'))=='6014' or r.get('price',1)!=0 or len(desc)<70 or not name or not https(url,'apps.apple.com') or not v.safeurl(image,'image') or v.BLOCK.search(name+' '+desc[:500]):continue
+                    if str(r.get('contentAdvisoryRating','')).startswith(('17','18')):continue
+                    seen.add(aid);out.append(dict(id=aid,slug=v.slug(name)+'-'+aid[6:],name=name[:85],description=desc[:1800],publisher=r.get('sellerName',''),platform='Apple TV / tvOS',source='Apple App Store',source_url=url,url=url,source_type='apple_search',image=image,image_kind='official_app_artwork',category='TV app',kind='tv-apps',discovered_at=v.DATE,score=90,tv_verified=True))
+                    if len(out)>=30:return out
+            except Exception as ex:print('WARN Apple TV apps',term,str(ex)[:140])
+    return out
+def flathub_pc(existing):
+    """Independent Linux application catalog; use verified AppStream metadata."""
+    import agent as a
+    out=[];seen=set(existing)
+    try:
+        rows=get('https://flathub.org/api/v2/apps')
+        if isinstance(rows,dict):rows=rows.get('apps',[])
+        for r in rows:
+            ident=r.get('flatpakAppId') or r.get('app_id') or r.get('id') or ''
+            if not re.fullmatch(r'[\w-]+(?:\.[\w-]+){2,}',ident):continue
+            slug=a.slugify(r.get('name') or ident.split('.')[-1])
+            if not slug or slug in seen:continue
+            name=clean(r.get('name'));desc=clean(r.get('summary') or r.get('description'));icon=r.get('icon') or r.get('iconUrl') or ''
+            license_=r.get('projectLicense') or r.get('license') or ''
+            if not isinstance(license_,str) or not license_ or license_ in ('NOASSERTION','NONE','OTHER','LicenseRef-proprietary'):continue
+            if len(desc)<35 or not name or a.BLOCK_RE.search(name+' '+desc):continue
+            if not https(icon) or urlparse(icon).hostname not in ('dl.flathub.org','flathub.org'):continue
+            cats=r.get('categories') or []
+            if not isinstance(cats,list):cats=[]
+            if 'Game' in cats:continue
+            url='https://flathub.org/apps/'+ident
+            page=BeautifulSoup(fetch(url),'html.parser')
+            detail=clean(' '.join(x.get_text(' ',strip=True) for x in page.select('main p')))
+            if len(detail)<350:continue
+            seen.add(slug);out.append(dict(id=ident,slug=slug,name=name[:90],description=desc[:400],stars=0,last_release='',last_push='',license=license_,assets=['Flatpak application'],repo_url=url,release_url=url,topics=[str(x) for x in cats],category=a.category({'description':desc,'topics':[str(x) for x in cats]}),score=50,trends=[],selected_date=a.DATE,source_type='flathub',logo_url=icon,source_readme=detail[:4200]))
+            if len(out)>=100:break
+    except Exception as ex:print('WARN Flathub catalog',str(ex)[:180])
+    return out
