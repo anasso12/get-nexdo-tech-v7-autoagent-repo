@@ -59,7 +59,7 @@ jobs:
           legacy=Path('site/assets/downloads-v4.js').read_text()
           assert 'internalAppPage(card)' in gate
           assert '.nexdo-platform-grid .nexdo-platform-download' in gate
-          assert '.detail-aside[data-nexdo-source-card] a' in gate
+          assert '.detail-aside[data-nexdo-source-card] a' not in gate
           assert 'https://hub.hoprly.com/s?p=o0J6y2e3W0TU7Js' in gate
           assert 'locker.html?app=' not in gate
           assert 'navigate(url.href)' in legacy
