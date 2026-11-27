@@ -36,6 +36,12 @@ BADGES={
 }
 # Exact cross-platform identities confirmed against publisher/store listings.
 ANDROID_BY_APPLE_ID={
+ '6754059516':'busflow.traffic.puzzle',
+ '6759412341':'com.ea.gp.collegefbmobile',
+ '6453521926':'com.beside.beside',
+ '6741577068':'voice.ai.assistant',
+ '6743263009':'com.liberace.interviewpilot',
+ '6446230583':'com.apptech.chatbot',
  '6780891673':'com.cyphergames.royalsmash',
  '6818054527':'com.pg.slice',
  '6758393788':'com.wowoo.chatbot.chatplus',
@@ -386,6 +392,8 @@ def run():
         source=file.read_text(encoding='utf-8')
         apple_ids.extend(re.findall(r'https://apps\.apple\.com/[^"<> ]+/id(\d{6,15})',source))
     sites=resolve_apple_sites(apple_ids)
+    from mobile_website_fallback import resolve_websites
+    sites=resolve_websites(sites,matched | ANDROID_BY_APPLE_ID)
     counts=Counter();unresolved=[];report=[];changed=0
     for file in paths:
         old=file.read_text(encoding='utf-8')
@@ -402,6 +410,9 @@ def run():
             record=games[file.parent.name]
             area=soup.select_one('.v-detail');media=area.select_one('.v-detail-image');name=area.select_one('h1').get_text(' ',strip=True)
             options=game_options(record,sites,ANDROID_BY_APPLE_ID)
+            if not any(p=='website' for p,u in options) and not any(p=='android' for p,u in options):
+                previous=area.select_one('.nexdo-platform-grid a[data-platform="website"][href]')
+                if previous and valid_url(previous['href']):options.append(('website',previous['href']))
             built=build(soup,area,media,name,loc,options)
             if not built:raise RuntimeError('Missing game action '+name)
             for old in area.select('a.v-primary,a.v-btn'):old.decompose()
@@ -434,6 +445,7 @@ def run():
         'missing_second_download':len(unresolved),
         'examples_missing_second':unresolved[:80],
         'mobile_store_coverage':{'eligible_pages':sum(r['kind'] in ('mobile','games') and 'ios' in r['platforms'] for r in report),'both_stores':sum(r['kind'] in ('mobile','games') and {'ios','android'}.issubset(r['platforms']) for r in report),'missing_play':[r['path'] for r in report if r['kind'] in ('mobile','games') and 'ios' in r['platforms'] and 'android' not in r['platforms']]},
+        'mobile_second_action_coverage':{'eligible_pages':sum(r['kind'] in ('mobile','games') and 'ios' in r['platforms'] for r in report),'with_play_or_website':sum(r['kind'] in ('mobile','games') and 'ios' in r['platforms'] and bool({'android','website'}.intersection(r['platforms'])) for r in report),'website_fallback_only':[r['path'] for r in report if r['kind'] in ('mobile','games') and 'ios' in r['platforms'] and 'website' in r['platforms'] and 'android' not in r['platforms']],'missing_both':[r['path'] for r in report if r['kind'] in ('mobile','games') and 'ios' in r['platforms'] and not {'android','website'}.intersection(r['platforms'])]},
         'pages_detail':report},ensure_ascii=False,indent=2),encoding='utf-8')
     print('PLATFORM AUDIT: pages',len(report),'category',dict(counts),
           '>=2 true download platforms',sum(r['download_count']>=2 for r in report),
