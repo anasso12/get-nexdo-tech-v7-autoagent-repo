@@ -2,7 +2,7 @@ name: NEXDO — Daily Mobile, Games and Tools
 
 on:
   push:
-    paths: ['auto_agent/extra_catalog.py', 'auto_agent/verticals.py', 'auto_agent/normalize_site.py', '.github/workflows/verticals.yml', 'site/assets/site.css', 'site/assets/verticals.css', 'site/assets/mobile-nav.js', 'site/assets/download-gate.js', 'site/assets/locker-continue.js', 'site/assets/locker.css', 'site/assets/site.js', 'site/assets/verticals.js', 'site/assets/downloads-v4.js', 'site/locker.html', 'site/fr/locker.html', 'site/ar/locker.html', 'tests/verify-navigation-locker.cjs']
+    paths: ['auto_agent/extra_catalog.py', 'auto_agent/independent_sources.py', 'auto_agent/game_platforms.py', 'auto_agent/verticals.py', 'auto_agent/normalize_site.py', '.github/workflows/verticals.yml', 'site/assets/site.css', 'site/assets/verticals.css', 'site/assets/mobile-nav.js', 'site/assets/download-gate.js', 'site/assets/locker-continue.js', 'site/assets/locker.css', 'site/assets/site.js', 'site/assets/verticals.js', 'site/assets/downloads-v4.js', 'site/locker.html', 'site/fr/locker.html', 'site/ar/locker.html', 'tests/verify-navigation-locker.cjs']
   workflow_dispatch:
     inputs:
       mode:

@@ -34,8 +34,10 @@ def game_options(a,sites,packages):
         for k,u in KNOWN.get(id,{}).items():out.append((k,u))
         if id in packages and not any(k=='android' for k,u in out):out.append(('android','https://play.google.com/store/apps/details?id='+packages[id]))
         if sites.get(id) and not any(k=='website' for k,u in out):out.append(('website',sites[id]))
-    elif a.get('source_type')=='steam_store':
+    elif a.get('source_type') in ('steam_store','gog_store'):
         out.append(('publisher',url))
+    elif a.get('source_type')=='google_play':
+        out.append(('android',url))
     elif a.get('platform')=='Web browser':
         out.append(('browser',url))
         if urlparse(source).hostname=='github.com':out.append(('github',source))
@@ -50,7 +52,12 @@ def pc_candidates(existing):
     try:
         data=get('https://store.steampowered.com/api/featuredcategories?cc=us&l=english')
         ids=list(dict.fromkeys(x['id'] for key in ('top_sellers','new_releases','specials') for x in data.get(key,{}).get('items',[]) if x.get('id')))
-        for id in ids[:24]:
+        # Search free-to-play store listings as a separate Steam discovery route.
+        try:
+            search=BeautifulSoup(__import__('independent_sources').fetch('https://store.steampowered.com/search/?maxprice=free&category1=998&supportedlang=english&ndl=1'),'html.parser')
+            ids=list(dict.fromkeys(ids+[int(m.group(1)) for a in search.select('a[href*="/app/"]') if (m:=re.search(r'/app/(\d+)',a.get('href','')))]))
+        except Exception as ex:print('WARN Steam free search',str(ex)[:120])
+        for id in ids[:70]:
             if 'steam-'+str(id) in existing:continue
             try:
                 d=get('https://store.steampowered.com/api/appdetails?'+urlencode({'appids':id,'cc':'us','l':'english'})).get(str(id),{}).get('data',{})
