@@ -36,6 +36,25 @@ BADGES={
 }
 # Exact cross-platform identities confirmed against publisher/store listings.
 ANDROID_BY_APPLE_ID={
+ '329218549':'com.chess',
+ '512939461':'com.kiloo.subwaysurf',
+ '543186831':'com.miniclip.eightballpool',
+ '553834731':'com.king.candycrushsaga',
+ '638689075':'com.playrix.township',
+ '698255242':'com.robtopx.geometryjumplite',
+ '1193508329':'com.easybrain.sudoku.android',
+ '1232780281':'notion.id',
+ '1443446174':'com.youmusic.magictiles',
+ '1491101673':'cn.wps.moffice_eng',
+ '1545567989':'com.easybrain.number.puzzle.game',
+ '1606549505':'com.dreamgames.royalkingdom',
+ '1608870673':'app.nicegram',
+ '1621328561':'com.scopely.monopolygo',
+ '1658377526':'co.appnation.geniechat',
+ '1669007652':'com.scaleup.chatai',
+ '6746714949':'me.proton.android.lumo',
+ '6737597349':'com.deepseek.chat',
+ '6740909540':'tech.butterfly.app',
  '310633997':'com.whatsapp',   # WhatsApp
  '985746746':'com.discord',    # Discord
  '431946152':'com.roblox.client',  # Roblox
