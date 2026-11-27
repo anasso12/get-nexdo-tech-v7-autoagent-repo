@@ -43,7 +43,7 @@ for(const [file,url] of navCases){
  assert.equal(d.querySelectorAll('.site-category-dropdown .site-menu-extra-links a').length,9,file+' category links');
  assert.equal(d.querySelectorAll('.site-menu-footer a').length,1,file+' footer/legal link');
  assert.equal(d.querySelectorAll('.nexdo-global-links > a').length,3,file+' desktop primary');
- assert.equal(d.querySelectorAll('.nexdo-desktop-more-panel a').length,6,file+' desktop categories');
+ assert.equal(d.querySelectorAll('.nexdo-desktop-more-panel a').length,10,file+' desktop categories');
  assert(d.querySelector('.site-menu-links a[href$="/mobile/"]'),file+' missing Mobile');
  assert(d.querySelector('.site-menu-links a[href$="/games/"]'),file+' missing Games');
  const home=/^\/(fr|ar)\//.exec(url)?.[1];
@@ -51,6 +51,7 @@ for(const [file,url] of navCases){
  const homePath=expected[0]+'/';
  assert.equal(new URL(d.querySelector('header a.brand').href).pathname,homePath,file+' wrong home logo');
  for(const menu of ['.site-menu-links','.nexdo-global-links'])assert.deepEqual([...d.querySelectorAll(menu+' > a')].map(a=>new URL(a.href).pathname),['mobile/','games/','latest/'].map(p=>homePath+p),file+' wrong primary navigation');
+ for(const kind of ['wordpress-plugins','ai-tools','mcp','browser-extensions'])for(const menu of ['.site-category-dropdown','.nexdo-desktop-more-panel'])assert(d.querySelector(menu+' a[href$="/'+kind+'/"]'),file+' missing '+kind+' in '+menu);
  assert(d.querySelector('.site-category-dropdown a[href$="/developer-tools.html"]'),file+' missing Developer');
  assert(d.querySelector('.site-category-dropdown a[href$="/productivity-apps.html"]'),file+' missing Productivity');
  dom.window.close();
