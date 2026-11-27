@@ -308,6 +308,9 @@ def extra(soup,locale,record,kind):
 def run():
     from game_platforms import load_games, game_options
     games=load_games()
+    from mobile_store_match import resolve
+    matched=resolve()
+    ANDROID_BY_APPLE_ID.update(matched)
     paths=sorted(SITE.glob('**/apps/*/index.html'))
     records={}
     for kind in EXTRA_KINDS:
@@ -367,6 +370,7 @@ def run():
         'with_two_or_more_total_actions':sum(r['action_count']>=2 for r in report),
         'missing_second_download':len(unresolved),
         'examples_missing_second':unresolved[:80],
+        'mobile_store_coverage':{'eligible_pages':sum(r['kind'] in ('mobile','games') and 'ios' in r['platforms'] for r in report),'both_stores':sum(r['kind'] in ('mobile','games') and {'ios','android'}.issubset(r['platforms']) for r in report),'missing_play':[r['path'] for r in report if r['kind'] in ('mobile','games') and 'ios' in r['platforms'] and 'android' not in r['platforms']]},
         'pages_detail':report},ensure_ascii=False,indent=2),encoding='utf-8')
     print('PLATFORM AUDIT: pages',len(report),'category',dict(counts),
           '>=2 true download platforms',sum(r['download_count']>=2 for r in report),
