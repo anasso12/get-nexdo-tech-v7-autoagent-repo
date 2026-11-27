@@ -1,8 +1,8 @@
 {
-  "pages": 1227,
+  "pages": 1257,
   "by_category": {
     "ai-tools": 30,
-    "pc": 531,
+    "pc": 561,
     "browser-extensions": 30,
     "games": 276,
     "mcp": 30,
@@ -11,8 +11,8 @@
     "wordpress-plugins": 30
   },
   "with_two_or_more_downloads": 600,
-  "with_two_or_more_total_actions": 1080,
-  "missing_second_download": 627,
+  "with_two_or_more_total_actions": 1110,
+  "missing_second_download": 657,
   "examples_missing_second": [
     {
       "path": "ai-tools/apps/browser-use-browser-use-881458615/index.html",
@@ -139,6 +139,15 @@
       ]
     },
     {
+      "path": "apps/appports/index.html",
+      "app": "AppPorts AppPorts macOS app migration",
+      "real_downloads": 1,
+      "available": [
+        "publisher",
+        "github"
+      ]
+    },
+    {
       "path": "apps/archon/index.html",
       "app": "Archon Archon desktop download",
       "real_downloads": 1,
@@ -199,6 +208,15 @@
       ]
     },
     {
+      "path": "apps/bramble/index.html",
+      "app": "bramble bramble desktop download",
+      "real_downloads": 1,
+      "available": [
+        "publisher",
+        "github"
+      ]
+    },
+    {
       "path": "apps/cc-switch/index.html",
       "app": "cc-switch cc-switch download",
       "real_downloads": 1,
@@ -219,6 +237,15 @@
     {
       "path": "apps/clash-verge-rev/index.html",
       "app": "clash-verge-rev clash-verge-rev desktop client",
+      "real_downloads": 1,
+      "available": [
+        "publisher",
+        "github"
+      ]
+    },
+    {
+      "path": "apps/claude-code-agent-monitor/index.html",
+      "app": "Claude-Code-Agent-Monitor Claude-Code-Agent-Monitor desktop",
       "real_downloads": 1,
       "available": [
         "publisher",
@@ -685,33 +712,6 @@
     {
       "path": "apps/paradev/index.html",
       "app": "Paradev Paradev desktop download",
-      "real_downloads": 1,
-      "available": [
-        "publisher",
-        "github"
-      ]
-    },
-    {
-      "path": "apps/pi-desktop/index.html",
-      "app": "PI-Desktop PI-Desktop download",
-      "real_downloads": 1,
-      "available": [
-        "publisher",
-        "github"
-      ]
-    },
-    {
-      "path": "apps/picgo/index.html",
-      "app": "PicGo PicGo desktop download",
-      "real_downloads": 1,
-      "available": [
-        "publisher",
-        "github"
-      ]
-    },
-    {
-      "path": "apps/postbird/index.html",
-      "app": "postbird postbird download",
       "real_downloads": 1,
       "available": [
         "publisher",
@@ -1223,6 +1223,18 @@
       "action_count": 3
     },
     {
+      "path": "apps/appports/index.html",
+      "app": "AppPorts AppPorts macOS app migration",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "apps/archon/index.html",
       "app": "Archon Archon desktop download",
       "kind": "pc",
@@ -1355,6 +1367,18 @@
       "action_count": 2
     },
     {
+      "path": "apps/bramble/index.html",
+      "app": "bramble bramble desktop download",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "apps/brave-browser/index.html",
       "app": "Brave Browser",
       "kind": "pc",
@@ -1445,6 +1469,18 @@
     {
       "path": "apps/clash-verge-rev/index.html",
       "app": "clash-verge-rev clash-verge-rev desktop client",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "apps/claude-code-agent-monitor/index.html",
+      "app": "Claude-Code-Agent-Monitor Claude-Code-Agent-Monitor desktop",
       "kind": "pc",
       "locale": "en",
       "platforms": [
@@ -2657,6 +2693,18 @@
       "action_count": 3
     },
     {
+      "path": "apps/privacynotes-app/index.html",
+      "app": "PrivacyNotes.app PrivacyNotes.app desktop",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "apps/proton-vpn/index.html",
       "app": "Proton VPN",
       "kind": "pc",
@@ -2745,6 +2793,18 @@
     {
       "path": "apps/reflect-open/index.html",
       "app": "reflect-open reflect-open desktop",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "apps/rowel/index.html",
+      "app": "rowel Rowel download",
       "kind": "pc",
       "locale": "en",
       "platforms": [
@@ -2925,6 +2985,18 @@
       "action_count": 3
     },
     {
+      "path": "apps/tagspaces/index.html",
+      "app": "tagspaces tagspaces desktop guide",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "apps/tailscale/index.html",
       "app": "Tailscale",
       "kind": "pc",
@@ -2936,6 +3008,18 @@
       ],
       "download_count": 3,
       "action_count": 3
+    },
+    {
+      "path": "apps/tauon/index.html",
+      "app": "Tauon Tauon desktop music player",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "apps/tauri-ui/index.html",
@@ -2976,6 +3060,18 @@
     {
       "path": "apps/thclaws/index.html",
       "app": "thClaws thClaws download",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "apps/thoughtdag/index.html",
+      "app": "thoughtdag thoughtdag desktop app",
       "kind": "pc",
       "locale": "en",
       "platforms": [
@@ -3051,6 +3147,30 @@
     {
       "path": "apps/trilium/index.html",
       "app": "Trilium Trilium desktop",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "apps/twintaillauncher/index.html",
+      "app": "TwintailLauncher TwintailLauncher download",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "apps/uac-sni-spoofer-windows/index.html",
+      "app": "UAC-SNI-Spoofer-Windows UAC-SNI-Spoofer-Windows",
       "kind": "pc",
       "locale": "en",
       "platforms": [
@@ -3512,6 +3632,18 @@
       "action_count": 3
     },
     {
+      "path": "ar/apps/appports/index.html",
+      "app": "AppPorts AppPorts نقل تطبيقات ماك",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "ar/apps/archon/index.html",
       "app": "Archon تحميل برنامج Archon",
       "kind": "pc",
@@ -3644,6 +3776,18 @@
       "action_count": 2
     },
     {
+      "path": "ar/apps/bramble/index.html",
+      "app": "bramble تنزيل bramble لسطح المكتب",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "ar/apps/brave-browser/index.html",
       "app": "Brave Browser التحميل ودليل البرنامج",
       "kind": "pc",
@@ -3734,6 +3878,18 @@
     {
       "path": "ar/apps/clash-verge-rev/index.html",
       "app": "clash-verge-rev برنامج clash-verge-rev لسطح المكتب",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "ar/apps/claude-code-agent-monitor/index.html",
+      "app": "Claude-Code-Agent-Monitor Claude-Code-Agent-Monitor تحميل",
       "kind": "pc",
       "locale": "ar",
       "platforms": [
@@ -4946,6 +5102,18 @@
       "action_count": 3
     },
     {
+      "path": "ar/apps/privacynotes-app/index.html",
+      "app": "PrivacyNotes.app PrivacyNotes.app سطح المكتب",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "ar/apps/proton-vpn/index.html",
       "app": "Proton VPN التحميل ودليل البرنامج",
       "kind": "pc",
@@ -5034,6 +5202,18 @@
     {
       "path": "ar/apps/reflect-open/index.html",
       "app": "reflect-open reflect-open سطح المكتب",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "ar/apps/rowel/index.html",
+      "app": "rowel تحميل Rowel",
       "kind": "pc",
       "locale": "ar",
       "platforms": [
@@ -5214,6 +5394,18 @@
       "action_count": 3
     },
     {
+      "path": "ar/apps/tagspaces/index.html",
+      "app": "tagspaces دليل سطح المكتب tagspaces",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "ar/apps/tailscale/index.html",
       "app": "Tailscale التحميل ودليل البرنامج",
       "kind": "pc",
@@ -5225,6 +5417,18 @@
       ],
       "download_count": 3,
       "action_count": 3
+    },
+    {
+      "path": "ar/apps/tauon/index.html",
+      "app": "Tauon مشغل موسيقى Tauon",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "ar/apps/tauri-ui/index.html",
@@ -5265,6 +5469,18 @@
     {
       "path": "ar/apps/thclaws/index.html",
       "app": "thClaws تنزيل thClaws",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "ar/apps/thoughtdag/index.html",
+      "app": "thoughtdag تطبيق thoughtdag سطح المكتب",
       "kind": "pc",
       "locale": "ar",
       "platforms": [
@@ -5340,6 +5556,30 @@
     {
       "path": "ar/apps/trilium/index.html",
       "app": "Trilium تطبيق Trililium",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "ar/apps/twintaillauncher/index.html",
+      "app": "TwintailLauncher تنزيل TwintailLauncher",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "ar/apps/uac-sni-spoofer-windows/index.html",
+      "app": "UAC-SNI-Spoofer-Windows UAC-SNI-Spoofer-Windows",
       "kind": "pc",
       "locale": "ar",
       "platforms": [
@@ -8649,6 +8889,18 @@
       "action_count": 3
     },
     {
+      "path": "fr/apps/appports/index.html",
+      "app": "AppPorts AppPorts migration application macOS",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "fr/apps/archon/index.html",
       "app": "Archon Archon bureau télécharger",
       "kind": "pc",
@@ -8781,6 +9033,18 @@
       "action_count": 2
     },
     {
+      "path": "fr/apps/bramble/index.html",
+      "app": "bramble bramble application bureau",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "fr/apps/brave-browser/index.html",
       "app": "Brave Browser Téléchargement et guide",
       "kind": "pc",
@@ -8871,6 +9135,18 @@
     {
       "path": "fr/apps/clash-verge-rev/index.html",
       "app": "clash-verge-rev clash-verge-rev client bureau",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "fr/apps/claude-code-agent-monitor/index.html",
+      "app": "Claude-Code-Agent-Monitor Claude-Code-Agent-Monitor application bureau",
       "kind": "pc",
       "locale": "fr",
       "platforms": [
@@ -10083,6 +10359,18 @@
       "action_count": 3
     },
     {
+      "path": "fr/apps/privacynotes-app/index.html",
+      "app": "PrivacyNotes.app PrivacyNotes.app bureau",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "fr/apps/proton-vpn/index.html",
       "app": "Proton VPN Téléchargement et guide",
       "kind": "pc",
@@ -10171,6 +10459,18 @@
     {
       "path": "fr/apps/reflect-open/index.html",
       "app": "reflect-open reflect-open bureau",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "fr/apps/rowel/index.html",
+      "app": "rowel télécharger Rowel",
       "kind": "pc",
       "locale": "fr",
       "platforms": [
@@ -10351,6 +10651,18 @@
       "action_count": 3
     },
     {
+      "path": "fr/apps/tagspaces/index.html",
+      "app": "tagspaces guide bureau tagspaces",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "fr/apps/tailscale/index.html",
       "app": "Tailscale Téléchargement et guide",
       "kind": "pc",
@@ -10362,6 +10674,18 @@
       ],
       "download_count": 3,
       "action_count": 3
+    },
+    {
+      "path": "fr/apps/tauon/index.html",
+      "app": "Tauon lecteur de musique Tauon",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "fr/apps/tauri-ui/index.html",
@@ -10402,6 +10726,18 @@
     {
       "path": "fr/apps/thclaws/index.html",
       "app": "thClaws thClaws télécharger",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "fr/apps/thoughtdag/index.html",
+      "app": "thoughtdag thoughtdag application bureau",
       "kind": "pc",
       "locale": "fr",
       "platforms": [
@@ -10477,6 +10813,30 @@
     {
       "path": "fr/apps/trilium/index.html",
       "app": "Trilium Trilium bureau",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "fr/apps/twintaillauncher/index.html",
+      "app": "TwintailLauncher télécharger TwintailLauncher",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "fr/apps/uac-sni-spoofer-windows/index.html",
+      "app": "UAC-SNI-Spoofer-Windows UAC-SNI-Spoofer-Windows",
       "kind": "pc",
       "locale": "fr",
       "platforms": [

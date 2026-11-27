@@ -2023,7 +2023,37 @@
       "score": 71.283,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "develop"
+      "default_branch": "develop",
+      "logo_url": "https://raw.githubusercontent.com/tagspaces/tagspaces/develop/assets/icon.png",
+      "copy": {
+        "en": {
+          "title": "tagspaces Download & Desktop Guide | NEXDO",
+          "meta_description": "Download tagspaces, an offline open source document manager with tagging support. Read official installation steps and limitations.",
+          "keyword": "tagspaces desktop guide",
+          "summary": "TagSpaces is an offline, open source document manager designed for organizing, tagging, and managing local files. It operates completely offline without requiring cloud services, an internet connection, or vendor lock-in. Users can manage folders, take notes, create to-do lists, and view media files directly within the application interface.",
+          "benefits": "Organize local files securely without depending on cloud infrastructure or internet connectivity. Utilize built-in tools such as note-taking, a media player, and a tagging system to streamline document management.",
+          "install": "Retrieve the official package corresponding to your operating system from the official GitHub repository releases page. Execute the downloaded installer or package following standard desktop installation procedures for your platform.",
+          "limitations": "The application relies on local file structures and sidecar files or filename modifications for metadata storage, which may impact how files are viewed outside the application."
+        },
+        "fr": {
+          "title": "tagspaces Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez tagspaces, un gestionnaire de documents hors ligne open source avec prise en charge des balises. Consultez les étapes d'installation.",
+          "keyword": "guide bureau tagspaces",
+          "summary": "TagSpaces est un gestionnaire de documents hors ligne et open source conçu pour organiser, étiqueter et gérer les fichiers locaux. Il fonctionne entièrement hors ligne, sans nécessiter de services cloud, de connexion Internet ni de verrouillage fournisseur. Les utilisateurs peuvent parcourir les dossiers, prendre des notes, gérer des listes de tâches et lire des fichiers multimédias.",
+          "benefits": "Organisez vos fichiers locaux en toute sécurité sans dépendre d'une infrastructure cloud ou d'une connexion Internet. Profitez d'outils intégrés tels qu'un lecteur multimédia et un système d'étiquetage pour simplifier la gestion.",
+          "install": "Récupérez le paquet officiel correspondant à votre système d'exploitation depuis la page des versions du dépôt GitHub officiel. Exécutez le programme d'installation téléchargé en suivant les procédures habituelles de votre plateforme.",
+          "limitations": "L'application utilise des fichiers satellites ou modifie les noms de fichiers pour stocker les métadonnées, ce qui peut affecter la structure des fichiers en dehors du logiciel."
+        },
+        "ar": {
+          "title": "tagspaces تنزيل وسدادة سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل tagspaces، مدير المستندات المحلي والمفتوح المصدر مع دعم الوسوم. اقرأ خطوات التثبيت الرسمية.",
+          "keyword": "دليل سطح المكتب tagspaces",
+          "summary": "تغسبيس هو مدير مستندات محلي ومفتوح المصدر مخصص لتنظيم الوسوم وإدارة الملفات المحلية. يعمل البرنامج بشكل كامل دون اتصال بالإنترنت، ودون الحاجة إلى خدمات سحابية أو ارتباط بمزود معين. يمكن للمستخدمين إدارة المجلدات، تدوين الملاحظات، إنشاء قوائم المهام، وتشغيل الوسائط مباشرة داخل واجهة التطبيق.",
+          "benefits": "تنظيم الملفات المحلية بأمان دون الاعتماد على البنية التحتية السحابية أو الاتصال بالإنترنت. الاستفادة من الأدوات المضمنة مثل تدوين الملاحظات ومشغل الوسائط ونظام الوسوم لتسهيل إدارة المستندات.",
+          "install": "احصل على الحزمة الرسمية المتوافقة مع نظام تشغيلك من صفحة الإصدارات في مستودع GitHub الرسمي. قم بتنفيذ مثبت الملفات المنزّل وفقاً لإجراءات التثبيت القياسية لسطح المكتب الخاصة بنظامك.",
+          "limitations": "يعتمد التطبيق على بنية الملفات المحلية وملفات الوسوم المساعدة أو تعديل أسماء الملفات لتخزين البيانات الوصفية، مما قد يؤثر على طريقة عرض الملفات خارج التطبيق."
+        }
+      }
     },
     {
       "id": "fwdai/rowel",
@@ -2072,7 +2102,37 @@
       "score": 71.013,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/fwdai/rowel/main/src-tauri/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "Rowel Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Rowel, the offline secrets and password manager for desktop. Access open-source installation steps and local encryption features for your data.",
+          "keyword": "Rowel download",
+          "summary": "Rowel is a local-first, open-source secrets and password manager designed to keep sensitive data in an encrypted offline vault on your own devices. It allows users to store passwords, SSH keys, API tokens, and environment files without requiring a central server or mandatory account. Additionally, the software supports AI agent integrations and optional user-managed cloud synchronization.",
+          "benefits": "Provides offline access to credentials and encryption keys on local storage without subscriptions or cloud accounts. Integrates developer-focused items like SSH keys and .env files directly into the vault structure.",
+          "install": "Download the official release installer for your operating system directly from the GitHub repository releases. Complete the initial setup by launching the application, choosing a start option, and setting a master password.",
+          "limitations": "Requires manual configuration for optional cross-device cloud synchronization. Features depend on proper local system security and biometric authentication setups."
+        },
+        "fr": {
+          "title": "Télécharger Rowel et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Rowel, le gestionnaire de mots de passe et de secrets hors ligne pour bureau. Consultez les étapes d'installation open-source et locales.",
+          "keyword": "télécharger Rowel",
+          "summary": "Rowel est un gestionnaire de mots de passe et de secrets open-source fonctionnant en mode local, conçu pour stocker des données sensibles dans un coffre-fort chiffré. Il permet de conserver des clés SSH, des identifiants et des fichiers d'environnement sans nécessiter de compte centralisé. Le logiciel prend également en charge une synchronisation cloud facultative et gérée par l'utilisateur.",
+          "benefits": "Permet de stocker et de gérer des identifiants localement sur votre disque sans abonnement obligatoire. Offre des types d'éléments adaptés aux développeurs tels que les clés SSH et les fichiers .env.",
+          "install": "Téléchargez l'installateur officiel correspondant à votre système d'exploitation depuis les versions du dépôt GitHub. Lancez l'application installée pour configurer votre mot de passe principal et démarrer l'utilisation.",
+          "limitations": "La synchronisation entre plusieurs appareils requiert une configuration manuelle facultative du stockage cloud. L'application dépend de la sécurité de votre appareil local."
+        },
+        "ar": {
+          "title": "تحميل برنامج Rowel ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Rowel، مدير كلمات المرور والأسرار المحلي لسطح المكتب. استعرض خطوات التثبيت من المستودع الرسمي وميزات الأمان دون اتصال.",
+          "keyword": "تحميل Rowel",
+          "summary": "برنامج Rowel هو مدير كلمات مرور وأسرار مفتوح المصدر يعتمد على التخزين المحلي، ومصمم للاحتفاظ بالبيانات الحساسة في خزنة مشفرة على أجهزتك الخاصة. يتيح للمستخدمين تخزين بيانات الاعتماد ومفاتيح SSH وملفات البيئة دون الحاجة إلى حساب مركزي أو خادم خارجي. كما يدعم البرنامج التكامل مع وكلاء الذكاء الاصطناعي ومزامنة سحابية اختيارية.",
+          "benefits": "يوفر تخزينا محليا للملفات والأسرار المشفرة دون اشتراكات أو حسابات إجبارية. يتضمن أنواع عناصر مخصصة للمطورين مثل مفاتيح SSH وملفات التكوين.",
+          "install": "قم بتنزيل حزمة التثبيت الرسمية لنظام تشغيلك مباشرة من إصدارات مستودع جيثب. افتح التطبيق بعد التثبيت لإنشاء كلمة مرور رئيسية وبدء استخدام الخزنة.",
+          "limitations": "تتطلب المزامنة بين الأجهزة إعدادا يدويا لخدمة التخزين السحابي الخاصة بك. تعتمد الأمان الأساسي على سلامة جهازك المحلي ومصادقتك."
+        }
+      }
     },
     {
       "id": "Taiko2k/Tauon",
@@ -2108,7 +2168,37 @@
       "score": 70.622,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/Taiko2k/Tauon/master/src/tauon/assets/svg/app-icon.svg",
+      "copy": {
+        "en": {
+          "title": "Tauon Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Tauon desktop music player for macOS and Windows. Stream from local files, Plex, or Jellyfin with gapless playback support.",
+          "keyword": "Tauon desktop music player",
+          "summary": "Tauon is a streamlined desktop music player designed for organizing and listening to audio collections. It offers support for common codecs like FLAC, CUE sheets, and tracker files, alongside streaming capabilities for Plex, Jellyfin, and Airsonic servers. Users can also take advantage of gapless playback, drag-and-drop functionality, and Milkdrop visualizations.",
+          "benefits": "Users can enjoy a responsive interface featuring automatic theming and custom widgets. The application also supports extracting music archives and importing downloads in a single click.",
+          "install": "Obtain the official Tauon-signed.dmg file for macOS or the TauonMusicBox-windows-installer.exe file for Windows directly from the GitHub releases repository. Linux users can install the application via Flathub or official Arch Linux packages.",
+          "limitations": "Flatpak installations require additional steps due to sandboxing constraints. Some features rely on third-party integrations or servers like Plex and Jellyfin."
+        },
+        "fr": {
+          "title": "Télécharger Tauon et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez le lecteur de musique Tauon pour macOS et Windows. Écoutez vos fichiers locaux et diffusez depuis Plex ou Jellyfin.",
+          "keyword": "lecteur de musique Tauon",
+          "summary": "Tauon est un lecteur de musique de bureau épuré conçu pour gérer et écouter des collections audio. Il prend en charge les codecs courants tels que le format FLAC, les fichiers CUE et les modules tracker, tout en permettant la diffusion depuis des serveurs Plex, Jellyfin et Airsonic. L'application inclut également la lecture sans blanc et la prise en charge des visualisations Milkdrop.",
+          "benefits": "L'interface réactive propose des thèmes automatiques et des widgets personnalisables. Les utilisateurs peuvent également extraire des archives et importer des musiques en un seul clic.",
+          "install": "Récupérez le fichier d'installation officiel pour macOS (Tauon-signed.dmg) ou Windows (TauonMusicBox-windows-installer.exe) depuis le dépôt des versions sur GitHub. Les utilisateurs Linux peuvent procéder à l'installation via Flathub ou les paquets Arch Linux officiels.",
+          "limitations": "Les installations via Flatpak nécessitent des étapes supplémentaires en raison de la mise en bac à sable. Certaines fonctions dépendent de serveurs distants ou de configurations tierces."
+        },
+        "ar": {
+          "title": "تنزيل مشغل الموسيقى Tauon ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل مشغل موسيقى سطح المكتب Tauon لأنظمة macOS وWindows. استمتع بتشغيل الملفات والتدفق من خوادم Plex أو Jellyfin.",
+          "keyword": "مشغل موسيقى Tauon",
+          "summary": "Tauon هو مشغل موسيقى لسطح المكتب مصمم لتنظيم وتشغيل المجموعات الصوتية بكفاءة. يدعم المشغل تنسيقات الملفات الشائعة مثل FLAC وملفات CUE، بالإضافة إلى إمكانية بث الموسيقى من خوادم Plex أو Jellyfin أو Airsonic. كما يتضمن الدعم للتشغيل المتصل وسحب وإفلات الملفات وتصورات Milkdrop.",
+          "benefits": "يتميز البرنامج بواجهة مستجيبة تحتوي على سمات تلقائية وعجائب مخصصة. يتيح للمستخدمين استخراج أرشيفات الموسيقى واستيراد التنزيلات بنقرة واحدة.",
+          "install": "احصل على ملف تثبيت Tauon-signed.dmg لنظام macOS أو ملف TauonMusicBox-windows-installer.exe لنظام Windows مباشرة من مستودع الإصدارات الرسمي على GitHub. يمكن لمستخدمي لينكس التثبيت عبر Flathub أو حزم Arch Linux الرسمية.",
+          "limitations": "تتطلب عمليات التثبيت باستخدام Flatpak خطوات إضافية بسبب قيود العزل. تعتمد بعض الميزات على تكاملات خارجية أو خوادم وسائط."
+        }
+      }
     },
     {
       "id": "Wangnov/Codex-App-Manager",
@@ -2228,7 +2318,37 @@
       "score": 70.11,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/LifetimeLabsHQ/PrivacyNotes.app/main/assets/icon.svg",
+      "copy": {
+        "en": {
+          "title": "PrivacyNotes.app Download & Desktop Guide | NEXDO",
+          "meta_description": "Download PrivacyNotes.app for secure desktop note-taking, tasks, and files. Learn installation steps and self-custody encryption details.",
+          "keyword": "PrivacyNotes.app desktop",
+          "summary": "PrivacyNotes.app is a desktop application designed for end-to-end encrypted notes, tasks, files, passwords, journals, and bookmarks. Authentication relies on a 12-word BIP-39 phrase rather than a traditional email and password combination, eliminating standard account creation. The application uses encryption technologies including XChaCha20-Poly1305, HKDF-SHA256, and Ed25519 to secure data.",
+          "benefits": "Data is encrypted directly on your device before transmission or storage. The published client source code and threat model allow users to inspect the underlying encryption implementation.",
+          "install": "Download the appropriate installer package, such as the .exe, .dmg, .AppImage, or .deb file, directly from the official GitHub repository releases. Complete the installation following standard desktop setup procedures.",
+          "limitations": "Self-custody relies entirely on your 12-word phrase, meaning data recovery is impossible if the phrase is lost. Alternative login methods like passkeys or third-party sign-ins introduce different custodial exception rules."
+        },
+        "fr": {
+          "title": "PrivacyNotes.app : Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez PrivacyNotes.app pour gérer vos notes, tâches et fichiers chiffrés. Consultez les étapes d'installation et les consignes de sécurité.",
+          "keyword": "PrivacyNotes.app bureau",
+          "summary": "PrivacyNotes.app est une application de bureau conçue pour les notes, tâches, fichiers, mots de passe, journaux et signets chiffrés de bout en bout. L'authentification repose sur une phrase BIP-39 de 12 mots au lieu d'un compte e-mail et d'un mot de passe traditionnels. L'outil utilise des mécanismes de chiffrement tels que XChaCha20-Poly1305, HKDF-SHA256 et Ed25519 pour protéger les données.",
+          "benefits": "Les données sont chiffrées directement sur votre appareil avant le stockage ou le transfert. Le code source client publié et le modèle de menace permettent de vérifier le fonctionnement du chiffrement.",
+          "install": "Téléchargez le paquet d'installation adapté, tel que le fichier .exe, .dmg, .AppImage ou .deb, directement depuis les versions officielles du dépôt GitHub. Exécutez ensuite le fichier pour finaliser l'installation sur votre système.",
+          "limitations": "L'auto-garde repose entièrement sur votre phrase de 12 mots, ce qui signifie qu'aucune récupération n'est possible en cas de perte. Les méthodes de connexion alternatives introduisent des exceptions de gestion différentes."
+        },
+        "ar": {
+          "title": "تنزيل PrivacyNotes.app ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق PrivacyNotes.app للملاحظات والمهام والملفات المشفرة. تعرف على خطوات التثبيت وتفاصيل الأمان.",
+          "keyword": "PrivacyNotes.app سطح المكتب",
+          "summary": "تطبيق PrivacyNotes.app هو برنامج سطح مكتب مخصص للملاحظات والمهام والملفات وكلمات المرور واليوميات والإشارات المرجعية المشفرة من طرف إلى طرف. تعتمد المصادقة على عبارة BIP-39 مكونة من 12 كلمة بدلاً من البريد الإلكتروني التقليدي وكلمة المرور، مما يلغي الحاجة لإنشاء حساب تقليدي. يستخدم التطبيق تقنيات تشفير تشمل XChaCha20-Poly1305 وHKDF-SHA256 وEd25519 لتأمين البيانات.",
+          "benefits": "يتم تشفير البيانات مباشرة على جهازك قبل نقلها أو تخزينها. يتيح كود المصدر المنشور ونموذج التهديدات للمستخدمين فحص تطبيق التشفير الأساسي.",
+          "install": "قم بتنزيل حزمة المثبت المناسبة، مثل ملف .exe أو .dmg أو .AppImage أو .deb، مباشرة من إصدارات مستودع GitHub الرسمي. أتمم عملية التثبيت باتباع خطوات الإعداد القياسية لسطح المكتب.",
+          "limitations": "تعتمد الحضانة الذاتية بالكامل على عبارتك المكونة من 12 كلمة، مما يعني استحالة استعادة البيانات في حال ضياع العبارة. طرق تسجيل الدخول البديلة تقدم استثناءات مختلفة للوصول الحسابي."
+        }
+      }
     },
     {
       "id": "hoangsonww/Claude-Code-Agent-Monitor",
@@ -2273,7 +2393,37 @@
       "score": 69.523,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/hoangsonww/Claude-Code-Agent-Monitor/master/desktop/assets/icon.png",
+      "copy": {
+        "en": {
+          "title": "Claude-Code-Agent-Monitor Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Claude-Code-Agent-Monitor for desktop. Track sessions, agent activity, and token usage locally with this real-time monitoring dashboard.",
+          "keyword": "Claude-Code-Agent-Monitor desktop",
+          "summary": "Claude-Code-Agent-Monitor is a local-first control room and monitoring dashboard designed for AI coding agents like Claude Code, Cursor, and Codex. Built with SQLite3, Node.js, and React, it tracks sessions, agent activity, tool usage, and subagent orchestration in real time. The software combines native hooks with provider-aware transcript discovery to deliver a searchable operational record.",
+          "benefits": "Users can inspect parent-child agent trees, token usage, cost estimates, and workflow analytics from a unified interface. The application also supports running and resuming agents directly alongside configuration visibility for rules, hooks, and MCP servers.",
+          "install": "Download the official desktop application packages directly from the GitHub releases page. Install the appropriate binaries or use source installation requirements such as Node.js and npm to set up the environment.",
+          "limitations": "Ensure usage cost snapshots are captured and kept private prior to upgrades, as session identifiers and ownership metadata are stored locally."
+        },
+        "fr": {
+          "title": "Télécharger Claude-Code-Agent-Monitor | Guide Bureau",
+          "meta_description": "Téléchargez l'application de bureau Claude-Code-Agent-Monitor. Suivez les sessions d'agents et l'utilisation des jetons en temps réel.",
+          "keyword": "Claude-Code-Agent-Monitor application bureau",
+          "summary": "Claude-Code-Agent-Monitor est un tableau de bord de surveillance local conçu pour les agents de codage IA tels que Claude Code, Cursor et Codex. Construit avec SQLite3, Node.js et React, il suit les sessions, l'activité des agents et l'utilisation des outils en temps réel. Le logiciel combine des hooks natifs et la découverte de transcriptions pour fournir un enregistrement opérationnel consultable.",
+          "benefits": "Les utilisateurs peuvent inspecter les arborescences d'agents, l'utilisation des jetons, les estimations de coûts et l'analytique des flux de travail à partir d'une interface unifiée. L'application permet également de lancer et de reprendre des agents tout en offrant une visibilité sur les configurations.",
+          "install": "Téléchargez les paquets d'applications de bureau officiels directement depuis la page des versions GitHub. Suivez les instructions du dépôt pour configurer l'environnement d'exécution requis avec Node.js et npm.",
+          "limitations": "Veillez à capturer et à conserver en toute confidentialité les instantanés de coûts avant d'effectuer des mises à niveau, car ces fichiers contiennent des identifiants de session."
+        },
+        "ar": {
+          "title": "تحميل Claude-Code-Agent-Monitor دليل سطح المكتب",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب Claude-Code-Agent-Monitor لتتبع الجلسات ونشاط وكلاء الذكاء الاصطناعي محلياً.",
+          "keyword": "Claude-Code-Agent-Monitor تحميل",
+          "summary": "تطبيق Claude-Code-Agent-Monitor هو لوحة تحكم ومراقبة محلية مخصصة لوكلاء البرمجة بالذكاء الاصطناعي مثل Claude Code و Cursor و Codex. تم بناء التطبيق باستخدام SQLite3 و Node.js و React لتتبع الجلسات ونشاط الوكلاء واستخدام الأدوات في الوقت الفعلي. يجمع البرنامج بين الخطافات الأصلية واكتشاف النصوص لتقديم سجل تشغيلي قابل للبحث.",
+          "benefits": "يمكن للمستخدمين فحص أشجار الوكلاء التابعة، واستخدام الرموز، وتكاليف الاستخدام، وتحليلات سير العمل من واجهة موحدة. يدعم التطبيق أيضاً تشغيل واستئناف الوكلاء بجانب استعراض إعدادات الخوادم والملفات التعريفية.",
+          "install": "قم بتنزيل حزم تطبيقات سطح المكتب الرسمية مباشرة من صفحة إصدارات جيت هب. استخدم متطلبات التثبيت الرسمية مثل Node.js و npm لإعداد بيئة العمل المحلية.",
+          "limitations": "تأكد من التقاط والاحتفاظ بلقطات تكلفة الاستخدام بشكل خاص قبل إجراء التحديثات، نظراً لاحتواء الملفات على معرفات الجلسات وبيانات الملكية."
+        }
+      }
     },
     {
       "id": "wzh4869/AppPorts",
@@ -2305,7 +2455,37 @@
       "score": 69.409,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/wzh4869/AppPorts/main/User_docs/docs/public/logo.png",
+      "copy": {
+        "en": {
+          "title": "AppPorts Download & Desktop Guide | NEXDO",
+          "meta_description": "Download AppPorts for macOS to migrate large applications and data to external storage while keeping local disk space free using stub portals.",
+          "keyword": "AppPorts macOS app migration",
+          "summary": "AppPorts is a macOS utility designed to help users move large applications, app data, and tool directories to external storage devices. It functions by transferring the application contents while maintaining functionality so that software can still be opened as usual via Finder or the Dock. The utility uses stub portals and APFS mount migrations to preserve original application signatures and save local disk space.",
+          "benefits": "Users can reclaim valuable local disk space on their Mac computers by relocating large tools and data libraries to external drives. Migrated applications remain accessible and launchable just like locally installed software when the external storage is connected.",
+          "install": "Obtain the latest AppPorts release directly from the official GitHub repository releases page. Download the provided DMG asset file to install the utility on your compatible macOS system.",
+          "limitations": "The success and specific method of migration depend heavily on the target app, current macOS version, and local storage conditions. External storage devices must remain connected in order to run and access the migrated applications."
+        },
+        "fr": {
+          "title": "AppPorts Guide de Téléchargement et Bureau | NEXDO",
+          "meta_description": "Téléchargez AppPorts pour macOS afin de migrer vos applications volumineuses vers un stockage externe et libérer de l'espace disque local.",
+          "keyword": "AppPorts migration application macOS",
+          "summary": "AppPorts est un utilitaire macOS conçu pour transférer de grandes applications et répertoires de données vers un stockage externe tout en récupérant de l'espace disque. L'outil maintient un accès fluide aux applications migrées qui continuent de s'ouvrir normalement depuis le Finder ou le Dock. Il s'appuie sur des portails factices et des méthodes de montage APFS pour préserver les signatures d'origine.",
+          "benefits": "Cet outil permet de libérer de l'espace de stockage interne sur les ordinateurs Mac en déplaçant les bibliothèques volumineuses vers des disques externes. Les applications conservent leur comportement habituel et se lancent directement dès que le stockage externe est branché.",
+          "install": "Téléchargez la dernière version d'AppPorts depuis la page officielle des versions du dépôt GitHub. Récupérez le fichier image disque DMG correspondant pour procéder à l'installation sur votre système macOS.",
+          "limitations": "La méthode de migration varie selon l'application, la version de macOS et l'état du stockage. Le stockage externe doit impérativement être connecté pour utiliser les applications déplacées."
+        },
+        "ar": {
+          "title": "AppPorts Download & Desktop Guide | NEXDO",
+          "meta_description": "قم بتنزيل برنامج AppPorts لنظام ماك أو إس لنقل التطبيقات والبيانات الكبيرة إلى وحدة تخزين خارجية وتوفير مساحة القرص المحلي.",
+          "keyword": "AppPorts نقل تطبيقات ماك",
+          "summary": "تطبيق AppPorts هو أداة مخصصة لنظام ماك أو إس لمساعدة المستخدمين على نقل التطبيقات الكبيرة ومجلدات البيانات إلى وسائط تخزين خارجية. تقوم الأداة بنقل محتويات التطبيق مع الحفاظ على إمكانية فتحه وتشغيله بشكل طبيعي من خلال نظام التشغيل. تعتمد الأداة على إنشاء روابط ومسارات مخصصة للحفاظ على توقيع التطبيق الأصلي وتوفير مساحة القرص الداخلي.",
+          "benefits": "يساعد البرنامج المستخدمين على استعادة مساحة التخزين الداخلية القيمة عن طريق نقل الأدوات والمكتبات الضخمة إلى محركات أقراص خارجية. تظل التطبيقات المنقولة قابلة للتشغيل والوصول إليها تماماً مثل التطبيقات المثبتة محلياً عند توصيل التخزين الخارجي.",
+          "install": "يمكنك الحصول على أحدث إصدار من برنامج AppPorts مباشرة من صفحة الإصدارات الرسمية على مستودع جيت هب. قم بتنزيل ملف الأصول بصيغة DMG لتثبيت الأداة على جهاز ماك المتوافق.",
+          "limitations": "تعتمد طريقة النجاح والترحيل بشكل أساسي على التطبيق المستهدف وإصدار نظام التشغيل وحالة التخزين. يجب أن يظل القرص الخارجي متصلاً لكي تعمل التطبيقات المنقولة بشكل صحيح."
+        }
+      }
     },
     {
       "id": "bramble-sh/bramble",
@@ -2343,7 +2523,37 @@
       "score": 69.382,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/bramble-sh/bramble/main/icon/web/icon-512.png",
+      "copy": {
+        "en": {
+          "title": "bramble Download & Desktop Guide | NEXDO",
+          "meta_description": "Download bramble desktop for macOS and Linux. Manage passwords locally with direct device-to-device sync and no servers.",
+          "keyword": "bramble desktop download",
+          "summary": "Bramble is a local-first password manager featuring direct device-to-device synchronization without relying on an external server. It keeps your data encrypted locally and lets you sync across your devices via peer-to-peer connections. The desktop application provides a global quick-access panel, an always-on sync hub, and scheduled backups.",
+          "benefits": "Your passwords are encrypted on your own device and never stored on a centralized company server. A single Rust cryptographic core powers encryption, decryption, and key derivation across supported platforms.",
+          "install": "Obtain official repository releases for macOS and Linux directly from the official project website or GitHub release pages. Ensure you select the appropriate package format for your operating system distribution.",
+          "limitations": "Since no external servers store your vault, you are solely responsible for exporting and securing your own manual or scheduled backups."
+        },
+        "fr": {
+          "title": "Télécharger bramble pour Bureau | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau bramble pour macOS et Linux. Gestionnaire de mots de passe local avec synchronisation pair-à-pair.",
+          "keyword": "bramble application bureau",
+          "summary": "Bramble est un gestionnaire de mots de passe décentralisé qui propose une synchronisation directe de l'appareil à l'appareil sans serveur tiers. Il conserve les données chiffrées localement sur votre disque et s'appuie sur un noyau cryptographique en Rust. La version de bureau intègre un panneau d'accès rapide, un centre de synchronisation et des sauvegardes planifiées.",
+          "benefits": "Aucun compte centralisé n'est requis, ce qui élimine les risques de fuite de données sur un serveur distant. Vos informations restent sous votre contrôle exclusif grâce à des connexions chiffrées de bout en bout.",
+          "install": "Téléchargez les paquets de bureau officiels pour macOS et Linux depuis le site web du projet ou la page des versions GitHub. Vérifiez que vous choisissez le format compatible avec votre environnement système.",
+          "limitations": "L'absence de stockage sur le cloud signifie que la responsabilité des sauvegardes chiffrées vous incombe entièrement."
+        },
+        "ar": {
+          "title": "تنزيل bramble للデスクトップ | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب bramble لنظامي التشغيل macOS وLinux. مدير كلمات مرور محلي بالكامل مع مزامنة مباشرة.",
+          "keyword": "تنزيل bramble لسطح المكتب",
+          "summary": "برامبل هو مدير كلمات مرور يعتمد على الجهاز المحلي مع مزامنة مباشرة بين الأجهزة دون الحاجة إلى خادم خارجي. يحافظ على تشفير بياناتك محليًا ويتيح لك مزامنتها عبر اتصال مباشر من نظير إلى نظير. يقدم تطبيق سطح المكتب لوحة وصول سريع عالمية ومحور مزامنة مستمر.",
+          "benefits": "لا يتم تخزين كلمات المرور الخاصة بك على أي خادم، مما يمنع الحاجة إلى إنشاء حساب أو التعرض لتسريبات الشركة. يتم تشفير كافة العمليات الحسابية بواسطة نواة تشفير واحدة مكتوبة بلغة Rust.",
+          "install": "احصل على إصدارات المستودع الرسمية لنظامي التشغيل macOS وLinux مباشرة من موقع المشروع أو صفحات إصدارات GitHub. تأكد من تنزيل الحزمة الملائمة لتوزيعة نظام التشغيل لديك.",
+          "limitations": "نظرًا لعدم وجود خادم يحفظ نسخة احتياطية من بياناتك، فأنت وحدك المسؤول عن تصدير وتأمين النسخ الاحتياطية الخاصة بك."
+        }
+      }
     },
     {
       "id": "Floxu1/UAC-SNI-Spoofer-Windows",
@@ -2377,7 +2587,36 @@
       "trends": [],
       "selected_date": "2026-11-27",
       "default_branch": "main",
-      "logo_url": "https://raw.githubusercontent.com/Floxu1/UAC-SNI-Spoofer-Windows/main/assets/icon.png"
+      "logo_url": "https://raw.githubusercontent.com/Floxu1/UAC-SNI-Spoofer-Windows/main/assets/icon.png",
+      "copy": {
+        "en": {
+          "title": "UAC-SNI-Spoofer-Windows Download & Desktop Guide | NEXDO",
+          "meta_description": "Download UAC-SNI-Spoofer-Windows, a desktop utility for SNI spoofing, Xray integration, and live system proxy control on Windows systems.",
+          "keyword": "UAC-SNI-Spoofer-Windows",
+          "summary": "UAC-SNI-Spoofer-Windows is a desktop software application designed for SNI spoofing and smart network routing on Windows. It features Xray integration, country-based configurations, and live system proxy control capabilities.",
+          "benefits": "Provides dual-engine tunnel options and automatic system proxy management with safe restoration. Includes mobile gateway features and dedicated routing profiles for different network providers.",
+          "install": "Download the official UAC-Spoofer-Windows-Setup.msi installer directly from the GitHub repository releases. Follow the on-screen setup instructions to complete installation on your Windows desktop.",
+          "limitations": "Requires valid configuration setups and proper network environment inputs to function as intended."
+        },
+        "fr": {
+          "title": "UAC-SNI-Spoofer-Windows Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez UAC-SNI-Spoofer-Windows, un outil de bureau pour l'usurpation SNI, l'intégration Xray et le contrôle du proxy système.",
+          "keyword": "UAC-SNI-Spoofer-Windows",
+          "summary": "UAC-SNI-Spoofer-Windows est une application de bureau conçue pour l'usurpation SNI et le routage réseau intelligent sur Windows. Elle intègre des fonctionnalités Xray, des configurations par pays et un contrôle en direct du proxy système.",
+          "benefits": "Offre des options de tunnel à double moteur et une gestion automatique du proxy système avec restauration sécurisée. Intègre des profils de routage dédiés selon l'opérateur.",
+          "install": "Téléchargez le programme d'installation officiel UAC-Spoofer-Windows-Setup.msi depuis les versions du dépôt GitHub. Suivez les instructions de configuration pour terminer l'installation.",
+          "limitations": "Nécessite des configurations valides et des paramètres réseau adaptés pour fonctionner correctement."
+        },
+        "ar": {
+          "title": "UAC-SNI-Spoofer-Windows Download & Desktop Guide | NEXDO",
+          "meta_description": "قم بتنزيل UAC-SNI-Spoofer-Windows، وهو تطبيق سطح مكتب لمحاكاة SNI وتكامل Xray والتحكم في وكيل النظام على نظام ويندوز.",
+          "keyword": "UAC-SNI-Spoofer-Windows",
+          "summary": "تطبيق UAC-SNI-Spoofer-Windows هو برنامج لسطح المكتب مخصص لمحاكاة SNI والتوجيه الذكي للشبكات على ويندوز. يتضمن تكامل Xray وتكوينات تعتمد على البلدان والتحكم المباشر في وكيل النظام.",
+          "benefits": "يوفر خيارات نفق مزدوجة المحرك وإدارة تلقائية لوكيل النظام مع الاستعادة الآمنة. يتضمن ملفات تعريف توجيه مخصصة لمشغلي الشبكات المختلفة.",
+          "install": "قم بتنزيل مثبت UAC-Spoofer-Windows-Setup.msi الرسمي مباشرة من إصدارات مستودع GitHub. اتبع خطوات الإعداد على الشاشة لإكمال التثبيت على سطح مكتب ويندوز.",
+          "limitations": "يتطلب إعدادات تكوين صحيحة و مدخلات بيئة شبكة مناسبة ليعمل بالشكل المطلوب."
+        }
+      }
     },
     {
       "id": "EXXETA/exxperts",
@@ -2496,7 +2735,37 @@
       "score": 68.045,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/chenxiachan/thoughtdag/main/video/public/logo.svg",
+      "copy": {
+        "en": {
+          "title": "thoughtdag Download & Desktop Guide | NEXDO",
+          "meta_description": "Download thoughtdag desktop application for an infinite canvas where LLM conversations grow into editable thought graphs. Get official releases here.",
+          "keyword": "thoughtdag desktop app",
+          "summary": "Thoughtdag provides an infinite canvas interface where LLM conversations grow into editable thought graphs using wires as context. Users can branch side questions, connect paths, and choose what the model sees next by editing the context wires. It supports opening local Claude Code, Codex, DeepSeek Harness, and Pi sessions as graphs.",
+          "benefits": "Enables visual editing of LLM context pathways and branching from specific passages or documents. Allows users to preview requests before sending them and continue past sessions directly on the canvas.",
+          "install": "Download the appropriate setup binary or installer from the official GitHub repository releases page. Alternatively, use package managers where available for supported desktop environments.",
+          "limitations": "Local sessions and recall features require the desktop app or a local run to function properly."
+        },
+        "fr": {
+          "title": "thoughtdag Téléchargement & Guide | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau thoughtdag pour transformer les conversations LLM en graphiques de pensée modifiables. Voir les versions officielles.",
+          "keyword": "thoughtdag application bureau",
+          "summary": "Thoughtdag propose une interface de canevas infini où les conversations LLM se développent en graphes de pensée modifiables en utilisant des fils conducteurs comme contexte. Les utilisateurs peuvent ramifier des questions secondaires, connecter des chemins et choisir ce que le modèle verra ensuite. L'outil permet d'ouvrir des sessions locales sous forme de graphiques.",
+          "benefits": "Permet l'édition visuelle des contextes LLM et la création de branches à partir de documents ou de passages spécifiques. Offre la possibilité de prévisualiser les requêtes avant l'envoi et de reprendre d'anciens travaux.",
+          "install": "Téléchargez le fichier d'installation ou l'exécutable officiel depuis la page des versions du dépôt GitHub. Suivez les instructions spécifiques à votre système d'exploitation de bureau.",
+          "limitations": "Les sessions locales et la fonction de rappel nécessitent l'application de bureau ou une exécution locale."
+        },
+        "ar": {
+          "title": "thoughtdag تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب thoughtdag للحصول على لوحة غير محدودة تتحول فيها محادثات الذكاء الاصطناعي إلى رسوم بيانية قابلة للتعديل.",
+          "keyword": "تطبيق thoughtdag سطح المكتب",
+          "summary": "يوفر thoughtdag واجهة لوحة غير محدودة حيث تنمو محادثات نماذج اللغة الكبيرة لتصبح رسوم بيانية أفكار قابلة للتعديل باستخدام الأسلاك كحيازة للسياق. يمكن للمستخدمين تفرع الأسئلة الجانبية، وربط المسارات، واختيار ما يراه النموذج في الخطوة التالية. يدعم فتح جلسات العمل المحلية كرسوم بيانية تفاعلية.",
+          "benefits": "يتيح التحرير المرئي لمسارات سياق نماذج اللغة والتفرع من مقاطع محددة. يتيح معاينة الطلبات قبل إرسالها ومواصلة العمل السابق مباشرة على اللوحة.",
+          "install": "قم بتنزيل ملف التثبيت الثنائي المناسب من صفحة الإصدارات الرسمية في مستودع جيت هاب. استخدم الحزم المتاحة لبيئات سطح المكتب المدعومة.",
+          "limitations": "تتطلب الجلسات المحلية وميزات الاسترجاع تشغيل تطبيق سطح المكتب أو التشغيل المحلي بشكل صحيح."
+        }
+      }
     },
     {
       "id": "TwintailTeam/TwintailLauncher",
@@ -2532,7 +2801,37 @@
       "score": 67.775,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "stable"
+      "default_branch": "stable",
+      "logo_url": "https://raw.githubusercontent.com/TwintailTeam/TwintailLauncher/stable/src-tauri/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "TwintailLauncher Download & Desktop Guide | NEXDO",
+          "meta_description": "Download TwintailLauncher for desktop. Manage and launch anime-styled games with mod support and utilities via official repository releases.",
+          "keyword": "TwintailLauncher download",
+          "summary": "TwintailLauncher is a multi-platform utility designed to manage, download, and launch various anime-styled games from a single interface. It provides mod support and quality-of-life improvements for titles such as Genshin Impact, Honkai: StarRail, and Wuthering Waves. Users can access official repository releases to configure their desktop gaming workflow.",
+          "benefits": "Centralizes multiple anime games and their management tasks into one unified launcher interface. Includes mod support and utility options to enhance your desktop gaming sessions.",
+          "install": "Obtain official repository releases and platform packages directly from the official GitHub releases page or supported distribution channels. Follow platform-specific installation instructions provided by the publisher for Windows and Linux.",
+          "limitations": "Direct DEB downloads from GitHub are explicitly noted by the publisher as not recommended for general use. Certain installation channels require third-party package managers or specific distribution environments."
+        },
+        "fr": {
+          "title": "Télécharger TwintailLauncher : Guide de Bureau",
+          "meta_description": "Téléchargez TwintailLauncher pour le bureau. Gérez et lancez des jeux de style anime avec prise en charge des mods via les versions officielles.",
+          "keyword": "télécharger TwintailLauncher",
+          "summary": "TwintailLauncher est un utilitaire multiplateforme conçu pour gérer, télécharger et lancer divers jeux de style anime depuis une seule interface. Il offre un support de mods et des améliorations pour des titres tels que Genshin Impact et Honkai: StarRail. Les utilisateurs peuvent accéder aux versions officielles des dépôts pour configurer leur environnement de bureau.",
+          "benefits": "Centralise plusieurs jeux de type anime et leurs tâches de gestion dans une interface unique. Intègre un support de mods et des options utilitaires pour optimiser l'utilisation sur bureau.",
+          "install": "Récupérez les versions officielles des dépôts et les paquets directement depuis la page des versions GitHub ou les canaux de distribution pris en charge. Suivez les instructions d'installation spécifiques fournies par l'éditeur pour Windows et Linux.",
+          "limitations": "Les téléchargements directs de fichiers DEB depuis GitHub sont explicitement déconseillés par l'éditeur pour un usage standard. Certains canaux d'installation requièrent des gestionnaires de paquets tiers ou des environnements spécifiques."
+        },
+        "ar": {
+          "title": "تنزيل TwintailLauncher ودليل سطح المكتب",
+          "meta_description": "قم بتنزيل TwintailLauncher لسطح المكتب. إدارة وتشغيل الألعاب بأسلوب الأنمي مع دعم التعديلات عبر اصدارات المستودع الرسمية.",
+          "keyword": "تنزيل TwintailLauncher",
+          "summary": "برنامج TwintailLauncher هو أداة متعددة المنصات مصممة لإدارة وتنزيل وتشغيل ألعاب مختلفة بأسلوب الأنمي من واجهة واحدة. يوفر دعمًا للتعديلات وتحسينات للألعاب مثل جينشين إمباكت هونكاي ستار ريل وغيرها. يمكن للمستخدمين الوصول إلى إصدارات المستودعات الرسمية لتكوين سير عمل الألعاب على سطح المكتب لديهم.",
+          "benefits": "يعمل على مركزة ألعاب الأنمي المتعددة ومهام إدارتها في واجهة موحدة واحدة. يتضمن دعم التعديلات وخيارات الأدوات المساعدة لتحسين جلسات الألعاب على سطح المكتب.",
+          "install": "احصل على إصدارات المستودع الرسمية وحزم المنصات مباشرة من صفحة إصدارات GitHub الرسمية أو قنوات التوزيع المدعومة. اتبع تعليمات التثبيت الخاصة بالمنصة المقدمة من الناشر لنظامي التشغيل ويندوز وليكس.",
+          "limitations": "يُشير الناشر صراحةً إلى أن تنزيلات ملفات DEB مباشرة من GitHub غير موصى بها للاستخدام العام. تتطلب بعض قنوات التثبيت مدير حزم تابع لجهة خارجية أو بيئات توزيع محددة."
+        }
+      }
     },
     {
       "id": "michaelwilhelmsen/humla",
@@ -2931,7 +3230,17 @@
     "beutl",
     "thclaws",
     "mimi",
-    "tauri-ui"
+    "tauri-ui",
+    "tagspaces",
+    "rowel",
+    "tauon",
+    "privacynotes-app",
+    "claude-code-agent-monitor",
+    "appports",
+    "bramble",
+    "uac-sni-spoofer-windows",
+    "thoughtdag",
+    "twintaillauncher"
   ],
   "failures": {
     "vnote": "No verified app logo in publisher README or repository",
@@ -2940,17 +3249,7 @@
     "dbdelve": "No verified app logo in publisher README or repository",
     "kache": "No verified app logo in publisher README or repository",
     "rocket-chat-electron": "No verified app logo in publisher README or repository",
-    "linuxtoys": "No verified app logo in publisher README",
-    "tagspaces": "No verified app logo in publisher README",
-    "rowel": "No verified app logo in publisher README",
-    "tauon": "No verified app logo in publisher README",
-    "privacynotes-app": "No verified app logo in publisher README",
-    "claude-code-agent-monitor": "No verified app logo in publisher README",
-    "appports": "No verified app logo in publisher README",
-    "bramble": "No verified app logo in publisher README",
-    "uac-sni-spoofer-windows": "ar title missing",
-    "thoughtdag": "No verified app logo in publisher README",
-    "twintaillauncher": "No verified app logo in publisher README",
+    "linuxtoys": "No verified app logo in publisher README or repository",
     "humla": "No verified app logo in publisher README",
     "trilium-translation": "No verified app logo in publisher README",
     "clin-rs": "No verified app logo in publisher README",
@@ -2990,6 +3289,17 @@
     "rocket-chat-electron": 2,
     "thclaws": 1,
     "mimi": 1,
-    "tauri-ui": 1
+    "tauri-ui": 1,
+    "linuxtoys": 2,
+    "tagspaces": 1,
+    "rowel": 1,
+    "tauon": 1,
+    "privacynotes-app": 1,
+    "claude-code-agent-monitor": 1,
+    "appports": 1,
+    "bramble": 1,
+    "uac-sni-spoofer-windows": 1,
+    "thoughtdag": 1,
+    "twintaillauncher": 1
   }
 }
