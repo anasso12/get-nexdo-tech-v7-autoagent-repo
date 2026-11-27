@@ -13,6 +13,11 @@ on:
       - 'tests/verify-navigation-locker.cjs'
       - 'site/assets/nexdo-experience.js'
       - 'site/assets/mobile-nav.js'
+      - 'auto_agent/first_paint.py'
+      - 'auto_agent/public_urls.py'
+      - 'site/assets/site.js'
+      - 'site/assets/verticals.js'
+      - 'tests/verify-first-paint.cjs'
   workflow_dispatch:
 concurrency:
   group: get-nexdo-auto-publish
@@ -103,6 +108,10 @@ jobs:
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-header-theme.cjs
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-catalog-layout.cjs
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-filter-design.cjs
+      - name: Verify first-paint UI under delayed network
+        run: |
+          python auto_agent/first_paint.py
+          NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-first-paint.cjs
       - name: Deploy existing nexdo Worker assets
         run: python3 auto_agent/public_urls.py && npx --yes wrangler@4 deploy --config wrangler.jsonc && python3 auto_agent/verify_public_urls.py
       - name: Verify live design and theme resources

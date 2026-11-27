@@ -104,6 +104,8 @@ def stage():
             if (SITE/alt.strip('/')/'index.html').is_file():ET.SubElement(entry,'{'+xhtml+'}link',{'rel':'alternate','hreflang':lang,'href':BASE+alt})
     tree.write(sitemap_path,encoding='utf-8',xml_declaration=True)
     write_search_indexes(mapping)
+    from first_paint import run as prepare_first_paint
+    prepare_first_paint()
     print('Sitemap includes every staged localized route:',len(mapping))
     print(f'SEO URL staging complete: {len(mapping)} localized routes; {len(rules)} permanent redirects')
     # Artifact for live smoke check; outside served site.

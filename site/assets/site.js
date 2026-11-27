@@ -138,7 +138,7 @@ const search=document.getElementById('searchInput');if(search){search.addEventLi
 })();
 
 /* Shared language-first mobile header. Load once on any PC catalog page. */
-(()=>{if(document.querySelector('script[data-nexdo-mobile-navigation]'))return;const s=document.createElement('script');s.src='/assets/mobile-nav.js';s.dataset.nexdoMobileNavigation='1';document.head.appendChild(s)})();
+(()=>{if(document.querySelector('script[data-nexdo-mobile-navigation],script[data-nexdo-critical-ui],script[src="/assets/mobile-nav.js"]'))return;const s=document.createElement('script');s.src='/assets/mobile-nav.js';s.dataset.nexdoMobileNavigation='1';document.head.appendChild(s)})();
 
 /* Future-generated pages load the shared optional-offer flow as well. */
 (()=>{if(document.querySelector('script[src="/assets/download-gate.js"],script[data-nexdo-gateway]'))return;

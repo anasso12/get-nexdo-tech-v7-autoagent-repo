@@ -134,7 +134,8 @@ panel.append(categoryDetails);
 const footer=document.createElement('div');footer.className='site-menu-footer';
 footer.append(item(...extra),item('blog','/blog/'));panel.append(footer);
 menu.append(menuButton,panel);root.append(language,menu);
-import('/assets/catalog-search.js').then(({ mountCatalogSearch })=>{
+if(window.__nexdoMountCatalogSearch)window.__nexdoMountCatalogSearch(desktop,panel,locale);
+else import('/assets/catalog-search.js').then(({ mountCatalogSearch })=>{
  mountCatalogSearch(desktop,panel,locale);
 }).catch(()=>{});
 
@@ -147,7 +148,7 @@ if(!document.querySelector('link[data-nexdo-design]')){
  if(!document.querySelector('link[href="/assets/site-detail.css"]')){const relatedStyle=document.createElement('link');relatedStyle.rel='stylesheet';relatedStyle.href='/assets/site-detail.css';relatedStyle.dataset.nexdoRelated='1';document.head.appendChild(relatedStyle);}
  const platformStyle=document.createElement('link');platformStyle.rel='stylesheet';platformStyle.href='/assets/platform-downloads.css';platformStyle.dataset.nexdoPlatformStyle='1';document.head.appendChild(platformStyle);
 }
-if(!document.querySelector('script[data-nexdo-experience]')){
+if(!document.querySelector('script[data-nexdo-experience],script[data-nexdo-critical-ui]')){
  const experience=document.createElement('script');experience.src='/assets/nexdo-experience.js';experience.dataset.nexdoExperience='1';document.head.appendChild(experience);
  const cards=document.createElement('script');cards.src='/assets/brand-flip-cards.js';cards.defer=true;cards.dataset.nexdoBrandFlip='1';document.head.appendChild(cards);
 }
