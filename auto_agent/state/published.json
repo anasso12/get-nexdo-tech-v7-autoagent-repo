@@ -3436,5 +3436,658 @@
         "limitations": "أرصدة التجربة مجدولة وستحتاج بعد نفادها إلى الانتقال إلى وضع BYOK باستخدام واجهة برمجة التطبيقات الخاصة بك. تتطلب تثبيت سطر الأوامر على لينكس إصدارات محددة من Node.js وجودة جلسة systemd."
       }
     }
+  },
+  {
+    "id": "guohuiyuan/go-music-dl",
+    "slug": "go-music-dl",
+    "name": "go-music-dl",
+    "description": "一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443",
+    "stars": 6826,
+    "last_release": "2026-11-26T11:31:35Z",
+    "last_push": "2026-11-26T16:30:47Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "go-music-dl_darwin_amd64.dmg",
+      "go-music-dl_darwin_amd64.pkg",
+      "go-music-dl_darwin_arm64.dmg",
+      "go-music-dl_darwin_arm64.pkg",
+      "go-music-dl_linux_386.deb",
+      "go-music-dl_linux_386.rpm",
+      "go-music-dl_linux_amd64.deb",
+      "go-music-dl_linux_amd64.rpm"
+    ],
+    "repo_url": "https://github.com/guohuiyuan/go-music-dl",
+    "release_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.7",
+    "topics": [
+      "ai-agent",
+      "apple-music",
+      "bilibili",
+      "cli",
+      "cross-platform",
+      "desktop-app",
+      "go",
+      "golang",
+      "kugou",
+      "kuwo",
+      "migu",
+      "music",
+      "music-downloader",
+      "music-player",
+      "music-search",
+      "netease-music",
+      "qq-music",
+      "spotify",
+      "tui",
+      "web"
+    ],
+    "category": "Creative",
+    "score": 83.06,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
+    "copy": {
+      "en": {
+        "title": "go-music-dl Download & Desktop Guide | NEXDO",
+        "meta_description": "Download go-music-dl for desktop and web. Search and download music across multiple platforms with CLI, web, and desktop interfaces under AGPL-3.0.",
+        "keyword": "go-music-dl desktop",
+        "summary": "go-music-dl is a multi-platform music search and download tool supporting CLI, web service, and desktop modes. It integrates over 10 mainstream music platforms, offering multi-source concurrent searching and lossless audio resolution. Users can access single tracks, playlists, albums, charts, and local music through various available interfaces.",
+        "benefits": "Supports concurrent multi-source searching across multiple mainstream platforms with lossless audio options. Operates via flexible interfaces including desktop applications, web service modes, and command-line execution.",
+        "install": "Download the matching desktop package for your operating system and CPU architecture from the official GitHub repository releases page. Ensure you select the appropriate distribution build, such as the Rust or Go desktop variants provided in the latest release assets.",
+        "limitations": "Some features like configuration modifications or cookie management require setting up an administrator account using the initial setup token. Unsigned iOS builds require external signing tools like AltStore or SideStore before use."
+      },
+      "fr": {
+        "title": "go-music-dl Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez go-music-dl pour le bureau et le web. Recherche et téléchargement de musique multi-plateforme sous licence AGPL-3.0.",
+        "keyword": "go-music-dl bureau",
+        "summary": "go-music-dl est un outil de recherche et de téléchargement de musique multiplateforme prenant en charge les modes CLI, service web et bureau. Il intègre plus de 10 plateformes musicales principales, offrant une recherche simultanée multi-sources et une résolution audio sans perte. Les utilisateurs peuvent accéder à des morceaux, des listes de lecture, des albums et de la musique locale.",
+        "benefits": "Prend en charge la recherche simultanée multi-sources sur plusieurs plateformes principales avec des options audio sans perte. Fonctionne via des interfaces flexibles comprenant des applications de bureau, des modes de service web et une exécution en ligne de commande.",
+        "install": "Téléchargez le paquet de bureau correspondant à votre système d'exploitation et à l'architecture de votre processeur depuis la page officielle des versions du dépôt GitHub. Veillez à sélectionner la version de distribution appropriée, telle que les variantes de bureau Rust ou Go fournies.",
+        "limitations": "Certaines fonctionnalités telles que les modifications de configuration ou la gestion des cookies nécessitent la création d'un compte administrateur. Les versions iOS non signées nécessitent des outils de signature externes avant utilisation."
+      },
+      "ar": {
+        "title": "go-music-dl تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل go-music-dl لسطح المكتب والويب. بحث وتنزيل الموسيقى عبر منصات متعددة باستخدام واجهات مختلفة تحت ترخيص AGPL-3.0.",
+        "keyword": "go-music-dl سطح المكتب",
+        "summary": "أداة go-music-dl هي أداة للبحث عن الموسيقى وتنزيلها عبر منصات متعددة، وتدعم أوامر سطر الأوامر، وخدمة الويب، وأوضاع سطح المكتب. تدمج الأداة أكثر من 10 منصات موسيقى رئيسية، وتوفر بحثًا متزامنًا متعدد المصادر ودقة صوت بدون خسارة. يمكن للمستدمين الوصول إلى المسارات الفردية وقوائم التشغيل والألبومات والموسيقى المحلية.",
+        "benefits": "تدعم البحث المتزامن متعدد المصادر عبر منصات متعددة مع خيارات الصوت بدون خسارة. تعمل عبر واجهات مرنة تشمل تطبيقات سطح المكتب وأوضاع خدمة الويب وتنفيذ سطر الأوامر.",
+        "install": "قم بتنزيل حزمة سطح المكتب المطابقة لنظام التشغيل وبنية وحدة المعالجة المركزية الخاصة بك من صفحة الإصدارات الرسمية لمستودع GitHub. تأكد من تحديد إصدار التوزيع المناسب، مثل متغيرات سطح المكتب المتاحة في أحدث إصدار.",
+        "limitations": "تتطلب بعض الميزات مثل تعديلات التكوين أو إدارة ملفات تعريف الارتباط إعداد حساب مسؤول باستخدام رمز الإعداد الأولي. تتطلب إصدارات iOS غير الموقع أدوات توقيع خارجية قبل الاستخدام."
+      }
+    }
+  },
+  {
+    "id": "shiwenwen/hope-agent",
+    "slug": "hope-agent",
+    "name": "hope-agent",
+    "description": "🦭 A cross-device desktop AI agent with memory, autonomous goals, dynamic workflows, and headless deployment | 会记忆、能持续推进目标、会动态编排多 Agent 的跨端桌面 AI 助手，也可服务化常驻 NAS / 云端",
+    "stars": 1931,
+    "last_release": "2026-11-27T00:52:13Z",
+    "last_push": "2026-11-27T00:55:24Z",
+    "license": "MIT",
+    "assets": [
+      "Hope.Agent-0.76.0-1.aarch64.rpm",
+      "Hope.Agent-0.76.0-1.x86_64.rpm",
+      "Hope.Agent_0.76.0_aarch64.AppImage",
+      "Hope.Agent_0.76.0_aarch64.dmg",
+      "Hope.Agent_0.76.0_amd64.AppImage",
+      "Hope.Agent_0.76.0_amd64.deb",
+      "Hope.Agent_0.76.0_arm64.deb",
+      "Hope.Agent_0.76.0_x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/shiwenwen/hope-agent",
+    "release_url": "https://github.com/shiwenwen/hope-agent/releases/tag/v0.76.0",
+    "topics": [
+      "agent",
+      "ai",
+      "ai-assistant",
+      "anthropic",
+      "chatbot",
+      "claude",
+      "claw",
+      "codex",
+      "cross-device",
+      "desktop-app",
+      "gemini",
+      "handoff",
+      "harness",
+      "hermes-agent",
+      "llm",
+      "local-ai",
+      "mcp",
+      "openai",
+      "openclaw",
+      "personal"
+    ],
+    "category": "Utilities",
+    "score": 77.929,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/shiwenwen/hope-agent/main/assets/alpha-logo.png",
+    "copy": {
+      "en": {
+        "title": "hope-agent Download & Desktop Guide | NEXDO",
+        "meta_description": "Download hope-agent v0.76.0, a cross-device desktop AI assistant featuring memory, autonomous goals, and dynamic workflows. Get official binaries from GitHub.",
+        "keyword": "hope-agent desktop AI assistant",
+        "summary": "hope-agent is a cross-device desktop AI assistant designed with memory, autonomous goal tracking, and dynamic workflows. It functions as a local-first application that can also run continuously as a headless service on a NAS or in the cloud. The software coordinates multi-agent tasks and preserves long-term user context across sessions.",
+        "benefits": "It provides cross-device memory capabilities and pursues tasks autonomously while remaining accessible via a desktop or web interface. The application supports headless deployment options for continuous server or cloud-based operation.",
+        "install": "Download the official v0.76.0 release binaries directly from the GitHub repository. Choose the appropriate installer package, such as the Windows setup executable, macOS disk image, or Linux AppImage, DEB, and RPM files.",
+        "limitations": "Linux and Windows builds are marked as experimental in the current publisher documentation. Performance and stability may vary depending on the operating environment."
+      },
+      "fr": {
+        "title": "hope-agent Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez hope-agent v0.76.0, un assistant IA de bureau multi-appareils avec mémoire et flux dynamiques. Obtenez les binaires officiels sur GitHub.",
+        "keyword": "hope-agent assistant IA de bureau",
+        "summary": "hope-agent est un assistant IA personnel de bureau, orienté local, capable de gérer des objectifs autonomes et des workflows dynamiques. Il conserve le contexte à long terme et peut s'exécuter en continu en tant que service sans tête sur le cloud ou un NAS. L'outil orchestre des tâches complexes multi-agents tout en s'intégrant à vos applications de messagerie.",
+        "benefits": "Il offre des capacités de mémoire persistante et poursuit les tâches de manière autonome tout en s'exécutant directement sur votre bureau. L'application propose des modes de déploiement polyvalents pour fonctionner en tâche de fond.",
+        "install": "Téléchargez les binaires de la version v0.76.0 directement depuis le dépôt officiel GitHub. Sélectionnez le programme d'installation adapté, qu'il s'agisse du fichier exécutable Windows, de l'image disque macOS ou des formats Linux AppImage, DEB et RPM.",
+        "limitations": "Les versions pour Linux et Windows sont répertoriées comme expérimentales dans la documentation officielle. Le comportement du logiciel peut donc présenter des variations selon le système."
+      },
+      "ar": {
+        "title": "hope-agent تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل hope-agent الإصدار 0.76.0، وهو مساعد ذكاء اصطناعي لسطح المكتب يدعم الذاكرة والأهداف التلقائية. احصل على الملفات الرسمية من GitHub.",
+        "keyword": "hope-agent مساعد ذكاء اصطناعي لسطح المكتب",
+        "summary": "برنامج hope-agent هو مساعد ذكاء اصطناعي شخصي مصمم لسطح المكتب مع دعم الذاكرة وإدارة الأهداف المستقلة وسير العمل الديناميكي. يعمل التطبيق محلياً ويمكن تشويره كخدمة مستمرة على خوادم NAS أو السحابية. يتيح البرنامج تنسيق المهام المعقدة والحفاظ على سياق المستخدم على المدى الطويل.",
+        "benefits": "يوفر إمكانيات الذاكرة عبر الأجهزة المختلفة ويتولى تتبع الأهداف تلقائياً مع واجهة مستخدم محلية. يدعم التطبيق أيضاً خيارات نشر مرنة للتشغيل المستمر كخدمة خلفية.",
+        "install": "قم بتنزيل الملفات الثنائية للإصدار الرسمي 0.76.0 مباشرة من مستودع GitHub. اختر حزمة التثبيت الملائمة لنظام التشغيل لديك، مثل ملف التثبيت لنظام ويندوز أو صورة قرص ماك أو حزم لينكس المتنوعة.",
+        "limitations": "تم تصنيف إصدارات لينكس وويندوز كنسخ تجريبية في توثيق الناشر الحالي. قد تختلف استقرارية النظام بناءً على بيئة التشغيل."
+      }
+    }
+  },
+  {
+    "id": "vastsa/PI-Desktop",
+    "slug": "pi-desktop",
+    "name": "PI-Desktop",
+    "description": "Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins",
+    "stars": 8252,
+    "last_release": "2026-11-19T15:38:25Z",
+    "last_push": "2026-11-26T21:11:17Z",
+    "license": "LGPL-3.0",
+    "assets": [
+      "pi-desktop-0.23.0-aarch64.rpm",
+      "PI-Desktop-0.23.0-arm64.dmg",
+      "PI-Desktop-0.23.0-linux-arm64.AppImage",
+      "PI-Desktop-0.23.0-linux-x86_64.AppImage",
+      "PI-Desktop-0.23.0-x64.dmg",
+      "pi-desktop-0.23.0-x86_64.rpm",
+      "PI-Desktop-Portable-0.23.0.exe",
+      "PI-Desktop-Setup-0.23.0.exe"
+    ],
+    "repo_url": "https://github.com/vastsa/PI-Desktop",
+    "release_url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.23.0",
+    "topics": [
+      "ai-agent",
+      "coding-agent",
+      "desktop-app",
+      "electron",
+      "global",
+      "i18n",
+      "local-first",
+      "mcp",
+      "pi",
+      "pi-agent",
+      "pi-desktop",
+      "plugins",
+      "react",
+      "rust",
+      "typescript"
+    ],
+    "category": "Developer",
+    "score": 77.099,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/vastsa/PI-Desktop/main/docs/public/readme/logo.png",
+    "copy": {
+      "en": {
+        "title": "PI-Desktop Download & Desktop Guide | NEXDO",
+        "meta_description": "Download PI-Desktop 0.23.0 for macOS, Windows, and Linux. Read the desktop guide for local-first AI coding agent workspaces and official repository releases.",
+        "keyword": "PI-Desktop download",
+        "summary": "PI-Desktop is a local-first AI coding agent desktop built with an Electron and Rust host core combined with a pi Agent Harness. It provides an independent, model-agnostic workspace that supports user-installable plugins, multi-agent orchestration, and customizable workflows without relying on a specific IDE.",
+        "benefits": "Users can connect various cloud or local models and extend the desktop environment using plugins, panels, and MCP servers. The workspace keeps data local while allowing flexible agent delegation and parallel worker sessions.",
+        "install": "Obtain official repository releases of PI-Desktop v0.23.0 directly from the GitHub releases page. Choose the appropriate installer package for your operating system, such as executable setup files, disk images, AppImages, or RPM packages.",
+        "limitations": "The software relies on proper configuration of models and plugins to function effectively, and untested setups might require manual adjustments."
+      },
+      "fr": {
+        "title": "PI-Desktop Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez PI-Desktop 0.23.0 pour macOS, Windows et Linux. Guide de bureau pour les agents de codage IA locaux et les versions officielles du dépôt.",
+        "keyword": "télécharger PI-Desktop",
+        "summary": "PI-Desktop est un bureau d'agent de codage IA axé sur le local, associant un cœur hôte Electron et Rust à un harnais d'agent pi. Il offre un espace de travail indépendant et agnostique en matière de modèles qui prend en charge des plugins installables par l'utilisateur et l'orchestration multi-agent.",
+        "benefits": "Les utilisateurs peuvent basculer entre des modèles cloud ou locaux et étendre l'environnement de bureau grâce à des plugins, des panneaux et des serveurs MCP. L'espace de travail maintient les données en local tout en facilitant la gestion des flux de travail.",
+        "install": "Récupérez les versions officielles du dépôt PI-Desktop v0.23.0 directement depuis la page des publications GitHub. Sélectionnez le programme d'installation adapté à votre système d'exploitation, qu'il s'agisse d'un exécutable, d'une image disque, d'un AppImage ou d'un paquet RPM.",
+        "limitations": "Le logiciel nécessite une configuration appropriée des modèles et des extensions, et les installations non vérifiées peuvent demander des ajustements manuels."
+      },
+      "ar": {
+        "title": "تحميل PI-Desktop ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل PI-Desktop 0.23.0 لنظام التشغيل macOS وWindows وLinux. دليل سطح المكتب لوكلاء البرمجة المدعومين بالذكاء الاصطناعي وإصدارات المستودع الرسمية.",
+        "keyword": "تنزيل PI-Desktop",
+        "summary": "برنامج PI-Desktop هو بيئة عمل لسطح المكتب مخصصة لوكلاء البرمجة بالذكاء الاصطناعي مع التركيز على التشغيل المحلي، ويجمع بين نواة Electron وRust بالإضافة إلى نظام توجيه الوكلاء. توفر البيئة مساحة عمل مستقلة وغير مرتبطة بنموذج محدد وتدعم الإضافات القابلة للتثبيت وتنسيق الوكلاء المتعددين.",
+        "benefits": "يمكن للمستخدمين الاتصال بنماذج سحابية أو محلية مختلفة وتوسيع بيئة سطح المكتب باستخدام الإضافات واللوحات وخدمات MCP. تحافظ مساحة العمل على بقاء البيانات محلياً مع إتاحة مهام مرنة للوكلاء.",
+        "install": "احصل على الإصدارات الرسمية من مستودع PI-Desktop v0.23.0 مباشرة من صفحة إصدارات GitHub. اختر حزمة التثبيت المناسبة لنظام تشغيلك مثل ملفات الإعداد التنفيذية، أو صور القرص، أو حزم AppImage أو RPM.",
+        "limitations": "يعتمد البرنامج على التكوين السليم للنماذج والإضافات لعمله بكفاءة، وقد تتطلب الإعدادات غير المجرّبة تعديلات يدوية."
+      }
+    }
+  },
+  {
+    "id": "jipika/WaifuX",
+    "slug": "waifux",
+    "name": "WaifuX",
+    "description": "macos (mac) Wallhaven · MotionBG · Anime | 壁纸 · 动态壁纸 · 番剧",
+    "stars": 1707,
+    "last_release": "2026-11-25T09:33:35Z",
+    "last_push": "2026-11-25T09:33:35Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "WaifuX-arm64.dmg",
+      "WaifuX-x86_64.dmg",
+      "WaifuX.dmg"
+    ],
+    "repo_url": "https://github.com/jipika/WaifuX",
+    "release_url": "https://github.com/jipika/WaifuX/releases/tag/v38.0.161",
+    "topics": [
+      "anime",
+      "dynamic-wallpaper",
+      "macos",
+      "macos-app",
+      "swift",
+      "swift6",
+      "swiftui",
+      "vibe-coding",
+      "wallpaper",
+      "wallpaper-engine"
+    ],
+    "category": "Developer",
+    "score": 73.737,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/jipika/WaifuX/main/Design/Logo/AppIcon_Glass.png",
+    "copy": {
+      "en": {
+        "title": "WaifuX Download & Desktop Guide | NEXDO",
+        "meta_description": "Download WaifuX for macOS to manage static wallpapers, dynamic motion backgrounds, and anime videos with multi-source aggregation.",
+        "keyword": "WaifuX macOS wallpaper app",
+        "summary": "WaifuX is an open-source macOS application designed for managing ACG content, including static wallpapers from Wallhaven, dynamic motion backgrounds, and anime videos. It features multi-source aggregation, intelligent filtering, and multi-monitor support. Users can also utilize experimental Wallpaper Engine rendering and local wallpaper folder imports.",
+        "benefits": "It provides a unified interface for browsing and setting desktop backgrounds or managing personal collections. The application supports both Apple Silicon arm64 and Intel x86_64 architectures.",
+        "install": "Download the appropriate DMG installer package from the official GitHub Releases page. Alternatively, install via Homebrew using the command line cask option.",
+        "limitations": "Main data sources like Wallhaven are hosted overseas, which may require specific network configurations for users in mainland China. Additionally, initial execution on macOS may require manual permission adjustments in System Settings under Privacy & Security."
+      },
+      "fr": {
+        "title": "Télécharger WaifuX pour macOS : Guide et Bureau | NEXDO",
+        "meta_description": "Téléchargez WaifuX sur macOS pour gérer des fonds d'écran statiques, animés et des vidéos d'animation avec agrégation multi-sources.",
+        "keyword": "WaifuX application macOS fond d'écran",
+        "summary": "WaifuX est une application open-source pour macOS dédiée à la gestion de contenus ACG, regroupant des fonds d'écran statiques Wallhaven, des arrière-plans dynamiques MotionBG et des vidéos d'anime. Elle propose une recherche intelligente, un système de favoris et la prise en charge de plusieurs moniteurs. L'outil intègre également un rendu expérimental pour Wallpaper Engine et l'importation de dossiers locaux.",
+        "benefits": "Elle centralise la personnalisation du bureau avec un accès direct à des fonds d'écran haute résolution et du contenu vidéo. Les architectures Apple Silicon et Intel sont toutes deux prises en charge nativement.",
+        "install": "Téléchargez le fichier DMG adapté depuis la page officielle des versions GitHub ou utilisez la commande Homebrew dédiée. Vous devrez peut-être autoriser l'application dans les réglages de confidentialité de macOS.",
+        "limitations": "Certaines sources de données distantes peuvent nécessiter une configuration réseau appropriée selon votre localisation géographique. Le premier lancement requiert parfois une validation manuelle dans les paramètres de sécurité du système."
+      },
+      "ar": {
+        "title": "تحميل برنامج WaifuX ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل WaifuX لنظام ماك لإدارة خلفيات الشاشة الثابتة والمتحركة ومقاطع الفيديو بتجميع مصادر متعددة.",
+        "keyword": "WaifuX تحميل ماك خلفيات",
+        "summary": "تطبيق WaifuX هو برنامج مفتوح المصدر لنظام ماك مخصص لإدارة محتوى الرسوم المتحركة والخلفيات الثابتة عبر مصادر متعددة مثل Wallhaven وخلفيات MotionBG. يوفر التطبيق ميزات البحث الذكي، ونظام المفضلة، ودعم الشاشات المتعددة، وإمكانية الاستيراد من المجلدات المحلية. كما يتضمن توافقاً تجريبياً مع محرك عرض Wallpaper Engine.",
+        "benefits": "يوفر واجهة موحدة لتصفح وتعيين الخلفيات وإدارة مجموعات المحتوى الشخصية بكل سهولة. يدعم التطبيق شائح Apple Silicon و Intel بشكل كامل.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة بصيغة DMG من صفحة الإصدارات الرسمية على جيت هاب أو عبر مدير الحزم Homebrew. قد تتطلب المرة الأولى لتشغيل التطبيق ضبط إعدادات الأمان والخصوصية في نظام ماك.",
+        "limitations": "قد تواجه بعض المصادر الخارجية مشكلات في الاتصال بناءً على شبكة المستخدم المحلية. قد يتطلب التشغيل الأول للمرة الأولى السماح بالتشغيل يدويًا من إعدادات النظام."
+      }
+    }
+  },
+  {
+    "id": "Wangnov/Codex-App-Manager",
+    "slug": "codex-app-manager",
+    "name": "Codex-App-Manager",
+    "description": "跨平台官方 Codex 桌面应用的安装 / 增量更新 / 干净卸载管理器，内置国内可达的镜像自更新。Cross-platform installer & updater for the official Codex desktop app — incremental updates, clean uninstall, China-reachable self-update.",
+    "stars": 723,
+    "last_release": "2026-11-26T09:06:22Z",
+    "last_push": "2026-11-26T08:53:08Z",
+    "license": "MIT",
+    "assets": [
+      "CodexAppManager_0.5.20_arm64-setup.exe",
+      "CodexAppManager_0.5.20_x64-setup.exe",
+      "CodexAppManager_aarch64.dmg",
+      "CodexAppManager_x86_64.dmg"
+    ],
+    "repo_url": "https://github.com/Wangnov/Codex-App-Manager",
+    "release_url": "https://github.com/Wangnov/Codex-App-Manager/releases/tag/v0.5.20",
+    "topics": [
+      "auto-update",
+      "codex",
+      "codex-app",
+      "cross-platform",
+      "desktop-app",
+      "homebrew-cask",
+      "installer",
+      "macos",
+      "msix",
+      "openai",
+      "react",
+      "rust",
+      "sparkle",
+      "tauri",
+      "tauri-app",
+      "typescript",
+      "updater",
+      "windows"
+    ],
+    "category": "Utilities",
+    "score": 70.41,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/Wangnov/Codex-App-Manager/main/assets/logo.png",
+    "copy": {
+      "en": {
+        "title": "Codex-App-Manager Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Codex-App-Manager to install, incrementally update, and cleanly uninstall the official Codex desktop app with China-reachable mirrors.",
+        "keyword": "Codex-App-Manager",
+        "summary": "Codex-App-Manager is a cross-platform desktop utility designed to manage the official Codex desktop application. It detects existing installations, performs incremental updates, handles clean uninstalls, and features a built-in China-reachable self-update mechanism.",
+        "benefits": "It provides streamlined installation and update workflows for the official Codex app across supported desktop environments. Users benefit from automated region-based mirror routing and structured lifecycle management.",
+        "install": "Acquire official repository releases directly from the designated GitHub release page. Download the appropriate executable asset matching your desktop environment.",
+        "limitations": "The utility focuses exclusively on lifecycle management and does not modify the underlying Codex application payload."
+      },
+      "fr": {
+        "title": "Guide de Téléchargement Codex-App-Manager | NEXDO",
+        "meta_description": "Téléchargez Codex-App-Manager pour installer, mettre à jour de manière incrémentielle et désinstaller proprement l'application officielle Codex.",
+        "keyword": "Codex-App-Manager",
+        "summary": "Codex-App-Manager est un utilitaire de bureau multiplateforme conçu pour gérer l'application officielle de bureau Codex. Il gère l'installation, les mises à jour incrémentielles, la désinstallation propre et intègre un système de mise à jour accessible.",
+        "benefits": "Il simplifie la gestion du cycle de vie de l'application officielle Codex sur les ordinateurs pris en charge. Les utilisateurs profitent de flux de mise à jour structurés et d'une détection automatique de l'état d'installation.",
+        "install": "Obtenez les versions officielles directement depuis la page des publications GitHub. Téléchargez l'installateur compatible avec votre système d'exploitation.",
+        "limitations": "Cet outil gère uniquement l'installation et la maintenance et ne modifie pas le contenu de l'application Codex elle-même."
+      },
+      "ar": {
+        "title": "تنزيل Codex-App-Manager ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Codex-App-Manager لتثبيت وتحديث وإلغاء تثبيت تطبيق سطح المكتب الرسمي لـ Codex بمرونة وسهولة.",
+        "keyword": "Codex-App-Manager",
+        "summary": "يعتبر Codex-App-Manager أداة مساعدة لسطح المكتب عبر منصات متعددة لإدارة تطبيق Codex الرسمي. تتيح الأداة الكشف عن التثبيتات الحالية، وإجراء تحديثات تزايدية، وإلغاء التثبيت بشكل نظيف مع دعم آليات التحديث الذاتي.",
+        "benefits": "يسهل إدارة دورة حياة تطبيق Codex الرسمي عبر بيئات سطح المكتب المختلفة. يستفيد المستخدمون من توجيه مرن للمرايا والتحديثات المنظمة.",
+        "install": "احصل على الإصدارات الرسمية مباشرة من صفحة مستودع GitHub الخاصة بالمشروع. قم بتنزيل ملف الإعداد المناسب لنظام التشغيل الخاص بك.",
+        "limitations": "تقتصر الأداة على إدارة التثبيت والتحديث ولا تقوم بتعديل محتوى تطبيق Codex الأساسي."
+      }
+    }
+  },
+  {
+    "id": "EXXETA/exxperts",
+    "slug": "exxperts",
+    "name": "exxperts",
+    "description": "A free, open-source desktop app for getting work done with AI. It shows you what it would remember before it saves anything.",
+    "stars": 465,
+    "last_release": "2026-11-26T21:47:53Z",
+    "last_push": "2026-11-26T21:31:57Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "exxperts-desktop-0.16.2-mac-arm64.dmg",
+      "exxperts-desktop-mac-arm64.dmg",
+      "exxperts-setup-0.16.2.exe",
+      "exxperts-setup-win-x64.exe"
+    ],
+    "repo_url": "https://github.com/EXXETA/exxperts",
+    "release_url": "https://github.com/EXXETA/exxperts/releases/tag/v0.16.2",
+    "topics": [
+      "agent-memory",
+      "ai",
+      "ai-agents",
+      "ai-assistant",
+      "ai-memory",
+      "chatgpt",
+      "claude",
+      "desktop-app",
+      "electron",
+      "github-copilot",
+      "human-in-the-loop",
+      "llm",
+      "local-first",
+      "long-term-memory",
+      "macos",
+      "mcp",
+      "memory",
+      "openai",
+      "productivity",
+      "windows"
+    ],
+    "category": "Productivity",
+    "score": 68.709,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/EXXETA/exxperts/main/apps/web-ui/public/brand/exxperts-logo.png",
+    "copy": {
+      "en": {
+        "title": "exxperts Download & Desktop Guide | NEXDO",
+        "meta_description": "Download exxperts for desktop. A free, open-source productivity app that previews AI memory guesses before saving. Get release details.",
+        "keyword": "exxperts desktop app",
+        "summary": "exxperts is a free, open-source desktop application designed for productivity tasks utilizing AI. It displays what the AI plans to remember from a conversation before saving any information, allowing users to review and edit memory drafts. The application stores memory as a plain file locally on the computer.",
+        "benefits": "Users can review and correct what the AI retains before it is permanently saved. It supports signing in with ChatGPT, Claude, GitHub Copilot, API keys, or enterprise gateways.",
+        "install": "Obtain the installation files from the official GitHub repository releases page. Choose the appropriate installer format such as the Windows .exe or macOS .dmg for your system architecture.",
+        "limitations": "Each conversation and the room's memory are sent to the chosen AI provider with every answer. The software requires manual review of memory drafts to prevent the storage of incorrect contextual data."
+      },
+      "fr": {
+        "title": "exxperts Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez exxperts pour bureau. Application open-source gratuite pour l'IA avec aperçu des mémoires. Consultez le guide d'installation.",
+        "keyword": "exxperts application bureau",
+        "summary": "exxperts est une application de bureau gratuite et open-source conçue pour travailler avec l'intelligence artificielle. Elle affiche les éléments que l'IA a l'intention de mémoriser avant d'enregistrer quoi que ce soit, ce qui permet de modifier les brouillons de mémoire. Les données mémorisées sont conservées dans un fichier simple sur votre ordinateur.",
+        "benefits": "Permet de vérifier et de corriger ce que l'IA retient avant la sauvegarde définitive. Prend en charge la connexion via ChatGPT, Claude, GitHub Copilot, des clés API ou une passerelle d'entreprise.",
+        "install": "Téléchargez les fichiers d'installation depuis la page officielle des versions du dépôt GitHub. Sélectionnez le format d'installateur adapté à votre système, comme le fichier .exe pour Windows ou .dmg pour macOS.",
+        "limitations": "Chaque conversation et la mémoire de la salle sont envoyées au fournisseur d'IA sélectionné à chaque réponse. L'application nécessite une intervention manuelle pour éviter l'enregistrement de données incorrectes."
+      },
+      "ar": {
+        "title": "تنزيل تطبيق exxperts ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل تطبيق exxperts لسطح المكتب. تطبيق مجاني مفتوح المصدر للإنتاجية مع معاينة لذاكرة الذكاء الاصطناعي قبل الحفظ. تعرف على خطوات التثبيت.",
+        "keyword": "تطبيق exxperts سطح المكتب",
+        "summary": "تطبيق exxperts هو تطبيق مجاني ومفتوح المصدر لسطح المكتب مخصص لإنجاز المهام باستخدام الذكاء الاصطناعي. يعرض التطبيق ما يخطط الذكاء الاصطناعي لتذكره قبل حفظ أي بيانات، مما يتيح لك مراجعة مسودات الذاكرة وتعديلها. يتم تخزين الذاكرة كملف عادٍ على جهاز الكمبيوتر الخاص بك.",
+        "benefits": "يتيح للمستخدمين مراجعة وتصحيح ما يحتفظ به الذكاء الاصطناعي قبل حفظه نهائياً. يدعم تسجيل الدخول باستخدام ChatGPT أو Claude أو GitHub Copilot أو مفاتيح واجهة برمجة التطبيقات أو بوابة الشركات.",
+        "install": "احصل على ملفات التثبيت من صفحة الإصدارات الرسمية على مستودع GitHub. اختر ملف التثبيت المناسب لنظام التشغيل لديك مثل ملف .exe لنظام ويندوز أو .dmg لنظام ماك.",
+        "limitations": "يتم إرسال كل محادثة وذاكرة الغرفة إلى مزود الذكاء الاصطناعي المحدد مع كل إجابة. يتطلب البرنامج مراجعة يدوية لمسودات الذاكرة لتجنب حفظ معلومات غير دقيقة."
+      }
+    }
+  },
+  {
+    "id": "AmintaCCCP/GithubStarsManager",
+    "slug": "githubstarsmanager",
+    "name": "GithubStarsManager",
+    "description": "AI-powered GitHub stars manager with semantic search, auto-categorization, and release tracking",
+    "stars": 3923,
+    "last_release": "2026-11-15T09:51:23Z",
+    "last_push": "2026-11-26T16:22:56Z",
+    "license": "MIT",
+    "assets": [
+      "GitHub.Stars.Manager-0.9.1-arm64.dmg",
+      "GitHub.Stars.Manager-0.9.1.AppImage",
+      "GitHub.Stars.Manager-0.9.1.dmg",
+      "GitHub.Stars.Manager.Setup.0.9.1.exe"
+    ],
+    "repo_url": "https://github.com/AmintaCCCP/GithubStarsManager",
+    "release_url": "https://github.com/AmintaCCCP/GithubStarsManager/releases/tag/v0.9.1",
+    "topics": [
+      "ai-powered",
+      "bookmark-manager",
+      "cloudflare-workers",
+      "desktop-app",
+      "electron",
+      "fork-manager",
+      "gist-client",
+      "github-api",
+      "github-client",
+      "github-helper",
+      "github-stars",
+      "hacktoberfest",
+      "productivity",
+      "release-tracker",
+      "repo-manager",
+      "semantic-search",
+      "star-manager",
+      "trending-repositories"
+    ],
+    "category": "Productivity",
+    "score": 65.973,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/AmintaCCCP/GithubStarsManager/main/assets/readme/brand/logo.png",
+    "copy": {
+      "en": {
+        "title": "GithubStarsManager Download & Desktop Guide | NEXDO",
+        "meta_description": "Download GithubStarsManager desktop software for local-first AI organization of GitHub stars, semantic search, and release tracking. Version 0.9.1.",
+        "keyword": "GithubStarsManager desktop",
+        "summary": "GithubStarsManager is a local-first desktop tool designed to organize GitHub stars utilizing AI for semantic search, auto-categorization, and repository Q&A. The application assists users in tracking releases, filtering assets, and querying starred repositories locally. Version 0.9.1 is currently available via the official GitHub repository releases.",
+        "benefits": "It provides local-first semantic search and auto-categorization to help users find starred repositories quickly. It also includes release tracking and platform asset filtering capabilities.",
+        "install": "Download the appropriate installer such as GitHub.Stars.Manager-0.9.1.dmg, AppImage, or GitHub.Stars.Manager.Setup.0.9.1.exe directly from the official GitHub repository releases page. Complete the installation process following the standard desktop prompts for your operating system.",
+        "limitations": "Ensure system compatibility with the provided executable formats and note that AI features rely on local-first processing environments."
+      },
+      "fr": {
+        "title": "Télécharger GithubStarsManager | Guide Bureau NEXDO",
+        "meta_description": "Téléchargez le logiciel de bureau GithubStarsManager pour organiser vos étoiles GitHub grâce à l'IA locale, la recherche sémantique et le suivi des versions.",
+        "keyword": "GithubStarsManager bureau",
+        "summary": "GithubStarsManager est un outil de bureau local conçu pour organiser les étoiles GitHub en utilisant l'intelligence artificielle pour la recherche sémantique, la catégorisation automatique et les questions-réponses sur les dépôts. L'application aide les utilisateurs à suivre les versions et à filtrer les ressources. La version 0.9.1 est accessible depuis les versions officielles du dépôt GitHub.",
+        "benefits": "Il offre une recherche sémantique locale et une catégorisation automatique pour retrouver rapidement les dépôts étoilés. Il comprend également un suivi des versions et le filtrage des ressources de plate-forme.",
+        "install": "Téléchargez le programme d'installation approprié tel que GitHub.Stars.Manager-0.9.1.dmg, AppImage ou GitHub.Stars.Manager.Setup.0.9.1.exe directement depuis la page des versions du dépôt GitHub officiel. Suivez les instructions standards de votre système d'exploitation pour finaliser l'installation.",
+        "limitations": "Vérifiez la compatibilité du système avec les formats exécutables fournis et notez que les fonctionnalités d'IA dépendent d'environnements locaux."
+      },
+      "ar": {
+        "title": "تحميل برنامج GithubStarsManager دليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب GithubStarsManager لتنظيم نجوم جيت هب محلياً باستخدام الذكاء الاصطناعي، والبحث الدلالي، وتتبع الإصدارات. الإصدار 0.9.1.",
+        "keyword": "تنزيل GithubStarsManager سطح المكتب",
+        "summary": "GithubStarsManager هو أداة سطح مكتب تركز على التشغيل المحلي لتنظيم نجوم جيت هب باستخدام الذكاء الاصطناعي للبحث الدلالي والتصنيف التلقائي وإجابات أسئلة المستودعات. يساعد التطبيق المستخدمين على تتبع الإصدارات وتصفية الأصول محلياً. الإصدار 0.9.1 متاحة من خلال إصدارات مستودع جيت هب الرسمي.",
+        "benefits": "يوفر بحثاً دلالياً وتصنيفاً تلقائياً يعتمد على التشغيل المحلي لمساعدة المستخدمين في العثور على المستودعات المفضلة بسرعة. كما يتضمن ميزات تصفية أصول المنصات وتتبع الإصدارات.",
+        "install": "قم بتنزيل المثبت المناسب مثل ملف GitHub.Stars.Manager-0.9.1.dmg أو AppImage أو GitHub.Stars.Manager.Setup.0.9.1.exe مباشرة من صفحة إصدارات مستودع جيت هب الرسمي. أكمل عملية التثبيت باتباع خطوات سطح المكتب القياسية لنظام تشغيلك.",
+        "limitations": "تأكد من توافق النظام مع صيغ الملفات التنفيذية المتوفرة واعلم أن ميزات الذكاء الاصطناعي تعتمد على بيئات المعالجة المحلية."
+      }
+    }
+  },
+  {
+    "id": "Mahmud0808/TeleDrive",
+    "slug": "teledrive",
+    "name": "TeleDrive",
+    "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
+    "stars": 581,
+    "last_release": "2026-11-19T08:20:46Z",
+    "last_push": "2026-11-26T21:00:58Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "TeleDrive-1.6.0-x86_64.AppImage",
+      "TeleDrive-1.6.0.dmg",
+      "TeleDrive-1.6.0.msi",
+      "teledrive_1.6.0_amd64.deb"
+    ],
+    "repo_url": "https://github.com/Mahmud0808/TeleDrive",
+    "release_url": "https://github.com/Mahmud0808/TeleDrive/releases/tag/v1.6.0",
+    "topics": [
+      "android",
+      "backup",
+      "cloud-storage",
+      "compose-multiplatform",
+      "encryption",
+      "file-manager",
+      "jetpack-compose",
+      "kotlin",
+      "kotlin-multiplatform",
+      "material-you",
+      "tdlib",
+      "telegram",
+      "windows-app"
+    ],
+    "category": "Security",
+    "score": 62.12,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/Mahmud0808/TeleDrive/master/android/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+    "copy": {
+      "en": {
+        "title": "TeleDrive Download & Desktop Guide | NEXDO",
+        "meta_description": "Download TeleDrive for Windows, Linux, and macOS. Turn a private Telegram channel into a personal cloud drive with optional encryption and local indexing.",
+        "keyword": "TeleDrive desktop",
+        "summary": "TeleDrive turns a private Telegram channel into a personal cloud storage drive. It features a local index for offline browsing, an integrated media player, and optional AES-256-GCM encryption. The application uses a Compose Multiplatform codebase to share storage and UI logic across platforms.",
+        "benefits": "Enables automatic backups and file management directly through a private Telegram channel. Supports media streaming and inline file previews without intermediate servers.",
+        "install": "Obtain official repository releases from the GitHub releases page. Download the appropriate package such as the MSI installer for Windows, AppImage or DEB for Linux, or the DMG file for macOS.",
+        "limitations": "The macOS build is restricted to Apple Silicon due to native library dependencies and requires clearing the quarantine flag manually on first launch."
+      },
+      "fr": {
+        "title": "Télécharger TeleDrive Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez TeleDrive pour Windows, Linux et macOS. Transformez un canal Telegram privé en espace de stockage cloud personnel avec chiffrement optionnel.",
+        "keyword": "TeleDrive bureau",
+        "summary": "TeleDrive convertit un canal Telegram privé en lecteur de stockage cloud personnel. L'application conserve un index local pour faciliter la navigation hors ligne et propose un lecteur multimédia intégré. Elle permet de gérer les fichiers, de diffuser des vidéos et d'appliquer un chiffrement optionnel.",
+        "benefits": "Permet d'utiliser un canal Telegram comme espace de stockage personnel avec indexation locale. Offre des fonctionnalités de lecture multimédia et de gestion des dossiers de manière unifiée.",
+        "install": "Récupérez les versions officielles sur la page des publications GitHub. Téléchargez le fichier d'installation MSI pour Windows, AppImage ou DEB pour Linux, ou DMG pour macOS.",
+        "limitations": "La version macOS est limitée aux puces Apple Silicon en raison de contraintes liées à une bibliothèque native, et nécessite de contourner manuellement Gatekeeper au premier lancement."
+      },
+      "ar": {
+        "title": "تنزيل TeleDrive ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل TeleDrive لنأنظمة ويندوز ولينكس وماك. تحويل قناة تيليجرام الخاصة إلى قرص سحابي شخصي مع تشفير اختياري.",
+        "keyword": "TeleDrive سطح المكتب",
+        "summary": "يقوم تطبيق TeleDrive بتحويل قناة تيليجرام الخاصة بك إلى وحدة تخزين سحابية شخصية. يحتوي البرنامج على فهرس محلي لضمان سرعة التصفح دون اتصال بالإنترنت، مع دعم مشغل الوسائط المدمج وتشفير الاختياري لملفات البيانات.",
+        "benefits": "يتيح استخدام قناة تيليجرام كقرص تخزين شخصي مع دعم التشغيل المباشر للملفات وسجل محلي سريع. يدعم إدارة الملفات والتنظيم عبر واجهة مستخدم موحدة.",
+        "install": "احصل على الإصدارات الرسمية من صفحة المستودع على جيت هب. قم بتنزيل حزمة التثبيت المناسبة مثل ملف MSI لويندوز، أو AppImage أو DEB لنظام لينكس، أو ملف DMG لنظام ماك.",
+        "limitations": "إصدار نظام ماك مخصص لمعالجات أبل سيليكون فقط بسبب اعتماد المكتبات الأصلية، ويتطلب إزالة علامة الحجر الصحي يدوياً عند التشغيل الأول."
+      }
+    }
+  },
+  {
+    "id": "FrigadeHQ/yap",
+    "slug": "yap",
+    "name": "yap",
+    "description": "Free, open source voice dictation for macOS. On-device transcription with Apple's Speech framework. No cloud/no API keys/no account.",
+    "stars": 483,
+    "last_release": "2026-11-19T21:42:30Z",
+    "last_push": "2026-11-19T21:42:30Z",
+    "license": "MIT",
+    "assets": [
+      "Yap.dmg"
+    ],
+    "repo_url": "https://github.com/FrigadeHQ/yap",
+    "release_url": "https://github.com/FrigadeHQ/yap/releases/tag/v0.1.17",
+    "topics": [
+      "accessibility",
+      "apple-speech",
+      "dictation",
+      "macos",
+      "macos-app",
+      "menubar",
+      "offline",
+      "on-device",
+      "privacy",
+      "speech-recognition",
+      "speech-to-text",
+      "swift",
+      "swiftui",
+      "transcription",
+      "voice-to-text",
+      "wispr-flow"
+    ],
+    "category": "Security",
+    "score": 60.357,
+    "trends": [],
+    "selected_date": "2026-11-27",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/FrigadeHQ/yap/main/assets/yap-icon.png",
+    "copy": {
+      "en": {
+        "title": "Yap Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Yap for macOS. Open source on-device voice dictation using Apple Speech framework. No cloud or account required.",
+        "keyword": "Yap macOS voice dictation",
+        "summary": "Yap is a free, open source voice dictation utility for macOS that performs local transcription using Apple's native Speech framework. Users trigger the tool via a global shortcut to dictate text directly into active application fields. Transcripts are saved locally, and the software operates entirely offline without requiring cloud accounts or API keys.",
+        "benefits": "It provides on-device transcription with minimal resource usage and no cloud connectivity. Users can dictate directly into any active text field while maintaining local transcript history.",
+        "install": "Download the official Yap.dmg file from the GitHub repository releases. Drag the application into your Applications folder to complete setup.",
+        "limitations": "Requires macOS 26 (Tahoe) on an Apple Silicon Mac; Intel Macs are not supported."
+      },
+      "fr": {
+        "title": "Yap Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez Yap pour macOS. Dictée vocale open source sur l'appareil utilisant le framework Apple Speech. Sans cloud ni compte.",
+        "keyword": "Yap dictée vocale macOS",
+        "summary": "Yap est un utilitaire de dictée vocale gratuit et open source pour macOS qui effectue une transcription locale à l'aide du framework Speech d'Apple. Les utilisateurs activent l'outil via un raccourci global pour dicter du texte directement dans les champs d'application actifs. Les transcriptions sont enregistrées localement et le logiciel fonctionne hors ligne sans nécessiter de comptes cloud ou de clés API.",
+        "benefits": "Il offre une transcription sur l'appareil avec une utilisation minimale des ressources et sans connexion au cloud. Les utilisateurs peuvent dicter directement dans n'importe quel champ de texte actif tout en conservant un historique local des transcriptions.",
+        "install": "Téléchargez le fichier officiel Yap.dmg depuis les versions du dépôt GitHub. Glissez l'application dans votre dossier Applications pour terminer l'installation.",
+        "limitations": "Nécessite macOS 26 (Tahoe) sur un Mac Apple Silicon ; les Mac Intel ne sont pas pris en charge."
+      },
+      "ar": {
+        "title": "Yap تحميل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Yap لنظام macOS. إملاء صوتي مجاني مفتوح المصدر على الجهاز باستخدام إطار عمل Apple Speech. لا سحاب أو حساب مطلوب.",
+        "keyword": "Yap الإملاء الصوتي macOS",
+        "summary": "تطبيق Yap هو أداة إملاء صوتي مجانية ومفتوحة المصدر لنظام macOS تقوم بالنسخ المحلي باستخدام إطار عمل Speech الأصلي من Apple. يقوم المستخدمون بتنشيط الأداة عبر اختصار عام لإملاء النص مباشرة في حقول التطبيق النشطة. يتم حفظ النصوص محلياً، ويعمل البرنامج بالكامل دون اتصال بالإنترنت دون الحاجة إلى حسابات سحابية أو مفاتيح واجهة برمجة التطبيقات.",
+        "benefits": "يوفر نسخاً على الجهاز لاستخدام الحد الأدنى من الموارد دون اتصال سحابي. يمكن للمستخدمين الإملاء مباشرة في أي حقل نصي نشط مع الاحتفاظ بسجل نصوص محلي.",
+        "install": "قم بتنزيل ملف Yap.dmg الرسمي من إصدارات مستودع GitHub. اسحب التطبيق إلى مجلد التطبيقات الخاص بك لإكمال الإعداد.",
+        "limitations": "يتطلب نظام macOS 26 (Tahoe) على جهاز Mac مزود بشريحة Apple Silicon؛ أجهزة Mac التي تعمل بنظام Intel غير مدعومة."
+      }
+    }
   }
 ]
