@@ -52,6 +52,7 @@ MARKS={
  'mac':('svg','M16.9 12.6c0-2.3 1.9-3.4 2-3.5-1-1.5-2.6-1.7-3.2-1.7-1.3-.2-2.5.8-3.2.8s-1.7-.8-2.8-.8c-1.5 0-2.9.9-3.7 2.1-1.6 2.6-.4 6.6 1.1 8.7.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.8-.7 1.3 0 1.7.7 2.8.6 1.2 0 1.9-1 2.6-2.1.8-1.2 1.1-2.4 1.1-2.5-2-.8-2.1-2.9-2.1-3ZM14.8 5.8c.6-.8 1.1-1.9 1-3.1-1 .1-2.2.8-2.9 1.6-.6.7-1.1 1.8-.9 2.9 1 .1 2.1-.5 2.8-1.4Z'),
  'linux':('svg','M12 1.3c-3 0-4.4 2.6-4.4 6.7v2c0 1.7-.5 2.9-1.7 4.9l-2.3 3.5c-.9 1.3-.4 2.9.9 3.4 1.1.5 2.3 0 3.6-.2a10.8 10.8 0 0 0 7.8 0c1.3.2 2.5.7 3.6.2 1.3-.5 1.8-2.1.9-3.4L18.1 15c-1.2-2-1.7-3.2-1.7-4.9V8c0-4.1-1.4-6.7-4.4-6.7Z')
 }
+EXTRA_KINDS=('wordpress-plugins','ai-tools','mcp','browser-extensions','tv-apps')
 DOWNLOAD_KINDS={'windows','mac','linux','ios','android','microsoft','browser','publisher'}
 # Cross-platform additions are checked by exact application identity and
 # official publisher/store evidence, never inferred from category keywords.
@@ -275,8 +276,40 @@ def mobile(soup,locale,apple_sites):
     built=build(soup,area,media,name,locale,options)
     return {'name':name,'platforms':[p for p,_ in built], 'urls':[u for _,u in built]}
 
+def extra(soup,locale,record,kind):
+    """Use authoritative catalog destinations, not the mobile/game heuristics."""
+    area=soup.select_one('.v-detail')
+    media=area.select_one('.v-detail-image') if area else None
+    h1=area.select_one('h1') if area else None
+    if not media or not h1:raise RuntimeError('Missing detail layout for '+str(record.get('name')))
+    name=h1.get_text(' ',strip=True)
+    source=record.get('source_url') or record.get('url') or ''
+    options=[]
+    if kind=='wordpress-plugins' and urlparse(source).hostname=='wordpress.org' and re.fullmatch(r'/plugins/[a-z0-9-]+/?',urlparse(source).path):
+        options.append(('publisher',source))
+    elif repo_root(source):
+        options.append(('github',repo_root(source)))
+    elif valid_url(source):
+        options.append(('website',source))
+    # Only use separately documented store/publisher URLs, never guessed IDs or release assets.
+    for key in ('url','download_url','website','homepage','store_url','release_url'):
+        url=record.get(key)
+        if not isinstance(url,str) or not valid_url(url) or any(url.rstrip('/')==u.rstrip('/') for _,u in options):continue
+        host=urlparse(url).hostname
+        platform=('android' if host=='play.google.com' else 'ios' if host=='apps.apple.com' else 'github' if repo_root(url) else 'website')
+        if platform=='github':continue
+        if not any(p==platform for p,_ in options):options.append((platform,url))
+    built=build(soup,area,media,name,locale,options)
+    if not built:raise RuntimeError('No verified official action for '+name)
+    for old in area.select('a.v-primary,a.v-btn'):old.decompose()
+    return {'name':name,'platforms':[p for p,_ in built],'urls':[u for _,u in built]}
 def run():
     paths=sorted(SITE.glob('**/apps/*/index.html'))
+    records={}
+    for kind in EXTRA_KINDS:
+        state=ROOT/'auto_agent/state'/(kind+'-published.json')
+        if state.exists():
+            for row in json.loads(state.read_text(encoding='utf-8')):records[(kind,row['slug'])]=row
     apple_ids=[]
     for file in paths:
         # Extract exact IDs only from already documented Apple store listing links.
@@ -289,10 +322,22 @@ def run():
         soup=BeautifulSoup(old,'html.parser')
         loc=(soup.html.get('lang','en') if soup.html else 'en')
         if loc not in WORDS:loc='en'
-        result=pc(soup,loc,file.parent.name) if soup.select_one('.detail-hero') else mobile(soup,loc,sites)
+        parts=file.relative_to(SITE).parts
+        kind=parts[-4] if len(parts)>=4 else ''
+        if kind in EXTRA_KINDS:
+            record=records.get((kind,file.parent.name))
+            if not record:raise RuntimeError('Missing catalog source for '+str(file))
+            result=extra(soup,loc,record,kind)
+        else:result=pc(soup,loc,file.parent.name) if soup.select_one('.detail-hero') else mobile(soup,loc,sites)
         if result is None:continue
-        category='pc' if soup.select_one('.detail-hero') else 'games' if '/games/' in str(file) else 'mobile'
+        category=kind if kind in EXTRA_KINDS else 'pc' if soup.select_one('.detail-hero') else 'games' if '/games/' in str(file) else 'mobile'
         options=result['platforms']
+        if category in EXTRA_KINDS:
+            grid=soup.select_one('.v-detail .nexdo-platform-grid')
+            assert grid and options and int(grid['data-count'])==len(options),str(file)
+            if len(options)<=2:assert 'v-detail-image' in grid.parent.get('class',[]),str(file)
+            else:assert 'v-lead' in grid.find_previous_sibling().get('class',[]),str(file)
+            assert len(set(result['urls']))==len(options),str(file)
         counts[category]+=1
         real=sum(p in DOWNLOAD_KINDS for p in options)
         if real<2:

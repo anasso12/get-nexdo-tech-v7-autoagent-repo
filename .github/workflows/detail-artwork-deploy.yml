@@ -19,7 +19,7 @@ permissions:
 jobs:
   artwork:
     runs-on: ubuntu-24.04
-    timeout-minutes: 35
+    timeout-minutes: 50
     env:
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -150,6 +150,10 @@ jobs:
               assert b.select_one('svg.nexdo-platform-brand-svg path'),filename
               assert b.has_attr('data-nexdo-secondary')
               assert not b.has_attr('data-nexdo-official')
+          for kind in ('wordpress-plugins','ai-tools','mcp','browser-extensions','tv-apps'):
+            pages=[p for p in audit['pages_detail'] if p['kind']==kind]
+            assert pages and all(p['action_count']>=1 for p in pages),(kind,len(pages))
+            print('Verified CTA coverage',kind,len(pages),'localized pages')
           print('Verified platform audit:',audit['by_category'],'multi-platform downloads:',audit['with_two_or_more_downloads'],
                 'unverified second download count:',audit['missing_second_download'])
           print('Platform CTA audit: Blender 3, 7-Zip 1, WhatsApp 2, browser game 1; layout CSS passed')

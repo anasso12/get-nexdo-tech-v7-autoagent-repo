@@ -4,11 +4,16 @@
 const { chromium, devices } = require('playwright');
 const assert = require('node:assert/strict');
 
+const fs=require('node:fs');
 const pages=[
  '/apps/blender/','/apps/canva-desktop/','/apps/7-zip/',
  '/mobile/apps/whatsapp-310633997/','/games/apps/candywrapper-harmonyhoney/',
  '/fr/apps/canva-desktop/','/ar/mobile/apps/whatsapp-310633997/'
 ];
+for(const kind of ['wordpress-plugins','ai-tools','mcp','browser-extensions','tv-apps']){
+ const state=JSON.parse(fs.readFileSync('auto_agent/state/'+kind+'-published.json','utf8'));
+ for(const locale of ['','/fr','/ar'])if(state.length)pages.push(locale+'/'+kind+'/apps/'+state[0].slug+'/');
+}
 const host='http://127.0.0.1:8899';
 function rgb(s){
  const v=s.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)/i);
