@@ -206,7 +206,33 @@ SOURCE_LABELS={
 'ar':('المصدر والتحقق','الناشر','المصدر','المنصة','الترخيص','تاريخ الإصدار','بيانات المصدر غير متاحة',
       'عروض الشركاء اختيارية. يمكنك استخدام الروابط الرسمية دون إكمال أي عرض.')
 }
-def source_verification_card(soup,column,lang,record):
+REVIEW_COPY={
+'en':('App review','What it offers','Consider before installing','Editorial assessment based on listed publisher information; not a hands-on test.','User rating','No verified numerical user rating available.','Read publisher or store information','Read editorial review','GitHub stars (community interest, not ratings)'),
+'fr':('Avis éditorial','Fonctionnalités','Points à vérifier avant installation','Analyse éditoriale fondée sur les informations de l’éditeur ; aucun test pratique revendiqué.','Note des utilisateurs','Aucune note numérique vérifiée disponible.','Consulter les informations de la source','Lire l’avis éditorial','Étoiles GitHub (intérêt communautaire, pas une note)'),
+'ar':('مراجعة التطبيق','ما يقدمه التطبيق','ما يجب التحقق منه قبل التثبيت','مراجعة تحريرية مبنية على معلومات الناشر، وليست اختبارا عمليا.','تقييم المستخدمين','لا يتوفر تقييم رقمي موثّق.','اطلع على معلومات الناشر أو المتجر','اقرأ المراجعة التحريرية','نجوم GitHub (اهتمام المجتمع وليست تقييما)')}
+def editorial_review(soup,article,lang,record):
+    t=REVIEW_COPY[lang]
+    for old in article.select('[data-nexdo-editorial-review]'):old.decompose()
+    copy=record.get('copy',{}).get(lang,{})
+    def paragraph(section_id):
+        section=article.find(id=section_id)
+        p=section.find('p') if section else None
+        return p.get_text(' ',strip=True) if p else ''
+    overview=copy.get('summary') or paragraph('guide-section-1')
+    features=copy.get('benefits') or copy.get('why') or paragraph('guide-section-2')
+    caution=copy.get('limitations') or copy.get('caution') or paragraph('guide-section-3')
+    assert overview and features and caution, 'Missing app-specific review material'
+    section=soup.new_tag('section',attrs={'id':'app-review','data-nexdo-editorial-review':'1','class':'nexdo-editorial-review'})
+    def add(tag,value):
+        node=soup.new_tag(tag);node.string=value;section.append(node)
+    add('h2',t[0]);add('p',overview);add('h3',t[1]);add('p',features);add('h3',t[2]);add('p',caution);add('p',t[3])
+    faq=article.find(id='faq')
+    if faq:faq.insert_before(section)
+    else:article.append(section)
+    toc=article.select_one('.nexdo-guide-toc ol')
+    if toc and not toc.select_one('a[href="#app-review"]'):
+        li=soup.new_tag('li');a=soup.new_tag('a',href='#app-review');a.string=t[0];li.append(a);toc.append(li)
+def source_verification_card(soup,column,lang,record,current,ratings):
     title,publisher_label,source_label,platform_label,license_label,date_label,unavailable,note=SOURCE_LABELS[lang]
     card=column.select_one(':scope > .detail-aside')
     previous_link=card.select_one('a[href]') if card else None
@@ -258,7 +284,19 @@ def source_verification_card(soup,column,lang,record):
         item=soup.new_tag('dd',dir='auto')
         item.append(value)
         details.extend((term,item))
+    t=REVIEW_COPY[lang]
+    term=soup.new_tag('dt');term.string=t[4]
+    value=soup.new_tag('dd',attrs={'data-nexdo-source-review':'1'})
+    entry=ratings.get(canonical(current))
+    if entry:value.append(badge(soup,current,lang,ratings,True))
+    else:value.string=t[5]
+    details.extend((term,value))
+    if isinstance(record.get('stars'),int) and record['stars']>=0 and parsed.hostname=='github.com':
+        term=soup.new_tag('dt');term.string=t[8];value=soup.new_tag('dd');value.string=f"{record['stars']:,}";details.extend((term,value))
     card.append(details)
+    review_link=soup.new_tag('a',href='#app-review',attrs={'class':'nexdo-source-review-link','data-nexdo-review-link':'1'});review_link.string=t[7];card.append(review_link)
+    if source_name:
+        direct=soup.new_tag('a',href=source,target='_blank',rel='noopener noreferrer',attrs={'class':'nexdo-source-review-link','data-nexdo-review-link':'1'});direct.string=t[6];card.append(direct)
     disclosure=soup.new_tag('p');disclosure.string=note
     card.append(disclosure)
     column.insert(0,card)
@@ -288,7 +326,7 @@ def detail_recent_sidebar(soup,main,lang,current,featured,rows,ratings):
         layout.append(column)
     verification=layout.select_one('.detail-aside')
     if verification and verification.parent is not column:column.insert(0,verification.extract())
-    source_verification_card(soup,column,lang,rows.get(canonical(current),{}))
+    source_verification_card(soup,column,lang,rows.get(canonical(current),{}),current,ratings)
     for old in column.select('.nexdo-detail-recent'):old.decompose()
     recent=soup.new_tag('aside',attrs={'class':'nexdo-detail-recent','aria-label':RECENT_LABELS[lang][0]})
     title=soup.new_tag('h2');title.string=RECENT_LABELS[lang][0];recent.append(title)
@@ -331,6 +369,7 @@ def run():
             data=json.loads(source.string or '[]')
             for item in data:item['rating']=ratings.get(canonical(item['href']))
             featured[locale]=data
+    reviewed=0
     for p in SITE.rglob('*.html'):
         if p.name=='locker.html':continue
         old=p.read_text(encoding='utf-8');soup=BeautifulSoup(old,'html.parser')
@@ -361,7 +400,13 @@ def run():
         if detail:
             heading=main.select_one('.detail-hero h1,.v-detail h1')
             if heading:heading.insert_after(badge(soup,'/'+path.removesuffix('index.html'),lang,ratings,True))
-            detail_recent_sidebar(soup,main,lang,'/'+path.removesuffix('index.html'),featured.get(lang,[]),rows,ratings)
+            current='/'+path.removesuffix('index.html')
+            article=main.select_one('.detail-copy,.v-article')
+            assert article, f'Missing review article: {p}'
+            editorial_review(soup,article,lang,rows.get(canonical(current),{}))
+            detail_recent_sidebar(soup,main,lang,current,featured.get(lang,[]),rows,ratings)
+            assert len(soup.select('[data-nexdo-editorial-review]'))==1 and len(soup.select('[data-nexdo-source-review]'))==1, f'Review QA failed: {p}'
+            reviewed+=1
         for card in main.select('.detail-related-card[href],.v-related-card[href]'):
             card.append(badge(soup,card['href'],lang,ratings))
         if listing and not home:
@@ -378,4 +423,7 @@ def run():
                 node.string=json.dumps(data,ensure_ascii=False).replace('</','<\\/')
         new=str(soup)
         if old!=new:p.write_text(new,encoding='utf-8')
+    expected=sum(1 for p in SITE.rglob('index.html') if re.fullmatch(r'(?:(?:fr|ar)/)?(?:apps|mobile/apps|games/apps)/[^/]+/index.html',p.relative_to(SITE).as_posix()))
+    assert reviewed==expected and expected>0,(reviewed,expected)
+    print(f'REVIEW COVERAGE: {reviewed}/{expected} localized app pages; editorial review and source rating status verified')
     print('Verified App Store scores:',len(ratings),'of',len(rows),'published state records; missing scores remain unavailable.')

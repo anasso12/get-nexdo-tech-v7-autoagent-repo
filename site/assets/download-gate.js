@@ -50,6 +50,7 @@ if(APP_DETAIL_PATH.test(location.pathname))document.addEventListener('click',e=>
  const target=e.target;
  if(!(target instanceof Element))return;
  const anchor=target.closest('a[href]');
+ if(anchor?.hasAttribute('data-nexdo-review-link'))return;
  if(!anchor||!anchor.matches([
   '.detail-hero .nexdo-platform-grid .nexdo-platform-download',
   '.v-detail .nexdo-platform-grid .nexdo-platform-download',

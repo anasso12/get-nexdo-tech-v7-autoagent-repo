@@ -877,3 +877,6 @@ html[dir="rtl"] .nexdo-new-badge{letter-spacing:0}
 .nexdo-policy-links a,.nexdo-policy-content a{color:var(--accent);overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:4px}
 .nexdo-policy-actions{border-top:1px solid var(--line,#8884);padding-top:20px;margin-top:24px}.nexdo-policy-email a{font-weight:700}
 @media(max-width:760px){.nexdo-policy{grid-template-columns:minmax(0,1fr);gap:18px}.nexdo-policy-intro{padding:20px 0!important}.nexdo-policy-content,.nexdo-policy-links{padding:18px!important}}
+
+/* Source-backed review layout */
+.nexdo-editorial-review{padding:clamp(16px,3vw,28px);border:1px solid var(--line,#8884);border-radius:14px;overflow-wrap:anywhere}.nexdo-editorial-review h3{margin-top:18px;color:var(--ink)}.nexdo-editorial-review p:last-child{font-size:.9rem;color:var(--muted)}.nexdo-source-review-link{display:block;margin:10px 0;color:var(--accent);text-decoration:underline;text-underline-offset:3px}.detail-aside [data-nexdo-source-review] .nexdo-app-rating{justify-content:flex-start;text-align:start}
