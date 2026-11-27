@@ -192,6 +192,8 @@ def web_games(existing):
     return out
 
 def games_candidates(existing):
+    from game_platforms import pc_candidates
+    pc=pc_candidates(existing)
     chart=apple_chart(6014)
     rank_by_id={a:rank for a,rank in chart}
     mobile=[]
@@ -202,7 +204,7 @@ def games_candidates(existing):
     # Prefer a balanced set: mobile chart games AND playable web games.
     web=web_games(existing)
     web.sort(key=lambda x:-x['score'])
-    chosen=mobile[:16]+web[:16]
+    chosen=[a for group in zip(mobile[:16],web[:16],pc[:16]) for a in group] if pc and mobile and web else mobile[:16]+pc[:16]+web[:16]
     return chosen
 
 def discover(kind):
@@ -256,7 +258,7 @@ def copy_with_gemini(app,kind):
 
 def html_image(app):
     src=app['image']
-    if not (urlparse(src).hostname=='avatars.githubusercontent.com' or src.startswith('https://www.google.com/s2/favicons?domain=') or safeurl(src,'image') or (app['source_type'] in ('github_web','github_project') and src.startswith('https://opengraph.githubassets.com/1/')) or (app['source_type']=='wordpress_directory' and urlparse(src).hostname=='ps.w.org')):
+    if not (urlparse(src).hostname in ('cdn.cloudflare.steamstatic.com','shared.cloudflare.steamstatic.com','cdn.akamai.steamstatic.com','store.akamai.steamstatic.com','shared.akamai.steamstatic.com') or urlparse(src).hostname=='avatars.githubusercontent.com' or src.startswith('https://www.google.com/s2/favicons?domain=') or safeurl(src,'image') or (app['source_type'] in ('github_web','github_project') and src.startswith('https://opengraph.githubassets.com/1/')) or (app['source_type']=='wordpress_directory' and urlparse(src).hostname=='ps.w.org')):
         return ''
     caption=('Official App Store artwork' if app.get('image_kind')=='official_app_artwork' else 'Publisher avatar' if app.get('image_kind')=='publisher_avatar' else 'Publisher logo or icon' if app.get('kind') in EXTRA_KINDS else 'Publisher artwork')
     return '<img src="'+html.escape(src,quote=True)+'" alt="'+html.escape(app['name']+' — '+caption,quote=True)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer">'
@@ -294,7 +296,8 @@ def card(app,kind,lang):
     rank=(' · #'+str(app['chart_rank'])+' US' if app.get('chart_rank') else '')
     source=app['source']+rank
     searchable=(app['name']+' '+d['summary']+' '+app.get('category','')).lower()
-    return ('<article class="v-card" data-platform="'+html.escape(app['platform'],quote=True)+'" '
+    from game_platforms import groups
+    return ('<article class="v-card" data-game-platforms="'+html.escape(' '.join(groups(app)) if kind=='games' else '',quote=True)+'" data-platform="'+html.escape(app['platform'],quote=True)+'" '
       'data-find="'+html.escape(searchable,quote=True)+'">'
       '<div class="v-card-top"><a class="v-image" href="'+link+'" aria-label="'+html.escape(w['details']+': '+app['name'],quote=True)+'">'+html_image(app)+'</a>'
       '<div class="v-card-intro"><span class="v-platform">'+html.escape(app['platform'])+'</span>'
@@ -345,9 +348,11 @@ def index(kind,lang,items):
              'ar':{'mobile':'تطبيقات','games':'ألعاب'}}[lang][kind])
     all_platforms={'en':'All platforms','fr':'Toutes plateformes','ar':'كل الأنظمة'}[lang]
     toolbox_class='v-toolbox v-one-platform' if len(types)==1 else 'v-toolbox'
+    from game_platforms import tabs
+    game_tabs=tabs(lang) if kind=='games' else ''
     body=('<main class="wrap v-main"><div class="v-hero"><span class="v-kicker">NEXDO / '+html.escape(w['recent'])+'</span>'
        '<h1>'+html.escape(w[kind])+'</h1><p>'+html.escape(subtitle)+'</p><div class="v-counts"><span class="v-count">'+str(len(items))+' '+counter+'</span>'+counts+'</div></div>'
-       '<section class="v-directory"><div class="'+toolbox_class+'"><input id="v-search" type="search" placeholder="'+html.escape(w['search'],quote=True)+'" aria-label="'+html.escape(w['search'])+'">'
+       '<section class="v-directory">'+game_tabs+'<div class="'+toolbox_class+'"><input id="v-search" type="search" placeholder="'+html.escape(w['search'],quote=True)+'" aria-label="'+html.escape(w['search'])+'">'
        '<select id="v-filter" aria-label="'+html.escape(w['platform'])+'"><option value="all">'+all_platforms+'</option>'
        +''.join('<option value="'+html.escape(t,quote=True)+'">'+html.escape(t)+'</option>' for t in types)+'</select></div>'
        '<div class="v-grid" id="v-grid">'+cards+'</div><p id="v-empty"'+('' if not items else ' hidden')+'>'+html.escape(w['empty'])+'</p></section>'

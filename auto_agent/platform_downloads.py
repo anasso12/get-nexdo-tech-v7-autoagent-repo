@@ -306,6 +306,8 @@ def extra(soup,locale,record,kind):
     for old in area.select('a.v-primary,a.v-btn'):old.decompose()
     return {'name':name,'platforms':[p for p,_ in built],'urls':[u for _,u in built]}
 def run():
+    from game_platforms import load_games, game_options
+    games=load_games()
     paths=sorted(SITE.glob('**/apps/*/index.html'))
     records={}
     for kind in EXTRA_KINDS:
@@ -330,6 +332,14 @@ def run():
             record=records.get((kind,file.parent.name))
             if not record:raise RuntimeError('Missing catalog source for '+str(file))
             result=extra(soup,loc,record,kind)
+        elif kind=='games' and file.parent.name in games:
+            record=games[file.parent.name]
+            area=soup.select_one('.v-detail');media=area.select_one('.v-detail-image');name=area.select_one('h1').get_text(' ',strip=True)
+            options=game_options(record,sites,ANDROID_BY_APPLE_ID)
+            built=build(soup,area,media,name,loc,options)
+            if not built:raise RuntimeError('Missing game action '+name)
+            for old in area.select('a.v-primary,a.v-btn'):old.decompose()
+            result={'name':name,'platforms':[p for p,_ in built],'urls':[u for _,u in built]}
         else:result=pc(soup,loc,file.parent.name) if soup.select_one('.detail-hero') else mobile(soup,loc,sites)
         if result is None:continue
         category=kind if kind in EXTRA_KINDS else 'pc' if soup.select_one('.detail-hero') else 'games' if '/games/' in str(file) else 'mobile'
