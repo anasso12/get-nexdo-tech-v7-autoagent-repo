@@ -165,6 +165,9 @@ def mobile_candidates(existing):
     if len([x for x in found.values() if AI_TITLE.search(x['name']) or CHAT_TITLE.search(x['name'])])<40:
         from independent_sources import play_candidates
         for x in play_candidates(existing|set(found),kind='mobile'):found.setdefault(x['id'],x)
+    from independent_sources import apkpure_candidates
+    if len(found)<60:
+        for x in apkpure_candidates(existing|set(found),kind='mobile'):found.setdefault(x['id'],x)
     return sorted(found.values(),key=lambda x:-x['score'])
 
 def web_games(existing):
@@ -222,12 +225,14 @@ def games_candidates(existing):
             if len(mobile)>=40:break
     mobile.sort(key=lambda x:-x['score'])
     pc=pc_candidates(existing)+web_games(existing)
-    from independent_sources import gog_candidates,play_candidates
+    from independent_sources import gog_candidates,play_candidates,apkpure_candidates
     if len(pc)<30:pc+=gog_candidates(existing|{x['id'] for x in pc})
     for x in pc:x['daily_group']='pc'
     tv=tv_candidates(existing)
     if len(tv)<30:tv+=play_candidates(existing|{x['id'] for x in tv},tv=True)
     if len(mobile)<30:mobile+=play_candidates(existing|{x['id'] for x in mobile+tv},kind='games')
+    if len(tv)<30:tv+=apkpure_candidates(existing|{x['id'] for x in tv},kind='games',tv=True)
+    if len(mobile)<30:mobile+=apkpure_candidates(existing|{x['id'] for x in mobile+tv},kind='games')
     return mobile[:30]+pc[:30]+tv[:30]
 
 def discover(kind):
@@ -286,9 +291,9 @@ def copy_with_gemini(app,kind):
 
 def html_image(app):
     src=app['image']
-    if not (urlparse(src).hostname in ('cdn.cloudflare.steamstatic.com','shared.cloudflare.steamstatic.com','cdn.akamai.steamstatic.com','store.akamai.steamstatic.com','shared.akamai.steamstatic.com') or (app['source_type']=='google_play' and urlparse(src).hostname in ('play-lh.googleusercontent.com','lh3.googleusercontent.com')) or (app['source_type']=='gog_store' and urlparse(src).hostname in ('images.gog-statics.com','images-1.gog.com','images-2.gog.com','images-3.gog.com','images-4.gog.com')) or (app['source_type']=='mozilla_addon' and urlparse(src).hostname=='addons.mozilla.org') or (app['source_type']=='mcp_registry' and urlparse(src).hostname=='raw.githubusercontent.com') or (app['source_type']=='hf_space' and urlparse(src).hostname=='huggingface.co') or urlparse(src).hostname=='avatars.githubusercontent.com' or src.startswith('https://www.google.com/s2/favicons?domain=') or safeurl(src,'image') or (app['source_type'] in ('github_web','github_project') and src.startswith('https://opengraph.githubassets.com/1/')) or (app['source_type']=='wordpress_directory' and urlparse(src).hostname=='ps.w.org')):
+    if not ((app.get('image_kind')=='third_party_app_artwork' and urlparse(src).scheme=='https' and urlparse(src).hostname in ('image.winudf.com','image.apkpure.com','static.apkpure.com') and urlparse(app.get('image_source_url','')).hostname in ('apkpure.com','www.apkpure.com')) or urlparse(src).hostname in ('cdn.cloudflare.steamstatic.com','shared.cloudflare.steamstatic.com','cdn.akamai.steamstatic.com','store.akamai.steamstatic.com','shared.akamai.steamstatic.com') or (app['source_type']=='google_play' and urlparse(src).hostname in ('play-lh.googleusercontent.com','lh3.googleusercontent.com')) or (app['source_type']=='gog_store' and urlparse(src).hostname in ('images.gog-statics.com','images-1.gog.com','images-2.gog.com','images-3.gog.com','images-4.gog.com')) or (app['source_type']=='mozilla_addon' and urlparse(src).hostname=='addons.mozilla.org') or (app['source_type']=='mcp_registry' and urlparse(src).hostname=='raw.githubusercontent.com') or (app['source_type']=='hf_space' and urlparse(src).hostname=='huggingface.co') or urlparse(src).hostname=='avatars.githubusercontent.com' or src.startswith('https://www.google.com/s2/favicons?domain=') or safeurl(src,'image') or (app['source_type'] in ('github_web','github_project') and src.startswith('https://opengraph.githubassets.com/1/')) or (app['source_type']=='wordpress_directory' and urlparse(src).hostname=='ps.w.org')):
         return ''
-    caption=('Official App Store artwork' if app.get('image_kind')=='official_app_artwork' else 'Publisher avatar' if app.get('image_kind')=='publisher_avatar' else 'Publisher logo or icon' if app.get('kind') in EXTRA_KINDS else 'Publisher artwork')
+    caption=('App icon from APKPure' if app.get('image_kind')=='third_party_app_artwork' else 'Official App Store artwork' if app.get('image_kind')=='official_app_artwork' else 'Publisher avatar' if app.get('image_kind')=='publisher_avatar' else 'Publisher logo or icon' if app.get('kind') in EXTRA_KINDS else 'Publisher artwork')
     return '<img src="'+html.escape(src,quote=True)+'" alt="'+html.escape(app['name']+' — '+caption,quote=True)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer">'
 
 def menu(lang):
