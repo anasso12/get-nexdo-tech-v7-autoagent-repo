@@ -192,42 +192,42 @@ def web_games(existing):
     return out
 
 def games_candidates(existing):
-    from game_platforms import pc_candidates
-    pc=pc_candidates(existing)
+    from game_platforms import pc_candidates, tv_candidates
     chart=apple_chart(6014)
-    rank_by_id={a:rank for a,rank in chart}
+    ranks=dict(chart)
     mobile=[]
-    for item in apple_lookup(list(rank_by_id)[:100]):
-        x=normalized_apple(item,'games',rank_by_id.get(str(item.get('trackId'))))
-        if x and x['id'] not in existing:mobile.append(x)
+    for item in apple_lookup(list(ranks)[:100]):
+        x=normalized_apple(item,'games',ranks.get(str(item.get('trackId'))))
+        if x and x['id'] not in existing:
+            x['daily_group']='mobile'
+            mobile.append(x)
     mobile.sort(key=lambda x:-x['score'])
-    # Prefer a balanced set: mobile chart games AND playable web games.
-    web=web_games(existing)
-    web.sort(key=lambda x:-x['score'])
-    chosen=[a for group in zip(mobile[:16],web[:16],pc[:16]) for a in group] if pc and mobile and web else mobile[:16]+pc[:16]+web[:16]
-    return chosen
+    pc=pc_candidates(existing)+web_games(existing)
+    for x in pc:x['daily_group']='pc'
+    tv=tv_candidates(existing)
+    return mobile[:30]+pc[:30]+tv[:30]
 
 def discover(kind):
     STATE.mkdir(parents=True,exist_ok=True)
     q=queue_path(kind)
-    if q.exists():
+    if q.exists() and kind!='games':
         print(kind,'queue already exists:',q.name);return
+    prior=json.loads(q.read_text()) if q.exists() else {}
     existing={x['id'] for x in history(kind)}
     if kind in EXTRA_KINDS:
         from extra_catalog import candidates
         options=candidates(kind,existing)
     else:options=mobile_candidates(existing) if kind=='mobile' else games_candidates(existing)
     if kind=='games':
-        mobile=[x for x in options if x['platform']!='Web browser']
-        web=[x for x in options if x['platform']=='Web browser']
-        ordered=[]
-        for i in range(max(len(mobile),len(web))):
-            if i<len(mobile):ordered.append(mobile[i])
-            if i<len(web):ordered.append(web[i])
-        options=ordered
-    options=options[:28]
+        from game_platforms import daily_group
+        merged={a['id']:a for a in prior.get('queue',[])}
+        merged.update({a['id']:a for a in options})
+        options=[]
+        for group in ('mobile','pc','tv'):
+            options.extend([a for a in merged.values() if daily_group(a)==group][:30])
+    else:options=options[:28]
     if not options:raise RuntimeError('No verifiable '+kind+' candidates. Refusing fabricated listings.')
-    q.write_text(json.dumps({'kind':kind,'date':DATE,'queue':options,'published':[],'failures':{},'source_note':'Apple public charts, iTunes official app listings, GitHub projects'},ensure_ascii=False,indent=2),encoding='utf-8')
+    q.write_text(json.dumps({'kind':kind,'date':DATE,'queue':options,'published':prior.get('published',[]),'failures':prior.get('failures',{}),'source_note':'Apple public charts, iTunes official app listings, GitHub projects'},ensure_ascii=False,indent=2),encoding='utf-8')
     print('Discovered',len(options),kind,'candidates; eligible today up to',MAX_DAILY)
 
 def copy_with_gemini(app,kind):
@@ -477,8 +477,14 @@ def publish(kind):
     known={r['id'] for r in hist}
     failures=data.setdefault('failures',{})
     done=0
+    from game_platforms import daily_group
+    groups=('mobile','pc','tv')
+    totals={g:sum(a['id'] in daily and daily_group(a)==g for a in hist) for g in groups} if kind=='games' else {}
     for app in data['queue']:
-        if len(daily)>=MAX_DAILY:break
+        if kind=='games':
+            group=daily_group(app)
+            if group not in totals or totals[group]>=MAX_DAILY:continue
+        elif len(daily)>=MAX_DAILY:break
         if app['id'] in known:continue
         if app['id'] in daily:continue
         if kind=='mobile' and not (AI_TITLE.search(app['name']) or CHAT_TITLE.search(app['name'])):
@@ -492,6 +498,9 @@ def publish(kind):
             hist.append(app)
             known.add(app['id'])
             daily.add(app['id'])
+            if kind=='games':
+                app['daily_group']=group
+                totals[group]+=1
             failures.pop(app['id'],None)
             done+=1
             print('VERIFIED',kind,app['name'],app['platform'],flush=True)
@@ -507,6 +516,10 @@ def publish(kind):
     # Ensures pages are rendered even if no new valid items or quota is exhausted.
     if kind not in EXTRA_KINDS:refresh_apple_artwork(kind)
     rebuild(kind)
+    if kind=='games':
+        for group in groups:
+            print(f'GAMES QUOTA {group}: {totals[group]}/{MAX_DAILY}')
+            if totals[group]<MAX_DAILY:print(f'::warning::Games {group} verified quota incomplete; retry on next scheduled run')
     print('COMPLETED',kind,'new this run',done,'total today',len(daily),'catalog total',len(hist),flush=True)
 
 def audit():

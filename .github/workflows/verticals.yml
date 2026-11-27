@@ -24,7 +24,7 @@ permissions:
 jobs:
   verticals:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 150
     env:
       GH_TOKEN: ${{ github.token }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -84,7 +84,7 @@ jobs:
       - name: Write 10 mobile AI and chat pages
         if: steps.choice.outputs.mode == 'publish'
         run: python auto_agent/verticals.py --mode publish --kind mobile
-      - name: Write 10 mobile and browser games
+      - name: Write up to 10 games per Mobile PC and TV group
         if: steps.choice.outputs.mode == 'publish'
         run: python auto_agent/verticals.py --mode publish --kind games
       - name: Publish ten verified items per new category

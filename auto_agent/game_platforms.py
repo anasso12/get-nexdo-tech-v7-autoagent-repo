@@ -89,3 +89,25 @@ def refresh():
             if slug in games:c['data-game-platforms']=' '.join(groups(games[slug]))
         p.write_text(str(soup),encoding='utf-8')
     print('GAME PLATFORM GROUPS:',{g:sum(g in groups(a) for a in games.values()) for g in ('mobile','pc','tv')})
+
+def daily_group(a):
+    if a.get('daily_group') in ('mobile','pc','tv'):return a['daily_group']
+    g=groups(a)
+    return 'mobile' if 'mobile' in g else 'pc' if 'pc' in g else 'tv' if 'tv' in g else ''
+
+def tv_candidates(existing):
+    import verticals as v
+    out=[];seen=set(existing)
+    # Apple-supported devices explicitly include Apple TV; never infer compatibility from a title.
+    terms=('apple tv games','tvos games','arcade games','racing games','puzzle games','family games','platform games','sports games')
+    for term in terms:
+        try:
+            rows=get('https://itunes.apple.com/search?'+urlencode({'term':term,'country':'us','entity':'software','limit':100})).get('results',[])
+            for row in rows:
+                if not any('appletv' in str(x).lower().replace(' ','') for x in row.get('supportedDevices',[])):continue
+                a=v.normalized_apple(row,'games')
+                if not a or a['id'] in seen:continue
+                seen.add(a['id']);a['tv_verified']=True;a['daily_group']='tv';out.append(a)
+                if len(out)>=30:return out
+        except Exception as e:print('WARN TV game discovery',term,str(e)[:100])
+    return out
