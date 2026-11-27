@@ -7871,7 +7871,37 @@
       "score": 55.644,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/Artawower/orgnote/master/orgnote-api/docs/src/assets/logo.png",
+      "copy": {
+        "en": {
+          "title": "orgnote Download & Desktop Guide | NEXDO",
+          "meta_description": "Download orgnote for desktop to manage notes using a Zettelkasten environment inspired by emacs and org-roam. Access installation steps and details.",
+          "keyword": "orgnote desktop",
+          "summary": "orgnote is a note-taking application designed around the Zettelkasten approach for productive people. It borrows concepts from emacs and org-roam to help users organize information without structural clutter. The software allows storing notes and integrating them seamlessly with cloud systems and Emacs workflows.",
+          "benefits": "Provides a structured environment for managing personal notes based on the Zettelkasten method. Supports workflow integration with cloud environments and Emacs.",
+          "install": "Visit the official GitHub releases page to find the appropriate installation asset for your desktop operating system. Download the package matching your system architecture, such as RPM or AppImage for Linux, or DMG for macOS.",
+          "limitations": "Ensure you verify your operating system architecture before downloading the correct package format to prevent compatibility issues."
+        },
+        "fr": {
+          "title": "orgnote Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez orgnote pour gérer vos notes avec un environnement Zettelkasten inspiré d'emacs et d'org-roam. Consultez les étapes d'installation.",
+          "keyword": "orgnote bureau",
+          "summary": "orgnote est une application de prise de notes conçue selon l'approche Zettelkasten pour les personnes productives. Elle s'inspire d'emacs et d'org-roam pour aider les utilisateurs à organiser l'information sans encombrement structurel. Le logiciel permet de stocker des notes et de les intégrer de manière fluide avec des systèmes cloud et des flux de travail Emacs.",
+          "benefits": "Offre un environnement structuré pour gérer les notes personnelles selon la méthode Zettelkasten. Prend en charge l'intégration des flux de travail avec les environnements cloud et Emacs.",
+          "install": "Visitez la page officielle des versions sur GitHub pour trouver le fichier d'installation adapté à votre système d'exploitation de bureau. Téléchargez le paquet correspondant à votre architecture système, tel que RPM ou AppImage pour Linux, ou DMG pour macOS.",
+          "limitations": "Assurez-vous de vérifier l'architecture de votre système d'exploitation avant de télécharger le format de paquet correct pour éviter les problèmes de compatibilité."
+        },
+        "ar": {
+          "title": "orgnote تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج orgnote لإدارة الملاحظات باستخدام بيئة Zettelkasten المستوحاة من emacs و org-roam. اطلع على خطوات التثبيت.",
+          "keyword": "orgnote سطح المكتب",
+          "summary": "برنامج orgnote هو تطبيق تدوين ملاحظات مصمم حول نهج Zettelkasten للأشخاص الإنتاجيين. يستعير مفاهيم من emacs و org-roam لمساعدة المستخدمين على تنظيم المعلومات بدون فوضى هيكلية. يتيح البرنامج تخزين الملاحظات ودمجها بسلاسة مع أنظمة السحابة وسير عمل Emacs.",
+          "benefits": "يوفر بيئة منظمة لإدارة الملاحظات الشخصية استناداً إلى طريقة Zettelkasten. يدعم تكامل سير العمل مع البيئات السحابية وEmacs.",
+          "install": "تفضل بزيارة صفحة الإصدارات الرسمية على GitHub للعثور على حزمة التثبيت المناسبة لنظام تشغيل سطح المكتب لديك. قم بتنزيل الحزمة المتوافقة مع بنية نظامك، مثل RPM أو AppImage لنظام لينكس، أو DMG لنظام ماك.",
+          "limitations": "تأكد من التحقق من بنية نظام التشغيل الخاص بك قبل تنزيل تنسيق الحزمة الصحيح لتجنب مشكلات التوافق."
+        }
+      }
     },
     {
       "id": "project-robius/robrix",
@@ -9364,7 +9394,8 @@
     "note-gen",
     "backlog-md",
     "clamav",
-    "hyper-fetch"
+    "hyper-fetch",
+    "orgnote"
   ],
   "failures": {
     "vnote": "No verified app logo in publisher README or repository",
@@ -9376,7 +9407,9 @@
     "linuxtoys": "No verified app logo in publisher README or repository",
     "trilium-translation": "No verified app logo in publisher README or repository",
     "everywhere": "No verified app logo in publisher README or repository",
-    "espconnect": "No verified app logo in publisher README or repository"
+    "espconnect": "No verified app logo in publisher README or repository",
+    "epiq": "No verified app logo in publisher README or repository",
+    "meetingbar": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "open-design": 1,
@@ -9428,7 +9461,10 @@
     "backlog-md": 1,
     "clamav": 1,
     "espconnect": 1,
-    "hyper-fetch": 1
+    "hyper-fetch": 1,
+    "epiq": 1,
+    "meetingbar": 1,
+    "orgnote": 1
   },
   "target_per_category": 10,
   "available_by_category": {
