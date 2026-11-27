@@ -7,7 +7,7 @@ def insert(soup,locale):
     cards={c.get('id'):c for c in soup.select('.flip-card[data-card]')}
     picked=[]
     prefix='/'+locale if locale else ''
-    for kind,folder,filename in [('pc','apps','published.json'),('mobile','mobile/apps','mobile-published.json'),('games','games/apps','games-published.json'),('wordpress-plugins','wordpress-plugins/apps','wordpress-plugins-published.json'),('ai-tools','ai-tools/apps','ai-tools-published.json'),('mcp','mcp/apps','mcp-published.json'),('browser-extensions','browser-extensions/apps','browser-extensions-published.json')]:
+    for kind,folder,filename in [('pc','apps','published.json'),('mobile','mobile/apps','mobile-published.json'),('games','games/apps','games-published.json'),('wordpress-plugins','wordpress-plugins/apps','wordpress-plugins-published.json'),('ai-tools','ai-tools/apps','ai-tools-published.json'),('mcp','mcp/apps','mcp-published.json'),('browser-extensions','browser-extensions/apps','browser-extensions-published.json'),('tv-apps','tv-apps/apps','tv-apps-published.json')]:
         rows=[]
         state=ROOT/'auto_agent/state'/filename
         data=json.loads(state.read_text(encoding='utf-8')) if state.exists() else []

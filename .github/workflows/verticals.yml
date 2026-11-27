@@ -68,7 +68,7 @@ jobs:
         run: |
           python auto_agent/verticals.py --mode discover --kind mobile
           python auto_agent/verticals.py --mode discover --kind games
-          for k in wordpress-plugins ai-tools mcp browser-extensions; do python auto_agent/verticals.py --mode discover --kind "$k" || echo "::warning::Discovery failed for $k"; done
+          for k in wordpress-plugins ai-tools mcp browser-extensions tv-apps; do python auto_agent/verticals.py --mode discover --kind "$k" || echo "::warning::Discovery failed for $k"; done
       - name: Persist discovery before generation
         if: steps.choice.outputs.mode == 'publish'
         shell: bash
@@ -90,7 +90,7 @@ jobs:
       - name: Publish ten verified items per new category
         if: steps.choice.outputs.mode == 'publish'
         run: |
-          for k in wordpress-plugins ai-tools mcp browser-extensions; do
+          for k in wordpress-plugins ai-tools mcp browser-extensions tv-apps; do
             python auto_agent/verticals.py --mode publish --kind "$k" || echo "::warning::Publishing failed for $k"
           done
           python auto_agent/extra_catalog.py --quota

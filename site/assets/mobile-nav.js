@@ -34,8 +34,8 @@ const words={
 };
 const w=words[locale];
 const primary=[['mobile','/mobile/'],['games','/games/'],['latest','/latest/']];
-Object.assign(w,({en:{"wordpress-plugins":"WordPress Plugins","ai-tools":"AI Tools","mcp":"MCP Servers","browser-extensions":"Browser Extensions"},fr:{"wordpress-plugins":"Extensions WordPress","ai-tools":"Outils IA","mcp":"Serveurs MCP","browser-extensions":"Extensions navigateur"},ar:{"wordpress-plugins":"إضافات ووردبريس","ai-tools":"أدوات الذكاء الاصطناعي","mcp":"خوادم MCP","browser-extensions":"إضافات المتصفح"}})[locale]);
-const categories=[['security','/security-tools.html'],['productivity','/productivity-apps.html'],['creative','/creative-software.html'],['utilities','/system-utilities.html'],['developer','/developer-tools.html'],['wordpress-plugins','/wordpress-plugins/'],['ai-tools','/ai-tools/'],['mcp','/mcp/'],['browser-extensions','/browser-extensions/']];
+Object.assign(w,({en:{"wordpress-plugins":"WordPress Plugins","ai-tools":"AI Tools","mcp":"MCP Servers","browser-extensions":"Browser Extensions","tv-apps":"TV Apps"},fr:{"wordpress-plugins":"Extensions WordPress","ai-tools":"Outils IA","mcp":"Serveurs MCP","browser-extensions":"Extensions navigateur","tv-apps":"Applications TV"},ar:{"wordpress-plugins":"إضافات ووردبريس","ai-tools":"أدوات الذكاء الاصطناعي","mcp":"خوادم MCP","browser-extensions":"إضافات المتصفح","tv-apps":"تطبيقات التلفاز"}})[locale]);
+const categories=[['security','/security-tools.html'],['productivity','/productivity-apps.html'],['creative','/creative-software.html'],['utilities','/system-utilities.html'],['developer','/developer-tools.html'],['wordpress-plugins','/wordpress-plugins/'],['ai-tools','/ai-tools/'],['mcp','/mcp/'],['browser-extensions','/browser-extensions/'],['tv-apps','/tv-apps/']];
 const extra=['disclosure','/disclosure.html'];
 const prefix=l=>l==='en'?'':'/'+l;
 const full=(path,l=locale)=>prefix(l)+path;

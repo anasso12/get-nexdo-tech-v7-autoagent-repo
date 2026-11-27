@@ -3,7 +3,7 @@ import json, math, re, html, argparse
 from urllib.parse import urlencode, urlparse
 from pathlib import Path
 import verticals as v
-TOPICS={'ai-tools':['ai-tools','llm','generative-ai'],'mcp':['mcp-server','model-context-protocol'],'browser-extensions':['browser-extension','chrome-extension','firefox-addon']}
+TOPICS={'ai-tools':['ai-tools','llm','generative-ai'],'mcp':['mcp-server','model-context-protocol'],'browser-extensions':['browser-extension','chrome-extension','firefox-addon'],'tv-apps':['android-tv','tvos','smart-tv','fire-tv','kodi-addon']}
 def candidates(kind,existing):
     out=[];seen=set(existing)
     if kind=='wordpress-plugins':
@@ -27,8 +27,13 @@ def candidates(kind,existing):
                 if aid in seen or not re.fullmatch(r'[\w.-]+/[\w.-]+',full) or len(desc)<35 or v.BLOCK.search(name+' '+desc):continue
                 if kind=='mcp' and not re.search(r'mcp|model context protocol',name+' '+desc,re.I):continue
                 if kind=='browser-extensions' and not re.search(r'extension|add.?on',name+' '+desc,re.I):continue
+                if kind=='tv-apps':
+                    evidence=name+' '+desc+' '+' '.join(r.get('topics') or [])
+                    if not re.search(r'android[ -]?tv|google tv|smart[ -]?tv|tvos|apple tv|fire[ -]?tv|kodi',evidence,re.I):continue
+                    if not re.search(r'player|stream|media|app|client|remote|launcher| television|tv',name+' '+desc,re.I):continue
+                    if re.search(r'pirat|crack|free paid|unlicensed|iptv.*(?:playlist|m3u)|(?:playlist|m3u).*iptv',evidence,re.I):continue
                 seen.add(aid);url='https://github.com/'+full
-                out.append(dict(id=aid,slug=v.slug(full)+'-'+str(r['id']),name=name,description=desc,publisher=full.split('/')[0],platform={'ai-tools':'Project / see requirements','mcp':'MCP / see setup','browser-extensions':'Browser / see compatibility'}[kind],source='GitHub',source_url=url,url=url,source_type='github_project',image='https://opengraph.githubassets.com/1/'+full,category=kind,discovered_at=v.DATE,kind=kind,stars=int(r.get('stargazers_count') or 0),score=math.log10(1+int(r.get('stargazers_count') or 0))))
+                out.append(dict(id=aid,slug=v.slug(full)+'-'+str(r['id']),name=name,description=desc,publisher=full.split('/')[0],platform={'ai-tools':'Project / see requirements','mcp':'MCP / see setup','browser-extensions':'Browser / see compatibility','tv-apps':'TV / see publisher compatibility'}[kind],source='GitHub',source_url=url,url=url,source_type='github_project',image='https://opengraph.githubassets.com/1/'+full,category=kind,discovered_at=v.DATE,kind=kind,stars=int(r.get('stargazers_count') or 0),score=math.log10(1+int(r.get('stargazers_count') or 0))))
     return sorted(out,key=lambda a:a['score'],reverse=True)
 def quota():
     for kind in v.EXTRA_KINDS:

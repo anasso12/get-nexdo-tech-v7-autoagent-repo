@@ -85,7 +85,8 @@ const categories=[
  ['wordpress-plugins',{en:'WordPress Plugins',fr:'Extensions WordPress',ar:'إضافات ووردبريس'},base+'/wordpress-plugins/'],
  ['ai-tools',{en:'AI Tools',fr:'Outils IA',ar:'أدوات الذكاء الاصطناعي'},base+'/ai-tools/'],
  ['mcp',{en:'MCP Servers',fr:'Serveurs MCP',ar:'خوادم MCP'},base+'/mcp/'],
- ['browser-extensions',{en:'Browser Extensions',fr:'Extensions navigateur',ar:'إضافات المتصفح'},base+'/browser-extensions/']
+ ['browser-extensions',{en:'Browser Extensions',fr:'Extensions navigateur',ar:'إضافات المتصفح'},base+'/browser-extensions/'],
+ ['tv-apps',{en:'TV Apps',fr:'Applications TV',ar:'تطبيقات التلفاز'},base+'/tv-apps/']
 ];
 const motionWords={en:['Pause animation','Resume animation'],fr:['Mettre en pause','Reprendre l’animation'],ar:['إيقاف الحركة','استئناف الحركة']}[lang];
 const motion=el('button','nexdo-featured-motion-toggle',motionWords[0]);motion.type='button';motion.setAttribute('aria-pressed','false');

@@ -18,7 +18,7 @@ WORDS={
  'fr':{'pc':'Logiciels PC similaires','mobile':'Applications mobiles similaires','games':'Jeux similaires'},
  'ar':{'pc':'برامج كمبيوتر مشابهة','mobile':'تطبيقات هاتف مشابهة','games':'ألعاب مشابهة'}
 }
-EXTRA=('wordpress-plugins','ai-tools','mcp','browser-extensions')
+EXTRA=('wordpress-plugins','ai-tools','mcp','browser-extensions','tv-apps')
 for lang in LANGS:
     for k in EXTRA:WORDS[lang][k]={'en':'Related tools','fr':'Outils similaires','ar':'أدوات مشابهة'}[lang]
 def part(file):

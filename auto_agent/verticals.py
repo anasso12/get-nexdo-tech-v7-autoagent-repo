@@ -30,7 +30,7 @@ STATE=ROOT/'auto_agent'/'state'
 BASE='https://nexdo.tech'
 DATE=datetime.now(ZoneInfo('Africa/Casablanca')).date().isoformat()
 LOCALES=('en','fr','ar')
-EXTRA_KINDS=('wordpress-plugins','ai-tools','mcp','browser-extensions')
+EXTRA_KINDS=('wordpress-plugins','ai-tools','mcp','browser-extensions','tv-apps')
 KINDS=('mobile','games',*EXTRA_KINDS)
 MAX_DAILY=10
 # Daily publication targets are per vertical; official App Store logos are the card source of truth.
@@ -53,7 +53,7 @@ WORDS={
  'fr':{'mobile':'Applications mobiles IA et chat','games':'Jeux mobiles et sur navigateur','desc_mobile':'Découvrez des applications IA, assistants et chat via les fiches officielles de l’App Store.','desc_games':'Découvrez des jeux mobiles et des jeux jouables sur navigateur avec des liens vérifiés.','intro':'Annuaire indépendant. Les classements App Store, lorsqu’ils existent, sont des instantanés par pays, pas des volumes de recherche. Fiches rédigées avec l’aide de l’IA à partir des données des éditeurs, sans test indépendant.','open':'Télécharger l’application','play':'Jouer maintenant','details':'Lire le guide','platform':'Plateforme','source':'Vérification','about':'Présentation','features':'Fonctions et usages','caution':'Avant installation ou utilisation','home':'Accueil','pc':'Applications PC','mobile_nav':'Applications mobiles','games_nav':'Jeux','latest':'Nouveautés PC','empty':'Aucune découverte vérifiée pour le moment.','search':'Rechercher une application ou un jeu','more':'Voir la source officielle','rank':'Rang App Store','recent':'Découvertes récentes'},
  'ar':{'mobile':'تطبيقات الجوال للذكاء الاصطناعي والدردشة','games':'ألعاب الجوال والمتصفح','desc_mobile':'اكتشف تطبيقات الذكاء الاصطناعي والدردشة من صفحات App Store الرسمية.','desc_games':'اكتشف ألعاب الجوال وألعاب المتصفح مع روابط أصلية موثقة.','intro':'دليل مستقل. مراكز App Store، إن وُجدت، تخص بلداً ووقتاً معينين ولا تمثل حجم البحث. أُعدت الأوصاف بمساعدة الذكاء الاصطناعي استناداً إلى بيانات الناشرين، دون تجربة مستقلة.','open':'تحميل التطبيق','play':'العب الآن','details':'اقرأ الدليل','platform':'المنصة','source':'التحقق','about':'نبذة عن التطبيق','features':'الميزات والاستخدامات','caution':'قبل التثبيت أو اللعب','home':'الرئيسية','pc':'برامج الكمبيوتر','mobile_nav':'تطبيقات الجوال','games_nav':'الألعاب','latest':'أحدث برامج الكمبيوتر','empty':'لا توجد اكتشافات موثقة بعد.','search':'ابحث عن تطبيق أو لعبة','more':'المصدر الرسمي','rank':'ترتيب App Store','recent':'أحدث الاكتشافات'}}
 for i,lang in enumerate(LOCALES):
-    for k,names in zip(EXTRA_KINDS,[["WordPress Plugins","Extensions WordPress","إضافات ووردبريس"],["AI Tools","Outils IA","أدوات الذكاء الاصطناعي"],["MCP Servers","Serveurs MCP","خوادم MCP"],["Browser Extensions","Extensions navigateur","إضافات المتصفح"]]):
+    for k,names in zip(EXTRA_KINDS,[["WordPress Plugins","Extensions WordPress","إضافات ووردبريس"],["AI Tools","Outils IA","أدوات الذكاء الاصطناعي"],["MCP Servers","Serveurs MCP","خوادم MCP"],["Browser Extensions","Extensions navigateur","إضافات المتصفح"],["TV Apps","Applications TV","تطبيقات التلفاز"]]):
         WORDS[lang][k]=names[i]
         WORDS[lang]['desc_'+k]=names[i]+' — '+('Discover source-backed tools and official project links.','Découvrez les outils et les sources officielles.','اكتشف الأدوات وروابط المصادر الرسمية.')[i]
 ET.register_namespace('','http://www.sitemaps.org/schemas/sitemap/0.9')
@@ -310,7 +310,7 @@ def detail(app,kind,lang):
     url=path(kind,lang,app['slug'])
     original=html.escape(app['url'],quote=True)
     link=html.escape(app['source_url'],quote=True)
-    label=w['play'] if app['platform']=='Web browser' else ({'en':'Download game','fr':'Télécharger le jeu','ar':'تحميل اللعبة'}[lang] if kind=='games' else w['open'])
+    label=w['more'] if kind in EXTRA_KINDS else w['play'] if app['platform']=='Web browser' else ({'en':'Download game','fr':'Télécharger le jeu','ar':'تحميل اللعبة'}[lang] if kind=='games' else w['open'])
     disclosure=html.escape(w['intro'])
     rank=('<p class="v-rank">'+html.escape(w['rank'])+': #'+str(app['chart_rank'])+' (US, '+app['discovered_at']+')</p>' if app.get('chart_rank') else '')
     schema={'@context':'https://schema.org','@type':'SoftwareApplication' if kind=='mobile' or app['platform']!='Web browser' else 'WebApplication',

@@ -34,7 +34,7 @@ def public_map(site=SITE):
     return result
 def write_search_indexes(mapping):
     source_paths={target:source for source,target in mapping.items()}
-    catalogs=(('apps','published.json'),('mobile/apps','mobile-published.json'),('games/apps','games-published.json'),('wordpress-plugins/apps','wordpress-plugins-published.json'),('ai-tools/apps','ai-tools-published.json'),('mcp/apps','mcp-published.json'),('browser-extensions/apps','browser-extensions-published.json'))
+    catalogs=(('apps','published.json'),('mobile/apps','mobile-published.json'),('games/apps','games-published.json'),('wordpress-plugins/apps','wordpress-plugins-published.json'),('ai-tools/apps','ai-tools-published.json'),('mcp/apps','mcp-published.json'),('browser-extensions/apps','browser-extensions-published.json'),('tv-apps/apps','tv-apps-published.json'))
     names={}
     for folder,state_file in catalogs:
         p=ROOT/'auto_agent/state'/state_file
