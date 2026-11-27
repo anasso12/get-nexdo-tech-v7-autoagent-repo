@@ -48,6 +48,8 @@ VERTICAL={
   'fr':('Jeux mobiles et jeux navigateur gratuits | NEXDO','Découvrez des jeux pour mobile et navigateur avec leurs liens officiels et informations sur les plateformes compatibles.','jeux mobiles, jeux navigateur, jeux gratuits, jeux iPhone'),
   'ar':('ألعاب الهاتف والمتصفح المجانية | NEXDO','تصفح ألعاب الهاتف والمتصفح مع الروابط الرسمية ومعلومات المنصات وطريقة الوصول إلى الألعاب.','ألعاب الهاتف, ألعاب المتصفح, ألعاب مجانية, ألعاب آيفون')}
 }
+for k,names in zip(('wordpress-plugins','ai-tools','mcp','browser-extensions'),[["WordPress Plugins","Extensions WordPress","إضافات ووردبريس"],["AI Tools","Outils IA","أدوات الذكاء الاصطناعي"],["MCP Servers","Serveurs MCP","خوادم MCP"],["Browser Extensions","Extensions navigateur","إضافات المتصفح"]]):
+    VERTICAL[k]={lang:(names[i]+' | NEXDO',names[i]+' — '+('Discover tools with original source links.','Découvrez les outils et leurs sources.','اكتشف الأدوات ومصادرها الأصلية.')[i],names[i]) for i,lang in enumerate(LOCALES)}
 HOME={
  'en':('Download Apps, PC Software, Web Apps & Games | NEXDO','Discover a global platform for mobile apps, PC software, AI tools, web apps and games. Explore popular applications and access official downloads quickly.'),
  'fr':('Télécharger applications, logiciels PC et jeux | NEXDO','Explorez une plateforme mondiale d’applications mobiles et web, de logiciels PC, d’outils IA et de jeux. Accédez rapidement aux sources officielles.'),

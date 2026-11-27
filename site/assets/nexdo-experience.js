@@ -81,7 +81,11 @@ const grid=el('div','nexdo-featured-grid nexdo-featured-rails');
 const categories=[
  ['pc',{en:'PC Software',fr:'Logiciels PC',ar:'برامج الكمبيوتر'},base+'/latest/'],
  ['mobile',{en:'Mobile Apps',fr:'Applications mobiles',ar:'تطبيقات الهاتف'},base+'/mobile/'],
- ['games',{en:'Games',fr:'Jeux',ar:'الألعاب'},base+'/games/']
+ ['games',{en:'Games',fr:'Jeux',ar:'الألعاب'},base+'/games/'],
+ ['wordpress-plugins',{en:'WordPress Plugins',fr:'Extensions WordPress',ar:'إضافات ووردبريس'},base+'/wordpress-plugins/'],
+ ['ai-tools',{en:'AI Tools',fr:'Outils IA',ar:'أدوات الذكاء الاصطناعي'},base+'/ai-tools/'],
+ ['mcp',{en:'MCP Servers',fr:'Serveurs MCP',ar:'خوادم MCP'},base+'/mcp/'],
+ ['browser-extensions',{en:'Browser Extensions',fr:'Extensions navigateur',ar:'إضافات المتصفح'},base+'/browser-extensions/']
 ];
 const motionWords={en:['Pause animation','Resume animation'],fr:['Mettre en pause','Reprendre l’animation'],ar:['إيقاف الحركة','استئناف الحركة']}[lang];
 const motion=el('button','nexdo-featured-motion-toggle',motionWords[0]);motion.type='button';motion.setAttribute('aria-pressed','false');

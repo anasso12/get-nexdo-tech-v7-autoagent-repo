@@ -7,7 +7,7 @@ from bs4 import BeautifulSoup
 import json,re
 ROOT=Path(__file__).resolve().parents[1];SITE=ROOT/'site'
 CACHE=SITE/'assets/catalog-ratings.json'
-KINDS=(('pc','apps','published.json'),('mobile','mobile/apps','mobile-published.json'),('games','games/apps','games-published.json'))
+KINDS=(('pc','apps','published.json'),('mobile','mobile/apps','mobile-published.json'),('games','games/apps','games-published.json'),('wordpress-plugins','wordpress-plugins/apps','wordpress-plugins-published.json'),('ai-tools','ai-tools/apps','ai-tools-published.json'),('mcp','mcp/apps','mcp-published.json'),('browser-extensions','browser-extensions/apps','browser-extensions-published.json'))
 TEXT={
 'en':('Rating unavailable','App Store rating (US)','ratings','Latest in this category','Explore more','No verified rating is available for this app.','Source: US App Store','GitHub stars are not user ratings.'),
 'fr':('Note indisponible','Note App Store (US)','évaluations','Nouveautés de cette catégorie','Découvrir plus','Aucune note vérifiée disponible pour cette application.','Source : App Store américain','Les étoiles GitHub ne sont pas des notes utilisateurs.'),
@@ -15,7 +15,8 @@ TEXT={
 def records():
     rows={}
     for kind,folder,file in KINDS:
-        for r in json.loads((ROOT/'auto_agent/state'/file).read_text(encoding='utf-8')):
+        state=ROOT/'auto_agent/state'/file
+        for r in (json.loads(state.read_text(encoding='utf-8')) if state.exists() else []):
             slug=r.get('slug')
             if slug and (SITE/folder/slug/'index.html').is_file():rows['/'+folder+'/'+slug+'/']=dict(r,kind=kind)
     return rows
@@ -312,7 +313,7 @@ def source_verification_card(soup,column,lang,record,current,ratings):
     column.insert(0,card)
 
 def detail_recent_sidebar(soup,main,lang,current,featured,rows,ratings):
-    kind='mobile' if current.startswith('/mobile/') else 'games' if current.startswith('/games/') else 'pc'
+    kind=current.strip('/').split('/')[0] if current.strip('/').split('/')[0] in ('wordpress-plugins','ai-tools','mcp','browser-extensions','mobile','games') else 'pc'
     prefix='' if lang=='en' else '/'+lang
     related=main.select_one('.detail-related,.v-related')
     layout=main.select_one('.nexdo-detail-layout')
@@ -362,7 +363,7 @@ def detail_recent_sidebar(soup,main,lang,current,featured,rows,ratings):
         if len(listing.find_all('a',recursive=False))>=20:break
     if not listing.contents:return
     recent.append(listing)
-    more=soup.new_tag('a',href=prefix+{'pc':'/latest/','mobile':'/mobile/','games':'/games/'}[kind],attrs={'class':'nexdo-recent-more'})
+    more=soup.new_tag('a',href=prefix+('/latest/' if kind=='pc' else '/'+kind+'/'),attrs={'class':'nexdo-recent-more'})
     more.string=RECENT_LABELS[lang][1]+' →';recent.append(more);column.append(recent)
 
 def run():
@@ -439,7 +440,7 @@ def run():
                 node.string=json.dumps(data,ensure_ascii=False).replace('</','<\\/')
         new=str(soup)
         if old!=new:p.write_text(new,encoding='utf-8')
-    expected=sum(1 for p in SITE.rglob('index.html') if re.fullmatch(r'(?:(?:fr|ar)/)?(?:apps|mobile/apps|games/apps)/[^/]+/index.html',p.relative_to(SITE).as_posix()))
+    expected=sum(1 for p in SITE.rglob('index.html') if re.fullmatch(r'(?:(?:fr|ar)/)?(?:apps|mobile/apps|games/apps|wordpress-plugins/apps|ai-tools/apps|mcp/apps|browser-extensions/apps)/[^/]+/index.html',p.relative_to(SITE).as_posix()))
     assert reviewed==expected and expected>0,(reviewed,expected)
     print('GitHub star card coverage:',sum(1 for x in ratings.values() if x.get('kind')=='github'))
     print(f'REVIEW COVERAGE: {reviewed}/{expected} localized app pages; editorial review and source rating status verified')

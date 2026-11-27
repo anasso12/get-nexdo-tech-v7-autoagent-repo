@@ -3,7 +3,7 @@
 (()=>{'use strict';
 if(window.__nexdoDownloadGateReady)return;
 window.__nexdoDownloadGateReady=true;
-const APP_DETAIL_PATH=/^\/(?:fr\/|ar\/)?(?:apps|mobile\/apps|games\/apps)\/[^/]+\/?(?:index\.html)?$/;
+const APP_DETAIL_PATH=/^\/(?:fr\/|ar\/)?(?:apps|mobile\/apps|games\/apps|wordpress-plugins\/apps|ai-tools\/apps|mcp\/apps|browser-extensions\/apps)\/[^/]+\/?(?:index\.html)?$/;
 const SMART_LINK='https://hub.hoprly.com/s?p=o0J6y2e3W0TU7Js';
 function officialUrl(url){
  try{

@@ -34,10 +34,11 @@ def public_map(site=SITE):
     return result
 def write_search_indexes(mapping):
     source_paths={target:source for source,target in mapping.items()}
-    catalogs=(('apps','published.json'),('mobile/apps','mobile-published.json'),('games/apps','games-published.json'))
+    catalogs=(('apps','published.json'),('mobile/apps','mobile-published.json'),('games/apps','games-published.json'),('wordpress-plugins/apps','wordpress-plugins-published.json'),('ai-tools/apps','ai-tools-published.json'),('mcp/apps','mcp-published.json'),('browser-extensions/apps','browser-extensions-published.json'))
     names={}
     for folder,state_file in catalogs:
-        state=json.loads((ROOT/'auto_agent/state'/state_file).read_text(encoding='utf-8'))
+        p=ROOT/'auto_agent/state'/state_file
+        state=json.loads(p.read_text(encoding='utf-8')) if p.exists() else []
         for item in state:
             if item.get('slug') and item.get('name'):
                 names[f"/{folder}/{item['slug']}/"]=item['name']

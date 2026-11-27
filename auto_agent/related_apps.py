@@ -18,6 +18,9 @@ WORDS={
  'fr':{'pc':'Logiciels PC similaires','mobile':'Applications mobiles similaires','games':'Jeux similaires'},
  'ar':{'pc':'برامج كمبيوتر مشابهة','mobile':'تطبيقات هاتف مشابهة','games':'ألعاب مشابهة'}
 }
+EXTRA=('wordpress-plugins','ai-tools','mcp','browser-extensions')
+for lang in LANGS:
+    for k in EXTRA:WORDS[lang][k]={'en':'Related tools','fr':'Outils similaires','ar':'أدوات مشابهة'}[lang]
 def part(file):
     seg=file.relative_to(SITE).parts
     locale=seg[0] if seg[0] in ('fr','ar') else 'en'
@@ -25,7 +28,7 @@ def part(file):
     if not fields or fields[-1]!='index.html':return None
     if len(fields)==3 and fields[0]=='apps':
         kind='pc'
-    elif len(fields)==4 and fields[0] in ('mobile','games') and fields[1]=='apps':
+    elif len(fields)==4 and fields[0] in ('mobile','games',*EXTRA) and fields[1]=='apps':
         kind=fields[0]
     else:
         return None
@@ -33,7 +36,7 @@ def part(file):
 
 def catalog_categories(locale,kind):
     folder=SITE/(locale if locale!='en' else '')
-    listing=folder/({'pc':'index.html','mobile':'mobile/index.html','games':'games/index.html'}[kind])
+    listing=folder/('index.html' if kind=='pc' else kind+'/index.html')
     tags={}
     if not listing.exists():return tags
     soup=BeautifulSoup(listing.read_text(encoding='utf-8'),'html.parser')
@@ -105,7 +108,7 @@ def build_section(soup,app,choices):
 def run():
     apps=[];groups=defaultdict(list);cats={}
     for locale in LANGS:
-        for kind in ('pc','mobile','games'):
+        for kind in ('pc','mobile','games',*EXTRA):
             cats[(locale,kind)]=catalog_categories(locale,kind)
     for file in sorted(SITE.glob('**/apps/*/index.html')):
         key=part(file)

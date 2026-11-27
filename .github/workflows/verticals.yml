@@ -1,8 +1,8 @@
-name: GET.NEXDO — Daily Mobile AI and Games
+name: NEXDO — Daily Mobile, Games and Tools
 
 on:
   push:
-    paths: ['auto_agent/verticals.py', 'auto_agent/normalize_site.py', '.github/workflows/verticals.yml', 'site/assets/site.css', 'site/assets/verticals.css', 'site/assets/mobile-nav.js', 'site/assets/download-gate.js', 'site/assets/locker-continue.js', 'site/assets/locker.css', 'site/assets/site.js', 'site/assets/verticals.js', 'site/assets/downloads-v4.js', 'site/locker.html', 'site/fr/locker.html', 'site/ar/locker.html', 'tests/verify-navigation-locker.cjs']
+    paths: ['auto_agent/extra_catalog.py', 'auto_agent/verticals.py', 'auto_agent/normalize_site.py', '.github/workflows/verticals.yml', 'site/assets/site.css', 'site/assets/verticals.css', 'site/assets/mobile-nav.js', 'site/assets/download-gate.js', 'site/assets/locker-continue.js', 'site/assets/locker.css', 'site/assets/site.js', 'site/assets/verticals.js', 'site/assets/downloads-v4.js', 'site/locker.html', 'site/fr/locker.html', 'site/ar/locker.html', 'tests/verify-navigation-locker.cjs']
   workflow_dispatch:
     inputs:
       mode:
@@ -24,7 +24,7 @@ permissions:
 jobs:
   verticals:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 100
     env:
       GH_TOKEN: ${{ github.token }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -64,6 +64,7 @@ jobs:
         run: |
           python auto_agent/verticals.py --mode discover --kind mobile
           python auto_agent/verticals.py --mode discover --kind games
+          for k in wordpress-plugins ai-tools mcp browser-extensions; do python auto_agent/verticals.py --mode discover --kind "$k" || echo "::warning::Discovery failed for $k"; done
       - name: Persist discovery before generation
         if: steps.choice.outputs.mode == 'publish'
         shell: bash
@@ -82,6 +83,13 @@ jobs:
       - name: Write 10 mobile and browser games
         if: steps.choice.outputs.mode == 'publish'
         run: python auto_agent/verticals.py --mode publish --kind games
+      - name: Publish ten verified items per new category
+        if: steps.choice.outputs.mode == 'publish'
+        run: |
+          for k in wordpress-plugins ai-tools mcp browser-extensions; do
+            python auto_agent/verticals.py --mode publish --kind "$k" || echo "::warning::Publishing failed for $k"
+          done
+          python auto_agent/extra_catalog.py --quota
       - name: Normalize every HTML page to shared navigation and optional locker
         run: python auto_agent/normalize_site.py
       - name: Check mobile menu scripts and accessibility hooks

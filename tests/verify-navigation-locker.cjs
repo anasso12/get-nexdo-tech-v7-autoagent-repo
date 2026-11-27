@@ -40,7 +40,7 @@ for(const [file,url] of navCases){
  assert.equal(d.querySelector('.site-menu-panel .site-lang-options'),null,file+' language switch must be outside menu');
  assert.deepEqual([...d.querySelectorAll('.site-lang-dropdown .site-lang-options a')].map(a=>a.lang),['en','fr','ar'],file);
  assert.equal(d.querySelectorAll('.site-menu-links a').length,3,file+' primary sections');
- assert.equal(d.querySelectorAll('.site-category-dropdown .site-menu-extra-links a').length,5,file+' category links');
+ assert.equal(d.querySelectorAll('.site-category-dropdown .site-menu-extra-links a').length,9,file+' category links');
  assert.equal(d.querySelectorAll('.site-menu-footer a').length,1,file+' footer/legal link');
  assert.equal(d.querySelectorAll('.nexdo-global-links > a').length,3,file+' desktop primary');
  assert.equal(d.querySelectorAll('.nexdo-desktop-more-panel a').length,6,file+' desktop categories');

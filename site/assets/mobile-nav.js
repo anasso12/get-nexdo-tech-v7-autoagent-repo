@@ -34,7 +34,8 @@ const words={
 };
 const w=words[locale];
 const primary=[['mobile','/mobile/'],['games','/games/'],['latest','/latest/']];
-const categories=[['security','/security-tools.html'],['productivity','/productivity-apps.html'],['creative','/creative-software.html'],['utilities','/system-utilities.html'],['developer','/developer-tools.html']];
+Object.assign(w,({en:{"wordpress-plugins":"WordPress Plugins","ai-tools":"AI Tools","mcp":"MCP Servers","browser-extensions":"Browser Extensions"},fr:{"wordpress-plugins":"Extensions WordPress","ai-tools":"Outils IA","mcp":"Serveurs MCP","browser-extensions":"Extensions navigateur"},ar:{"wordpress-plugins":"إضافات ووردبريس","ai-tools":"أدوات الذكاء الاصطناعي","mcp":"خوادم MCP","browser-extensions":"إضافات المتصفح"}})[locale]);
+const categories=[['security','/security-tools.html'],['productivity','/productivity-apps.html'],['creative','/creative-software.html'],['utilities','/system-utilities.html'],['developer','/developer-tools.html'],['wordpress-plugins','/wordpress-plugins/'],['ai-tools','/ai-tools/'],['mcp','/mcp/'],['browser-extensions','/browser-extensions/']];
 const extra=['disclosure','/disclosure.html'];
 const prefix=l=>l==='en'?'':'/'+l;
 const full=(path,l=locale)=>prefix(l)+path;
@@ -45,7 +46,7 @@ function active(key){
  if(key==='mobile'||key==='games')return current==='/'+key+'/'||current.startsWith('/'+key+'/apps/');
  if(key==='latest')return current.startsWith('/latest/');
  const match=[...categories,extra].find(e=>e[0]===key);
- return !!match&&current===match[1];
+ return !!match&&(current===match[1]||(match[1].endsWith('/')&&current.startsWith(match[1]+'apps/')));
 }
 function item(key,path,cls=''){
  const a=document.createElement('a');a.href=full(path);a.textContent=w[key];if(cls)a.className=cls;

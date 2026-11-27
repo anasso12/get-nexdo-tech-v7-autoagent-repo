@@ -1,0 +1,38 @@
+"""Discover new catalog tools from WordPress.org and GitHub, not invented listings."""
+import json, math, re, html, argparse
+from urllib.parse import urlencode, urlparse
+from pathlib import Path
+import verticals as v
+TOPICS={'ai-tools':['ai-tools','llm','generative-ai'],'mcp':['mcp-server','model-context-protocol'],'browser-extensions':['browser-extension','chrome-extension','firefox-addon']}
+def candidates(kind,existing):
+    out=[];seen=set(existing)
+    if kind=='wordpress-plugins':
+        for page in range(1,5):
+            params={'action':'query_plugins','request[browse]':'popular','request[page]':page,'request[per_page]':50,'request[fields][icons]':'true','request[fields][short_description]':'true'}
+            data=v.jget('https://api.wordpress.org/plugins/info/1.2/?'+urlencode(params))
+            for r in data.get('plugins',[]):
+                slug=r.get('slug','');name=html.unescape(r.get('name',''));desc=html.unescape(re.sub('<[^>]+>','',r.get('short_description','')))
+                if not re.fullmatch('[a-z0-9-]+',slug) or not name or len(desc)<35 or v.BLOCK.search(name+' '+desc):continue
+                aid='wp-'+slug
+                if aid in seen:continue
+                icons=r.get('icons') or {};image=next((x for x in icons.values() if isinstance(x,str) and urlparse(x).hostname=='ps.w.org'),'')
+                if not image:continue
+                seen.add(aid);url='https://wordpress.org/plugins/'+slug+'/'
+                out.append(dict(id=aid,slug=slug,name=name,description=desc,publisher=html.unescape(re.sub('<[^>]+>','',r.get('author',''))),platform='WordPress',source='WordPress.org',source_url=url,url=url,source_type='wordpress_directory',image=image,category='WordPress plugin',discovered_at=v.DATE,kind=kind,score=r.get('active_installs',0)))
+    else:
+        for topic in TOPICS[kind]:
+            data=v.jget('https://api.github.com/search/repositories?'+urlencode({'q':'topic:'+topic+' archived:false fork:false stars:>=10','sort':'updated','order':'desc','per_page':50}),v.GHHEAD)
+            for r in data.get('items',[]):
+                full=r.get('full_name','');name=r.get('name','');desc=r.get('description') or '';aid='github-'+str(r.get('id'))
+                if aid in seen or not re.fullmatch(r'[\w.-]+/[\w.-]+',full) or len(desc)<35 or v.BLOCK.search(name+' '+desc):continue
+                if kind=='mcp' and not re.search(r'mcp|model context protocol',name+' '+desc,re.I):continue
+                if kind=='browser-extensions' and not re.search(r'extension|add.?on',name+' '+desc,re.I):continue
+                seen.add(aid);url='https://github.com/'+full
+                out.append(dict(id=aid,slug=v.slug(full)+'-'+str(r['id']),name=name,description=desc,publisher=full.split('/')[0],platform={'ai-tools':'Project / see requirements','mcp':'MCP / see setup','browser-extensions':'Browser / see compatibility'}[kind],source='GitHub',source_url=url,url=url,source_type='github_project',image='https://opengraph.githubassets.com/1/'+full,category=kind,discovered_at=v.DATE,kind=kind,stars=int(r.get('stargazers_count') or 0),score=math.log10(1+int(r.get('stargazers_count') or 0))))
+    return sorted(out,key=lambda a:a['score'],reverse=True)
+def quota():
+    for kind in v.EXTRA_KINDS:
+        p=v.queue_path(kind);data=json.loads(p.read_text()) if p.exists() else {}
+        n=len(data.get('published',[]));print(f'QUOTA {kind}: {n}/10')
+        if n<10:print(f'::warning::{kind} daily target incomplete; retry on next scheduled run')
+if __name__=='__main__':quota()
