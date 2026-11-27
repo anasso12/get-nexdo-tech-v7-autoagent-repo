@@ -1,8 +1,8 @@
 {
-  "pages": 1197,
+  "pages": 1227,
   "by_category": {
     "ai-tools": 30,
-    "pc": 501,
+    "pc": 531,
     "browser-extensions": 30,
     "games": 276,
     "mcp": 30,
@@ -11,8 +11,8 @@
     "wordpress-plugins": 30
   },
   "with_two_or_more_downloads": 600,
-  "with_two_or_more_total_actions": 1050,
-  "missing_second_download": 597,
+  "with_two_or_more_total_actions": 1080,
+  "missing_second_download": 627,
   "examples_missing_second": [
     {
       "path": "ai-tools/apps/browser-use-browser-use-881458615/index.html",
@@ -170,6 +170,15 @@
       "real_downloads": 1,
       "available": [
         "windows"
+      ]
+    },
+    {
+      "path": "apps/beutl/index.html",
+      "app": "beutl beutl download",
+      "real_downloads": 1,
+      "available": [
+        "publisher",
+        "github"
       ]
     },
     {
@@ -417,11 +426,29 @@
       ]
     },
     {
+      "path": "apps/hubble-md/index.html",
+      "app": "hubble.md hubble.md desktop download",
+      "real_downloads": 1,
+      "available": [
+        "publisher",
+        "github"
+      ]
+    },
+    {
       "path": "apps/hwinfo/index.html",
       "app": "HWiNFO",
       "real_downloads": 1,
       "available": [
         "windows"
+      ]
+    },
+    {
+      "path": "apps/kandev/index.html",
+      "app": "kandev kandev desktop",
+      "real_downloads": 1,
+      "available": [
+        "publisher",
+        "github"
       ]
     },
     {
@@ -519,6 +546,15 @@
       "real_downloads": 1,
       "available": [
         "windows"
+      ]
+    },
+    {
+      "path": "apps/mimi/index.html",
+      "app": "Mimi Mimi desktop subtitle translator",
+      "real_downloads": 1,
+      "available": [
+        "publisher",
+        "github"
       ]
     },
     {
@@ -620,6 +656,15 @@
       ]
     },
     {
+      "path": "apps/ouroboros/index.html",
+      "app": "ouroboros ouroboros desktop download",
+      "real_downloads": 1,
+      "available": [
+        "publisher",
+        "github"
+      ]
+    },
+    {
       "path": "apps/pagekin/index.html",
       "app": "Pagekin Pagekin download",
       "real_downloads": 1,
@@ -667,49 +712,6 @@
     {
       "path": "apps/postbird/index.html",
       "app": "postbird postbird download",
-      "real_downloads": 1,
-      "available": [
-        "publisher",
-        "github"
-      ]
-    },
-    {
-      "path": "apps/putty/index.html",
-      "app": "PuTTY",
-      "real_downloads": 1,
-      "available": [
-        "windows"
-      ]
-    },
-    {
-      "path": "apps/qownnotes/index.html",
-      "app": "QOwnNotes QOwnNotes desktop",
-      "real_downloads": 1,
-      "available": [
-        "publisher",
-        "github"
-      ]
-    },
-    {
-      "path": "apps/quicklook/index.html",
-      "app": "QuickLook",
-      "real_downloads": 1,
-      "available": [
-        "windows",
-        "github"
-      ]
-    },
-    {
-      "path": "apps/rufus/index.html",
-      "app": "Rufus",
-      "real_downloads": 1,
-      "available": [
-        "windows"
-      ]
-    },
-    {
-      "path": "apps/seelen-ui/index.html",
-      "app": "Seelen-UI Seelen-UI desktop environment",
       "real_downloads": 1,
       "available": [
         "publisher",
@@ -1278,6 +1280,18 @@
       ],
       "download_count": 1,
       "action_count": 1
+    },
+    {
+      "path": "apps/beutl/index.html",
+      "app": "beutl beutl download",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "apps/bitdefender-antivirus-free/index.html",
@@ -1903,6 +1917,18 @@
       "action_count": 2
     },
     {
+      "path": "apps/hubble-md/index.html",
+      "app": "hubble.md hubble.md desktop download",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "apps/hwinfo/index.html",
       "app": "HWiNFO",
       "kind": "pc",
@@ -1964,6 +1990,18 @@
       ],
       "download_count": 3,
       "action_count": 3
+    },
+    {
+      "path": "apps/kandev/index.html",
+      "app": "kandev kandev desktop",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "apps/kde-connect/index.html",
@@ -2239,6 +2277,18 @@
       "action_count": 1
     },
     {
+      "path": "apps/mimi/index.html",
+      "app": "Mimi Mimi desktop subtitle translator",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "apps/mqttx/index.html",
       "app": "MQTTX MQTTX desktop download",
       "kind": "pc",
@@ -2473,6 +2523,18 @@
       "action_count": 2
     },
     {
+      "path": "apps/ouroboros/index.html",
+      "app": "ouroboros ouroboros desktop download",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "apps/pagekin/index.html",
       "app": "Pagekin Pagekin download",
       "kind": "pc",
@@ -2608,6 +2670,18 @@
       "action_count": 3
     },
     {
+      "path": "apps/puremac/index.html",
+      "app": "PureMac PureMac macOS cleaner",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "apps/putty/index.html",
       "app": "PuTTY",
       "kind": "pc",
@@ -2667,6 +2741,18 @@
       ],
       "download_count": 3,
       "action_count": 3
+    },
+    {
+      "path": "apps/reflect-open/index.html",
+      "app": "reflect-open reflect-open desktop",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "apps/rufus/index.html",
@@ -2743,6 +2829,18 @@
     {
       "path": "apps/sokuji/index.html",
       "app": "sokuji Sokuji desktop download",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "apps/solomd/index.html",
+      "app": "solomd solomd markdown editor",
       "kind": "pc",
       "locale": "en",
       "platforms": [
@@ -2840,6 +2938,18 @@
       "action_count": 3
     },
     {
+      "path": "apps/tauri-ui/index.html",
+      "app": "tauri-ui tauri-ui, Tauri desktop scaffolder, shadcn/ui desktop, Tauri app development",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "apps/teledrive/index.html",
       "app": "TeleDrive TeleDrive desktop",
       "kind": "pc",
@@ -2854,6 +2964,18 @@
     {
       "path": "apps/textream/index.html",
       "app": "textream Textream download",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "apps/thclaws/index.html",
+      "app": "thClaws thClaws download",
       "kind": "pc",
       "locale": "en",
       "platforms": [
@@ -3447,6 +3569,18 @@
       ],
       "download_count": 1,
       "action_count": 1
+    },
+    {
+      "path": "ar/apps/beutl/index.html",
+      "app": "beutl تنزيل beutl",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "ar/apps/bitdefender-antivirus-free/index.html",
@@ -4072,6 +4206,18 @@
       "action_count": 2
     },
     {
+      "path": "ar/apps/hubble-md/index.html",
+      "app": "hubble.md تحميل تطبيق hubble.md",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "ar/apps/hwinfo/index.html",
       "app": "HWiNFO التحميل ودليل البرنامج",
       "kind": "pc",
@@ -4133,6 +4279,18 @@
       ],
       "download_count": 3,
       "action_count": 3
+    },
+    {
+      "path": "ar/apps/kandev/index.html",
+      "app": "kandev kandev سطح المكتب",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "ar/apps/kde-connect/index.html",
@@ -4408,6 +4566,18 @@
       "action_count": 1
     },
     {
+      "path": "ar/apps/mimi/index.html",
+      "app": "Mimi برنامج الترجمة الفورية Mimi",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "ar/apps/mqttx/index.html",
       "app": "MQTTX تحميل MQTTX لسطح المكتب",
       "kind": "pc",
@@ -4642,6 +4812,18 @@
       "action_count": 2
     },
     {
+      "path": "ar/apps/ouroboros/index.html",
+      "app": "ouroboros ouroboros تنزيل سطح المكتب",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "ar/apps/pagekin/index.html",
       "app": "Pagekin تحميل Pagekin",
       "kind": "pc",
@@ -4777,6 +4959,18 @@
       "action_count": 3
     },
     {
+      "path": "ar/apps/puremac/index.html",
+      "app": "PureMac منظف Mac PureMac",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "ar/apps/putty/index.html",
       "app": "PuTTY التحميل ودليل البرنامج",
       "kind": "pc",
@@ -4836,6 +5030,18 @@
       ],
       "download_count": 3,
       "action_count": 3
+    },
+    {
+      "path": "ar/apps/reflect-open/index.html",
+      "app": "reflect-open reflect-open سطح المكتب",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "ar/apps/rufus/index.html",
@@ -4912,6 +5118,18 @@
     {
       "path": "ar/apps/sokuji/index.html",
       "app": "sokuji تنزيل برنامج Sokuji",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "ar/apps/solomd/index.html",
+      "app": "solomd محرر solomd",
       "kind": "pc",
       "locale": "ar",
       "platforms": [
@@ -5009,6 +5227,18 @@
       "action_count": 3
     },
     {
+      "path": "ar/apps/tauri-ui/index.html",
+      "app": "tauri-ui tauri-ui, تطوير تطبيقات Tauri, واجهة shadcn/ui, أدوات سطح المكتب",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "ar/apps/teledrive/index.html",
       "app": "TeleDrive TeleDrive سطح المكتب",
       "kind": "pc",
@@ -5023,6 +5253,18 @@
     {
       "path": "ar/apps/textream/index.html",
       "app": "textream تحميل Textream",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "ar/apps/thclaws/index.html",
+      "app": "thClaws تنزيل thClaws",
       "kind": "pc",
       "locale": "ar",
       "platforms": [
@@ -8466,6 +8708,18 @@
       "action_count": 1
     },
     {
+      "path": "fr/apps/beutl/index.html",
+      "app": "beutl télécharger beutl",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "fr/apps/bitdefender-antivirus-free/index.html",
       "app": "Bitdefender Antivirus Free Téléchargement et guide",
       "kind": "pc",
@@ -9089,6 +9343,18 @@
       "action_count": 2
     },
     {
+      "path": "fr/apps/hubble-md/index.html",
+      "app": "hubble.md hubble.md application bureau",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "fr/apps/hwinfo/index.html",
       "app": "HWiNFO Téléchargement et guide",
       "kind": "pc",
@@ -9150,6 +9416,18 @@
       ],
       "download_count": 3,
       "action_count": 3
+    },
+    {
+      "path": "fr/apps/kandev/index.html",
+      "app": "kandev kandev bureau",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "fr/apps/kde-connect/index.html",
@@ -9425,6 +9703,18 @@
       "action_count": 1
     },
     {
+      "path": "fr/apps/mimi/index.html",
+      "app": "Mimi logiciel traduction sous-titres Mimi",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "fr/apps/mqttx/index.html",
       "app": "MQTTX MQTTX télécharger bureau",
       "kind": "pc",
@@ -9659,6 +9949,18 @@
       "action_count": 2
     },
     {
+      "path": "fr/apps/ouroboros/index.html",
+      "app": "ouroboros ouroboros bureau télécharger",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "fr/apps/pagekin/index.html",
       "app": "Pagekin télécharger Pagekin",
       "kind": "pc",
@@ -9794,6 +10096,18 @@
       "action_count": 3
     },
     {
+      "path": "fr/apps/puremac/index.html",
+      "app": "PureMac nettoyeur Mac PureMac",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "fr/apps/putty/index.html",
       "app": "PuTTY Téléchargement et guide",
       "kind": "pc",
@@ -9853,6 +10167,18 @@
       ],
       "download_count": 3,
       "action_count": 3
+    },
+    {
+      "path": "fr/apps/reflect-open/index.html",
+      "app": "reflect-open reflect-open bureau",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "fr/apps/rufus/index.html",
@@ -9929,6 +10255,18 @@
     {
       "path": "fr/apps/sokuji/index.html",
       "app": "sokuji télécharger Sokuji bureau",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "fr/apps/solomd/index.html",
+      "app": "solomd solomd editeur markdown",
       "kind": "pc",
       "locale": "fr",
       "platforms": [
@@ -10026,6 +10364,18 @@
       "action_count": 3
     },
     {
+      "path": "fr/apps/tauri-ui/index.html",
+      "app": "tauri-ui tauri-ui, développement Tauri, shadcn/ui, application bureau, scaffolder",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "fr/apps/teledrive/index.html",
       "app": "TeleDrive TeleDrive bureau",
       "kind": "pc",
@@ -10040,6 +10390,18 @@
     {
       "path": "fr/apps/textream/index.html",
       "app": "textream télécharger Textream",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "fr/apps/thclaws/index.html",
+      "app": "thClaws thClaws télécharger",
       "kind": "pc",
       "locale": "fr",
       "platforms": [

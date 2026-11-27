@@ -1031,7 +1031,37 @@
       "score": 77.317,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/razzant/ouroboros/main/web/logo.jpg",
+      "copy": {
+        "en": {
+          "title": "ouroboros Download & Desktop Guide | NEXDO",
+          "meta_description": "Download ouroboros, a self-creating AI agent with persistent memory. Review developer installation steps, supported desktop platforms, and file constraints.",
+          "keyword": "ouroboros desktop download",
+          "summary": "Ouroboros is an open-source, general-purpose AI agent designed to maintain durable memory, identity, and history across multiple tasks and restarts. It can coordinate specialist agent swarms, work on external codebases, and modify its own implementation, including architecture, prompts, and tools. The software operates as a native desktop application or a headless CLI, keeping all execution records locally on the user machine.",
+          "benefits": "The application retains local history and repository data on your machine while supporting remote APIs or local GGUF models for inference. It bundles necessary runtime components like Python and SQLite directly into the desktop installer, eliminating manual environment setup.",
+          "install": "Obtain official repository releases directly from the GitHub releases page for your operating system. Download the matching format such as the DMG for macOS, EXE or ZIP for Windows, or DEB, RPM, and AppImage packages for Linux distributions.",
+          "limitations": "In-app updates replace the repository package rather than the bundled Python interpreter, which may require reinstalling the application for runtime updates. Additionally, browser tools have specific OS version constraints, such as requiring macOS 13 or later for Chromium support."
+        },
+        "fr": {
+          "title": "ouroboros Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez ouroboros, un agent IA auto-créateur doté d'une mémoire persistante. Consultez les étapes d'installation et les formats compatibles.",
+          "keyword": "ouroboros bureau télécharger",
+          "summary": "Ouroboros est un agent IA généraliste open-source conçu pour conserver une mémoire durable, une identité et un historique entre les tâches et les redémarrages. Il peut coordonner des essaims d'agents spécialistes, travailler sur des projets externes et modifier sa propre implémentation, y compris son architecture et ses outils. Le logiciel s'exécute comme une application de bureau native ou via une interface en ligne de commande.",
+          "benefits": "L'application conserve l'historique et les données du dépôt localement sur votre machine tout en permettant d'utiliser des API distantes ou un modèle GGUF local. Elle intègre directement les composants d'exécution nécessaires dans l'installateur de bureau pour éviter une configuration manuelle.",
+          "install": "Récupérez les versions officielles du dépôt directement depuis la page des versions GitHub pour votre système d'exploitation. Téléchargez le format correspondant, tel que le DMG pour macOS, ou les paquets DEB, RPM et AppImage pour les distributions Linux.",
+          "limitations": "Les mises à jour intégrées remplacent le paquet du dépôt et non l'interpréteur Python groupé, ce qui peut nécessiter une nouvelle installation pour les mises à jour du runtime. De plus, les outils de navigation web imposent des contraintes de version du système d'exploitation."
+        },
+        "ar": {
+          "title": "ouroboros تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل ouroboros، وهو وكيل ذكاء اصطناعي ذاتي الإنشاء ذو ذاكرة مستدامة. مراجعة خطوات تثبيت سطح المكتب والقيود.",
+          "keyword": "ouroboros تنزيل سطح المكتب",
+          "summary": "اوروبوروس هو وكيل ذكاء اصطناعي عام ومفتوح المصدر مصمم للحفاظ على ذاكرة متينة والهوية والتاريخ عبر المهام وعمليات إعادة التشغيل. يمكنه تنسيق مجموعات من الوكلاء المتخصصين، العمل على مشاريع خارجية، وتعديل تنفيذه الخاص بما في ذلك التعليمات البرمجية والأدوات. يعمل البرنامج ك تطبيق سطح مكتب أصلي أو من خلال واجهة سطر أوامر بدون رأس.",
+          "benefits": "يحافظ التطبيق على السجل المحلي وتاريخ المستودع على جهازك مع السماح باستخدام واجهات برمجة التطبيقات البعيدة أو نموذج GGUF محلي للاستدلال. كما يقوم بدمج مكونات وقت التشغيل الضرورية مباشرة في مثبت سطح المكتب لتجنب الإعداد اليدوي للبيئة.",
+          "install": "احصل على إصدارات المستودع الرسمية مباشرة من صفحة إصدارات جيت هับ لنظام التشغيل الخاص بك. قم بتنزيل التنسيق الم المطابق مثل ملف DMG لنظام ماك أو حزم DEB و RPM و AppImage لتوزيعات لينكس.",
+          "limitations": "تستبدل التحديثات داخل التطبيق حزمة المستودع بدلاً من مترجم بيثون المضمن، مما قد يتطلب إعادة تثبيت التطبيق لتحديثات وقت التشغيل. بالإضافة إلى ذلك، تفرض أدوات المتصفح قيوداً محددة على إصدارات نظام التشغيل."
+        }
+      }
     },
     {
       "id": "ShayanAbbas1/dbdelve",
@@ -1182,7 +1212,37 @@
       "score": 77.049,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/team-reflect/reflect-open/master/apps/web/src/assets/app-icon.png",
+      "copy": {
+        "en": {
+          "title": "reflect-open Download & Desktop Guide | NEXDO",
+          "meta_description": "Download reflect-open desktop app for local-first Markdown notes. Read safe installation steps, system requirements, and local-first data constraints.",
+          "keyword": "reflect-open desktop",
+          "summary": "Reflect is an open-source, local-first note-taking application built around folders of Markdown files. It features daily notes, wiki links, fast search, and backlinks while storing notes directly on your device. Optional services like AI providers or Git remotes can be connected directly by the user.",
+          "benefits": "Notes remain stored as local Markdown files that stay accessible in any standard text editor. The application provides fast search and wiki links without locking your data into a proprietary database.",
+          "install": "Download the appropriate installation asset for your operating system from the official GitHub repository releases. Follow the repository documentation for platform-specific setup instructions.",
+          "limitations": "Some platform builds may be unsigned depending on the operating system, and external features require manual user configuration."
+        },
+        "fr": {
+          "title": "Télécharger reflect-open Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez reflect-open pour la prise de notes Markdown en local. Consultez les étapes d'installation et les contraintes de stockage local.",
+          "keyword": "reflect-open bureau",
+          "summary": "Reflect est une application de notes open-source axée sur le stockage local de fichiers Markdown. Elle propose des notes quotidiennes, des liens wiki et une recherche rapide tout en conservant les fichiers dans un dossier choisi. Les services optionnels comme l'IA ou les dépôts Git sont configurés directement par l'utilisateur.",
+          "benefits": "Les notes restent des fichiers Markdown ordinaires exploitables dans d'autres éditeurs. L'application gère les liens et les rétro-liens sans enfermer vos données dans une base de données propriétaire.",
+          "install": "Téléchargez le fichier d'installation correspondant à votre système depuis les versions officielles du dépôt GitHub. Suivez la documentation du projet pour achever l'installation selon votre plateforme.",
+          "limitations": "Certains paquets pour les systèmes non-Apple peuvent nécessiter des configurations manuelles et des builds non signés."
+        },
+        "ar": {
+          "title": "تحميل reflect-open ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب reflect-open للملاحظات المحلية بملفات ماركداون. تعرف على خطوات التثبيت والقيود التقنية بأمان.",
+          "keyword": "reflect-open سطح المكتب",
+          "summary": "تطبيق reflect-open هو تطبيق تدوين ملاحظات مفتوح المصدر يركز على التخزين المحلي لملفات ماركداون. يوفر الملاحظات اليومية وروابط الويكي والبحث السريع بينما تظل الملفات مخزنة على جهازك المختار. يمكن ربط الخدمات الاختيارية مثل الذكاء الاصطناعي أو مستودعات جيت يدوياً.",
+          "benefits": "تظل ملاحظاتك عبارة عن ملفات ماركداون محلية يمكن استخدامها في أي محرر نصوص آخر. يوفر التطبيق بحثاً سريعاً وربطاً للملفات دون تقييد البيانات داخل قاعدة بيانات مغلقة.",
+          "install": "قم بتنزيل ملف التثبيت المناسب لنظام تشغيلك من الإصدارات الرسمية في مستودع جيثب. اتبع وثائق المستودع للحصول على إرشادات الإعداد الخاصة بمنصتك.",
+          "limitations": "قد تتطلب بعض حزم التثبيت خطوات إضافية للتشغيل نظراً لكون بعض الإصدارات غير موقعة رقمياً."
+        }
+      }
     },
     {
       "id": "kunobi-ninja/kache",
@@ -1262,7 +1322,37 @@
       "score": 75.411,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/kdlbs/kandev/main/apps/web/public/icon.svg",
+      "copy": {
+        "en": {
+          "title": "kandev Download & Desktop Guide | NEXDO",
+          "meta_description": "Download kandev desktop application safely from official GitHub releases. Explore features, system limitations, and installation steps.",
+          "keyword": "kandev desktop",
+          "summary": "kandev is an AI Kanban and development environment designed to orchestrate multiple AI agents, review code changes, and open pull requests. It features multi-provider support, self-hosting capabilities, and operates without telemetry. Users can manage parallel tasks across kanban and pipeline views using an integrated workspace that includes a file editor, terminal, and git changes panel.",
+          "benefits": "Supports multi-provider AI agents and parallel task execution within a single integrated workspace. Offers flexible runtimes including local processes, Docker containers, and remote SSH servers.",
+          "install": "Download the appropriate desktop package for your operating system from the official GitHub repository releases page. Follow standard installation procedures for your platform to set up the application.",
+          "limitations": "Running multiple agents simultaneously on a large codebase can saturate local machine resources. Proper resource management or offloading execution to remote servers may be required."
+        },
+        "fr": {
+          "title": "kandev Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau kandev depuis les versions officielles GitHub. Découvrez les fonctionnalités, limites et étapes d'installation.",
+          "keyword": "kandev bureau",
+          "summary": "kandev est un environnement de développement et Kanban IA conçu pour orchestrer plusieurs agents IA, examiner les modifications de code et ouvrir des pull requests. Il prend en charge plusieurs fournisseurs, offre des options d'auto-hébergement et fonctionne sans télémétrie. Les utilisateurs peuvent gérer des tâches parallèles via des vues Kanban et pipeline dans un espace de travail intégré.",
+          "benefits": "Prend en charge plusieurs agents IA et l'exécution de tâches en parallèle dans un espace de travail unifié. Propose des environnements d'exécution flexibles incluant des conteneurs Docker et des serveurs distants.",
+          "install": "Téléchargez le paquet de bureau adapté à votre système d'exploitation depuis la page officielle des versions du dépôt GitHub. Suivez la procédure d'installation standard de votre plateforme.",
+          "limitations": "L'exécution simultanée de plusieurs agents sur une grande base de code peut saturer les ressources de la machine locale. Une gestion prudente des ressources est recommandée."
+        },
+        "ar": {
+          "title": "kandev تنزل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب kandev بأمان من إصدارات GitHub الرسمية. استكشف الميزات والقيود وخطوات التثبيت.",
+          "keyword": "kandev سطح المكتب",
+          "summary": "بيئة تطوير وتخطيط تعتمد على الذكاء الاصطناعي لإدارة وتنسيق وكلاء متعددين، ومراجعة التغييرات البرمجية، وفتح طلبات السحب. توفر دعمًا متعدد المزودين، وقدرات الاستضافة الذاتية، وتعمل بدون أي قياس عن بعد. يمكن للمرحلات تنظيم المهام المتوازية عبر لوحات كانبان ضمن مساحة عمل متكاملة.",
+          "benefits": "يدعم وكلاء الذكاء الاصطناعي متعددين وتنفيذ المهام المتوازية داخل مساحة عمل موحدة. يوفر بيئات تشغيل مرنة تشمل العمليات المحلية وحاويات دوكر والخوادم البعيدة.",
+          "install": "قم بتنزيل حزمة سطح المكتب المناسبة لنظام تشغيلك من صفحة الإصدارات الرسمية في مستودع GitHub. اتبع خطوات التثبيت المعتادة لنظام التشغيل لديك لإعداد التطبيق.",
+          "limitations": "قد يؤدي تشغيل وكلاء متعددين في وقت واحد على قاعدة بيانات ضخمة إلى استنزاف موارد الجهاز المحلي. قد يتطلب الأمر إدارة دقيقة للموارد أو نقل التنفيذ إلى خوادم بعيدة."
+        }
+      }
     },
     {
       "id": "zhitongblog/solomd",
@@ -1311,7 +1401,37 @@
       "score": 75.375,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/zhitongblog/solomd/main/app-store/icon-1024.png",
+      "copy": {
+        "en": {
+          "title": "solomd Download & Desktop Guide | NEXDO",
+          "meta_description": "Download solomd, a local-first MIT-licensed markdown editor featuring a bundled MCP server and BYOK AI integration. Read system info and official release steps.",
+          "keyword": "solomd markdown editor",
+          "summary": "solomd is a local-first markdown editor and LLM bridge distributed under the MIT license with a size of approximately 15 MB. It features three writing modes, a unified export center supporting nine formats, and a bundled MCP server enabling external coding assistants to interact directly with your vault. Notes and configurations remain stored locally on your device without requiring mandatory subscriptions.",
+          "benefits": "Users can write in a distraction-free environment while leveraging local or bring-your-own-key AI providers for vault management. The software operates entirely locally, keeping markdown files and Git histories on your machine.",
+          "install": "Acquire the official installation packages directly from the GitHub repository releases page. Select the appropriate asset for your operating system, such as the .deb or .rpm files for Linux or the universal .dmg for macOS.",
+          "limitations": "Ensure you verify AI model configurations and API keys stored in your operating system keychain, as community issue responses may occasionally be generated by automated agents."
+        },
+        "fr": {
+          "title": "Télécharger solomd et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez solomd, un éditeur markdown local sous licence MIT intégrant un serveur MCP et des options d'IA. Consultez le guide d'installation officiel.",
+          "keyword": "solomd editeur markdown",
+          "summary": "solomd est un éditeur de texte markdown orienté local qui fait office de passerelle avec les modèles de langage, proposé sous licence MIT. Il intègre des modes d'écriture variés, un centre d'exportation vers neuf formats ainsi qu'un serveur MCP permettant aux outils de développement d'interagir directement avec le coffre. Vos notes et données personnelles demeurent exclusivement sur votre appareil.",
+          "benefits": "L'application permet d'écrire dans une interface épurée tout en connectant vos propres clés API d'intelligence artificielle ou des serveurs locaux. Toutes les données et l'historique restent stockés localement sur votre machine.",
+          "install": "Téléchargez les paquets officiels depuis la page des versions du dépôt GitHub officiel. Choisissez le fichier adapté à votre système d'exploitation, tel que l'installateur .deb ou .rpm pour Linux ou le fichier .dmg pour macOS.",
+          "limitations": "Vérifiez attentivement la configuration de vos clés d'API et le comportement des assistants IA intégrés, certaines réponses automatisées nécessitant une validation humaine."
+        },
+        "ar": {
+          "title": "تحميل برنامج solomd للسطح المكتب | NEXDO",
+          "meta_description": "قم بتحميل solomd، محرر لغة ماركداون محلي المصدر مرخص برخصة إم آي تي مع خيارات ذكاء اصطناعي وخادم مدمج. تعرف على خطوات التثبيت الرسمية.",
+          "keyword": "محرر solomd",
+          "summary": "برنامج solomd هو محرر نصي ماركداون محلي يعمل كجسر للذكاء الاصطناعي، ويأتي مرخصاً برخصة MIT بحجم صغير يقارب 15 ميجابايت. يوفر التطبيق عدة أنماط كتابة ومركز تصدير موحد لعدة صيغ بالإضافة إلى خادم مدمج يتيح لأدوات المساعدة البرمجية التفاعل مع المجلدات المحلية. تبقى كافة الملاحظات والملفات محفوظة مباشرة على جهاز المستخدم.",
+          "benefits": "يوفر البرنامج بيئة كتابة هادئة مع إمكانية ربط مفاتيح واجهة برمجة التطبيقات الخاصة بالذكاء الاصطناعي أو تشغيل نماذج محلية. تعمل الأداة بشكل محلي تماماً لضمان بقاء سجلات العمل والملفات على جهازك.",
+          "install": "احصل على حزم التثبيت الرسمية مباشرة من صفحة الإصدارات في مستودع جيثب. اختر الملف المناسب لنظام تشغيلك مثل حزم .deb أو .rpm لنظام لينكس أو ملف .dmg لأجهزة ماك.",
+          "limitations": "تأكد من مراجعة إعدادات مفاتيح الذكاء الاصطناعي المخزنة في نظام تشغيلك، حيث قد تكون بعض الردود الصادرة عن مجتمع الدعم مولدة بواسطة وكلاء آليين."
+        }
+      }
     },
     {
       "id": "momenbasel/PureMac",
@@ -1352,7 +1472,37 @@
       "score": 74.621,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/momenbasel/PureMac/main/PureMac/Assets.xcassets/AppIcon.appiconset/icon_256.png",
+      "copy": {
+        "en": {
+          "title": "PureMac Download & Desktop Guide | NEXDO",
+          "meta_description": "Download PureMac for macOS. Explore a free, open-source Mac cleaner featuring native SwiftUI, scheduled cleaning, and zero telemetry.",
+          "keyword": "PureMac macOS cleaner",
+          "summary": "PureMac is a free, open-source macOS cleaner designed as an alternative to commercial system utilities. Built with native SwiftUI, it provides scheduled auto-cleaning and cache cleanup for tools like Xcode and Homebrew. The software operates under the MIT license with zero telemetry.",
+          "benefits": "Users can manage storage and clear system caches without subscription fees or tracking. The application features a native interface and transparent source code.",
+          "install": "Download the signed and notarized PureMac-3.3.0.dmg asset directly from the official GitHub releases page and drag it into your Applications folder. Alternatively, install it using the command line via Homebrew with brew install --cask puremac.",
+          "limitations": "System cleanup utilities require high-level permissions such as Full Disk Access, which necessitates careful review of files before permanent deletion."
+        },
+        "fr": {
+          "title": "Télécharger PureMac & Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez PureMac pour macOS. Découvrez un nettoyeur Mac gratuit et open-source avec SwiftUI natif, nettoyage automatique et zéro télémétrie.",
+          "keyword": "nettoyeur Mac PureMac",
+          "summary": "PureMac est un nettoyeur macOS gratuit et open-source conçu comme une alternative aux utilitaires payants. Construit avec SwiftUI natif, il propose un nettoyage automatique planifié et la suppression des caches système, Xcode ou Homebrew. Le logiciel est distribué sous licence MIT sans aucune télémétrie.",
+          "benefits": "Les utilisateurs peuvent gérer le stockage et effacer les caches sans frais d'abonnement ni suivi des données. L'application intègre une interface native et un code source entièrement vérifiable.",
+          "install": "Téléchargez le fichier .dmg signé et notarisé depuis la page officielle des versions GitHub et glissez-le dans le dossier Applications. Vous pouvez également l'installer via la ligne de commande avec Homebrew en utilisant brew install --cask puremac.",
+          "limitations": "Les utilitaires de nettoyage système requièrent des autorisations avancées, nécessitant une vérification attentive des fichiers avant toute suppression définitive."
+        },
+        "ar": {
+          "title": "تنزيل PureMac ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل PureMac لنظام macOS. اكتشف منظف أجهزة Mac مجاني ومفتوح المصدر يتميز بواجهة SwiftUI الأصلية وجدولة التنظيف وخلوه من القياس عن بعد.",
+          "keyword": "منظف Mac PureMac",
+          "summary": "برنامج PureMac هو منظف مجاني ومفتوح المصدر لنظام macOS يعمل كبديل للأدوات المساعدة التجارية. تم بناؤه باستخدام SwiftUI الأصلية، ويوفر ميزات التنظيف التلقائي المجدول وتنظيف ذاكرة التخزين المؤقت لـ Xcode و Homebrew. يعمل البرنامج تحت رخصة MIT دون جمع أي بيانات عن بعد.",
+          "benefits": "يمكن للمستخدمين إدارة مساحة التخزين وتنظيف ذاكرات التخزين المؤقت للنظام دون رسوم اشتراك أو تتبع. يتميز التطبيق بواجهة أصلية وشفرة مصدرية شفافة.",
+          "install": "قم بتنزيل ملف .dmg الموقع والموثق مباشرة من صفحة الإصدارات الرسمية على GitHub واسحبه إلى مجلد التطبيقات. بدلاً من ذلك، يمكنك تثبيته عبر سطر الأوامر باستخدام Homebrew عبر الأمر brew install --cask puremac.",
+          "limitations": "تتطلب أدوات تنظيف النظام صلاحيات متقدمة مثل الوصول الكامل للقرص، مما يستوجب مراجعة دقيقة للملفات قبل حذفها بشكل دائم."
+        }
+      }
     },
     {
       "id": "bholmesdev/hubble.md",
@@ -1383,7 +1533,37 @@
       "score": 74.52,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/bholmesdev/hubble.md/main/apps/desktop/assets/icon.png",
+      "copy": {
+        "en": {
+          "title": "hubble.md Download & Desktop Guide | NEXDO",
+          "meta_description": "Download hubble.md desktop app for macOS, Windows, and Linux. Read installation steps, requirements, and limitations for this open-source Markdown notepad.",
+          "keyword": "hubble.md desktop download",
+          "summary": "hubble.md is an open-source notetaking desktop application designed for users and their AI agents, utilizing Markdown and HTML. It supports standard writing shortcuts, frontmatter, and file properties within a familiar interface akin to Notion or Apple Notes. Users can point coding agents to their notes folder for live-reloading collaboration and custom HTML views.",
+          "benefits": "Provides a familiar Markdown writing experience with slash commands and frontmatter properties. Enables collaboration by allowing local AI agents to read and edit the notes folder with live reloading.",
+          "install": "Download the latest desktop installer package directly from the official GitHub repository releases page. Follow standard installation prompts for your operating system to complete the setup.",
+          "limitations": "Windows and Linux builds are unsigned, which may trigger operating system warnings during the initial launch. Certain features like filesystem sync and browser apps are documented as work in progress."
+        },
+        "fr": {
+          "title": "hubble.md Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau hubble.md pour macOS, Windows et Linux. Consultez les étapes d'installation et les contraintes de ce bloc-notes Markdown.",
+          "keyword": "hubble.md application bureau",
+          "summary": "hubble.md est une application de bureau de prise de notes open source, conçue pour les utilisateurs et leurs agents, basée sur Markdown et HTML. Elle prend en charge les commandes par barre oblique, les raccourcis Markdown et les métadonnées de fichiers dans une interface similaire à Notion. Les utilisateurs peuvent configurer des agents pour collaborer directement sur leur dossier de notes avec rechargement en direct.",
+          "benefits": "Offre une expérience d'écriture Markdown familière avec la prise en charge des propriétés de frontmatter. Permet aux agents de collaborer sur un dossier local grâce au rechargement en direct des modifications.",
+          "install": "Téléchargez le dernier installeur de bureau depuis la page officielle des versions du dépôt GitHub. Exécutez le programme d'installation adapté à votre système d'exploitation pour finaliser la mise en place.",
+          "limitations": "Les versions pour Windows et Linux ne sont pas signées, ce qui peut entraîner des avertissements du système d'exploitation au premier lancement. Certaines fonctionnalités de synchronisation sont en cours de développement."
+        },
+        "ar": {
+          "title": "hubble.md تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب hubble.md لأنظمة ماك ويندوز وليكس. اقرأ خطواط التثبيت والقيود لهذا المفكرة المفتوحة المصدر المعتمدة على ماركداون.",
+          "keyword": "تحميل تطبيق hubble.md",
+          "summary": "تطبيق hubble.md هو تطبيق ملاحظات مكتبي مفتوح المصدر مصمم لك ولعملائك الذكيين، ومعتمد على لغة ماركداون وHTML. يدعم الاختصارات المعتادة وعلامات التوجيه الأمامية ضمن واجهة مألوفة تشبه التطبيقات الشهيرة. يتيح للمستخدمين توجيه وكلاء الذكاء الاصطناعي لمجلد الملاحظات الخاص بهم للتعاون والتحديث المباشر.",
+          "benefits": "يوفر تجربة كتابة مألوفة بلغة ماركداون مع دعم أوامر الاختصارات وخصائص الملفات. يتيح للوكلاء المحليين قراءة وتعديل مجلد الملاحظات مع ميزة التحديث المباشر للتغييرات.",
+          "install": "قم بتنزيل أحدث حزمة تثبيت لسطح المكتب مباشرة من صفحة الإصدارات الرسمية في مستودع جيت هاب. اتبع الخطوات القياسية المخصصة لنظام تشغيلك لإكمال الإعداد.",
+          "limitations": "إصدارات ويندوز وليناكس غير موقعة، مما قد يظهر تحذيرات من نظام التشغيل عند التشغيل الأول. بعض وظائف المزامنة لا تزال قيد التطوير المستمر."
+        }
+      }
     },
     {
       "id": "b-editor/beutl",
@@ -1414,7 +1594,37 @@
       "score": 74.409,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/b-editor/beutl/main/assets/logos/logo.png",
+      "copy": {
+        "en": {
+          "title": "beutl Download & Desktop Guide | NEXDO",
+          "meta_description": "Download beutl, a cross-platform video editing and compositing software. Access official release installers and review core features.",
+          "keyword": "beutl download",
+          "summary": "Beutl is free and open source video editing and compositing software designed for Windows, macOS, and Linux. It allows users to combine video, shapes, text, and audio using keyframes, node graphs, effects, and shaders. The application supports Vulkan-based GPU rendering and offers tools for timeline arrangement, color grading, and audio visualization.",
+          "benefits": "Users can construct procedural visuals using node graphs and customize projects with effects, shaders, and scripts. The software also provides Git-based version control to track editing history and manage project branches.",
+          "install": "Obtain the standalone or deb installers directly from the official repository releases page on GitHub. Follow the documented installation steps to complete setup on your desktop environment.",
+          "limitations": "Features such as 3D scenes are currently experimental and some functionalities depend on hardware capabilities, including GPU support."
+        },
+        "fr": {
+          "title": "beutl Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez beutl, un logiciel de montage vidéo et de composition multiplateforme. Accédez aux installeurs officiels et consultez les fonctionnalités.",
+          "keyword": "télécharger beutl",
+          "summary": "Beutl est un logiciel libre et open source de montage vidéo et de composition pour Windows, macOS et Linux. Il permet de combiner des vidéos, des formes, du texte et de l'audio à l'aide de trames clés, de graphiques de nœuds, d'effets et de shaders. L'application prend en charge le rendu GPU basé sur Vulkan et propose des outils de disposition chronologique, d'étalonnage des couleurs et de visualisation audio.",
+          "benefits": "Les utilisateurs peuvent créer des visuels procéduraux grâce à des graphiques de nœuds et personnaliser leurs projets avec des effets et des scripts. Le logiciel offre également un contrôle de version intégré via Git pour suivre l'historique des modifications.",
+          "install": "Téléchargez les paquets autonomes ou deb directement depuis la page officielle des versions sur le dépôt GitHub. Suivez ensuite les instructions d'installation fournies pour configurer l'application.",
+          "limitations": "Certaines fonctionnalités, telles que les scènes 3D, sont actuellement expérimentales et l'utilisation dépend des capacités matérielles de votre système."
+        },
+        "ar": {
+          "title": "beutl تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل beutl، وهو برنامج تحرير فيديو وتصميم مرئي عبر منصات متعددة. احصل على المثبتات الرسمية وتعرف على الميزات.",
+          "keyword": "تنزيل beutl",
+          "summary": "Beutl هو برنامج مجاني ومفتوح المصدر لتحرير الفيديو والتصميم المرئي لأنظمة Windows و macOS و Linux. يتيح للمستخدمين دمج الفيديو والأشكال والنصوص والصوت باستخدام إطارات مفتاحية ومخططات عقدية وتيرسات وتأثيرات. يدعم التطبيق التخطيط المعتمد على وحدةประมวลผล الرسومية Vulkan ويقدم أدوات لتنظيم المخطط الزمني وتصحيح الألوان.",
+          "benefits": "يمكن للمستخدمين بناء مرئيات إجرائية باستخدام مخططات العقد وتخصيص المشاريع بالتأثيرات والنصوص البرمجية. يوفر البرنامج أيضًا تحكمًا في الإصدارات مستندًا إلى Git لتتبع تاريخ التعديل وإدارته.",
+          "install": "احصل على المثبتات المستقلة أو حزم deb مباشرة من صفحة الإصدارات الرسمية في مستودع GitHub. اتبع خطوات التثبيت الموثقة لإكمال الإعداد على جهازك المكتبي.",
+          "limitations": "بعض الميزات مثل المشاهد ثلاثية الأبعاد لا تزال تجريبية، وقد تعتمد وظائف معينة على قدرات الأجهزة لديك."
+        }
+      }
     },
     {
       "id": "jipika/WaifuX",
@@ -1570,7 +1780,37 @@
       "score": 73.292,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/thClaws/thClaws/main/crates/core/assets/gui-shells/chatbot/icon.svg",
+      "copy": {
+        "en": {
+          "title": "thClaws Download & Desktop Guide | NEXDO",
+          "meta_description": "Download thClaws for Windows and macOS. Open-source native Rust AI agent harness with GUI, CLI, and multi-agent workspaces.",
+          "keyword": "thClaws download",
+          "summary": "thClaws is an open-source AI agent harness written in native Rust, offering GUI, CLI, headless, and webapp modes from a single binary. It features multi-provider support, agent teams, and a multi-agent workspace where up to eight agents run side by side. Users can manage coding, research, and writing agents simultaneously with isolated sessions, memory, and file tools.",
+          "benefits": "Enables side-by-side management of multiple independent AI agents with separate sessions and memory within the same project. Includes a built-in Media Studio for text-to-image and video generation across multiple AI providers.",
+          "install": "Obtain the official installer binaries such as MSI for Windows or DMG for macOS directly from the GitHub releases repository. Run the downloaded setup package on your local desktop machine to complete installation.",
+          "limitations": "Upgrading workspaces to newer versions reorganizes project paths into specific subfolders, which may require updating absolute paths in external scripts or editors."
+        },
+        "fr": {
+          "title": "thClaws Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez thClaws pour Windows et macOS. Harnais d'agent IA open-source en Rust natif avec interface graphique et CLI.",
+          "keyword": "thClaws télécharger",
+          "summary": "thClaws est un harnais d'agent IA open-source développé en Rust natif, fournissant une interface graphique, une CLI et des modes sans tête à partir d'un seul binaire. Il permet d'exécuter jusqu'à huit agents en simultané avec des sessions et des outils de fichiers isolés. Les utilisateurs peuvent basculer entre des agents de codage, de recherche et de rédaction dans un espace de travail unifié.",
+          "benefits": "Permet l'exécution simultanée de plusieurs agents IA indépendants dotés de leurs propres sessions et profils. Intègre un studio multimédia pour la génération d'images et de vidéos via divers fournisseurs.",
+          "install": "Récupérez les fichiers binaires officiels, tels que les installeurs MSI pour Windows ou DMG pour macOS, depuis le dépôt des versions GitHub. Exécutez le paquet téléchargé sur votre machine de bureau pour installer l'application.",
+          "limitations": "La mise à niveau des espaces de travail modifie l'arborescence des dossiers du projet, ce qui peut impacter les chemins absolus utilisés dans vos scripts externes."
+        },
+        "ar": {
+          "title": "تنزيل thClaws ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل thClaws لنظامي التشغيل ويندوز وماك. بيئة عملاء الذكاء الاصطناعي المفتوحة المصدر بلغة Rust.",
+          "keyword": "تنزيل thClaws",
+          "summary": "برنامج thClaws هو نظام مفتوحة المصدر لعملاء الذكاء الاصطناعي مكتوب بلغة Rust، ويوفّر واجهة رسومية، وواجهة سطر أوامر، وأنماط تشغيل متعددة من ملف ثنائي واحد. يدعم النظام تشغيل ما يصل إلى ثمانية وكلاء ذكاء اصطناعي جنبًا إلى جنب مع جلسات عمل وأدوات ملفات معزولة لكل وكيل على حدة. يمكن للمستخدمين إدارة وكلاء البرمجة والبحث والكتابة ضمن مساحة عمل واحدة.",
+          "benefits": "يتيح تشغيل عدة وكلاء ذكاء اصطناعي مستقلين في نفس الوقت مع تخصيص الذاكرة والجلسات لكل وكيل. يحتوي على استوديو وسائط مدمج لتوليد الصور والفيديوهات عبر مزودي خدمات مختلفين.",
+          "install": "احصل على حزم التثبيت الرسمية مثل ملفات MSI لنظام ويندوز أو DMG لنظام ماك مباشرة من مستودع الإصدارات على جيت هب. قم بتشغيل حزمة الإعداد التي تم تنزيلها على جهاز سطح المكتب لإتمام التثبيت.",
+          "limitations": "تؤدي ترقية مساحات العمل إلى إعادة تنظيم مسارات المجلدات، مما قد يتطلب تحديث المسارات المطلقة في النصوص البرمجية الخارجية."
+        }
+      }
     },
     {
       "id": "yuxino/Mimi",
@@ -1616,7 +1856,37 @@
       "score": 72.0,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/yuxino/Mimi/main/src-tauri/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "Mimi Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Mimi v1.7.10 to translate computer or microphone audio into live subtitles. View open-source desktop setup guides for Windows, macOS, and Linux.",
+          "keyword": "Mimi desktop subtitle translator",
+          "summary": "Mimi is an open-source desktop tool that turns computer or microphone audio into live translated subtitles. Users can view bilingual subtitles for foreign-language videos, live streams, and online classes while customizing font sizes and display layouts. The software requires users to configure their own cloud provider API keys, though certain local configurations can utilize built-in assets.",
+          "benefits": "Users can capture specific application audio streams or microphone inputs to generate real-time subtitles or audio notes. The interface includes options to export saved transcripts as TXT or Markdown files.",
+          "install": "To install Mimi, visit the official GitHub repository releases page at https://github.com/yuxino/Mimi/releases/latest. Download the appropriate installation package for your operating system, such as the EXE setup for Windows, DMG for macOS, or AppImage/DEB files for Linux, and configure your model settings.",
+          "limitations": "Using cloud transcription services requires external API keys that may incur independent provider charges. Audio data and transcribed text are transmitted directly to the chosen third-party translation service."
+        },
+        "fr": {
+          "title": "Mimi - Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez Mimi v1.7.10 pour traduire l'audio de votre ordinateur en sous-titres en direct. Guide d'installation open-source pour Windows, macOS et Linux.",
+          "keyword": "logiciel traduction sous-titres Mimi",
+          "summary": "Mimi est un outil open-source qui convertit l'audio d'un ordinateur ou d'un microphone en sous-titres traduits en temps réel. Il permet d'afficher des sous-titres bilingues pour des vidéos ou des cours en ligne, tout en personnalisant l'affichage. L'application nécessite de configurer ses propres clés API de services cloud ou d'utiliser des ressources prises en charge.",
+          "benefits": "L'application permet de capturer des flux audio spécifiques ou le microphone pour générer des sous-titres ou enregistrer des notes. Les utilisateurs peuvent exporter les transcriptions aux formats TXT ou Markdown.",
+          "install": "Pour installer Mimi, rendez-vous sur la page officielle des versions du dépôt GitHub à l'adresse https://github.com/yuxino/Mimi/releases/latest. Téléchargez le programme d'installation adapté à votre système d'exploitation, comme le fichier EXE pour Windows, DMG pour macOS ou AppImage/DEB pour Linux, puis configurez vos services.",
+          "limitations": "L'utilisation de services cloud de transcription nécessite des clés API personnelles qui peuvent engendrer des frais auprès de votre fournisseur. Les données audio et textuelles sont transmises au service sélectionné."
+        },
+        "ar": {
+          "title": "تحميل برنامج Mimi ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج Mimi الإصدار 1.7.10 لتحويل صوت الكمبيوتر أو الميكروفون إلى ترجمات فورية. دليل التثبيت لنظام التشغيل ويندوز، ماك، وليونكس.",
+          "keyword": "برنامج الترجمة الفورية Mimi",
+          "summary": "موانع الاستخدام والتطبيقات لبرنامج Mimi تتيح تحويل صوت الكمبيوتر أو الميكروفون إلى ترجمة نصية فورية معروضة على الشاشة. يتيح البرنامج عرض ترجمات ثنائية اللغة لمقاطع الفيديو أو البث المباشر مع خيارات التخصيص. يتطلب تشغيل خدمات السحابة إدخال مفاتيح واجهة برمجة التطبيقات (API Keys) الخاصة بالمستخدم.",
+          "benefits": "يمكّن البرنامج المستخدمين من التقاط تدفقات صوتية محددة أو مدخلات الميكروفون لإنشاء ترجمات فورية وتسجيل الملاحظات الصوتية. يدعم البرنامج تصدير النصوص المسجلة بصيغة TXT أو Markdown.",
+          "install": "لتثبيت برنامج Mimi، قم بزيارة صفحة الإصدارات الرسمية على مستودع جيثب عبر الرابط https://github.com/yuxino/Mimi/releases/latest. قم بتنزيل حزمة التثبيت المناسبة لنظام تشغيلك، مثل ملف EXE لنظام ويندوز أو DMG لنظام ماك أو حزم ليونكس، ثم قم بضبط إعدادات النموذج.",
+          "limitations": "يتطلب استخدام خدمات النسخ السحابية مفاتيح API خارجية قد تفرض رسوماً خاصة بها. يتم إرسال بيانات الصوت والنصوص المستخرجة إلى خدمة الترجهة الخارجية التي يختارها المستخدم."
+        }
+      }
     },
     {
       "id": "agmmnn/tauri-ui",
@@ -1655,7 +1925,37 @@
       "score": 71.659,
       "trends": [],
       "selected_date": "2026-11-27",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/agmmnn/tauri-ui/master/packages/create-tauri-ui/assets/app-icon.png",
+      "copy": {
+        "en": {
+          "title": "tauri-ui Download & Desktop Guide | NEXDO",
+          "meta_description": "Download tauri-ui to scaffold Tauri desktop applications with shadcn/ui. Access official installers for Windows, macOS, and Linux from the GitHub repository.",
+          "keyword": "tauri-ui, Tauri desktop scaffolder, shadcn/ui desktop, Tauri app development",
+          "summary": "tauri-ui is a scaffolding tool designed to integrate Tauri with shadcn/ui for desktop application development. It provides pre-configured desktop defaults, such as window management and link handling, while supporting frameworks like Vite, Next.js, and Astro.",
+          "benefits": "It streamlines the setup of native desktop shells by applying consistent window behaviors and UI defaults. Developers can utilize optional batteries like a debug panel and GitHub Actions workflows to accelerate the build process.",
+          "install": "The primary installation method is via the command line using 'bunx create-tauri-ui@latest'. Compiled demo builds for Windows, macOS, and Linux are available in the official GitHub releases section.",
+          "limitations": "This tool is a scaffolding utility; users should review the generated code and diffs after updates to ensure compatibility with their specific project requirements."
+        },
+        "fr": {
+          "title": "Guide de téléchargement tauri-ui | NEXDO",
+          "meta_description": "Téléchargez tauri-ui pour créer des applications de bureau avec Tauri et shadcn/ui. Accédez aux installateurs officiels sur le dépôt GitHub.",
+          "keyword": "tauri-ui, développement Tauri, shadcn/ui, application bureau, scaffolder",
+          "summary": "tauri-ui est un outil de génération de projets permettant d'intégrer Tauri avec shadcn/ui pour le développement d'applications de bureau. Il propose des configurations par défaut optimisées pour le bureau, incluant la gestion des fenêtres et des liens, tout en supportant des frameworks comme Vite, Next.js et Astro.",
+          "benefits": "Il simplifie la mise en place de l'interface native en appliquant des comportements de fenêtre cohérents. Les développeurs peuvent intégrer des fonctionnalités optionnelles comme un panneau de débogage pour faciliter le développement.",
+          "install": "L'installation s'effectue via la ligne de commande avec 'bunx create-tauri-ui@latest'. Des versions de démonstration compilées pour Windows, macOS et Linux sont disponibles dans la section des versions officielles sur GitHub.",
+          "limitations": "Cet outil est un utilitaire de génération ; il est conseillé de vérifier les modifications apportées au code après chaque mise à jour pour garantir la stabilité du projet."
+        },
+        "ar": {
+          "title": "دليل تحميل tauri-ui لسطح المكتب | NEXDO",
+          "meta_description": "قم بتحميل tauri-ui لإنشاء تطبيقات سطح المكتب باستخدام Tauri و shadcn/ui. احصل على ملفات التثبيت الرسمية من مستودع GitHub.",
+          "keyword": "tauri-ui, تطوير تطبيقات Tauri, واجهة shadcn/ui, أدوات سطح المكتب",
+          "summary": "أداة tauri-ui هي وسيلة لهيكلة تطبيقات سطح المكتب التي تجمع بين إطار عمل Tauri ومكتبة shadcn/ui. توفر الأداة إعدادات افتراضية جاهزة لسطح المكتب، مثل إدارة النوافذ والروابط، مع دعم أطر عمل متنوعة مثل Vite وNext.js وAstro.",
+          "benefits": "تساعد الأداة في تسريع عملية إعداد واجهات سطح المكتب من خلال تطبيق إعدادات افتراضية متسقة. يمكن للمطورين إضافة ميزات اختيارية مثل لوحة التصحيح وسير عمل GitHub Actions لتعزيز كفاءة التطوير.",
+          "install": "يتم التثبيت الأساسي عبر سطر الأوامر باستخدام الأمر 'bunx create-tauri-ui@latest'. تتوفر نسخ تجريبية مجمعة لأنظمة Windows وmacOS وLinux في قسم الإصدارات الرسمي على GitHub.",
+          "limitations": "هذه الأداة مخصصة لهيكلة المشاريع؛ يجب على المستخدمين مراجعة الكود المولد والتغييرات بعد التحديثات لضمان توافقها مع متطلبات المشروع."
+        }
+      }
     },
     {
       "id": "psygreg/linuxtoys",
@@ -2621,25 +2921,25 @@
     "edgeever",
     "harper",
     "boxplayer",
-    "zeron"
+    "zeron",
+    "ouroboros",
+    "reflect-open",
+    "kandev",
+    "solomd",
+    "puremac",
+    "hubble-md",
+    "beutl",
+    "thclaws",
+    "mimi",
+    "tauri-ui"
   ],
   "failures": {
     "vnote": "No verified app logo in publisher README or repository",
     "app-store-connect-cli": "No verified app logo in publisher README or repository",
     "mac-apk": "No verified app logo in publisher README or repository",
-    "ouroboros": "No verified app logo in publisher README",
-    "dbdelve": "No verified app logo in publisher README",
-    "reflect-open": "No verified app logo in publisher README",
-    "kache": "No verified app logo in publisher README",
-    "kandev": "No verified app logo in publisher README",
-    "solomd": "No verified app logo in publisher README",
-    "puremac": "No verified app logo in publisher README",
-    "hubble-md": "No verified app logo in publisher README",
-    "beutl": "No verified app logo in publisher README",
-    "rocket-chat-electron": "No verified app logo in publisher README",
-    "thclaws": "No verified app logo in publisher README",
-    "mimi": "No verified app logo in publisher README",
-    "tauri-ui": "No verified app logo in publisher README",
+    "dbdelve": "No verified app logo in publisher README or repository",
+    "kache": "No verified app logo in publisher README or repository",
+    "rocket-chat-electron": "No verified app logo in publisher README or repository",
     "linuxtoys": "No verified app logo in publisher README",
     "tagspaces": "No verified app logo in publisher README",
     "rowel": "No verified app logo in publisher README",
@@ -2677,6 +2977,19 @@
     "mac-apk": 2,
     "harper": 1,
     "boxplayer": 1,
-    "zeron": 1
+    "zeron": 1,
+    "ouroboros": 1,
+    "dbdelve": 2,
+    "reflect-open": 1,
+    "kache": 2,
+    "kandev": 1,
+    "solomd": 1,
+    "puremac": 1,
+    "hubble-md": 1,
+    "beutl": 1,
+    "rocket-chat-electron": 2,
+    "thclaws": 1,
+    "mimi": 1,
+    "tauri-ui": 1
   }
 }
