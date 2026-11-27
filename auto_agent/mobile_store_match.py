@@ -4,7 +4,7 @@ on title AND developer. No generated package IDs or search-as-download links.
 """
 import json,re,unicodedata,time
 from pathlib import Path
-from concurrent.futures import ThreadPoolExecutor
+from urllib.error import HTTPError
 from urllib.parse import urlencode,urlparse,parse_qs
 from urllib.request import Request,urlopen
 from bs4 import BeautifulSoup
@@ -32,6 +32,9 @@ def match(a):
         ids=list(dict.fromkeys(parse_qs(urlparse(x['href']).query).get('id',[''])[0] for x in p.select('a[href*="/store/apps/details?id="]')))
         for pkg in ids[:5]:
             if check(pkg,a):return (a['id'][6:],pkg)
+    except HTTPError as e:
+        if e.code==429:raise
+        print('WARN Play match',a['id'],str(e)[:100])
     except Exception as e:print('WARN Play match',a['id'],str(e)[:100])
     return (a['id'][6:],None)
 def resolve():
@@ -52,11 +55,19 @@ def resolve():
     todo=[a for id,a in rows.items() if id not in known and not cache.get(id,{}).get('package') and time.time()-cache.get(id,{}).get('checked',0)>86400]
     # Bound each run; retry unresolved entries on subsequent publishing cycles.
     todo.sort(key=lambda a:cache.get(a['id'][6:],{}).get('checked',0))
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        for id,pkg in pool.map(match,todo[:100]):
-            cache[id]={'package':pkg,'checked':int(time.time()),'evidence':'exact Play title and developer' if pkg else 'unresolved'}
+    for a in todo[:40]:
+        try:id,pkg=match(a)
+        except HTTPError as e:
+            if e.code==429:
+                print('::warning::Google Play rate limit; stop requests, preserve matches and retry on a later scheduled run')
+                break
+            raise
+        cache[id]={'package':pkg,'checked':int(time.time()),'evidence':'exact Play title and developer' if pkg else 'unresolved'}
+        time.sleep(1.5)
     CACHE.write_text(json.dumps(cache,indent=2),encoding='utf-8')
     result={id:r['package'] for id,r in cache.items() if r.get('package')}
     result.update({id:pkg for id,pkg in known.items() if pkg})
-    print('MOBILE CROSS STORE:',sum(id in result for id in rows),'/',len(rows),'unique iOS listings matched to Google Play')
+    count=sum(id in result for id in rows)
+    print('MOBILE CROSS STORE:',count,'/',len(rows),'unique iOS listings matched to Google Play')
+    if count<len(rows):print(f'::warning::DUAL STORE COVERAGE INCOMPLETE: {len(rows)-count} apps still lack a verified Play listing; deployment success is not coverage success')
     return result
