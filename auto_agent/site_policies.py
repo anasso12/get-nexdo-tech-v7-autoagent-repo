@@ -1,6 +1,7 @@
 """Localized public information, static footer, and opt-in tag loading."""
 from pathlib import Path
 import json,re,html,xml.etree.ElementTree as ET
+from urllib.parse import urljoin,urlparse
 from copy import deepcopy
 from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parents[1];SITE=ROOT/'site';BASE='https://nexdo.tech'
@@ -451,6 +452,10 @@ def finish():
             bottom=soup.new_tag('div',attrs={'class':'wrap nexdo-footer-bottom'});footer.append(bottom)
             year=soup.new_tag('span',attrs={'data-nexdo-year':''});year.string='© 2026 NEXDO.TECH';bottom.append(year)
             pref=soup.new_tag('button',attrs={'type':'button','data-nexdo-cookie-preferences':''});pref.string=('Cookie preferences','Préférences de cookies','تفضيلات الكوكيز')[i];bottom.append(pref)
+        for a in soup.select('a[href][target]'):
+            u=urlparse(urljoin(BASE+'/',a['href']))
+            if u.scheme in ('http','https') and u.hostname in ('nexdo.tech','get.nexdo.tech'):
+                a.attrs.pop('target',None)
         p.write_text(str(soup),encoding='utf-8')
     ns='http://www.sitemaps.org/schemas/sitemap/0.9';xhtml='http://www.w3.org/1999/xhtml';ET.register_namespace('',ns);ET.register_namespace('xhtml',xhtml)
     sp=SITE/'sitemap.xml';tree=ET.parse(sp);root=tree.getroot();q=lambda n:'{'+ns+'}'+n

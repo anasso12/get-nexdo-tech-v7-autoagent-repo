@@ -45,6 +45,12 @@ document.addEventListener('click',e=>{
  location.assign(detail);
 },true);
 // Share one handler across download, play, website and source links on app details.
+// Ordinary same-site links always retain the current browsing context.
+document.addEventListener('click',e=>{
+ const a=e.target instanceof Element?e.target.closest('a[href]'):null;
+ if(!a)return;
+ try{const u=new URL(a.href,location.href);if(u.origin===location.origin)a.removeAttribute('target')}catch{}
+},true);
 if(APP_DETAIL_PATH.test(location.pathname))document.addEventListener('click',e=>{
  if(e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
  const target=e.target;
@@ -55,8 +61,7 @@ if(APP_DETAIL_PATH.test(location.pathname))document.addEventListener('click',e=>
   '.detail-hero .nexdo-platform-grid .nexdo-platform-download',
   '.v-detail .nexdo-platform-grid .nexdo-platform-download',
   '.detail-hero .detail-buttons .nexdo-publisher-source',
-  '.v-detail .v-primary',
-  '.nexdo-detail-layout .detail-aside[data-nexdo-source-card] a'
+  '.v-detail .v-primary'
  ].join(',')))return;
  const source=officialUrl(anchor.href);
  if(!source)return;

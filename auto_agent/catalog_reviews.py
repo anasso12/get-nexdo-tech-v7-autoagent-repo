@@ -63,7 +63,11 @@ def badge(soup,href,lang,ratings,detail=False):
     t=TEXT[lang];entry=ratings.get(canonical(href));node=soup.new_tag('span',attrs={'class':'nexdo-app-rating','data-nexdo-rating':'1'})
     star=soup.new_tag('span',attrs={'class':'nexdo-rating-star','aria-hidden':'true'});star.string='★' if entry else '☆';node.append(star)
     label=soup.new_tag('span',attrs={'class':'nexdo-rating-value'})
-    if entry:
+    if entry and entry.get('kind')=='github':
+        label.string=f"{entry['stars']:,} GitHub Stars"
+        node['title']=t[7];node['aria-label']=label.string+' — '+t[7]
+        node['data-nexdo-github-stars']='1'
+    elif entry:
         label.string=f"{entry['score']:.1f}/5"
         node['title']=f"{t[1]} · {entry['count']:,} {t[2]} · {entry['checked_at'][:10]}"
         node['aria-label']=node['title']
@@ -294,7 +298,7 @@ def source_verification_card(soup,column,lang,record,current,ratings):
     term=soup.new_tag('dt');term.string=t[4]
     value=soup.new_tag('dd',attrs={'data-nexdo-source-review':'1'})
     entry=ratings.get(canonical(current))
-    if entry:value.append(badge(soup,current,lang,ratings,True))
+    if entry and entry.get('kind')!='github':value.append(badge(soup,current,lang,ratings,True))
     else:value.string=t[5]
     details.extend((term,value))
     if isinstance(record.get('stars'),int) and record['stars']>=0 and parsed.hostname=='github.com':
@@ -363,6 +367,12 @@ def detail_recent_sidebar(soup,main,lang,current,featured,rows,ratings):
 
 def run():
     rows=records();ratings=refresh(rows)
+    apple_count=len(ratings)
+    for key,record in rows.items():
+        repo=record.get('repo_url') or record.get('source_url') or ''
+        stars=record.get('stars')
+        if urlparse(repo).hostname=='github.com' and type(stars) is int and stars>=0 and key not in ratings:
+            ratings[key]={'kind':'github','stars':stars,'url':repo}
     # Reuse the same locale-specific featured selection generated for the homepage.
     featured={};walls={};editorial={}
     for locale in TEXT:
@@ -431,5 +441,6 @@ def run():
         if old!=new:p.write_text(new,encoding='utf-8')
     expected=sum(1 for p in SITE.rglob('index.html') if re.fullmatch(r'(?:(?:fr|ar)/)?(?:apps|mobile/apps|games/apps)/[^/]+/index.html',p.relative_to(SITE).as_posix()))
     assert reviewed==expected and expected>0,(reviewed,expected)
+    print('GitHub star card coverage:',sum(1 for x in ratings.values() if x.get('kind')=='github'))
     print(f'REVIEW COVERAGE: {reviewed}/{expected} localized app pages; editorial review and source rating status verified')
-    print('Verified App Store scores:',len(ratings),'of',len(rows),'published state records; missing scores remain unavailable.')
+    print('Verified App Store scores:',apple_count,'of',len(rows),'published state records; missing scores remain unavailable.')

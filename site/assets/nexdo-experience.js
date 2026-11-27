@@ -94,9 +94,10 @@ function featuredLink(app,duplicate){
  const rate=el('span','nexdo-app-rating');const value=app.rating;
  const missing={en:'Rating unavailable',fr:'Note indisponible',ar:'التقييم غير متاح'}[lang];
  const source={en:'US App Store rating',fr:'Note App Store US',ar:'تقييم متجر App Store الأمريكي'}[lang];
+ const github=value?.kind==='github';
  const star=el('span','nexdo-rating-star',value?'★':'☆');star.setAttribute('aria-hidden','true');
- rate.append(star,el('span','nexdo-rating-value',value?Number(value.score).toFixed(1)+'/5':'—'));
- rate.title=value?source+' · '+value.count+' · '+value.checked_at.slice(0,10):missing;rate.setAttribute('aria-label',rate.title);
+ rate.append(star,el('span','nexdo-rating-value',github?Number(value.stars).toLocaleString(lang)+' GitHub Stars':value?Number(value.score).toFixed(1)+'/5':'—'));
+ rate.title=github?({en:'GitHub stars — community interest, not user ratings',fr:'Étoiles GitHub — intérêt communautaire, pas une note',ar:'نجوم GitHub — اهتمام المجتمع وليست تقييما'}[lang]):value?source+' · '+value.count+' · '+value.checked_at.slice(0,10):missing;rate.setAttribute('aria-label',rate.title);
  a.append(icon,copy,rate);return a;
 }
 /* Native scroll is the single source of truth for autoplay and manual navigation. */
@@ -180,10 +181,7 @@ if(!isHome){
 }
 const banner=el('div','nexdo-offer-banner'),copy=el('div'),title=el('strong',null,'🎁  '+t.deal),description=el('p',null,t.offerDesc),offer=el('a',null,t.offerAction+' →');
 offer.href=disclosurePath;
-offer.addEventListener('click',event=>{
- if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
- try{window.open(partnerOffer,'_blank','noopener,noreferrer')}catch{}
-});
+// The disclosure is an internal page; never open a partner tab for navigation.
 copy.append(title,description);banner.append(copy,offer);
 const explore=el('a','nexdo-explore-all','↓  '+t.explore+' →');explore.href='#library';
 // Keep the static marquee immediately after the hero, before every dynamic section.

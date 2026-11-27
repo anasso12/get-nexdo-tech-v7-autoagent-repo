@@ -124,7 +124,17 @@ function detailLink(file,url,selector){
 function detailCTA(file,url,platform){
  return detailLink(file,url,'.nexdo-platform-grid a.nexdo-platform-download[data-platform="'+platform+'"]');
 }
-detailLink('site/apps/textream/index.html','/apps/textream/','.detail-aside[data-nexdo-source-card] a[href]');
+{
+ const dom=page('site/apps/textream/index.html','/apps/textream/'),w=dom.window;
+ let popups=0;w.open=()=>{popups++;return null};w.eval(gateJS);
+ const a=w.document.querySelector('.detail-aside[data-nexdo-source-card] a[href]');
+ assert(a,'missing source link');
+ const click=new w.MouseEvent('click',{bubbles:true,cancelable:true,button:0});a.dispatchEvent(click);
+ assert(!click.defaultPrevented,'ordinary source link intercepted');assert.equal(popups,0);
+ const internal=w.document.createElement('a');internal.href='/mobile/';internal.target='_blank';w.document.body.append(internal);
+ internal.addEventListener('click',e=>e.preventDefault());internal.dispatchEvent(new w.MouseEvent('click',{bubbles:true,cancelable:true,button:0}));
+ assert(!internal.hasAttribute('target'),'internal links must stay in same tab');assert.equal(popups,0);w.close();
+}
 detailLink('site/apps/textream/index.html','/apps/textream/','.nexdo-platform-grid a[data-platform="github"]');
 detailCTA('site/mobile/apps/microsoft-copilot-541164041/index.html','/mobile/apps/microsoft-copilot-541164041/','website');
 detailCTA('site/apps/blender/index.html','/apps/blender/','windows');
