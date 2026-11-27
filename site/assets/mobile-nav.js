@@ -91,7 +91,7 @@ function featureCards(){
   const image=document.createElement('img');image.src='/assets/menu-'+img+'.svg';image.alt='';image.width=240;image.height=144;image.decoding='async';
   const title=document.createElement('strong');title.textContent=w[key];
   const desc=document.createElement('span');desc.textContent=featureDescriptions[i];
-  a.append(image,title,desc);group.append(a);
+  image.dataset.menuArt='dark';const light=image.cloneNode();light.src='/assets/menu-'+img+'-light.svg';light.dataset.menuArt='light';a.append(image,light,title,desc);group.append(a);
  });
  return group;
 }
