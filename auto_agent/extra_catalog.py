@@ -7,11 +7,20 @@ TOPICS={'ai-tools':['ai-tools','llm','generative-ai'],'mcp':['mcp-server','model
 def candidates(kind,existing):
     out=[];seen=set(existing)
     if kind=='wordpress-plugins':
-        for browse,page in [(b,p) for b in ('popular','updated','new') for p in range(1,5)]:
-            params={'action':'query_plugins','request[browse]':browse,'request[page]':page,'request[per_page]':50,'request[fields][icons]':'true','request[fields][short_description]':'true'}
-            try:data=v.jget('https://api.wordpress.org/plugins/info/1.2/?'+urlencode(params))
-            except Exception as ex:
-                print('WARN WordPress discovery',browse,page,str(ex)[:150]);continue
+        def wp_batches():
+            for browse,page in [(b,p) for b in ('popular','updated','new') for p in range(1,5)]:
+                params={'action':'query_plugins','request[browse]':browse,'request[page]':page,'request[per_page]':50,'request[fields][icons]':'true','request[fields][short_description]':'true'}
+                try:yield 'WordPress.org',v.jget('https://api.wordpress.org/plugins/info/1.2/?'+urlencode(params))
+                except Exception as ex:print('WARN WordPress discovery',browse,page,str(ex)[:150])
+            from source_discovery import wordpress_seeds
+            for provider,slug in wordpress_seeds():
+                if 'wp-'+slug in seen:continue
+                try:
+                    params={'action':'plugin_information','request[slug]':slug,'request[fields][icons]':'true','request[fields][short_description]':'true'}
+                    row=v.jget('https://api.wordpress.org/plugins/info/1.2/?'+urlencode(params))
+                    if row.get('slug')==slug:yield provider,{'plugins':[row]}
+                except Exception as ex:print('SOURCE FAILED WordPress',provider,slug,str(ex)[:140],flush=True)
+        for provider,data in wp_batches():
             for r in data.get('plugins',[]):
                 slug=r.get('slug','');name=html.unescape(r.get('name',''));desc=html.unescape(re.sub('<[^>]+>','',r.get('short_description','')))
                 if not re.fullmatch('[a-z0-9-]+',slug) or not name or len(desc)<35 or v.BLOCK.search(name+' '+desc):continue
@@ -20,7 +29,7 @@ def candidates(kind,existing):
                 icons=r.get('icons') or {};image=next((x for x in icons.values() if isinstance(x,str) and urlparse(x).hostname=='ps.w.org'),'')
                 if not image:continue
                 seen.add(aid);url='https://wordpress.org/plugins/'+slug+'/'
-                out.append(dict(id=aid,slug=slug,name=name,description=desc,publisher=html.unescape(re.sub('<[^>]+>','',r.get('author',''))),platform='WordPress',source='WordPress.org',source_url=url,url=url,source_type='wordpress_directory',image=image,category='WordPress plugin',discovered_at=v.DATE,kind=kind,score=r.get('active_installs',0)))
+                out.append(dict(id=aid,slug=slug,name=name,description=desc,publisher=html.unescape(re.sub('<[^>]+>','',r.get('author',''))),platform='WordPress',source='WordPress.org',discovery_source=provider,source_url=url,url=url,source_type='wordpress_directory',image=image,category='WordPress plugin',discovered_at=v.DATE,kind=kind,score=r.get('active_installs',0)))
     else:
         terms=TOPICS[kind]
         queries=[('topic:'+t,sort) for t in terms for sort in ('updated','stars')]
