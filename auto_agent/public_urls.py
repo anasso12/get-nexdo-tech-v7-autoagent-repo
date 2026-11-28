@@ -106,6 +106,8 @@ def stage():
     write_search_indexes(mapping)
     from first_paint import run as prepare_first_paint
     prepare_first_paint()
+    from social_previews import run as prepare_social_previews
+    prepare_social_previews(SITE)
     print('Sitemap includes every staged localized route:',len(mapping))
     print(f'SEO URL staging complete: {len(mapping)} localized routes; {len(rules)} permanent redirects')
     # Artifact for live smoke check; outside served site.
