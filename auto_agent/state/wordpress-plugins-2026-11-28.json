@@ -153,7 +153,30 @@
       "category": "WordPress plugin",
       "discovered_at": "2026-11-28",
       "kind": "wordpress-plugins",
-      "score": 2000000
+      "score": 2000000,
+      "copy": {
+        "en": {
+          "title": "Redirection for WordPress",
+          "meta_description": "Manage 301 redirects and monitor 404 errors on your WordPress site with the Redirection plugin by John Godley. Simplify your site maintenance.",
+          "summary": "Redirection is a WordPress plugin designed to help site administrators manage 301 redirects and track 404 error logs. It provides an interface for these tasks without requiring direct access to Apache or Nginx configuration files.",
+          "why": "The plugin allows users to implement URL redirection rules directly from the WordPress dashboard. It also maintains a log of 404 errors, which can assist in identifying broken links on a website.",
+          "caution": "Users should review their server environment and plugin compatibility before installation, as managing redirects can impact site performance and SEO. Be aware that plugin settings may require specific file permissions and could involve potential conflicts with other SEO or caching tools."
+        },
+        "fr": {
+          "title": "Redirection pour WordPress",
+          "meta_description": "Gérez les redirections 301 et suivez les erreurs 404 sur votre site WordPress avec l'extension Redirection de John Godley. Simplifiez la maintenance.",
+          "summary": "Redirection est une extension WordPress conçue pour aider les administrateurs de sites à gérer les redirections 301 et à suivre les journaux d'erreurs 404. Elle offre une interface pour ces tâches sans nécessiter d'accès direct aux fichiers de configuration Apache ou Nginx.",
+          "why": "L'extension permet aux utilisateurs de mettre en œuvre des règles de redirection d'URL directement depuis le tableau de bord WordPress. Elle conserve également un historique des erreurs 404, ce qui peut aider à identifier les liens brisés sur un site.",
+          "caution": "Les utilisateurs doivent vérifier leur environnement serveur et la compatibilité de l'extension avant l'installation, car la gestion des redirections peut affecter les performances et le référencement du site. Soyez conscient que les paramètres peuvent nécessiter des permissions de fichiers spécifiques et pourraient entrer en conflit avec d'autres outils de référencement ou de mise en cache."
+        },
+        "ar": {
+          "title": "إضافة Redirection لمواقع ووردبريس",
+          "meta_description": "قم بإدارة عمليات إعادة التوجيه 301 وتتبع أخطاء 404 على موقع ووردبريس الخاص بك باستخدام إضافة Redirection. أداة مبسطة لإدارة روابط الموقع.",
+          "summary": "تعد إضافة Redirection أداة ووردبريس مصممة لمساعدة مديري المواقع على إدارة عمليات إعادة التوجيه 301 وتتبع سجلات أخطاء 404. توفر الإضافة واجهة للقيام بهذه المهام دون الحاجة إلى الوصول المباشر إلى ملفات إعدادات خادم Apache أو Nginx.",
+          "why": "تتيح الإضافة للمستخدمين تنفيذ قواعد إعادة توجيه الروابط مباشرة من لوحة تحكم ووردبريس. كما أنها تحتفظ بسجل لأخطاء 404، مما يساعد في تحديد الروابط المعطلة داخل الموقع.",
+          "caution": "يجب على المستخدمين مراجعة بيئة الخادم وتوافق الإضافة قبل التثبيت، حيث أن إدارة عمليات إعادة التوجيه قد تؤثر على أداء الموقع وترتيبه في محركات البحث. يرجى العلم أن إعدادات الإضافة قد تتطلب أذونات ملفات محددة وقد تتعارض مع أدوات أخرى لتحسين محركات البحث أو التخزين المؤقت."
+        }
+      }
     },
     {
       "id": "wp-all-in-one-seo-pack",
@@ -187,7 +210,30 @@
       "category": "WordPress plugin",
       "discovered_at": "2026-11-28",
       "kind": "wordpress-plugins",
-      "score": 2000000
+      "score": 2000000,
+      "copy": {
+        "en": {
+          "title": "WordPress Importer",
+          "meta_description": "Use the WordPress Importer plugin to transfer posts, pages, comments, and custom fields from an existing WordPress export file to your site.",
+          "summary": "The WordPress Importer is a utility designed to facilitate the migration of content from one WordPress installation to another. It processes standard WordPress export files to populate your site with existing posts, pages, and metadata.",
+          "why": "This plugin provides a structured method for importing content using native WordPress export formats. It supports the transfer of essential elements including categories, tags, and custom fields.",
+          "caution": "Ensure your site has sufficient memory limits to handle large import files, and review all imported content for formatting consistency before publishing."
+        },
+        "fr": {
+          "title": "WordPress Importer",
+          "meta_description": "Utilisez l'extension WordPress Importer pour transférer des articles, pages, commentaires et champs personnalisés depuis un fichier d'exportation.",
+          "summary": "WordPress Importer est un utilitaire conçu pour faciliter la migration de contenu entre deux installations WordPress. Il traite les fichiers d'exportation standards pour intégrer vos articles, pages et métadonnées sur votre site.",
+          "why": "Cette extension offre une méthode structurée pour importer du contenu via les formats d'exportation natifs de WordPress. Elle prend en charge le transfert des éléments essentiels tels que les catégories, les étiquettes et les champs personnalisés.",
+          "caution": "Vérifiez que votre site dispose de limites de mémoire suffisantes pour traiter les fichiers d'importation volumineux et contrôlez la mise en forme du contenu importé avant publication."
+        },
+        "ar": {
+          "title": "WordPress Importer",
+          "meta_description": "استخدم إضافة WordPress Importer لنقل المقالات والصفحات والتعليقات والحقول المخصصة من ملف تصدير ووردبريس إلى موقعك.",
+          "summary": "تعد إضافة WordPress Importer أداة مساعدة مصممة لتسهيل ترحيل المحتوى من تثبيت ووردبريس إلى آخر. تقوم الإضافة بمعالجة ملفات تصدير ووردبريس القياسية لإدراج المقالات والصفحات والبيانات الوصفية في موقعك.",
+          "why": "توفر هذه الإضافة طريقة منظمة لاستيراد المحتوى باستخدام تنسيقات التصدير الأصلية لووردبريس. وهي تدعم نقل العناصر الأساسية بما في ذلك التصنيفات والوسوم والحقول المخصصة.",
+          "caution": "تأكد من أن موقعك يحتوي على حدود ذاكرة كافية للتعامل مع ملفات الاستيراد الكبيرة، وقم بمراجعة تنسيق المحتوى المستورد بالكامل قبل نشره على الموقع."
+        }
+      }
     },
     {
       "id": "wp-google-analytics-for-wordpress",
@@ -221,7 +267,30 @@
       "category": "WordPress plugin",
       "discovered_at": "2026-11-28",
       "kind": "wordpress-plugins",
-      "score": 2000000
+      "score": 2000000,
+      "copy": {
+        "en": {
+          "title": "WPS Hide Login",
+          "meta_description": "WPS Hide Login by Remy Perona allows WordPress administrators to customize the default login URL path for improved site management.",
+          "summary": "WPS Hide Login is a WordPress plugin designed to modify the default wp-login.php URL path. It provides a simple interface for administrators to set a custom slug for their login page.",
+          "why": "This plugin helps administrators organize their site structure by replacing the standard login URL with a custom path. It functions exclusively within the WordPress content management system environment.",
+          "caution": "Modifying login URLs can cause access issues if the new path is forgotten; ensure you have backup access methods and review plugin permissions before activation."
+        },
+        "fr": {
+          "title": "WPS Hide Login",
+          "meta_description": "WPS Hide Login par Remy Perona permet aux administrateurs WordPress de personnaliser le chemin de l'URL de connexion par défaut.",
+          "summary": "WPS Hide Login est une extension WordPress conçue pour modifier le chemin d'accès par défaut wp-login.php. Elle offre une interface simple pour définir une URL personnalisée pour la page de connexion.",
+          "why": "Cette extension aide les administrateurs à organiser la structure de leur site en remplaçant l'URL de connexion standard par un chemin personnalisé. Elle fonctionne exclusivement dans l'environnement du système de gestion de contenu WordPress.",
+          "caution": "La modification des URL de connexion peut entraîner des problèmes d'accès si le nouveau chemin est oublié ; assurez-vous d'avoir des méthodes d'accès de secours et vérifiez les autorisations de l'extension avant l'activation."
+        },
+        "ar": {
+          "title": "WPS Hide Login",
+          "meta_description": "إضافة WPS Hide Login من Remy Perona تتيح لمديري ووردبريس تخصيص مسار رابط تسجيل الدخول الافتراضي للموقع.",
+          "summary": "تعد WPS Hide Login إضافة ووردبريس مصممة لتعديل مسار رابط تسجيل الدخول الافتراضي wp-login.php. توفر الإضافة واجهة بسيطة للمسؤولين لتعيين رابط مخصص لصفحة تسجيل الدخول.",
+          "why": "تساعد هذه الإضافة المسؤولين في تنظيم هيكل الموقع من خلال استبدال رابط تسجيل الدخول القياسي بمسار مخصص. تعمل الإضافة حصرياً داخل بيئة نظام إدارة المحتوى ووردبريس.",
+          "caution": "قد يؤدي تعديل روابط تسجيل الدخول إلى مشاكل في الوصول إذا تم نسيان المسار الجديد؛ تأكد من وجود طرق وصول احتياطية وراجع أذونات الإضافة قبل تفعيلها."
+        }
+      }
     },
     {
       "id": "wp-header-footer-elementor",
@@ -238,7 +307,30 @@
       "category": "WordPress plugin",
       "discovered_at": "2026-11-28",
       "kind": "wordpress-plugins",
-      "score": 2000000
+      "score": 2000000,
+      "copy": {
+        "en": {
+          "title": "Ultimate Addons for Elementor – Widgets, Templates, WooCommerce & Header Footer Builder",
+          "meta_description": "Explore the Ultimate Addons for Elementor plugin by Brainstorm Force. Access free widgets, WooCommerce templates, and a header-footer builder for WordPress.",
+          "summary": "Ultimate Addons for Elementor is a WordPress plugin developed by Brainstorm Force that provides additional widgets and design templates. It includes tools for building custom headers and footers alongside specific elements for WooCommerce stores.",
+          "why": "This plugin expands the native capabilities of the Elementor page builder with a collection of free widgets. It offers specialized modules designed to streamline the creation of e-commerce layouts and site-wide navigation structures.",
+          "caution": "Ensure your current version of Elementor is compatible with this plugin before installation, and review the plugin's permission requirements regarding your site's database and file structure."
+        },
+        "fr": {
+          "title": "Ultimate Addons for Elementor – Widgets, Templates, WooCommerce & Header Footer Builder",
+          "meta_description": "Découvrez le plugin Ultimate Addons for Elementor par Brainstorm Force. Accédez à des widgets, des modèles WooCommerce et un constructeur d'en-têtes.",
+          "summary": "Ultimate Addons for Elementor est une extension WordPress conçue par Brainstorm Force qui propose des widgets et des modèles de conception supplémentaires. Elle inclut des outils pour créer des en-têtes et des pieds de page personnalisés ainsi que des éléments pour les boutiques WooCommerce.",
+          "why": "Cette extension enrichit les fonctionnalités natives du constructeur de pages Elementor grâce à une sélection de widgets gratuits. Elle propose des modules spécialisés destinés à faciliter la création de mises en page e-commerce et de structures de navigation.",
+          "caution": "Vérifiez la compatibilité de cette extension avec votre version actuelle d'Elementor avant l'installation et examinez les autorisations requises concernant la base de données et la structure des fichiers de votre site."
+        },
+        "ar": {
+          "title": "Ultimate Addons for Elementor – Widgets, Templates, WooCommerce & Header Footer Builder",
+          "meta_description": "اكتشف إضافة Ultimate Addons for Elementor من Brainstorm Force. احصل على أدوات وقوالب WooCommerce ومنشئ ترويسة وتذييل لمواقع ووردبريس.",
+          "summary": "تعد Ultimate Addons for Elementor إضافة ووردبريس من تطوير Brainstorm Force توفر أدوات وقوالب تصميم إضافية. تتضمن الإضافة أدوات لبناء الترويسة والتذييل المخصص بالإضافة إلى عناصر مخصصة لمتاجر WooCommerce.",
+          "why": "تعمل هذه الإضافة على توسيع الإمكانيات الأصلية لمنشئ صفحات Elementor من خلال مجموعة من الأدوات المجانية. توفر وحدات متخصصة مصممة لتبسيط إنشاء تخطيطات التجارة الإلكترونية وهياكل التنقل عبر الموقع.",
+          "caution": "تأكد من توافق إصدار Elementor الحالي لديك مع هذه الإضافة قبل التثبيت، وراجع متطلبات الأذونات الخاصة بالإضافة فيما يتعلق بقاعدة بيانات موقعك وهيكل الملفات."
+        }
+      }
     },
     {
       "id": "wp-advanced-custom-fields",
@@ -255,7 +347,30 @@
       "category": "WordPress plugin",
       "discovered_at": "2026-11-28",
       "kind": "wordpress-plugins",
-      "score": 2000000
+      "score": 2000000,
+      "copy": {
+        "en": {
+          "title": "Advanced Custom Fields (ACF®)",
+          "meta_description": "Manage WordPress content with Advanced Custom Fields (ACF®). A plugin by WP Engine for adding custom data fields to your WordPress site architecture.",
+          "summary": "Advanced Custom Fields (ACF®) is a WordPress plugin designed to help developers add custom data fields to their website content. It provides an interface for managing metadata across various WordPress post types and taxonomies.",
+          "why": "The plugin allows for the structured addition of custom fields to WordPress pages, posts, and custom post types. It is maintained by WP Engine and is available for installation directly through the official WordPress plugin directory.",
+          "caution": "Ensure your theme is compatible with ACF implementation before activation, and review the plugin's permission requirements and potential in-app purchase tiers for pro features."
+        },
+        "fr": {
+          "title": "Advanced Custom Fields (ACF®)",
+          "meta_description": "Gérez le contenu WordPress avec Advanced Custom Fields (ACF®). Un plugin par WP Engine pour ajouter des champs de données personnalisés à votre site.",
+          "summary": "Advanced Custom Fields (ACF®) est une extension WordPress conçue pour aider les développeurs à ajouter des champs de données personnalisés au contenu de leur site. Elle offre une interface pour gérer les métadonnées à travers divers types de publications et taxonomies WordPress.",
+          "why": "L'extension permet l'ajout structuré de champs personnalisés aux pages, articles et types de publications personnalisés de WordPress. Elle est maintenue par WP Engine et peut être installée directement via le répertoire officiel des extensions WordPress.",
+          "caution": "Vérifiez la compatibilité de votre thème avec l'implémentation d'ACF avant l'activation, et examinez les exigences d'autorisation du plugin ainsi que les éventuels niveaux d'achat intégrés pour les fonctionnalités pro."
+        },
+        "ar": {
+          "title": "Advanced Custom Fields (ACF®)",
+          "meta_description": "قم بإدارة محتوى ووردبريس باستخدام Advanced Custom Fields (ACF®). إضافة من WP Engine لإضافة حقول بيانات مخصصة إلى بنية موقع ووردبريس الخاص بك.",
+          "summary": "تعد إضافة Advanced Custom Fields (ACF®) أداة ووردبريس مصممة لمساعدة المطورين على إضافة حقول بيانات مخصصة إلى محتوى مواقعهم. توفر الإضافة واجهة لإدارة البيانات الوصفية عبر أنواع مختلفة من المنشورات والتصنيفات في ووردبريس.",
+          "why": "تسمح الإضافة بإضافة حقول مخصصة بشكل منظم إلى صفحات ووردبريس والمقالات وأنواع المنشورات المخصصة. يتم صيانة الإضافة بواسطة WP Engine وهي متاحة للتثبيت مباشرة من خلال دليل إضافات ووردبريس الرسمي.",
+          "caution": "تأكد من توافق القالب الخاص بك مع تنفيذ ACF قبل التفعيل، وراجع متطلبات أذونات الإضافة ومستويات الشراء داخل التطبيق للحصول على الميزات المتقدمة."
+        }
+      }
     },
     {
       "id": "wp-code-snippets",
@@ -272,7 +387,30 @@
       "category": "WordPress plugin",
       "discovered_at": "2026-11-28",
       "kind": "wordpress-plugins",
-      "score": 1000000
+      "score": 1000000,
+      "copy": {
+        "en": {
+          "title": "Code Snippets",
+          "meta_description": "Manage custom PHP and HTML code snippets directly within your WordPress dashboard using the Code Snippets plugin for organized site customization.",
+          "summary": "Code Snippets is a WordPress plugin designed to help users manage custom code blocks from a centralized dashboard. It allows for the creation, previewing, and tracking of PHP and HTML snippets across your website.",
+          "why": "The plugin provides a structured interface for implementing custom code without needing to edit theme files directly. It simplifies the process of reusing snippets across multiple site installations.",
+          "caution": "Modifying site code carries inherent risks; ensure you have a full backup before activation and review plugin permissions to prevent potential site conflicts or security vulnerabilities."
+        },
+        "fr": {
+          "title": "Code Snippets",
+          "meta_description": "Gérez vos extraits de code PHP et HTML personnalisés directement depuis votre tableau de bord WordPress avec l'extension Code Snippets.",
+          "summary": "Code Snippets est une extension WordPress conçue pour aider les utilisateurs à gérer des blocs de code personnalisés via un tableau de bord centralisé. Elle permet de créer, prévisualiser et suivre vos extraits PHP et HTML sur votre site.",
+          "why": "Cette extension offre une interface structurée pour intégrer du code personnalisé sans modifier directement les fichiers du thème. Elle facilite également la réutilisation des extraits sur plusieurs installations WordPress.",
+          "caution": "La modification du code de votre site comporte des risques ; effectuez une sauvegarde complète avant l'activation et vérifiez les autorisations pour éviter tout conflit technique ou faille de sécurité."
+        },
+        "ar": {
+          "title": "Code Snippets",
+          "meta_description": "قم بإدارة مقتطفات كود PHP و HTML المخصصة مباشرة من لوحة تحكم ووردبريس الخاصة بك باستخدام إضافة Code Snippets.",
+          "summary": "تعد إضافة Code Snippets أداة ووردبريس مصممة لمساعدة المستخدمين على إدارة كتل الأكواد المخصصة من خلال لوحة تحكم مركزية. تتيح الإضافة إمكانية إنشاء ومعاينة وتتبع مقتطفات PHP و HTML عبر موقعك.",
+          "why": "توفر الإضافة واجهة منظمة لتنفيذ الأكواد المخصصة دون الحاجة إلى تعديل ملفات القالب بشكل مباشر. كما أنها تبسط عملية إعادة استخدام المقتطفات عبر مواقع ووردبريس متعددة.",
+          "caution": "ينطوي تعديل كود الموقع على مخاطر تقنية؛ تأكد من إجراء نسخة احتياطية كاملة قبل التفعيل وراجع أذونات الإضافة لتجنب أي تعارضات في الموقع أو ثغرات أمنية محتملة."
+        }
+      }
     },
     {
       "id": "wp-tinymce-advanced",
@@ -289,7 +427,30 @@
       "category": "WordPress plugin",
       "discovered_at": "2026-11-28",
       "kind": "wordpress-plugins",
-      "score": 1000000
+      "score": 1000000,
+      "copy": {
+        "en": {
+          "title": "Advanced Editor Tools",
+          "meta_description": "Enhance your WordPress content creation with Advanced Editor Tools, providing additional functionality for both the Block and Classic editors.",
+          "summary": "Advanced Editor Tools is a WordPress plugin designed to expand the capabilities of the default Block and Classic editors. It provides users with additional configuration options for their content editing interface.",
+          "why": "The plugin allows for more granular control over the TinyMCE toolbar in the Classic editor. It also integrates additional features for the Gutenberg block editor to assist with content layout.",
+          "caution": "Ensure your WordPress version is compatible with this plugin before installation, and review the plugin settings to manage potential permission changes or feature conflicts."
+        },
+        "fr": {
+          "title": "Advanced Editor Tools",
+          "meta_description": "Améliorez la création de contenu WordPress avec Advanced Editor Tools, offrant des fonctionnalités étendues pour les éditeurs de blocs et classique.",
+          "summary": "Advanced Editor Tools est une extension WordPress conçue pour enrichir les fonctionnalités des éditeurs de blocs et classique par défaut. Elle offre aux utilisateurs des options de configuration supplémentaires pour leur interface d'édition.",
+          "why": "L'extension permet un contrôle plus précis de la barre d'outils TinyMCE dans l'éditeur classique. Elle intègre également des fonctionnalités additionnelles pour l'éditeur de blocs Gutenberg afin d'aider à la mise en page.",
+          "caution": "Vérifiez la compatibilité de cette extension avec votre version de WordPress avant l'installation et examinez les paramètres pour gérer les éventuels conflits de fonctionnalités."
+        },
+        "ar": {
+          "title": "Advanced Editor Tools",
+          "meta_description": "عزز تجربة تحرير المحتوى في ووردبريس باستخدام إضافة Advanced Editor Tools التي توفر أدوات إضافية لمحرر المكونات والمحرر الكلاسيكي.",
+          "summary": "تعد إضافة Advanced Editor Tools أداة ووردبريس مصممة لتوسيع قدرات محرر المكونات والمحرر الكلاسيكي الافتراضي. توفر هذه الإضافة للمستخدمين خيارات إضافية لتخصيص واجهة تحرير المحتوى.",
+          "why": "تتيح الإضافة تحكماً أكثر دقة في شريط أدوات TinyMCE داخل المحرر الكلاسيكي. كما أنها تدمج ميزات إضافية لمحرر المكونات Gutenberg للمساعدة في تنسيق المحتوى.",
+          "caution": "تأكد من توافق الإضافة مع إصدار ووردبريس الخاص بك قبل التثبيت، وراجع إعدادات الإضافة لإدارة أي تعارضات محتملة في الأذونات أو الوظائف."
+        }
+      }
     },
     {
       "id": "wp-essential-addons-for-elementor-lite",
@@ -340,7 +501,30 @@
       "category": "WordPress plugin",
       "discovered_at": "2026-11-28",
       "kind": "wordpress-plugins",
-      "score": 1000000
+      "score": 1000000,
+      "copy": {
+        "en": {
+          "title": "Limit Login Attempts Security – Login Security, 2FA, Firewall, Brute Force Prevention",
+          "meta_description": "Enhance your WordPress site security with Limit Login Attempts Security. Features include brute force protection, 2FA, and IP blocking tools.",
+          "summary": "Limit Login Attempts Security is a WordPress plugin designed to manage authentication security and monitor login activity. It provides administrators with tools to mitigate unauthorized access attempts through various defensive measures.",
+          "why": "The plugin offers brute force protection by limiting the number of failed login attempts from specific IP addresses. It also includes two-factor authentication and firewall features to strengthen the overall security posture of a WordPress installation.",
+          "caution": "Before installation, verify compatibility with your current WordPress version and other security plugins to avoid conflicts. Be aware that some advanced features may require premium upgrades or specific server configurations."
+        },
+        "fr": {
+          "title": "Limit Login Attempts Security – Login Security, 2FA, Firewall, Brute Force Prevention",
+          "meta_description": "Sécurisez votre site WordPress avec Limit Login Attempts Security. Inclut la protection contre les attaques par force brute, la 2FA et le pare-feu.",
+          "summary": "Limit Login Attempts Security est une extension WordPress conçue pour gérer la sécurité des connexions et surveiller les activités de connexion. Elle fournit aux administrateurs des outils pour limiter les tentatives d'accès non autorisées via diverses mesures défensives.",
+          "why": "L'extension offre une protection contre les attaques par force brute en limitant le nombre de tentatives de connexion échouées depuis des adresses IP spécifiques. Elle intègre également une authentification à deux facteurs et des fonctionnalités de pare-feu pour renforcer la sécurité globale de votre installation WordPress.",
+          "caution": "Vérifiez la compatibilité avec votre version de WordPress et vos autres extensions de sécurité avant l'installation pour éviter tout conflit. Notez que certaines fonctionnalités avancées peuvent nécessiter des mises à niveau payantes ou des configurations serveur spécifiques."
+        },
+        "ar": {
+          "title": "Limit Login Attempts Security – Login Security, 2FA, Firewall, Brute Force Prevention",
+          "meta_description": "عزز أمان موقع ووردبريس الخاص بك باستخدام إضافة Limit Login Attempts Security. تتضمن حماية ضد هجمات القوة الغاشمة، المصادقة الثنائية، وجدار الحماية.",
+          "summary": "تعد إضافة Limit Login Attempts Security أداة مخصصة لمواقع ووردبريس لإدارة أمان تسجيل الدخول ومراقبة نشاط المستخدمين. توفر هذه الإضافة للمسؤولين أدوات للحد من محاولات الوصول غير المصرح بها من خلال تدابير دفاعية متنوعة.",
+          "why": "توفر الإضافة حماية ضد هجمات القوة الغاشمة عن طريق تقييد عدد محاولات تسجيل الدخول الفاشلة من عناوين IP محددة. كما تتضمن ميزات المصادقة الثنائية وجدار الحماية لتعزيز مستوى الأمان العام لموقع ووردبريس الخاص بك.",
+          "caution": "يرجى التحقق من التوافق مع إصدار ووردبريس الحالي وإضافات الأمان الأخرى قبل التثبيت لتجنب حدوث تعارضات. كن على علم بأن بعض الميزات المتقدمة قد تتطلب ترقيات مدفوعة أو إعدادات خادم معينة."
+        }
+      }
     },
     {
       "id": "wp-astra-sites",
@@ -357,7 +541,30 @@
       "category": "WordPress plugin",
       "discovered_at": "2026-11-28",
       "kind": "wordpress-plugins",
-      "score": 1000000
+      "score": 1000000,
+      "copy": {
+        "en": {
+          "title": "Starter Templates: AI-Powered Website Templates for Elementor & Gutenberg",
+          "meta_description": "Access a library of over 300 website templates and block patterns for WordPress. Compatible with Elementor, Gutenberg, and various themes.",
+          "summary": "Starter Templates provides a collection of pre-designed website layouts and block patterns for WordPress users. It integrates with popular page builders like Elementor and the native Gutenberg editor.",
+          "why": "The plugin offers a centralized library to help users initiate website design using pre-built structures. It supports multiple page-building environments to maintain consistency across different WordPress themes.",
+          "caution": "Ensure your current WordPress theme and page builder version are compatible with the plugin to avoid layout conflicts. Review the plugin's data usage policies regarding AI features and verify if any premium templates require additional purchases."
+        },
+        "fr": {
+          "title": "Starter Templates: AI-Powered Website Templates for Elementor & Gutenberg",
+          "meta_description": "Accédez à une bibliothèque de plus de 300 modèles de sites et blocs pour WordPress. Compatible avec Elementor, Gutenberg et divers thèmes.",
+          "summary": "Starter Templates propose une collection de mises en page et de modèles de blocs pour les utilisateurs de WordPress. Il s'intègre aux constructeurs de pages populaires comme Elementor et l'éditeur Gutenberg.",
+          "why": "L'extension offre une bibliothèque centralisée pour aider les utilisateurs à concevoir leur site à partir de structures pré-établies. Elle prend en charge plusieurs environnements de construction pour assurer la cohérence entre les thèmes WordPress.",
+          "caution": "Vérifiez la compatibilité de votre thème et de votre constructeur de pages avec l'extension pour éviter les conflits d'affichage. Examinez les politiques de données liées aux fonctions IA et vérifiez si certains modèles nécessitent des achats supplémentaires."
+        },
+        "ar": {
+          "title": "Starter Templates: AI-Powered Website Templates for Elementor & Gutenberg",
+          "meta_description": "استعرض مكتبة تضم أكثر من 300 قالب لمواقع ووردبريس. متوافق مع Elementor وGutenberg ومجموعة متنوعة من القوالب.",
+          "summary": "يوفر إضافة Starter Templates مجموعة من تخطيطات المواقع وأنماط الكتل لمستخدمي ووردبريس. تتكامل الإضافة مع أدوات بناء الصفحات الشهيرة مثل Elementor ومحرر Gutenberg الافتراضي.",
+          "why": "توفر الإضافة مكتبة مركزية لمساعدة المستخدمين في بدء تصميم مواقعهم باستخدام هياكل جاهزة. كما تدعم بيئات بناء صفحات متعددة للحفاظ على التناسق عبر قوالب ووردبريس المختلفة.",
+          "caution": "تأكد من توافق قالب ووردبريس وأداة بناء الصفحات لديك مع الإضافة لتجنب حدوث تعارض في التنسيق. راجع سياسات استخدام البيانات المتعلقة بميزات الذكاء الاصطناعي وتحقق مما إذا كانت بعض القوالب تتطلب عمليات شراء إضافية."
+        }
+      }
     },
     {
       "id": "wp-mailchimp-for-wp",
@@ -391,7 +598,30 @@
       "category": "WordPress plugin",
       "discovered_at": "2026-11-28",
       "kind": "wordpress-plugins",
-      "score": 1000000
+      "score": 1000000,
+      "copy": {
+        "en": {
+          "title": "WP Super Cache",
+          "meta_description": "WP Super Cache by Automattic is a WordPress plugin designed to generate static HTML files from your dynamic site to improve page load performance.",
+          "summary": "WP Super Cache is a caching plugin developed by Automattic for the WordPress platform. It functions by creating static HTML files to serve visitors instead of processing heavy PHP scripts.",
+          "why": "This plugin aims to reduce server load by serving cached content to users. It provides a method for site administrators to manage static file generation within the WordPress dashboard.",
+          "caution": "Ensure your server environment supports the required rewrite rules and monitor plugin settings, as improper configuration may lead to display issues or conflicts with other active WordPress plugins."
+        },
+        "fr": {
+          "title": "WP Super Cache",
+          "meta_description": "WP Super Cache par Automattic est une extension WordPress conçue pour générer des fichiers HTML statiques afin d'améliorer la vitesse de votre site.",
+          "summary": "WP Super Cache est une extension de mise en cache développée par Automattic pour la plateforme WordPress. Elle génère des fichiers HTML statiques pour servir les visiteurs au lieu de traiter des scripts PHP dynamiques.",
+          "why": "Cette extension vise à réduire la charge du serveur en servant du contenu mis en cache aux utilisateurs. Elle offre aux administrateurs de site un moyen de gérer la génération de fichiers statiques depuis le tableau de bord WordPress.",
+          "caution": "Vérifiez que votre environnement serveur prend en charge les règles de réécriture nécessaires et surveillez les paramètres, car une configuration incorrecte peut entraîner des problèmes d'affichage ou des conflits avec d'autres extensions."
+        },
+        "ar": {
+          "title": "WP Super Cache",
+          "meta_description": "إضافة WP Super Cache من Automattic هي أداة ووردبريس لإنشاء ملفات HTML ثابتة بهدف تحسين سرعة تحميل صفحات موقعك.",
+          "summary": "تعد WP Super Cache إضافة للتخزين المؤقت طورتها شركة Automattic لمنصة ووردبريس. تعمل الإضافة على إنشاء ملفات HTML ثابتة لتقديمها للزوار بدلاً من معالجة نصوص PHP الديناميكية في كل مرة.",
+          "why": "تهدف هذه الإضافة إلى تقليل الضغط على الخادم من خلال تقديم محتوى مخزن مؤقتاً للمستخدمين. توفر للمسؤولين وسيلة لإدارة توليد الملفات الثابتة مباشرة من لوحة تحكم ووردبريس.",
+          "caution": "تأكد من أن بيئة الخادم لديك تدعم قواعد إعادة الكتابة المطلوبة وراقب إعدادات الإضافة، حيث إن التكوين غير الصحيح قد يؤدي إلى مشاكل في العرض أو تعارض مع إضافات ووردبريس الأخرى المثبتة."
+        }
+      }
     },
     {
       "id": "wp-loco-translate",
@@ -683,7 +913,32 @@
       "score": 1000000
     }
   ],
-  "published": [],
-  "failures": {},
+  "published": [
+    "wp-advanced-custom-fields",
+    "wp-astra-sites",
+    "wp-code-snippets",
+    "wp-header-footer-elementor",
+    "wp-limit-login-attempts-reloaded",
+    "wp-redirection",
+    "wp-tinymce-advanced",
+    "wp-wordpress-importer",
+    "wp-wp-super-cache",
+    "wp-wps-hide-login"
+  ],
+  "failures": {
+    "wp-elementor": "Thin or incorrect localized copy en",
+    "wp-wordpress-seo": "Thin or incorrect localized copy en",
+    "wp-litespeed-cache": "Gemini response is not a localized object",
+    "wp-wpforms-lite": "Thin or incorrect localized copy en",
+    "wp-wp-mail-smtp": "Thin or incorrect localized copy en",
+    "wp-seo-by-rank-math": "Thin or incorrect localized copy en",
+    "wp-really-simple-ssl": "Thin or incorrect localized copy en",
+    "wp-insert-headers-and-footers": "Thin or incorrect localized copy en",
+    "wp-all-in-one-seo-pack": "Thin or incorrect localized copy en",
+    "wp-google-analytics-for-wordpress": "Thin or incorrect localized copy en",
+    "wp-essential-addons-for-elementor-lite": "Thin or incorrect localized copy en",
+    "wp-elementskit-lite": "Thin or incorrect localized copy en",
+    "wp-mailchimp-for-wp": "Gemini response is not a localized object"
+  },
   "source_note": "Apple public charts, iTunes official app listings, GitHub projects"
 }

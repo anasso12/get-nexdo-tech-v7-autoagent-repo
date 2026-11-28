@@ -448,5 +448,455 @@
     "owner_avatar": "https://avatars.githubusercontent.com/u/832235?v=4",
     "metadata_checked": true,
     "image_kind": "publisher_website_icon"
+  },
+  {
+    "id": "github-974186260",
+    "slug": "sansan0-trendradar-974186260",
+    "name": "TrendRadar",
+    "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
+    "publisher": "sansan0",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "source_url": "https://github.com/sansan0/TrendRadar",
+    "url": "https://github.com/sansan0/TrendRadar",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=sansan0.github.io&sz=256",
+    "homepage": "https://sansan0.github.io/TrendRadar/",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-11-28",
+    "kind": "mcp",
+    "stars": 63918,
+    "score": 4.805629971908577,
+    "copy": {
+      "en": {
+        "title": "TrendRadar",
+        "meta_description": "TrendRadar is an open-source tool for monitoring public opinion and trends using RSS, web search, and MCP architecture integration.",
+        "summary": "TrendRadar is a self-hosted monitoring tool designed to aggregate multi-platform trends and RSS feeds. It utilizes MCP architecture to facilitate data analysis and automated alerts.",
+        "why": "The software allows users to consolidate information from various web sources into a single interface. It supports integration with multiple communication platforms for automated notification delivery.",
+        "caution": "As a self-hosted project, users must manage their own Docker environment and server infrastructure. Be aware that integrating third-party messaging APIs may require individual configuration and adherence to external service terms."
+      },
+      "fr": {
+        "title": "TrendRadar",
+        "meta_description": "TrendRadar est un outil open-source pour surveiller l'opinion publique et les tendances via RSS, recherche web et architecture MCP.",
+        "summary": "TrendRadar est un outil auto-hébergé conçu pour agréger les tendances multiplateformes et les flux RSS. Il utilise l'architecture MCP pour faciliter l'analyse des données et les alertes automatisées.",
+        "why": "Ce logiciel permet aux utilisateurs de consolider des informations provenant de diverses sources web au sein d'une interface unique. Il prend en charge l'intégration avec plusieurs plateformes de communication pour l'envoi de notifications.",
+        "caution": "En tant que projet auto-hébergé, les utilisateurs doivent gérer leur propre environnement Docker et leur infrastructure serveur. L'intégration d'API de messagerie tierces nécessite une configuration individuelle et le respect des conditions des services externes."
+      },
+      "ar": {
+        "title": "TrendRadar",
+        "meta_description": "أداة TrendRadar هي أداة مفتوحة المصدر لمراقبة الرأي العام والاتجاهات عبر RSS والبحث على الويب وبنية MCP.",
+        "summary": "TrendRadar هي أداة ذاتية الاستضافة مصممة لتجميع الاتجاهات من منصات متعددة وخلاصات RSS. تستخدم الأداة بنية MCP لتسهيل تحليل البيانات وتلقي التنبيهات المؤتمتة.",
+        "why": "يسمح البرنامج للمستخدمين بدمج المعلومات من مصادر ويب متنوعة في واجهة واحدة. كما يدعم التكامل مع منصات اتصالات متعددة لتسليم الإشعارات بشكل آلي.",
+        "caution": "بما أن المشروع ذاتي الاستضافة، يجب على المستخدمين إدارة بيئة Docker الخاصة بهم والبنية التحتية للخادم. يتطلب دمج واجهات برمجة تطبيقات المراسلة التابعة لجهات خارجية تكويناً فردياً والالتزام بشروط الخدمات الخارجية."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/77180927?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-953521037",
+    "slug": "dayuanjiang-next-ai-draw-io-953521037",
+    "name": "next-ai-draw-io",
+    "description": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
+    "publisher": "DayuanJiang",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "source_url": "https://github.com/DayuanJiang/next-ai-draw-io",
+    "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=next-ai-drawio.jiang.jp&sz=256",
+    "homepage": "https://next-ai-drawio.jiang.jp/",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-11-28",
+    "kind": "mcp",
+    "stars": 37217,
+    "score": 4.57075303154861,
+    "copy": {
+      "en": {
+        "title": "next-ai-draw-io",
+        "meta_description": "An MCP server and application for generating and editing draw.io diagrams through AI-assisted chat commands for development environments.",
+        "summary": "next-ai-draw-io is a tool that facilitates the creation and modification of draw.io diagrams using AI chat integration. It provides support for various development environments through its MCP server implementation.",
+        "why": "It enables users to generate diagrammatic content via natural language prompts within compatible IDEs. The project offers flexibility by functioning as a web application, desktop tool, and an MCP server.",
+        "caution": "As an MCP server project, users must possess technical knowledge to configure the integration with IDEs like Cursor or VS Code, and should review the repository for specific system dependencies and permission requirements."
+      },
+      "fr": {
+        "title": "next-ai-draw-io",
+        "meta_description": "Un serveur MCP et une application pour créer et modifier des diagrammes draw.io via des commandes de chat assistées par IA.",
+        "summary": "next-ai-draw-io est un outil permettant de générer et de modifier des diagrammes draw.io grâce à une intégration de chat par IA. Il propose une compatibilité avec divers environnements de développement via son implémentation de serveur MCP.",
+        "why": "Il permet aux utilisateurs de créer des diagrammes à l'aide de requêtes en langage naturel au sein d'environnements de développement compatibles. Le projet offre une polyvalence en fonctionnant comme application web, outil de bureau et serveur MCP.",
+        "caution": "En tant que projet de serveur MCP, une expertise technique est requise pour configurer l'intégration avec des IDE comme Cursor ou VS Code ; veuillez consulter le dépôt pour les dépendances système et les autorisations nécessaires."
+      },
+      "ar": {
+        "title": "next-ai-draw-io",
+        "meta_description": "خادم MCP وتطبيق لإنشاء وتعديل مخططات draw.io من خلال أوامر الدردشة المدعومة بالذكاء الاصطناعي.",
+        "summary": "يعد next-ai-draw-io أداة تتيح إنشاء وتعديل مخططات draw.io باستخدام تكامل الدردشة عبر الذكاء الاصطناعي. يوفر البرنامج توافقاً مع بيئات تطوير متنوعة من خلال تنفيذ خادم MCP الخاص به.",
+        "why": "يسمح للمستخدمين بإنشاء محتوى رسومي عبر مطالبات اللغة الطبيعية داخل بيئات التطوير المتوافقة. يوفر المشروع مرونة من خلال عمله كتطبيق ويب، وأداة سطح مكتب، وخادم MCP.",
+        "caution": "باعتباره مشروع خادم MCP، يتطلب الأمر معرفة تقنية لإعداد التكامل مع بيئات التطوير مثل Cursor أو VS Code، ويجب مراجعة المستودع لمعرفة متطلبات النظام والأذونات اللازمة."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/34411969?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-944414751",
+    "slug": "ahujasid-mcp-for-blender-944414751",
+    "name": "mcp-for-blender",
+    "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+    "publisher": "ahujasid",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "source_url": "https://github.com/ahujasid/mcp-for-blender",
+    "url": "https://github.com/ahujasid/mcp-for-blender",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=www.mcp-for-blender.com&sz=256",
+    "homepage": "https://www.mcp-for-blender.com/",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-11-28",
+    "kind": "mcp",
+    "stars": 36049,
+    "score": 4.556905269055448,
+    "copy": {
+      "en": {
+        "title": "mcp-for-blender",
+        "meta_description": "Integrate LLMs with Blender 3D using this community-developed MCP plugin. Manage your 3D workflow through external language models.",
+        "summary": "mcp-for-blender is a community-developed plugin designed to facilitate interaction between Blender 3D and various Large Language Models. It provides a bridge for users to utilize LLMs to assist with tasks within the 3D software environment.",
+        "why": "This tool allows for the integration of external language models into the Blender workflow. It is an independent project not affiliated with the official Blender Foundation.",
+        "caution": "As a community-maintained project, ensure you review the source code on GitHub before installation. Be aware that integrating third-party LLMs may involve data privacy considerations and requires specific technical setup."
+      },
+      "fr": {
+        "title": "mcp-for-blender",
+        "meta_description": "Intégrez des modèles de langage avec Blender 3D grâce à ce plugin communautaire. Gérez votre flux de travail 3D via des LLM externes.",
+        "summary": "mcp-for-blender est un plugin développé par la communauté conçu pour faciliter l'interaction entre Blender 3D et divers modèles de langage. Il offre une passerelle permettant aux utilisateurs d'exploiter des LLM pour assister leurs tâches dans l'environnement 3D.",
+        "why": "Cet outil permet l'intégration de modèles de langage externes dans le flux de travail Blender. Il s'agit d'un projet indépendant sans affiliation avec la Blender Foundation.",
+        "caution": "En tant que projet maintenu par la communauté, examinez le code source sur GitHub avant toute installation. Notez que l'intégration de LLM tiers peut impliquer des questions de confidentialité des données et nécessite une configuration technique spécifique."
+      },
+      "ar": {
+        "title": "mcp-for-blender",
+        "meta_description": "قم بدمج نماذج اللغات مع برنامج Blender 3D باستخدام هذه الإضافة المجتمعية. أدر سير عملك ثلاثي الأبعاد عبر نماذج لغوية خارجية.",
+        "summary": "تعد إضافة mcp-for-blender مشروعاً مجتمعياً مصمماً لتسهيل التفاعل بين برنامج Blender 3D ونماذج اللغات الكبيرة المختلفة. توفر هذه الأداة جسراً للمستخدمين للاستفادة من نماذج الذكاء الاصطناعي في المساعدة على المهام داخل بيئة العمل ثلاثية الأبعاد.",
+        "why": "تسمح هذه الأداة بدمج نماذج لغوية خارجية في سير عمل Blender. هذا المشروع مستقل تماماً وليس له أي ارتباط رسمي بمؤسسة Blender Foundation.",
+        "caution": "بما أن هذا المشروع تتم صيانته من قبل المجتمع، يرجى مراجعة الكود المصدري على GitHub قبل التثبيت. كن على دراية بأن دمج نماذج لغوية خارجية قد يتضمن اعتبارات تتعلق بخصوصية البيانات ويتطلب إعداداً تقنياً خاصاً."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/11807284?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-953683578",
+    "slug": "oraios-serena-953683578",
+    "name": "serena",
+    "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
+    "publisher": "oraios",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "source_url": "https://github.com/oraios/serena",
+    "url": "https://github.com/oraios/serena",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=oraios.github.io&sz=256",
+    "homepage": "https://oraios.github.io/serena",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-11-28",
+    "kind": "mcp",
+    "stars": 31762,
+    "score": 4.501921514596225,
+    "copy": {
+      "en": {
+        "title": "Serena",
+        "meta_description": "Explore Serena, an MCP toolkit designed for semantic retrieval and code editing. A developer-focused utility for agent-based workflows.",
+        "summary": "Serena is an MCP-based toolkit that provides developers with semantic retrieval and code editing capabilities. It functions as an interface designed to support agent-driven development environments.",
+        "why": "The tool integrates with the Model Context Protocol to facilitate structured interactions between AI agents and codebases. It offers specific utility for developers looking to implement semantic search and automated editing within their agent workflows.",
+        "caution": "As an MCP-based project, Serena requires specific technical configuration and environment setup; users should review the repository documentation for compatibility requirements and potential system access permissions."
+      },
+      "fr": {
+        "title": "Serena",
+        "meta_description": "Découvrez Serena, une boîte à outils MCP pour la recherche sémantique et l'édition de code. Un utilitaire orienté développeur pour les agents.",
+        "summary": "Serena est une boîte à outils basée sur le protocole MCP qui offre des capacités de recherche sémantique et d'édition de code. Il sert d'interface conçue pour prendre en charge les environnements de développement pilotés par des agents.",
+        "why": "L'outil s'intègre au protocole MCP pour faciliter les interactions structurées entre les agents IA et les bases de code. Il propose une utilité spécifique pour les développeurs souhaitant implémenter la recherche sémantique et l'édition automatisée.",
+        "caution": "En tant que projet basé sur MCP, Serena nécessite une configuration technique et une installation spécifique ; veuillez consulter la documentation du dépôt pour les exigences de compatibilité et les autorisations d'accès système."
+      },
+      "ar": {
+        "title": "Serena",
+        "meta_description": "استكشف Serena، مجموعة أدوات MCP للبحث الدلالي وتحرير الأكواد. أداة موجهة للمطورين لدعم بيئات العمل القائمة على الوكلاء.",
+        "summary": "تعد Serena مجموعة أدوات تعتمد على بروتوكول MCP وتوفر إمكانات البحث الدلالي وتحرير الأكواد البرمجية. تعمل الأداة كواجهة مصممة لدعم بيئات التطوير التي تعتمد على الوكلاء الذكيين.",
+        "why": "تتكامل الأداة مع بروتوكول MCP لتسهيل التفاعلات المنظمة بين وكلاء الذكاء الاصطناعي وقواعد الأكواد. توفر الأداة فائدة محددة للمطورين الذين يتطلعون إلى تنفيذ البحث الدلالي والتحرير الآلي ضمن سير عمل الوكلاء.",
+        "caution": "باعتباره مشروعاً يعتمد على MCP، يتطلب Serena إعداداً تقنياً خاصاً؛ يجب على المستخدمين مراجعة وثائق المستودع للتحقق من متطلبات التوافق وأذونات الوصول إلى النظام."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/181485370?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-896296825",
+    "slug": "prefecthq-fastmcp-896296825",
+    "name": "fastmcp",
+    "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
+    "publisher": "PrefectHQ",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "source_url": "https://github.com/PrefectHQ/fastmcp",
+    "url": "https://github.com/PrefectHQ/fastmcp",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=gofastmcp.com&sz=256",
+    "homepage": "https://gofastmcp.com",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-11-28",
+    "kind": "mcp",
+    "stars": 28792,
+    "score": 4.4592869172423875,
+    "copy": {
+      "en": {
+        "title": "fastmcp",
+        "meta_description": "Explore fastmcp by PrefectHQ, a Python-based framework designed for building Model Context Protocol (MCP) servers and clients efficiently.",
+        "summary": "fastmcp is a Python framework developed by PrefectHQ to facilitate the creation of Model Context Protocol servers and clients. It provides a structured approach for developers working within the MCP ecosystem.",
+        "why": "The library simplifies the implementation of MCP-compliant services using Python syntax. It is maintained as an open-source project on GitHub for developers integrating LLM context tools.",
+        "caution": "As a developer-focused framework, ensure your environment meets all Python dependency requirements and review the source code for specific security implications regarding data handling."
+      },
+      "fr": {
+        "title": "fastmcp",
+        "meta_description": "Découvrez fastmcp par PrefectHQ, un framework Python conçu pour créer efficacement des serveurs et des clients Model Context Protocol (MCP).",
+        "summary": "fastmcp est un framework Python développé par PrefectHQ pour faciliter la création de serveurs et de clients basés sur le protocole MCP. Il offre une approche structurée pour les développeurs travaillant au sein de cet écosystème.",
+        "why": "Cette bibliothèque simplifie l'implémentation de services compatibles MCP en utilisant la syntaxe Python. Elle est maintenue en tant que projet open source sur GitHub pour les développeurs intégrant des outils de contexte LLM.",
+        "caution": "En tant que framework destiné aux développeurs, assurez-vous que votre environnement répond à toutes les dépendances Python et examinez le code source pour les implications de sécurité liées au traitement des données."
+      },
+      "ar": {
+        "title": "fastmcp",
+        "meta_description": "اكتشف fastmcp من PrefectHQ، وهو إطار عمل يعتمد على لغة بايثون لبناء خوادم وعملاء بروتوكول سياق النموذج (MCP) بكفاءة.",
+        "summary": "يعد fastmcp إطار عمل بلغة بايثون طورته PrefectHQ لتسهيل إنشاء خوادم وعملاء بروتوكول سياق النموذج (MCP). يوفر هذا الإطار نهجاً منظماً للمطورين الذين يعملون ضمن بيئة بروتوكول MCP.",
+        "why": "تعمل هذه المكتبة على تبسيط تنفيذ الخدمات المتوافقة مع MCP باستخدام لغة بايثون. يتم الاحتفاظ بالمشروع كمصدر مفتوح على GitHub للمطورين الذين يقومون بدمج أدوات سياق النماذج اللغوية الكبيرة.",
+        "caution": "باعتباره إطار عمل مخصص للمطورين، تأكد من أن بيئة العمل الخاصة بك تلبي جميع متطلبات مكتبات بايثون، وقم بمراجعة الكود المصدري لمعرفة الآثار الأمنية المتعلقة بمعالجة البيانات."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/39270919?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-1077819522",
+    "slug": "pascalorg-editor-1077819522",
+    "name": "editor",
+    "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+    "publisher": "pascalorg",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "source_url": "https://github.com/pascalorg/editor",
+    "url": "https://github.com/pascalorg/editor",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=editor.pascal.app&sz=256",
+    "homepage": "https://editor.pascal.app",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-11-28",
+    "kind": "mcp",
+    "stars": 25832,
+    "score": 4.412174843950727,
+    "copy": {
+      "en": {
+        "title": "editor by pascalorg",
+        "meta_description": "Explore editor by pascalorg, an open-source 3D architecture tool for AECO and scan-to-BIM workflows, designed for browser-based use and CLI integration.",
+        "summary": "editor is an open-source 3D architecture software tailored for AECO and scan-to-BIM processes. It is designed to function primarily within a browser environment and supports CLI operations.",
+        "why": "The software provides an open-source framework for architectural modeling and data integration. It is built to support Model Context Protocol (MCP) workflows for technical users.",
+        "caution": "As this is a technical open-source project, users should verify system requirements and dependencies before deployment, as it may involve complex configuration."
+      },
+      "fr": {
+        "title": "editor par pascalorg",
+        "meta_description": "Découvrez editor par pascalorg, un logiciel d'architecture 3D open-source pour l'AECO et le scan-to-BIM, conçu pour le web et l'intégration CLI.",
+        "summary": "editor est un logiciel d'architecture 3D open-source destiné aux flux de travail AECO et scan-to-BIM. Il est conçu pour être utilisé principalement via un navigateur web et prend en charge les opérations CLI.",
+        "why": "Ce logiciel offre une structure open-source pour la modélisation architecturale et l'intégration de données. Il est optimisé pour les utilisateurs techniques travaillant avec le protocole MCP.",
+        "caution": "S'agissant d'un projet open-source technique, veuillez vérifier les prérequis système et les dépendances nécessaires, car la configuration peut être complexe."
+      },
+      "ar": {
+        "title": "editor من pascalorg",
+        "meta_description": "اكتشف برنامج editor من pascalorg، وهو أداة هندسة معمارية ثلاثية الأبعاد مفتوحة المصدر لقطاع AECO وscan-to-BIM، مصمم للمتصفح وواجهة سطر الأوامر.",
+        "summary": "يعد editor برنامجاً مفتوح المصدر للتصميم المعماري ثلاثي الأبعاد مخصص لعمليات AECO وscan-to-BIM. تم تصميم البرنامج ليعمل بشكل أساسي عبر متصفح الويب مع دعم واجهة سطر الأوامر.",
+        "why": "يوفر البرنامج إطار عمل مفتوح المصدر للنمذجة المعمارية وتكامل البيانات. تم تطويره لدعم سير عمل بروتوكول سياق النموذج (MCP) للمستخدمين التقنيين.",
+        "caution": "بما أن هذا المشروع تقني ومفتوح المصدر، يجب على المستخدمين التحقق من متطلبات النظام والاعتمادات اللازمة قبل التثبيت، حيث قد يتطلب إعداداً تقنياً دقيقاً."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/214160140?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-862584018",
+    "slug": "modelcontextprotocol-python-sdk-862584018",
+    "name": "python-sdk",
+    "description": "The official Python SDK for Model Context Protocol servers and clients",
+    "publisher": "modelcontextprotocol",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "source_url": "https://github.com/modelcontextprotocol/python-sdk",
+    "url": "https://github.com/modelcontextprotocol/python-sdk",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=py.sdk.modelcontextprotocol.io&sz=256",
+    "homepage": "https://py.sdk.modelcontextprotocol.io/",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-11-28",
+    "kind": "mcp",
+    "stars": 24994,
+    "score": 4.397853141088609,
+    "copy": {
+      "en": {
+        "title": "python-sdk by modelcontextprotocol",
+        "meta_description": "Access the official Python SDK for Model Context Protocol. A technical resource for developers building MCP-compliant servers and clients.",
+        "summary": "The python-sdk provides a structured framework for developers to implement the Model Context Protocol in Python environments. It facilitates the creation of both client and server components for standardized data exchange.",
+        "why": "This library serves as an official implementation for integrating MCP standards into Python-based projects. It offers the necessary classes and methods to establish communication between AI models and local data sources.",
+        "caution": "This is a developer-focused library requiring Python environment configuration; ensure you review the repository documentation for dependency requirements and security implications before integration."
+      },
+      "fr": {
+        "title": "python-sdk par modelcontextprotocol",
+        "meta_description": "Accédez au SDK Python officiel pour le protocole MCP. Une ressource technique pour les développeurs créant des serveurs et clients compatibles.",
+        "summary": "Le python-sdk fournit un cadre structuré permettant aux développeurs d'implémenter le Model Context Protocol dans des environnements Python. Il facilite la création de composants clients et serveurs pour l'échange de données standardisé.",
+        "why": "Cette bibliothèque constitue une implémentation officielle pour intégrer les normes MCP dans des projets Python. Elle propose les classes et méthodes nécessaires pour établir une communication entre les modèles d'IA et les sources de données locales.",
+        "caution": "Il s'agit d'une bibliothèque destinée aux développeurs nécessitant une configuration d'environnement Python ; veuillez consulter la documentation du dépôt pour les dépendances et les implications de sécurité avant toute intégration."
+      },
+      "ar": {
+        "title": "python-sdk من modelcontextprotocol",
+        "meta_description": "احصل على حزمة تطوير البرمجيات Python الرسمية لبروتوكول سياق النموذج (MCP). مورد تقني للمطورين لبناء خوادم وعملاء متوافقين.",
+        "summary": "توفر حزمة python-sdk إطار عمل منظم للمطورين لتنفيذ بروتوكول سياق النموذج (MCP) في بيئات Python. تسهل هذه الحزمة إنشاء مكونات الخادم والعميل لتبادل البيانات بشكل قياسي.",
+        "why": "تعمل هذه المكتبة كتنفيذ رسمي لدمج معايير MCP في مشاريع Python. توفر الفئات والأساليب اللازمة لإنشاء اتصال بين نماذج الذكاء الاصطناعي ومصادر البيانات المحلية.",
+        "caution": "هذه مكتبة موجهة للمطورين تتطلب إعداد بيئة Python؛ يرجى مراجعة وثائق المستودع لمعرفة متطلبات التبعيات والآثار الأمنية قبل البدء في عملية الدمج."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/182288589?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-997890921",
+    "slug": "czlonkowski-n8n-mcp-997890921",
+    "name": "n8n-mcp",
+    "description": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
+    "publisher": "czlonkowski",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "source_url": "https://github.com/czlonkowski/n8n-mcp",
+    "url": "https://github.com/czlonkowski/n8n-mcp",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=www.n8n-mcp.com&sz=256",
+    "homepage": "https://www.n8n-mcp.com/",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-11-28",
+    "kind": "mcp",
+    "stars": 23317,
+    "score": 4.367691297964658,
+    "copy": {
+      "en": {
+        "title": "n8n-mcp",
+        "meta_description": "Connect AI assistants to n8n workflows using the n8n-mcp server. Integrate automation tools with Claude, ChatGPT, and Cursor via the MCP protocol.",
+        "summary": "n8n-mcp is a server implementation that enables AI assistants to interact with n8n workflow automation instances. It facilitates the management and validation of workflows directly through supported MCP-compatible interfaces.",
+        "why": "This tool allows users to bridge AI models with their local or hosted n8n environments for workflow orchestration. It supports tasks such as editing, testing, and debugging workflows using natural language prompts.",
+        "caution": "This project requires technical setup and configuration of an MCP-compatible environment. Users should review the source code for security implications regarding API access and permissions before connecting to production instances."
+      },
+      "fr": {
+        "title": "n8n-mcp",
+        "meta_description": "Connectez vos assistants IA à n8n avec le serveur n8n-mcp. Intégrez vos flux de travail avec Claude, ChatGPT et Cursor via le protocole MCP.",
+        "summary": "n8n-mcp est une implémentation de serveur permettant aux assistants IA d'interagir avec des instances d'automatisation n8n. Il facilite la gestion et la validation des flux de travail via des interfaces compatibles MCP.",
+        "why": "Cet outil permet de relier des modèles d'IA à vos environnements n8n locaux ou distants pour l'orchestration de flux. Il prend en charge des tâches telles que l'édition, le test et le débogage de flux via des commandes textuelles.",
+        "caution": "Ce projet nécessite une configuration technique et un environnement compatible MCP. Veuillez examiner le code source pour comprendre les implications de sécurité liées aux accès API et aux permissions avant toute connexion."
+      },
+      "ar": {
+        "title": "n8n-mcp",
+        "meta_description": "قم بربط مساعدي الذكاء الاصطناعي بـ n8n باستخدام خادم n8n-mcp. دمج سير العمل مع Claude وChatGPT وCursor عبر بروتوكول MCP.",
+        "summary": "يعد n8n-mcp خادماً يتيح لمساعدي الذكاء الاصطناعي التفاعل مع حالات أتمتة سير العمل في n8n. يسهل هذا الخادم إدارة والتحقق من سير العمل مباشرة من خلال الواجهات المتوافقة مع بروتوكول MCP.",
+        "why": "تسمح هذه الأداة للمستخدمين بربط نماذج الذكاء الاصطناعي ببيئات n8n الخاصة بهم لتنظيم سير العمل. وهي تدعم مهام مثل التحرير والاختبار وتصحيح الأخطاء في سير العمل باستخدام الأوامر النصية.",
+        "caution": "يتطلب هذا المشروع إعداداً تقنياً وبيئة متوافقة مع MCP. يجب على المستخدمين مراجعة الكود المصدري لفهم الآثار الأمنية المتعلقة بصلاحيات الوصول إلى واجهة برمجة التطبيقات قبل الربط مع بيئات العمل."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/56956555?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-425387994",
+    "slug": "evil0ctal-douyin-tiktok-download-api-425387994",
+    "name": "Douyin_TikTok_Download_API",
+    "description": "🚀 自托管的抖音、TikTok、B 站数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok, Douyin & Bilibili scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
+    "publisher": "Evil0ctal",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "source_url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
+    "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=douyin.wtf&sz=256",
+    "homepage": "https://douyin.wtf",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-11-28",
+    "kind": "mcp",
+    "stars": 21599,
+    "score": 4.334453751150931,
+    "copy": {
+      "en": {
+        "title": "Douyin_TikTok_Download_API",
+        "meta_description": "A self-hosted API for scraping and downloading Douyin, TikTok, and Bilibili videos, featuring MCP support for AI agent integration.",
+        "summary": "Douyin_TikTok_Download_API is a self-hosted tool designed to scrape and download videos from Douyin, TikTok, and Bilibili without watermarks. It provides an asynchronous REST API and an MCP server to facilitate integration with AI agents.",
+        "why": "The project includes a web console and CLI for managing data collection and video archives. It also supports offline speech-to-text processing for downloaded content using local resources.",
+        "caution": "This tool requires technical knowledge for Docker deployment and server management. Users should be aware of potential platform terms of service violations and ensure compliance with data usage policies."
+      },
+      "fr": {
+        "title": "Douyin_TikTok_Download_API",
+        "meta_description": "Une API auto-hébergée pour extraire et télécharger des vidéos Douyin, TikTok et Bilibili, avec prise en charge MCP pour les agents IA.",
+        "summary": "Douyin_TikTok_Download_API est un outil auto-hébergé permettant d'extraire et de télécharger des vidéos sans filigrane depuis Douyin, TikTok et Bilibili. Il propose une API REST asynchrone et un serveur MCP pour faciliter l'intégration avec des agents IA.",
+        "why": "Le projet inclut une console web et une interface en ligne de commande pour gérer la collecte de données et les archives vidéo. Il prend également en charge la transcription audio hors ligne pour les vidéos téléchargées.",
+        "caution": "Cet outil nécessite des compétences techniques pour le déploiement via Docker et la gestion de serveur. Les utilisateurs doivent respecter les conditions d'utilisation des plateformes sources et les politiques de données."
+      },
+      "ar": {
+        "title": "Douyin_TikTok_Download_API",
+        "meta_description": "واجهة برمجة تطبيقات ذاتية الاستضافة لاستخراج وتنزيل مقاطع فيديو Douyin وTikTok وBilibili مع دعم MCP لوكلاء الذكاء الاصطناعي.",
+        "summary": "تعد Douyin_TikTok_Download_API أداة ذاتية الاستضافة مصممة لاستخراج وتنزيل مقاطع الفيديو من Douyin وTikTok وBilibili بدون علامات مائية. توفر الأداة واجهة برمجة تطبيقات REST غير متزامنة وخادم MCP لتسهيل التكامل مع وكلاء الذكاء الاصطناعي.",
+        "why": "يتضمن المشروع وحدة تحكم ويب وواجهة سطر أوامر لإدارة جمع البيانات وأرشيفات الفيديو. كما يدعم تحويل الكلام إلى نص دون اتصال بالإنترنت لمقاطع الفيديو التي تم تنزيلها.",
+        "caution": "تتطلب هذه الأداة معرفة تقنية لنشرها عبر Docker وإدارة الخادم. يجب على المستخدمين الانتباه إلى شروط خدمة المنصات وضمان الامتثال لسياسات استخدام البيانات."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/20760448?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-569959091",
+    "slug": "modelscope-funasr-569959091",
+    "name": "FunASR",
+    "description": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.",
+    "publisher": "modelscope",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "source_url": "https://github.com/modelscope/FunASR",
+    "url": "https://github.com/modelscope/FunASR",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=www.funasr.com&sz=256",
+    "homepage": "https://www.funasr.com",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-11-28",
+    "kind": "mcp",
+    "stars": 21153,
+    "score": 4.325392500017263,
+    "copy": {
+      "en": {
+        "title": "FunASR",
+        "meta_description": "Explore FunASR, an open-source toolkit by ModelScope for speech recognition, VAD, and MCP-compatible server deployment.",
+        "summary": "FunASR is an open-source toolkit designed for speech recognition, voice activity detection, and speaker diarization. It supports various pipelines including streaming ASR and OpenAI-compatible server integration.",
+        "why": "The project provides a modular framework for developers to build and deploy custom speech processing pipelines. It includes specific support for MCP serving to facilitate integration within compatible environments.",
+        "caution": "This is a technical developer tool hosted on GitHub; users must manage their own server infrastructure, dependencies, and data privacy settings when deploying."
+      },
+      "fr": {
+        "title": "FunASR",
+        "meta_description": "Découvrez FunASR, une boîte à outils open-source de ModelScope pour la reconnaissance vocale et le déploiement de serveurs compatibles MCP.",
+        "summary": "FunASR est une boîte à outils open-source conçue pour la reconnaissance vocale, la détection d'activité vocale et la diarisation des locuteurs. Elle prend en charge divers pipelines, notamment la reconnaissance en continu et l'intégration de serveurs compatibles OpenAI.",
+        "why": "Ce projet fournit un cadre modulaire permettant aux développeurs de créer et de déployer des pipelines de traitement vocal personnalisés. Il inclut une prise en charge spécifique du service MCP pour faciliter l'intégration dans des environnements compatibles.",
+        "caution": "Il s'agit d'un outil technique destiné aux développeurs hébergé sur GitHub ; les utilisateurs doivent gérer leur propre infrastructure serveur, leurs dépendances et leurs paramètres de confidentialité lors du déploiement."
+      },
+      "ar": {
+        "title": "FunASR",
+        "meta_description": "استكشف FunASR، مجموعة أدوات مفتوحة المصدر من ModelScope للتعرف على الكلام ودعم خوادم MCP.",
+        "summary": "FunASR هي مجموعة أدوات مفتوحة المصدر مصممة للتعرف على الكلام، واكتشاف نشاط الصوت، وتحديد هوية المتحدث. تدعم المجموعة خطوط معالجة متنوعة بما في ذلك التعرف على الكلام المباشر وتكامل الخوادم المتوافقة مع OpenAI.",
+        "why": "يوفر المشروع إطار عمل معياري للمطورين لبناء ونشر خطوط معالجة صوتية مخصصة. كما يتضمن دعمًا محددًا لخدمة MCP لتسهيل التكامل داخل البيئات المتوافقة.",
+        "caution": "هذه أداة تقنية للمطورين مستضافة على GitHub؛ يجب على المستخدمين إدارة البنية التحتية للخادم الخاص بهم، والتبعيات، وإعدادات خصوصية البيانات عند النشر."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/109945100?v=4",
+    "metadata_checked": true
   }
 ]
