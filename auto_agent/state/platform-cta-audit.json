@@ -1,8 +1,8 @@
 {
-  "pages": 1341,
+  "pages": 1371,
   "by_category": {
     "ai-tools": 30,
-    "pc": 594,
+    "pc": 624,
     "browser-extensions": 30,
     "games": 327,
     "mcp": 30,
@@ -11,8 +11,8 @@
     "wordpress-plugins": 30
   },
   "with_two_or_more_downloads": 600,
-  "with_two_or_more_total_actions": 1155,
-  "missing_second_download": 741,
+  "with_two_or_more_total_actions": 1185,
+  "missing_second_download": 771,
   "examples_missing_second": [
     {
       "path": "ai-tools/apps/browser-use-browser-use-881458615/index.html",
@@ -226,6 +226,15 @@
       ]
     },
     {
+      "path": "apps/bruno/index.html",
+      "app": "bruno bruno api client desktop",
+      "real_downloads": 1,
+      "available": [
+        "publisher",
+        "github"
+      ]
+    },
+    {
       "path": "apps/cc-switch/index.html",
       "app": "cc-switch cc-switch download",
       "real_downloads": 1,
@@ -298,6 +307,15 @@
       ]
     },
     {
+      "path": "apps/codewhale/index.html",
+      "app": "Codewhale Codewhale download",
+      "real_downloads": 1,
+      "available": [
+        "publisher",
+        "github"
+      ]
+    },
+    {
       "path": "apps/codex-app-manager/index.html",
       "app": "Codex-App-Manager Codex-App-Manager",
       "real_downloads": 1,
@@ -320,6 +338,15 @@
       "real_downloads": 1,
       "available": [
         "windows"
+      ]
+    },
+    {
+      "path": "apps/d2/index.html",
+      "app": "d2 d2 text to diagram software",
+      "real_downloads": 1,
+      "available": [
+        "publisher",
+        "github"
       ]
     },
     {
@@ -427,6 +454,15 @@
       ]
     },
     {
+      "path": "apps/genoffice/index.html",
+      "app": "genoffice genoffice desktop",
+      "real_downloads": 1,
+      "available": [
+        "publisher",
+        "github"
+      ]
+    },
+    {
       "path": "apps/geolibre/index.html",
       "app": "GeoLibre GeoLibre desktop download",
       "real_downloads": 1,
@@ -526,6 +562,15 @@
     {
       "path": "apps/kandev/index.html",
       "app": "kandev kandev desktop",
+      "real_downloads": 1,
+      "available": [
+        "publisher",
+        "github"
+      ]
+    },
+    {
+      "path": "apps/lantern/index.html",
+      "app": "lantern lantern desktop download",
       "real_downloads": 1,
       "available": [
         "publisher",
@@ -671,51 +716,6 @@
       "real_downloads": 1,
       "available": [
         "windows"
-      ]
-    },
-    {
-      "path": "apps/notesnook/index.html",
-      "app": "notesnook notesnook desktop download",
-      "real_downloads": 1,
-      "available": [
-        "publisher",
-        "github"
-      ]
-    },
-    {
-      "path": "apps/nym-vpn-client/index.html",
-      "app": "nym-vpn-client nym-vpn-client desktop",
-      "real_downloads": 1,
-      "available": [
-        "publisher",
-        "github"
-      ]
-    },
-    {
-      "path": "apps/oh-my-pi/index.html",
-      "app": "oh-my-pi oh-my-pi desktop",
-      "real_downloads": 1,
-      "available": [
-        "publisher",
-        "github"
-      ]
-    },
-    {
-      "path": "apps/oleafly/index.html",
-      "app": "Oleafly Oleafly desktop editor",
-      "real_downloads": 1,
-      "available": [
-        "publisher",
-        "github"
-      ]
-    },
-    {
-      "path": "apps/omnilogue/index.html",
-      "app": "omnilogue omnilogue desktop app",
-      "real_downloads": 1,
-      "available": [
-        "publisher",
-        "github"
       ]
     }
   ],
@@ -1404,6 +1404,18 @@
       "action_count": 3
     },
     {
+      "path": "apps/bruno/index.html",
+      "app": "bruno bruno api client desktop",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "apps/calibre/index.html",
       "app": "Calibre",
       "kind": "pc",
@@ -1551,6 +1563,18 @@
       "action_count": 2
     },
     {
+      "path": "apps/codewhale/index.html",
+      "app": "Codewhale Codewhale download",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "apps/codex-app-manager/index.html",
       "app": "Codex-App-Manager Codex-App-Manager",
       "kind": "pc",
@@ -1609,6 +1633,18 @@
       ],
       "download_count": 3,
       "action_count": 3
+    },
+    {
+      "path": "apps/d2/index.html",
+      "app": "d2 d2 text to diagram software",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "apps/darktable/index.html",
@@ -1857,6 +1893,18 @@
     {
       "path": "apps/fly-island/index.html",
       "app": "fly-island fly-island windows dynamic island",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "apps/genoffice/index.html",
+      "app": "genoffice genoffice desktop",
       "kind": "pc",
       "locale": "en",
       "platforms": [
@@ -2162,6 +2210,18 @@
       ],
       "download_count": 3,
       "action_count": 3
+    },
+    {
+      "path": "apps/lantern/index.html",
+      "app": "lantern lantern desktop download",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "apps/lap/index.html",
@@ -2594,6 +2654,18 @@
       "action_count": 3
     },
     {
+      "path": "apps/open-codesign/index.html",
+      "app": "open-codesign open-codesign desktop",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "apps/open-design/index.html",
       "app": "open-design open-design desktop app",
       "kind": "pc",
@@ -2620,6 +2692,18 @@
     {
       "path": "apps/open-science/index.html",
       "app": "open-science open-science desktop app",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "apps/opencodex/index.html",
+      "app": "opencodex opencodex desktop guide",
       "kind": "pc",
       "locale": "en",
       "platforms": [
@@ -3093,6 +3177,18 @@
       "action_count": 3
     },
     {
+      "path": "apps/submarine/index.html",
+      "app": "Submarine Submarine SSH client",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "apps/sumatrapdf/index.html",
       "app": "SumatraPDF",
       "kind": "pc",
@@ -3102,6 +3198,18 @@
       ],
       "download_count": 1,
       "action_count": 1
+    },
+    {
+      "path": "apps/super-productivity/index.html",
+      "app": "super-productivity super-productivity desktop",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "apps/tabby-terminal/index.html",
@@ -3519,6 +3627,18 @@
       ],
       "download_count": 3,
       "action_count": 3
+    },
+    {
+      "path": "apps/zellij/index.html",
+      "app": "zellij Zellij download",
+      "kind": "pc",
+      "locale": "en",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "apps/zeron/index.html",
@@ -3945,6 +4065,18 @@
       "action_count": 3
     },
     {
+      "path": "ar/apps/bruno/index.html",
+      "app": "bruno برنامج bruno لاختبار واجهات برمجة التطبيقات",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "ar/apps/calibre/index.html",
       "app": "Calibre التحميل ودليل البرنامج",
       "kind": "pc",
@@ -4092,6 +4224,18 @@
       "action_count": 2
     },
     {
+      "path": "ar/apps/codewhale/index.html",
+      "app": "Codewhale تحميل Codewhale",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "ar/apps/codex-app-manager/index.html",
       "app": "Codex-App-Manager Codex-App-Manager",
       "kind": "pc",
@@ -4150,6 +4294,18 @@
       ],
       "download_count": 3,
       "action_count": 3
+    },
+    {
+      "path": "ar/apps/d2/index.html",
+      "app": "d2 d2 تحويل النص إلى مخطط",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "ar/apps/darktable/index.html",
@@ -4398,6 +4554,18 @@
     {
       "path": "ar/apps/fly-island/index.html",
       "app": "fly-island fly-island الجزيرة الديناميكية ويندوز",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "ar/apps/genoffice/index.html",
+      "app": "genoffice تنزيل genoffice",
       "kind": "pc",
       "locale": "ar",
       "platforms": [
@@ -4703,6 +4871,18 @@
       ],
       "download_count": 3,
       "action_count": 3
+    },
+    {
+      "path": "ar/apps/lantern/index.html",
+      "app": "lantern تنزيل برنامج lantern",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "ar/apps/lap/index.html",
@@ -5135,6 +5315,18 @@
       "action_count": 3
     },
     {
+      "path": "ar/apps/open-codesign/index.html",
+      "app": "open-codesign open-codesign سطح المكتب",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "ar/apps/open-design/index.html",
       "app": "open-design تطبيق open-design لسطح المكتب",
       "kind": "pc",
@@ -5161,6 +5353,18 @@
     {
       "path": "ar/apps/open-science/index.html",
       "app": "open-science open-science تطبيق سطح المكتب",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "ar/apps/opencodex/index.html",
+      "app": "opencodex opencodex تحميل سطح المكتب",
       "kind": "pc",
       "locale": "ar",
       "platforms": [
@@ -5634,6 +5838,18 @@
       "action_count": 3
     },
     {
+      "path": "ar/apps/submarine/index.html",
+      "app": "Submarine برنامج Submarine SSH",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "ar/apps/sumatrapdf/index.html",
       "app": "SumatraPDF التحميل ودليل البرنامج",
       "kind": "pc",
@@ -5643,6 +5859,18 @@
       ],
       "download_count": 1,
       "action_count": 1
+    },
+    {
+      "path": "ar/apps/super-productivity/index.html",
+      "app": "super-productivity super-productivity سطح المكتب",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "ar/apps/tabby-terminal/index.html",
@@ -6060,6 +6288,18 @@
       ],
       "download_count": 3,
       "action_count": 3
+    },
+    {
+      "path": "ar/apps/zellij/index.html",
+      "app": "zellij تنزيل Zellij",
+      "kind": "pc",
+      "locale": "ar",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "ar/apps/zeron/index.html",
@@ -9525,6 +9765,18 @@
       "action_count": 3
     },
     {
+      "path": "fr/apps/bruno/index.html",
+      "app": "bruno bruno client api bureau",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "fr/apps/calibre/index.html",
       "app": "Calibre Téléchargement et guide",
       "kind": "pc",
@@ -9672,6 +9924,18 @@
       "action_count": 2
     },
     {
+      "path": "fr/apps/codewhale/index.html",
+      "app": "Codewhale Codewhale télécharger",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "fr/apps/codex-app-manager/index.html",
       "app": "Codex-App-Manager Codex-App-Manager",
       "kind": "pc",
@@ -9730,6 +9994,18 @@
       ],
       "download_count": 3,
       "action_count": 3
+    },
+    {
+      "path": "fr/apps/d2/index.html",
+      "app": "d2 d2 texte en diagramme logiciel",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "fr/apps/darktable/index.html",
@@ -9978,6 +10254,18 @@
     {
       "path": "fr/apps/fly-island/index.html",
       "app": "fly-island fly-island windows île dynamique",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "fr/apps/genoffice/index.html",
+      "app": "genoffice genoffice bureau",
       "kind": "pc",
       "locale": "fr",
       "platforms": [
@@ -10283,6 +10571,18 @@
       ],
       "download_count": 3,
       "action_count": 3
+    },
+    {
+      "path": "fr/apps/lantern/index.html",
+      "app": "lantern télécharger lantern bureau",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "fr/apps/lap/index.html",
@@ -10715,6 +11015,18 @@
       "action_count": 3
     },
     {
+      "path": "fr/apps/open-codesign/index.html",
+      "app": "open-codesign open-codesign bureau",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "fr/apps/open-design/index.html",
       "app": "open-design application open-design",
       "kind": "pc",
@@ -10741,6 +11053,18 @@
     {
       "path": "fr/apps/open-science/index.html",
       "app": "open-science open-science application bureau",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
+      "path": "fr/apps/opencodex/index.html",
+      "app": "opencodex opencodex guide bureau",
       "kind": "pc",
       "locale": "fr",
       "platforms": [
@@ -11214,6 +11538,18 @@
       "action_count": 3
     },
     {
+      "path": "fr/apps/submarine/index.html",
+      "app": "Submarine client SSH Submarine",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
+    },
+    {
       "path": "fr/apps/sumatrapdf/index.html",
       "app": "SumatraPDF Téléchargement et guide",
       "kind": "pc",
@@ -11223,6 +11559,18 @@
       ],
       "download_count": 1,
       "action_count": 1
+    },
+    {
+      "path": "fr/apps/super-productivity/index.html",
+      "app": "super-productivity super-productivity bureau",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "fr/apps/tabby-terminal/index.html",
@@ -11640,6 +11988,18 @@
       ],
       "download_count": 3,
       "action_count": 3
+    },
+    {
+      "path": "fr/apps/zellij/index.html",
+      "app": "zellij télécharger Zellij",
+      "kind": "pc",
+      "locale": "fr",
+      "platforms": [
+        "publisher",
+        "github"
+      ],
+      "download_count": 1,
+      "action_count": 2
     },
     {
       "path": "fr/apps/zeron/index.html",

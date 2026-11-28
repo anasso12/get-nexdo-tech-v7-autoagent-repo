@@ -6990,5 +6990,732 @@
         "limitations": "تأكد من التحقق من بنية نظام التشغيل الخاص بك قبل تنزيل تنسيق الحزمة الصحيح لتجنب مشكلات التوافق."
       }
     }
+  },
+  {
+    "id": "SinaXhpm/Submarine",
+    "slug": "submarine",
+    "name": "Submarine",
+    "description": "Free, open-source SSH & SFTP client with RDP, VNC and Telnet — terminal, dual-pane SFTP, port forwarding, folder mirror, encrypted profiles. Windows · macOS · Linux · Android. Rust + Tauri.",
+    "stars": 523,
+    "last_release": "2026-11-24T12:24:02Z",
+    "last_push": "2026-11-27T20:13:27Z",
+    "license": "MIT",
+    "assets": [
+      "Submarine-0.5.2-1.x86_64.rpm",
+      "Submarine_0.5.2_amd64.AppImage",
+      "Submarine_0.5.2_amd64.deb",
+      "Submarine_0.5.2_universal.dmg",
+      "Submarine_0.5.2_x64-setup.exe",
+      "Submarine_0.5.2_x64_en-US.msi"
+    ],
+    "repo_url": "https://github.com/SinaXhpm/Submarine",
+    "release_url": "https://github.com/SinaXhpm/Submarine/releases/tag/v0.5.2",
+    "topics": [
+      "android",
+      "cross-platform",
+      "folder-sync",
+      "port-forwarding",
+      "putty-alternative",
+      "rdp",
+      "react",
+      "remote-desktop",
+      "rust",
+      "sftp",
+      "sftp-client",
+      "socks5",
+      "ssh",
+      "ssh-client",
+      "ssh-tunnel",
+      "tauri",
+      "telnet",
+      "terminal",
+      "vnc",
+      "winscp-alternative"
+    ],
+    "category": "Security",
+    "score": 100.822,
+    "trends": [
+      {
+        "title": "nuclear submarine",
+        "geo": "AU",
+        "date": "Fri, 27 Nov 2026 15:40:00 -0800",
+        "source": "https://trends.google.com/trending/rss?geo=AU"
+      }
+    ],
+    "selected_date": "2026-11-28",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/SinaXhpm/Submarine/main/src/assets/logo.png",
+    "copy": {
+      "en": {
+        "title": "Submarine Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Submarine, a free open-source SSH, SFTP, and remote access client for Windows, macOS, Linux, and Android built with Rust and Tauri.",
+        "keyword": "Submarine SSH client",
+        "summary": "Submarine is a free, open-source remote-access client providing SSH, SFTP, FTP, RDP, VNC, and Telnet sessions in a single application. Built with Rust and Tauri, it combines terminal access, dual-pane file transfer, port forwarding, and folder mirroring within one native interface. Profiles are encrypted locally using Argon2id and AES-256-GCM.",
+        "benefits": "Combines multiple remote management protocols like SSH, SFTP, and RDP into a single tabbed workspace. Supports local encrypted profile storage and reads existing configurations from standard local SSH setups.",
+        "install": "Download the appropriate setup asset such as the .exe installer or package for your operating system directly from the official GitHub releases page. Verify your download and launch the installer to complete the setup on your desktop device.",
+        "limitations": "Ensure you verify binary integrity from the official repository, as third-party mirrors are not officially supported. Advanced features such as AI assistant integrations require user configuration and external provider API keys."
+      },
+      "fr": {
+        "title": "Submarine Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez Submarine, un client SSH, SFTP et d'accès distant gratuit et open-source pour Windows, macOS, Linux et Android.",
+        "keyword": "client SSH Submarine",
+        "summary": "Submarine est un client d'accès distant gratuit et open-source regroupant les sessions SSH, SFTP, FTP, RDP, VNC et Telnet dans une seule application. Développé en Rust et Tauri, il intègre terminal, transfert de fichiers et redirection de port dans une interface native. Les profils de connexion sont chiffrés localement sur l'appareil.",
+        "benefits": "Permet de centraliser plusieurs protocoles de gestion à distance dans une interface unique à onglets. Prend en charge les configurations SSH existantes et le chiffrement local des profils utilisateur.",
+        "install": "Téléchargez le fichier d'installation adapté à votre système d'exploitation depuis la page officielle des versions sur GitHub. Exécutez le programme d'installation récupéré pour configurer l'application sur votre poste.",
+        "limitations": "Vérifiez l'origine des fichiers téléchargés pour éviter toute source non officielle. Les fonctionnalités d'assistance optionnelles nécessitent une configuration manuelle et des clés de service externes."
+      },
+      "ar": {
+        "title": "Submarine تحميل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Submarine، وهو عميل SSH وSFTP مجاني ومفتوح المصدر للوصول عن بُعد لنظام التشغيل ويندوز، ماك، لينكس، وأندرويد.",
+        "keyword": "برنامج Submarine SSH",
+        "summary": "تطبيق Submarine هو عميل مجاني ومفتوح المصدر للوصول عن بُعد يجمع بين جلسات SSH وSFTP وFTP وRDP وVNC وTelnet في واجهة واحدة. تم بناء التطبيق باستخدام لغة Rust وإطار عمل Tauri، وهو يتيح إدارة المحطة الطرفية وننقل الملفات وإعادة توجيه المنافذ. يتم تشفير ملفات التعريف محلياً على جهازك باستخدام خوارزميات الأمان.",
+        "benefits": "يجمع protocols الإدارة عن بُعد المتعددة مثل SSH وSFTP وRDP في مساحة عمل واحدة تدعم علامات التبويب. يقرأ إعدادات SSH المحلية الموجودة مسبقاً ويوفر تخزينًا مشفرًا لملفات التعريف.",
+        "install": "قم بتنزيل حزمة التثبيت الملائمة لنظام التشغيل لديك مباشرة من صفحة الإصدارات الرسمية على GitHub. افتح الملف المُنزّل واتبع الخطوات لإكمال التثبيت على جهاز الكمبيوتر.",
+        "limitations": "تأكد من تنزيل الملفات من المستودع الرسمي لتجنب أي مصادر غير موثوقة. تتطلب الميزات الاختيارية مثل مساعد الذكاء الاصطناعي إعدادات يدوية ومفاتيح مزود خارجية."
+      }
+    }
+  },
+  {
+    "id": "d2lang/d2",
+    "slug": "d2",
+    "name": "d2",
+    "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
+    "stars": 25978,
+    "last_release": "2026-11-27T14:38:47Z",
+    "last_push": "2026-11-28T00:29:59Z",
+    "license": "MPL-2.0",
+    "assets": [
+      "d2-0.10.0-1.aarch64.rpm",
+      "d2-0.10.0-1.x86_64.rpm",
+      "d2-v0.10.0-windows-amd64-user.msi",
+      "d2-v0.10.0-windows-amd64.msi",
+      "d2_0.10.0_amd64.deb",
+      "d2_0.10.0_arm64.deb"
+    ],
+    "repo_url": "https://github.com/d2lang/d2",
+    "release_url": "https://github.com/d2lang/d2/releases/tag/v0.10.0",
+    "topics": [
+      "developer-tools",
+      "diagramming",
+      "diagrams",
+      "go",
+      "golang",
+      "software-architecture",
+      "text-to-diagram"
+    ],
+    "category": "Developer",
+    "score": 91.475,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/d2lang/d2/master/docs/assets/logo.svg",
+    "copy": {
+      "en": {
+        "title": "d2 Download & Desktop Guide | NEXDO",
+        "meta_description": "Download d2, a modern diagram scripting language that turns text into diagrams. View installation steps and system compatibility for desktop.",
+        "keyword": "d2 text to diagram software",
+        "summary": "D2 is a modern diagram scripting language designed to transform plain text into visual diagrams. Developers and technical writers use it to generate architecture maps, flowcharts, and documentation graphics directly from code scripts. The application helps manage visual assets cleanly within standard version control workflows.",
+        "benefits": "Transforms descriptive text files into structured diagrams automatically. Integrates smoothly into technical documentation and code repository workflows.",
+        "install": "Acquire the official installation package for your operating system directly from the verified GitHub repository releases page. Execute the downloaded installer or package following standard system procedures to complete setup.",
+        "limitations": "Requires familiarity with scripting syntax to construct and modify diagrams effectively. Availability of specific installation formats depends on your desktop architecture, such as Debian, RPM, or MSI packages."
+      },
+      "fr": {
+        "title": "d2 Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez d2, un langage de script de diagrammes moderne qui convertit le texte en graphiques. Consultez les étapes d'installation.",
+        "keyword": "d2 texte en diagramme logiciel",
+        "summary": "D2 est un langage de script de diagrammes moderne conçu pour transformer du texte brut en diagrammes visuels. Les développeurs et rédacteurs techniques l'utilisent pour générer des schémas d'architecture et des graphiques de documentation directement à partir de scripts de code. L'application aide à gérer les ressources visuelles de manière claire au sein des flux de travail de contrôle de version.",
+        "benefits": "Convertit automatiquement des fichiers texte descriptifs en diagrammes structurés. S'intègre facilement dans les flux de documentation technique.",
+        "install": "Obtenez le paquet d'installation officiel pour votre système d'exploitation directement depuis la page des versions du dépôt GitHub vérifié. Exécutez le programme d'installation téléchargé en suivant les procédures standard du système.",
+        "limitations": "Nécessite une familiarité avec la syntaxe de script pour concevoir et modifier efficacement les diagrammes. La disponibilité des formats dépend de votre architecture de bureau, comme les paquets Debian, RPM ou MSI."
+      },
+      "ar": {
+        "title": "d2 تنزيل وتطبيق سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل d2، لغة برمجة رسومية حديثة تحول النصوص إلى مخططات. اطلع على خطوات التثبيت ومتطلبات النظام.",
+        "keyword": "d2 تحويل النص إلى مخطط",
+        "summary": "دي 2 هي لغة برمجة مخططات حديثة مصممة لتحويل النص العادي إلى رسوم بيانية ومخططات مرئية. يستخدمها المطورون والكتاب التقنيون لإنشاء خرائط البنية التخطيطية ورسوم توثيق البرامج مباشرة من نصوص البرمجة. يساعد التطبيق في إدارة الأصول المرئية بشكل منظم ضمن مسارات عمل التحكم في الإصدارات.",
+        "benefits": "يحول الملفات النصية الوصفية إلى مخططات منظمة تلقائياً. يندمج بسلاسة في سير عمل التوثيق التقني ومستودعات الأكواد.",
+        "install": "احصل على حزمة التثبيت الرسمية لنظام التشغيل الخاص بك مباشرة من صفحة الإصدارات في مستودع جيت هب الموثق. قم بتشغيل المثبت أو الحزمة التي تم تنزيلها باتباع الإجراءات القياسية للنظام لإكمال الإعداد.",
+        "limitations": "يتطلب الإلمام ببنية لغة البرمجة لإنشاء وتعديل المخططات بفعالية. يعتمد توفر تنسيقات التثبيت المحددة على بنية سطح المكتب لديك، مثل حزم دبيان أو آر بي إم أو إم إس آي."
+      }
+    }
+  },
+  {
+    "id": "usebruno/bruno",
+    "slug": "bruno",
+    "name": "bruno",
+    "description": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
+    "stars": 48620,
+    "last_release": "2026-11-24T17:37:49Z",
+    "last_push": "2026-11-27T13:56:34Z",
+    "license": "MIT",
+    "assets": [
+      "bruno_4.4.0_aarch64_linux.rpm",
+      "bruno_4.4.0_amd64_linux.deb",
+      "bruno_4.4.0_arm64_linux.AppImage",
+      "bruno_4.4.0_arm64_linux.deb",
+      "bruno_4.4.0_arm64_mac.dmg",
+      "bruno_4.4.0_arm64_mac.pkg",
+      "bruno_4.4.0_arm64_win.exe",
+      "bruno_4.4.0_arm64_win.msi"
+    ],
+    "repo_url": "https://github.com/usebruno/bruno",
+    "release_url": "https://github.com/usebruno/bruno/releases/tag/v4.4.0",
+    "topics": [
+      "api-client",
+      "api-testing",
+      "automation",
+      "developer-tools",
+      "git",
+      "graphql-client",
+      "http-client",
+      "javascript",
+      "openapi",
+      "openapi3",
+      "opensource",
+      "rest-api",
+      "testing",
+      "testing-tools"
+    ],
+    "category": "Developer",
+    "score": 91.142,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/usebruno/bruno/main/assets/images/logo-transparent.png",
+    "copy": {
+      "en": {
+        "title": "bruno Download & Desktop Guide | NEXDO",
+        "meta_description": "Download bruno desktop software, an open-source IDE for exploring and testing APIs. Review verified install methods, local filesystem storage, and usage guidance.",
+        "keyword": "bruno api client desktop",
+        "summary": "Bruno is an open-source integrated development environment designed for exploring and testing APIs as a lightweight alternative to tools like Postman. It stores API collections directly in a folder on your local filesystem, enabling collaboration via Git or other version control systems. The software operates entirely offline without cloud-sync functionality.",
+        "benefits": "It stores collections on your local filesystem so you can track changes using version control systems like Git. The offline-only architecture ensures your data stays directly on your device without cloud synchronization.",
+        "install": "Download official binaries directly from the official release repository or use supported package managers. Follow the instructions provided in the official publisher repository to set up the software on your operating system.",
+        "limitations": "Bruno is strictly an offline-only tool with no cloud-sync capabilities planned. Certain advanced features may require looking into commercial options."
+      },
+      "fr": {
+        "title": "bruno Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez bruno, un IDE open source pour explorer et tester des API. Consultez les méthodes d'installation vérifiées et les options de stockage local.",
+        "keyword": "bruno client api bureau",
+        "summary": "Bruno est un environnement de développement intégré open source conçu pour explorer et tester des API, servant d'alternative légère à d'autres clients similaires. Il stocke vos collections d'API directement dans un dossier sur votre système de fichiers local, permettant la collaboration via Git ou tout autre système de contrôle de version. Le logiciel fonctionne entièrement hors ligne sans stockage cloud.",
+        "benefits": "Il enregistre les collections directement dans votre système de fichiers pour faciliter le suivi via les outils de contrôle de version. L'application fonctionne exclusivement hors ligne afin de préserver la confidentialité des données sur votre appareil.",
+        "install": "Obtenez les fichiers binaires depuis le dépôt officiel ou utilisez les gestionnaires de paquets pris en charge. Suivez les étapes de configuration indiquées dans la documentation officielle de l'éditeur.",
+        "limitations": "Bruno fonctionne uniquement hors ligne et ne propose aucune option de synchronisation dans le nuage. Certaines fonctionnalités supplémentaires peuvent dépendre d'éditions commerciales."
+      },
+      "ar": {
+        "title": "bruno تحميل وتطبيق سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب bruno، وهو بيئة تطوير مفتوحة المصدر لاختبار واجهات برمجة التطبيقات واستكشافها. اطلع على طرق التثبيت والخيارات المحلية.",
+        "keyword": "برنامج bruno لاختبار واجهات برمجة التطبيقات",
+        "summary": "برونو هو بيئة تطوير متكاملة ومفتوحة المصدر مخصصة لاستكشاف واجهات برمجة التطبيقات واختبارها كبديل خفيف للأدوات التقليدية. يقوم بتخزين مجموعات الواجهات مباشرة في مجلد ضمن نظام الملفات المحلي، مما يتيح التعاون باستخدام نظام تحكم الإصدارات مثل جيت. يعمل البرنامج بشكل دون اتصال بالإنترنت بالكامل دون وجود أي خطط لمزامنة البيانات سحابياً.",
+        "benefits": "يحفظ المجموعات محلياً على جهازك لتتمكن من استخدام أنظمة التحكم بالإصدارات ومشاركة العمل. يضمن التصميم الذي يعمل دون اتصال بالإنترنت بقاء بياناتك على جهازك الشخصي.",
+        "install": "قم بتنزيل الحزم الرسمية من مستودع الناشر أو استخدم مدير الحزم المعتمد لنظام تشغيلك. اتبع خطوات التثبيت الموضحة في وثائق الناشر الرسمية لإعداد البرنامج.",
+        "limitations": "يعمل البرنامج حصرياً دون اتصال بالإنترنت دون توفر ميزة المزامنة السحابية. قد تتطلب بعض الميزات الإضافية استكشاف النسخ التجارية المتوفرة."
+      }
+    }
+  },
+  {
+    "id": "codewhale-hq/Codewhale",
+    "slug": "codewhale",
+    "name": "Codewhale",
+    "description": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
+    "stars": 41218,
+    "last_release": "2026-11-23T22:52:50Z",
+    "last_push": "2026-11-27T22:00:23Z",
+    "license": "MIT",
+    "assets": [
+      "codew-windows-arm64.exe",
+      "codew-windows-x64.exe",
+      "codewhale-tui-windows-arm64.exe",
+      "codewhale-tui-windows-x64.exe",
+      "codewhale-windows-arm64.exe",
+      "codewhale-windows-x64.exe",
+      "CodeWhaleSetup.exe"
+    ],
+    "repo_url": "https://github.com/codewhale-hq/Codewhale",
+    "release_url": "https://github.com/codewhale-hq/Codewhale/releases/tag/v0.10.4",
+    "topics": [
+      "agent-client-protocol",
+      "agent-orchestration",
+      "ai-agent",
+      "ai-coding",
+      "cli",
+      "coding-agent",
+      "deepseek",
+      "developer-tools",
+      "llm",
+      "local-llm",
+      "mcp",
+      "multi-agent",
+      "ollama",
+      "open-source",
+      "openai-compatible",
+      "rust",
+      "terminal",
+      "tui"
+    ],
+    "category": "Developer",
+    "score": 89.081,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/codewhale-hq/Codewhale/main/web/app/icon.svg",
+    "copy": {
+      "en": {
+        "title": "Codewhale Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Codewhale, an open-source Rust coding agent for desktop and terminal. Review installation steps, supported models, and software features.",
+        "keyword": "Codewhale download",
+        "summary": "Codewhale is an open-source Rust coding agent designed for the terminal, web, and desktop environments. It supports multi-agent fleets, Model Context Protocol plugins, OS sandboxing, and session receipts. Users can configure over 50 built-in providers or run local models through Ollama.",
+        "benefits": "Provides multi-model support with session receipts and rollback capabilities for tracking workspace changes. Integrates with sub-agents, custom workflows, and OS sandboxing for structured terminal coding tasks.",
+        "install": "Install Codewhale on Windows using winget via winget install --id HunterBown.CodeWhale --exact --source winget. Alternatively, retrieve prebuilt binaries or packages from the official GitHub repository.",
+        "limitations": "Mutating shell commands prompt for approval, and using multiple installation methods on a single machine can cause path shadowing."
+      },
+      "fr": {
+        "title": "Codewhale Download & Desktop Guide | NEXDO",
+        "meta_description": "Téléchargez Codewhale, un agent de codage Rust open-source pour terminal et bureau. Consultez les étapes d'installation et les fonctionnalités.",
+        "keyword": "Codewhale télécharger",
+        "summary": "Codewhale est un agent de codage en Rust open-source conçu pour le terminal, le web et le bureau. Il prend en charge des flottes multi-agents, des plugins MCP, le sandboxing du système d'exploitation et des reçus de session. Les utilisateurs peuvent configurer de nombreux fournisseurs intégrés ou utiliser des modèles locaux.",
+        "benefits": "Offre une prise en charge multi-modèle avec des reçus de session et des options de retour en arrière pour suivre les modifications. S'intègre aux sous-agents et aux flux de travail structurés pour les tâches de développement.",
+        "install": "Installez Codewhale sur Windows via winget en exécutant winget install --id HunterBown.CodeWhale --exact --source winget. Vous pouvez également récupérer les binaires précompilés depuis le dépôt officiel GitHub.",
+        "limitations": "Les commandes de modification du shell demandent une approbation et l'utilisation de plusieurs méthodes d'installation peut créer des conflits de chemin."
+      },
+      "ar": {
+        "title": "Codewhale Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل Codewhale، وهو وكيل برمجة بلغة Rust مفتوح المصدر لسطح المكتب والطرفية. مراجعة خطوات التثبيت والميزات.",
+        "keyword": "تحميل Codewhale",
+        "summary": "Codewhale هو وكيل برمجة بلغة Rust مفتوح المصدر مصمم للطرفية الويب وواجهة سطح المكتب. يدعم أساطيل متعددة الوكلاء إضافات بروتوكول سياق النموذج وعزل نظام التشغيل. يمكن للمستخدمين تكوين مزودين متعددين أو تشغيل نماذج محلية.",
+        "benefits": "يوفر دعماً لنماذج متعددة مع إيصالات الجلسة وقدرات التراجع لتتبع تغييرات مساحة العمل. يتكامل مع الوكلاء الفرعيين وسير العمل المخصص لمهام البرمجة.",
+        "install": "قم بتثبيت Codewhale على نظام ويندوز باستخدام أداة winget عبر الأمر winget install --id HunterBown.CodeWhale --exact --source winget. بدلاً من ذلك، احصل على الثنائيات المعدة مسبقاً من مستودع GitHub الرسمي.",
+        "limitations": "تتطلب أوامر الأغلفة المتغيرة موافقة، وقد يؤدي استخدام طرق تثبيت متعددة على جهاز واحد إلى تعارض المسارات."
+      }
+    }
+  },
+  {
+    "id": "zellij-org/zellij",
+    "slug": "zellij",
+    "name": "zellij",
+    "description": "A terminal workspace with batteries included",
+    "stars": 36316,
+    "last_release": "2026-11-24T07:48:25Z",
+    "last_push": "2026-11-27T21:09:35Z",
+    "license": "MIT",
+    "assets": [
+      "zellij-no-web-x86_64-pc-windows-msvc-installer.msi",
+      "zellij-x86_64-pc-windows-msvc-installer.msi"
+    ],
+    "repo_url": "https://github.com/zellij-org/zellij",
+    "release_url": "https://github.com/zellij-org/zellij/releases/tag/v0.46.1",
+    "topics": [
+      "multiplexer",
+      "terminal",
+      "workspace"
+    ],
+    "category": "Developer",
+    "score": 89.621,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/zellij-org/zellij/main/assets/logo.png",
+    "copy": {
+      "en": {
+        "title": "Zellij Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Zellij, a terminal workspace and multiplexer designed for developers and power users. View installation steps, MIT license details, and system guides.",
+        "keyword": "Zellij download",
+        "summary": "Zellij is a terminal workspace and multiplexer designed for developers, operations staff, and terminal users. It provides built-in features, floating and stacked panes, layout customization, and WebAssembly plugin support out of the box under an MIT license.",
+        "benefits": "Users can organize terminal sessions with built-in layouts and multiplexing features. It accommodates both beginners and advanced workflows with customizability and WebAssembly plugins.",
+        "install": "Retrieve the installer assets such as the MSI package from the official GitHub releases repository. Follow standard installation prompts to set up the software on a Windows environment.",
+        "limitations": "Ensure compatibility with your specific system architecture before deployment. Manual placement in your path or third-party package managers may be required depending on your operating system."
+      },
+      "fr": {
+        "title": "Zellij Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez Zellij, un espace de travail et multiplexeur de terminal pour développeurs. Consultez les instructions d'installation et la licence MIT.",
+        "keyword": "télécharger Zellij",
+        "summary": "Zellij est un espace de travail pour terminal et multiplexeur destiné aux développeurs et utilisateurs de ligne de commande. Il propose des fonctionnalités intégrées, des panneaux flottants et empilés, ainsi qu'une prise en charge des plugins WebAssembly sous licence MIT.",
+        "benefits": "Les utilisateurs peuvent organiser leurs sessions de terminal grâce à des dispositions intégrées et des options de multiplexage. L'outil s'adapte aux flux de travail débutants et avancés avec une grande personnalisation.",
+        "install": "Téléchargez les composants d'installation, tels que le fichier MSI, depuis le dépôt officiel des versions GitHub. Suivez les instructions pour installer le logiciel sur votre système Windows.",
+        "limitations": "Vérifiez la compatibilité de votre architecture système avant le déploiement. Une configuration manuelle du chemin d'accès peut être nécessaire selon le système d'exploitation."
+      },
+      "ar": {
+        "title": "تحميل برنامج Zellij ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج Zellij، وهو مساحة عمل طرفية وموزع مخصص للمطورين. اطلع على خطوات التثبيت وتفاصيل ترخيص MIT.",
+        "keyword": "تنزيل Zellij",
+        "summary": "Zellij هي مساحة عمل طرفية وموزع مخصص للمطورين والعاملين في مجال العمليات وكل محبي سطر الأوامر. يوفر ميزات مدمجة ونوافذ عائمة ومكدسة وتخصيص التخطيطات ودعم إضافات WebAssembly بموجب ترخيص MIT.",
+        "benefits": "يمكن للمستخدمين تنظيم جلسات الطرفية باستخدام التخطيطات المدمجة وميزات التوزيع. يلبي البرنامج احتياجات المبتدئين والمستخدمين المتقدمين بفضل خيارات التخصيص العميقة.",
+        "install": "قم بتنزيل حزم التثبيت مثل ملف MSI من مستفظ الإصدارات الرسمي على جيت هب. اتبع خطوات التثبيت القياسية لإعداد البرنامج على نظام التشغيل ويندوز.",
+        "limitations": "تأكد من توافق بنية نظامك قبل البدء في عملية التثبيت. قد يتطلب الأمر وضع الملفات يدوياً في مسار النظام أو استخدام مدير حزم خارجي اعتماداً على نظام التشغيل لديك."
+      }
+    }
+  },
+  {
+    "id": "lidge-jun/opencodex",
+    "slug": "opencodex",
+    "name": "opencodex",
+    "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
+    "stars": 18776,
+    "last_release": "2026-11-25T21:23:07Z",
+    "last_push": "2026-11-27T22:17:06Z",
+    "license": "MIT",
+    "assets": [
+      "OpenCodex-2.100.10-linux-amd64.deb",
+      "OpenCodex-2.100.10-linux-x86_64.AppImage",
+      "OpenCodex-2.100.10-macos.dmg",
+      "OpenCodex-2.100.10-windows-x64.msi"
+    ],
+    "repo_url": "https://github.com/lidge-jun/opencodex",
+    "release_url": "https://github.com/lidge-jun/opencodex/releases/tag/v2.100.10",
+    "topics": [
+      "ai-gateway",
+      "ai-tools",
+      "anthropic",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "codex",
+      "codex-cli",
+      "deepseek",
+      "developer-tools",
+      "gemini",
+      "grok",
+      "kiro",
+      "llm",
+      "llm-proxy",
+      "ollama",
+      "openai",
+      "openrouter",
+      "proxy",
+      "typescript"
+    ],
+    "category": "Developer",
+    "score": 87.383,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "dev",
+    "logo_url": "https://raw.githubusercontent.com/lidge-jun/opencodex/dev/gui/public/logo.png",
+    "copy": {
+      "en": {
+        "title": "opencodex Download & Desktop Guide | NEXDO",
+        "meta_description": "Download opencodex, a universal provider proxy for OpenAI Codex and Claude Code, letting you use various LLMs. View install steps and directory details.",
+        "keyword": "opencodex desktop guide",
+        "summary": "opencodex functions as a universal provider proxy designed for OpenAI Codex and Claude Code, allowing developers to route different large language models through a single local gateway. It supports multiple coding workflows across tools like Claude Desktop, Grok Build, and SDK environments under an MIT license. Users can configure alternative intelligence backends for tools such as Codex CLI, App, and connected coding assistants.",
+        "benefits": "Enables the integration of multiple language models into standard coding environments without changing workflows. Provides a unified local gateway to manage AI coding tools and model routing efficiently.",
+        "install": "Download the appropriate application package from the official GitHub releases page, such as the macOS .dmg, Windows .msi, or Linux formats. Alternatively, install the package via npm using the command npm install -g --allow-scripts=bun @bitkyc08/opencodex followed by ocx start.",
+        "limitations": "Requires careful configuration of individual AI tools and underlying LLM provider endpoints. Compatibility depends on maintaining up-to-date client configurations and adhering to supported provider proxies."
+      },
+      "fr": {
+        "title": "Guide de téléchargement opencodex | NEXDO",
+        "meta_description": "Téléchargez opencodex, un proxy fournisseur universel pour OpenAI Codex et Claude Code. Consultez les instructions d'installation et les détails.",
+        "keyword": "opencodex guide bureau",
+        "summary": "opencodex est un proxy fournisseur universel conçu pour OpenAI Codex et Claude Code, permettant d'utiliser divers grands modèles de langage via une passerelle locale unique. Il prend en charge de multiples flux de travail de programmation à travers des outils comme Claude Desktop et Grok Build sous licence MIT. Les utilisateurs peuvent configurer des moteurs d'intelligence alternatifs pour les assistants de code compatibles.",
+        "benefits": "Permet l'intégration de différents modèles de langage dans les environnements de développement habituels. Offre une passerelle locale unifiée pour gérer les outils de codage IA et le routage des modèles.",
+        "install": "Téléchargez le paquet d'installation approprié depuis la page officielle des versions GitHub, comme le fichier .dmg pour macOS, .msi pour Windows ou les formats Linux. Vous pouvez également installer l'outil via npm en exécutant la commande npm install -g --allow-scripts=bun @bitkyc08/opencodex puis ocx start.",
+        "limitations": "Nécessite une configuration minutieuse des outils d'IA individuels et des points de terminaison des fournisseurs. La compatibilité dépend du maintien à jour des configurations des clients."
+      },
+      "ar": {
+        "title": "دليل تحميل opencodex سطح المكتب | NEXDO",
+        "meta_description": "قم بتحميل opencodex، وهو وكيل مزود عالمي لـ OpenAI Codex و Claude Code يتيح استخدام نماذج لغوية متعددة. اطلع على خطوات التثبيت.",
+        "keyword": "opencodex تحميل سطح المكتب",
+        "summary": "يعمل opencodex كوكيل مزود عالمي مصمم لـ OpenAI Codex و Claude Code، مما يتيح للمطورين توجيه نماذج لغوية مختلفة عبر بوابة محلية واحدة. وهو يدعم مسارات عمل البرمجة المتعددة عبر أدوات مثل Claude Desktop و Grok Build ضمن ترخيص MIT. يمكن للمستخدمين تكوين خلفيات بديلة لأدوات مساعدة البرمجة المتوافقة.",
+        "benefits": "يسهل دمج نماذج لغوية متعددة في بيئات البرمجة القياسية دون تغيير مسار العمل. يوفر بوابة محلية موحدة لإدارة أدوات البرمجة الذكية وتوجيه النماذج بكفاءة.",
+        "install": "قم بتنزيل حزمة التطبيق المناسبة من صفحة الإصدارات الرسمية على جيت هب، مثل ملف .dmg لنظام ماك أو .msi لنظام ويندوز أو تنسيقات لينكس. بدلاً من ذلك، ثبت الحزمة عبر نود بي إم باستخدام الأمر npm install -g --allow-scripts=bun @bitkyc08/opencodex متبوعاً بـ ocx start.",
+        "limitations": "يتطلب تكوينًا دقيقًا لأدوات الذكاء الاصطناعي الفردية ونقاط نهاية المزودين الأساسيين. تعتمد التوافقية على الحفاظ على تحديث إعدادات العميل."
+      }
+    }
+  },
+  {
+    "id": "OpenCoworkAI/open-codesign",
+    "slug": "open-codesign",
+    "name": "open-codesign",
+    "description": "Open-source Claude Design alternative. One-click import your Claude Code / Codex API key. Prompt → prototype / slides / PDF. Multi-model (Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, local-first, MIT.",
+    "stars": 8265,
+    "last_release": "2026-11-27T16:09:14Z",
+    "last_push": "2026-11-27T15:56:27Z",
+    "license": "MIT",
+    "assets": [
+      "open-codesign-0.4.0-arm64-setup.exe",
+      "open-codesign-0.4.0-arm64.dmg",
+      "open-codesign-0.4.0-setup.exe",
+      "open-codesign-0.4.0-x64-setup.exe",
+      "open-codesign-0.4.0-x64.AppImage",
+      "open-codesign-0.4.0-x64.deb",
+      "open-codesign-0.4.0-x64.rpm"
+    ],
+    "repo_url": "https://github.com/OpenCoworkAI/open-codesign",
+    "release_url": "https://github.com/OpenCoworkAI/open-codesign/releases/tag/v0.4.0",
+    "topics": [
+      "ai-design",
+      "anthropic",
+      "byok",
+      "claude",
+      "claude-code",
+      "claude-design",
+      "claude-design-alternative",
+      "deepseek",
+      "design-to-code",
+      "desktop-app",
+      "electron",
+      "figma-alternative",
+      "gemini",
+      "local-first",
+      "multi-model",
+      "ollama",
+      "openai",
+      "openrouter",
+      "typescript",
+      "ui-generator"
+    ],
+    "category": "Creative",
+    "score": 85.507,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/logo.png",
+    "copy": {
+      "en": {
+        "title": "open-codesign Download & Desktop Guide | NEXDO",
+        "meta_description": "Download open-codesign desktop software to turn text prompts into local prototypes, slides, and PDFs using your own API keys.",
+        "keyword": "open-codesign desktop",
+        "summary": "open-codesign is a local-first, open-source desktop application that transforms user prompts into prototypes, slides, and PDFs. It supports multi-model integration including Claude, GPT, Gemini, Kimi, GLM, and Ollama via a bring-your-own-key approach. Users can import their API keys to generate creative artifacts directly on their local machine.",
+        "benefits": "Provides multi-model support for flexibility across different AI providers. Operates on a local-first architecture allowing you to use your own API keys.",
+        "install": "Download the appropriate setup installer or package from the official GitHub releases page. Run the installation executable or package corresponding to your operating system architecture.",
+        "limitations": "Requires your own valid API keys or supported subscriptions to function. Performance and output depend heavily on the chosen underlying AI model."
+      },
+      "fr": {
+        "title": "open-codesign Download & Desktop Guide | NEXDO",
+        "meta_description": "Téléchargez le logiciel de bureau open-codesign pour convertir des textes en prototypes, diapositives et PDF avec vos propres clés API.",
+        "keyword": "open-codesign bureau",
+        "summary": "open-codesign est une application de bureau open source axée sur le local qui transforme des invites textuelles en prototypes, diapositives et fichiers PDF. Elle intègre plusieurs modèles tels que Claude, GPT, Gemini, Kimi, GLM et Ollama grâce à un système de clés personnelles. Les utilisateurs peuvent exploiter leurs propres clés API pour générer du contenu créatif directement sur leur machine.",
+        "benefits": "Offre une prise en charge multi-modèle pour plus de flexibilité avec divers fournisseurs d'IA. Fonctionne en local en utilisant vos propres clés d'API.",
+        "install": "Téléchargez le programme d'installation ou le paquet approprié depuis la page officielle des versions GitHub. Exécutez l'installateur correspondant à l'architecture de votre système d'exploitation.",
+        "limitations": "Nécessite vos propres clés API valides ou abonnements pris en charge pour fonctionner. Les résultats dépendent du modèle d'IA sélectionné."
+      },
+      "ar": {
+        "title": "open-codesign Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب open-codesign لتحويل النصوص إلى نماذج أولية وعروض توضيحية وملفات PDF باستخدام مفاتيح API الخاصة بك.",
+        "keyword": "open-codesign سطح المكتب",
+        "summary": "تطبيق open-codesign هو برنامج مكتب مفتوح المصدر يركز على التشغيل المحلي، ويقوم بتحويل النصوص إلى نماذج أولية وعروض تقديمية وملفات PDF. يدعم التطبيق نماذج متعددة تشمل Claude و GPT و Gemini و Kimi و GLM و Ollama باستخدام نظام جلب مفاتيحك الخاصة. يمكن للمستخدمين إدخال مفاتيح API الخاصة بهم لإنشاء محتوى إبداعي مباشرة على أجهزتهم المحلية.",
+        "benefits": "يوفر دعماً لنماذج متعددة لمرونة أكبر عبر مزودي الذكاء الاصطناعي المختلفين. يعمل ببنية محلية تتيح لك استخدام مفاتيح API الخاصة بك.",
+        "install": "قم بتنزيل مثبت الإعداد أو الحزمة المناسبة من صفحة إصدارات GitHub الرسمية. ثم قم بتشغيل ملف التثبيت المتوافق مع بنية نظام تشغيل جهازك.",
+        "limitations": "يتطلب وجود مفاتيح API صالحة خاصة بك أو اشتراكات مدعومة لكي يعمل. تعتمد جودة المخرجات والنتائج على نموذج الذكاء الاصطناعي المختار."
+      }
+    }
+  },
+  {
+    "id": "genspark-ai/genoffice",
+    "slug": "genoffice",
+    "name": "genoffice",
+    "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
+    "stars": 13040,
+    "last_release": "2026-11-24T16:23:02Z",
+    "last_push": "2026-11-27T06:20:02Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "GenOffice-0.13.886-arm64.dmg",
+      "GenOffice-0.13.886.AppImage",
+      "GenOffice-0.13.886.dmg",
+      "genoffice-0.13.886.x86_64.rpm",
+      "GenOfficeSetup-v0.13.886-arm64.exe",
+      "GenOfficeSetup-v0.13.886-x64.exe",
+      "genoffice_0.13.886_amd64.deb"
+    ],
+    "repo_url": "https://github.com/genspark-ai/genoffice",
+    "release_url": "https://github.com/genspark-ai/genoffice/releases/tag/v0.13.886",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "claude-code",
+      "cli",
+      "codex",
+      "cursor",
+      "docx",
+      "excel",
+      "libreoffice-alternative",
+      "local-first",
+      "markdown-editor",
+      "microsoft-office-alternative",
+      "office-suite",
+      "pdf-editor",
+      "pdf-to-word",
+      "powerpoint",
+      "pptx",
+      "skills",
+      "spreadsheet",
+      "xlsx"
+    ],
+    "category": "Creative",
+    "score": 84.283,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/genspark-ai/genoffice/main/docs/assets/readme/search-jev-before-after.webp",
+    "copy": {
+      "en": {
+        "title": "genoffice Download & Desktop Guide | NEXDO",
+        "meta_description": "Download genoffice, a free, open-source AI office suite for macOS, Windows, and Linux supporting local .docx, .xlsx, .pptx, PDF, and Markdown editing.",
+        "keyword": "genoffice desktop",
+        "summary": "GenOffice is an open-source AI office suite providing local editing tools for documents, spreadsheets, slides, PDFs, Markdown, and HTML files. It includes a built-in AI agent and a CLI tool that allow users to interact with files locally on macOS, Windows, and Linux operating systems. Users must bring their own API key to power the integrated artificial intelligence features.",
+        "benefits": "The application supports native file formats such as .docx, .xlsx, and .pptx while preserving unchanged bytes to ensure compatibility with standard office software. Edits made by the AI are presented with tracked changes and diff views for easy review and rollback.",
+        "install": "Obtain the installation files from the official GitHub repository releases page. Choose the appropriate installer package for your macOS, Windows, or Linux system and follow the standard desktop setup procedures.",
+        "limitations": "Legacy formats such as older Word, Excel, PowerPoint, and Hancom files open as open-only imports and will save back as OOXML formats. Hiding content from the AI model in the app UI still leaves the raw text accessible to the CLI and headless export tools."
+      },
+      "fr": {
+        "title": "genoffice Téléchargement & Guide | NEXDO",
+        "meta_description": "Téléchargez genoffice, une suite bureautique IA open source pour macOS, Windows et Linux prenant en charge les formats .docx, .xlsx, .pptx et PDF.",
+        "keyword": "genoffice bureau",
+        "summary": "GenOffice est une suite bureautique IA open source offrant des outils d'édition locaux pour les documents, tableurs, présentations, PDF, Markdown et fichiers HTML. Elle intègre un agent IA et une interface en ligne de commande pour manipuler des fichiers en local sur macOS, Windows et Linux. Les utilisateurs doivent fournir leur propre clé API pour utiliser les fonctionnalités d'intelligence artificielle.",
+        "benefits": "L'application gère les formats de fichiers natifs tout en préservant les octets inchangés pour garantir la compatibilité avec d'autres logiciels bureautiques. Les modifications de l'IA apparaissent avec des suivis de modification et des comparaisons pour un contrôle simplifié.",
+        "install": "Téléchargez le paquet d'installation depuis la page des versions du dépôt GitHub officiel. Sélectionnez le fichier correspondant à votre système macOS, Windows ou Linux et procédez à l'installation sur votre bureau.",
+        "limitations": "Les formats de documents hérités s'ouvrent uniquement en lecture et sont enregistrés au format OOXML. Le masquage de données dans l'interface reste visible par les outils en ligne de commande et d'exportation sans interface graphique."
+      },
+      "ar": {
+        "title": "genoffice تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل genoffice، وهو جناح مكتب ذكاء اصطناعي مفتوح المصدر لأنظمة macOS وWindows وLinux يدعم تحرير ملفات .docx و.xlsx و.pptx.",
+        "keyword": "تنزيل genoffice",
+        "summary": "GenOffice هو جناح مكتب ذكاء اصطناعي مفتوح المصدر يوفر أدوات تحرير محلية للمستندات، وجداول البيانات، والعروض التقديمية، وملفات PDF، ومستندات Markdown وHTML. يتضمن مساعد ذكاء اصطناعي مدمج وأداة سطر أوامر للتعامل مع الملفات محلياً على أنظمة macOS وWindows وLinux. يجب على المستخدمين إحضار مفتاح خاص بهم لتشغيل وظائف الذكاء الاصطناعي.",
+        "benefits": "يدعم التطبيق تنسيقات الملفات الأصلية مع الحفاظ على البايتات غير المتغيرة لضمان التوافق مع برامج المكتب القياسية. تظهر التعديلات التي يجريها الذكاء الاصطناعي مع تتبع التغييرات لسهولة المراجعة والتراجع.",
+        "install": "احصل على حزم التثبيت من صفحة الإصدارات الرسمية على مستودع GitHub. اختر الحمل المناسب لنظام التشغيل macOS أو Windows أو Linux واتبع الخطوات الاعتيادية للتثبيت.",
+        "limitations": "التنسيقات القديمة تفتح كملفات للقراءة فقط ويتم حفظها بتنسيق OOXML لاحقاً. إخفاء المحتوى عن نموذج الذكاء الاصطناعي داخل الواجهة لا يمنع أدوات سطر الأوامر من قراءة النص الأصلي مباشرةً."
+      }
+    }
+  },
+  {
+    "id": "super-productivity/super-productivity",
+    "slug": "super-productivity",
+    "name": "super-productivity",
+    "description": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
+    "stars": 24141,
+    "last_release": "2026-11-21T15:16:36Z",
+    "last_push": "2026-11-27T20:54:00Z",
+    "license": "MIT",
+    "assets": [
+      "Super-Productivity-Setup-arm64.exe",
+      "Super-Productivity-Setup-x64.exe",
+      "Super-Productivity-Setup.exe",
+      "superProductivity-amd64.deb",
+      "superProductivity-arm64.dmg",
+      "superProductivity-arm64.exe",
+      "superProductivity-universal.dmg",
+      "superProductivity-x64.dmg"
+    ],
+    "repo_url": "https://github.com/super-productivity/super-productivity",
+    "release_url": "https://github.com/super-productivity/super-productivity/releases/tag/v20.1.0",
+    "topics": [
+      "android",
+      "flowmodoro",
+      "flowtime",
+      "habit-tracker",
+      "ios",
+      "issue-tracker",
+      "linux",
+      "local-first",
+      "macos",
+      "open-source",
+      "pomodoro",
+      "pomodoro-timer",
+      "privacy",
+      "productivity",
+      "task-manager",
+      "time-tracker",
+      "time-tracking",
+      "to-do-list",
+      "todo",
+      "windows"
+    ],
+    "category": "Security",
+    "score": 83.893,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/super-productivity/super-productivity/master/docs/screens/ip-projects-logo.png",
+    "copy": {
+      "en": {
+        "title": "super-productivity Download & Desktop Guide | NEXDO",
+        "meta_description": "Explore super-productivity desktop software. Learn features, MIT license details, and download steps from official repositories safely.",
+        "keyword": "super-productivity desktop",
+        "summary": "super-productivity is an offline-first to-do list, time tracker, and daily planner designed for focused personal work. It allows users to capture tasks, schedule daily workflows, and track time using built-in focus sessions. The application operates privately on your device without requiring an account.",
+        "benefits": "Organize daily tasks and schedules efficiently while maintaining complete data privacy on your local device. Integrate task planning with time tracking features and break reminders to support individual productivity.",
+        "install": "Download the appropriate setup installer or package directly from the official GitHub repository releases page. Execute the downloaded file on your desktop system to complete the installation process.",
+        "limitations": "The software is built exclusively for individual focused work rather than collaborative team management. Data remains local unless manual configuration for external syncing or issue tracking integration is applied."
+      },
+      "fr": {
+        "title": "super-productivity Download & Desktop Guide | NEXDO",
+        "meta_description": "Telechargez super-productivity pour le bureau. Consultez les fonctionnalites, la licence MIT et les instructions d'installation officielles.",
+        "keyword": "super-productivity bureau",
+        "summary": "super-productivity est une liste de tâches, un suivi du temps et un planificateur quotidien orienté vers le travail personnel concentré. L'application fonctionne principalement hors ligne, garantissant la confidentialité des données sur votre appareil sans nécessiter de compte. Elle permet de planifier la journée et de suivre le temps passé sur chaque tâche.",
+        "benefits": "Organisez vos tâches quotidiennes et gérez votre temps de travail de manière autonome et sécurisée. Profitez d'un outil open source qui stocke vos informations localement sans pistage.",
+        "install": "Téléchargez le programme d'installation ou le paquet adapté depuis la page officielle des versions du dépôt GitHub. Exécutez le fichier téléchargé sur votre ordinateur pour finaliser l'installation.",
+        "limitations": "Cet outil est conçu pour le travail d'une seule personne et non pour la gestion d'équipe collaborative. Vos données restent sur votre appareil, ce qui nécessite une configuration manuelle si vous souhaitez les synchroniser."
+      },
+      "ar": {
+        "title": "super-productivity Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب super-productivity. تعرف على الميزات، رخصة MIT، وخطوات التثبيت من المصادر الرسمية بأمان.",
+        "keyword": "super-productivity سطح المكتب",
+        "summary": "تطبيق super-productivity هو قائمة مهام، ومحدد زمن، ومخطط يومي مصمم للعمل الشخصي المركز. يعمل التطبيق دون اتصال بالإنترنت مع التركيز على خصوصية البيانات، مما يتيح لك تخطيط المهام اليومية وجدولتها محلياً دون الحاجة لإنشاء حساب.",
+        "benefits": "تنظيم المهام اليومية والجدولة الزمنية بفاعلية مع الحفاظ على الخصوصية التامة للبيانات على جهازك المحلي. تتبع وقت العمل وتلقي تذكيرات بأخذ الاستراحات لدعم الإنتاجية الفردية.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة مباشرة من صفحة الإصدارات الرسمية على مستودع GitHub. شغّل الملف الذي تم تنزيله على نظام سطح المكتب لديك لإتمام عملية التثبيت.",
+        "limitations": "البرنامج مصمم لعمل شخص واحد وليس لإدارة الفرق التعاونية. تبقى بياناتك على جهازك ما لم تقم باختيار مزامنتها يدوياً مع الخدمات الخارجية."
+      }
+    }
+  },
+  {
+    "id": "getlantern/lantern",
+    "slug": "lantern",
+    "name": "lantern",
+    "description": "Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux.",
+    "stars": 16955,
+    "last_release": "2026-11-23T15:10:55Z",
+    "last_push": "2026-11-27T10:51:30Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "lantern-installer-arm64.deb",
+      "lantern-installer-arm64.rpm",
+      "lantern-installer.deb",
+      "lantern-installer.dmg",
+      "lantern-installer.exe",
+      "lantern-installer.rpm"
+    ],
+    "repo_url": "https://github.com/getlantern/lantern",
+    "release_url": "https://github.com/getlantern/lantern/releases/tag/v11.0.0",
+    "topics": [
+      "accelerator",
+      "censorship",
+      "circumvention",
+      "gfw",
+      "lantern",
+      "router",
+      "vpn"
+    ],
+    "category": "Security",
+    "score": 83.802,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/getlantern/lantern/main/assets/images/app_icon.svg",
+    "copy": {
+      "en": {
+        "title": "lantern Download & Desktop Guide | NEXDO",
+        "meta_description": "Download lantern, an open-source VPN designed for speed, privacy, and censorship circumvention on Windows, macOS, and Linux.",
+        "keyword": "lantern desktop download",
+        "summary": "Lantern is an open-source VPN application designed to support privacy, speed, and censorship circumvention. It is available as a free download across multiple operating systems including Windows, macOS, and Linux. The software assists users in accessing restricted content through its circumvention tools.",
+        "benefits": "Provides an open-source framework focused on privacy and speed. Offers multi-platform availability for desktop and mobile environments.",
+        "install": "To install lantern on your desktop, visit the official GitHub repository at https://github.com/getlantern/lantern and download the appropriate installer asset for your operating system, such as lantern-installer.exe for Windows or lantern-installer.dmg for macOS. Execute the downloaded file to complete the setup process following standard system prompts.",
+        "limitations": "Ensure you verify your system compatibility, as different operating systems require specific installers like .exe, .dmg, .deb, or .rpm."
+      },
+      "fr": {
+        "title": "lantern Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez lantern, un VPN open-source conçu pour la vitesse, la confidentialité et le contournement de la censure sur Windows, macOS et Linux.",
+        "keyword": "télécharger lantern bureau",
+        "summary": "Lantern est une application VPN open-source conçue pour favoriser la confidentialité, la vitesse et le contournement de la censure. Elle est disponible en téléchargement gratuit sur plusieurs systèmes d'exploitation, notamment Windows, macOS et Linux. Le logiciel aide les utilisateurs à accéder à des contenus restreints grâce à ses outils de contournement.",
+        "benefits": "Fournit un cadre open-source axé sur la confidentialité et la vitesse. Offre une disponibilité multiplateforme pour les environnements de bureau et mobiles.",
+        "install": "Pour installer lantern sur votre bureau, visitez le dépôt GitHub officiel à l'adresse https://github.com/getlantern/lantern et téléchargez le fichier d'installation approprié pour votre système d'exploitation, tel que lantern-installer.dmg pour macOS ou lantern-installer.exe pour Windows. Exécutez le fichier téléchargé pour finaliser la configuration en suivant les instructions du système.",
+        "limitations": "Assurez-vous de vérifier la compatibilité de votre système, car les différents systèmes d'exploitation requièrent des programmes d'installation spécifiques comme .exe, .dmg, .deb ou .rpm."
+      },
+      "ar": {
+        "title": "lantern تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل lantern، شبكة افتراضية خاصة مفتوحة المصدر مصممة للسرعة والخصوصية والتحايل على الرقابة على أنظمة Windows وmacOS وLinux.",
+        "keyword": "تنزيل برنامج lantern",
+        "summary": "Lantern هو تطبيق شبكة افتراضية خاصة مفتوح المصدر مصمم لدعم الخصوصية والسرعة والتحايل على الرقابة. وهو متاح للتنزيل المجاني عبر أنظمة تشغيل متعددة بما في ذلك Windows وmacOS وLinux. يساعد البرنامج المستخدمين في الوصول إلى المحتويات المقيدة من خلال أدوات التحايل الخاصة به.",
+        "benefits": "يوفر إطار عمل مفتوح المصدر يركز على الخصوصية والسرعة. يقدم توفراً عبر منصات متعددة لبيئات سطح المكتب والأجهزة المحمولة.",
+        "install": "لتثبيت lantern على سطح المكتب، تفضل بزيارة مستودع GitHub الرسمي على الرابط https://github.com/getlantern/lantern وقم بتنزيل ملف التثبيت المناسب لنظام التشغيل الخاص بك، مثل lantern-installer.exe لنظام Windows أو lantern-installer.dmg لنظام macOS. قم بتشغيل الملف المُنزَّل لإكمال عملية الإعداد اتبعاً لتوجيهات النظام القياسية.",
+        "limitations": "تأكد من التحقق من توافق نظامك، حيث تتطلب أنظمة التشغيل المختلفة مثبتات محددة مثل .exe أو .dmg أو .deb أو .rpm."
+      }
+    }
   }
 ]
