@@ -911,7 +911,37 @@
       "score": 82.821,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/mullvad/mullvadvpn-app/main/graphics/icon.svg",
+      "copy": {
+        "en": {
+          "title": "mullvadvpn-app Download & Desktop Guide | NEXDO",
+          "meta_description": "Download mullvadvpn-app for desktop and mobile. Read verified use cases, system source details, and official installation instructions.",
+          "keyword": "mullvadvpn-app desktop",
+          "summary": "The mullvadvpn-app is an open-source client application designed to interface with the Mullvad VPN service across desktop and mobile platforms. It incorporates a system daemon, a graphical user interface, and a command-line interface to manage network tunnels. Users can utilize protocols like WireGuard along with options for split tunneling and custom DNS configurations.",
+          "benefits": "Provides access to standardized privacy settings that default to secure configurations. Includes support for advanced routing options such as multihop and quantum-resistant tunnels.",
+          "install": "Download the official signed release assets from the Mullvad website or the GitHub releases page. Verify the cryptographic signatures using the publisher's provided instructions before execution.",
+          "limitations": "Requires an active account or subscription with the Mullvad VPN service to function. Certain platform-specific features like split tunneling may not be available on all operating systems."
+        },
+        "fr": {
+          "title": "mullvadvpn-app Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez mullvadvpn-app pour bureau et mobile. Consultez les cas d'utilisation vérifiés et les instructions d'installation officielles.",
+          "keyword": "mullvadvpn-app bureau",
+          "summary": "Le logiciel mullvadvpn-app est une application cliente open-source conçue pour se connecter au service Mullvad VPN sur les plateformes de bureau et mobiles. Il intègre un service système, une interface graphique et une interface en ligne de commande pour gérer les tunnels réseau. Les utilisateurs peuvent configurer des options telles que le tunneling fractionné et des serveurs DNS personnalisés.",
+          "benefits": "Offre des paramètres de confidentialité axés sur des configurations sécurisées par défaut. Prend en charge divers protocoles de tunneling, y compris WireGuard et des options résistantes aux attaques quantiques.",
+          "install": "Téléchargez les fichiers de publication officiels et signés depuis le site web de Mullvad ou la page des versions GitHub. Vérifiez les signatures cryptographiques en suivant la documentation du projet avant l'installation.",
+          "limitations": "Nécessite un abonnement ou un compte actif auprès du service Mullvad VPN pour fonctionner. Certaines fonctionnalités avancées peuvent varier selon le système d'exploitation utilisé."
+        },
+        "ar": {
+          "title": "mullvadvpn-app تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل mullvadvpn-app لأجهزة سطح المكتب والكمبيوتر. اقرأ حالات الاستخدام والتعليمات الرسمية للتثبيت.",
+          "keyword": "تطبيق mullvadvpn-app",
+          "summary": "تطبيق mullvadvpn-app هو برنامج عميل مفتوح المصدر مصمم للاتصال بخدمة Mullvad VPN عبر أنظمة التشغيل المختلفة. يتضمن التطبيق خدمة نظام وواجهة مستخدم رسومية واجهة سطر أوامر لإدارة أنفاق الشبكة. يمكن للمستخدمين الاستفادة من بروتوكولات مثل WireGuard إلى جانب خيارات النفق المقسم وتخصيص خوادم أسماء النطاقات.",
+          "benefits": "يوفر إعدادات خصوصية افتراضية تميل نحو الخيارات الأكثر أماناً. يدعم خيارات التوجيه المتقدمة مثل الأنفاق المقاومة للحوسبة الكمومية وأنفاق WireGuard المتعددة.",
+          "install": "قم بتنزيل ملفات الإصدار الرسمية والموقعة من موقع Mullvad الإلكتروني أو صفحة الإصدارات على GitHub. تحقق من التوقيعات الرقمية باستخدام الإرشادات الموفرة من الناشر قبل التشغيل.",
+          "limitations": "يتطلب التطبيق حساباً أو اشتراكاً نشطاً في خدمة Mullvad VPN لكي يعمل. قد لا تتوفر بعض الميزات المتقدمة مثل الانقسام النفقي على جميع أنظمة التشغيل بالتساوي."
+        }
+      }
     },
     {
       "id": "inkeep/open-knowledge",
@@ -959,7 +989,37 @@
       "score": 82.799,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/inkeep/open-knowledge/main/packages/desktop/build/icon.png",
+      "copy": {
+        "en": {
+          "title": "open-knowledge Download & Desktop Guide | NEXDO",
+          "meta_description": "Download open-knowledge for desktop. Access local markdown editing, LLM wiki features, and integrations from official repositories.",
+          "keyword": "open-knowledge desktop",
+          "summary": "Open-knowledge is an AI-native markdown IDE and LLM wiki designed for local knowledge bases, specifications, and notes. It features a true WYSIWYG interface and integrations with Claude, Codex, and other AI agents. Users can manage files, view wiki links via graphs, and sync workspaces using Git or GitHub.",
+          "benefits": "Provides a local workspace for editing markdown files with optional AI agent integration. Supports team sharing and auto-sync using underlying Git and GitHub capabilities.",
+          "install": "Download the installer directly from https://openknowledge.ai/download or the official GitHub releases page. Platform packages include DMG for macOS, Setup executables for Windows, and deb or rpm packages for Linux.",
+          "limitations": "Requires Node.js and Git if running the local web app via CLI, and specific AI features depend on configured external harnesses."
+        },
+        "fr": {
+          "title": "open-knowledge Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez open-knowledge pour le bureau. Accédez à l'éditeur markdown local et aux intégrations IA depuis les sources officielles.",
+          "keyword": "open-knowledge bureau",
+          "summary": "Open-knowledge est un environnement de développement markdown natif IA et wiki LLM conçu pour les bases de connaissances locales et les notes. Il propose une interface WYSIWYG et des intégrations avec divers assistants IA. Les utilisateurs peuvent gérer leurs fichiers et synchroniser leurs espaces via Git ou GitHub.",
+          "benefits": "Fournit un espace de travail local pour l'édition de fichiers markdown avec des intégrations d'agents IA optionnelles. Permet le partage d'équipe et la synchronisation automatique via Git et GitHub.",
+          "install": "Téléchargez l'installateur depuis le site officiel ou la page des versions GitHub. Les paquets incluent DMG pour macOS, des installeurs pour Windows et des paquets deb ou rpm pour Linux.",
+          "limitations": "Nécessite Node.js et Git lors de l'utilisation de l'application web locale via la ligne de commande, et certaines fonctionnalités IA dépendent de harnais externes configurés."
+        },
+        "ar": {
+          "title": "open-knowledge تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل open-knowledge لسطح المكتب. الوصول إلى تحرير ماركداون المحلي وويكي الذكاء الاصطناعي من المصادر الرسمية.",
+          "keyword": "open-knowledge سطح المكتب",
+          "summary": "Open-knowledge هو بيئة تطوير ماركداون مدمجة بالذكاء الاصطناعي وويكي LLM مصممة لقواعد المعرفة المحلية والملاحظات. يوفر واجهة تحرير مرئية وتكاملات مع مساعدي الذكاء الاصطناعي المختلفين. يمكن للمستخدمين إدارة الملفات ومزامنة مساحات العمل باستخدام Git أو GitHub.",
+          "benefits": "يوفر مساحة عمل محلية لتحرير ملفات ماركداون مع تكامل اختياري لوكلاء الذكاء الاصطناعي. يدعم المشاركة الجماعية والمزامنة التلقائية باستخدام إمكانيات Git و GitHub.",
+          "install": "قم بتنزيل المثبت مباشرة من الموقع الرسمي أو صفحة الإصدارات على GitHub. تشمل الحزم ملفات DMG لنظام macOS، ومثبتات Windows، وحزم deb أو rpm لنظام Linux.",
+          "limitations": "يتطلب Node.js و Git عند تشغيل تطبيق الويب المحلي عبر سطر الأوامر، وتعتمد ميزات الذكاء الاصطناعي المحددة على الأجهزة الخارجية المُكوّنة."
+        }
+      }
     },
     {
       "id": "throneproj/Throne",
@@ -1006,7 +1066,37 @@
         }
       ],
       "selected_date": "2026-11-28",
-      "default_branch": "dev"
+      "default_branch": "dev",
+      "logo_url": "https://raw.githubusercontent.com/throneproj/Throne/dev/res/public/Throne.png",
+      "copy": {
+        "en": {
+          "title": "Throne Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Throne, a cross-platform Qt desktop proxy client powered by sing-box. Manage proxy profiles, route traffic, and configure rules securely.",
+          "keyword": "Throne proxy client",
+          "summary": "Throne is a cross-platform Qt desktop proxy utility powered by sing-box. It allows users to manage proxy profiles and subscriptions, route traffic using rule-based profiles, and operate either as a system proxy or in Tun mode. Additionally, it supports headless operation as a service or inside a container.",
+          "benefits": "It provides comprehensive protocol support including SOCKS, HTTP(S), Shadowsocks, VMess, and WireGuard. Users can handle various subscription formats, share links, and custom configurations.",
+          "install": "Obtain installation files directly from the official GitHub releases page. Follow the documented instructions for your specific platform package manager.",
+          "limitations": "Ensure you verify configuration compatibility, as incorrect routing profiles can disrupt network connectivity."
+        },
+        "fr": {
+          "title": "Télécharger Throne : Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez Throne, un client proxy de bureau Qt multiplateforme propulsé par sing-box. Gérez les profils proxy et le routage du trafic.",
+          "keyword": "client proxy Throne",
+          "summary": "Throne est un utilitaire proxy de bureau Qt multiplateforme propulsé par sing-box. Il permet de gérer les profils de proxy et les abonnements, d'acheminer le trafic via des profils basés sur des règles, et de fonctionner comme proxy système ou en mode Tun.",
+          "benefits": "Il prend en charge de nombreux protocoles tels que SOCKS, HTTP(S), Shadowsocks, VMess et WireGuard. Les utilisateurs peuvent importer divers formats d'abonnement et des configurations personnalisées.",
+          "install": "Téléchargez les fichiers d'installation directement depuis la page officielle des versions GitHub. Suivez les consignes documentées adaptées à votre gestionnaire de paquets.",
+          "limitations": "Vérifiez attentivement la compatibilité de vos configurations, car des profils de routage incorrects peuvent perturber le réseau."
+        },
+        "ar": {
+          "title": "تحميل برنامج Throne ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Throne، عميل وكيل سطح مكتب عبر منصات مختلفة مدعوم بواسطة sing-box. إدارة ملفات تعريف الوكيل وتوجيه حركة المرور.",
+          "keyword": "عميل الوكيل Throne",
+          "summary": "Throne هو أداة وكيل لسطح المكتب تعتمد على واجهة Qt وتعمل بواسطة sing-box. يتيح للمستخدمين إدارة ملفات تعريف الوكيل والاشتراكات، وتوجيه حركة المرور باستخدام ملفات تعريف تعتمد على القواعد، والعمل كوكيل للنظام أو في وضع Tun.",
+          "benefits": "يدعم مجموعة واسعة من البروتوكولات بما في ذلك SOCKS وHTTP(S) وShadowsocks وVMess وWireGuard. يتيح التعامل مع تنسيقات الاشتراكات المختلفة والروابط المخصصة.",
+          "install": "احصل على ملفات التثبيت مباشرة من صفحة الإصدارات الرسمية على GitHub. اتبع الإرشادات الموثقة الخاصة بمدير الحزم لنظام التشغيل لديك.",
+          "limitations": "تحقق من توافق الإعدادات بدقة، حيث إن ملفات تعريف التوجيه غير الصحيحة قد تؤدي إلى تعطيل اتصال الشبكة."
+        }
+      }
     },
     {
       "id": "spacering-net/codeg",
@@ -1050,7 +1140,37 @@
       "score": 82.592,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/spacering-net/codeg/main/public/icon.svg",
+      "copy": {
+        "en": {
+          "title": "Codeg Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Codeg desktop app to aggregate sessions from multiple AI coding agents like Claude Code and Codex into one collaborative workspace.",
+          "keyword": "Codeg desktop app",
+          "summary": "Codeg is a collaborative multi-agent AI coding workspace designed to aggregate sessions from various platforms like Claude Code, Codex, OpenCode, Pi, and Grok Build. Users can operate it as a desktop application, a self-hosted server, or via Docker to manage multiple agents within a structured interface. It facilitates importing, searching, and resuming agent history stored on disk.",
+          "benefits": "Users can manage multiple AI coding agents from a single structured interface rather than separate terminals. It allows importing, searching, and sharing session histories across different agents.",
+          "install": "Obtain the official installer assets from the verified GitHub repository releases page. Execute the appropriate package for your desktop environment.",
+          "limitations": "Ensure compatibility with your operating system architecture before executing the installer binaries."
+        },
+        "fr": {
+          "title": "Codeg Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau Codeg pour regrouper les sessions de plusieurs agents de codage IA dans un espace de travail collaboratif unique.",
+          "keyword": "Codeg application bureau",
+          "summary": "Codeg est un espace de travail de codage IA multi-agent collaboratif conçu pour regrouper des sessions provenant de diverses sources telles que Claude Code, Codex, OpenCode, Pi et Grok Build. Il peut être utilisé comme application de bureau, serveur auto-hébergé ou via Docker. L'outil permet d'importer, de rechercher et de reprendre l'historique des agents conservé sur le disque.",
+          "benefits": "Il centralise plusieurs agents de codage IA au sein d'une interface structurée unique au lieu de terminaux séparés. Il prend en charge l'importation et la recherche dans les historiques de sessions.",
+          "install": "Récupérez les fichiers d'installation officiels depuis la page des versions du dépôt GitHub vérifié. Exécutez le paquet correspondant à votre système d'exploitation.",
+          "limitations": "Vérifiez la compatibilité avec l'architecture de votre système avant de lancer l'installation."
+        },
+        "ar": {
+          "title": "تنزيل تطبيق Codeg ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب Codeg لتجميع جلسات وكلاء البرمجة المدعومين بالذكاء الاصطناعي في مساحة عمل تعاونية واحدة.",
+          "keyword": "تطبيق سطح المكتب Codeg",
+          "summary": "Codeg هو مساحة عمل برمجية تعاونية متعددة الوكلاء للذكاء الاصطناعي تهدف إلى تجميع الجلسات من منصات متعددة مثل Claude Code وCodex وOpenCode وPi وGrok Build. يمكن تشغيل التطبيق كتطبيق لسطح المكتب، أو خادم مستضاف ذاتياً، أو عبر Docker لإدارة وكلاء متعددين في واجهة منظمة. يتيح النظام استيراد والبحث واستئناف سجلات الوكلاء المحفوظة على القرص.",
+          "benefits": "يتيح للمستخدمين إدارة وكلاء برمجة ذكاء اصطناعي متعددين من خلال واجهة منظمة واحدة بدلاً من المحطات الطرفية المنفصلة. كما يتيح استيراد والبحث في سجلات الجلسات المشتركة.",
+          "install": "احصل على حزم التثبيت الرسمية من صفحة الإصدارات في مستودع GitHub التحقق منه. قم بتشغيل الحزمة المناسبة لبيئة سطح المكتب الخاصة بك.",
+          "limitations": "تأكد من توافق بنية نظام التشغيل لديك قبل تشغيل ملفات التثبيت."
+        }
+      }
     },
     {
       "id": "TabularisDB/tabularis",
@@ -1099,7 +1219,37 @@
       "score": 82.237,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/TabularisDB/tabularis/main/src-tauri/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "Tabularis Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Tabularis desktop SQL workspace for Windows, macOS, and Linux. Access built-in database drivers, SQL notebooks, and MCP server integration.",
+          "keyword": "Tabularis download",
+          "summary": "Tabularis is an open-source desktop SQL workspace featuring built-in database drivers and numerous driver plugins such as DuckDB, ClickHouse, and Redis. It includes a built-in Model Context Protocol (MCP) server for integration with tools like Claude, Cursor, and Devin. Users can manage schemas, write SQL notebooks, and utilize visual EXPLAIN features directly from the application interface.",
+          "benefits": "Provides integrated database management tools and native driver support within a single desktop workspace. Enables AI assistants to read your database schema and execute queries through a built-in MCP server.",
+          "install": "To install Tabularis on Windows, use the command winget install Debba.Tabularis or download the setup executable from the official repository release page. On Linux or macOS, you can utilize package managers like Homebrew, Snap, or obtain direct installers from GitHub releases.",
+          "limitations": "Ensure your operating system meets the desktop environment requirements for the specific installer package chosen."
+        },
+        "fr": {
+          "title": "Tabularis Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez l'espace de travail SQL de bureau Tabularis pour Windows, macOS et Linux. Accédez aux pilotes de bases de données intégrés.",
+          "keyword": "Télécharger Tabularis",
+          "summary": "Tabularis est un espace de travail SQL de bureau open-source doté de pilotes de bases de données intégrés et de nombreux plugins de pilotes incluant DuckDB, ClickHouse et Redis. Il intègre un serveur MCP (Model Context Protocol) pour interagir avec des outils tels que Claude, Cursor et Devin. Les utilisateurs peuvent gérer des schémas, rédiger des carnets SQL et utiliser des fonctions visuelles EXPLAIN directement depuis l'application.",
+          "benefits": "Fournit des outils de gestion de bases de données intégrés et une prise en charge native des pilotes dans un espace de travail unique. Permet aux assistants IA de lire votre schéma de base de données et d'exécuter des requêtes via un serveur MCP intégré.",
+          "install": "Pour installer Tabularis sur Windows, utilisez la commande winget install Debba.Tabularis ou téléchargez l'exécutable depuis la page de version officielle. Sur macOS ou Linux, vous pouvez employer des gestionnaires de paquets ou récupérer les installeurs directement depuis le dépôt GitHub.",
+          "limitations": "Assurez-vous que votre système d'exploitation prend en charge le format d'installateur sélectionné."
+        },
+        "ar": {
+          "title": "تحميل برنامج Tabularis ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل مساحة عمل SQL لسطح المكتب Tabularis لأنظمة Windows وmacOS وLinux. احصل على برامج تشغيل قواعد البيانات المدمجة.",
+          "keyword": "تحميل Tabularis",
+          "summary": "Tabularis هي مساحة عمل SQL مفتوحة المصدر لسطح المكتب تتضمن برامج تشغيل قواعد بيانات مدمجة والعديد من إضافات التشغيل مثل DuckDB وClickHouse وRedis. يحتوي التطبيق على خادم بروتوكول سياق النموذج (MCP) مدمج للتكامل مع أدوات مثل Claude وCursor وDevin. يمكن للمستخدمين إدارة مخططات قواعد البيانات وكتابة دفاتر ملاحظات SQL واستخدام ميزات التفسير المرئي مباشرة من واجهة التطبيق.",
+          "benefits": "يوفر أدوات إدارة قواعد بيانات متكاملة ودعم أصلي لبرامج التشغيل ضمن مساحة عمل واحدة لسطح المكتب. يمكن المساعدين الذكيين من قراءة مخطط قاعدة البيانات الخاص بك وتنفيذ الاستعلامات عبر خادم MCP مدمج.",
+          "install": "لتثبيت Tabularis على نظام Windows، استخدم أمر winget install Debba.Tabularis أو قم بتنزيل ملف الإعداد مباشرة من صفحة الإصدارات الرسمية. على أنظمة Linux أو macOS، يمكنك استخدام مدير الحزم المناسب أو الحصول على ملفات التثبيت مباشرة من مستودع GitHub.",
+          "limitations": "تأكد من توافق نظام التشغيل لديك مع حزمة المثبت المحددة."
+        }
+      }
     },
     {
       "id": "metalbear-co/mirrord",
@@ -1142,7 +1292,37 @@
       "score": 82.12,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/metalbear-co/mirrord/main/images/icon.png",
+      "copy": {
+        "en": {
+          "title": "mirrord Download & Desktop Guide | NEXDO",
+          "meta_description": "Run local processes or AI agents as a Kubernetes pod. Download mirrord for Windows using official assets, MSI, EXE, or CLI.",
+          "keyword": "mirrord download",
+          "summary": "mirrord is a developer tool that runs local processes or AI agent environments as if they were pods inside a Kubernetes cluster. It routes network traffic, environment variables, and file operations through a target pod using your local kubeconfig file. The software is available under the MIT license with Windows assets provided via the official repository.",
+          "benefits": "Enables local code testing against live cluster environments and data without deploying changes. Interoperates with development workflows through extensions, plugins, and command line tools.",
+          "install": "Download mirrord.exe or mirrord.msi from the official GitHub release page. Alternatively, use supported package managers like Chocolatey with the pre-release flag.",
+          "limitations": "Requires a functional kubeconfig file for Kubernetes API access and appropriate container capabilities such as CAP_NET_ADMIN and CAP_SYS_PTRACE for traffic redirection."
+        },
+        "fr": {
+          "title": "mirrord Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Exécutez des processus locaux comme un pod Kubernetes avec mirrord. Téléchargez les installeurs Windows officiels.",
+          "keyword": "mirrord télécharger",
+          "summary": "mirrord est un outil de développement permettant d'exécuter des processus locaux ou des environnements d'IA comme des pods au sein d'un cluster Kubernetes. Il achemine le trafic réseau, les variables d'environnement et les fichiers via un pod cible en utilisant votre configuration locale. Ce logiciel est distribué sous licence MIT avec des binaires Windows disponibles sur le dépôt officiel.",
+          "benefits": "Permet de tester du code localement face à des services en direct sans nécessiter de déploiement effectif. S'intègre aux flux de travail via des extensions et des outils en ligne de commande.",
+          "install": "Téléchargez mirrord.exe ou mirrord.msi depuis la page officielle des versions GitHub. Vous pouvez également utiliser Chocolatey avec l'indicateur de préversion.",
+          "limitations": "Nécessite un fichier kubeconfig valide ainsi que des capacités de conteneur spécifiques comme CAP_NET_ADMIN pour la redirection du trafic."
+        },
+        "ar": {
+          "title": "تحميل برنامج mirrord ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتشغيل العمليات المحلية كعنصر pod في Kubernetes باستخدام mirrord. قم بتنزيل ملفات التثبيت الرسمية لنظام ويندوز.",
+          "keyword": "تحميل mirrord",
+          "summary": "mirrord هو أداة للمطورين تشغل العمليات المحلية أو بيئات الذكاء الاصطناعي وكأنها تعمل داخل تكتل Kubernetes. يوجه هذا البرنامج حركة المرور الشبكية والمتغيرات البيئية وملفات الهدف باستخدام ملف إعدادات Kubernetes الخاص بك. البرنامج متوفر برخصة MIT مع توفر أصول ويندوز عبر المستودع الرسمي.",
+          "benefits": "يسمح اختبار الشفرات المحلية مقابل خدمات حية دون الحاجة إلى نشر التغييرات فعلياً. يتكامل مع بيئات العمل من خلال الإضافات وأدوات سطر الأوامر.",
+          "install": "قم بتنزيل mirrord.exe أو mirrord.msi من صفحة الإصدارات الرسمية على GitHub. بدلاً من ذلك، يمكنك استخدام مدير الحزم Chocolatey مع علامة الإصدار التجريبي.",
+          "limitations": "يتطلب ملف إعدادات صالح للوصول إلى واجهة برمجة تطبيقات Kubernetes وصلاحيات حاوية محددة مثل CAP_NET_ADMIN لإعادة توجيه حركة المرور الشبكية."
+        }
+      }
     },
     {
       "id": "tw93/MiaoYan",
@@ -1177,7 +1357,37 @@
       "score": 81.011,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/tw93/MiaoYan/main/Resources/app.icon/Assets/43.png",
+      "copy": {
+        "en": {
+          "title": "MiaoYan Download & Desktop Guide | NEXDO",
+          "meta_description": "Download MiaoYan for macOS. A light, native local Markdown notebook built with Swift 6. Review system requirements and installation steps.",
+          "keyword": "MiaoYan Mac download",
+          "summary": "MiaoYan is a light, native Markdown notebook designed for Mac, iPhone, and iPad. It operates on a local-first approach, storing notes as Markdown files in a folder chosen by the user without data collection. Built with Swift 6, it offers a three-column interface, split preview mode, and support for LaTeX, Mermaid, and local folder synchronization.",
+          "benefits": "Provides a native Swift implementation that avoids heavy web wrappers for local Markdown editing. Supports local file organization and custom synchronization paths using iCloud Drive or Nutstore.",
+          "install": "Download the software from the official Mac App Store or the release repository on GitHub. Alternatively, install the open-source Mac app via Homebrew using the command brew install --cask miaoyan.",
+          "limitations": "Requires macOS 12.0 or higher. The application does not handle cloud-drive account logins directly, relying instead on external client applications or iCloud for cross-device synchronization."
+        },
+        "fr": {
+          "title": "Télécharger MiaoYan pour Mac | Guide et Installation",
+          "meta_description": "Téléchargez MiaoYan sur macOS. Un carnet de notes Markdown natif et léger conçu en Swift 6. Consultez les étapes d'installation.",
+          "keyword": "MiaoYan macOS",
+          "summary": "MiaoYan est un carnet de notes Markdown léger et natif pour macOS, iPhone et iPad. Il fonctionne selon un principe local-first, enregistrant les notes sous forme de fichiers Markdown dans un dossier sélectionné par l'utilisateur. Construit avec Swift 6, il propose une interface à trois colonnes, un mode d'aperçu partagé et des outils de mise en forme intégrés.",
+          "benefits": "Offre une application native légère sans structure web lourde pour la gestion de notes textuelles. Permet de stocker et de synchroniser les dossiers locaux via des services externes comme iCloud Drive.",
+          "install": "Téléchargez l'application depuis l'App Store officiel ou le dépôt GitHub. Il est également possible d'installer la version Mac open-source via Homebrew avec la commande brew install --cask miaoyan.",
+          "limitations": "Nécessite macOS 12.0 ou une version ultérieure. L'application ne gère pas directement les identifiants de stockage cloud et dépend des clients externes pour la synchronisation."
+        },
+        "ar": {
+          "title": "تحميل برنامج MiaoYan لنظام ماك |دليل سطح المكتب",
+          "meta_description": "قم بتنزيل MiaoYan لنظام ماك. دفتر ملاحظات Markdown محلي وخفيف ومطور بلغة Swift 6. تعرف على خطوات التثبيت.",
+          "keyword": "تحميل MiaoYan ماك",
+          "summary": "برنامج MiaoYan هو دفتر ملاحظات Markdown محلي وخفيف مصمم لأجهزة ماك وآيفون وآيباد. يعتمد على حفظ الملاحظات كملفات نصية في مجلد محلي يختاره المستخدم دون جمع للبيانات. تم تطوير التطبيق باستخدام لغة Swift 6 لتقديم واجهة من ثلاثة أعمدة مع وضع معاينة مقسمة ودعم لعناصر متنوعة.",
+          "benefits": "يوفر تصميماً محلياً خفيف الوزن بعيداً عن المتصفحات لإدارة نصوص Markdown. يتيح تنظيم الملفات محلياً واستخدام خدمات التخزين السحابي مثل iCloud Drive للمزامنة.",
+          "install": "يمكن الحصول على التطبيق من متجر تطبيقات ماك الرسمي أو عبر مستودع GitHub. كما يمكن تثبيت نسخة ماك المفتوحة المصدر عبر أداة Homebrew باستخدام الأمر brew install --cask miaoyan.",
+          "limitations": "يتطلب تشغيل البرنامج نظام macOS 12.0 أو أحدث. لا يدعم التطبيق تسجيل الدخول المباشر لحسابات التخزين السحابي ويعتمد على العملاء الخارجيين للمزامنة."
+        }
+      }
     },
     {
       "id": "TableProApp/TablePro",
@@ -1219,7 +1429,37 @@
       "score": 80.696,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/TableProApp/TablePro/main/.github/assets/logo.png",
+      "copy": {
+        "en": {
+          "title": "TablePro Download & Desktop Guide | NEXDO",
+          "meta_description": "Download TablePro for macOS and Linux. Open-source native database client to browse data, write queries, and edit SQL and NoSQL databases.",
+          "keyword": "TablePro database client",
+          "summary": "TablePro is a free, open-source native database client designed for macOS, Linux, iPhone, and iPad. It allows users to browse data, write queries, and edit rows across multiple SQL and NoSQL database engines. The desktop application is built with native frameworks on supported platforms to provide an alternative database management tool.",
+          "benefits": "Provides a native multi-database interface for managing various database engines without using heavy cross-platform runtimes. Includes built-in support for query editing, data browsing, and connection security features like SSH tunnels.",
+          "install": "On macOS, you can install the application using Homebrew with the command brew install --cask tablepro. Alternatively, download the latest release asset directly from the official GitHub releases page.",
+          "limitations": "Supported databases and features differ by platform, and Windows builds are still in development without a released app yet."
+        },
+        "fr": {
+          "title": "Télécharger TablePro et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez TablePro pour macOS et Linux. Client de base de données natif et open source pour parcourir les données et exécuter des requêtes.",
+          "keyword": "client de base de données TablePro",
+          "summary": "TablePro est un client de base de données natif, gratuit et open source, conçu pour macOS, Linux, iPhone et iPad. Il permet de parcourir des données, d'écrire des requêtes et de modifier des lignes dans divers moteurs de bases de données SQL et NoSQL. L'application utilise des frameworks natifs sur les plateformes prises en charge pour offrir une interface de gestion.",
+          "benefits": "Offre une interface multi-bases de données native pour gérer différents moteurs sans recourir à des environnements lourds. Intègre des fonctionnalités de modification de requêtes, d'exploration de données et de prise en charge des tunnels SSH.",
+          "install": "Sur macOS, vous pouvez installer l'application via Homebrew en exécutant brew install --cask tablepro. Vous pouvez également récupérer le fichier DMG directement depuis la page officielle des versions sur GitHub.",
+          "limitations": "Les bases de données prises en charge varient selon la plateforme et les versions pour Windows sont encore en cours de développement."
+        },
+        "ar": {
+          "title": "تحميل برنامج TablePro ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل TablePro لأنظمة macOS وLinux. عميل قاعدة بيانات أصلي ومفتوح المصدر لتصفح البيانات وكتابة الاستعلامات.",
+          "keyword": "عميل قاعدة بيانات TablePro",
+          "summary": "برنامج TablePro هو عميل قاعدة بيانات أصلي مجاني ومفتوح المصدر مصمم لأنظمة macOS وLinux وiPhone وiPad. يتيح للمستخدمين تصفح البيانات، وكتابة الاستعلامات، وتحرير الصفوف عبر محركات قواعد بيانات SQL وNoSQL متعددة. تعتمد التطبيقات على أطر عمل أصلية لكل منصة مدعومة لتوفير أداة إدارة بديلة.",
+          "benefits": "يوفر واجهة أصلية متعددة قواعد البيانات لإدارة محركات مختلفة دون استخدام بيئات تشغيل ثقيلة. يتضمن ميزات مدمجة لتحرير الاستعلامات وتصفح البيانات وتأمين الاتصالات عبر أنفاق SSH.",
+          "install": "على نظام macOS، يمكنك تثبيت التطبيق باستخدام Homebrew عبر الأمر brew install --cask tablepro. بدلاً من ذلك، يمكنك تنزيل ملف الإصدار مباشرة من صفحة الإصدارات الرسمية على GitHub.",
+          "limitations": "تختلف قواعد البيانات المدعومة والميزات حسب المنصة، ولا تزال إصدارات نظام Windows قيد التطوير بدون إصدار رسمي حتى الآن."
+        }
+      }
     },
     {
       "id": "pomerium/pomerium",
@@ -1255,7 +1495,37 @@
       "score": 80.614,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/pomerium/pomerium/main/.github/logo.png",
+      "copy": {
+        "en": {
+          "title": "pomerium Download & Desktop Guide | NEXDO",
+          "meta_description": "Download pomerium, an identity and context-aware access proxy. Get installation steps, system packages, and licensing details from the official repository.",
+          "keyword": "pomerium access proxy",
+          "summary": "Pomerium is an identity and context-aware reverse proxy designed to secure connections to internal web applications and services. It provides clientless access alternatives to traditional networks by handling verification and auditing tasks. The software is distributed under the Apache-2.0 license for source code alongside specific community license terms for official binary packages.",
+          "benefits": "It establishes secure connections to internal web applications and services without requiring a traditional corporate VPN. The proxy integrates identity and context data to manage access to organizational resources.",
+          "install": "Download the appropriate package such as the deb or rpm binaries directly from the official GitHub releases page. Ensure you review the applicable community licensing terms associated with official builds before deployment.",
+          "limitations": "Official builds may be subject to specific community license terms rather than standard source code terms. Users must carefully verify compatibility with their target architecture before installation."
+        },
+        "fr": {
+          "title": "pomerium Télécharger et Guide | NEXDO",
+          "meta_description": "Téléchargez pomerium, un proxy d'accès contextuel et d'identité. Consultez les instructions d'installation et les paquets officiels.",
+          "keyword": "pomerium proxy d'accès",
+          "summary": "Pomerium est un proxy inverse sensible à l'identité et au contexte, conçu pour sécuriser les connexions aux applications Web internes. Il permet d'établir des connexions sécurisées sans recourir à un réseau virtuel privé d'entreprise traditionnel. Le code source est mis à disposition sous licence Apache-2.0, tandis que les paquets officiels disposent de conditions de licence communautaire spécifiques.",
+          "benefits": "Il permet de connecter les utilisateurs aux applications internes sans passer par un VPN d'entreprise classique. L'outil intègre des vérifications continues pour structurer l'accès aux services.",
+          "install": "Téléchargez les paquets de distribution compatibles, tels que les formats deb ou rpm, directement depuis la page des versions officielles sur GitHub. Suivez les instructions de la documentation pour configurer correctement le proxy sur votre système.",
+          "limitations": "Les versions officielles publiées peuvent être soumises à des termes de licence communautaire distincts du code source. Une vérification attentive des prérequis d'architecture est nécessaire."
+        },
+        "ar": {
+          "title": "تنزيل pomerium ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل pomerium، وهو وكيل وصول مدرك للهوية والسياق. احصل على خطوات التثبيت وتفاصيل الترخيص من المستودع الرسمي.",
+          "keyword": "pomerium وكيل الوصول",
+          "summary": "بوميريوم (pomerium) هو وكيل عكسي مدرك للهوية والسياق مصمم لتأمين الاتصالات بتطبيقات الويب الداخلية والخدمات الأخرى. يتيح إنشاء اتصالات آمنة لتطبيقات الويب دون الحاجة إلى شبكة افتراضية خاصة تقليدية للشركات. يتوفر كود المصدر بموجب ترخيص Apache-2.0 بينما تخضع الحزم الرسمية المنشورة لشروط ترخيص مجتمعية محددة.",
+          "benefits": "يوفر وسيلة لربط المستخدمين بالخدمات الداخلية دون الاعتماد على شبكة VPN الخاصة بالشركات التقليدية. يدمج بيانات السياق والهوية للمساعدة في إدارة الوصول إلى موارد المؤسسة.",
+          "install": "قم بتنزيل الحزم المتوافقة مثل ملفات deb أو rpm مباشرة من صفحة الإصدارات الرسمية على جيت هب. تأكد من مراجعة شروط الترخيص المجتمعي المطبقة على الإصدارات الرسمية قبل البدء.",
+          "limitations": "قد تخضع الإصدارات الرسمية والجاهزة لشروط ترخيص مجتمعية تختلف عن شروط كود المصدر الأساسي. يجب التحقق من توافق الحزمة مع البنية المعمارية للنظام المستهدف بدقة."
+        }
+      }
     },
     {
       "id": "Sylinko/Everywhere",
@@ -1371,7 +1641,37 @@
       "score": 78.906,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/go-musicfox/go-musicfox/master/website/logo.png",
+      "copy": {
+        "en": {
+          "title": "go-musicfox Download & Desktop Guide | NEXDO",
+          "meta_description": "Download go-musicfox, a command-line client for NetEase Cloud Music written in Go. View installation steps, system support, and limitations.",
+          "keyword": "go-musicfox desktop",
+          "summary": "go-musicfox is a command-line client for NetEase Cloud Music written in the Go programming language. It supports various audio quality levels, UnblockNeteaseMusic, Last.fm, MPRIS, and DLNA streaming. Users can interact with the app via system menus and shortcuts depending on their environment.",
+          "benefits": "Provides a lightweight text-based interface for accessing NetEase Cloud Music streams. Includes compatibility options like MPRIS and DLNA casting for diverse desktop environments.",
+          "install": "Retrieve the relevant release binaries or source files directly from the official GitHub releases page. Follow specific package manager instructions or compile manually using Go v1.22 or higher.",
+          "limitations": "Requires familiarity with command-line operations and may involve external audio engine adjustments or dependency configurations depending on the platform."
+        },
+        "fr": {
+          "title": "go-musicfox Download & Desktop Guide | NEXDO",
+          "meta_description": "Téléchargez go-musicfox, un client en ligne de commande pour NetEase Cloud Music écrit en Go. Consultez les étapes d'installation et les limites.",
+          "keyword": "go-musicfox bureau",
+          "summary": "go-musicfox est un client en ligne de commande pour NetEase Cloud Music développé en Go. Il prend en charge différents niveaux de qualité audio, UnblockNeteaseMusic, Last.fm, MPRIS ainsi que la diffusion DLNA. L'outil s'intègre avec certaines réponses interactives du système et de macOS.",
+          "benefits": "Offre une interface textuelle légère pour interagir avec les services de lecture musicale. Prend en charge des fonctionnalités additionnelles comme le scrobble Last.fm et la diffusion DLNA.",
+          "install": "Téléchargez les fichiers exécutables ou les packages correspondants directement depuis la page officielle des versions GitHub. Suivez les instructions spécifiques à votre gestionnaire de paquets ou compilez le code source avec Go v1.22 ou supérieur.",
+          "limitations": "Nécessite des compétences en ligne de commande et peut requérir des ajustements de dépendances ou de moteurs audio selon le système d'exploitation."
+        },
+        "ar": {
+          "title": "go-musicfox Download & Desktop Guide | NEXDO",
+          "meta_description": "قم بتنزيل go-musicfox، وهو عميل سطر命令 لـ NetEase Cloud Music مكتوب بلغة Go. اطلع على خطوات التثبيت والقيود التقنية.",
+          "keyword": "go-musicfox سطح المكتب",
+          "summary": "برنامج go-musicfox هو عميل سطر أوامر مخصص لخدمة NetEase Cloud Music ومكتوب بلغة البرمجة Go. يدعم مستويات مختلفة جودة الصوت، وUnblockNeteaseMusic، وLast.fm، وMPRIS، والبث عبر DLNA. يتيح للمستخدمين التفاعل مع النظام عبر اختصارات وقوائم مخصصة.",
+          "benefits": "يقدم واجهة نصية خفيفة الوزن للوصول إلى خدمات الموسيقى بسطر الأوامر. يدعم التكامل مع خيارات التشغيل الحديثة والبث وتكامل النظام.",
+          "install": "قم بتنزيل الملفات الثنائية الحزمة المناسبة مباشرة من صفحة الإصدارات الرسمية على GitHub. اتبع تعليمات مدير الحزم الخاص بنظامك أو قم بالترجمة اليدوية باستخدام إصدار Go v1.22 أو أعلى.",
+          "limitations": "يتطلب معرفة باستخدام واجهة سطر الأوامر وقد يحتاج إلى ضبط بعض التبعيات أو محركات التشغيل الصوتية بحسب النظام المستهدف."
+        }
+      }
     },
     {
       "id": "nimbalyst/nimbalyst",
@@ -6303,12 +6603,25 @@
     "open-codesign",
     "genoffice",
     "super-productivity",
-    "lantern"
+    "lantern",
+    "mullvadvpn-app",
+    "open-knowledge",
+    "throne",
+    "tabularis",
+    "codeg",
+    "mirrord",
+    "miaoyan",
+    "tablepro",
+    "pomerium",
+    "go-musicfox"
   ],
   "failures": {
     "rtk": "No verified app logo in publisher README or repository",
     "vnote": "No verified app logo in publisher README or repository",
-    "kitty": "No verified app logo in publisher README or repository"
+    "kitty": "No verified app logo in publisher README or repository",
+    "app-store-connect-cli": "No verified app logo in publisher README or repository",
+    "everywhere": "No verified app logo in publisher README or repository",
+    "mac-apk": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "submarine": 1,
@@ -6323,7 +6636,20 @@
     "open-codesign": 1,
     "genoffice": 1,
     "super-productivity": 1,
-    "lantern": 1
+    "lantern": 1,
+    "app-store-connect-cli": 2,
+    "mullvadvpn-app": 1,
+    "open-knowledge": 1,
+    "throne": 1,
+    "codeg": 2,
+    "tabularis": 1,
+    "mirrord": 1,
+    "miaoyan": 1,
+    "tablepro": 1,
+    "pomerium": 1,
+    "everywhere": 1,
+    "mac-apk": 1,
+    "go-musicfox": 1
   },
   "target_per_category": 10,
   "available_by_category": {
