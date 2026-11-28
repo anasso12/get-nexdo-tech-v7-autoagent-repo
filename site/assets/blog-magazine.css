@@ -36,3 +36,14 @@ html:not([data-theme="dark"]) .nexdo-blog .blog-category .blog-art{background:tr
 html:not([data-theme="dark"]) .nexdo-blog .blog-category strong,html:not([data-theme="dark"]) .nexdo-blog .blog-category>span:last-child{text-shadow:none;color:#172033}
 html:not([data-theme="dark"]) .nexdo-blog .blog-slider-controls>button{background:#fff;color:#1554c0;border-color:#dce3ec}
 @media(max-width:700px){.nexdo-blog .blog-hero,.nexdo-blog .blog-slide{min-height:210px}.nexdo-blog .blog-hero-copy{padding:20px 15px 48px}.nexdo-blog .blog-hero-copy h2{font-size:clamp(23px,6vw,30px)}.nexdo-blog .blog-hero-art::after,html[dir="rtl"] .nexdo-blog .blog-hero-art::after{background:rgba(247,249,254,.86)}html[data-theme="dark"] .nexdo-blog .blog-hero-art::after,html[data-theme="dark"][dir="rtl"] .nexdo-blog .blog-hero-art::after{background:rgba(16,17,20,.84)}html:not([data-theme="dark"]) .nexdo-blog .blog-category .blog-art{opacity:.28}}
+
+/* Full-bleed editorial hero and theme-aware discovery banner. */
+.nexdo-blog .blog-hero{width:100vw;width:100dvw;max-width:none;margin-inline:calc(50% - 50vw);margin-inline:calc(50% - 50dvw);min-height:clamp(360px,48vw,560px)}
+.nexdo-blog .blog-slide{min-height:clamp(360px,48vw,560px)}
+.nexdo-blog .blog-hero-copy{padding-inline-start:max(24px,calc((100vw - 1200px)/2));width:min(90%,900px)}
+.nexdo-blog .blog-cta{min-height:180px;position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(90deg,#eef4ff 0%,#eef4fff2 42%,#eef4ff55 100%),url('/assets/blog-games-light.svg') center right/cover no-repeat;color:var(--blog-text);padding:clamp(20px,4vw,40px)}
+.nexdo-blog .blog-cta p{color:var(--blog-muted)!important}.nexdo-blog .blog-cta>div{max-width:650px}.nexdo-blog .blog-cta .blog-btn{flex-shrink:0}
+html[data-theme="dark"] .nexdo-blog .blog-cta{background:linear-gradient(90deg,#151619 0%,#151619f2 42%,#15161966 100%),url('/assets/blog-games-dark.svg') center right/cover no-repeat}
+html[dir="rtl"] .nexdo-blog .blog-cta{background:linear-gradient(270deg,#eef4ff 0%,#eef4fff2 42%,#eef4ff55 100%),url('/assets/blog-games-light.svg') center left/cover no-repeat}
+html[data-theme="dark"][dir="rtl"] .nexdo-blog .blog-cta{background:linear-gradient(270deg,#151619 0%,#151619f2 42%,#15161966 100%),url('/assets/blog-games-dark.svg') center left/cover no-repeat}
+@media(max-width:700px){.nexdo-blog .blog-hero,.nexdo-blog .blog-slide{min-height:clamp(320px,95vw,420px)}.nexdo-blog .blog-hero-copy{width:100%;padding:24px 18px 56px}.nexdo-blog .blog-cta{min-height:180px;background-position:center}.nexdo-blog .blog-cta>div{max-width:100%}}
