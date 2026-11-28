@@ -49,7 +49,7 @@ def scoop():
     # Rotate the bounded manifest sample each day so the full catalog is eventually explored.
     if not files:return
     start=sum(ord(c)*i for i,c in enumerate(a.DATE,1))%len(files)
-    for path in (files[start:]+files[:start])[:120]:
+    for path in (files[start:]+files[:start])[:45]:
         try:
             row=read_json('https://raw.githubusercontent.com/ScoopInstaller/Extras/master/'+path)
             if not any(t in str(row.get('description','')).lower() for t in PC_TERMS):continue
@@ -146,3 +146,31 @@ def npm_repositories():
         for row in rows:
             repo=github_repo((row.get('package',{}).get('links') or {}).get('repository'))
             if repo:yield repo
+
+def wordpress_slug(url):
+    p=urlparse(str(url or ''))
+    if p.scheme!='https' or p.hostname not in ('wordpress.org','www.wordpress.org'):return ''
+    m=re.fullmatch(r'/plugins/([a-z0-9-]+)/?',p.path)
+    return m.group(1) if m else ''
+
+def wordpress_seeds():
+    import verticals as v
+    terms=('wordpress-plugin','woocommerce-plugin','wordpress-security','wordpress-seo')
+    for provider in ('GitHub','GitLab'):
+        seen=set()
+        for term in terms:
+            try:
+                if provider=='GitHub':
+                    rows=v.jget('https://api.github.com/search/repositories?'+urlencode({'q':'topic:'+term+' archived:false fork:false','sort':'updated','per_page':50}),v.GHHEAD).get('items',[])
+                    urls=[x.get('homepage') for x in rows]
+                else:
+                    rows=read_json('https://gitlab.com/api/v4/projects?'+urlencode({'search':term,'simple':'true','archived':'false','per_page':50}))
+                    # Only explicitly linked directory identities; no name/slug inference.
+                    urls=[u for x in rows for u in re.findall(r'https://wordpress\.org/plugins/[a-z0-9-]+/?',str(x.get('description') or ''))]
+                for url in urls:
+                    slug=wordpress_slug(url)
+                    if slug and slug not in seen:
+                        seen.add(slug)
+                        yield provider,slug
+            except Exception as exc:print('SOURCE FAILED WordPress',provider,term,str(exc)[:140],flush=True)
+        print('SOURCE WordPress',provider,'explicit directory identities',len(seen),flush=True)
