@@ -17,3 +17,22 @@ html[data-theme="dark"] .nexdo-blog{--blog-bg:#151619;--blog-card:#202125;--blog
 .blog-cta{background:#0d1d37;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px;border-radius:14px}.blog-cta h2{font-size:20px}.blog-cta p{font-size:13px;color:#d2def0!important;margin-top:5px}.blog-articles{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}.blog-full-story{background:var(--blog-card);border:1px solid var(--blog-line);border-radius:12px;padding:20px;scroll-margin-top:110px}.blog-full-story h2{font-size:20px;margin-block:8px}.blog-full-story p{line-height:1.75;margin-bottom:12px;color:var(--blog-muted)!important}.nexdo-blog :is(a,button):focus-visible{outline:2px solid var(--blog-accent);outline-offset:3px}
 @media(max-width:700px){.nexdo-blog{padding-block:10px 24px}.blog-slide{grid-template-columns:1fr;min-height:0}.blog-hero-copy{padding:22px 18px 8px;gap:9px}.blog-hero-copy h2{font-size:25px}.blog-hero-copy p{font-size:13px}.blog-hero-art{min-height:180px;aspect-ratio:16/9;margin-bottom:38px}.blog-hero-art img{object-fit:contain}.blog-trending-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.blog-card-copy{padding:9px}.blog-card h3{font-size:13px}.blog-middle{display:flex;flex-direction:column;gap:0}.blog-categories{order:-1}.blog-category-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.blog-category{min-height:87px;padding:7px;align-items:flex-end;justify-content:center;text-align:center}.blog-category .blog-art{inset:0;opacity:.48}.blog-category strong{font-size:10px;overflow-wrap:anywhere}.blog-category>span:last-child{display:none}.blog-latest-item{grid-template-columns:92px 1fr}.blog-cta{align-items:flex-start;flex-direction:column;padding:18px}.blog-articles{grid-template-columns:1fr}.blog-section>header h2{font-size:17px}}
 @media(prefers-reduced-motion:reduce){.nexdo-blog *{transition:none!important;scroll-behavior:auto!important}}
+
+/* Blog category-style hero and theme-aware category tiles. Shared across locales. */
+.nexdo-blog .blog-hero{background:var(--bg,var(--blog-bg));color:var(--blog-text);border:0;border-radius:0;min-height:260px;box-shadow:none}
+.nexdo-blog .blog-slide{position:relative;display:flex;min-height:260px;align-items:center;isolation:isolate}
+.nexdo-blog .blog-hero-copy{width:min(100%,760px);padding:28px 24px 48px;gap:9px}
+.nexdo-blog .blog-hero-copy h2{font-size:clamp(25px,3vw,40px);color:var(--blog-text)!important}
+.nexdo-blog .blog-hero-copy p,.nexdo-blog .blog-hero-copy .blog-meta{color:var(--blog-muted)!important}
+.nexdo-blog .blog-hero .blog-kicker{color:var(--blog-accent)}
+.nexdo-blog .blog-hero-art{position:absolute;inset:0;height:100%;min-height:0;z-index:-1;background:transparent;margin:0;aspect-ratio:auto}
+.nexdo-blog .blog-hero-art img{object-fit:cover}
+.nexdo-blog .blog-hero-art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(247,249,254,.96),rgba(247,249,254,.85) 45%,rgba(247,249,254,.29))}
+html[dir="rtl"] .nexdo-blog .blog-hero-art::after{background:linear-gradient(270deg,rgba(247,249,254,.96),rgba(247,249,254,.85) 45%,rgba(247,249,254,.29))}
+html[data-theme="dark"] .nexdo-blog .blog-hero-art::after{background:linear-gradient(90deg,rgba(16,17,20,.96),rgba(16,17,20,.85) 45%,rgba(16,17,20,.25))}
+html[data-theme="dark"][dir="rtl"] .nexdo-blog .blog-hero-art::after{background:linear-gradient(270deg,rgba(16,17,20,.96),rgba(16,17,20,.85) 45%,rgba(16,17,20,.25))}
+html:not([data-theme="dark"]) .nexdo-blog .blog-category{background:#e8f0fc;color:#172033!important}
+html:not([data-theme="dark"]) .nexdo-blog .blog-category .blog-art{background:transparent;opacity:.85}
+html:not([data-theme="dark"]) .nexdo-blog .blog-category strong,html:not([data-theme="dark"]) .nexdo-blog .blog-category>span:last-child{text-shadow:none;color:#172033}
+html:not([data-theme="dark"]) .nexdo-blog .blog-slider-controls>button{background:#fff;color:#1554c0;border-color:#dce3ec}
+@media(max-width:700px){.nexdo-blog .blog-hero,.nexdo-blog .blog-slide{min-height:210px}.nexdo-blog .blog-hero-copy{padding:20px 15px 48px}.nexdo-blog .blog-hero-copy h2{font-size:clamp(23px,6vw,30px)}.nexdo-blog .blog-hero-art::after,html[dir="rtl"] .nexdo-blog .blog-hero-art::after{background:rgba(247,249,254,.86)}html[data-theme="dark"] .nexdo-blog .blog-hero-art::after,html[data-theme="dark"][dir="rtl"] .nexdo-blog .blog-hero-art::after{background:rgba(16,17,20,.84)}html:not([data-theme="dark"]) .nexdo-blog .blog-category .blog-art{opacity:.28}}
