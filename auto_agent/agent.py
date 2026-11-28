@@ -128,13 +128,21 @@ def discover():
     # Search additional category-specific upstream repositories if general searches run short.
     queries += [f'topic:{topic} stars:>=350 pushed:>{since}' for topic in ('antivirus','vpn','encryption','password-manager','task-manager','calendar','markdown-editor','photo-editor','audio-editor','screen-recorder','file-manager','backup','terminal','database-client','git-client','api-client')]
     trends=gather_trends(); candidates=[]; seen=set(); existing=known_slugs()
-    for q in queries:
-        try:
-            url='https://api.github.com/search/repositories?'+urllib.parse.urlencode({'q':q,'sort':'updated','order':'desc','per_page':70})
-            data=getjson(url)
-        except Exception as e:
-            print('WARN GitHub search: '+str(e)[:200],file=sys.stderr);continue
-        for r in data.get('items',[]):
+    def discovery_batches():
+        for q in queries:
+            try:
+                url='https://api.github.com/search/repositories?'+urllib.parse.urlencode({'q':q,'sort':'updated','order':'desc','per_page':70})
+                yield 'GitHub',getjson(url).get('items',[])
+            except Exception as e:
+                print('WARN GitHub search: '+str(e)[:200],file=sys.stderr)
+        from source_discovery import pc_repositories
+        for provider,repo in pc_repositories():
+            if repo.lower() in seen:continue
+            try:
+                yield provider,[getjson('https://api.github.com/repos/'+repo)]
+            except Exception as exc:print('SOURCE FAILED',provider,repo,str(exc)[:140],flush=True)
+    for provider,rows in discovery_batches():
+        for r in rows:
             rid=r.get('full_name','')
             nm=r.get('name','')
             slug=slugify(nm)
@@ -171,7 +179,7 @@ def discover():
                 'assets':assets[:8],'repo_url':r['html_url'],
                 'release_url':latest.get('html_url',r['html_url']+'/releases'),
                 'topics':r.get('topics',[])[:20],'category':category(r),
-                'score':round(score,3),'trends':hits, 'selected_date':DATE,'default_branch':r.get('default_branch','main')})
+                'score':round(score,3),'trends':hits, 'selected_date':DATE,'discovery_source':provider,'default_branch':r.get('default_branch','main')})
             if all(sum(x['category']==cat for x in candidates)>=DAILY_PER_CATEGORY*4 for cat in CATS):break
         if all(sum(x['category']==cat for x in candidates)>=DAILY_PER_CATEGORY*4 for cat in CATS):break
     from category_sources import flathub_pc,snapcraft_pc
@@ -180,7 +188,7 @@ def discover():
     if any(sum(x['category']==cat for x in candidates)<DAILY_PER_CATEGORY*4 for cat in CATS):
         candidates.extend(snapcraft_pc(existing|{x['slug'] for x in candidates}))
     candidates.sort(key=lambda x:-x['score'])
-    return candidates, {'rss_items':len(trends),'checked_on':DATE,'source':'Google Trends RSS / GitHub / Flathub / Snap Store'}
+    return candidates, {'rss_items':len(trends),'checked_on':DATE,'source':'Google Trends RSS / GitHub / Homebrew / AUR / Flathub / Snap Store'}
 
 def gemini(prompt,max_tokens=7000):
     key=os.environ.get('GEMINI_API_KEY')
