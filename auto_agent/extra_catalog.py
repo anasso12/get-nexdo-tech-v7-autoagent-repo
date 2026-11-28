@@ -25,13 +25,19 @@ def candidates(kind,existing):
         terms=TOPICS[kind]
         queries=[('topic:'+t,sort) for t in terms for sort in ('updated','stars')]
         queries += [(t+' in:name,description','updated') for t in terms]
-        for query,sort in queries:
-            try:data=v.jget('https://api.github.com/search/repositories?'+urlencode({'q':query+' archived:false fork:false stars:>=10','sort':sort,'order':'desc','per_page':50}),v.GHHEAD)
-            except Exception as ex:
-                print('WARN GitHub discovery',kind,query,str(ex)[:150]);continue
-            for r in data.get('items',[]):
+        def batches():
+            for query,sort in queries:
+                try:yield 'GitHub',v.jget('https://api.github.com/search/repositories?'+urlencode({'q':query+' archived:false fork:false stars:>=10','sort':sort,'order':'desc','per_page':50}),v.GHHEAD).get('items',[])
+                except Exception as ex:print('WARN GitHub discovery',kind,query,str(ex)[:150])
+            if kind=='mcp':
+                from source_discovery import npm_repositories,run
+                for repo in list(dict.fromkeys(run('npm MCP discovery',npm_repositories)))[:60]:
+                    try:yield 'npm',[v.jget('https://api.github.com/repos/'+repo,v.GHHEAD)]
+                    except Exception as ex:print('SOURCE FAILED npm',repo,str(ex)[:140],flush=True)
+        for provider,rows in batches():
+            for r in rows:
                 full=r.get('full_name','');name=r.get('name','');desc=r.get('description') or '';aid='github-'+str(r.get('id'))
-                if aid in seen or not re.fullmatch(r'[\w.-]+/[\w.-]+',full) or len(desc)<35 or v.BLOCK.search(name+' '+desc):continue
+                if r.get('archived') or r.get('fork') or r.get('disabled') or int(r.get('stargazers_count') or 0)<10 or aid in seen or not re.fullmatch(r'[\w.-]+/[\w.-]+',full) or len(desc)<35 or v.BLOCK.search(name+' '+desc):continue
                 if kind=='mcp' and not re.search(r'mcp|model context protocol',name+' '+desc,re.I):continue
                 if kind=='browser-extensions' and not re.search(r'extension|add.?on',name+' '+desc,re.I):continue
                 if kind=='tv-apps':
@@ -40,7 +46,7 @@ def candidates(kind,existing):
                     if not re.search(r'player|stream|media|app|client|remote|launcher| television|tv',name+' '+desc,re.I):continue
                     if re.search(r'pirat|crack|free paid|unlicensed|iptv.*(?:playlist|m3u)|(?:playlist|m3u).*iptv',evidence,re.I):continue
                 seen.add(aid);url='https://github.com/'+full
-                out.append(dict(id=aid,slug=v.slug(full)+'-'+str(r['id']),name=name,description=desc,publisher=full.split('/')[0],platform={'ai-tools':'Project / see requirements','mcp':'MCP / see setup','browser-extensions':'Browser / see compatibility','tv-apps':'TV / see publisher compatibility'}[kind],source='GitHub',source_url=url,url=url,source_type='github_project',image=(r.get('owner') or {}).get('avatar_url',''),homepage=r.get('homepage') or '',image_kind='publisher_avatar',category=kind,discovered_at=v.DATE,kind=kind,stars=int(r.get('stargazers_count') or 0),score=math.log10(1+int(r.get('stargazers_count') or 0))))
+                out.append(dict(id=aid,slug=v.slug(full)+'-'+str(r['id']),name=name,description=desc,publisher=full.split('/')[0],platform={'ai-tools':'Project / see requirements','mcp':'MCP / see setup','browser-extensions':'Browser / see compatibility','tv-apps':'TV / see publisher compatibility'}[kind],source='GitHub',discovery_source=provider,source_url=url,url=url,source_type='github_project',image=(r.get('owner') or {}).get('avatar_url',''),homepage=r.get('homepage') or '',image_kind='publisher_avatar',category=kind,discovered_at=v.DATE,kind=kind,stars=int(r.get('stargazers_count') or 0),score=math.log10(1+int(r.get('stargazers_count') or 0))))
     from category_sources import firefox,registry,huggingface,apple_tv_apps,google_tv_apps
     alternate={'browser-extensions':firefox,'mcp':registry,'ai-tools':huggingface,'tv-apps':apple_tv_apps}.get(kind)
     if alternate:
@@ -52,6 +58,9 @@ def candidates(kind,existing):
         from independent_sources import apkpure_candidates
         try:out.extend(apkpure_candidates(seen|{a['id'] for a in out},kind='tv-apps',tv=True))
         except Exception as ex:print('WARN APKPure TV fallback',str(ex)[:150])
+        if len(out)<60:
+            from source_discovery import android_candidates,run
+            out.extend(run('TV app catalog fallback',lambda:android_candidates(seen|{a['id'] for a in out},kind='tv-apps',tv=True)))
     return sorted(out,key=lambda a:a['score'],reverse=True)
 def quota():
     for kind in v.EXTRA_KINDS:
