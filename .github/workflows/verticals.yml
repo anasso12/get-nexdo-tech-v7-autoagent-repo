@@ -2,7 +2,7 @@ name: NEXDO — Daily Mobile, Games and Tools
 
 on:
   push:
-    paths: ['auto_agent/extra_catalog.py', 'auto_agent/independent_sources.py', 'auto_agent/category_sources.py', 'auto_agent/game_platforms.py', 'auto_agent/verticals.py', 'auto_agent/normalize_site.py', '.github/workflows/verticals.yml', 'site/assets/site.css', 'site/assets/verticals.css', 'site/assets/mobile-nav.js', 'site/assets/download-gate.js', 'site/assets/locker-continue.js', 'site/assets/locker.css', 'site/assets/site.js', 'site/assets/verticals.js', 'site/assets/downloads-v4.js', 'site/locker.html', 'site/fr/locker.html', 'site/ar/locker.html', 'tests/verify-navigation-locker.cjs']
+    paths: ['auto_agent/source_discovery.py', 'auto_agent/extra_catalog.py', 'auto_agent/independent_sources.py', 'auto_agent/category_sources.py', 'auto_agent/game_platforms.py', 'auto_agent/verticals.py', 'auto_agent/normalize_site.py', '.github/workflows/verticals.yml', 'site/assets/site.css', 'site/assets/verticals.css', 'site/assets/mobile-nav.js', 'site/assets/download-gate.js', 'site/assets/locker-continue.js', 'site/assets/locker.css', 'site/assets/site.js', 'site/assets/verticals.js', 'site/assets/downloads-v4.js', 'site/locker.html', 'site/fr/locker.html', 'site/ar/locker.html', 'tests/verify-navigation-locker.cjs']
   workflow_dispatch:
     inputs:
       mode:
@@ -29,6 +29,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      APPBRAIN_API_KEY: ${{ secrets.APPBRAIN_API_KEY }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

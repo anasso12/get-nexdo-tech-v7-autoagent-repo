@@ -1,7 +1,11 @@
 """Additional catalog discovery, with canonical validation in the existing publisher.
 Discovery providers do not override licensing, artwork, platform, or quality rules.
 """
-import json,re
+import json,re,os
+from pathlib import Path
+from datetime import datetime,timezone
+from urllib.error import HTTPError
+from urllib.request import Request,urlopen
 from urllib.parse import urlencode,urlparse,parse_qs
 from bs4 import BeautifulSoup
 from independent_sources import fetch,structured
@@ -78,19 +82,72 @@ def package_ids(url,host):
                 yield part
                 break
 
+def appbrain_seeds(kind,terms):
+    """Use the documented search API, not the protected HTML website.
+    One ten-result request per category per UTC day; persist only package IDs.
+    Never log the authenticated URL or response body.
+    """
+    key=os.environ.get('APPBRAIN_API_KEY','').strip()
+    if not key:
+        print('SOURCE SKIPPED AppBrain: APPBRAIN_API_KEY not configured',flush=True)
+        return []
+    today=datetime.now(timezone.utc).date()
+    path=Path(__file__).resolve().parent/'state'/('appbrain-'+today.strftime('%Y-%m')+'.json')
+    try:
+        cache=json.loads(path.read_text()) if path.exists() else {}
+        if not isinstance(cache,dict):raise ValueError()
+    except (OSError,ValueError):
+        print('SOURCE SKIPPED AppBrain: cannot read usage ledger safely',flush=True)
+        return []
+    slot=today.isoformat()+'|'+kind
+    if slot in cache:
+        return cache[slot].get('packages',[])
+    # Four category slots per day, maximum 496 estimated credits in 31 days.
+    # Charge attempted calls conservatively, even when the service errors.
+    if len(cache)*4+4>500:
+        print('SOURCE SKIPPED AppBrain: monthly local credit cap reached',flush=True)
+        return []
+    if any(k.startswith(today.isoformat()+'|') and row.get('status') in ('HTTP 401','HTTP 403','HTTP 429') for k,row in cache.items()):
+        print('SOURCE SKIPPED AppBrain: auth or rate limit already reported today',flush=True)
+        return []
+    def save():
+        path.parent.mkdir(parents=True,exist_ok=True)
+        tmp=path.with_suffix('.tmp')
+        tmp.write_text(json.dumps(cache,indent=2),encoding='utf-8')
+        tmp.replace(path)
+    cache[slot]={'packages':[],'status':'attempted'}
+    save()
+    params={'apikey':key,'query':terms[(today.day-1)%len(terms)],'platform':'ANDROID','limit':10,'offset':((today.day-1)//len(terms))*10}
+    url='https://api.appbrain.com/v2/info/search?'+urlencode(params)
+    try:
+        req=Request(url,headers={'Accept':'application/json','User-Agent':'NEXDO-Catalog/1.0'})
+        with urlopen(req,timeout=20) as response:
+            payload=json.load(response)
+        ids=list(dict.fromkeys(row['package'] for row in payload.get('apps',[]) if isinstance(row,dict) and re.fullmatch(r'[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+',str(row.get('package','')))))
+        cache[slot]={'packages':ids[:10],'status':'ok'}
+        print('SOURCE AppBrain API',kind,'package candidates',len(ids),flush=True)
+    except HTTPError as exc:
+        cache[slot]['status']='HTTP '+str(exc.code)
+        print('SOURCE FAILED AppBrain API',kind,'HTTP',exc.code,flush=True)
+    except Exception as exc:
+        cache[slot]['status']=type(exc).__name__
+        print('SOURCE FAILED AppBrain API',kind,type(exc).__name__,flush=True)
+    save()
+    return cache[slot]['packages']
+
 def android_seeds(kind):
     terms=('AI chatbot','AI assistant','AI voice assistant') if kind=='mobile' else ('puzzle game','racing game','arcade game') if kind=='games' else ('android tv games','tv racing games','tv arcade games') if kind=='tv-games' else ('android tv','google tv','tv media player')
-    for label,base,hosts in [
-        ('F-Droid','https://search.f-droid.org/?',{'f-droid.org','search.f-droid.org','www.f-droid.org'}),
-        ('AppBrain','https://www.appbrain.com/search?',{'appbrain.com','www.appbrain.com'})]:
-        found=set()
-        for term in terms:
-            for ident in run(label+' '+term,lambda:package_ids(base+urlencode({'q':term}),hosts)):
-                if ident not in found:
-                    found.add(ident)
-                    yield label,ident
-                if len(found)>=45:break
+    found=set()
+    for ident in appbrain_seeds(kind,terms):
+        found.add(ident)
+        yield 'AppBrain API',ident
+    for term in terms:
+        for ident in run('F-Droid '+term,lambda:package_ids('https://search.f-droid.org/?'+urlencode({'q':term}),{'f-droid.org','search.f-droid.org','www.f-droid.org'})):
+            if ident not in found:
+                found.add(ident)
+                yield 'F-Droid',ident
             if len(found)>=45:break
+        if len(found)>=45:break
 
 def android_candidates(existing,kind='mobile',tv=False):
     import verticals as v
