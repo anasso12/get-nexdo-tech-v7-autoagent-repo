@@ -9133,5 +9133,672 @@
         "limitations": "قد يتطلب التثبيت التعامل مع حزم الأنظمة المختلفة، كما يخلو من خيارات التكوين اليدوي المتقدمة للبروتوكولات في الواجهة الأساسية."
       }
     }
+  },
+  {
+    "id": "brainboxdotcc/DPP",
+    "slug": "dpp",
+    "name": "DPP",
+    "description": "C++ Discord API Bot Library - D++ is Lightweight and scalable for small and huge bots!",
+    "stars": 1401,
+    "last_release": "2026-11-23T17:42:37Z",
+    "last_push": "2026-11-23T17:49:15Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "libdpp-10.1.7-linux-i386.deb",
+      "libdpp-10.1.7-linux-i386.rpm",
+      "libdpp-10.1.7-linux-rpi-arm6.deb",
+      "libdpp-10.1.7-linux-rpi-arm6.rpm",
+      "libdpp-10.1.7-linux-rpi-arm64.deb",
+      "libdpp-10.1.7-linux-rpi-arm64.rpm",
+      "libdpp-10.1.7-linux-rpi-arm7hf.deb",
+      "libdpp-10.1.7-linux-rpi-arm7hf.rpm"
+    ],
+    "repo_url": "https://github.com/brainboxdotcc/DPP",
+    "release_url": "https://github.com/brainboxdotcc/DPP/releases/tag/v10.1.7",
+    "topics": [
+      "api",
+      "api-client",
+      "api-wrapper",
+      "cpp",
+      "discord",
+      "discord-api",
+      "discord-api-v10",
+      "discord-api-wrapper",
+      "discord-bot",
+      "docker",
+      "dpp",
+      "etf",
+      "hacktoberfest",
+      "json",
+      "library",
+      "linux",
+      "osx",
+      "ssl",
+      "websocket",
+      "windows"
+    ],
+    "category": "Utilities",
+    "score": 69.207,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/brainboxdotcc/DPP/master/docpages/DPP-markdown-logo.png",
+    "copy": {
+      "en": {
+        "title": "DPP Download & Desktop Guide | NEXDO",
+        "meta_description": "Download DPP version 10.1.7, a lightweight C++ Discord API bot library. Review installation steps, system compatibility, and constraints.",
+        "keyword": "DPP C++ Discord library download",
+        "summary": "DPP is a lightweight and scalable C++ library designed for building Discord bots with a minimal memory footprint. It supports Discord API v10, sharding, clustering, and optimized ETF websocket throughput. Developers can use prebuilt packages for Linux and Raspberry Pi or build from source.",
+        "benefits": "Provides an efficient caching system for guilds, channels, and users while supporting audio features and slash commands. Maintains low resource consumption even when managing large volumes of data across multiple servers.",
+        "install": "Obtain the official libdpp package assets directly from the GitHub repository release page. Follow the instructions provided in the official documentation to set up the library for your environment.",
+        "limitations": "Operating systems past their end-of-life provider support receive no active maintenance or compatibility updates. Nightly builds and experimental features may require additional configuration steps."
+      },
+      "fr": {
+        "title": "Télécharger DPP & Guide | NEXDO",
+        "meta_description": "Téléchargez DPP version 10.1.7, une bibliothèque C++ légère pour l'API Discord. Consultez les étapes d'installation et les limites.",
+        "keyword": "télécharger DPP bibliothèque Discord C++",
+        "summary": "DPP est une bibliothèque C++ légère et évolutive conçue pour créer des bots Discord avec une empreinte mémoire minimale. Elle prend en charge l'API Discord v10, le sharding, le clustering et le débit websocket ETF optimisé. Les développeurs peuvent utiliser des packages précompilés pour Linux et Raspberry Pi ou compiler à partir du code source.",
+        "benefits": "Offre un système de mise en cache efficace pour les serveurs, les canaux et les utilisateurs tout en prenant en charge les commandes slash et l'audio. Maintient une faible consommation de ressources lors de la gestion de grands volumes de données.",
+        "install": "Récupérez les fichiers de package libdpp officiels directement depuis la page des versions du dépôt GitHub. Suivez les consignes de la documentation officielle pour intégrer la bibliothèque à votre environnement.",
+        "limitations": "Les systèmes d'exploitation ayant dépassé leur fin de vie ne bénéficient d'aucun support ni de mises à jour de compatibilité. Les versions nocturnes et les fonctionnalités expérimentales peuvent nécessiter des configurations supplémentaires."
+      },
+      "ar": {
+        "title": "تحميل برنامج DPP ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتحميل مكتبة DPP الإصدار 10.1.7 المخصصة لبوتات ديستورد بلغة C++. اطلع على خطوات التثبيت والمتطلبات والقيود.",
+        "keyword": "تحميل مكتبة DPP للبوتات",
+        "summary": "مكتبة DPP هي مكتبة C++ خفيفة الوزن وقابلة للتطوير مصممة لبناء بوتات ديستورد ببصمة ذاكرة صغيرة جداً. تدعم المكتبة واجهة برمجة تطبيقات Discord v10، ونظام التقطيع، والتجميع، وتدفق websocket المحسن. يمكن للمطورين استخدام الحزم الجاهزة لنظام Linux و Raspberry Pi أو البناء من المصدر.",
+        "benefits": "توفر نظام تخزين مؤقت فعال للخوادم والقنوات والمستخدمين مع دعم الأوامر المائلة والميزات الصوتية. تحافظ على استهلاك منخفض للموارد حتى عند التعامل مع كميات كبيرة من البيانات عبر خوادم متعددة.",
+        "install": "احصل على حزم مكتبة libdpp الرسمية مباشرة من صفحة الإصدارات في مستودع GitHub. اتبع الإرشادات الواردة في الوثائق الرسمية لإعداد المكتبة في بيئة العمل الخاصة بك.",
+        "limitations": "أنظمة التشغيل التي تجاوزت فترة دعمها الرسمي لا تحصل على أي تحديثات توافقية أو صيانة. قد تتطلب الإصدارات الليلية والميزات التجريبية خطوات إعداد إضافية."
+      }
+    }
+  },
+  {
+    "id": "helixnow/deep-student",
+    "slug": "deep-student",
+    "name": "deep-student",
+    "description": "An open-source, local-first AI learning workbench",
+    "stars": 453,
+    "last_release": "2026-11-28T01:52:12Z",
+    "last_push": "2026-11-27T19:46:08Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "Deep.Student_0.20.12_aarch64.dmg",
+      "Deep.Student_0.20.12_amd64.deb",
+      "Deep.Student_0.20.12_x64-setup.exe",
+      "Deep.Student_0.20.12_x86_64.AppImage",
+      "Deep.Student_0.20.12_x86_64.dmg"
+    ],
+    "repo_url": "https://github.com/helixnow/deep-student",
+    "release_url": "https://github.com/helixnow/deep-student/releases/tag/v0.20.12",
+    "topics": [
+      "ai-agent",
+      "anki",
+      "desktop-app",
+      "education",
+      "electron",
+      "flashcards",
+      "fsrs",
+      "learning",
+      "llm",
+      "local-first",
+      "mindmap",
+      "rag",
+      "spaced-repetition",
+      "typescript"
+    ],
+    "category": "Utilities",
+    "score": 68.873,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/helixnow/deep-student/main/public/app-icon.png",
+    "copy": {
+      "en": {
+        "title": "deep-student Download & Desktop Guide | NEXDO",
+        "meta_description": "Download deep-student, an open-source, local-first AI learning workbench integrating native study apps and an autonomous study agent. Get installation notes.",
+        "keyword": "deep-student desktop",
+        "summary": "deep-student is an open-source, local-first AI learning workbench that integrates twelve native study applications operated directly by an autonomous study agent. It unifies scattered study workflows such as PDF reading, note-taking, flashcards, and lecture transcription into a single desktop workspace. The software utilizes risk-tiered approvals and end-to-end source backlinks to maintain user control over automated tasks.",
+        "benefits": "Unifies multiple study tools like notes, mind maps, and flashcards into one local-first environment with automated assistance. Maintains long-term study context and provides source citations that link directly to exact document pages or media timestamps.",
+        "install": "Retrieve the official installer asset matching your operating system directly from the verified GitHub repository releases page. Execute the downloaded package to set up the application on your desktop environment.",
+        "limitations": "High-risk operations and agent edits require careful review and explicit user approval. Performance and autonomous execution depend on local system resources and configuration."
+      },
+      "fr": {
+        "title": "deep-student Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez deep-student, un atelier d'apprentissage IA open-source et local intégrant des applications d'étude natives. Consultez les instructions.",
+        "keyword": "deep-student bureau",
+        "summary": "deep-student est un atelier d'apprentissage IA open-source et orienté local qui intègre douze applications d'étude natives gérées directement par un agent d'étude autonome. Il regroupe des flux de travail fragmentés tels que la lecture de PDF, la prise de notes et les flashcards dans un espace de travail unifié. Le logiciel prend en charge des approbations hiérarchisées par les risques et conserve des liens de traçabilité vers les sources.",
+        "benefits": "Rassemble divers outils d'étude au sein d'un même environnement local géré par un agent d'assistance. Offre des citations cliquables renvoyant directement aux pages de documents ou aux horodatages multimédias.",
+        "install": "Téléchargez le fichier d'installation officiel correspondant à votre système d'exploitation depuis la page officielle des versions sur le dépôt GitHub vérifié. Exécutez ensuite le paquet récupéré pour installer l'application.",
+        "limitations": "Les opérations à haut risque requièrent une validation explicite de l'utilisateur. Les performances globales dépendent des capacités matérielles locales."
+      },
+      "ar": {
+        "title": "deep-student تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل deep-student، وهو منصة تعلم ذكاء اصطناعي مفتوحة المصدر تركز على التخزين المحلي وتدمج تطبيقات دراسية أصلية. تعرف على خطوات التثبيت.",
+        "keyword": "تطبيق deep-student",
+        "summary": "deep-student هو منصة تعلم تعتمد على الذكاء الاصطناعي ومفتوحة المصدر تركز على العمل المحلي، وتدمج اثني عشر تطبيقاً دراسياً أصلياً يديرها وكيل دراسة مستقل. يجمع التطبيق مهام الدراسة المشتتة مثل قراءة ملفات PDF وتدوين الملاحظات والبطاقات التعليمية في مساحة عمل واحدة. يعتمد البرنامج على نظام موافقات مرتبطة بالمخاطر للحفاظ على تحكم المستخدم في المهام الآلية.",
+        "benefits": "يوحد أدوات الدراسة المتعددة في بيئة محلية واحدة مزودة بمساعد آلي لتنظيم المهام. يحافظ على سياق الدراسة على المدى الطويل ويوفر مراجع ترتبط مباشرة بصفحات المستندات أو طوابع الوقت.",
+        "install": "احصل على ملف التثبيت الرسمي المطابق لنظام التشغيل الخاص بك مباشرة من صفحة الإصدارات الرسمية في مستودع GitHub التحقق. قم بتشغيل الحزمة التي تم تنزيلها لإعداد التطبيق على جهازك.",
+        "limitations": "تتطلب العمليات عالية المخاطر مراجعة دقيقة وموافقة صريحة من المستخدم. يعتمد الأداء على الموارد المحلية المتاحة لجهازك."
+      }
+    }
+  },
+  {
+    "id": "vicanso/cyberapi",
+    "slug": "cyberapi",
+    "name": "cyberapi",
+    "description": "API tool based on gpui, it is smaller and faster.",
+    "stars": 595,
+    "last_release": "2026-11-26T15:24:53Z",
+    "last_push": "2026-11-26T15:28:09Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "cyberapi-0.7.0-aarch64-apple-darwin.dmg",
+      "cyberapi-0.7.0-x86_64-apple-darwin.dmg",
+      "cyberapi_0.7.0_amd64.deb",
+      "cyberapi_0.7.0_arm64.deb"
+    ],
+    "repo_url": "https://github.com/vicanso/cyberapi",
+    "release_url": "https://github.com/vicanso/cyberapi/releases/tag/v0.7.0",
+    "topics": [
+      "api",
+      "api-client",
+      "rest-api",
+      "tauri"
+    ],
+    "category": "Utilities",
+    "score": 68.244,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/vicanso/cyberapi/main/resources/icons/icon.png",
+    "copy": {
+      "en": {
+        "title": "cyberapi Download & Desktop Guide | NEXDO",
+        "meta_description": "Download cyberapi, a native HTTP API client built in Rust and GPUI. Review use cases, installation steps, and constraints.",
+        "keyword": "cyberapi download",
+        "summary": "cyberapi is a native HTTP API client built in Rust and the GPUI framework designed to be smaller and faster. It supports REST, GraphQL, gRPC, WebSocket, and server-sent events without relying on Electron or web views. The desktop application uses a local SQLite file for project storage and offers GPU-accelerated rendering.",
+        "benefits": "It provides native performance with GPU-accelerated rendering to handle large projects efficiently. It supports multiple API types and includes features for environment management and local offline capability.",
+        "install": "Download the appropriate installation asset for macOS, Windows, or Linux directly from the official GitHub releases page. The application handles version checks independently after installation.",
+        "limitations": "Users should consult the official documentation to choose the correct release asset for their specific operating system architecture."
+      },
+      "fr": {
+        "title": "Guide de téléchargement et bureau de cyberapi",
+        "meta_description": "Téléchargez cyberapi, un client API HTTP natif développé en Rust et GPUI. Consultez les cas d'usage et l'installation.",
+        "keyword": "cyberapi télécharger",
+        "summary": "cyberapi est un client API HTTP natif basé sur Rust et GPUI, conçu pour être plus léger et plus rapide. Il prend en charge REST, GraphQL, gRPC, WebSocket et les flux d'événements sans utiliser d'Electron ni de WebView. L'application de bureau stocke les projets dans un fichier SQLite local.",
+        "benefits": "Il offre des performances natives grâce au rendu accéléré par GPU pour gérer de grands projets. Il prend en charge divers types d'API et fonctionne hors ligne avec synchronisation locale.",
+        "install": "Téléchargez le fichier d'installation correspondant pour macOS, Windows ou Linux depuis la page officielle des versions sur GitHub. L'application vérifie les nouvelles versions de manière autonome.",
+        "limitations": "Les utilisateurs doivent consulter la documentation officielle pour identifier le fichier d'installation adapté à leur architecture."
+      },
+      "ar": {
+        "title": "تنزيل وإدارة سطح المكتب cyberapi",
+        "meta_description": "قم بتنزيل cyberapi، وهو عميل واجهة برمجة تطبيقات HTTP أصعي مبني بلغة Rust و GPUI. مراجعة الاستخدام والتثبيت.",
+        "keyword": "تحميل cyberapi",
+        "summary": "تطبيق cyberapi هو عميل واجهة برمجة تطبيقات HTTP أصلي مبني بلغة Rust وإطار عمل GPUI ليكون أصغر وأسرع. يدعم التطبيق واجهات REST و GraphQL و gRPC و WebSocket دون الاعتماد على تقنيات المتصفح أو Electron، ويستخدم ملف SQLite محلي لتخزين المشاريع.",
+        "benefits": "يوفر أداءً أصلياً مع العرض المدعوم بمعالج الرسومات للتعامل مع المشاريع الكبيرة بكفاءة. يدعم أنواعاً متعددة من واجهات برمجة التطبيقات ويتيح العمل دون اتصال بالإنترنت.",
+        "install": "قم بتنزيل حزمة التثبيت الخاصة بنظام التشغيل macOS أو Windows أو Linux مباشرة من صفحة الإصدارات الرسمية على GitHub. يتحقق التطبيق من وجود إصدارات جديدة تلقائياً.",
+        "limitations": "يجب على المستخدمين مراجعة وثائق الناشر الرسمية لاختيار أصل التثبيت المناسب لبنية أجهزةهم بدقة."
+      }
+    }
+  },
+  {
+    "id": "BTMuli/TeyvatGuide",
+    "slug": "teyvatguide",
+    "name": "TeyvatGuide",
+    "description": "Game Tool for Genshin Impact player, supports Windows and macOS.",
+    "stars": 438,
+    "last_release": "2026-11-25T07:03:30Z",
+    "last_push": "2026-11-25T05:52:11Z",
+    "license": "MIT",
+    "assets": [
+      "TeyvatGuide_0.14.1_aarch64.dmg",
+      "TeyvatGuide_0.14.1_x64_zh-CN.msi"
+    ],
+    "repo_url": "https://github.com/BTMuli/TeyvatGuide",
+    "release_url": "https://github.com/BTMuli/TeyvatGuide/releases/tag/v0.14.1",
+    "topics": [
+      "genshin-impact",
+      "macos",
+      "microsoft-store",
+      "tauri-app",
+      "typescript",
+      "vue3",
+      "vuetify3"
+    ],
+    "category": "Utilities",
+    "score": 65.548,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/BTMuli/TeyvatGuide/master/public/icon.png",
+    "copy": {
+      "en": {
+        "title": "TeyvatGuide Download & Desktop Guide | NEXDO",
+        "meta_description": "Download TeyvatGuide for Windows and macOS. Access game tools, wish history, and character details for Genshin Impact.",
+        "keyword": "TeyvatGuide desktop utility",
+        "summary": "TeyvatGuide is a desktop utility designed for Genshin Impact players, built using Tauri 2 to support Windows and macOS. It provides features such as wish history tracking, achievement management, and character details. Users can access these tools without logging in or utilize login features for extended statistics.",
+        "benefits": "It offers comprehensive game tools including wish history tracking and achievement management. Users can run the application on both Windows and macOS systems.",
+        "install": "Windows users can download the application directly from the Microsoft Store. macOS users can download the app from the GitHub release page and may need to follow Gatekeeper instructions to open it.",
+        "limitations": "macOS users may need to follow specific documentation to bypass Gatekeeper and open the application."
+      },
+      "fr": {
+        "title": "TeyvatGuide Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez TeyvatGuide pour Windows et macOS. Accédez aux outils de jeu, à l'historique des vœux et aux détails des personnages pour Genshin Impact.",
+        "keyword": "utilitaire de bureau TeyvatGuide",
+        "summary": "TeyvatGuide est un utilitaire de bureau conçu pour les joueurs de Genshin Impact, développé avec Tauri 2 pour prendre en charge Windows et macOS. Il propose des fonctionnalités telles que le suivi de l'historique des vœux, la gestion des succès et les détails des personnages. Les utilisateurs peuvent accéder à ces outils sans se connecter ou utiliser des fonctions de connexion pour des statistiques avancées.",
+        "benefits": "Il offre des outils de jeu complets comprenant le suivi de l'historique des vœux et la gestion des succès. Les utilisateurs peuvent exécuter l'application sur les systèmes Windows et macOS.",
+        "install": "Les utilisateurs de Windows peuvent télécharger l'application directement depuis le Microsoft Store. Les utilisateurs de macOS peuvent la télécharger depuis la page des versions GitHub et devront peut-être suivre les instructions de Gatekeeper pour l'ouvrir.",
+        "limitations": "Les utilisateurs de macOS peuvent avoir besoin de consulter une documentation spécifique pour contourner Gatekeeper et ouvrir l'application."
+      },
+      "ar": {
+        "title": "تحميل TeyvatGuide ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتحميل TeyvatGuide لنظامي التشغيل Windows و macOS. الوصول إلى أدوات اللعبة، سجل الأمنيات، وتفاصيل الشخصيات لـ Genshin Impact.",
+        "keyword": "أداة سطح المكتب TeyvatGuide",
+        "summary": "تطبيق TeyvatGuide هو أداة سطح مكتب مصممة للاعبين Genshin Impact، تم بناؤها باستخدام Tauri 2 لدعم أنظمة التشغيل Windows و macOS. يوفر ميزات مثل تتبع سجل الأمنيات، إدارة الإنجازات، وتفاصيل الشخصيات. يمكن للمستخدمين الوصول إلى هذه الأدوات دون تسجيل الدخول أو استخدام ميزات تسجيل الدخول للحصول على إحصاءات إضافية.",
+        "benefits": "يقدم أدوات لعب شاملة تشمل تتبع سجل الأمنيات وإدارة الإنجازات. يمكن للمستخدمين تشغيل التطبيق على أنظمة Windows و macOS.",
+        "install": "يمكن لمستخدمي ويندوز تحميل التطبيق مباشرة من متجر مايكروسوفت. يمكن لمستخدمي ماك أو إس تحميل التطبيق من صفحة إصدارات GitHub وقد يحتاجون إلى اتباع تعليمات Gatekeeper لفتحه.",
+        "limitations": "قد يحتاج مستخدمو ماك أو إس إلى اتباع وثائق محددة لتجاوز حماية Gatekeeper وفتح التطبيق."
+      }
+    }
+  },
+  {
+    "id": "zer0tonin/Mikochi",
+    "slug": "mikochi",
+    "name": "Mikochi",
+    "description": "A minimalist file-manager with streaming capabilities",
+    "stars": 383,
+    "last_release": "2026-11-24T15:18:52Z",
+    "last_push": "2026-11-25T09:13:05Z",
+    "license": "MIT",
+    "assets": [
+      "mikochi-1.14.1-linux-amd64.deb",
+      "mikochi-1.14.1-linux-amd64.rpm",
+      "mikochi-1.14.1-linux-arm64.deb",
+      "mikochi-1.14.1-linux-arm64.rpm",
+      "mikochi-1.14.1-linux-armv7.deb",
+      "mikochi-1.14.1-linux-armv7.rpm"
+    ],
+    "repo_url": "https://github.com/zer0tonin/Mikochi",
+    "release_url": "https://github.com/zer0tonin/Mikochi/releases/tag/1.14.1",
+    "topics": [
+      "file-manager",
+      "go",
+      "preact",
+      "self-hosted"
+    ],
+    "category": "Utilities",
+    "score": 63.648,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/zer0tonin/Mikochi/main/frontend/public/logo.png",
+    "copy": {
+      "en": {
+        "title": "Mikochi Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Mikochi, a minimalist remote file browser for self-hosted servers, featuring streaming capabilities and management tools.",
+        "keyword": "Mikochi download",
+        "summary": "Mikochi is a minimalist remote file manager designed for self-hosted servers and network-attached storage units. It provides features to browse, upload, delete, rename, and download folders or files, alongside streaming links for media players like VLC or mpv. Built with a Go/Gin server and a Preact web interface, it functions as a lightweight utility for remote directory navigation.",
+        "benefits": "Users can execute fuzzy searches and download entire directories compressed in .tar.gz format. It enables direct streaming of media files to external players through generated links.",
+        "install": "Download the appropriate .deb package for your Linux distribution from the official GitHub releases repository. Install the package using your local package manager and configure the environment variables.",
+        "limitations": "Authentication is limited to a single username and password combination. Disabling authentication or setting the data directory to root presents severe security risks."
+      },
+      "fr": {
+        "title": "Télécharger Mikochi - Gestionnaire de fichiers distant",
+        "meta_description": "Téléchargez Mikochi, un gestionnaire de fichiers distant minimaliste pour serveurs auto-hébergés avec capacités de streaming.",
+        "keyword": "télécharger Mikochi",
+        "summary": "Mikochi est un explorateur de fichiers distant minimaliste conçu pour les serveurs auto-hébergés et les NAS. Il permet de parcourir des dossiers, de téléverser, supprimer, renommer et télécharger des fichiers, tout en générant des liens de streaming compatibles avec VLC ou mpv. Composé d'un serveur en Go/Gin et d'une interface Preact, il offre une solution légère pour la gestion de données.",
+        "benefits": "Les utilisateurs peuvent effectuer des recherches approximatives et télécharger des répertoires compressés au format .tar.gz. L'application permet également de diffuser des fichiers multimédias directement vers des lecteurs compatibles.",
+        "install": "Téléchargez le paquet .deb correspondant à votre architecture Linux depuis le dépôt officiel des versions GitHub. Installez le paquet via votre gestionnaire local et configurez les variables d'environnement.",
+        "limitations": "L'authentification se limite à un unique identifiant et mot de passe. Désactiver l'authentification ou exposer l'ensemble du système de fichiers présente des risques de sécurité majeurs."
+      },
+      "ar": {
+        "title": "تنزيل تطبيق Mikochi - متصفح ملفات",
+        "meta_description": "قم بتنزيل Mikochi، متصفح ملفات عن بعد ذات تصميم بسيط للخوادم المستضافة ذاتياً مع ميزات البث.",
+        "keyword": "تنزيل Mikochi",
+        "summary": "ميخوتشي (Mikochi) هو متصفح ملفات عن بعد مصمم خصيصاً للخوادم المستضافة ذاتياً وحدات التخزين المرتبطة بالشبكة. يتيح تصفح المجلدات البعيدة، رفع الملفات، حذفها، إعادة تسميتها، وتنزيلها، بالإضافة إلى توفير روابط للبث يمكن تشغيلها عبر مشغلات مثل VLC أو mpv. يعتمد التطبيق على خادم عالي الأداء مكتوب بلغة Go وواجهة ويب مصممة بـ Preact.",
+        "benefits": "يمنح المستخدمين إمكانية البحث السريع وتنزيل الدلارسات الكاملة بتنسيق .tar.gz المضغوط. كما يتيح إنشاء روابط بث مباشرة للملفات الصوتية والمرئية.",
+        "install": "قم بتنزيل حزمة .deb المناسبة لتوزيعة لينكس الخاصة بك من مستودع الإصدارات الرسمي على جيثب. ثبت الحزمة باستخدام مدير الحزم المحلي وقم بإعداد متغيرات البيئة اللازمة.",
+        "limitations": "يقتصر نظام المصادقة على اسم مستخدم وكلمة مرور واحدة فقط. تعطل المصادقة أو ربط الدليل الجذر يعرض نظام التشغيل لمخاطر أمنية جسيمة."
+      }
+    }
+  },
+  {
+    "id": "amicalhq/amical",
+    "slug": "amical",
+    "name": "amical",
+    "description": "Free, open source voice typing for macOS and Windows. Local speech-to-text with Whisper and Parakeet, also offline.",
+    "stars": 1661,
+    "last_release": "2026-11-12T23:40:07Z",
+    "last_push": "2026-11-24T19:09:52Z",
+    "license": "MIT",
+    "assets": [
+      "Amical-macos-arm64.dmg",
+      "Amical-macos-x64.dmg",
+      "Amical-windows-arm64.exe",
+      "Amical-windows-x64.exe"
+    ],
+    "repo_url": "https://github.com/amicalhq/amical",
+    "release_url": "https://github.com/amicalhq/amical/releases/tag/v1.13.2",
+    "topics": [
+      "asr",
+      "dictation",
+      "electron",
+      "local-ai",
+      "offline",
+      "ollama",
+      "on-device-ai",
+      "parakeet",
+      "push-to-talk",
+      "speech-recognition",
+      "speech-to-text",
+      "stt",
+      "transcription",
+      "voice-dictation",
+      "voice-input",
+      "voice-to-text",
+      "voice-typing",
+      "whisper",
+      "whisper-cpp",
+      "windows-app"
+    ],
+    "category": "Utilities",
+    "score": 58.644,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/amicalhq/amical/main/apps/desktop/assets/logo.svg",
+    "copy": {
+      "en": {
+        "title": "Amical Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Amical for macOS and Windows. Free open source local voice typing and speech-to-text utility utilizing Whisper and Parakeet models offline.",
+        "keyword": "amical voice typing desktop",
+        "summary": "Amical is a free, open source voice typing and dictation application designed for macOS and Windows desktop environments. It allows users to hold a key to speak and have words appear at the cursor in any application, running locally with offline support through Whisper and Parakeet speech models.",
+        "benefits": "Enables local speech-to-text transcription without requiring an external user account. Features customizable vocabulary, snippets, and app-specific formatting.",
+        "install": "Obtain the installation asset matching your architecture directly from the official GitHub repository releases page. Run the downloaded installer file to complete setup on your desktop system.",
+        "limitations": "Local speech models require macOS 15 or later for proper execution. Ensure your system meets the necessary architecture requirements before downloading."
+      },
+      "fr": {
+        "title": "Télécharger Amical - Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez Amical pour macOS et Windows. Utilitaire gratuit et open source de saisie vocale locale avec les modèles Whisper et Parakeet.",
+        "keyword": "amical saisie vocale bureau",
+        "summary": "Amical est une application de dictée et de saisie vocale gratuite et open source pour les environnements de bureau macOS et Windows. Elle permet aux utilisateurs de dicter du texte directement dans n'importe quelle application, fonctionnant localement avec un support hors ligne via des modèles de reconnaissance vocale.",
+        "benefits": "Permet une transcription vocale locale sans nécessiter de compte utilisateur. Offre un vocabulaire personnalisable et des formats adaptés à l'application active.",
+        "install": "Récupérez le fichier d'installation correspondant à votre architecture depuis la page officielle des versions GitHub. Exécutez le programme téléchargé pour finaliser la configuration sur votre bureau.",
+        "limitations": "Les modèles de reconnaissance vocale locaux nécessitent macOS 15 ou une version ultérieure. Vérifiez la compatibilité de votre architecture matérielle."
+      },
+      "ar": {
+        "title": "تحميل برنامج Amical | NEXDO",
+        "meta_description": "قم بتنزيل برنامج Amical لأنظمة ماك و ويندوز. أداة كتابة صوتية محلية مجانية ومفتوحة المصدر تستخدم نماذج Whisper و Parakeet.",
+        "keyword": "تحميل amical الكتابة الصوتية",
+        "summary": "أمي كال (Amical) هو تطبيق مجاني ومفتوح المصدر للكتابة الصوتية والإملاء لأنظمة سطح المكتب ماك و ويندوز. يتيح للمستخدمين التحدث لتظهر الكلمات عند مؤشر الماوس في أي تطبيق، ويعمل محلياً بدون اتصال بالإنترنت باستخدام نماذج التعرف على الكلام.",
+        "benefits": "يتيح تحويل الكلام إلى نص محلياً دون الحاجة إلى حساب مستخدم. يتضمن مفردات قابلة للتخصيص واختصارات لتسهيل إدخال النصوص.",
+        "install": "احصل على ملف التثبيت المتوافق مع بنية جهازك مباشرة من صفحة الإصدارات الرسمية على جيت هب. قم بتشغيل الملف المنزل لإكمال الإعداد على جهاز سطح المكتب.",
+        "limitations": "تتطلب نماذج الكلام المحلية نظام تشغيل macOS 15 أو أحدث للتشغيل السليم. تأكد من توافق متطلبات النظام والبنية قبل التنزيل."
+      }
+    }
+  },
+  {
+    "id": "macarooni-man/auto-mcs",
+    "slug": "auto-mcs",
+    "name": "auto-mcs",
+    "description": "Cross-platform Minecraft server manager",
+    "stars": 510,
+    "last_release": "2026-11-18T05:59:51Z",
+    "last_push": "2026-11-20T04:54:02Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "auto-mcs-macos-2.4.1.dmg"
+    ],
+    "repo_url": "https://github.com/macarooni-man/auto-mcs",
+    "release_url": "https://github.com/macarooni-man/auto-mcs/releases/tag/v2.4.1",
+    "topics": [
+      "amscript",
+      "api",
+      "backup",
+      "easy",
+      "minecraft",
+      "minecraft-server",
+      "modding"
+    ],
+    "category": "Utilities",
+    "score": 58.241,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/macarooni-man/auto-mcs/main/other/logo.png",
+    "copy": {
+      "en": {
+        "title": "auto-mcs Download & Desktop Guide | NEXDO",
+        "meta_description": "Download auto-mcs for desktop to manage Minecraft servers, mods, and backups. Read installation steps and use cases based on publisher documentation.",
+        "keyword": "auto-mcs desktop",
+        "summary": "auto-mcs is a cross-platform utility designed to simplify Minecraft server management, creation, and maintenance. It includes features for mod and plugin integration via Modrinth, automated backups, and version switching. Users can manage multiple server distributions such as Vanilla, Paper, Forge, and Fabric.",
+        "benefits": "Provides tools for managing mods, server properties, and access control from a single interface. Simplifies the process of setting up and running a local Minecraft server without complex manual configurations.",
+        "install": "Download the latest release package from the official GitHub repository or website. Extract the files to your preferred location and launch the application to begin.",
+        "limitations": "As a relatively new project, features and behaviors may change during ongoing development. Users should verify specific system permissions and consult official guides for advanced configurations."
+      },
+      "fr": {
+        "title": "Télécharger auto-mcs et Guide | NEXDO",
+        "meta_description": "Téléchargez l'utilitaire de bureau auto-mcs pour gérer des serveurs Minecraft, des mods et des sauvegardes. Consultez les instructions et limites.",
+        "keyword": "auto-mcs application",
+        "summary": "auto-mcs est un gestionnaire de serveurs Minecraft multiplateforme conçu pour simplifier la création et la maintenance des parties entre amis. L'application prend en charge l'intégration de mods via Modrinth, la gestion des sauvegardes et le changement de versions à la volée. Elle est compatible avec diverses distributions de serveurs telles que Paper, Forge et Vanilla.",
+        "benefits": "Permet de gérer facilement les paramètres du serveur, les listes de contrôle d'accès et les mods à partir d'une interface centralisée. Évite les configurations manuelles complexes pour les administrateurs de serveurs.",
+        "install": "Téléchargez la dernière version disponible depuis le dépôt GitHub officiel ou le site web. Extrayez les fichiers dans l'emplacement de votre choix et lancez l'application.",
+        "limitations": "Étant un projet en développement, de nombreux éléments sont susceptibles d'évoluer. Consultez la documentation officielle pour résoudre d'éventuels dysfonctionnements."
+      },
+      "ar": {
+        "title": "تحميل برنامج auto-mcs والدليل المكتبي | NEXDO",
+        "meta_description": "قم بتحميل تطبيق سطح المكتب auto-mcs لإدارة خوادم ماين كرافت، الإضافات، والنسخ الاحتياطي. اقرأ خطوات التثبيت استناداً إلى الوثائق الرسمية.",
+        "keyword": "تطبيق auto-mcs",
+        "summary": "برنامج auto-mcs هو أداة متوافقة مع أنظمة التشغيل المختلفة لإدارة خوادم ماين كرافت وتبسيط إنشاء وصيانة الألعاب. يتضمن خصائص لإدارة التعديلات والإضافات عبر Modrinth والنسخ الاحتياطي التلقائي وتغيير الإصدارات. يدعم البرنامج العديد من توزيعات الخوادم مثل Vanilla وPaper وForge وFabric.",
+        "benefits": "يوفر واجهة مركزية لإدارة خصائص الخادم وقوائم التحكم بالوصول والتعديلات بسهولة. يقلل من تعقيدات إعداد خوادم ماين كرافت محلياً وتشغيلها للمستخدمين.",
+        "install": "قم بتحميل أحدث إصدار من المستودع الرسمي على جيثب أو الموقع المخصص. قم بتفكيك ضغط الملفات في المكان الذي تفضله ثم شغل التطبيق لبدء الاستخدام.",
+        "limitations": "باعتباره مشروعاً جديداً نسبياً، قد تطرأ تغيرات على الميزات أثناء مراحل التطوير المستمرة. ينصح بمراجعة الوثائق الرسمية لمعرفة المتطلبات والتعليمات المحدثة."
+      }
+    }
+  },
+  {
+    "id": "oomol-lab/LockIME",
+    "slug": "lockime",
+    "name": "LockIME",
+    "description": "A native macOS menu-bar app that keeps your keyboard input source locked — global, per-app, and per-URL.",
+    "stars": 628,
+    "last_release": "2026-11-17T14:47:38Z",
+    "last_push": "2026-11-24T01:16:45Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "LockIME-1.7.2-arm64.dmg",
+      "LockIME-1.7.2-x86_64.dmg"
+    ],
+    "repo_url": "https://github.com/oomol-lab/LockIME",
+    "release_url": "https://github.com/oomol-lab/LockIME/releases/tag/v1.7.2",
+    "topics": [
+      "apple-silicon",
+      "input-method",
+      "input-source",
+      "keyboard",
+      "liquid-glass",
+      "macos",
+      "macos-app",
+      "menu-bar",
+      "producitivity",
+      "sparkle",
+      "swift",
+      "swiftui",
+      "tahoe"
+    ],
+    "category": "Utilities",
+    "score": 57.576,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/oomol-lab/LockIME/main/docs/images/appicon.png",
+    "copy": {
+      "en": {
+        "title": "LockIME Download & Desktop Guide | NEXDO",
+        "meta_description": "Download LockIME for macOS to lock your keyboard input source globally, per app, or per URL. Review installation steps and GPL-3.0 details.",
+        "keyword": "LockIME macOS download",
+        "summary": "LockIME is a native macOS menu-bar utility designed to keep your keyboard input source locked globally, per application, or per specific browser URL. When an input method changes unexpectedly, the software switches it right back according to your configured rules. It requires macOS 14 or later and is distributed under the GPL-3.0 license.",
+        "benefits": "Helps maintain a consistent typing method across different applications and web pages without manual toggling. Includes configuration backup options, global shortcuts, and a lightweight footprint under 3 MB.",
+        "install": "Install LockIME using Homebrew via the command brew install --cask oomol-lab/tap/lockime. Alternatively, download the appropriate DMG file directly from the official GitHub releases page.",
+        "limitations": "Requires macOS 14 or later. Enhanced features such as URL and address-bar rules require optional system Accessibility permissions."
+      },
+      "fr": {
+        "title": "Télécharger LockIME et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez LockIME pour macOS afin de bloquer votre source de saisie clavier globalement, par application ou par URL. Consultez les étapes d'installation.",
+        "keyword": "télécharger LockIME macOS",
+        "summary": "LockIME est un utilitaire natif pour la barre des menus de macOS qui permet de verrouiller votre méthode de saisie au clavier. Si une source change, l'application la rétablit immédiatement selon vos règles globales, par application ou par URL. Ce logiciel sous licence GPL-3.0 nécessite macOS 14 ou une version ultérieure.",
+        "benefits": "Permet de conserver une méthode de saisie stable dans vos logiciels et sites web favoris sans intervention manuelle constante. Offre des raccourcis globaux, des sauvegardes de configuration et une taille de téléchargement inférieure à 3 Mo.",
+        "install": "Installez LockIME via Homebrew en exécutant brew install --cask oomol-lab/tap/lockime dans votre terminal. Vous pouvez aussi télécharger l'image disque DMG depuis la page officielle des versions sur GitHub.",
+        "limitations": "Nécessite macOS 14 minimum. Les règles avancées par URL et barre d'adresse demandent des autorisations d'accessibilité optionnelles."
+      },
+      "ar": {
+        "title": "تنزيل LockIME ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل LockIME لنظام macOS لتثبيت مصدر إدخال لوحة المفاتيح عالمياً، أو لكل تطبيق، أو لكل عنوان URL. اطلع على خطوات التثبيت.",
+        "keyword": "تنزيل LockIME نظام ماك",
+        "summary": "LockIME هو تطبيق أصلي لشريط القوائم في نظام macOS يحافظ على قفل مصدر إدخال لوحة المفاتيح الخاص بك بشكل عام، أو لكل تطبيق، أو لكل عنوان URL. عندما يتغير طريقة الإدخال، يقوم البرنامج بإعادتها فوراً بناءً على القواعد المخصصة. يتطلب هذا البرنامج، الموزع برخصة GPL-3.0، نظام التشغيل macOS 14 أو أحدث.",
+        "benefits": "يساعد في الحفاظ على طريقة كتابة ثابتة عبر التطبيقات المختلفة وصفحات الويب دون تبديل يدوي مستمر. يتضمن خيارات نسخ احتياطي للإعدادات واختصارات عامة وحجماً خفيفاً للتنزيل يقل عن 3 ميجابايت.",
+        "install": "قم بتثبيت LockIME باستخدام مدير الحزم Homebrew عبر الأمر brew install --cask oomol-lab/tap/lockime. أو بدلاً من ذلك، قم بتنزيل ملف DMG المناسب مباشرة من صفحة الإصدارات الرسمية على GitHub.",
+        "limitations": "يتطلب تشغيل البرنامج نظام macOS 14 أو أحدث. تتطلب الميزات المحسنة مثل قواعد عناوين URL وشريط العنوان أذونات إمكانية الوصول الاختيارية للنظام."
+      }
+    }
+  },
+  {
+    "id": "vibeinging/dsh-desktop",
+    "slug": "dsh-desktop",
+    "name": "dsh-desktop",
+    "description": "DeepSeek Harness Desktop App: a local AI desktop workspace for DSH Sessions, projects, files, web research, plugins, and Office artifacts.",
+    "stars": 498,
+    "last_release": "2026-11-17T03:17:29Z",
+    "last_push": "2026-11-28T00:09:15Z",
+    "license": "MIT",
+    "assets": [
+      "dsh-desktop-0.2.2-rc.3.20261117.1-mac-arm64.dmg",
+      "dsh-desktop-0.2.2-rc.3.20261117.1-win-x64-unsigned.exe"
+    ],
+    "repo_url": "https://github.com/vibeinging/dsh-desktop",
+    "release_url": "https://github.com/vibeinging/dsh-desktop/releases/tag/v0.2.2-rc.3.20261117.1",
+    "topics": [
+      "agentic-workflows",
+      "ai-agent",
+      "ai-workbench",
+      "data-analysis",
+      "deepseek-harness",
+      "desktop-app",
+      "dsh",
+      "dsh-plugin",
+      "electron",
+      "local-first",
+      "mcp",
+      "model-context-protocol",
+      "office-automation",
+      "react",
+      "typescript"
+    ],
+    "category": "Productivity",
+    "score": 55.317,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "dev",
+    "logo_url": "https://raw.githubusercontent.com/vibeinging/dsh-desktop/dev/electron/icons/icon.png",
+    "copy": {
+      "en": {
+        "title": "dsh-desktop Download & Desktop Guide | NEXDO",
+        "meta_description": "Download dsh-desktop, a local AI desktop workspace integrating official DSH web, community plugins, Git, terminal, tasks, and Office artifacts under MIT license.",
+        "keyword": "dsh-desktop",
+        "summary": "dsh-desktop is a community-maintained desktop workspace integrating the official DeepSeek Harness npm runtime, dsh-web-app, and verified community plugins into an out-of-the-box application. It combines official chat and agent interactions, a file and git sidebar, a plugin marketplace, task boards, and remote connection features within a single profile environment.",
+        "benefits": "It provides a reproducible default environment initialized offline from bundled assets without resetting your existing profile. Users can manage sessions, file trees, terminals, and git worktrees directly from a unified desktop interface.",
+        "install": "For macOS Apple Silicon, download the .dmg file from the official releases page and drag it into the Applications folder. For Windows x64, download the .exe installer and choose your preferred installation scope and client directory.",
+        "limitations": "Intel macOS builds lack official installation packages and require building from source, while Linux x64 AppImage builds remain in the testing invite stage."
+      },
+      "fr": {
+        "title": "dsh-desktop Guide de Téléchargement & Bureau | NEXDO",
+        "meta_description": "Téléchargez dsh-desktop, un espace de travail IA local intégrant le web DSH officiel, des plugins communautaires, Git et des outils sous licence MIT.",
+        "keyword": "dsh-desktop",
+        "summary": "dsh-desktop est une distribution de bureau maintenue par la communauté qui intègre le runtime npm officiel DeepSeek Harness, l'application web dSH et des bundles de plugins vérifiés. L'application regroupe les discussions officielles, un panneau latéral de fichiers et de gestion Git, un marché de plugins et des outils de tâches au sein du même profil.",
+        "benefits": "Elle offre un environnement par défaut reproductible initialisé hors ligne à partir d'actifs groupés sans écraser les profils existants. Les utilisateurs profitent d'une interface unifiée pour le suivi des sessions, des worktrees Git et des artefacts de bureau.",
+        "install": "Pour macOS Apple Silicon, téléchargez le fichier .dmg depuis la page des versions officielles et glissez-le dans le dossier Applications. Pour Windows x64, téléchargez le fichier .exe et sélectionnez la portée d'installation ainsi que le répertoire client.",
+        "limitations": "Les versions macOS Intel ne disposent pas de programme d'installation officiel et nécessitent une compilation depuis les sources, tandis que Linux x64 AppImage est en phase d'invitation aux tests."
+      },
+      "ar": {
+        "title": "دليل تنزيل وتطبيق سطح المكتب dsh-desktop | NEXDO",
+        "meta_description": "قم بتنزيل dsh-desktop، مساحة عمل ذكاء اصطناعي محلية تجمع واويب DSH الرسمي، وإضافات المجتمع، وأدوات Git، ومرخص برخصة MIT.",
+        "keyword": "dsh-desktop",
+        "summary": "تطبيق dsh-desktop هو إصدار سطح مكتب تتم صيانته بواسطة المجتمع، يدمج بيئة تشغيل DeepSeek Harness الرسمية وتطبيق الويب مع مجموعة من الإضافات الموثوقة. يجمع التطبيق بين المحادثات الرسمية، ووكلاء الذكاء الاصطناعي، وشريط جانبي للملفات وGit، وسوق الإضافات، ولوحات المهام ضمن ملف تعريف واحد.",
+        "benefits": "يوفر بيئة افتراضية قابلة لإعادة الإنتاج تبدأ دون الاتصال بالإنترنت من الحزم المرفقة دون الكتابة فوق ملفات التعريف الحالية للمستخدم. يتيح للمستخدمين إدارة الجلسات والمستودعات وأشجار العمل مباشرة من واجهة مكتب موحدة.",
+        "install": "لنظام macOS Apple Silicon، قم بتنزيل ملف .dmg من صفحة الإصدارات الرسمية واسحبه إلى مجلد التطبيقات. لنظام Windows x64، قم بتنزيل ملف .exe وحدد نطاق التثبيت ومجلد العميل المطلوب.",
+        "limitations": "لا توفر أجهزة macOS ذات معالجات Intel حزم تثبيت رسمية وتتطلب التشغيل من الشيفرة المصدرية، بينما لا تزال إصدارات Linux x64 AppImage في مرحلة دعوة الاختبار."
+      }
+    }
+  },
+  {
+    "id": "project-robius/robrix",
+    "slug": "robrix",
+    "name": "robrix",
+    "description": "Robrix: a powerful multi-platform Matrix chat client written in Rust, using the Makepad UI toolkit and Robius platform abstractions",
+    "stars": 532,
+    "last_release": "2026-11-14T08:18:54Z",
+    "last_push": "2026-11-13T22:49:27Z",
+    "license": "MIT",
+    "assets": [
+      "robrix-1.0.0-beta.7-aarch64.AppImage",
+      "robrix-1.0.0-beta.7-ubuntu-22.04-arm-aarch64.deb",
+      "robrix-1.0.0-beta.7-ubuntu-22.04-x86_64.deb",
+      "robrix-1.0.0-beta.7-ubuntu-24.04-arm-aarch64.deb",
+      "robrix-1.0.0-beta.7-ubuntu-24.04-x86_64.deb",
+      "robrix-1.0.0-beta.7-windows-x86_64.exe",
+      "robrix-1.0.0-beta.7-x86_64.AppImage",
+      "Robrix_1.0.0-beta.7_aarch64.dmg"
+    ],
+    "repo_url": "https://github.com/project-robius/robrix",
+    "release_url": "https://github.com/project-robius/robrix/releases/tag/v1.0.0-beta.7",
+    "topics": [
+      "android-app",
+      "chat",
+      "ios-app",
+      "macos-app",
+      "makepad",
+      "matrix",
+      "matrix-org",
+      "project-robius",
+      "robius",
+      "rust",
+      "windows-app"
+    ],
+    "category": "Utilities",
+    "score": 55.611,
+    "trends": [],
+    "selected_date": "2026-11-28",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/project-robius/robrix/main/resources/icon_256.png",
+    "copy": {
+      "en": {
+        "title": "robrix Download & Desktop Guide | NEXDO",
+        "meta_description": "Download robrix, a multi-platform Matrix chat client written in Rust. Read setup requirements, limitations, and get installation files from the official repository.",
+        "keyword": "robrix desktop client",
+        "summary": "Robrix is a multi-platform Matrix chat client written in Rust using the Makepad UI toolkit and Robius platform abstractions. It features a native interface without Electron or web engines, supporting dockable tabs and sliding sync functionality for interacting with multiple chat rooms.",
+        "benefits": "Provides a native multi-platform interface built in Rust without relying on heavy web frameworks. Features dockable tabs and native sliding sync to handle extensive chat rooms and threads efficiently.",
+        "install": "Visit the official GitHub releases page at https://github.com/project-robius/robrix/releases to download the appropriate installer for your desktop operating system. Ensure your Matrix homeserver supports native Sliding Sync before logging in.",
+        "limitations": "Robrix exclusively works with Matrix homeservers that support native Sliding Sync. Building from source requires installing Rust and CMake dependencies depending on your host operating system."
+      },
+      "fr": {
+        "title": "robrix Download & Desktop Guide | NEXDO",
+        "meta_description": "Téléchargez robrix, un client de messagerie Matrix multiplateforme développé en Rust. Consultez les prérequis, limitations et sources officielles.",
+        "keyword": "client de bureau robrix",
+        "summary": "Robrix est un client de chat Matrix multiplateforme écrit en Rust, utilisant la boîte à outils d'interface Makepad et les abstractions de la plateforme Robius. Il propose une interface native sans moteur Web, intégrant des onglets ancrables et une synchronisation glissante pour gérer plusieurs salons de discussion.",
+        "benefits": "Offre une application native conçue en Rust sans dépendre de frameworks web lourds. Intègre des onglets ancrables et une synchronisation native pour afficher plusieurs conversations simultanément.",
+        "install": "Accédez à la page des versions officielles sur GitHub à l'adresse https://github.com/project-robius/robrix/releases pour télécharger le fichier d'installation correspondant à votre système. Vérifiez que votre serveur Matrix prend en charge la synchronisation glissante.",
+        "limitations": "Robrix nécessite obligatoirement un serveur Matrix compatible avec la synchronisation glissante native. La compilation source requiert l'installation préalable de Rust et de CMake selon votre système."
+      },
+      "ar": {
+        "title": "robrix Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل robrix، عميل محادثة Matrix متعدد المنصات مكتوب بلغة Rust. تعرف على متطلبات التثبيت والقيود من المصدر الرسمي.",
+        "keyword": "عميل سطح المكتب robrix",
+        "summary": "روبريكس (Robrix) هو عميل محادثة Matrix متعدد المنصات مكتوب بلغة Rust باستخدام أدوات واجهة المستخدم Makepad وتجريدات منصة Robius. يوفر واجهة أصلية بالكامل دون استخدام محركات الويب، ويتميز بعلامات تبويب قابلة للإرساء ومزامنة انزلاقية لإدارة غرف الدردشة المتعددة.",
+        "benefits": "يوفر واجهة أصلية مبنية بلغة Rust دون الاعتماد على متصفحات أو تقنيات الويب الثقيلة. يتيح تنظيم المحادثات عبر علامات تبويب قابلة للإرساء ومزامنة سريعة لقوائم الغرف.",
+        "install": "تفضل بزيارة صفحة الإصدارات الرسمية على جيت هب في https://github.com/project-robius/robrix/releases لتنزيل حزمة التثبيت المناسبة لنظام تشغيلك. تأكد من أن خادم Matrix الخاص بك يدعم ميزة المزامنة الانزلاقية الأصلية.",
+        "limitations": "يتطلب العمل مع خوادم Matrix التي تدعم المزامنة الانزلاقية الأصلية حصراً. قد تتطلب عملية البناء اليدوية تثبيت لغة Rust وأداة CMake بناءً على نظام التشغيل الخاص بك."
+      }
+    }
   }
 ]
