@@ -229,10 +229,17 @@ def games_candidates(existing):
     if len(pc)<30:pc+=gog_candidates(existing|{x['id'] for x in pc})
     for x in pc:x['daily_group']='pc'
     tv=tv_candidates(existing)
+    # Reserve verified TV identities before filling mobile quota.
+    tv_ids={x['id'] for x in tv}
+    mobile=[x for x in mobile if x['id'] not in tv_ids]
     if len(tv)<30:tv+=play_candidates(existing|{x['id'] for x in tv},tv=True)
     if len(mobile)<30:mobile+=play_candidates(existing|{x['id'] for x in mobile+tv},kind='games')
     if len(tv)<30:tv+=apkpure_candidates(existing|{x['id'] for x in tv},kind='games',tv=True)
     if len(mobile)<30:mobile+=apkpure_candidates(existing|{x['id'] for x in mobile+tv},kind='games')
+    tv_ids={x['id'] for x in tv}
+    mobile=[x for x in mobile if x['id'] not in tv_ids]
+    if len(mobile)<30:mobile+=play_candidates(existing|tv_ids|{x['id'] for x in mobile},kind='games')
+    for x in tv:x['daily_group']='tv'
     return mobile[:30]+pc[:30]+tv[:30]
 
 def discover(kind):
