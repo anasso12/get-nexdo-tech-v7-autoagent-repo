@@ -1717,7 +1717,37 @@
       "score": 78.423,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/nimbalyst/nimbalyst/main/packages/electron/icon.png",
+      "copy": {
+        "en": {
+          "title": "nimbalyst Download & Desktop Guide | NEXDO",
+          "meta_description": "Download nimbalyst, an open-source visual workspace for coding agents like Claude Code and Codex, running on macOS, Windows, and Linux desktops.",
+          "keyword": "nimbalyst desktop",
+          "summary": "Nimbalyst is an open-source visual workspace designed for running and managing coding agents such as Claude Code and Codex in parallel. The desktop application allows users to visually edit agent outputs through built-in markdown, mockup, and diagram tools while tracking tasks and sessions.",
+          "benefits": "Run multiple parallel coding agent sessions isolated in separate git worktrees. Review and edit agent work visually using integrated markdown, mermaid, and code editors.",
+          "install": "Obtain the installation files directly from the official GitHub repository releases page. Select the correct desktop package matching your operating system architecture to begin setup.",
+          "limitations": "Certain coding agent providers and extension features may still be in experimental alpha stages. Requires local configuration of supported coding agents to function fully."
+        },
+        "fr": {
+          "title": "nimbalyst Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez nimbalyst, un espace de travail visuel open source pour agents de codage, compatible avec macOS, Windows et Linux.",
+          "keyword": "nimbalyst application bureau",
+          "summary": "Nimbalyst est un espace de travail visuel open source conçu pour exécuter et gérer des agents de codage tels que Claude Code et Codex en parallèle. L'application de bureau permet aux utilisateurs d'éditer visuellement les livrables des agents via des outils intégrés de markdown et de diagrammes.",
+          "benefits": "Exécutez plusieurs sessions d'agents de codage en parallèle isolées dans des worktrees git distincts. Révisez et modifiez le travail des agents visuellement à l'aide d'éditeurs intégrés.",
+          "install": "Récupérez les fichiers d'installation directement depuis la page des versions du dépôt GitHub officiel. Sélectionnez le paquet de bureau correspondant à votre système d'exploitation.",
+          "limitations": "Certains fournisseurs d'agents de codage et fonctionnalités d'extension peuvent encore se trouver en phase alpha expérimentale. Nécessite une configuration locale des agents pris en charge."
+        },
+        "ar": {
+          "title": "nimbalyst تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل nimbalyst، مساحة عمل مرئية مفتوحة المصدر لوكلاء البرمجة، تعمل على أنظمة تشغيل سطح المكتب المختلفة.",
+          "keyword": "تطبيق nimbalyst سطح المكتب",
+          "summary": "Nimbalyst هو مساحة عمل مرئية مفتوحة المصدر مصممة لتشغيل وإدارة وكلاء البرمجة مثل Claude Code و Codex بشكل متوازٍ. يتيح تطبيق سطح المكتب للمستخدمين تحرير مخرجات الوكلاء مرئياً باستخدام أدوات لملفات ماركداون والرسومات.",
+          "benefits": "تشغيل جلسات متعددة لوكلاء البرمجة بالتوازي مع عزلها في مستودعات git منفصلة. مراجعة وتعديل عمل الوكلاء مرئياً باستخدام محررات مدمجة.",
+          "install": "احصل على ملفات التثبيت مباشرة من صفحة الإصدارات في مستودع GitHub الرسمي. حدد حزمة سطح المكتب الصحيحة المتوافقة مع بنية نظام التشغيل لديك.",
+          "limitations": "قد لا تزال بعض موفرات وكلاء البرمجة ومميزات الإضافات في مراحل تجريبية أولية. يتطلب إعداداً محلياً لوكلاء البرمجة المدعومين ليعمل بشكل كامل."
+        }
+      }
     },
     {
       "id": "777genius/agent-teams-ai",
@@ -1766,7 +1796,37 @@
       "score": 76.833,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/777genius/agent-teams-ai/main/resources/icon.png",
+      "copy": {
+        "en": {
+          "title": "agent-teams-ai Download & Desktop Guide | NEXDO",
+          "meta_description": "Download agent-teams-ai to manage multi-agent teams on your desktop. Coordinate tasks, connect LLM providers, and track progress using a kanban board.",
+          "keyword": "agent-teams-ai desktop app",
+          "summary": "agent-teams-ai is a desktop application designed to let users manage multiple AI agents organized into hierarchical teams. The software provides a kanban board interface where automated agents handle tasks, communicate with each other, and review work while you issue high-level commands. It supports over 300 models and 200 LLM providers, including options that require no authentication.",
+          "benefits": "Users can oversee complex coding and project workflows by distributing tasks across autonomous agent hierarchies. The application integrates with numerous LLM providers and models without requiring mandatory signups for free models.",
+          "install": "Visit the official GitHub releases repository to locate the appropriate installation asset for your desktop operating system. Download the designated file such as the AppImage, deb, rpm, or dmg package and execute it to set up the software.",
+          "limitations": "Ensure your system meets compatibility requirements for running local desktop packages under the AGPL-3.0 license. Performance and model availability may depend on your chosen LLM provider configuration and network access."
+        },
+        "fr": {
+          "title": "agent-teams-ai Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez agent-teams-ai pour gérer des équipes d'agents IA sur votre bureau. Coordonnez des tâches et suivez l'avancement via un tableau kanban.",
+          "keyword": "agent-teams-ai application bureau",
+          "summary": "agent-teams-ai est une application de bureau conçue pour permettre aux utilisateurs de gérer plusieurs agents IA organisés en équipes hiérarchiques. Le logiciel propose une interface de tableau kanban où les agents gèrent des tâches de manière autonome, communiquent entre eux et examinent le travail pendant que vous donnez des directives globales. Il prend en charge plus de 300 modèles et 200 fournisseurs de LLM.",
+          "benefits": "Les utilisateurs peuvent superviser des flux de travail complexes en répartissant les tâches entre des hiérarchies d'agents autonomes. L'application s'intègre à de nombreux fournisseurs de LLM et propose des modèles gratuits sans authentification obligatoire.",
+          "install": "Accédez au dépôt officiel des versions sur GitHub pour trouver l'installateur adapté à votre système d'exploitation de bureau. Téléchargez le fichier correspondant, tel que le paquet AppImage, deb, rpm ou dmg, puis exécutez-le pour installer le logiciel.",
+          "limitations": "Assurez-vous que votre système respecte les conditions de compatibilité pour exécuter les paquets de bureau sous licence AGPL-3.0. Les performances dépendent de la configuration de votre fournisseur de LLM et de l'accès au réseau."
+        },
+        "ar": {
+          "title": "agent-teams-ai دليل التحميل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل agent-teams-ai لإدارة فرق الوكلاء الذكيين على سطح المكتب. قم بتنسيق المهام وتتبع التقدم باستخدام لوحة كانبان.",
+          "keyword": "تطبيق agent-teams-ai سطح المكتب",
+          "summary": "برنامج agent-teams-ai هو تطبيق سطح مكتب مصمم لتمكين المستخدمين من إدارة وكلاء ذكاء اصطناعي متعددين منظمين في فرق هرمية. يوفر البرنامج واجهة لوحة كانبان حيث يتعامل الوكلاء الآليون مع المهام، ويتواصلون مع بعضهم البعض، ويراجعون عمل بعضهم أثناء إعطاء الأوامر ذات المستوى العالي. وهو يدعم أكثر من 300 نموذج وأكثر من 200 مزود لنموذج اللغة الكبير.",
+          "benefits": "يمكن للمستخدمين الإشراف على سير عمل البرمجة والمشاريع المعقدة عن طريق تووزيع المهام عبر تسلسلات هرمية للوكلاء المستقلين. يتكامل التطبيق مع العديد من مزودي النماذج دون الحاجة لتسجيل إلزامي للنماذج المجانية.",
+          "install": "قم بزيارة مستودع الإصدارات الرسمي على جيت هب لتحديد ملف التثبيت المناسب لنظام تشغيل سطح المكتب لديك. قم بتنزيل الملف المحدد مثل حزمة AppImage أو deb أو rpm أو dmg وقم بتشغيله لتثبيت البرنامج.",
+          "limitations": "تأكد من أن نظامك يلبي متطلبات التوافق لتشغيل حزم سطح المكتب بموجب رخصة AGPL-3.0. قد تعتمد الأداء وتوافر النماذج على تكوين مزود نموذج اللغة الخاص بك."
+        }
+      }
     },
     {
       "id": "ShayanAbbas1/dbdelve",
@@ -1842,7 +1902,37 @@
       "score": 75.97,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/main/docs/assets/logo.svg",
+      "copy": {
+        "en": {
+          "title": "dsh-TUI Download & Desktop Guide | NEXDO",
+          "meta_description": "Download dsh-TUI for desktop. Interactive terminal UI for DeepSeek Harness with pixel-whale header, live work status, and MIT license.",
+          "keyword": "dsh-TUI",
+          "summary": "dsh-TUI is an interactive terminal user interface designed for DeepSeek Harness. It features a pixel-whale header, live work status, streaming thinking, and a context progress bar. Distributed under the MIT license, it operates with low overhead and smooth mouse interaction.",
+          "benefits": "Provides smooth mouse interaction and low overhead within a terminal environment. Includes a pixel-whale header and live tracking features such as a TPS gauge and context progress bar.",
+          "install": "Download the setup executable asset such as dsh-tui-setup-win-x64.exe from the official GitHub repository releases. Alternatively, use the one-command installation method available via npm.",
+          "limitations": "Panels without a verified component identity are temporary and settings toggles are not saved permanently. Old actN:panel entries require manual removal and re-selection."
+        },
+        "fr": {
+          "title": "dsh-TUI Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez dsh-TUI pour ordinateur. Interface utilisateur en terminal interactive pour DeepSeek Harness avec licence MIT.",
+          "keyword": "dsh-TUI",
+          "summary": "dsh-TUI est une interface utilisateur en terminal interactive conçue pour DeepSeek Harness. Elle intègre un en-tête avec une baleine en pixel art, un suivi d'état en direct et une barre de progression contextuelle. Distribuée sous licence MIT, elle fonctionne avec de faibles ressources et une interaction fluide.",
+          "benefits": "Offre une interaction fluide à la souris et une faible consommation de ressources dans un environnement de terminal. Intègre un en-tête original et des outils de suivi en direct tels qu'une jauge TPS.",
+          "install": "Téléchargez l'exécutable d'installation tel que dsh-tui-setup-win-x64.exe depuis les versions officielles du dépôt GitHub. Vous pouvez également utiliser la méthode d'installation en une seule commande via npm.",
+          "limitations": "Les panneaux sans identité de composant vérifiée sont temporaires et leurs options ne sont pas enregistrées définitivement. Les anciennes entrées actN:panel nécessitent une suppression manuelle."
+        },
+        "ar": {
+          "title": "dsh-TUI تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل dsh-TUI لسطح المكتب. واجهة طرفية تفاعلية لـ DeepSeek Harness مع رأس حوت بكسل وترخيص MIT.",
+          "keyword": "dsh-TUI",
+          "summary": "دبي إس إتش-تي يو آي هي واجهة مستخدم طرفية تفاعلية مصممة خصيصاً لـ DeepSeek Harness. تتميز برأس حوت بكسل، وحالة عمل مباشرة، وعرض تفكير متدفق، وشريط تقدم للسياق. يتم توزيعها بموجب ترخيص MIT وتعمل بكفاءة منخفضة في استهلاك الموارد.",
+          "benefits": "توفر تفاعلاً سلساً بالماوس واستخداماً منخفضاً للموارد داخل بيئة الطرفية. تتضمن رسومات حوت بكسل وميزات تتبع مباشرة مثل مؤشر سرعة المعالجة وشريط تقدم السياق.",
+          "install": "قم بتنزيل ملف الإعداد القابل للتنفيذ مثل dsh-tui-setup-win-x64.exe من إصدارات مستودع GitHub الرسمي. بدلاً من ذلك، استخدم طريقة التثبيت بأمر واحد المتاحة عبر npm.",
+          "limitations": "لوحات التحكم التي لا تحمل هوية مكون معتمدة تعتبر مؤقتة ولا يتم حفظ إعداداتها بشكل دائم. تتطلب الإدخالات القديمة إزالة يدوية وإعادة اختيار."
+        }
+      }
     },
     {
       "id": "octelium/octelium",
@@ -1891,7 +1981,37 @@
       "score": 75.898,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/octelium/octelium/main/unsorted/logo/main.png",
+      "copy": {
+        "en": {
+          "title": "octelium Download & Desktop Guide | NEXDO",
+          "meta_description": "Download octelium version 0.52.0 for desktop and server. Review open source self-hosted zero trust secure access platform installation steps and constraints.",
+          "keyword": "octelium download",
+          "summary": "Octelium is a free and open source, self-hosted unified zero trust secure access platform operating under the AGPL-3.0 license. It functions as a remote access VPN, a ZTNA platform, an API or AI gateway, a PaaS, and a homelab infrastructure tool. The software provides context-aware access control for both humans and workloads across diverse environments.",
+          "benefits": "It offers a unified self-hosted architecture combining zero trust access, reverse proxy tunneling, and API gateway capabilities. Users can manage secure connections without relying on commercial third-party cloud services.",
+          "install": "Retrieve the official release packages such as octelium-0.52.0-amd64.msi or pkg installers directly from the verified GitHub repository. Follow the repository release instructions to complete your setup safely.",
+          "limitations": "Ensure hardware and operating system compatibility before installing platform packages. Self-hosted deployments require administrative oversight for infrastructure configuration and maintenance."
+        },
+        "fr": {
+          "title": "octelium Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez octelium version 0.52.0. Consultez les étapes d'installation et les limites de cette plateforme open source d'accès sécurisé zero trust.",
+          "keyword": "télécharger octelium",
+          "summary": "Octelium est une plateforme open source auto-hébergée unifiée d'accès sécurisé zero trust sous licence AGPL-3.0. Elle sert de VPN d'accès distant, de plateforme ZTNA, de passerelle API ou IA et d'infrastructure de laboratoire. Le logiciel gère le contrôle d'accès contextuel pour les utilisateurs et les charges de travail.",
+          "benefits": "Il propose une architecture auto-hébergée combinant accès de confiance zéro, tunnellisation et passerelle API. Les utilisateurs gèrent des connexions sécurisées sans dépendre de services cloud tiers.",
+          "install": "Téléchargez les packages officiels tels que octelium-0.52.0-amd64.msi ou pkg depuis le dépôt GitHub officiel. Suivez les instructions de la page des versions pour effectuer l'installation.",
+          "limitations": "Vérifiez la compatibilité du système d'exploitation avant d'installer les fichiers fournis. Les déploiements auto-hébergés nécessitent une maintenance et une configuration minutieuses de l'infrastructure."
+        },
+        "ar": {
+          "title": "تحميل octelium ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل octelium الإصدار 0.52.0.راجع خطوات التثبيت والقيود الخاصة بمنصة الوصول الآمن ذات الثقة المعدفرة والمستضافة ذاتياً.",
+          "keyword": "تحميل octelium",
+          "summary": "أوكتيليوم (octelium) هي منصة وصول آمن موحدة ومفتوحة المصدر ومستضافة ذاتياً للثقة المعدومة تحت رخصة AGPL-3.0. تعمل كشبكة افتراضية خاصة للaccès البعيد أو منصة ZTNA أو بوابة API أو الذكاء الاصطناعي وبنية تحتية للمختبرات المنزلية. توفر البرمجيات تحكماً في الوصول يعتمد على السياق لكل من البشر وأعباء العمل.",
+          "benefits": "يقدم بنية أساسية موحدة مستضافة ذاتياً تجمع بين الوصول الخالي من الثقة وتقنيات البوابات الآمنة. يمكن للمستخدمين إدارة الاتصالات الآمنة دون الاعتماد على خدمات سحابية تجارية خارجية.",
+          "install": "قم بتنزيل حزم الإصدارات الرسمية مثل حزم msi أو pkg من مستودع GitHub الرسمي. اتبع إرشادات الإصدار المتاحة في المستودع لإكمال الإعداد بأمان.",
+          "limitations": "تأكد من توافق نظام التشغيل قبل تثبيت حزم البرامج المتاحة. تتطلب عمليات النشر المستضافة ذاتياً إشرافاً إدارياً لتكوين البنية الأساسية وصيانتها."
+        }
+      }
     },
     {
       "id": "mizorewww/Rayon",
@@ -1920,7 +2040,37 @@
       "score": 75.393,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/mizorewww/Rayon/main/Resources/Icon.png",
+      "copy": {
+        "en": {
+          "title": "Rayon Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Rayon for macOS. Native SSH terminal built on Ghostty, SFTP file transfer, and live server monitor for Linux and macOS servers.",
+          "keyword": "Rayon macOS SSH terminal",
+          "summary": "Rayon is a native macOS application designed for managing Linux and macOS servers through an integrated interface. It combines an SSH terminal built on Ghostty with SFTP file transfer and a live resource monitor in a side-by-side view. Users can handle server connections, quick connections, and terminal configurations within a unified workspace.",
+          "benefits": "It provides a native Ghostty terminal featuring GPU rendering and extensive theme support alongside built-in server monitoring tools. Users can manage multiple servers efficiently with shared identities, snippets, and integrated port forwarding capabilities.",
+          "install": "You can install Rayon by running brew install --cask mizorewww/tap/rayon in your terminal. Alternatively, you can download the signed and notarized Rayon-2.8.dmg disk image directly from the official GitHub releases page.",
+          "limitations": "The application requires macOS 13 or later to run. It may optionally send anonymous diagnostics depending on your settings, though server addresses, credentials, and files remain local."
+        },
+        "fr": {
+          "title": "Télécharger Rayon pour macOS | Guide Desktop NEXDO",
+          "meta_description": "Téléchargez Rayon pour macOS. Terminal SSH natif basé sur Ghostty, transfert de fichiers SFTP et moniteur de serveur en direct.",
+          "keyword": "Rayon terminal SSH macOS",
+          "summary": "Rayon est une application native pour macOS conçue pour administrer des serveurs Linux et macOS via une interface intégrée. Elle associe un terminal SSH basé sur Ghostty, un client de transfert de fichiers SFTP et un moniteur de ressources en direct. Les utilisateurs peuvent gérer leurs connexions et configurer le terminal dans un espace de travail unifié.",
+          "benefits": "L'application offre un terminal Ghostty natif avec accélération GPU et de nombreux thèmes, ainsi qu'un suivi des serveurs sans agent tiers. Elle prend en charge les identités partagées, l'exécution de scripts et le transfert de port.",
+          "install": "Installez Rayon via la commande brew install --cask mizorewww/tap/rayon dans votre terminal. Vous pouvez également télécharger l'image disque officielle Rayon-2.8.dmg depuis la page des versions sur GitHub.",
+          "limitations": "Le logiciel nécessite macOS 13 ou une version ultérieure. Il peut envoyer des données de diagnostic anonymes selon les paramètres configurés par l'utilisateur."
+        },
+        "ar": {
+          "title": "تحميل برنامج Rayon لجهاز الكمبيوتر | دليل سطح المكتب NEXDO",
+          "meta_description": "قم بتنزيل Rayon لنظام ماك. محطة طرفية SSH مبنية على Ghostty مع نقل ملفات SFTP ومراقبة للخادم.",
+          "keyword": "Rayon محطة طرفية SSH ماك",
+          "summary": "رايون هو تطبيق أصلي لنظام ماك مصمم لإدارة خادرت لينكس وماك من خلال واجهة متكاملة. يجمع التطبيق بين محطة طرفية SSH مبنية على Ghostty ونقل ملفات SFTP ومراقب مباشر للموارد. يتيح للمستخدمين التعامل مع اتصالات الخوادم وإعدادات المحطة الطرفية في مساحة عمل واحدة.",
+          "benefits": "يوفر محطة طرفية أصلية مع دعم الرسوميات ومجموعة واسعة من السمات بجانب أدوات مراقبة الخادم المدمجة. يدعم إدارات الهويات المشتركة، واختصارات الأوامر، وإعادة توجيه المنافذ.",
+          "install": "يمكنك تثبيت البرنامج باستخدام الأمر brew install --cask mizorewww/tap/rayon في الطرفية. أو بدلاً من ذلك، قم بتنزيل ملف القرص Rayon-2.8.dmg الموثق مباشرة من صفحة الإصدارات الرسمية على جيثب.",
+          "limitations": "يتطلب التطبيق نظام macOS 13 أو الإصدارات الأحدث ليعمل. قد يقوم بإرسال تقارير تشخيصية مجهولة وفقاً للإعدادات التي تحددها."
+        }
+      }
     },
     {
       "id": "eugenioenko/ttt",
@@ -1963,7 +2113,37 @@
       "score": 74.18,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/eugenioenko/ttt/main/docs-web/src/assets/logo.svg",
+      "copy": {
+        "en": {
+          "title": "ttt Download & Desktop Guide | NEXDO",
+          "meta_description": "Download ttt (Terminal Text Tool) for Windows, macOS, and Linux. Read the desktop software guide, install steps, and system limitations.",
+          "keyword": "ttt editor download",
+          "summary": "TTT Editor, also known as Terminal Text Tool, is a terminal-based text editor featuring a terminal user interface that mimics graphical environments. Distributed as a single Go binary with zero configuration required, it provides an alternative text editing experience directly within your terminal workspace. The software includes syntax highlighting, multi-cursor editing, and project navigation capabilities.",
+          "benefits": "It operates as a standalone binary without requiring complex setup or configuration files. It offers native terminal integration while supporting familiar features like syntax highlighting and workspace navigation.",
+          "install": "Windows users can install the software via Scoop by running 'scoop install ttt' in the command line. Alternatively, pre-built binaries such as ttt-windows-amd64.exe and ttt-windows-arm64.exe can be downloaded directly from the official GitHub releases page.",
+          "limitations": "Optional tools such as Git and ripgrep must be installed separately to enable source control and workspace search features. Building from source utilizes development code that may lack the stability of official releases."
+        },
+        "fr": {
+          "title": "ttt Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez ttt (Terminal Text Tool) pour Windows, macOS et Linux. Consultez le guide d'installation et les limites du logiciel.",
+          "keyword": "ttt éditeur terminal téléchargement",
+          "summary": "L'éditeur TTT, ou Terminal Text Tool, est un outil de texte textuel fonctionnant dans le terminal avec une interface utilisateur textuelle aux sensations graphiques. Fourni sous forme de binaire unique en Go sans configuration requise, il s'exécute directement dans votre environnement de travail. Le logiciel intègre la coloration syntaxique, l'édition multi-curseur et la navigation dans les fichiers.",
+          "benefits": "Il fonctionne comme un binaire autonome sans nécessiter de configuration initiale complexe. Il offre une intégration native au terminal tout en prenant en charge des fonctionnalités d'édition courantes.",
+          "install": "Les utilisateurs de Windows peuvent installer le logiciel via Scoop en exécutant la commande 'scoop install ttt'. Des binaires précompilés pour les architectures Intel et ARM sont également disponibles sur la page officielle des versions GitHub.",
+          "limitations": "Des outils optionnels comme Git et ripgrep sont nécessaires pour activer le contrôle de source et la recherche. La compilation à partir du code source peut inclure des fonctionnalités de développement moins stables."
+        },
+        "ar": {
+          "title": "ttt تحميل وتطبيق سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل محرر النص ttt لأنظمة التشغيل المختلفة. اطلع على دليل التثبيت وخطوات التنزيل والمتطلبات.",
+          "keyword": "تحميل محرر ttt",
+          "summary": "محرر ttt هو أداة نصوص تعمل داخل سطر الأوامر وتوفر واجهة مستخدم تحاكي التطبيقات الرسومية. يتم توزيع البرنامج كملف ثنائي أحادي بلغة غو دون الحاجة لأي إعدادات مسبقة، مما يجعله بديلاً مباشراً داخل بيئة العمل الطرفية. يتضمن البرنامج ميزات تمييز الصيغة والتحرير متعدد المؤشرات.",
+          "benefits": "يعمل كبرنامج ثنائي مستقل بذاته دون الحاجة لملفات تهيئة معقدة. يوفر تكاملاً مباشراً مع واجهة الأوامر مع دعم ميزات التحرير الأساسية.",
+          "install": "يمكن لمستخدمي ويندوز تثبيت البرنامج عبر أداة Scoop من خلال تنفيذ الأمر 'scoop install ttt'. كما يمكن تنزيل الملفات الثنائية الجاهزة مباشرة من صفحة الإصدارات الرسمية على منصة جيت هب.",
+          "limitations": "تتطلب بعض الميزات المتقدمة مثل التحكم بالإصدارات تثبيت أدوات خارجية بشكل منفصل. قد تحتوي النسخ المبنية من مصدر الكود على ميزات قيد التطوير أقل استقراراً من الإصدارات الرسمية."
+        }
+      }
     },
     {
       "id": "mfat/sshpilot",
@@ -2042,7 +2222,37 @@
       "score": 74.835,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Downvid/downvid/main/app/build/appicon.png",
+      "copy": {
+        "en": {
+          "title": "Downvid Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Downvid desktop GUI for yt-dlp and FFmpeg. Cross-platform open-source video downloader tool. Read installation steps and limits.",
+          "keyword": "Downvid desktop downloader",
+          "summary": "Downvid is a modern, cross-platform open-source video downloader graphical user interface built for yt-dlp and FFmpeg. It allows users to save high-definition videos locally across various operating systems. The software features an interface designed to simplify the video saving process.",
+          "benefits": "Provides a convenient graphical interface for yt-dlp and FFmpeg functionality. Cross-platform compatibility enables usage across different operating system environments.",
+          "install": "Acquire the official installation package from the designated GitHub releases page. Execute the downloaded file according to your operating system requirements.",
+          "limitations": "Serves strictly as a GUI wrapper and contains no built-in bypass mechanisms for technical protection measures. Users must assume full compliance responsibilities regarding copyright laws and platform regulations."
+        },
+        "fr": {
+          "title": "Downvid Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Downvid, une interface graphique open-source pour yt-dlp et FFmpeg. Consultez les étapes d'installation et les limites.",
+          "keyword": "Downvid téléchargeur de vidéos",
+          "summary": "Downvid est une application de bureau open-source et multiplateforme conçue comme interface graphique pour yt-dlp et FFmpeg. Cet outil permet de sauvegarder localement des vidéos en haute définition. Il offre une solution simple pour gérer les téléchargements vidéo sur plusieurs systèmes.",
+          "benefits": "Offre une interface visuelle pratique pour exploiter les capacités de yt-dlp et FFmpeg. Prend en charge différents environnements de systèmes d'exploitation grâce à sa conception multiplateforme.",
+          "install": "Téléchargez le paquet d'installation officiel depuis la page des versions de GitHub. Exécutez le fichier récupéré en suivant la procédure standard de votre système.",
+          "limitations": "Fonctionne comme une simple interface pour yt-dlp et n'inclut aucun mécanisme de contournement des mesures de protection. Les utilisateurs doivent respecter les lois locales sur le droit d'auteur et les conditions des plateformes."
+        },
+        "ar": {
+          "title": "Downvid Download & Desktop Guide | NEXDO",
+          "meta_description": "تحميل برنامج Downvid الواجهة الرسومية المفتوحة المصدر لتحميل الفيديوهات. اطلع على خطوات التثبيت والقيود التقنية.",
+          "keyword": "Downvid تحميل فيديو",
+          "summary": "داون فيد (Downvid) هو أداة حديثة ومفتوحة المصدر ومتعددة المنصات لتنزيل الفيديوهات، تعمل واجهة رسومية لأدوات yt-dlp و FFmpeg. يتيح البرنامج للمستخدمين حفظ مقاطع الفيديو عالية الدقة محلياً بسهولة. يتميز بتصميم يوفر واجهة مبسطة لإدارة عمليات التنزيل عبر الأنظمة المختلفة.",
+          "benefits": "يوفر واجهة رسومية مريحة لاستخدام قدرات yt-dlp و FFmpeg. تتيح التوافقية متعددة المنصات إمكانية التشغيل عبر بيئات أنظمة التشغيل المختلفة.",
+          "install": "احصل على حزمة التثبيت الرسمية من صفحة الإصدارات في مستودع جيت هاب المخصص. قم بتشغيل الملف المُنزّل وفقاً لمتطلبات نظام التشغيل الخاص بك.",
+          "limitations": "يعمل التطبيق كواجهة رسومية فقط ولا يتضمن أي رموز لتجاوز تدابير الحماية التقنية. يتحمل المستخدم وحدَه مسؤولية الالتزام بقوانين حقوق النشر وقواعد المنصات."
+        }
+      }
     },
     {
       "id": "simplex-chat/simplex-chat",
@@ -2080,7 +2290,37 @@
       "score": 74.457,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/simplex-chat/simplex-chat/master/images/github-banner.jpg",
+      "copy": {
+        "en": {
+          "title": "simplex-chat Download & Desktop Guide | NEXDO",
+          "meta_description": "Download simplex-chat for desktop and explore features. Messaging network operating without user identifiers using end-to-end encryption.",
+          "keyword": "simplex-chat desktop download",
+          "summary": "simplex-chat is a messaging platform designed to operate without user identifiers of any kind. It utilizes double-ratchet end-to-end encryption alongside an additional encryption layer to protect user messages and metadata, including who you talk to and when. Desktop applications are available for supported operating systems alongside mobile versions.",
+          "benefits": "It aims to protect your messages and metadata from exposure by lacking user identifiers. It provides communication options through private connections and user groups.",
+          "install": "Obtain the installation files directly from the official GitHub repository releases page. Select the appropriate desktop package for your system, such as AppImage or deb files for Linux or dmg files for macOS.",
+          "limitations": "Database migrations on the master branch can change prior to an official release, so running master directly requires careful handling. Replies from the development team can take up to 24 hours."
+        },
+        "fr": {
+          "title": "simplex-chat Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez simplex-chat pour le bureau. Réseau de messagerie fonctionnant sans identifiants utilisateur avec chiffrement de bout en bout.",
+          "keyword": "simplex-chat bureau télécharger",
+          "summary": "simplex-chat est une plateforme de messagerie conçue pour fonctionner sans aucun identifiant utilisateur. Elle utilise un chiffrement de bout en bout à double cliquet avec une couche de chiffrement additionnelle pour protéger les messages et les métadonnées. Des applications de bureau et mobiles sont proposées pour la communication.",
+          "benefits": "Il vise à protéger vos messages et métadonnées contre l'exposition en n'utilisant aucun identifiant utilisateur. Il offre des options de communication via des connexions privées et des groupes d'utilisateurs.",
+          "install": "Téléchargez les fichiers d'installation directement depuis la page des versions du dépôt GitHub officiel. Choisissez le paquet de bureau adapté à votre système, comme les fichiers AppImage ou deb pour Linux ou dmg pour macOS.",
+          "limitations": "Les migrations de base de données sur la branche principale peuvent changer avant une version officielle, donc l'utilisation de master demande de la prudence. Les réponses de l'équipe peuvent prendre jusqu'à 24 heures."
+        },
+        "ar": {
+          "title": "simplex-chat تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل simplex-chat لسطح المكتب. شبكة مراسلة تعمل بدون معرفات مستخدم مع تشفير من طرف إلى طرف.",
+          "keyword": "تحميل simplex-chat سطح المكتب",
+          "summary": "simplex-chat هي منصة مراسلة مصممة للعمل بدون أي معرفات مستخدم من أي نوع. تستخدم تشفيراً من طرف إلى طرف مع طبقة تشفير إضافية لحماية رسائل المستخدمين البيانات الوصفية. تتوفر تطبيقات سطح المكتب وأنظمة المحمول لتسهيل الاتصال.",
+          "benefits": "يهدف إلى حماية رسائلك وبياناتك الوصفية من التعرض لعدم وجود معرفات للمستخدمين. يوفر خيارات اتصال عبر اتصالات خاصة ومجموعات المستخدمين.",
+          "install": "احصل على ملفات التثبيت مباشرة من صفحة الإصدارات في مستودع GitHub الرسمي. اختر حزمة سطح المكتب المناسبة لنظامك مثل ملفات AppImage أو deb لنظام لينكس أو dmg لنظام ماك.",
+          "limitations": "يمكن أن تتغير عمليات ترحيل قاعدة البيانات على الفرع الرئيسي قبل الإصدار الرسمي، لذا فإن تشغيل الفرع الرئيسي يتطلب الحذر. قد تستغرق ردود فريق العمل وقتاً يصل إلى 24 ساعة."
+        }
+      }
     },
     {
       "id": "Beaver-Notes/Beaver-Notes",
@@ -2112,7 +2352,37 @@
       "score": 74.241,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Beaver-Notes/beaver-website/main/src/assets/logo.png",
+      "copy": {
+        "en": {
+          "title": "Beaver-Notes Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Beaver-Notes desktop workspace for notes and projects. Read installation steps, local-first features, and MIT license details.",
+          "keyword": "Beaver-Notes desktop",
+          "summary": "Beaver-Notes is an open-source, local-first workspace designed for notes, projects, and meetings. It provides a rich-text editor, Markdown support, and knowledge management features like folders and links. The application emphasizes data privacy by keeping your workspace on your device.",
+          "benefits": "Organize your documents and notes securely with application-level encryption and local-first storage. Use the rich editor and Markdown formatting to structure information according to your workflow.",
+          "install": "Visit the official GitHub repository to access the release assets. Download the appropriate installer package for your operating system.",
+          "limitations": "Ensure you verify compatibility with your specific operating system architecture before downloading the release files."
+        },
+        "fr": {
+          "title": "Beaver-Notes Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez l'espace de travail de bureau Beaver-Notes. Consultez les étapes d'installation, les fonctionnalités locales et la licence MIT.",
+          "keyword": "Beaver-Notes bureau",
+          "summary": "Beaver-Notes est un espace de travail open-source et local pour la gestion des notes et des projets. Il comprend un éditeur de texte riche, la prise en charge de Markdown et des outils d'organisation. L'application est conçue pour maintenir vos données privées sur votre appareil.",
+          "benefits": "Organisez vos documents en toute sécurité grâce au stockage local et au chiffrement. Profitez d'un éditeur puissant pour structurer vos notes et vos idées.",
+          "install": "Accédez au dépôt GitHub officiel pour récupérer les fichiers de version. Téléchargez le programme d'installation correspondant à votre système.",
+          "limitations": "Vérifiez la compatibilité de votre architecture système avant de procéder au téléchargement des fichiers d'installation."
+        },
+        "ar": {
+          "title": "تحميل Beaver-Notes ودليلك لسطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل مساحة عمل سطح المكتب Beaver-Notes للملاحظات والمشاريع. اقرأ خطوات التثبيت ومميزات التخزين المحلي وترخيص MIT.",
+          "keyword": "Beaver-Notes سطح المكتب",
+          "summary": "تطبيق Beaver-Notes هو مساحة عمل مفتوحة المصدر تركز على التخزين المحلي للملاحظات والمشاريع والاجتماعات. يتضمن محرراً للنصوص الغنية ودعم لغة Markdown وأدوات إدارة المعرفة. يهدف التطبيق إلى الحفاظ على خصوصية بياناتك على جهازك الخاص.",
+          "benefits": "قم بتنظيم مستنداتك وملاحظاتك بأمان باستخدام التخزين المحلي وميزات التشفير. استمتع بمحرر قوي لتنظيم المعلومات وفقاً لسير عملك.",
+          "install": "تفضل بزيارة مستودع GitHub الرسمي للوصول إلى إصدارات التطبيق. قم بتنزيل حزمة التثبيت الملائمة لنظام تشغيلك.",
+          "limitations": "تأكد من توافق حزمة التثبيت مع معمات نظام التشغيل لديك قبل البدء في عملية التنزيل."
+        }
+      }
     },
     {
       "id": "UnboundTechCo/defyxVPN",
@@ -2146,7 +2416,37 @@
       "score": 74.244,
       "trends": [],
       "selected_date": "2026-11-28",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/UnboundTechCo/defyxVPN/main/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png",
+      "copy": {
+        "en": {
+          "title": "defyxVPN Download & Desktop Guide | NEXDO",
+          "meta_description": "Download defyxVPN for desktop to secure your internet connection with privacy protection. Access official installation files via GitHub releases.",
+          "keyword": "defyxVPN desktop download",
+          "summary": "defyxVPN is an open-source VPN application built with Flutter designed to provide privacy protection and internet freedom. It features a user-friendly interface with one-tap connection controls and integrated internet speed testing. The software unifies multiple protocols through the DXcore backend without requiring manual configuration.",
+          "benefits": "Users can establish a secure connection using a simple one-tap interface and test their network performance directly within the app. The open-source nature under the MIT license ensures transparency for desktop users.",
+          "install": "Obtain the installation files from the official GitHub releases page. Select the appropriate desktop package such as the Windows installer or Linux formats to set up the software.",
+          "limitations": "Requires familiarity with desktop package management and lacks manual protocol configuration options within the basic interface."
+        },
+        "fr": {
+          "title": "defyxVPN Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez defyxVPN pour sécuriser votre connexion Internet. Consultez le guide d'installation officiel et obtenez les fichiers depuis GitHub.",
+          "keyword": "télécharger defyxVPN bureau",
+          "summary": "defyxVPN est une application VPN open-source développée avec Flutter pour assurer la protection de la vie privée et la liberté sur Internet. Elle propose une interface simple avec une fonctionnalité de connexion en un seul geste et un test de vitesse intégré. L'outil utilise le backend DXcore pour unifier divers protocoles sans configuration manuelle complexe.",
+          "benefits": "L'application offre une interface épurée avec des commandes de connexion directes et des outils intégrés de test de performance réseau. Son code sous licence MIT offre une transparence appréciable.",
+          "install": "Récupérez les fichiers d'installation depuis la page officielle des versions sur GitHub. Choisissez le paquet adapté à votre système d'exploitation de bureau pour procéder à l'installation.",
+          "limitations": "L'utilisation peut nécessiter une attention particulière lors de la gestion des paquets de bureau et ne propose pas de configuration manuelle avancée dans l'interface de base."
+        },
+        "ar": {
+          "title": "defyxVPN تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق defyxVPN المفتوح المصدر لحماية الخصوصية وتأمين اتصال الإنترنت على جهاز سطح المكتب الخاص بك عبر الإصدارات الرسمية.",
+          "keyword": "تنزيل defyxVPN سطح المكتب",
+          "summary": "تطبيق defyxVPN هو برمجية شبكة افتراضية خاصة مفتوحة المصدر مبنية باستخدام إطار عمل Flutter لتوفير حماية الخصوصية وحرية الإنترنت. يضم التطبيق واجهة مستخدم بسيطة مع ميزة الاتصال بضغطة واحدة وأداة لاختبار سرعة الإنترنت. يعتمد النظام على خلفية DXcore لتوحيد البروتوكولات دون الحاجة إلى تكوين يدوي معقد.",
+          "benefits": "يمنح المستخدمين القدرة على تأمين الاتصال عبر واجهة سهلة وتقييم أداء الشبكة مباشرة. تضمن رخصة MIT المفتوحة المصدر للمستخدمين إمكانية مراجعة الشفافية البرمجية.",
+          "install": "احصل على ملفات التثبيت من صفحة الإصدارات الرسمية على GitHub. حدد حزمة سطح المكتب الملائمة لنظام التشغيل لدیک لتنصيب التطبيق.",
+          "limitations": "قد يتطلب التثبيت التعامل مع حزم الأنظمة المختلفة، كما يخلو من خيارات التكوين اليدوي المتقدمة للبروتوكولات في الواجهة الأساسية."
+        }
+      }
     },
     {
       "id": "fif7y/dimble",
@@ -7126,7 +7426,17 @@
     "miaoyan",
     "tablepro",
     "pomerium",
-    "go-musicfox"
+    "go-musicfox",
+    "nimbalyst",
+    "agent-teams-ai",
+    "dsh-tui",
+    "octelium",
+    "rayon",
+    "ttt",
+    "downvid",
+    "beaver-notes",
+    "simplex-chat",
+    "defyxvpn"
   ],
   "failures": {
     "rtk": "No verified app logo in publisher README or repository",
@@ -7134,7 +7444,8 @@
     "kitty": "No verified app logo in publisher README or repository",
     "app-store-connect-cli": "No verified app logo in publisher README or repository",
     "everywhere": "No verified app logo in publisher README or repository",
-    "mac-apk": "No verified app logo in publisher README or repository"
+    "mac-apk": "No verified app logo in publisher README or repository",
+    "dbdelve": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "submarine": 1,
@@ -7160,9 +7471,20 @@
     "miaoyan": 1,
     "tablepro": 1,
     "pomerium": 1,
-    "everywhere": 1,
-    "mac-apk": 1,
-    "go-musicfox": 1
+    "everywhere": 2,
+    "mac-apk": 2,
+    "go-musicfox": 1,
+    "nimbalyst": 1,
+    "agent-teams-ai": 1,
+    "dbdelve": 2,
+    "dsh-tui": 1,
+    "octelium": 1,
+    "rayon": 1,
+    "ttt": 1,
+    "downvid": 1,
+    "simplex-chat": 2,
+    "beaver-notes": 1,
+    "defyxvpn": 1
   },
   "target_per_category": 10,
   "available_by_category": {
