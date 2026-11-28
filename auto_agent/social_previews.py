@@ -164,21 +164,37 @@ def prepare(site):
         description = clean(description_meta.get("content", "") if description_meta else "")
         key = "-".join(parts) or "home"
         screenshot_key = key if lang == "en" else lang + "-" + key
-        artwork = local_artwork(site, page, route, screenshot_key)
-        captures += bool(artwork and artwork.parent == SCREENS)
-        art_digest = hashlib.sha256(artwork.read_bytes()).hexdigest() if artwork else ""
-        fingerprint = "\0".join((route, title, description, section, lang, art_digest, "v1"))
-        filename = hashlib.sha256(fingerprint.encode()).hexdigest()[:24] + ".jpg"
-        generated.add(filename)
-        destination = output / filename
-        if not destination.is_file():
-            paint(destination, title, description, artwork, section, route, lang == "ar")
-        image_url = BASE + "/" + OUTPUT + "/" + filename
+        custom = site / "assets" / "share" / "nexdo-ai-tools-share.jpg"
+        # Override only category landing pages, never individual tool pages.
+        # Keep all pixels and the native aspect ratio of the approved artwork.
+        if parts == ["ai-tools"] and custom.is_file():
+            with Image.open(custom) as approved:
+                if approved.format != "JPEG":
+                    raise RuntimeError("AI Tools share override must be a JPEG")
+                image_width, image_height = approved.size
+                approved.verify()
+            if image_width < 600 or image_height < 315:
+                raise RuntimeError("AI Tools share override is too small")
+            version = hashlib.sha256(custom.read_bytes()).hexdigest()[:12]
+            image_url = BASE + "/assets/share/nexdo-ai-tools-share.jpg?v=" + version
+            print("SOCIAL PREVIEW OVERRIDE", route, image_width, image_height)
+        else:
+            image_width, image_height = SIZE
+            artwork = local_artwork(site, page, route, screenshot_key)
+            captures += bool(artwork and artwork.parent == SCREENS)
+            art_digest = hashlib.sha256(artwork.read_bytes()).hexdigest() if artwork else ""
+            fingerprint = "\0".join((route, title, description, section, lang, art_digest, "v1"))
+            filename = hashlib.sha256(fingerprint.encode()).hexdigest()[:24] + ".jpg"
+            generated.add(filename)
+            destination = output / filename
+            if not destination.is_file():
+                paint(destination, title, description, artwork, section, route, lang == "ar")
+            image_url = BASE + "/" + OUTPUT + "/" + filename
         for tag in page.head.find_all("meta", property=re.compile(r"^og:image(?::|$)")):
             tag.decompose()
         for name, value in {
             "og:url": BASE + quote(route), "og:image": image_url, "og:image:type": "image/jpeg",
-            "og:image:width": str(SIZE[0]), "og:image:height": str(SIZE[1]), "og:image:alt": title,
+            "og:image:width": str(image_width), "og:image:height": str(image_height), "og:image:alt": title,
             "twitter:card": "summary_large_image", "twitter:image": image_url, "twitter:image:alt": title,
         }.items():
             set_meta(page, name, value)

@@ -2,6 +2,8 @@ name: GET.NEXDO — SEO Audit and Cloudflare Publish
 on:
   push:
     paths:
+      - 'auto_agent/social_previews.py'
+      - 'site/assets/share/**'
       - 'site/assets/page-quality.css'
       - 'auto_agent/migrate_domain.py'
       - 'auto_agent/seo_enhance.py'
