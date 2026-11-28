@@ -168,6 +168,9 @@ def mobile_candidates(existing):
     from independent_sources import apkpure_candidates
     if len(found)<60:
         for x in apkpure_candidates(existing|set(found),kind='mobile'):found.setdefault(x['id'],x)
+    if len(found)<60:
+        from source_discovery import android_candidates,run
+        for x in run('Independent Android catalog fallback',lambda:android_candidates(existing|set(found),kind='mobile')):found.setdefault(x['id'],x)
     return sorted(found.values(),key=lambda x:-x['score'])
 
 def web_games(existing):
@@ -239,6 +242,11 @@ def games_candidates(existing):
     tv_ids={x['id'] for x in tv}
     mobile=[x for x in mobile if x['id'] not in tv_ids]
     if len(mobile)<30:mobile+=play_candidates(existing|tv_ids|{x['id'] for x in mobile},kind='games')
+    from source_discovery import android_candidates,run
+    if len(tv)<30:tv+=run('TV game catalog fallback',lambda:android_candidates(existing|{x['id'] for x in tv},kind='games',tv=True))
+    tv_ids={x['id'] for x in tv}
+    mobile=[x for x in mobile if x['id'] not in tv_ids]
+    if len(mobile)<30:mobile+=run('Mobile game catalog fallback',lambda:android_candidates(existing|tv_ids|{x['id'] for x in mobile},kind='games'))
     for x in tv:x['daily_group']='tv'
     return mobile[:30]+pc[:30]+tv[:30]
 
@@ -266,7 +274,7 @@ def discover(kind):
     if not options:
         q.write_text(json.dumps({'kind':kind,'date':DATE,'queue':[],'published':prior.get('published',[]),'failures':prior.get('failures',{}),'discovery_error':'No verifiable candidates from configured sources'},ensure_ascii=False,indent=2),encoding='utf-8')
         raise RuntimeError('No verifiable '+kind+' candidates. Refusing fabricated listings.')
-    q.write_text(json.dumps({'kind':kind,'date':DATE,'queue':options,'published':prior.get('published',[]),'failures':prior.get('failures',{}),'source_note':'Apple public charts, iTunes official app listings, GitHub projects'},ensure_ascii=False,indent=2),encoding='utf-8')
+    q.write_text(json.dumps({'kind':kind,'date':DATE,'queue':options,'published':prior.get('published',[]),'failures':prior.get('failures',{}),'source_note':'Multiple public catalogs; canonical publisher verification required; see SOURCE logs'},ensure_ascii=False,indent=2),encoding='utf-8')
     print('Discovered',len(options),kind,'candidates; eligible today up to',MAX_DAILY)
 
 def copy_with_gemini(app,kind):
