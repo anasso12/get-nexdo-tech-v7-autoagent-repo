@@ -42,9 +42,24 @@ def aur():
                 if repo:yield repo
         except Exception as exc:print('SOURCE FAILED AUR',term,str(exc)[:140],flush=True)
 
+def scoop():
+    import agent as a
+    data=a.getjson('https://api.github.com/repos/ScoopInstaller/Extras/git/trees/master?recursive=1')
+    files=[row['path'] for row in data.get('tree',[]) if re.fullmatch(r'bucket/[\w.-]+\.json',row.get('path',''))]
+    # Rotate the bounded manifest sample each day so the full catalog is eventually explored.
+    if not files:return
+    start=sum(ord(c)*i for i,c in enumerate(a.DATE,1))%len(files)
+    for path in (files[start:]+files[:start])[:120]:
+        try:
+            row=read_json('https://raw.githubusercontent.com/ScoopInstaller/Extras/master/'+path)
+            if not any(t in str(row.get('description','')).lower() for t in PC_TERMS):continue
+            repo=github_repo(row.get('homepage'))
+            if repo:yield repo
+        except Exception as exc:print('SOURCE FAILED Scoop',path,str(exc)[:100],flush=True)
+
 def pc_repositories():
     seen=set()
-    for name,fn in [('Homebrew Casks',homebrew),('Arch AUR',aur)]:
+    for name,fn in [('Homebrew Casks',homebrew),('Arch AUR',aur),('Scoop Extras',scoop)]:
         count=0
         for repo in run(name,fn):
             if repo.lower() in seen:continue
@@ -59,12 +74,12 @@ def package_ids(url,host):
         p=urlparse(a['href'])
         if p.hostname and p.hostname not in host:continue
         for part in reversed(p.path.strip('/').split('/')):
-            if re.fullmatch(r'[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+',part) and not part.endswith(('.html','.php','.org','.com')):
+            if re.fullmatch(r'[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+',part) and not part.endswith(('.html','.php')):
                 yield part
                 break
 
 def android_seeds(kind):
-    terms=('AI chatbot','AI assistant','AI voice assistant') if kind=='mobile' else ('puzzle game','racing game','arcade game') if kind=='games' else ('android tv','google tv','tv media player')
+    terms=('AI chatbot','AI assistant','AI voice assistant') if kind=='mobile' else ('puzzle game','racing game','arcade game') if kind=='games' else ('android tv games','tv racing games','tv arcade games') if kind=='tv-games' else ('android tv','google tv','tv media player')
     for label,base,hosts in [
         ('F-Droid','https://search.f-droid.org/?',{'f-droid.org','search.f-droid.org','www.f-droid.org'}),
         ('AppBrain','https://www.appbrain.com/search?',{'appbrain.com','www.appbrain.com'})]:
@@ -88,7 +103,7 @@ def android_candidates(existing,kind='mobile',tv=False):
                 tv_ids.add(parse_qs(urlparse(a['href']).query).get('id',[''])[0])
         except Exception as exc:
             print('SOURCE FAILED TV compatibility',str(exc)[:140],flush=True);return []
-    for source,ident in android_seeds('tv-apps' if tv else kind):
+    for source,ident in android_seeds('tv-games' if tv and kind=='games' else 'tv-apps' if tv else kind):
         aid='play-'+ident
         if aid in seen or (tv and ident not in tv_ids):continue
         seen.add(aid)
