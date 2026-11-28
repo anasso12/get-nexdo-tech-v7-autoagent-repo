@@ -13,7 +13,10 @@ const {chromium}=require('playwright');const assert=require('node:assert/strict'
    assert(geometry.left>=0&&geometry.left<=20&&geometry.right<=geometry.viewport,JSON.stringify(geometry));
    for(const b of geometry.buttons){assert.equal(b.whiteSpace,'nowrap');assert(b.scroll<=b.width+1,JSON.stringify(b))}
   }
+  assert.equal(await page.locator('head script[data-nexdo-meta-pixel="1184704153892343"][type="text/plain"]').count(),1);
+  assert.equal(await page.evaluate(()=>typeof window.fbq),'undefined');
   await panel.locator('button').first().click();assert(await panel.isHidden());
+  assert.equal(await page.evaluate(()=>typeof window.fbq),'undefined');
   await page.locator('[data-nexdo-cookie-preferences]').click();assert(await panel.isVisible());
   await panel.locator('button').first().click();await faq.locator('summary').first().click();assert(await faq.locator('details').first().getAttribute('open')!==null);
   const homeQuestions=await faq.locator('summary').allTextContents();
@@ -31,6 +34,14 @@ const {chromium}=require('playwright');const assert=require('node:assert/strict'
    }
    await general.locator('summary').first().click();assert(await general.locator('details').first().evaluate(e=>e.open));
   }
+  await page.locator('[data-nexdo-cookie-preferences]').click();
+  await panel.locator('button').last().click();
+  await page.waitForFunction(()=>typeof window.fbq==='function');
+  assert.equal(await page.evaluate(()=>window.fbq.queue.filter(x=>x[0]==='track'&&x[1]==='PageView').length),1);
+  assert.equal(await page.evaluate(()=>window.fbq.queue.filter(x=>x[0]==='init'&&x[1]==='1184704153892343').length),1);
+  await page.locator('[data-nexdo-cookie-preferences]').click();
+  await Promise.all([page.waitForEvent('load'),panel.locator('button').first().click()]);
+  assert.equal(await page.evaluate(()=>typeof window.fbq),'undefined');
   await context.close();
  }console.log('Nine FAQs, responsive grid, cookie positioning, label fit and consent controls verified');
 }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});

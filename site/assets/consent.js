@@ -2,7 +2,7 @@
 const key='nexdo-cookie-consent-v1',lang=document.documentElement.lang.slice(0,2);
 const t=({en:['Cookie preferences','Allow optional measurement and marketing tags? Essential features work without them.','Allow optional','Reject optional'],fr:['Préférences de cookies','Autoriser les balises facultatives de mesure et marketing ? Le site fonctionne sans elles.','Autoriser','Refuser'],ar:['تفضيلات الكوكيز','هل تسمح بوسوم القياس والتسويق الاختيارية؟ يعمل الموقع دونها.','السماح','الرفض']})[lang]||['Cookie preferences','Allow optional tags?','Allow optional','Reject optional'];
 let choice=null;try{choice=localStorage.getItem(key)}catch{}
-function activate(){for(const old of document.querySelectorAll('script[data-nexdo-consent-tag]')){if(old.dataset.loaded)continue;old.dataset.loaded='1';const s=document.createElement('script');s.async=true;s.src=old.src;document.head.append(s)}}
+function activate(){for(const old of document.querySelectorAll('script[data-nexdo-consent-tag]')){if(old.dataset.loaded)continue;old.dataset.loaded='1';const s=document.createElement('script');s.async=true;if(old.hasAttribute('src'))s.src=old.src;else if(old.dataset.nexdoMetaPixel)s.textContent=old.textContent;else continue;document.head.append(s)}}
 if(choice==='allow')activate();
 document.querySelectorAll('[data-nexdo-year]').forEach(x=>x.textContent='© '+new Date().getFullYear()+' NEXDO.TECH');
 const panel=document.createElement('section');panel.className='nexdo-cookie-panel';panel.hidden=true;panel.setAttribute('role','region');panel.setAttribute('aria-label',t[0]);
