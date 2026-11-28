@@ -9262,7 +9262,37 @@
       "trends": [],
       "selected_date": "2026-11-28",
       "discovery_source": "Arch AUR",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://github.com/saber-notes/saber/raw/main/assets/icon/icon.png",
+      "copy": {
+        "en": {
+          "title": "saber Download & Desktop Guide | NEXDO",
+          "meta_description": "Download saber, a cross-platform open-source app built for handwriting. Review system assets, installation steps, and core features.",
+          "keyword": "saber handwriting app",
+          "summary": "Saber is a cross-platform, open-source application specifically built for digital handwriting. It offers features such as dark mode note inversion, PDF and image handling, and a specialized highlighter designed to avoid overlapping opacity issues. Users can organize notes in nested folders and synchronize data across devices using custom or official servers.",
+          "benefits": "Provides specialized canvas compositing for highlighters and a dual-password system for note security. Allows flexible self-hosting or official server options for synchronizing notes.",
+          "install": "Download the official Windows installer (SaberInstaller_v1.38.0.exe) or Linux AppImage assets directly from the GitHub repository release page. Execute the downloaded package following standard desktop setup prompts.",
+          "limitations": "Ensure proper configuration of your chosen sync server if you choose not to use the official server option. Compatibility depends on maintaining compatible client and server versions."
+        },
+        "fr": {
+          "title": "Télécharger saber et guide de bureau | NEXDO",
+          "meta_description": "Téléchargez saber, l'application open-source multiplateforme conçue pour l'écriture manuscrite. Consultez les détails d'installation.",
+          "keyword": "saber application écriture manuscrite",
+          "summary": "Saber est une application open-source multiplateforme conçue pour l'écriture manuscrite numérique. Elle propose l'inversion des notes en mode sombre, la gestion des PDF et des images, ainsi qu'un surligneur spécialisé pour éviter les problèmes de superposition. Les utilisateurs peuvent organiser leurs notes dans des dossiers imbriqués et synchroniser leurs données.",
+          "benefits": "Offre un rendu de surlignage cohérent et un système à double mot de passe pour la protection des données. Permet de stocker les notes sur des serveurs officiels ou hébergés par vos soins.",
+          "install": "Téléchargez l'installateur Windows officiel (SaberInstaller_v1.38.0.exe) ou les fichiers AppImage pour Linux depuis la page des versions GitHub. Exécutez le fichier téléchargé pour finaliser l'installation sur votre bureau.",
+          "limitations": "Vérifiez la configuration de votre serveur de synchronisation si vous décidez d'héberger vos propres données. Les performances de synchronisation dépendent de la connectivité réseau."
+        },
+        "ar": {
+          "title": "تحميل برنامج saber ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق saber المفتوح المصدر والمخصص للخط اليدوي. اطلع على خطوات التثبيت والميزات الأساسية ومتطلبات النظام.",
+          "keyword": "تطبيق saber للخط اليدوي",
+          "summary": "تطبيق saber هو برنامج مفتوح المصدر ومتعدد المنصات مصمم خصيصاً للكتابة بخط اليد. يوفر ميزات مثل عكس الملاحظات في الوضع الليلي، والتعامل مع ملفات PDF، وأداة تمييز نص مصممة لتجنب مشاكل التداخل. يمكن للمنظمين ترتيب الملاحظات في مجلدات متداخلة ومزامنة البيانات عبر الأجهزة.",
+          "benefits": "يتميز بأداة تمييز متقدمة تتجنب تداخل الألوان ونظام كلمة مرور مزدوج لحماية الملاحظات. يتيح للمستخدمين حفظ الملاحظات على خوادم رسمية أو استضافة خادم خاص.",
+          "install": "قم بتنزيل مثبت ويندوز الرسمي (SaberInstaller_v1.38.0.exe) أو ملفات AppImage لنظام لينكس مباشرة من صفحة الإصدارات في مستودع GitHub. شغّل الحزمة التي تم تنزيلها واتبع إرشادات الإعداد على سطح المكتب.",
+          "limitations": "تأكد من تكوين خادم المزامنة الخاص بك بشكل صحيح إذا اخترت عدم استخدام الخادم الرسمي. قد تختلف خيارات المزامنة بناءً على إعدادات الخادم المستضاف ذاتياً."
+        }
+      }
     },
     {
       "id": "eigent-ai/eigent",
@@ -9793,7 +9823,8 @@
     "nightingale",
     "edge-drop",
     "chiri",
-    "opentypeless"
+    "opentypeless",
+    "saber"
   ],
   "failures": {
     "rtk": "No verified app logo in publisher README or repository",
@@ -9879,7 +9910,8 @@
     "edge-drop": 1,
     "wnr": 2,
     "chiri": 1,
-    "opentypeless": 1
+    "opentypeless": 1,
+    "saber": 1
   },
   "target_per_category": 10,
   "available_by_category": {
