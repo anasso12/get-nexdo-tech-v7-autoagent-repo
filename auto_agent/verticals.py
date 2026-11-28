@@ -283,18 +283,26 @@ def copy_with_gemini(app,kind):
       "Source claims must be grounded only in the evidence, and Apple iOS listing does not prove Android availability. "
       "Web games must be described as browser games, never mobile-native apps. "
       "No hype, no fake chart ranks. Category: "+kind+". EVIDENCE: "+json.dumps(evidence,ensure_ascii=False))
-    result=gemini(prompt,5200)
-    if not isinstance(result,dict):raise ValueError('Gemini response is not a localized object')
-    fields=('title','meta_description','summary','why','caution')
-    for lang in LOCALES:
-        row=result.get(lang)
-        if not isinstance(row,dict):raise ValueError('Gemini missing '+lang)
-        for field in fields:
-            value=row.get(field)
-            if not isinstance(value,str) or not value.strip() or len(value)>1600:raise ValueError('Invalid '+lang+' '+field)
-            row[field]=re.sub(r'<[^>]*>','',value).strip()
-        if app['name'].casefold() not in row['title'].casefold() or len(row['summary'])<60 or len(row['caution'])<45:raise ValueError('Thin or incorrect localized copy '+lang)
-    return {lang:{k:result[lang][k] for k in fields} for lang in LOCALES}
+    correction=''
+    for attempt in range(3):
+        try:
+            result=gemini(prompt+correction,6500)
+            if not isinstance(result,dict):raise ValueError('Gemini response is not a localized object')
+            fields=('title','meta_description','summary','why','caution')
+            for lang in LOCALES:
+                row=result.get(lang)
+                if not isinstance(row,dict):raise ValueError('Gemini missing '+lang)
+                for field in fields:
+                    value=row.get(field)
+                    if not isinstance(value,str) or not value.strip() or len(value)>1600:raise ValueError('Invalid '+lang+' '+field)
+                    row[field]=re.sub(r'<[^>]*>','',value).strip()
+                if app['name'].casefold() not in row['title'].casefold() or len(row['summary'])<60 or len(row['caution'])<45:raise ValueError('Thin or incorrect localized copy '+lang)
+            return {lang:{k:result[lang][k] for k in fields} for lang in LOCALES}
+        except (ValueError, TypeError, KeyError) as exc:
+            if attempt==2:raise
+            print('WARN localized copy retry',app['id'],attempt+1,str(exc)[:140],flush=True)
+            correction='\nCorrect the previous output: '+str(exc)[:160]+'. Return complete valid EN, FR and AR JSON with exact app name and sufficient original text.'
+
 
 def html_image(app):
     src=app['image']
