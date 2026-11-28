@@ -9,11 +9,11 @@ from bs4 import BeautifulSoup
 SITE=Path(__file__).resolve().parents[1]/'site'
 ASSETS=SITE/'assets'
 PARTS=('mobile-nav.js','nexdo-experience.js','brand-flip-cards.js')
-GUARD="""(function(){var d=document.documentElement;d.classList.add('nexdo-ui-pending');window.__nexdoReveal=function(){d.classList.remove('nexdo-ui-pending');};setTimeout(window.__nexdoReveal,3500);})();"""
-CSS="""html.nexdo-ui-pending .header :is(.nav,.v-head){visibility:hidden}
-html.nexdo-ui-pending :is(#toolsGrid,#v-grid,.nexdo-category-shell,.metrics){visibility:hidden}
-html.nexdo-ui-pending body.nexdo-home-sliders main .hero ~ :not(.nexdo-platform-marquee){visibility:hidden}
-html.nexdo-ui-pending .nexdo-detail-layout .detail-aside{visibility:hidden}
+GUARD="""(function(){var d=document.documentElement;d.classList.add('nexdo-ui-pending');var timer;window.__nexdoReveal=function(){clearTimeout(timer);d.classList.remove('nexdo-ui-pending');};timer=setTimeout(window.__nexdoReveal,15000);})();"""
+CSS="""html.nexdo-ui-pending .header :is(.nav,.v-head){visibility:hidden!important}
+html.nexdo-ui-pending :is(#toolsGrid,#v-grid,.nexdo-category-shell,.metrics){visibility:hidden!important}
+html.nexdo-ui-pending body.nexdo-home-sliders main .hero ~ :not(.nexdo-platform-marquee){visibility:hidden!important}
+html.nexdo-ui-pending .nexdo-detail-layout .detail-aside{visibility:hidden!important}
 @media(prefers-reduced-motion:reduce){html.nexdo-ui-pending *{animation-play-state:paused!important}}"""
 def run():
     search=(ASSETS/'catalog-search.js').read_text(encoding='utf-8')
@@ -54,7 +54,12 @@ def run():
             soup.head.insert(0,theme)
         style=soup.new_tag('style',attrs={'data-nexdo-paint-guard':'1'});style.string=CSS
         boot=soup.new_tag('script',attrs={'data-nexdo-paint-guard':'1'});boot.string=GUARD
-        theme.insert_after(boot);boot.insert_after(style)
+        # Install the visibility rule and theme before any external stylesheet or script.
+        # No late stylesheet may reveal legacy navigation while the bundle is pending.
+        theme.extract()
+        soup.head.insert(0,style)
+        soup.head.insert(1,theme)
+        soup.head.insert(2,boot)
         # Filters must initialize on the original cards before the UI transforms
         # them; deferred scripts execute in document order, but fetch in parallel.
         for script in list(soup.select('script[src]')):
