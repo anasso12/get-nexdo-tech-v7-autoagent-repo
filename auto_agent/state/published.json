@@ -11572,5 +11572,709 @@
         "limitations": "بعض أيقونات النظام مثل الساعة ومركز التحكم محمية بواسطة نظام macOS وتظهر مقفلة داخل محرر التخطيط."
       }
     }
+  },
+  {
+    "id": "ayuayue/PiDeck",
+    "slug": "pideck",
+    "name": "PiDeck",
+    "description": "PiDeck 是一个开源的桌面工作台，用于在本地项目目录中统一管理 PI | DSH | ACP Agent 会话，并支持导入 Codex、Claude 本地会话以便统一浏览和恢复。支持多项目工作区、会话历史、Git 集成、内置终端、模型配置和插件管理，基于 Electron 构建。",
+    "stars": 1251,
+    "last_release": "2026-11-27T06:01:40Z",
+    "last_push": "2026-11-29T15:27:17Z",
+    "license": "MIT",
+    "assets": [
+      "PiDeck-0.14.1-arm64.dmg",
+      "PiDeck-0.14.1-portable.exe",
+      "PiDeck-0.14.1-setup.exe",
+      "PiDeck-0.14.1-x64.dmg",
+      "PiDeck-arm64.AppImage",
+      "PiDeck-x86_64.AppImage",
+      "PiDeck_0.14.1_amd64.deb",
+      "PiDeck_0.14.1_arm64.deb"
+    ],
+    "repo_url": "https://github.com/ayuayue/PiDeck",
+    "release_url": "https://github.com/ayuayue/PiDeck/releases/tag/v0.14.1",
+    "topics": [
+      "acp",
+      "agent",
+      "ai-assistant",
+      "ai-coding-agent",
+      "claude-code",
+      "codex",
+      "coding-agent",
+      "desktop-app",
+      "pi",
+      "pi-agent",
+      "pi-deck",
+      "pi-desktop",
+      "pideck",
+      "pidesktop",
+      "session-management"
+    ],
+    "category": "Developer",
+    "score": 71.417,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/ayuayue/PiDeck/main/build/icon.png",
+    "copy": {
+      "en": {
+        "title": "PiDeck Download & Desktop Guide | NEXDO",
+        "meta_description": "Download PiDeck to manage local AI coding agent sessions across multiple projects with an open-source Electron desktop workbench.",
+        "keyword": "PiDeck desktop workbench",
+        "summary": "PiDeck is an open-source desktop workbench built with Electron to centrally manage local project directories, PI, DSH, and ACP Agent sessions. It provides multi-project workspaces, session history tracking, Git integration, an integrated terminal, model configuration, and plugin management. Users can also import local Codex and Claude sessions for unified browsing and restoration.",
+        "benefits": "It enables developers to run and monitor multiple coding agent sessions simultaneously with project isolation and contextual inputs. The interface simplifies configuration management by offering visual tools for models, authentication settings, and usage statistics.",
+        "install": "Download the official installer assets from the verified GitHub repository releases page and run the setup file for your operating system. Follow the on-screen prompts to complete the desktop application installation safely.",
+        "limitations": "Agent capabilities rely on native tools and processes; PiDeck does not independently replicate or hijack agent execution logic."
+      },
+      "fr": {
+        "title": "PiDeck Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez PiDeck pour gérer les sessions d'agents de code locaux sur plusieurs projets grâce à un établi de bureau open-source.",
+        "keyword": "PiDeck bureau",
+        "summary": "PiDeck est un établi de bureau open-source conçu avec Electron pour gérer unitairement les répertoires de projets locaux ainsi que les sessions d'agents PI, DSH et ACP. Il prend en charge les espaces de travail multi-projets, l'historique des sessions, l'intégration Git, un terminal intégré et la configuration des modèles. Les utilisateurs peuvent également importer des sessions locales Codex et Claude pour une consultation unifiée.",
+        "benefits": "Il permet aux développeurs de superviser plusieurs assistants de programmation locaux de manière isolée et organisée. L'application intègre des outils visuels pour configurer les modèles et suivre l'utilisation sans modifier manuellement les fichiers JSON.",
+        "install": "Téléchargez les fichiers d'installation officiels depuis la page des versions du dépôt GitHub vérifié et exécutez le programme d'installation. Suivez les instructions affichées à l'écran pour terminer la configuration sur votre système.",
+        "limitations": "Les capacités des agents dépendent des processus natifs fournis par les outils sous-jacents et ne sont pas dupliquées par PiDeck."
+      },
+      "ar": {
+        "title": "PiDeck Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل PiDeck لإدارة جلسات وكلاء البرمجة المحليين عبر مشاريع متعددة باستخدام بيئة عمل مكتبية مفتوحة المصدر.",
+        "keyword": "PiDeck سطح المكتب",
+        "summary": "PiDeck هي بيئة عمل مكتبية مفتوحة المصدر مبنية باستخدام Electron لإدارة جلسات وكلاء PI و DSH و ACP في دلائل المشاريع المحلية بشكل موحد. توفر مساحات عمل متعددة المشاريع، وسجل الجلسات، وتكامل Git، وطرفية مدمجة، وإدارة النماذج والإضافات. كما يدعم استيراد جلسات Codex وClaude المحلية للاستعراض والاستعادة الموحدة.",
+        "benefits": "يمكن المطورين من تشغيل ومراقبة جلسات وكلاء البرمجة المتعددة في نفس الوقت مع عزل كامل للمشاريع وإدخال حساس للسياق. يوفر أدوات مرئية لإدارة النماذج والإعدادات وتتبع الاستخدام دون الحاجة لتعديل الملفات يدويياً.",
+        "install": "قم بتنزيل حزم التثبيت الرسمية من صفحة الإصدارات في مستودع GitHub التحقق منه وتشغيل ملف الإعداد المناسب لنظام التشغيل الخاص بك. اتبع الإرشادات التي تظهر على الشاشة لإكمال تثبيت التطبيق بأمان.",
+        "limitations": "تعتمد قدرات الوكلاء على الأدوات والعمليات الأصلية، ولا تقوم PiDeck بإعادة إنتاج أو اختراق منطق تشغيل الوكيل."
+      }
+    }
+  },
+  {
+    "id": "caozhiyuan/copilot-api",
+    "slug": "copilot-api",
+    "name": "copilot-api",
+    "description": "Universal local AI gateway & desktop app for Claude Code, Codex, OpenCode, and Antigravity (AGY) — unify GitHub Copilot, Codex, xAI, Gemini & third-party providers via OpenAI, Anthropic, and Gemini APIs.",
+    "stars": 1136,
+    "last_release": "2026-11-29T10:36:36Z",
+    "last_push": "2026-11-29T13:32:02Z",
+    "license": "MIT",
+    "assets": [
+      "Copilot-API-2.10.1-linux-x86_64.AppImage",
+      "Copilot.API-2.10.1-arm64.dmg",
+      "Copilot.API.Setup.2.10.1.exe"
+    ],
+    "repo_url": "https://github.com/caozhiyuan/copilot-api",
+    "release_url": "https://github.com/caozhiyuan/copilot-api/releases/tag/v2.10.1",
+    "topics": [
+      "ai-gateway",
+      "anthropic-compatible",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "desktop-app",
+      "gemini-api",
+      "github-copilot",
+      "openai-responses",
+      "opencode"
+    ],
+    "category": "Developer",
+    "score": 72.765,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "dev",
+    "logo_url": "https://raw.githubusercontent.com/caozhiyuan/copilot-api/dev/desktop/assets/icon.png",
+    "copy": {
+      "en": {
+        "title": "copilot-api Download & Desktop Guide | NEXDO",
+        "meta_description": "Download copilot-api desktop app to unify GitHub Copilot, Codex, xAI, and third-party providers via a local AI gateway and Electron interface.",
+        "keyword": "copilot-api desktop app",
+        "summary": "Copilot API is a universal local AI gateway and desktop application that connects clients like Claude Code, Codex, OpenCode, and Antigravity to multiple model providers. It unifies GitHub Copilot, xAI, and third-party services through standard API formats including OpenAI Chat Completions, Anthropic Messages, and Gemini REST. Users can manage providers, subscription quotas, API keys, and token usage analytics via a built-in Electron GUI or Web Console.",
+        "benefits": "Provides a single local gateway to route multiple AI providers and clients seamlessly. Features a desktop dashboard to track usage, spending limits, and provider configurations in one window.",
+        "install": "Retrieve the official installer package from the verified repository releases page. Execute the downloaded setup file for your operating system to complete the desktop application deployment.",
+        "limitations": "Requires at least one enabled provider or a valid GitHub token to operate. Compatibility depends on supported platform packages such as Windows, macOS Apple Silicon, or Linux x64."
+      },
+      "fr": {
+        "title": "copilot-api Télécharger et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez l'application de bureau copilot-api pour unifier GitHub Copilot, Codex, xAI et des fournisseurs tiers via une passerelle IA locale.",
+        "keyword": "copilot-api application de bureau",
+        "summary": "Copilot API est une passerelle IA locale universelle et une application de bureau qui connecte des clients tels que Claude Code, Codex et OpenCode à plusieurs fournisseurs de modèles. Elle unifie GitHub Copilot, xAI et des services tiers via des formats d'API standard comme OpenAI Chat Completions et Anthropic Messages. Les utilisateurs peuvent gérer les fournisseurs, les quotas d'abonnement et l'analyse d'utilisation des jetons via une interface graphique Electron intégrée.",
+        "benefits": "Offre une passerelle locale unique pour acheminer plusieurs fournisseurs et clients d'IA de manière transparente. Comprend un tableau de bord de bureau pour suivre l'utilisation, les limites de dépenses et les configurations.",
+        "install": "Récupérez le paquet d'installation officiel depuis la page des versions du dépôt vérifié. Exécutez le fichier d'installation téléchargé pour votre système d'exploitation afin de finaliser le déploiement.",
+        "limitations": "Nécessite au moins un fournisseur activé ou un jeton GitHub valide pour fonctionner. La compatibilité dépend des paquets de plateforme pris en charge comme Windows, macOS ou Linux x64."
+      },
+      "ar": {
+        "title": "تنزيل copilot-api ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل تطبيق سطح المكتب copilot-api لتوحيد GitHub Copilot و Codex و xAI ومزودي الطرف الثالث عبر بوابة الذكاء الاصطناعي المحلية.",
+        "keyword": "تطبيق سطح المكتب copilot-api",
+        "summary": "Copilot API هي بوابة ذكاء اصطناعي محلية عالمية وتطبيق سطح مكتب يربط عملاء مثل Claude Code و Codex و OpenCode بمزودي نماذج متعددين. يوحد الخدمة مع GitHub Copilot و xAI وخدمات الطرف الثالث عبر تنسيقات واجهة برمجة التطبيقات القياسية مثل OpenAI Chat Completions و Anthropic Messages. يمكن للمستخدمين إدارة المزودين وحصص الاشتراكات ومفاتيح API وتحليلات استخدام الرموز عبر واجهة Electron مدمجة.",
+        "benefits": "يوفر بوابة محلية واحدة توجه مزودي وعملاء الذكاء الاصطناعي متعددين بسلاسة. يضم لوحة تحكم لسطح المكتب لتتبع الاستخدام وحدود الإنفاق وإعدادات المزودين في نافذة واحدة.",
+        "install": "احصل على حزمة التثبيت الرسمية من صفحة الإصدارات في المستودع المتحقق منه. قم بتشغيل ملف الإعداد الذي تم تنزيله لنظام تشغيلك لإكمال نشر تطبيق سطح المكتب.",
+        "limitations": "يتطلب مزودًا واحدًا مفعلًا على الأقل أو رمز GitHub صالحًا للتشغيل. تعتمد التوافقية على حزم المنصات المدعومة مثل Windows أو macOS أو Linux x64."
+      }
+    }
+  },
+  {
+    "id": "ningbainb/deepseek-harness-desktop",
+    "slug": "deepseek-harness-desktop",
+    "name": "deepseek-harness-desktop",
+    "description": "Open-source Windows desktop client and GUI for DeepSeek Harness — zero-setup installer with Codex, plugins, skills, SSH, mobile remote access, and 11 skins.",
+    "stars": 964,
+    "last_release": "2026-11-28T22:39:27Z",
+    "last_push": "2026-11-29T06:36:17Z",
+    "license": "BSD-3-Clause",
+    "assets": [
+      "DeepSeek-Harness-Desktop-5.6.0-amd64.deb",
+      "DeepSeek-Harness-Desktop-5.6.0-arm64.dmg",
+      "DeepSeek-Harness-Desktop-Setup-5.6.0-x64.exe"
+    ],
+    "repo_url": "https://github.com/ningbainb/deepseek-harness-desktop",
+    "release_url": "https://github.com/ningbainb/deepseek-harness-desktop/releases/tag/desktop-v5.6.0",
+    "topics": [
+      "ai-agent",
+      "ai-coding-assistant",
+      "codex",
+      "deepseek",
+      "deepseek-harness",
+      "desktop-app",
+      "dsh",
+      "dsh-plugin",
+      "electron",
+      "electron-app",
+      "gui",
+      "open-source",
+      "plugin-system",
+      "plugins",
+      "remote-access",
+      "skills",
+      "ssh-client",
+      "windows",
+      "windows-desktop"
+    ],
+    "category": "Developer",
+    "score": 72.559,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/ningbainb/deepseek-harness-desktop/main/docs/brand/app-icon.png",
+    "copy": {
+      "en": {
+        "title": "deepseek-harness-desktop Download & Desktop Guide | NEXDO",
+        "meta_description": "Download deepseek-harness-desktop v5.6.0, an open-source Windows, macOS, and Linux desktop client for DSH with plugins, global search, and local checkpoints.",
+        "keyword": "deepseek-harness-desktop",
+        "summary": "DeepSeek Harness Desktop is an open-source community desktop client and GUI for DeepSeek Harness, designed for chat, project management, plugins, and task automation. Version 5.6.0 introduces multi-assistant collaboration, code reading optimizations, global search, and offline flowchart tools. It is distributed under the BSD-3-Clause license and bundles Node.js along with the official DSH runtime.",
+        "benefits": "Users can run multiple AI assistants side-by-side and take advantage of automated file reading tools with live usage tracking. It also features global search, local document parsing, and automatic file checkpoints for easy revisions.",
+        "install": "Obtain the installation package from the official GitHub repository or the provided release assets link. Run the setup file appropriate for your operating system to complete the deployment.",
+        "limitations": "Ensure your system meets the platform requirements, noting that macOS and Linux ARM/x64 builds may carry preview designations."
+      },
+      "fr": {
+        "title": "deepseek-harness-desktop Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez deepseek-harness-desktop v5.6.0, un client de bureau open-source pour DSH sur Windows, macOS et Linux avec prise en charge des plugins.",
+        "keyword": "deepseek-harness-desktop",
+        "summary": "DeepSeek Harness Desktop est un client de bureau communautaire open-source pour DeepSeek Harness, conçu pour le chat, les projets, les plugins et l'automatisation des tâches. Cette version intègre une collaboration multi-assistant, une recherche globale et des points de contrôle locaux pour les fichiers. L'application est publiée sous licence BSD-3-Clause avec les environnements d'exécution inclus.",
+        "benefits": "Permet de collaborer avec plusieurs assistants IA côte à côte et d'analyser des documents bureautiques directement. Propose également des outils de révision de code et des graphiques hors-ligne.",
+        "install": "Récupérez le fichier d'installation depuis le dépôt officiel GitHub ou le lien de publication indiqué. Exécutez le programme d'installation correspondant à votre système pour finaliser la mise en place.",
+        "limitations": "Vérifiez la compatibilité de votre système, certaines versions pour macOS et Linux étant proposées en tant qu'éditions préliminaires (preview)."
+      },
+      "ar": {
+        "title": "deepseek-harness-desktop Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل deepseek-harness-desktop الإصدار 5.6.0، وهو عميل مكتب مفتوح المصدر لنظام التشغيل ويندوز وماك ولينكس يدعم الإضافات والأدوات.",
+        "keyword": "deepseek-harness-desktop",
+        "summary": "تطبيق DeepSeek Harness Desktop هو واجهة سطح مكتب مجتمعية ومفتوحة المصدر لنظام DeepSeek Harness، مخصص للمحادثات وإدارة المشاريع والإضافات وأتمتة المهام. يتضمن الإصدار 5.6.0 تعاوناً متعدد المساعدين، وبحثاً شاملاً، وأدوات لقراءة الملفات وتحريرها بنجاح. تم إصدار البرنامج تحت رخصة BSD-3-Clause مع تضمين حزم التشغيل الأساسية.",
+        "install": "احصل على حزمة التثبيت من مستودع جيت هب الرسمي أو رابط الإصدارات المخصص. قم بتشغيل ملف الإعداد المتوافق مع نظام تشغيل جهازك لإكمال التثبيت.",
+        "benefits": "يتيح للمستخدمين تشغيل مساعدين ذكاء اصطناعي متعددين جنباً إلى جنب مع ميزات قراءة الملفات المتقدمة ونقاط التحقق المحلية للتراجع. يوفر أيضاً بحثاً عاماً وأدوات مساعدة للمستندات والرسوم البيانية.",
+        "limitations": "يرجى التحقق من متطلبات النظام، مع الأخذ في الاعتبار أن إصدارات معينة لأنظمة ماك ولينكس قد تحمل صفة النسخ التجريبية أو المسبقة."
+      }
+    }
+  },
+  {
+    "id": "yicheng47/runner",
+    "slug": "runner",
+    "name": "runner",
+    "description": "Where terminal agents work together. Claude Code, Codex, Copilot CLI and pi on the same task, in one mission, each keeping its own TUI in a real terminal.",
+    "stars": 585,
+    "last_release": "2026-11-28T06:47:40Z",
+    "last_push": "2026-11-29T14:59:31Z",
+    "license": "MIT",
+    "assets": [
+      "Runner-0.20.5-arm64.dmg",
+      "Runner-0.20.5-x64.dmg",
+      "Runner-Setup-0.20.5.20261128.0553-x64.exe",
+      "Runner_0.20.5_linux-arm64.deb",
+      "Runner_0.20.5_linux-x64.deb"
+    ],
+    "repo_url": "https://github.com/yicheng47/runner",
+    "release_url": "https://github.com/yicheng47/runner/releases/tag/v0.20.5",
+    "topics": [
+      "agent-orchestration",
+      "agentic-coding",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agents",
+      "desktop-app",
+      "developer-tools",
+      "github-copilot",
+      "gpui",
+      "llm",
+      "macos",
+      "mcp",
+      "multi-agent",
+      "pi",
+      "pty",
+      "rust",
+      "terminal",
+      "windows"
+    ],
+    "category": "Developer",
+    "score": 70.506,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/yicheng47/runner/main/assets/icon.png",
+    "copy": {
+      "en": {
+        "title": "Runner Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Runner for macOS and Windows. Coordinate terminal coding agents like Claude Code and Copilot CLI together in one shared workspace.",
+        "keyword": "Runner desktop app",
+        "summary": "Runner is a desktop developer application where multiple terminal coding agents, such as Claude Code, Codex, and Copilot CLI, work together on the same task. Each agent maintains its own TUI in a real terminal while sharing a common mission feed and workspace. Sessions and history remain stored locally on your machine.",
+        "benefits": "Enables multiple CLI coding agents to collaborate simultaneously on a single mission with individual terminal views. Sessions and project data remain stored locally on your desktop machine.",
+        "install": "Download the official software packages from the verified GitHub repository or the official project website. Choose the appropriate installer for your macOS or Windows system.",
+        "limitations": "Linux packages are currently in beta, and certain companion mobile relay features require private beta access or specific regional availability."
+      },
+      "fr": {
+        "title": "Runner Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez Runner pour macOS et Windows. Coordonnez des agents de code en terminal comme Claude Code et Copilot CLI dans un espace de travail partagé.",
+        "keyword": "application de bureau Runner",
+        "summary": "Runner est une application de bureau pour développeurs où plusieurs agents de codage en terminal, tels que Claude Code, Codex et Copilot CLI, travaillent ensemble sur la même tâche. Chaque agent conserve sa propre interface textuelle dans un terminal réel tout en partageant un flux de mission commun. Les sessions et l'historique restent stockés localement sur votre machine.",
+        "benefits": "Permet à plusieurs agents de codage en ligne de commande de collaborer simultanément sur une mission unique avec des vues de terminal individuelles. Les sessions et les données de projet restent stockées localement sur votre ordinateur.",
+        "install": "Téléchargez les paquets logiciels officiels depuis le dépôt GitHub vérifié ou le site web officiel du projet. Choisissez le programme d'installation approprié pour votre système macOS ou Windows.",
+        "limitations": "Les paquets Linux sont actuellement en version bêta, et certaines fonctionnalités de relais mobile compagnon nécessitent un accès bêta privé."
+      },
+      "ar": {
+        "title": "تحميل برنامج Runner ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Runner لنظامي التشغيل macOS و Windows. قم بتنسيق وكلاء الترميز في وحدة التحكم مثل Claude Code و Copilot CLI في مساحة عمل مشتركة واحدة.",
+        "keyword": "تطبيق سطح المكتب Runner",
+        "summary": "Runner هو تطبيق سطح مكتب للمطورين يعمل فيه وكلاء ترميز متعددون في وحدة التحكم، مثل Claude Code و Codex و Copilot CLI، معًا في نفس المهمة. يحافظ كل وكيل على واجهة المستخدم النصية الخاصة به في محطة طرفية حقيقية بينما يشاركون موجز مهام مشتركًا. تبقى الجلسات والسجل مخزنة محليًا على جهازك.",
+        "benefits": "يمكن وكلاء ترميز سطر الأوامر المتعددين من التعاون في وقت واحد في مهمة واحدة مع عروض محطة طرفية فردية. تبقى الجلسات وبيانات المشروع مخزنة محليًا على جهاز سطح المكتب الخاص بك.",
+        "install": "قم بتنزيل حزم البرامج الرسمية من مستودع GitHub المتحقق منه أو موقع المشروع الرسمي. اختر المثبت المناسب لنظام التشغيل macOS أو Windows الخاص بك.",
+        "limitations": "حزم Linux في مرحلة التجربة حاليًا، وتتطلب بعض ميزات التتابع المحمول المصاحبة وصولاً تجريبيًا خاصًا."
+      }
+    }
+  },
+  {
+    "id": "alchaincyf/fanbox",
+    "slug": "fanbox",
+    "name": "fanbox",
+    "description": "vibe coding 的驾驶舱：左边文件，右边/下边终端，中间看清每一次改动。 / The cockpit for vibe coding: browse files on the left, command agents on the right, watch every change in between.",
+    "stars": 1109,
+    "last_release": "2026-11-27T09:55:26Z",
+    "last_push": "2026-11-27T09:55:25Z",
+    "license": "MIT",
+    "assets": [
+      "FanBox-2.22.0-arm64.dmg",
+      "FanBox-2.22.0-x64.dmg"
+    ],
+    "repo_url": "https://github.com/alchaincyf/fanbox",
+    "release_url": "https://github.com/alchaincyf/fanbox/releases/tag/v2.22.0",
+    "topics": [
+      "agent",
+      "ai",
+      "claude",
+      "codex",
+      "electron",
+      "file-manager",
+      "local-first",
+      "macos",
+      "terminal",
+      "vibe-coding"
+    ],
+    "category": "Developer",
+    "score": 70.339,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/alchaincyf/fanbox/master/build/icon.png",
+    "copy": {
+      "en": {
+        "title": "fanbox Download & Desktop Guide | NEXDO",
+        "meta_description": "Download fanbox, the cockpit for coding agents. Browse local files, run embedded terminal agents like Claude Code, and review changes.",
+        "keyword": "fanbox desktop app",
+        "summary": "Fanbox functions as a local cockpit designed for vibe coding and managing projects with coding agents like Claude Code or Codex. It consolidates file browsing, an embedded terminal, and in-place previews into a single window to track agent changes locally. The software operates as a local-first tool with zero cloud dependency, zero configuration, and no account requirements.",
+        "benefits": "Users can browse, preview, and edit local files on one side while operating a real embedded terminal on the other. Every file modification made by an agent updates the corresponding interface card for straightforward tracking.",
+        "install": "Download the appropriate installer asset such as FanBox-2.22.0-arm64.dmg or FanBox-2.22.0-x64.dmg directly from the official GitHub repository releases page. Run the installation package locally on your desktop environment.",
+        "limitations": "The application is strictly local-first with no cloud functionality, remote syncing, or user accounts available."
+      },
+      "fr": {
+        "title": "fanbox Téléchargement & Guide | NEXDO",
+        "meta_description": "Téléchargez fanbox, le cockpit pour agents de codage. Parcourez les fichiers locaux, utilisez un terminal intégré et suivez les modifications.",
+        "keyword": "application de bureau fanbox",
+        "summary": "Fanbox est un cockpit local conçu pour le codage assisté et la gestion de projets avec des agents de codage tels que Claude Code ou Codex. Il regroupe l'exploration de fichiers, un terminal intégré et des aperçus sur place dans une seule fenêtre pour suivre les modifications des agents. Le logiciel fonctionne en local sans dépendance cloud, sans configuration et sans compte requis.",
+        "benefits": "Les utilisateurs peuvent naviguer, prévisualiser et modifier des fichiers locaux d'un côté tout en pilotant un terminal intégré de l'autre. Chaque modification de fichier effectuée par un agent met à jour la carte d'interface correspondante pour un suivi direct.",
+        "install": "Téléchargez l'installateur adapté, tel que FanBox-2.22.0-arm64.dmg ou FanBox-2.22.0-x64.dmg, directement depuis la page des versions du dépôt GitHub officiel. Exécutez ensuite le paquet d'installation sur votre bureau.",
+        "limitations": "L'application fonctionne exclusivement en local et ne propose ni cloud, ni synchronisation distante, ni gestion de comptes."
+      },
+      "ar": {
+        "title": "fanbox تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل fanbox، قمرة القيادة لوكلاء البرمجة. تصفح الملفات المحلية، وقم بتشغيل وكلاء الطرفية المضمنة، وتتبع التغييرات.",
+        "keyword": "تطبيق سطح المكتب fanbox",
+        "summary": "يعمل برنامج Fanbox كقمرة قيادة محلية مصممة للترميز التفاعلي وإدارة المشاريع باستخدام وكلاء البرمجة مثل Claude Code أو Codex. يجمع التطبيق بين تصفح الملفات والطرفية المضمنة والمعاينات الفورية في نافذة واحدة لتتبع تغييرات الوكلاء محلياً. ويعمل البرنامج كوسيلة محلية بحتة بدون أي اعتماد على السحابة أو إعدادات معقدة أو حسابات.",
+        "benefits": "يمكن للمستخدمين تصفح الملفات المحلية ومعاينتها وتحريرها على جانب واحد أثناء تشغيل طرفية حقيقية مضمنة على الجانب الآخر. كل تعديل يجريه الوكيل على ملف ما يقوم بتحديث بطاقة واجهة الاستخدام المقابلة لتسهيل تتبع التغييرات.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة مثل FanBox-2.22.0-arm64.dmg أو FanBox-2.22.0-x64.dmg مباشرة من صفحة الإصدارات في مستودع GitHub الرسمي. ثم قم بتشغيل الحزمة محلياً على جهازك.",
+        "limitations": "التطبيق محلي الصنع بالكامل ولا يتضمن وظائف سحابة أو مزامنة عن بعد أو حسابات مستخدمين."
+      }
+    }
+  },
+  {
+    "id": "rayfish/rayfish",
+    "slug": "rayfish",
+    "name": "rayfish",
+    "description": "Peer-to-peer mesh VPN over iroh. Connect computers, phones, and servers without an account or control server.",
+    "stars": 816,
+    "last_release": "2026-11-26T18:38:55Z",
+    "last_push": "2026-11-28T17:29:20Z",
+    "license": "MPL-2.0",
+    "assets": [
+      "ray-windows-aarch64.exe",
+      "ray-windows-x86_64.msi",
+      "Rayfish-0.5.19-arm64.dmg",
+      "Rayfish-0.5.19-x86_64.dmg"
+    ],
+    "repo_url": "https://github.com/rayfish/rayfish",
+    "release_url": "https://github.com/rayfish/rayfish/releases/tag/v0.5.19",
+    "topics": [
+      "cross-platform",
+      "ipv6",
+      "iroh",
+      "mesh-network",
+      "peer-to-peer",
+      "quic",
+      "rust",
+      "trustless",
+      "vpn"
+    ],
+    "category": "Security",
+    "score": 71.04,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/rayfish/rayfish/master/ios/Rayfish/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+    "copy": {
+      "en": {
+        "title": "rayfish Download & Desktop Guide | NEXDO",
+        "meta_description": "Download rayfish desktop client for Windows and macOS. Learn installation steps, use cases, and limitations for this peer-to-peer mesh VPN software.",
+        "keyword": "rayfish mesh VPN",
+        "summary": "Rayfish is a peer-to-peer mesh VPN software that connects computers, phones, and servers without requiring an account or a central control server. It builds encrypted private networks utilizing direct connections and encrypted relays where necessary. Devices receive stable cryptographic addresses and Magic DNS names for simplified network access.",
+        "benefits": "Enables direct encrypted peer-to-peer networking without central accounts or hosted coordination servers. Features identity-based addressing, Magic DNS naming, exit nodes, and integrated file sharing.",
+        "install": "Download the appropriate Windows MSI installer or macOS disk image from the official GitHub releases page. Follow standard desktop setup instructions to complete the application installation on your operating system.",
+        "limitations": "Rayfish is experimental pre-1.0 software without an independent security audit, and users should avoid relying on it for critical systems."
+      },
+      "fr": {
+        "title": "Télécharger rayfish et guide de bureau | NEXDO",
+        "meta_description": "Téléchargez le client de bureau rayfish pour Windows et macOS. Découvrez l'installation, les cas d'usage et les limites de ce VPN maillé.",
+        "keyword": "rayfish VPN maillé",
+        "summary": "Rayfish est un logiciel de VPN maillé pair à pair qui connecte des ordinateurs, téléphones et serveurs sans nécessiter de compte ni de serveur de contrôle central. Il crée des réseaux privés chiffrés en utilisant des connexions directes et des relais chiffrés si besoin. Chaque appareil dispose d'une adresse stable dérivée de son identité cryptographique et d'un nom Magic DNS.",
+        "benefits": "Permet de créer des réseaux maillés chiffrés de pair à pair sans serveurs de coordination centraux. Intègre un adressage basé sur l'identité, la résolution Magic DNS et des options de partage de fichiers.",
+        "install": "Téléchargez le fichier d'installation MSI pour Windows ou l'image disque DMG pour macOS depuis la page officielle des versions GitHub. Suivez les instructions de configuration pour finaliser l'installation sur votre système.",
+        "limitations": "Rayfish est un logiciel expérimental antérieur à la version 1.0 qui n'a pas fait l'objet d'un audit de sécurité indépendant."
+      },
+      "ar": {
+        "title": "تحميل برنامج rayfish ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل عميل سطح المكتب rayfish لنظامي التشغيل ويندوز وماك. تعرف على خطوات التثبيت وحالات الاستخدام والقيود الخاصة بهذه الشبكة الافتراضية.",
+        "keyword": "rayfish شبكة افتراضية",
+        "summary": "ريفيش هو برنامج شبكة افتراضية شبكية من نظير إلى نظير يربط أجهزة الكمبيوتر والهواتف والخوادم دون الحاجة إلى حساب أو خادم تحكم مركزي. وهو ينشئ شبكات خاصة مشفرة باستخدام اتصالات مباشرة وترحيلات مشفرة عند عدم توفر مسار مباشر. يحصل كل جهاز على عنوان مستقر ونظام أسماء نطاقات تفاعلي لتسهيل الوصول.",
+        "benefits": "يتيح إنشاء شبكات مشفرة من نظير إلى نظير بدون خوادم تنسيق مركزية أو حسابات مستخدمين. يتضمن عناوين تعتمد على الهوية وأسماء نطاقات تفاعلية وخيارات مشاركة الملفات.",
+        "install": "قم بتنزيل برنامج التثبيت بصيغة MSI لويندوز أو ملف الحزمة لماك من صفحة الإصدارات الرسمية على جيثب. اتبع خطوات التثبيت القياسية على سطح المكتب لإتمام إعداد التطبيق.",
+        "limitations": "يعتبر ريفيش برمجية تجريبية تسبق الإصدار 1.0 ولم يخضع لتدقيق أمني مستقل، لذا ينصح بتجنب الاعتماد عليه في الأنظمة الحرجة."
+      }
+    }
+  },
+  {
+    "id": "Bitpainter75/FerrumPix",
+    "slug": "ferrumpix",
+    "name": "FerrumPix",
+    "description": "FerrumPix is a desktop photo management and editing application for Linux,  Windows and macOS.",
+    "stars": 771,
+    "last_release": "2026-11-28T19:43:29Z",
+    "last_push": "2026-11-29T12:44:34Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "FerrumPix-0.9.94-4-amd64.deb",
+      "FerrumPix-0.9.94-4-win-x64-Setup.exe",
+      "FerrumPix-0.9.94-4-x86_64.AppImage",
+      "FerrumPix-0.9.94-4-x86_64.rpm"
+    ],
+    "repo_url": "https://github.com/Bitpainter75/FerrumPix",
+    "release_url": "https://github.com/Bitpainter75/FerrumPix/releases/tag/latest",
+    "topics": [
+      "appimage",
+      "avaloniaui",
+      "browser",
+      "docker",
+      "editor",
+      "gallery",
+      "image",
+      "immich",
+      "linux",
+      "photo",
+      "photo-editing",
+      "photo-editor",
+      "photo-gallery",
+      "photo-management",
+      "photo-organizer",
+      "raw",
+      "raw-editor",
+      "raw-image",
+      "raw-processing",
+      "viewer"
+    ],
+    "category": "Creative",
+    "score": 71.095,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/Bitpainter75/FerrumPix/main/flatpak/icon.png",
+    "copy": {
+      "en": {
+        "title": "FerrumPix Download & Desktop Guide | NEXDO",
+        "meta_description": "Download FerrumPix for Linux, Windows and macOS. Read about its photo management, image editing, and server connection features.",
+        "keyword": "FerrumPix desktop photo manager",
+        "summary": "FerrumPix is a desktop photo management and editing application designed for Linux, Windows, and macOS. It allows users to browse local folders, sort and rate images, handle non-destructive RAW development, and perform pixel editing within a single interface. Additionally, it provides options to connect directly to self-hosted Immich or Nextcloud servers.",
+        "benefits": "Combines local photo library management, non-destructive editing, and pixel-level tools in one native application. Supports direct browsing, uploading, and synchronization with self-hosted Nextcloud and Immich servers.",
+        "install": "Obtain the installation assets directly from the official GitHub repository releases page. Choose the appropriate format for your operating system, such as AppImage, DEB, RPM, or the Windows setup executable.",
+        "limitations": "Some builds are experimental, and specific formats like HEIC, AVIF, and OpenEXR may have read-only constraints."
+      },
+      "fr": {
+        "title": "FerrumPix Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez FerrumPix pour Linux, Windows et macOS. Découvrez ses fonctionnalités de gestion de photos et d'édition d'images.",
+        "keyword": "gestionnaire de photos FerrumPix",
+        "summary": "FerrumPix est une application de bureau de gestion et d'édition de photos pour Linux, Windows et macOS. Elle permet de parcourir des dossiers locaux, de trier et noter des images, de développer des fichiers RAW et d'éditer des pixels. L'application peut également se connecter à des serveurs personnels Immich ou Nextcloud.",
+        "benefits": "Rassemble la gestion de photothèque locale, le développement RAW et l'édition d'images dans une seule application native. Offre une intégration avec vos propres serveurs de stockage autonomes.",
+        "install": "Téléchargez les fichiers d'installation depuis la page des versions du dépôt GitHub officiel. Sélectionnez le format adapté à votre système d'exploitation parmi les choix proposés.",
+        "limitations": "Certaines versions sont expérimentales et certains formats de fichiers peuvent être limités à la lecture seule."
+      },
+      "ar": {
+        "title": "تحميل برنامج FerrumPix ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل FerrumPix لأنظمة لينكس، ويندوز وماك أو إس. تعرف على ميزات إدارة الصور وتحريرها والاتصال بالخادم.",
+        "keyword": "برنامج إدارة الصور FerrumPix",
+        "summary": "FerrumPix هو تطبيق لسطح المكتب لإدارة الصور وتعديلها لنظام التشغيل لينكس، ويندوز، وماك أو إس. يتيح للمستخدمين تصفح المجلدات المحلية، وتصنيف الصور، ومعالجة ملفات RAW، وإجراء التعديلات ضمن واجهة واحدة. كما يوفر القدرة على الاتصال بخوادم Immich أو Nextcloud.",
+        "benefits": "يجمع بين إدارة مكتبة الصور المحلية وتحريرها في تطبيق أصلي واحد. يدعم الاتصال المباشر بخوادم التخزين الذاتي للتصفح والمزامنة.",
+        "install": "احصل على حزم التثبيت مباشرة من صفحة الإصدارات في مستودع جيت هاب الرسمي. اختر التنسيق المناسب لنظام التشغيل لديك من الملفات المتاحة.",
+        "limitations": "بعض الإصدارات تجريبية، وقد تقتصر بعض تنسيقات الملفات على القراءة فقط."
+      }
+    }
+  },
+  {
+    "id": "marswaveai/ColaMD",
+    "slug": "colamd",
+    "name": "ColaMD",
+    "description": "A free, elegant Markdown editor for macOS, Windows and Linux. Simple by design, always in sync with the file on disk.",
+    "stars": 1317,
+    "last_release": "2026-11-26T05:41:49Z",
+    "last_push": "2026-11-26T05:32:35Z",
+    "license": "MIT",
+    "assets": [
+      "ColaMD-2.8.2-arm64.dmg",
+      "ColaMD-2.8.2-x64.dmg",
+      "ColaMD-2.8.2.AppImage",
+      "ColaMD-Setup-2.8.2.exe",
+      "colamd_2.8.2_amd64.deb"
+    ],
+    "repo_url": "https://github.com/marswaveai/ColaMD",
+    "release_url": "https://github.com/marswaveai/ColaMD/releases/tag/v2.8.2",
+    "topics": [
+      "electron",
+      "linux",
+      "macos",
+      "markdown",
+      "markdown-editor",
+      "notes",
+      "open-source",
+      "windows",
+      "writing",
+      "wysiwyg"
+    ],
+    "category": "Creative",
+    "score": 69.835,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/marswaveai/ColaMD/main/mobile/ios/ColaMDReader/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "copy": {
+      "en": {
+        "title": "ColaMD Download & Desktop Guide | NEXDO",
+        "meta_description": "Download ColaMD for macOS, Windows, and Linux. Free open-source Markdown editor with WYSIWYG editing, local file sync, and MIT license.",
+        "keyword": "ColaMD download",
+        "summary": "ColaMD is a free, open-source Markdown editor designed for macOS, Windows, and Linux. It offers a distraction-free interface with true WYSIWYG editing, 12 built-in themes, and automatic file synchronization with your disk. Additional capabilities include PDF/HTML/Word export, LaTeX, Mermaid diagrams, and task lists.",
+        "benefits": "Enjoy an uncluttered writing space that stays synchronized with external file modifications instantly. Export documents to multiple formats including PDF, HTML, and Word seamlessly.",
+        "install": "Visit the official GitHub releases repository to obtain the appropriate installer for your operating system, such as macOS, Windows, or Linux. Download the matching package and follow standard system setup procedures.",
+        "limitations": "Ensure your operating system matches the available architecture builds provided in the official repository."
+      },
+      "fr": {
+        "title": "Télécharger ColaMD - Éditeur Markdown | NEXDO",
+        "meta_description": "Téléchargez ColaMD pour macOS, Windows et Linux. Éditeur Markdown gratuit sous licence MIT avec synchronisation des fichiers locaux et WYSIWYG.",
+        "keyword": "télécharger ColaMD",
+        "summary": "ColaMD est un éditeur Markdown gratuit et open-source pour macOS, Windows et Linux. Il propose une interface épurée avec édition WYSIWYG, 12 thèmes intégrés et une synchronisation automatique avec le fichier sur disque. L'application prend également en charge l'exportation PDF, HTML et Word, ainsi que les diagrammes Mermaid.",
+        "benefits": "Bénéficiez d'un espace de rédaction sans distraction qui se synchronise immédiatement avec les modifications externes. Exportez vos documents facilement vers divers formats.",
+        "install": "Accédez au dépôt officiel des versions sur GitHub pour récupérer l'installateur adapté à votre système d'exploitation. Téléchargez le paquet correspondant et procédez à l'installation habituelle.",
+        "limitations": "Vérifiez la compatibilité de votre architecture matérielle avec les versions proposées dans le catalogue officiel."
+      },
+      "ar": {
+        "title": "تحميل برنامج ColaMD لنظام التشغيل | NEXDO",
+        "meta_description": "قم بتنزيل برنامج ColaMD لأنظمة macOS و Windows و Linux. محرر ماركداون مجاني ومفتوح المصدر مع مزامنة الملفات المحلية.",
+        "keyword": "تحميل ColaMD",
+        "summary": "برنامج ColaMD هو محرر ماركداون مجاني ومفتوح المصدر لأنظمة macOS و Windows و Linux. يتميز بواجهة خالية من التشتت مع تحرير بصري مباشر، و12 سمة مدمجة، ومزامنة تلقائية مع الملفات المخزنة على القرص الصلب. كما يدعم التصدير إلى صيغ PDF و HTML و Word وخطوط LaTeX.",
+        "benefits": "استمتع بمساحة كتابة هادئة تتزامن فوريًا مع التعديلات الخارجية على الملفات. قم بتصدير المستندات المكتوبة إلى تنسيقات متعددة بكل سهولة.",
+        "install": "قم بزيارة مستدار الإصدارات الرسمي على جيثب للحصول على المثبت المناسب لنظام التشغيل لديك. اختر حزمة التحميل الملائمة واتبع خطوات التثبيت القياسية.",
+        "limitations": "تأكد من توافق نظام تشغيلك مع حزم المعماريات المتوفرة في المستودع الرسمي."
+      }
+    }
+  },
+  {
+    "id": "CatVinci-Studio/Textus",
+    "slug": "textus",
+    "name": "Textus",
+    "description": "The next-generation Integrated Writing Environment: documents, AI and plugins side by side. AI keeps your ink flowing; you hold the pen. Free and open source for macOS, Windows, Linux, Android and iOS.",
+    "stars": 860,
+    "last_release": "2026-11-27T07:33:49Z",
+    "last_push": "2026-11-29T11:07:07Z",
+    "license": "MIT",
+    "assets": [
+      "Textus-1.4.8-1.aarch64.rpm",
+      "Textus-1.4.8-1.x86_64.rpm",
+      "Textus_1.4.8_aarch64.AppImage",
+      "Textus_1.4.8_aarch64.dmg",
+      "Textus_1.4.8_amd64.AppImage",
+      "Textus_1.4.8_amd64.deb",
+      "Textus_1.4.8_arm64-setup.exe",
+      "Textus_1.4.8_arm64.deb"
+    ],
+    "repo_url": "https://github.com/CatVinci-Studio/Textus",
+    "release_url": "https://github.com/CatVinci-Studio/Textus/releases/tag/v1.4.8",
+    "topics": [
+      "ai-writing",
+      "cross-platform",
+      "integrated-writing-environment",
+      "markdown",
+      "markdown-editor",
+      "notion-alternative",
+      "obsidian-alternative",
+      "open-source-project",
+      "plugin-systems",
+      "typora-alternative",
+      "writing-tool"
+    ],
+    "category": "Creative",
+    "score": 69.414,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/CatVinci-Studio/Textus/main/src-tauri/icons/icon.png",
+    "copy": {
+      "en": {
+        "title": "Textus Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Textus, an integrated writing environment combining documents, AI, and plugins. Get platform installation links and system details.",
+        "keyword": "Textus download",
+        "summary": "Textus is an integrated writing environment designed to bring documents, AI assistance, and plugins together side by side. It utilizes Markdown as a common language to help writers draft, review, and revise content in a single place. The software is distributed as free and open source software under the MIT license.",
+        "benefits": "It combines writing, reviewing, and AI-assisted suggestions within one unified workspace. The platform supports Markdown to let your work move freely between humans, AI, and tools.",
+        "install": "Download the appropriate setup package for your operating system from the official GitHub releases repository. Follow the standard installation prompts for your desktop or mobile device.",
+        "limitations": "Ensure you download the correct architecture package for your system, such as x64 or ARM64, to prevent compatibility issues."
+      },
+      "fr": {
+        "title": "Textus Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez Textus, un environnement d'écriture intégré combinant documents, IA et plugins. Obtenez les liens d'installation officiels.",
+        "keyword": "Textus télécharger",
+        "summary": "Textus est un environnement d'écriture intégré conçu pour regrouper des documents, des assistants IA et des plugins au même endroit. Il utilise Markdown comme langage commun pour permettre aux auteurs de rédiger, relire et réviser leurs textes. Le logiciel est open source et distribué sous licence MIT.",
+        "benefits": "Il regroupe la rédaction, la révision et des suggestions générées par IA dans un espace unique. L'utilisation de Markdown facilite la circulation de votre travail entre divers outils.",
+        "install": "Téléchargez le paquet d'installation correspondant à votre système depuis le dépôt officiel GitHub des versions. Suivez ensuite les instructions de configuration propres à votre plateforme.",
+        "limitations": "Vérifiez de bien sélectionner le paquet compatible avec l'architecture de votre système pour éviter des erreurs lors de l'installation."
+      },
+      "ar": {
+        "title": "تحميل برنامج Textus ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتحميل Textus، بيئة كتابة متكاملة تجمع بين المستندات والذكاء الاصطناعي والإضافات. احصل على روابط التثبيت الرسمية.",
+        "keyword": "تحميل Textus",
+        "summary": "برنامج Textus هو بيئة كتابة متكاملة تجمع المستندات وأدوات الذكاء الاصطناعي والإضافات جنباً إلى جنب. يعتمد على تنسيق Markdown لغة مشتركة لتسهيل صياغة ومراجعة وتنقيح النصوص في مكان واحد. البرنامج مجاني ومفتوح المصدر تحت رخصة MIT.",
+        "benefits": "يجمع بين الصياغة والمراجعة والاقتراحات المدعومة بالذكاء الاصطناعي داخل مساحة عمل واحدة. يدعم تنسيق Markdown لضمان سهولة نقل وترحيل عملك بين مختلف الأدوات.",
+        "install": "قم بتنزيل حزمة التثبيت الملائمة لنظام تشغيلك من مستند الإصدارات الرسمي على GitHub. اتبع خطوات التثبيت القياسية الخاصة بجهازك المكتبي أو المحمول.",
+        "limitations": "تأكد من تنزيل حزمة البنية الصحيحة المتوافقة مع جهازك، مثل x64 أو ARM64، لتفادي مشاكل عدم التوافق."
+      }
+    }
+  },
+  {
+    "id": "crmne/zapfast",
+    "slug": "zapfast",
+    "name": "zapfast",
+    "description": "ZapFast: a fast, native WhatsApp client in Rust and egui",
+    "stars": 5320,
+    "last_release": "2026-11-17T05:06:07Z",
+    "last_push": "2026-11-29T09:56:37Z",
+    "license": "MIT",
+    "assets": [
+      "zapfast-0.21.3-1.aarch64.rpm",
+      "zapfast-0.21.3-1.x86_64.rpm",
+      "zapfast-0.21.3-aarch64.AppImage",
+      "zapfast-0.21.3-x86_64.AppImage",
+      "zapfast-v0.21.3-aarch64-pc-windows-msvc.msi",
+      "zapfast-v0.21.3-macos-universal.dmg",
+      "zapfast-v0.21.3-x86_64-pc-windows-msvc.msi",
+      "zapfast_0.21.3_amd64.deb"
+    ],
+    "repo_url": "https://github.com/crmne/zapfast",
+    "release_url": "https://github.com/crmne/zapfast/releases/tag/v0.21.3",
+    "topics": [
+      "chat",
+      "desktop-app",
+      "egui",
+      "linux",
+      "macos",
+      "messaging",
+      "rust",
+      "whatsapp",
+      "whatsapp-client",
+      "windows"
+    ],
+    "category": "Utilities",
+    "score": 68.811,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/crmne/zapfast/main/docs/assets/images/logo.svg",
+    "copy": {
+      "en": {
+        "title": "zapfast Download & Desktop Guide | NEXDO",
+        "meta_description": "Download zapfast, a native WhatsApp client built in Rust and egui for Linux, macOS, and Windows. Read installation steps and features.",
+        "keyword": "zapfast desktop client",
+        "summary": "ZapFast is a lightweight, native WhatsApp client written in Rust and egui that operates without a browser engine. It links to your phone as a companion device, keeping your chats in an encrypted archive on your computer. Users can manage multiple numbers, send formatted texts and media, and secure conversations with an app lock.",
+        "benefits": "Provides a native desktop interface with system tray notifications and keyboard controls without using a traditional browser engine. Allows you to link multiple WhatsApp numbers and switch between them within a single window.",
+        "install": "Choose your build from the official publisher release repository or use recommended package managers like Homebrew or Arch Linux AUR helpers. Follow the provided getting started instructions to link your phone via QR code or numeric pairing.",
+        "limitations": "Relies on an initial companion link with your mobile device and fetches older message history progressively as you scroll."
+      },
+      "fr": {
+        "title": "zapfast Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez zapfast, un client WhatsApp natif en Rust et egui pour Linux, macOS et Windows. Consultez les étapes d'installation et les fonctions.",
+        "keyword": "client bureau zapfast",
+        "summary": "ZapFast est un client WhatsApp léger et natif développé en Rust et egui qui fonctionne sans moteur de navigateur. Il se connecte à votre téléphone en tant qu'appareil compagnon et conserve vos discussions dans une archive chiffrée sur votre ordinateur. Les utilisateurs peuvent gérer plusieurs numéros, envoyer des messages formatés et sécuriser l'application.",
+        "benefits": "Offre une interface de bureau native avec des notifications dans la barre des tâches et des raccourcis clavier sans moteur de navigateur. Permet de lier plusieurs numéros WhatsApp et de basculer entre eux dans une seule fenêtre.",
+        "install": "Choisissez votre version sur le dépôt officiel de l'éditeur ou utilisez les gestionnaires de paquets recommandés comme Homebrew ou AUR. Suivez les instructions de démarrage pour lier votre téléphone via un code QR ou un code numérique.",
+        "limitations": "Nécessite une liaison initiale avec votre appareil mobile et récupère l'historique des messages plus anciens au fur et à mesure du défilement."
+      },
+      "ar": {
+        "title": "تحميل برنامج zapfast ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل zapfast، عميل واتساب اصلي مكتوب بلغة Rust وegui لأنظمة لينكس وماك وویندوز. اقرأ خطوات التثبيت والميزات.",
+        "keyword": "عميل سطح المكتب zapfast",
+        "summary": "ZapFast هو عميل واتساب خفيف الوزن و أصلي مكتوب بلغة Rust و egui يعمل بدون محرك متصفح. يترابط مع هاتفك كجهاز مرافق ويحفظ محادثاتك في أرشيف مشفر على حاسوبك. يمكن للمستخدمين إدارة أرقام متعددة، وإرسال النصوص والوسائط، وتأمين المحادثات بقفل التطبيق.",
+        "benefits": "يوفر واجهة سطح مكتب أصلية مع إشعارات شريط المهام وعمليات التحكم بلوحة المفاتيح دون استخدام متصفح تقليدي. يتيح ربط أرقام واتساب متعددة والتبديل بينها في نافذة واحدة.",
+        "install": "اختر الإصدار المناسب لنظامك من مستودع الناشر الرسمي أو استخدم مدير الحزم الموصى به مثل Homebrew أو AUR. اتبع إرشادات البدء لربط هاتفك عبر رمز الاستجابة السريعة أو الرمز الرقمي.",
+        "limitations": "يعتمد على ربط أولي بجهازك المحمول ويقوم جلب سجل الرسائل الأقدم تدريجيًا أثناء التمرير."
+      }
+    }
   }
 ]
