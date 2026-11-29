@@ -898,3 +898,13 @@ html body .hero.nexdo-motion-hero [data-nexdo-hero-rotation] h1[data-hero-title]
 
 /* Native unified catalog dropdowns replace the legacy category and game tabs. */
 html body main .v-game-tabs,html body main .categories{display:none!important}
+
+/* Two-tone homepage headings, with stable line boxes during real character-by-character typing. */
+html[data-theme="dark"] body .hero.nexdo-motion-hero [data-hero-title] .nexdo-hero-line{color:#fff!important}
+html[data-theme="dark"] body .hero.nexdo-motion-hero [data-hero-title] .nexdo-hero-accent{color:#eab94f!important}
+html:not([data-theme="dark"]) body .hero.nexdo-motion-hero [data-hero-title] .nexdo-hero-line{color:#111111!important}
+html:not([data-theme="dark"]) body .hero.nexdo-motion-hero [data-hero-title] .nexdo-hero-accent{color:#1759c7!important}
+html body .hero.nexdo-motion-hero [data-hero-title] .nexdo-hero-line{min-height:1.12em;position:relative}
+html body .hero.nexdo-motion-hero [data-hero-title] .nexdo-hero-caret::after{content:'';display:inline-block;vertical-align:-.05em;height:.9em;width:2px;margin-inline-start:2px;background:currentColor;animation:nexdo-typing-caret .65s step-end infinite}
+@keyframes nexdo-typing-caret{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){html body .hero.nexdo-motion-hero [data-hero-title] .nexdo-hero-caret::after{display:none}}

@@ -21,17 +21,43 @@ for(const copy of document.querySelectorAll('[data-nexdo-hero-rotation]')){
  if(!h||!p||!Array.isArray(slides)||slides.length!==4||!slides.every(s=>Array.isArray(s)&&s.length===2&&s.every(t=>typeof t==='string')))continue;
  if(!Array.isArray(lines)||lines.length!==slides.length||!lines.every((pair,i)=>Array.isArray(pair)&&pair.length===2&&pair.join(' ')===slides[i][0]))continue;
  const interval=3000,media=matchMedia('(prefers-reduced-motion: reduce)');
- let index=0,timer=null,paused=media.matches;
+ let index=0,timer=null,typingFrame=null,paused=media.matches;
+ const segmenter=typeof Intl.Segmenter==='function'?new Intl.Segmenter(lang,{granularity:'grapheme'}):null;
+ const chars=text=>segmenter?Array.from(segmenter.segment(text),x=>x.segment):Array.from(text);
  const words={en:['Pause rotating headline','Resume rotating headline'],fr:['Mettre le titre en pause','Reprendre le défilement du titre'],ar:['إيقاف تبديل العنوان','استئناف تبديل العنوان']}[lang];
  const control=document.createElement('button');control.type='button';control.className='nexdo-hero-rotation-control';
  const actions=copy.querySelector('.hero-actions')||copy;
  actions.append(control);
+ function stopTyping(){
+  if(typingFrame!==null)cancelAnimationFrame(typingFrame);
+  typingFrame=null;h.removeAttribute('data-hero-typing');
+ }
  function show(i){
-  index=i;
+  stopTyping();index=i;
+  h.setAttribute('aria-label',slides[i][0]);
   h.replaceChildren(...lines[i].map((line,n)=>{
-   const span=document.createElement('span');span.className='nexdo-hero-line';span.textContent=line+(n===0?' ':'');return span;
+   const span=document.createElement('span');span.className='nexdo-hero-line'+(n===1?' nexdo-hero-accent':'');span.textContent=line+(n===0?' ':'');return span;
   }));
   p.textContent=slides[i][1];
+ }
+ function type(i){
+  show(i);
+  if(paused||media.matches||document.hidden)return;
+  const nodes=[...h.children],parts=lines[i].map(chars),total=parts[0].length+parts[1].length;
+  // Finish typing within 1.1s; the remaining portion of each 3s slot stays fully readable.
+  const duration=Math.min(1100,Math.max(480,total*22));
+  const start=performance.now();
+  nodes.forEach(node=>{node.textContent='';node.setAttribute('aria-hidden','true')});
+  h.setAttribute('data-hero-typing','1');
+  function frame(now){
+   const count=Math.min(total,Math.floor((now-start)/duration*total));
+   nodes[0].textContent=parts[0].slice(0,count).join('')+(count>=parts[0].length?' ':'');
+   nodes[1].textContent=parts[1].slice(0,Math.max(0,count-parts[0].length)).join('');
+   nodes[0].classList.toggle('nexdo-hero-caret',count<parts[0].length);
+   nodes[1].classList.toggle('nexdo-hero-caret',count>=parts[0].length&&count<total);
+   if(count<total)typingFrame=requestAnimationFrame(frame);else show(i);
+  }
+  typingFrame=requestAnimationFrame(frame);
  }
  function measure(){
   h.style.removeProperty('--nexdo-hero-fit-size');h.style.minHeight='';p.style.minHeight='';
@@ -55,14 +81,15 @@ for(const copy of document.querySelectorAll('[data-nexdo-hero-rotation]')){
  function schedule(){
   if(timer!==null)clearInterval(timer);timer=null;
   control.textContent=paused?'▶':'Ⅱ';control.setAttribute('aria-label',words[paused?1:0]);control.title=words[paused?1:0];
-  if(!paused&&!document.hidden)timer=setInterval(()=>show((index+1)%slides.length),interval);
+  if(paused||document.hidden){show(index);return;}
+  timer=setInterval(()=>type((index+1)%slides.length),interval);
  }
  control.addEventListener('click',()=>{paused=!paused;schedule();});
  document.addEventListener('visibilitychange',schedule);
  media.addEventListener?.('change',event=>{paused=event.matches;schedule();});
  window.addEventListener('resize',measure,{passive:true});
  document.fonts?.ready.then(measure);
- measure();schedule();
+ measure();type(0);schedule();
 }
 
 /* Preserve the announcement copy verbatim; animate only its presentation. */

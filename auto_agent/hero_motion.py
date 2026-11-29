@@ -128,7 +128,7 @@ def install_rotator(soup,hero,locale):
     pairs=HERO_LINES[locale]
     assert all(' '.join(pair)==slide[0] for pair,slide in zip(pairs,slides))
     for i,line in enumerate(pairs[0]):
-        span=soup.new_tag('span',attrs={'class':'nexdo-hero-line'})
+        span=soup.new_tag('span',attrs={'class':'nexdo-hero-line'+(' nexdo-hero-accent' if i==1 else '')})
         span.string=line+(' ' if i==0 else '')
         title.append(span)
     content['data-hero-lines']=json.dumps(pairs,ensure_ascii=False,separators=(',',':'))
