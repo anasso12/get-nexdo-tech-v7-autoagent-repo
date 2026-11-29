@@ -125,6 +125,8 @@ jobs:
           python auto_agent/extra_catalog.py --quota
       - name: Ensure all category landing pages exist
         run: python auto_agent/verticals.py --mode bootstrap
+      - name: Restore original store artwork before deployment
+        run: python auto_agent/extra_logos.py
       - name: Normalize every HTML page to shared navigation and optional locker
         run: python auto_agent/normalize_site.py
       - name: Check mobile menu scripts and accessibility hooks
