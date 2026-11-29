@@ -335,7 +335,8 @@ def repository_brand_art(c):
             if item.get('type')!='blob':continue
             stem=re.sub(r'[^a-z0-9]','',name.rsplit('.',1)[0])
             standard=re.fullmatch(r'(?:app[-_]?icon|icon|logo|app[-_]?logo|application[-_]?icon)(?:[-_](?:16|32|48|64|128|256|512|1024|light|dark))?\.(?:png|jpe?g|webp|svg)',name)
-            named=bool(brand and len(brand)>=4 and stem in (brand,brand+'logo',brand+'icon','logo'+brand,'icon'+brand) and re.search(r'\.(?:png|jpe?g|webp|svg)
+            named=bool(brand and len(brand)>=4 and stem in (brand,brand+'logo',brand+'icon','logo'+brand,'icon'+brand) and re.fullmatch(r'.+\.(?:png|jpe?g|webp|svg)',name) and re.search(r'(?:^|/)(?:assets?|resources?|icons?|images?|branding|public)(?:/|$)',p,re.I))
+            if not (standard or named):continue
             if re.search(r'(?:^|/)(?:node_modules|vendor|test[s]?|examples?|third.party|docs/examples|dependencies)(?:/|$)',p,re.I):continue
             options.append(p)
         for p in sorted(options,key=lambda p:(not bool(re.search(r'app[-_]?icon|app[-_]?logo',p,re.I)),len(p)))[:5]:
