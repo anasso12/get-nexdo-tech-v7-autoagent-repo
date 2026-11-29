@@ -10155,5 +10155,701 @@
         "limitations": "تأكد من تكوين خادم المزامنة الخاص بك بشكل صحيح إذا اخترت عدم استخدام الخادم الرسمي. قد تختلف خيارات المزامنة بناءً على إعدادات الخادم المستضاف ذاتياً."
       }
     }
+  },
+  {
+    "id": "mvanhorn/last30days-skill",
+    "slug": "last30days-skill",
+    "name": "last30days-skill",
+    "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+    "stars": 76878,
+    "last_release": "2026-11-28T07:33:36Z",
+    "last_push": "2026-11-28T18:29:07Z",
+    "license": "MIT",
+    "assets": [
+      "last30days-core-windows-amd64.exe"
+    ],
+    "repo_url": "https://github.com/mvanhorn/last30days-skill",
+    "release_url": "https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.1",
+    "topics": [
+      "agent-skills",
+      "artificial-intelligence",
+      "automation",
+      "bot",
+      "command-line",
+      "data-science",
+      "dsh",
+      "dsh-plugin",
+      "golang",
+      "instagram",
+      "llms",
+      "nlp",
+      "osint",
+      "polymarket",
+      "python3",
+      "reddit",
+      "terminal",
+      "tiktok",
+      "twitter",
+      "youtube"
+    ],
+    "category": "Developer",
+    "score": 95.08,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/mvanhorn/last30days-skill/main/assets/icon.svg",
+    "copy": {
+      "en": {
+        "title": "last30days-skill Download & Desktop Guide | NEXDO",
+        "meta_description": "Download last30days-skill for Windows. AI agent skill for researching topics across Reddit, X, YouTube, and the web. MIT licensed developer tool.",
+        "keyword": "last30days-skill windows download",
+        "summary": "last30days-skill is an AI agent-led search engine designed for developers to research topics across Reddit, X, YouTube, Hacker News, Polymarket, and the web. The software synthesizes grounded summaries scored by upvotes, engagement, and real-world data rather than traditional editors. It operates under an MIT license and includes a core Windows executable asset.",
+        "benefits": "It aggregates data across multiple disconnected platforms in parallel to bypass traditional search limitations. Users can run it to review recent community discussions, developer activities, and web insights.",
+        "install": "Download the last30days-core-windows-amd64.exe asset directly from the official GitHub repository releases page. Alternatively, use supported CLI tools such as npx or Claude Code according to the publisher documentation.",
+        "limitations": "Some platforms require user-provided API keys or browser sessions to access full search capabilities during setup."
+      },
+      "fr": {
+        "title": "last30days-skill Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez last30days-skill pour Windows. Compétence d'agent IA pour rechercher des sujets sur Reddit, X, YouTube et le web. Licence MIT.",
+        "keyword": "last30days-skill windows",
+        "summary": "last30days-skill est un moteur de recherche piloté par un agent IA, conçu pour les développeurs afin d'explorer des sujets sur Reddit, X, YouTube, Hacker News et le web. Le logiciel synthétise des résumés fondés sur les votes et l'engagement réel plutôt que sur des éditeurs traditionnels. Il est publié sous licence MIT avec un exécutable Windows dédié.",
+        "benefits": "Il regroupe des données provenant de multiples plateformes isolées en parallèle pour contourner les limites de recherche classiques. Les utilisateurs peuvent ainsi analyser rapidement les discussions communautaires récentes.",
+        "install": "Téléchargez l'exécutable last30days-core-windows-amd64.exe directement depuis la page des versions du dépôt GitHub officiel. Vous pouvez également utiliser les outils CLI pris en charge conformément à la documentation.",
+        "limitations": "Certaines plateformes nécessitent des clés API fournies par l'utilisateur ou des sessions de navigateur pour fonctionner pleinement."
+      },
+      "ar": {
+        "title": "last30days-skill تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل last30days-skill لنظام ويندوز. مهارة وكيل الذكاء الاصطناعي للبحث عبر ريديت ويوتيوب وويب برخصة MIT.",
+        "keyword": "last30days-skill windows تنزيل",
+        "summary": "last30days-skill هو محرك بحث يقوده وكيل ذكاء اصطناعي مصمم للمطورين للبحث في المواضيع عبر ريديت، إكس، يوتيوب، هاكر نيوز، وبوليماكت. يقوم البرنامج بتلخيص النتائج بناءً على الأصوات والتفاعل الحقيقي بدلاً من المحررين التقليديين. يأتي البرنامج تحت رخصة MIT ويتضمن ملف تشغيل أساسي لنظام ويندوز.",
+        "benefits": "يجمع البيانات عبر منصات متعددة ومنفصلة بشكل متوازٍ لتجاوز قيود البحث التقليدية. يمكن للمستخدمين تشغيله لمراجعة النقاشات المجتمعية الحديثة ونشاط المطورين.",
+        "install": "قم بتنزيل الملف last30days-core-windows-amd64.exe مباشرة من صفحة الإصدارات في مستودع جيت هب الرسمي. بدلاً من ذلك، استخدم أدوات سطر الأوامر المدعومة وفقاً لوثائق الناشر.",
+        "limitations": "تتطلب بعض الموائع مفاتيح واجهة برمجة تطبيقات خاصة بالمستخدم أو جلسات متصفح لإلغاء تأمين إمكانات البحث الكاملة."
+      }
+    }
+  },
+  {
+    "id": "ClickHouse/ClickHouse",
+    "slug": "clickhouse",
+    "name": "ClickHouse",
+    "description": "ClickHouse® is a real-time analytics database management system",
+    "stars": 51225,
+    "last_release": "2026-11-28T17:12:08Z",
+    "last_push": "2026-11-29T01:01:36Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "clickhouse-client-26.8.50.9.aarch64.rpm",
+      "clickhouse-client-26.8.50.9.x86_64.rpm",
+      "clickhouse-client_26.8.50.9_amd64.deb",
+      "clickhouse-client_26.8.50.9_arm64.deb",
+      "clickhouse-common-static-26.8.50.9.aarch64.rpm",
+      "clickhouse-common-static-26.8.50.9.x86_64.rpm",
+      "clickhouse-common-static-dbg-26.8.50.9.aarch64.rpm",
+      "clickhouse-common-static-dbg-26.8.50.9.x86_64.rpm"
+    ],
+    "repo_url": "https://github.com/ClickHouse/ClickHouse",
+    "release_url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.50.9-lts",
+    "topics": [
+      "ai",
+      "analytics",
+      "big-data",
+      "clickhouse",
+      "cloud-native",
+      "cpp",
+      "database",
+      "dbms",
+      "distributed",
+      "embedded",
+      "hacktoberfest",
+      "lakehouse",
+      "mpp",
+      "olap",
+      "rust",
+      "self-hosted",
+      "sql"
+    ],
+    "category": "Utilities",
+    "score": 95.014,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "Homebrew Casks",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/ClickHouse/ClickHouse/master/docs/img/logo.png",
+    "copy": {
+      "en": {
+        "title": "ClickHouse Download & Desktop Guide | NEXDO",
+        "meta_description": "Download ClickHouse, an open-source column-oriented database management system for real-time analytical data reports. View installation steps.",
+        "keyword": "ClickHouse download",
+        "summary": "ClickHouse is an open-source column-oriented database management system designed to generate analytical data reports in real time. It supports various database administration tasks and utilities under the Apache-2.0 license. Users can deploy local packages or inspect code assets directly from the verified publisher repository.",
+        "benefits": "It provides capabilities for handling real-time analytical queries efficiently using column-oriented storage. The software is distributed as an open-source tool with standard packages available for deployment.",
+        "install": "To install on supported operating systems like Linux, macOS, and FreeBSD, run the command curl https://clickhouse.com/ sh in your terminal. Alternatively, source specific packages from the official GitHub release repository.",
+        "limitations": "Ensure compatibility with your operating system architecture before downloading specific RPM or DEB packages. Review system requirements carefully to accommodate column-oriented database workloads."
+      },
+      "fr": {
+        "title": "ClickHouse Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez ClickHouse, un système de gestion de base de données orienté colonnes open-source pour des rapports analytiques en temps réel.",
+        "keyword": "télécharger ClickHouse",
+        "summary": "ClickHouse est un système de gestion de base de données orienté colonnes open-source conçu pour générer des rapports de données analytiques en temps réel. Il fonctionne sous la licence Apache-2.0 et propose différents paquets et utilitaires de gestion. Les utilisateurs peuvent accéder aux ressources et paquets officiels depuis le répertoire vérifié de l'éditeur.",
+        "benefits": "Il permet d'exécuter des requêtes analytiques en temps réel grâce à son architecture orientée colonnes. Le logiciel est disponible sous une licence open-source avec des paquets adaptés pour diverses distributions.",
+        "install": "Pour installer l'application sur Linux, macOS et FreeBSD, exécutez la commande curl https://clickhouse.com/ sh dans votre terminal. Vous pouvez également récupérer les paquets binaires directement depuis le dépôt officiel de l'éditeur.",
+        "limitations": "Vérifiez la compatibilité de votre architecture système avant de récupérer des paquets RPM ou DEB spécifiques. Une configuration adéquate est nécessaire pour gérer les charges de travail analytiques."
+      },
+      "ar": {
+        "title": "تحميل برنامج ClickHouse ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل ClickHouse، وهو نظام إدارة قواعد بيانات مفتوح المصدر موجه للأعمدة لإنشاء تقارير تحليلية في الوقت الفعلي.",
+        "keyword": "تحميل ClickHouse",
+        "summary": "برنامج ClickHouse هو نظام إدارة قواعد بيانات مفتوح المصدر موجه للأعمدة مصمم لإنشاء تقارير بيانات تحليلية في الوقت الفعلي. يعمل البرنامج تحت رخصة Apache-2.0 ويوفر حزم وأدوات مختلفة لإدارة قواعد البيانات. يمكن للمستخدمين الحصول على الحزم والملفات مباشرة من مستودع الناشر الرسمي.",
+        "benefits": "يوفر إمكانات لمعالجة الاستعلامات التحليلية في الوقت الفعلي بكفاءة باستخدام التخزين الموجه للأعمدة. يتم توزيع البرنامج كأداة مفتوحة المصدر مع حزم قياسية متاحة للتثبيت.",
+        "install": "للتثبيت على أنظمة التشغيل المدعومة مثل لينكس وماك أو إس وفري بي إس دي، قم بتنفيذ الأمر curl https://clickhouse.com/ sh في وحدة التحكم الخاصة بك. بدلاً من ذلك، يمكنك الحصول على الحزم المحددة من مستودع الإصدارات الرسمي.",
+        "limitations": "تأكد من توافق بنية نظام التشغيل لديك قبل تنزيل حزم RPM أو DEB المحددة. راجع متطلبات النظام بعناية للتعامل مع أحمال عمل قواعد البيانات التحليلية."
+      }
+    }
+  },
+  {
+    "id": "trycua/cua",
+    "slug": "cua",
+    "name": "cua",
+    "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+    "stars": 33220,
+    "last_release": "2026-11-28T20:28:51Z",
+    "last_push": "2026-11-28T22:49:23Z",
+    "license": "MIT",
+    "assets": [
+      "Cua-Spaces-0.41.30-arm64.AppImage",
+      "cua-spaces-0.41.30-darwin-universal.dmg",
+      "cua-spaces-0.41.30-darwin-universal.pkg",
+      "cua-spaces-0.41.30-linux-arm64.AppImage",
+      "cua-spaces-0.41.30-linux-arm64.deb",
+      "cua-spaces-0.41.30-linux-x64.AppImage",
+      "cua-spaces-0.41.30-linux-x64.deb",
+      "cua-spaces-0.41.30-windows-arm64-setup.exe"
+    ],
+    "repo_url": "https://github.com/trycua/cua",
+    "release_url": "https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.30",
+    "topics": [
+      "agent",
+      "ai-agent",
+      "apple",
+      "computer-use",
+      "computer-use-agent",
+      "containerization",
+      "cua",
+      "desktop-automation",
+      "hacktoberfest",
+      "lume",
+      "macos",
+      "manus",
+      "operator",
+      "swift",
+      "virtualization",
+      "virtualization-framework",
+      "windows",
+      "windows-sandbox"
+    ],
+    "category": "Utilities",
+    "score": 92.757,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "Homebrew Casks",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/trycua/cua/main/apps/cua-spaces/src-tauri/icons/app-icon.png",
+    "copy": {
+      "en": {
+        "title": "cua Download & Desktop Guide | NEXDO",
+        "meta_description": "Download cua to scale computer-use with open-source drivers, cross-OS sandboxes, and desktop automation tools. Read usage limits and installation steps.",
+        "keyword": "cua desktop app",
+        "summary": "cua is a utility designed to scale computer-use applications with open-source drivers, cross-OS sandboxes, and tools for training and evaluation. It features components like Cua Spaces for full desktop environments, Cua Driver for desktop automation, and Lume for local virtual machines. The software enables team and agent collaboration across shared desktops.",
+        "benefits": "Users can operate automated workflows across multiple operating systems with open-source drivers. It offers sandboxed environments for team and agent tasks.",
+        "install": "Visit the official GitHub releases page at https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.30 to select your operating system asset. Download the appropriate package installer or AppImage for your system to begin setup.",
+        "limitations": "Ensure you verify system compatibility and review resource requirements for running virtual machines and local sandboxes before execution."
+      },
+      "fr": {
+        "title": "cua Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez cua pour gérer l'utilisation informatique avec des pilotes open-source et des environnements isolés. Consultez les limites et les étapes d'installation.",
+        "keyword": "application de bureau cua",
+        "summary": "cua est un utilitaire conçu pour étendre l'utilisation informatique grâce à des pilotes open-source, des environnements isolés multi-systèmes et des outils d'évaluation. Il intègre des composants tels que Cua Spaces pour des bureaux virtuels et Cua Driver pour l'automatisation. Le logiciel facilite la collaboration sur des espaces de travail partagés.",
+        "benefits": "Les utilisateurs peuvent exécuter des flux de travail automatisés sur plusieurs systèmes d'exploitation. Il fournit des environnements isolés pour les tâches des équipes et des agents.",
+        "install": "Accédez à la page officielle des versions sur GitHub à l'adresse https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.30 pour choisir l'installeur correspondant à votre système. Téléchargez le fichier d'installation ou l'AppImage adapté pour procéder à la configuration.",
+        "limitations": "Vérifiez la compatibilité matérielle et les exigences de ressources pour l'exécution des machines virtuelles avant toute utilisation."
+      },
+      "ar": {
+        "title": "cua تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل cua لتوسيع نطاق استخدام الكمبيوتر باستخدام برامج التشغيل مفتوحة المصدر والبيئات المعزولة. اقرأ قيود الاستخدام وخطوات التثبيت.",
+        "keyword": "تطبيق سطح المكتب cua",
+        "summary": "برنامج cua هو أداة مصممة لتوسيع تطبيقات استخدام الحاسوب بفضل برامج التشغيل مفتوحة المصدر والبيئات المعزولة عبر نظم التشغيل المختلفة. يتضمن مكونات مثل Cua Spaces لبيئات سطح المكتب الكاملة وCua Driver لأتمتة سطح المكتب. يتيح البرنامج التعاون بين الفرق والوكلاء عبر أسطح مكتب مشتركة.",
+        "benefits": "يستطيع المستخدمون تشغيل مسارات العمل الآلية عبر أنظمة تشغيل متعددة باستخدام برامج تشغيل مفتوحة المصدر. ويوفر بيئات معزولة لمهام الفرق والوكلاء.",
+        "install": "قم بزيارة صفحة الإصدارات الرسمية على جيت هب عبر الرابط https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.30 لاختيار ملف التثبيت المناسب لنظام تشغيلك. قم بتنزيل الحزمة أو ملف التشغيل الملائم لبدء الإعداد.",
+        "limitations": "تحقق من توافق النظام ومتطلبات الموارد لتشغيل الأجهزة الافتراضية والبيئات المعزولة قبل الاستخدام."
+      }
+    }
+  },
+  {
+    "id": "nicotsx/zerobyte",
+    "slug": "zerobyte",
+    "name": "zerobyte",
+    "description": "Backup automation for self-hosters. Built on top of restic",
+    "stars": 7430,
+    "last_release": "2026-11-28T23:18:04Z",
+    "last_push": "2026-11-28T23:26:51Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "zerobyte-v0.45.1-linux-x86_64.AppImage",
+      "zerobyte-v0.45.1-mac-arm64.dmg",
+      "zerobyte-v0.45.1-win-x64.exe"
+    ],
+    "repo_url": "https://github.com/nicotsx/zerobyte",
+    "release_url": "https://github.com/nicotsx/zerobyte/releases/tag/v0.45.1",
+    "topics": [
+      "backup",
+      "backup-utility",
+      "restic",
+      "self-hosted"
+    ],
+    "category": "Utilities",
+    "score": 84.952,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/nicotsx/zerobyte/main/public/images/zerobyte.png",
+    "copy": {
+      "en": {
+        "title": "zerobyte Download & Desktop Guide | NEXDO",
+        "meta_description": "Download zerobyte, an open-source backup automation utility built on top of restic. Read installation instructions and software details.",
+        "keyword": "zerobyte backup utility",
+        "summary": "Zerobyte is a self-hosted backup automation utility built on top of restic, providing a clean web interface to schedule, monitor, restore, and maintain encrypted backups. It allows users to handle backup sources from local disks, NAS shares, remote servers, and cloud storage targets. The software retains standard restic repositories while adding a control plane for lifecycle management.",
+        "benefits": "Maintains Restic's encryption, deduplication, and incremental snapshots across multiple storage backends. Provides a centralized control plane for scheduling, monitoring, repository maintenance, and restores.",
+        "install": "Obtain the official release assets from the verified GitHub repository. Follow the documented deployment steps provided in the publisher repository.",
+        "limitations": "Requires familiarity with backup workflows and self-hosted infrastructure. Proper configuration is necessary to ensure secure storage connections."
+      },
+      "fr": {
+        "title": "zerobyte Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez zerobyte, un utilitaire open-source d'automatisation de sauvegardes basé sur restic. Consultez les instructions d'installation.",
+        "keyword": "utilitaire de sauvegarde zerobyte",
+        "summary": "Zerobyte est un utilitaire d'automatisation de sauvegardes auto-hébergé conçu sur restic, offrant une interface Web pour planifier, surveiller, restaurer et entretenir des sauvegardes chiffrées. Il gère des sources de sauvegarde provenant de disques locaux, de partages NAS, de serveurs distants et de stockage cloud. Le logiciel conserve les dépôts restic standard tout en ajoutant un plan de contrôle pour la gestion du cycle de vie.",
+        "benefits": "Conserve le chiffrement et la déduplication de Restic sur différents environnements de stockage. Fournit un contrôle centralisé pour la planification, la surveillance et la maintenance des dépôts.",
+        "install": "Récupérez les fichiers de la version officielle depuis le dépôt GitHub vérifié. Suivez les étapes de déploiement documentées par l'éditeur.",
+        "limitations": "Nécessite des connaissances en matière de configuration de sauvegardes et d'infrastructures auto-hébergées. Une configuration rigoureuse est requise pour sécuriser les données."
+      },
+      "ar": {
+        "title": "zerobyte تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل zerobyte، أداة أتمتة النسخ الاحتياطي المفتوحة المصدر المبنية على restic. اقرأ تعليمات التثبيت.",
+        "keyword": "أداة النسخ الاحتياطي zerobyte",
+        "summary": "Zerobyte هي أداة أتمتة للنسخ الاحتياطي ذاتية الاستضافة مبنية على restic، وتوفر واجهة ويب لجدولة ومراقبة واستعادة وصيانة النسخ الاحتياطي المشفرة. تتيح للمستخدمين التعامل مع مصادر النسخ الاحتياطي من الأقراص المحلية ومشاركات الشبكة والخوادم البعيدة والتخزين السحابي. تحافظ البرمجية على مستودعات restic القياسية مع إضافة لوحة تحكم لإدارة دورة الحياة.",
+        "benefits": "تحافظ على ميزات التشفير وإلغاء Duplication الخاصة بـ Restic عبر مختلف وسائط التخزين. توفر لوحة تحكم مركزية للجدولة والمراقبة وصيانة المستودعات.",
+        "install": "احصل على ملفات الإصدار الرسمية من مستودع GitHub المتحقق منه. اتبع خطوات نشر البرنامج الموثقة في المستودع الرسمي.",
+        "limitations": "يتطلب الإلمام بسير عمل النسخ الاحتياطي والبنية التحتية ذاتية الاستضافة. يلزم إجراء تكوين دقيق لضمان أمان الاتصالات."
+      }
+    }
+  },
+  {
+    "id": "JannisX11/blockbench",
+    "slug": "blockbench",
+    "name": "blockbench",
+    "description": "Blockbench - A low poly 3D model editor",
+    "stars": 6265,
+    "last_release": "2026-11-28T22:16:40Z",
+    "last_push": "2026-11-28T22:16:40Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "Blockbench_5.2.3.AppImage",
+      "Blockbench_5.2.3.deb",
+      "Blockbench_5.2.3.exe",
+      "Blockbench_5.2.3.rpm",
+      "Blockbench_5.2.3_portable.exe",
+      "Blockbench_arm64_5.2.3.dmg",
+      "Blockbench_arm64_5.2.3.exe",
+      "Blockbench_x64_5.2.3.dmg"
+    ],
+    "repo_url": "https://github.com/JannisX11/blockbench",
+    "release_url": "https://github.com/JannisX11/blockbench/releases/tag/v5.2.3",
+    "topics": [
+      "3d",
+      "blockbench",
+      "electron",
+      "hytale",
+      "low-poly",
+      "minecraft",
+      "pixel-art"
+    ],
+    "category": "Creative",
+    "score": 84.063,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "Homebrew Casks",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/JannisX11/blockbench/master/icon.png",
+    "copy": {
+      "en": {
+        "title": "blockbench Download & Desktop Guide | NEXDO",
+        "meta_description": "Download blockbench, a free and open-source low-poly 3D model editor with pixel art textures. Access release assets from the official repository safely.",
+        "keyword": "blockbench desktop editor",
+        "summary": "Blockbench is a free and open-source desktop model editor designed for creating low-poly models with pixel art textures. It includes dedicated formats for Minecraft Java and Bedrock Edition, alongside support for general standardized formats. Users can extend functionality through JavaScript-based plugins and customize the interface.",
+        "benefits": "Enables users to design low-poly models and export them for game engines, rendering, or 3D printing. Provides dedicated feature sets tailored for Minecraft Java and Bedrock Edition development.",
+        "install": "Obtain the appropriate installation binary or package from the official GitHub releases page. Run the downloaded setup file on your compatible desktop operating system.",
+        "limitations": "Ensure you download the correct asset variant for your specific operating system architecture from the official repository."
+      },
+      "fr": {
+        "title": "blockbench Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez blockbench, un éditeur de modèles 3D low-poly gratuit et open source avec textures pixel art. Consultez les fichiers officiels.",
+        "keyword": "blockbench application bureau",
+        "summary": "Blockbench est un éditeur de modèles low-poly gratuit et open source doté de textures en pixel art. Il propose des formats dédiés pour Minecraft Java et Bedrock Edition, ainsi que la prise en charge de formats standardisés pour les moteurs de jeu. Les utilisateurs peuvent ajouter des plugins JavaScript pour étendre les fonctionnalités du programme.",
+        "benefits": "Permet de concevoir des modèles low-poly et de les exporter vers des moteurs de jeu ou pour l'impression 3D. Offre des formats spécifiques adaptés au développement pour Minecraft.",
+        "install": "Récupérez le fichier d'installation correspondant depuis la page officielle des versions sur GitHub. Exécutez le programme d'installation téléchargé sur votre système.",
+        "limitations": "Vérifiez de sélectionner la variante d'exécutable adaptée à l'architecture de votre système d'exploitation."
+      },
+      "ar": {
+        "title": "blockbench تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل blockbench، محرر نماذج ثلاثية الأبعاد منخفضة المضلعات مجاني ومفتوح المصدر مع نسيج بكسل آرت. احصل على الملفات من المصدر الرسمي.",
+        "keyword": "تنزيل برنامج blockbench",
+        "summary": "Blockbench هو محرر نماذج ثلاثية الأبعاد منخفضة المضلعات مجاني ومفتوح المصدر مع قوام بكسل آرت. يتضمن تنسيقات مخصصة لإصدارات ماينكرافت جافا و بيدروك، إلى جانب دعم التنسيقات القياسية الأخرى. يدعم البرنامج التمديدات عبر الإضافات المصممة بلغة جافا سكريبت لتوسيع وظائفه.",
+        "benefits": "يمكن المستخدمين من تصميم نماذج منخفضة المضلعات وتصديرها لمحركات الألعاب أو للطباعة ثلاثية الأبعاد. يوفر ميزات مخصصة تناسب تطوير محتوى ماينكرافت.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة من صفحة الإصدارات الرسمية على جيت هب. شغل ملف الإعداد الذي تم تنزيله على نظام التشغيل المتوافق لديك.",
+        "limitations": "تأكد من اختيار حزمة الملف الصحيحة المتوافقة مع معمارية نظام تشغيل حاسوبك من المستودع الرسمي."
+      }
+    }
+  },
+  {
+    "id": "Kuddev/pebrel",
+    "slug": "pebrel",
+    "name": "pebrel",
+    "description": "AI-native, GPU-accelerated terminal emulator for Windows with SSH, persistent sessions, split panes, and first-class AI CLI workflows.",
+    "stars": 3951,
+    "last_release": "2026-11-28T19:43:41Z",
+    "last_push": "2026-11-29T00:53:05Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "Pebrel-v2.6.2-linux-x64-preview.AppImage",
+      "Pebrel-v2.6.2-linux-x64-preview.deb",
+      "Pebrel-v2.6.2-macos-arm64-preview.dmg",
+      "Pebrel-v2.6.2-macos-x64-preview.dmg",
+      "Pebrel-v2.6.2-windows-arm64-setup.exe",
+      "Pebrel-v2.6.2-windows-x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/Kuddev/pebrel",
+    "release_url": "https://github.com/Kuddev/pebrel/releases/tag/v2.6.2",
+    "topics": [
+      "ai-cli",
+      "ai-terminal",
+      "claude-code",
+      "codex",
+      "conpty",
+      "developer-tools",
+      "gpu-accelerated",
+      "opengl",
+      "powershell",
+      "rust",
+      "session-persistence",
+      "split-panes",
+      "ssh",
+      "ssh-client",
+      "terminal",
+      "terminal-emulator",
+      "windows"
+    ],
+    "category": "Developer",
+    "score": 81.66,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/Kuddev/pebrel/main/extra/logo/nebula.png",
+    "copy": {
+      "en": {
+        "title": "pebrel Download & Desktop Guide | NEXDO",
+        "meta_description": "Explore pebrel, a GPU-accelerated terminal emulator for Windows, macOS, and Linux featuring SSH, split panes, and AI CLI workflows.",
+        "keyword": "pebrel terminal emulator",
+        "summary": "Pebrel is a GPU-accelerated terminal emulator built with Rust and GPUI for Windows, macOS, and Linux. It unifies local shells, SSH and SFTP workspaces, and AI CLI workflows into a single native desktop environment. Users can arrange terminals in split panes and tabs while managing tasks alongside a native document reader.",
+        "benefits": "The software offers split terminal layouts and integrated SSH/SFTP management to streamline developer workflows. It includes first-class support for AI command-line interfaces like Claude Code and Codex within persistent sessions.",
+        "install": "Download the appropriate setup installer or package for your operating system from the official GitHub releases page. Run the downloaded file to complete the installation on your desktop machine.",
+        "limitations": "Specific distribution packages and preview assets are tied to the current repository release cycle and require compatible hardware supporting GPU acceleration."
+      },
+      "fr": {
+        "title": "pebrel Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez pebrel, un émulateur de terminal accéléré par GPU pour Windows, macOS et Linux avec SSH et workflows CLI d'IA.",
+        "keyword": "émulateur de terminal pebrel",
+        "summary": "Pebrel est un émulateur de terminal accéléré par GPU conçu avec Rust et GPUI pour Windows, macOS et Linux. Il regroupe des shells locaux, des environnements SSH et SFTP ainsi que des flux de travail CLI d'IA dans un espace de travail de bureau natif. Les utilisateurs peuvent organiser les terminaux dans des volets partagés et des onglets.",
+        "benefits": "Le logiciel propose des dispositions de terminaux divisés et une gestion SSH intégrée pour optimiser les tâches de développement. Il intègre des sessions persistantes pour les outils de ligne de commande d'intelligence artificielle.",
+        "install": "Téléchargez le programme d'installation ou le paquet correspondant à votre système depuis la page officielle des versions GitHub. Exécutez le fichier téléchargé pour finaliser l'installation.",
+        "limitations": "Les versions actuelles sont fournies en tant qu'aperçus et nécessitent du matériel compatible avec l'accélération matérielle par GPU."
+      },
+      "ar": {
+        "title": "تحميل برنامج pebrel ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل pebrel، وهو محاكي طرفي معزز بوحدة معالجة الرسومات لأنظمة ويندوز وماك ولينكس مع دعم SSH وواجهات ذكاء اصطناعي.",
+        "keyword": "محاكي الطرفية pebrel",
+        "summary": "بيبريل هو محاكي طرفي معزز بوحدة معالجة الرسومات ومبني باستخدام لغة Rust و GPUI لأنظمة ويندوز وماك ولينكس. يجمع هذا التطبيق بين قذائف الأوامر المحلية، ومساحات عمل SSH و SFTP، وتدفقات عمل سطر الأوامر للذكاء الاصطناعي في بيئة سطح مكتب واحدة. يتيح للمستخدمين ترتيب النوافذ الطرفية في أجزاء وعلامات تبويب مقسمة.",
+        "benefits": "يقدم البرنامج تخطيطات طرفية مقسمة وإدارة متكاملة لـ SSH لتسهيل مهام المطورين. كما يتضمن دعماً متقدماً لجلسات سطر الأوامر الخاصة بالذكاء الاصطناعي ضمن بيئة عمل ثابتة ومستمرة.",
+        "install": "قم بتنزيل ملف التثبيت أو الحزمة المناسبة لنظام التشغيل الخاص بك من صفحة الإصدارات الرسمية على جيت هاب. قم بتشغيل الملف الذي تم تنزيله لإكمال التثبيت على جهازك المكتبي.",
+        "limitations": "تعتمد الحزم والإصدارات الحالية على دورة إصدار المستودع الرسمي وقد تتطلب عتاداً متوافقاً يدعم تسريع وحدة معالجة الرسومات."
+      }
+    }
+  },
+  {
+    "id": "modstart-lib/aigcpanel",
+    "slug": "aigcpanel",
+    "name": "aigcpanel",
+    "description": "AIGCPanel 是一个简单易用的一站式AI数字人系统，支持视频合成、声音合成、声音克隆，简化本地模型管理、一键导入和使用AI模型。",
+    "stars": 5843,
+    "last_release": "2026-11-28T04:19:18Z",
+    "last_push": "2026-11-28T04:19:18Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "AigcPanel-snapshot-linux-amd64.deb",
+      "AigcPanel-snapshot-linux-arm64.AppImage",
+      "AigcPanel-snapshot-linux-arm64.deb",
+      "AigcPanel-snapshot-linux-x86_64.AppImage",
+      "AigcPanel-snapshot-mac-arm64.dmg",
+      "AigcPanel-snapshot-mac-x64.dmg",
+      "AigcPanel-snapshot-win-setup-arm64.exe",
+      "AigcPanel-snapshot-win-setup-x64.exe"
+    ],
+    "repo_url": "https://github.com/modstart-lib/aigcpanel",
+    "release_url": "https://github.com/modstart-lib/aigcpanel/releases/tag/vsnapshot",
+    "topics": [
+      "cosyvoice",
+      "fishspeech",
+      "funasr",
+      "indextts",
+      "latentsync",
+      "musetalk",
+      "pixrestore",
+      "qwen-tts",
+      "sensenova",
+      "sparktts",
+      "voxcpm",
+      "wav2lip"
+    ],
+    "category": "Utilities",
+    "score": 81.4,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "Homebrew Casks",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/modstart-lib/aigcpanel/main/public/logo.svg",
+    "copy": {
+      "en": {
+        "title": "aigcpanel Download & Desktop Guide | NEXDO",
+        "meta_description": "Download aigcpanel, an open-source local AI digital human desktop workstation supporting video synthesis, voice cloning, and model management.",
+        "keyword": "aigcpanel desktop app",
+        "summary": "aigcpanel is an open-source desktop workstation designed for running AI digital human tasks, local model management, and media processing. It supports local lip-sync, text-to-speech, voice cloning, and utility toolkits, with options to integrate cloud models or remote APIs if local hardware is limited. Users can manage models, create video syntheses, handle speech processing, and configure toolboxes directly from the interface.",
+        "benefits": "Enables local execution of AI digital human synthesis, voice cloning, and media tools with options for cloud model fallback. Provides comprehensive management for local models, workflows, and command-line operations.",
+        "install": "Download the official installation package from aigcpanel.com. Follow the platform-specific steps, such as running the Windows .exe setup, mounting the macOS .dmg image, or utilizing Linux AppImage and .deb formats.",
+        "limitations": "Local model execution requires adequate computer hardware and disk space for weights. macOS users may need to manually allow the application in system privacy settings on first launch."
+      },
+      "fr": {
+        "title": "aigcpanel Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez aigcpanel, un poste de travail de bureau open-source pour l'IA et les avatars numériques locaux, la synthèse vocale et la gestion des modèles.",
+        "keyword": "aigcpanel application de bureau",
+        "summary": "aigcpanel est un poste de travail de bureau open-source conçu pour exécuter des tâches d'IA de type humain numérique, la gestion de modèles locaux et le traitement multimédia. Il prend en charge la synchronisation labiale locale, la synthèse vocale, le clonage de voix et des boîtes à outils, avec des options pour intégrer des modèles cloud ou des API distantes. Les utilisateurs peuvent gérer les modèles, créer des synthèses vidéo et configurer des flux de travail directement depuis l'interface.",
+        "benefits": "Permet l'exécution locale de la synthèse d'avatars numériques et d'outils multimédias avec des options de modèles cloud. Offre une gestion complète des modèles locaux, des flux de travail et des opérations en ligne de commande.",
+        "install": "Téléchargez le paquet d'installation officiel depuis aigcpanel.com. Suivez les étapes spécifiques à votre plateforme, comme l'exécution du programme d'installation Windows .exe, l'utilisation de l'image macOS .dmg ou les formats Linux AppImage et .deb.",
+        "limitations": "L'exécution locale des modèles nécessite un matériel informatique adéquat et de l'espace disque pour les poids. Les utilisateurs de macOS peuvent devoir autoriser manuellement l'application dans les paramètres de confidentialité lors du premier lancement."
+      },
+      "ar": {
+        "title": "aigcpanel تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل aigcpanel، وهو تطبيق سطح مكتب مفتوح المصدر للذكاء الاصطناعي والأشخاص الرقميين، يدعم تركيب الفيديو واستنساخ الصوت وإدارة النماذج محلياً.",
+        "keyword": "تطبيق سطح المكتب aigcpanel",
+        "summary": "تطبيق aigcpanel هو محطة عمل لسطح المكتب مفتوحة المصدر مصممة لتشغيل مهام الأشخاص الرقميين بالذكاء الاصطناعي وإدارة النماذج المحلية ومعالجة الوسائط. يدعم التطبيق مزامنة الشفاه المحلية، وتحويل النص إلى كلام، واستنساخ الأصوات، وأدوات مساعدة، مع خيارات لدمج نماذج السحابة أو واجهات برمجة التطبيقات البعيدة. يمكن للمستخدمين إدارة النماذج، وإنشاء تركيبات الفيديو، ومعالجة الصوت مباشرة من واجهة المستخدم.",
+        "benefits": "يتيح التنفيذ المحلي لتركيب الأشخاص الرقميين وأدوات الوسائط مع خيارات لنماذج السحابة. يوفر إدارة شاملة للنماذج المحلية وتدفقات العمل وعمليات سطر الأوامر.",
+        "install": "قم بتنزيل حزمة التثبيت الرسمية من aigcpanel.com. اتبع الخطوات الخاصة بمنصتك، مثل تشغيل مثبت ويندوز .exe، أو استخدام صور ماك .dmg، أو صيغ لينكس AppImage و .deb.",
+        "limitations": "يتطلب تشغيل النماذج محلياً عتاد حاسوب ملائم ومساحة قرص كافية للأوزان. قد يحتاج مستخدمو ماك أو إس إلى السماح يدوياً بالتطبيق في إعدادات خصوصية النظام عند الإطلاق الأول."
+      }
+    }
+  },
+  {
+    "id": "Darkatse/TauriTavern",
+    "slug": "tauritavern",
+    "name": "TauriTavern",
+    "description": "The classic Sillytavern, now has been rewritten in Tauri/Rust.",
+    "stars": 2469,
+    "last_release": "2026-11-28T07:06:25Z",
+    "last_push": "2026-11-28T18:48:40Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "TauriTavern-2.5.0-linux-arm64.deb",
+      "TauriTavern-2.5.0-linux-arm64.rpm",
+      "TauriTavern-2.5.0-linux-x64.AppImage",
+      "TauriTavern-2.5.0-linux-x64.deb",
+      "TauriTavern-2.5.0-linux-x64.rpm",
+      "TauriTavern-2.5.0-macos-arm64-DEBUG.dmg",
+      "TauriTavern-2.5.0-macos-arm64.dmg",
+      "TauriTavern-2.5.0-macos-x64-DEBUG.dmg"
+    ],
+    "repo_url": "https://github.com/Darkatse/TauriTavern",
+    "release_url": "https://github.com/Darkatse/TauriTavern/releases/tag/v2.5.0",
+    "topics": [
+      "llm",
+      "rust",
+      "sillytavern",
+      "tauri",
+      "tauri-app"
+    ],
+    "category": "Utilities",
+    "score": 79.21,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/Darkatse/TauriTavern/main/src-tauri/crates/tauritavern/icons/AppIcon.icon/Assets/logo.png",
+    "copy": {
+      "en": {
+        "title": "TauriTavern Download & Desktop Guide | NEXDO",
+        "meta_description": "Download TauriTavern, a native Rust and Tauri rewrite of SillyTavern. Review open-source AGPL-3.0 installation steps, usage constraints, and system notes.",
+        "keyword": "TauriTavern desktop utility",
+        "summary": "TauriTavern is a native desktop and mobile application that rewrites the classic SillyTavern using Tauri and Rust. It replaces the traditional Node.js backend with a Rust-based architecture while keeping the upstream frontend experience intact. Users can manage character cards, chat logs, presets, world books, and compatible frontend extensions directly out of the box.",
+        "benefits": "It operates without requiring an external Node.js installation or manual command-line configuration for everyday use. It also provides built-in tools like local network pairing or TT-Sync v2 for handling multi-device data workflows.",
+        "install": "You can install TauriTavern via package managers such as Winget, Scoop, Homebrew, or Flatpak using the commands provided in the official repository. Alternatively, download release assets directly from the official GitHub releases page.",
+        "limitations": "Node-only backend plugins from the upstream project are not supported. Additionally, Windows portable editions require an existing WebView2 runtime installation."
+      },
+      "fr": {
+        "title": "TauriTavern Download & Desktop Guide | NEXDO",
+        "meta_description": "Téléchargez TauriTavern, une application native inspirée de SillyTavern réécrite en Rust et Tauri. Consultez les étapes d'installation et les contraintes.",
+        "keyword": "utilitaire bureau TauriTavern",
+        "summary": "TauriTavern est une application native de bureau et mobile qui réécrit le classique SillyTavern en utilisant Tauri et Rust. Elle remplace le backend Node.js traditionnel par une architecture en Rust tout en conservant l'expérience frontend d'origine. Les utilisateurs peuvent exploiter leurs cartes de personnages, historiques de chat et extensions compatibles sans configuration complexe.",
+        "benefits": "L'application fonctionne sans nécessiter l'installation préalable de Node.js ou de configuration en ligne de commande pour le lancement standard. Elle intègre également des options de synchronisation des données entre plusieurs appareils.",
+        "install": "Vous pouvez installer l'utilitaire via des gestionnaires de paquets pris en charge comme Winget, Scoop, Homebrew ou Flatpak selon votre système d'exploitation. Vous pouvez également récupérer les fichiers binaires directement depuis la page officielle des versions GitHub.",
+        "limitations": "Les plugins de backend nécessitant exclusivement Node.js ne sont pas pris en charge. De plus, la version portable pour Windows nécessite que le runtime WebView2 soit installé sur le système."
+      },
+      "ar": {
+        "title": "TauriTavern Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل TauriTavern، تطبيق سطح المكتب المصمم بلغة Rust وTauri كتتمة لـ SillyTavern. راجع خطوات التثبيت والقيود التقنية بحسب المصدر.",
+        "keyword": "أداة سطح المكتب TauriTavern",
+        "summary": "تطبيق TauriTavern هو نسخة أصلية لأجهزة سطح المكتب والهواتف المحمولة تعيد كتابة تطبيق SillyTavern الكلاسيكي باستخدام تقنيتي Tauri وRust. يعوض التطبيق خلفية Node.js التقليدية ببنية تحتية تعتمد على Rust مع الحفاظ على الواجهة الأمامية والبيانات المتوافقة. يمكن للمستخدمين تشغيل التطبيق مباشرة وإدارة بطاقات الشخصيات وسجلات الدردشة دون الحاجة لمتطلبات معقدة.",
+        "benefits": "لا يتطلب تشغيل التطبيق تثبيت برمجيات Node.js الخارجية أو استخدام سطر الأوامر للاستخدام الأساسي. كما يدعم ميزات مزامنة البيانات عبر أجهزة متعددة محلياً أو عبر خيارات التزامن المتاحة.",
+        "install": "يمكنك تثبيت البرنامج عبر مدير الحزم المفضل لديك مثل Winget أو Scoop أو Homebrew أو Flatpak وفقاً لإرشادات المستودع الرسمي. بدلاً من ذلك، يمكنك تنزيل ملفات الإصدار مباشرة من صفحة الإصدارات الرسمية على GitHub.",
+        "limitations": "لا يتم دعم إضافات الخلفية التي تقتصر على بيئة Node.js الأصلية. كما تتطلب نسخة الويندوز المحمولة توفر تشغيل WebView2 مثبت مسبقاً على النظام."
+      }
+    }
+  },
+  {
+    "id": "nukeop/nuclear",
+    "slug": "nuclear",
+    "name": "nuclear",
+    "description": "Streaming music player that finds free music for you",
+    "stars": 19029,
+    "last_release": "2026-11-19T02:08:30Z",
+    "last_push": "2026-11-28T16:35:29Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "Nuclear-1.56.4-1.x86_64.rpm",
+      "Nuclear_1.56.4_aarch64.dmg",
+      "Nuclear_1.56.4_amd64.AppImage",
+      "Nuclear_1.56.4_amd64.deb",
+      "Nuclear_1.56.4_x64-setup.exe",
+      "Nuclear_1.56.4_x64.dmg",
+      "Nuclear_1.56.4_x64_en-US.msi"
+    ],
+    "repo_url": "https://github.com/nukeop/nuclear",
+    "release_url": "https://github.com/nukeop/nuclear/releases/tag/player%401.56.4",
+    "topics": [
+      "desktop-app",
+      "linux",
+      "mac",
+      "mcp",
+      "mcp-server",
+      "music",
+      "music-player",
+      "react",
+      "rust",
+      "spotify",
+      "streaming",
+      "tauri",
+      "typescript",
+      "windows"
+    ],
+    "category": "Creative",
+    "score": 76.953,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/nukeop/nuclear/master/packages/website/public/icon.png",
+    "copy": {
+      "en": {
+        "title": "nuclear Download & Desktop Guide | NEXDO",
+        "meta_description": "Download nuclear desktop music player for Windows, macOS, and Linux. Stream free music, manage playlists, and customize themes.",
+        "keyword": "nuclear music player desktop",
+        "summary": "Nuclear is a free, open-source desktop music player designed to find and stream free music without tracking or advertisements. Users can search for tracks or artists, organize custom playlists, view synced lyrics, and manage listening queues. The application supports multiple built-in themes and integrates a plugin architecture for extended functionality.",
+        "benefits": "Users can search and stream music from various sources while managing personal favorites and playlists. The application features an extensible plugin store, customizable themes, and synchronized lyrics support.",
+        "install": "Download the latest release for your operating system from the official GitHub releases page. Select the appropriate format such as .exe or .msi for Windows, .dmg for macOS, or AppImage, .deb, and .rpm for Linux.",
+        "limitations": "Requires compatible operating system architecture and depends on external streaming sources and plugins for music availability."
+      },
+      "fr": {
+        "title": "nuclear Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez le lecteur de musique de bureau nuclear pour Windows, macOS et Linux. Diffusez de la musique et gérez vos listes de lecture.",
+        "keyword": "lecteur de musique nuclear bureau",
+        "summary": "Nuclear est un lecteur de musique de bureau gratuit et open-source conçu pour trouver et diffuser de la musique gratuite sans publicité ni suivi. Les utilisateurs peuvent rechercher des morceaux ou des artistes, créer des listes de lecture personnalisées, afficher des paroles synchronisées et gérer des files d'attente. L'application propose plusieurs thèmes intégrés et prend en charge un système de plugins.",
+        "benefits": "Les utilisateurs peuvent rechercher et diffuser de la musique à partir de diverses sources tout en gérant leurs favoris. L'application intègre une boutique de plugins et des thèmes personnalisables.",
+        "install": "Téléchargez la dernière version pour votre système d'exploitation depuis la page officielle des versions sur GitHub. Choisissez le format adapté comme .exe ou .msi pour Windows, .dmg pour macOS, ou AppImage, .deb et .rpm pour Linux.",
+        "limitations": "Nécessite une architecture de système d'exploitation compatible et dépend de sources de streaming externes pour la lecture."
+      },
+      "ar": {
+        "title": "nuclear تحميل الدليل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل مشغل موسيقى سطح المكتب nuclear لنظام التشغيل Windows و macOS و Linux. استمع للموسيقى ونظم قوائم التشغيل.",
+        "keyword": "مشغل موسيقى nuclear",
+        "summary": "Nuclear هو مشغل موسيقى مجاني ومفتوح المصدر لسطح المكتب مصمم للبحث عن الموسيقى وبثها مجانًا دون تتبع أو إعلانات. يمكن للمستخدمين البحث عن الأقطاب أو الفنانين، وإنشاء قوائم تشغيل مخصصة، وعرض كلمات الأغاني المتزامنة، وإدارة قوائم الانتظار. يدعم التطبيق العديد من السمات المدمجة ويتضمن نظام إضافات لتوسيع الوظائف.",
+        "benefits": "يمكن للمستخدمين البحث وبث الموسيقى من مصادر مختلفة مع إدارة المفضلة وقوائم التشغيل الشخصية. يتميز التطبيق بمتجر إضافات مدمج وسمات قابلة للتخصيص.",
+        "install": "قم بتنزيل أحدث إصدار لنظام التشغيل الخاص بك من صفحة إصدارات GitHub الرسمية. اختر التنسيق المناسب مثل .exe أو .msi لنظام Windows، أو .dmg لـ macOS، أو AppImage و .deb و .rpm لنظام Linux.",
+        "limitations": "يتطلب بنية نظام تشغيل متوافقة ويتم الاعتماد على مصادر البث الخارجية وإضافات الطرف الثالث لتوفير الموسيقى."
+      }
+    }
+  },
+  {
+    "id": "0-AI-UG/cate",
+    "slug": "cate",
+    "name": "cate",
+    "description": "An infinite zoomable canvas for coding. Editor, terminal, and browser panels in a spatial workspace.",
+    "stars": 2257,
+    "last_release": "2026-11-28T23:49:30Z",
+    "last_push": "2026-11-28T23:49:30Z",
+    "license": "MIT",
+    "assets": [
+      "Cate-2.1.3-arm64.dmg",
+      "Cate-2.1.3.AppImage",
+      "Cate-2.1.3.dmg",
+      "Cate-Setup-2.1.3.exe",
+      "Cate.Setup.2.1.3.exe",
+      "cate_2.1.3_amd64.deb"
+    ],
+    "repo_url": "https://github.com/0-AI-UG/cate",
+    "release_url": "https://github.com/0-AI-UG/cate/releases/tag/v2.1.3",
+    "topics": [],
+    "category": "Creative",
+    "score": 76.592,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "Homebrew Casks",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/0-AI-UG/cate/main/ios/Cate/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "copy": {
+      "en": {
+        "title": "Cate Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Cate desktop software for macOS, Windows, and Linux. Infinite zoomable canvas workspace with editor, terminal, and browser panels.",
+        "keyword": "Cate desktop software",
+        "summary": "Cate is a desktop application providing an infinite zoomable canvas workspace for coding with editor, terminal, and browser panels. It functions as an infinite canvas IDE designed for parallel coding agents, supporting toolsets like Claude Code and Codex. Users can manage git worktrees, share workspaces across devices, and organize workflows visually.",
+        "benefits": "Organize coding agents and terminals on an infinite zoomable canvas workspace. Share live workspaces across devices to collaborate with other users.",
+        "install": "Download a prebuilt release binary from the official GitHub releases page for your operating system. Alternatively, macOS users can install the application using Homebrew via the provided command.",
+        "limitations": "Ensure you download a prebuilt release rather than building from source for daily use. Performance and feature availability depend on the host machine and connected agent CLIs."
+      },
+      "fr": {
+        "title": "Télécharger Cate et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez le logiciel de bureau Cate pour macOS, Windows et Linux. Espace de travail sur toile infinie avec panneaux d'éditeur, de terminal et de navigateur.",
+        "keyword": "logiciel de bureau Cate",
+        "summary": "Cate est une application de bureau offrant un espace de travail sur toile infinie et zoomable pour le codage avec des panneaux d'éditeur, de terminal et de navigateur. Elle est conçue comme un EDI sur toile pour les agents de codage parallèles, permettant de gérer des sessions et des flux de travail de manière visuelle. Les utilisateurs peuvent partager des espaces de travail en direct et suivre l'utilisation des jetons.",
+        "benefits": "Gérez des agents de codage et des terminaux sur un espace de travail visuel et partagé. Synchronisez les dispositions de panneaux et les conversations d'agents entre plusieurs appareils.",
+        "install": "Téléchargez une version précompilée à partir de la page officielle des versions GitHub pour votre système d'exploitation. Sur macOS, vous pouvez également installer l'application via Homebrew à l'aide de la commande appropriée.",
+        "limitations": "Il est recommandé de télécharger une version précompilée plutôt que de compiler à partir du code source pour une utilisation quotidienne. La compatibilité dépend de votre système d'exploitation et des outils CLI pris en charge."
+      },
+      "ar": {
+        "title": "تحميل برنامج Cate ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب Cate لأنظمة macOS و Windows و Linux. مساحة عمل لوحة تفاعلية لا نهائية مع لوحات للتحرير والطرفية والمتصفح.",
+        "keyword": "برنامج سطح المكتب Cate",
+        "summary": "Cate هو تطبيق سطح مكتب يوفر مساحة عمل لوحة تفاعلية لا نهائية قابلة للتكبير للتبريد مخصصة للبرمجة مع لوحات المحرر والطرفية والمتصفح. يعمل كبيئة تطوير متكاملة تعتمد على اللوحة لوكلاء البرمجة المتوازيين، مما يتيح إدارة مسارات العمل والمستودعات المرئية. يمكن للمستخدمين مشاركة مساحات العمل الحية عبر الأجهزة المختلفة.",
+        "benefits": "تنظيم وكلاء البرمجة واللوحات الطرفية على مساحة عمل مرئية لا نهائية. مشاركة مساحات العمل الحية عبر الأجهزة لمتابعة مهام التطوير.",
+        "install": "قم بتنزيل إصدار جاهز مسبقاً من صفحة الإصدارات الرسمية على GitHub لنظام التشغيل الخاص بك. بدلاً من ذلك، يمكن لمستخدمي نظام macOS التثبيت باستخدام مدير الحزم Homebrew عبر الأمر المخصص.",
+        "limitations": "احرص على تنزيل إصدار جاهز مسبقاً بدلاً من البناء من المصدر للاستخدام اليومي. تعتمد القيود والميزات على الجهاز المضيف وأدوات سطر الأوامر المتوافقة."
+      }
+    }
   }
 ]
