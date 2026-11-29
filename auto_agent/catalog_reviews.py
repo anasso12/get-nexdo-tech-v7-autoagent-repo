@@ -53,6 +53,8 @@ def refresh(rows):
                     items.pop(aid,None)
         except Exception as e:print('WARN store rating refresh:',str(e)[:160])
     ratings={key:items[aid] for aid,key in ids.items() if aid in items and valid(items[aid].get('score'),items[aid].get('count'))}
+    from store_ratings import refresh_extra
+    ratings.update(refresh_extra(rows,items,now))
     CACHE.parent.mkdir(parents=True,exist_ok=True)
     CACHE.write_text(json.dumps({'items':items,'ratings':ratings},ensure_ascii=False,separators=(',',':')),encoding='utf-8')
     return ratings
@@ -60,6 +62,15 @@ def canonical(href):
     path=urlparse(href or '').path
     path=re.sub(r'^/(fr|ar)(?=/)','',path)
     return '/'+path.strip('/').removesuffix('/index.html').strip('/')+'/'
+def rating_source(entry,lang):
+    source=entry.get('source','apple')
+    labels={'mozilla':'Mozilla Add-ons','wordpress':'WordPress.org','google_play':'Google Play (US)','apple':'App Store (US)'}
+    return labels.get(source,source)
+
+def rating_count_label(entry,lang):
+    if entry.get('count_kind')=='reviews':return {'en':'reviews','fr':'avis','ar':'مراجعة'}[lang]
+    return TEXT[lang][2]
+
 def badge(soup,href,lang,ratings,detail=False):
     t=TEXT[lang];entry=ratings.get(canonical(href));node=soup.new_tag('span',attrs={'class':'nexdo-app-rating','data-nexdo-rating':'1'})
     star=soup.new_tag('span',attrs={'class':'nexdo-rating-star','aria-hidden':'true'});star.string='★' if entry else '☆';node.append(star)
@@ -70,9 +81,10 @@ def badge(soup,href,lang,ratings,detail=False):
         node['data-nexdo-github-stars']='1'
     elif entry:
         label.string=f"{entry['score']:.1f}/5"
-        node['title']=f"{t[1]} · {entry['count']:,} {t[2]} · {entry['checked_at'][:10]}"
+        source=rating_source(entry,lang);count_label=rating_count_label(entry,lang)
+        node['title']=f"{source} · {entry['score']:.1f}/5 · {entry['count']:,} {count_label} · {entry['checked_at'][:10]}"
         node['aria-label']=node['title']
-        if detail:label.string+=f" · {entry['count']:,} {t[2]} · {t[6]} · {entry['checked_at'][:10]}"
+        label.string+=f" · {entry['count']:,}" + (f" {count_label} · {source} · {entry['checked_at'][:10]}" if detail else '')
     else:
         label.string=t[5] if detail else '—'
         node['title']=t[0];node['aria-label']=t[0]
@@ -368,7 +380,7 @@ def detail_recent_sidebar(soup,main,lang,current,featured,rows,ratings):
 
 def run():
     rows=records();ratings=refresh(rows)
-    apple_count=len(ratings)
+    apple_count=sum(x.get('source','apple')=='apple' for x in ratings.values())
     for key,record in rows.items():
         repo=record.get('repo_url') or record.get('source_url') or ''
         stars=record.get('stars')
@@ -444,4 +456,4 @@ def run():
     assert reviewed==expected and expected>0,(reviewed,expected)
     print('GitHub star card coverage:',sum(1 for x in ratings.values() if x.get('kind')=='github'))
     print(f'REVIEW COVERAGE: {reviewed}/{expected} localized app pages; editorial review and source rating status verified')
-    print('Verified App Store scores:',apple_count,'of',len(rows),'published state records; missing scores remain unavailable.')
+    print('Verified App Store scores:',apple_count,'; all verified user ratings:',sum(x.get('kind')!='github' for x in ratings.values()),'of',len(rows),'published records; missing scores remain unavailable.')

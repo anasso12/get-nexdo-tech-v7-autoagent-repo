@@ -98,10 +98,10 @@ function featuredLink(app,duplicate){
  const copy=el('span','nexdo-featured-copy');copy.append(el('strong',null,app.name));
  const rate=el('span','nexdo-app-rating');const value=app.rating;
  const missing={en:'Rating unavailable',fr:'Note indisponible',ar:'التقييم غير متاح'}[lang];
- const source={en:'US App Store rating',fr:'Note App Store US',ar:'تقييم متجر App Store الأمريكي'}[lang];
+ const source=({mozilla:'Mozilla Add-ons',wordpress:'WordPress.org',google_play:'Google Play (US)'})[value?.source]||{en:'US App Store rating',fr:'Note App Store US',ar:'تقييم متجر App Store الأمريكي'}[lang];
  const github=value?.kind==='github';
  const star=el('span','nexdo-rating-star',value?'★':'☆');star.setAttribute('aria-hidden','true');
- rate.append(star,el('span','nexdo-rating-value',github?Number(value.stars).toLocaleString(lang)+' GitHub Stars':value?Number(value.score).toFixed(1)+'/5':'—'));
+ rate.append(star,el('span','nexdo-rating-value',github?Number(value.stars).toLocaleString(lang)+' GitHub Stars':value?Number(value.score).toFixed(1)+'/5 · '+Number(value.count).toLocaleString(lang):'—'));
  rate.title=github?({en:'GitHub stars — community interest, not user ratings',fr:'Étoiles GitHub — intérêt communautaire, pas une note',ar:'نجوم GitHub — اهتمام المجتمع وليست تقييما'}[lang]):value?source+' · '+value.count+' · '+value.checked_at.slice(0,10):missing;rate.setAttribute('aria-label',rate.title);
  a.append(icon,copy,rate);return a;
 }
