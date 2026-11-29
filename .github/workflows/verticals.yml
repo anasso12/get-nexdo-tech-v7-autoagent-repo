@@ -287,6 +287,9 @@ jobs:
                       assert soup.select_one('script[src="/assets/verticals.js"]'),path
           print('LIVE NAVIGATION + SMART LINK QA PASSED: all sections, PC/mobile/games routes and legacy fallback in EN/FR/AR')
           PY_LIVE
+      - name: Report remaining quota after catch-up
+        if: always() && steps.choice.outputs.mode == 'publish'
+        run: python auto_agent/daily_quota_audit.py || echo '::warning::Daily quota remains incomplete; see the report for actual counts'
       - name: Explain disabled live publishing
         if: (steps.commit.outputs.changed == 'true' || github.event_name == 'push') && env.ENABLE_WORKER_DEPLOY != 'true'
         run: echo "::warning::Generated and committed, but ENABLE_WORKER_DEPLOY is not true."
