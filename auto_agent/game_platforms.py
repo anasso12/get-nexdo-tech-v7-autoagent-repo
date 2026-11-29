@@ -89,7 +89,7 @@ def refresh():
         if not p.exists():continue
         soup=BeautifulSoup(p.read_text(),'html.parser')
         directory=soup.select_one('.v-directory')
-        if directory and not soup.select_one('.v-game-tabs'):directory.insert(0,BeautifulSoup(tabs(loc),'html.parser'))
+        for old in soup.select('.v-game-tabs'):old.decompose()
         for c in soup.select('.v-card'):
             a=c.select_one('.v-image[href],h2 a[href]')
             slug=urlparse(a['href']).path.rstrip('/').split('/')[-1] if a else ''

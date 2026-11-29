@@ -5,19 +5,17 @@ const select=document.getElementById('v-filter');
 const grid=document.getElementById('v-grid');
 const empty=document.getElementById('v-empty');
 if(!input||!select||!grid)return;
-let gameGroup='all';
 function update(){
-  const q=input.value.trim().toLocaleLowerCase();
-  const platform=select.value;
+  const q=input.value.trim().toLocaleLowerCase(),platform=select.value;
+  if(platform.startsWith('go:')){location.assign(platform.slice(3));return;}
   let visible=0;
   for(const card of grid.querySelectorAll('.v-card')){
-    const ok=(gameGroup==='all'||(card.dataset.gamePlatforms||'').split(' ').includes(gameGroup))&&(platform==='all'||card.dataset.platform===platform)&&(!q||(card.dataset.find||'').includes(q));
-    card.hidden=!ok;
-    if(ok)visible++;
+    const match=platform==='all'||platform==='group:all'||(platform.startsWith('group:')?(card.dataset.gamePlatforms||'').split(' ').includes(platform.slice(6)):platform.startsWith('cat:')?card.dataset.filterCategory===platform.slice(4):card.hasAttribute('data-filter-platforms')?card.dataset.filterPlatforms.split('|').includes(platform):card.dataset.platform===platform);
+    const ok=match&&(!q||(card.dataset.find||'').includes(q));
+    card.hidden=!ok;if(ok)visible++;
   }
   if(empty)empty.hidden=visible>0;
 }
-document.querySelectorAll('[data-game-group]').forEach(b=>b.addEventListener('click',()=>{gameGroup=b.dataset.gameGroup;select.value='all';document.querySelectorAll('[data-game-group]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));update()}));
 input.addEventListener('input',update);
 select.addEventListener('change',update);
 update();

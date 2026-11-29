@@ -16,6 +16,18 @@ for(const path of ['/','/latest/','/security-tools.html','/mobile/','/games/','/
  assert(d.scroll<=d.width+1,JSON.stringify(d));
  for(const c of d.controls){assert(c.height>=44);assert.equal(c.radius,'12px');assert(c.icon.includes('data:image/svg+xml'));assert(!c.overflow);assert.equal(c.bg,theme==='dark'?'rgb(25, 27, 32)':'rgb(255, 255, 255)')}
  }
+ assert.equal(await page.locator('.v-game-tabs').count(),0);
+ const filter=page.locator('#v-filter,#osFilter').first();
+ for(const value of ['Windows','macOS','Linux','Android','iOS','TV'])assert.equal(await filter.locator('option[value="'+value+'"]').count(),1);
+ assert(await filter.locator('optgroup').count()>=2);
+ if(path==='/games/'){
+  for(const value of ['group:mobile','group:pc','group:tv','iOS','Android','TV']){
+   await filter.selectOption(value);
+   const wrong=await page.locator('#v-grid .v-card:not([hidden])').evaluateAll((cards,v)=>cards.filter(c=>v.startsWith('group:')?!(c.dataset.gamePlatforms||'').split(' ').includes(v.slice(6)):!(c.dataset.filterPlatforms||'').split('|').includes(v)).length,value);
+   assert.equal(wrong,0,'Unmatched cards for '+value);
+  }
+  await filter.selectOption('all');
+ }
  if(path==='/games/'){const search=page.locator('#v-search');await search.fill('zzznomatch987');await page.waitForFunction(()=>[...document.querySelectorAll('#v-grid .v-card')].every(c=>c.hidden));await search.fill('')}
  if(path==='/latest/'){const sort=page.locator('#sortFilter');await sort.selectOption('az');assert.equal(await sort.inputValue(),'az')}
  if(path==='/'||path==='/ar/')assert(await page.locator('#searchInput').isHidden());

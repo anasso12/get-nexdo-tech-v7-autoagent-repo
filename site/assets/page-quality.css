@@ -895,3 +895,6 @@ html body .nexdo-hero-rotation-control:focus-visible{outline:2px solid currentCo
 html body .hero.nexdo-motion-hero [data-nexdo-hero-rotation] h1[data-hero-title]{font-size:var(--nexdo-hero-fit-size,clamp(23px,3.65vw,53px))!important;line-height:1.12!important;text-wrap:normal;letter-spacing:-.025em}
 html body .hero.nexdo-motion-hero [data-nexdo-hero-rotation] h1[data-hero-title] .nexdo-hero-line{display:block;white-space:nowrap;font:inherit;line-height:inherit!important;overflow-wrap:normal;word-break:normal}
 @media(max-width:690px){html body .hero.nexdo-motion-hero [data-nexdo-hero-rotation] h1[data-hero-title]{font-size:var(--nexdo-hero-fit-size,clamp(17px,5.5vw,34px))!important}}
+
+/* Native unified catalog dropdowns replace the legacy category and game tabs. */
+html body main .v-game-tabs,html body main .categories{display:none!important}

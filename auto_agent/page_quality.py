@@ -83,5 +83,7 @@ def run():
     render_hero()
     from catalog_reviews import run as enrich_catalog
     enrich_catalog()
+    from catalog_filters import run as build_filters
+    build_filters()
     print(f'PAGE QUALITY: {changed}/{len(pages)} pages; localized static guides and first-paint CSS')
 if __name__=='__main__':run()

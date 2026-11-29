@@ -18,7 +18,8 @@ const next={en:'Next applications',fr:'Applications suivantes',ar:'التطبي�
 function filter(){
  if(!list)return;
  const q=(search?.value||'').trim().toLowerCase(),v=os?.value||'all';
- const matched=cards.filter(c=>((c.dataset.search||'').includes(q))&&(v==='all'||(c.dataset.os||'').includes(v)));
+ if(v.startsWith('go:')){location.assign(v.slice(3));return;}
+ const matched=cards.filter(c=>((c.dataset.search||'').includes(q))&&(v==='all'||(v.startsWith('cat:')?c.dataset.filterCategory===v.slice(4):c.hasAttribute('data-filter-platforms')?c.dataset.filterPlatforms.split('|').includes(v):(c.dataset.os||'').includes(v))));
  const direction=sort?.value==='az'?1:sort?.value==='za'?-1:0;
  if(direction)matched.sort((a,b)=>direction*(a.dataset.name||'').localeCompare(b.dataset.name||''));
  for(const c of cards)c.hidden=!matched.includes(c);
