@@ -25,7 +25,95 @@ def website(u):
     return u
 def icon(u):
     return 'https://www.google.com/s2/favicons?domain='+quote(urlparse(u).hostname,safe='')+'&sz=256'
+def official_image(a):
+    image=a.get('image','')
+    parsed=urlparse(image)
+    if parsed.scheme!='https':return False
+    host=parsed.hostname
+    source=a.get('source_type')
+    if source=='mozilla_addon':
+        return host=='addons.mozilla.org' and '/addon_icons/' in parsed.path
+    if source=='google_play':
+        return host in ('play-lh.googleusercontent.com','lh3.googleusercontent.com') or (
+            a.get('image_kind')=='third_party_app_artwork' and host in ('image.winudf.com','image.apkpure.com','static.apkpure.com')
+            and urlparse(a.get('image_source_url','')).hostname in ('apkpure.com','www.apkpure.com'))
+    if source in ('apple_search','apple_chart'):
+        return bool(host and host.endswith('.mzstatic.com'))
+    if source=='hf_space':return host=='huggingface.co'
+    if source=='mcp_registry':return host in ('raw.githubusercontent.com','avatars.githubusercontent.com')
+    return False
+
+def repair_store_images():
+    """Restore exact app identities from historical discovery, not shared placeholder URLs."""
+    from verticals import rebuild
+    from independent_sources import fetch,structured,apkpure_icon
+    state=ROOT/'auto_agent/state'
+    repaired=0;unresolved=[]
+    for kind in ('browser-extensions','tv-apps','ai-tools','mcp'):
+        path=state/(kind+'-published.json')
+        if not path.exists():continue
+        rows=json.loads(path.read_text(encoding='utf-8'))
+        originals={}
+        for queue in sorted(state.glob(kind+'-*.json')):
+            if not re.fullmatch(re.escape(kind)+r'-\d{4}-\d{2}-\d{2}\.json',queue.name):continue
+            data=json.loads(queue.read_text(encoding='utf-8'))
+            for row in data.get('queue',[]):
+                if official_image(row):originals[(row['id'],row.get('source_type'))]=row
+        changed=0
+        for a in rows:
+            source=a.get('source_type')
+            if source not in ('mozilla_addon','google_play','apple_search','apple_chart','hf_space','mcp_registry'):continue
+            if official_image(a):continue
+            row=originals.get((a['id'],source))
+            if row:
+                a['image']=row['image']
+                a['image_kind']=row.get('image_kind','official_app_artwork')
+                if row.get('image_source_url'):a['image_source_url']=row['image_source_url']
+            else:
+                try:
+                    if source=='mozilla_addon' and a['id'].startswith('amo-'):
+                        ident=a['id'][4:]
+                        d=get('https://addons.mozilla.org/api/v5/addons/addon/'+quote(ident,safe='')+'/')
+                        if str(d.get('id'))==ident:
+                            a['image']=d.get('icon_url','')
+                            a['image_kind']='official_app_artwork'
+                    elif source=='google_play' and a['id'].startswith('play-'):
+                        package=a['id'][5:]
+                        url='https://play.google.com/store/apps/details?'+urlencode({'id':package,'hl':'en-US','gl':'US'})
+                        for d in structured(BeautifulSoup(fetch(url),'html.parser')):
+                            image=d.get('image') or ''
+                            if isinstance(image,list):image=image[0] if image else ''
+                            if isinstance(image,dict):image=image.get('url','')
+                            if isinstance(image,str) and urlparse(image).hostname in ('play-lh.googleusercontent.com','lh3.googleusercontent.com'):
+                                a['image']=image;a['image_kind']='official_app_artwork';break
+                        if not official_image(a):
+                            fallback=apkpure_icon(package)
+                            if fallback:
+                                a['image']=fallback['image'];a['image_kind']='third_party_app_artwork';a['image_source_url']=fallback['source_url']
+                    elif source in ('apple_search','apple_chart') and a['id'].startswith('apple-'):
+                        from verticals import apple_lookup
+                        ident=a['id'][6:]
+                        for d in apple_lookup([ident]):
+                            if str(d.get('trackId'))==ident:
+                                a['image']=d.get('artworkUrl512') or d.get('artworkUrl100') or ''
+                                a['image_kind']='official_app_artwork';break
+                except Exception as exc:print('WARN artwork recovery',a['id'],type(exc).__name__,flush=True)
+            if official_image(a):
+                changed+=1
+                a.pop('owner_avatar',None)
+                a.pop('metadata_checked',None)
+            else:
+                unresolved.append(a['id'])
+        if changed:
+            path.write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf-8')
+            rebuild(kind)
+        repaired+=changed
+        print('STORE ARTWORK',kind,'restored',changed,flush=True)
+    print('STORE ARTWORK TOTAL',repaired,'unresolved',len(unresolved),flush=True)
+    if unresolved:print('::warning::Artwork not recovered: '+', '.join(unresolved),flush=True)
+
 def refresh():
+    repair_store_images()
     mapping={};records={};missing=0
     for kind in KINDS:
         path=ROOT/'auto_agent/state'/(kind+'-published.json')
@@ -40,7 +128,7 @@ def refresh():
                         a['homepage']=website(p.get('homepage'))
                     except Exception as e:print('WARN WP metadata',a['slug'],str(e)[:90])
                 a['image_kind']='official_plugin_icon'
-            else:
+            elif a.get('source_type') in ('github_project','github_web') and urlparse(source).hostname in ('github.com','www.github.com'):
                 bits=urlparse(source).path.strip('/').split('/')
                 if len(bits)<2:continue
                 full='/'.join(bits[:2])

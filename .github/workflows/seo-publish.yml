@@ -2,6 +2,7 @@ name: GET.NEXDO — SEO Audit and Cloudflare Publish
 on:
   push:
     paths:
+      - 'auto_agent/extra_logos.py'
       - 'auto_agent/social_previews.py'
       - 'site/assets/share/**'
       - 'site/assets/page-quality.css'
@@ -60,6 +61,7 @@ jobs:
           node --check site/assets/site.js
           node --check site/assets/consent.js
           python -m py_compile auto_agent/site_policies.py
+          python auto_agent/extra_logos.py
           python auto_agent/seo_enhance.py
       - name: Verify featured category data in all languages
         run: |
@@ -115,13 +117,14 @@ jobs:
           git config user.name 'get-nexdo-seo-bot'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for attempt in 1 2 3 4; do
-            git add site
+            git add site auto_agent/state/
             if git diff --cached --quiet; then echo 'changed=false' >> "$GITHUB_OUTPUT"; exit 0; fi
             git commit -m 'SEO: optimize sitewide metadata, app alt text and structured data [skip ci]'
             if git push origin "HEAD:$GITHUB_REF_NAME"; then echo 'changed=true' >> "$GITHUB_OUTPUT"; exit 0; fi
             # Regenerate on the latest remote commit rather than overwriting it.
             git fetch origin "$GITHUB_REF_NAME"
             git reset --hard FETCH_HEAD
+            python auto_agent/extra_logos.py
             python auto_agent/seo_enhance.py
           done
           echo 'Concurrent updates prevented SEO commit' >&2; exit 1
