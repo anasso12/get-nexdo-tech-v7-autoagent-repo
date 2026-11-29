@@ -228,8 +228,10 @@ def games_candidates(existing):
             if len(mobile)>=40:break
     mobile.sort(key=lambda x:-x['score'])
     pc=pc_candidates(existing)+web_games(existing)
+    # De-duplicate upstream PC identities before applying the quota.
     from independent_sources import gog_candidates,play_candidates,apkpure_candidates
     if len(pc)<30:pc+=gog_candidates(existing|{x['id'] for x in pc})
+    pc=list({x['id']:x for x in pc}.values())
     for x in pc:x['daily_group']='pc'
     tv=tv_candidates(existing)
     # Reserve verified TV identities before filling mobile quota.

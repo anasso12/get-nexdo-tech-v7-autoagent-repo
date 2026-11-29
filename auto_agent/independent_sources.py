@@ -20,6 +20,8 @@ def play_candidates(existing,kind='games',tv=False):
     import verticals as v
     if tv:
         pages=['https://play.google.com/store/apps/collection/promotion_3000e24_androidtv_games_all?hl=en-US','https://play.google.com/store/games?device=tv&hl=en-US']
+        # Search discovery is not compatibility proof. Require explicit publisher text below.
+        pages += ['https://play.google.com/store/search?'+urlencode({'q':term,'c':'apps','hl':'en-US','device':'tv','gl':country}) for country in ('US','GB','CA') for term in ('Android TV games','Google TV games','Android TV racing','Android TV arcade','Android TV puzzle','Android TV gamepad')]
     else:
         terms=('AI chatbot','AI assistant','AI companion','AI voice assistant') if kind=='mobile' else ('puzzle games','racing games','arcade games')
         pages=['https://play.google.com/store/search?'+urlencode({'q':t,'c':'apps','hl':'en-US'}) for t in terms]
@@ -39,6 +41,11 @@ def play_candidates(existing,kind='games',tv=False):
                     name=str(data.get('name') or '').strip();desc=BeautifulSoup(str(data.get('description') or ''),'html.parser').get_text(' ',strip=True)
                     cat=str(data.get('applicationCategory') or '')
                     if kind=='games' and not re.search('game',cat,re.I):continue
+                    if tv and '/store/search?' in page:
+                        # Only accept explicit publisher statements that the app supports TV.
+                        # A keyword match in the title, search result or device query alone is insufficient.
+                        tv_support=re.search(r'(?:support(?:s|ed)?|compatib(?:le|ility)|works?|play(?:able)?|available|designed|optimized|optimised|built|made|ready|version|enjoy|experience|for)\b[^.!?\n]{0,65}\b(?:Android TV|Google TV|NVIDIA SHIELD TV)\b|\b(?:Android TV|Google TV|NVIDIA SHIELD TV)\b[^.!?\n]{0,65}\b(?:support(?:s|ed)?|compatib(?:le|ility)|version|gamepad|remote control|controller|playable)\b',desc,re.I)
+                        if not tv_support or re.search(r'(?:not|no longer|does not|doesn.t|unsupported|incompatible)\b[^.!?\n]{0,50}\b(?:Android TV|Google TV|NVIDIA SHIELD TV)\b',desc,re.I):continue
                     if kind=='mobile' and not (v.AI_TITLE.search(name) or v.CHAT_TITLE.search(name)):continue
                     offers=data.get('offers') or []
                     if isinstance(offers,dict):offers=[offers]
