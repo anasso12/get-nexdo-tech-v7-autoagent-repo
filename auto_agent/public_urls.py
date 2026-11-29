@@ -33,25 +33,8 @@ def public_map(site=SITE):
     assert not set(result)&set(result.values()),'Redirect cycle'
     return result
 def write_search_indexes(mapping):
-    source_paths={target:source for source,target in mapping.items()}
-    catalogs=(('apps','published.json'),('mobile/apps','mobile-published.json'),('games/apps','games-published.json'),('wordpress-plugins/apps','wordpress-plugins-published.json'),('ai-tools/apps','ai-tools-published.json'),('mcp/apps','mcp-published.json'),('browser-extensions/apps','browser-extensions-published.json'),('tv-apps/apps','tv-apps-published.json'))
-    names={}
-    for folder,state_file in catalogs:
-        p=ROOT/'auto_agent/state'/state_file
-        state=json.loads(p.read_text(encoding='utf-8')) if p.exists() else []
-        for item in state:
-            if item.get('slug') and item.get('name'):
-                names[f"/{folder}/{item['slug']}/"]=item['name']
-    for locale,prefix in (('en',''),('fr','/fr'),('ar','/ar')):
-        entries=[]
-        for folder,_ in catalogs:
-            for page in sorted((SITE/prefix.lstrip('/')/folder).glob('*/index.html')):
-                url='/'+page.parent.relative_to(SITE).as_posix()+'/'
-                source=source_paths.get(url,url).removeprefix(prefix)
-                name=names.get(source) or page.parent.name.replace('-',' ')
-                entries.append([name,url])
-        target=SITE/'assets'/f'catalog-search-{locale}.json'
-        target.write_text(json.dumps(entries,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+    from search_index import build
+    build(mapping)
 
 def rebuild_canonical_sitemap():
     """Build final apex sitemap from indexable deployed HTML routes."""

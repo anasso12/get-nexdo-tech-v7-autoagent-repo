@@ -4,6 +4,9 @@ const messages = {
   ar: { label: 'ابحث عن التطبيقات والألعاب', placeholder: 'ابحث عن تطبيق أو لعبة…', search: 'بحث', loading: 'جارٍ البحث…', empty: 'لم يتم العثور على تطبيق أو لعبة.', error: 'البحث غير متاح مؤقتاً.', suggestion: 'هل تقصد:', types: ['كمبيوتر', 'جوال', 'لعبة'] },
 };
 
+const searchScope={"en":{"label":"Search pages, categories, apps and keywords","placeholder":"Search apps, pages, categories…","empty":"No matching pages, categories or apps.","types":{"pc":"PC app","mobile":"Mobile app","games":"Game","wordpress":"WordPress plugin","ai":"AI tool","mcp":"MCP tool","extension":"Browser extension","tv":"TV app","category":"Category","page":"Page","app":"App"}},"fr":{"label":"Rechercher des pages, catégories, applications et mots-clés","placeholder":"Applications, pages, catégories…","empty":"Aucune page, catégorie ou application trouvée.","types":{"pc":"Logiciel PC","mobile":"Application mobile","games":"Jeu","wordpress":"Extension WordPress","ai":"Outil IA","mcp":"Outil MCP","extension":"Extension navigateur","tv":"Application TV","category":"Catégorie","page":"Page","app":"Application"}},"ar":{"label":"البحث عن الصفحات والأقسام والتطبيقات والكلمات المفتاحية","placeholder":"ابحث عن تطبيقات وصفحات وأقسام…","empty":"لم يتم العثور على صفحات أو أقسام أو تطبيقات.","types":{"pc":"برنامج كمبيوتر","mobile":"تطبيق هاتف","games":"لعبة","wordpress":"إضافة ووردبريس","ai":"أداة ذكاء اصطناعي","mcp":"أداة MCP","extension":"إضافة متصفح","tv":"تطبيق تلفاز","category":"قسم","page":"صفحة","app":"تطبيق"}}};
+for(const locale of Object.keys(messages))Object.assign(messages[locale],searchScope[locale]);
+
 const normalize = value => value.normalize('NFKD').toLowerCase()
   .replace(/[\p{M}ـ]/gu, '').replace(/ى/g, 'ي')
   .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
@@ -33,6 +36,8 @@ function score(entry, query, compact, words) {
   if (entry.aliases.some(alias => alias.includes(query))) return 4;
   if (words.every(word => entry.words.some(candidate => candidate.startsWith(word)))) return 5;
 
+  if(entry.keywords.includes(query)) return 6 + (entry.type==='category'?0:0.5);
+  if(words.every(word=>entry.keywordWords.some(candidate=>candidate===word||candidate.startsWith(word))))return 7;
   if (compact.length >= 3) {
     const limit = compact.length <= 5 ? 1 : compact.length <= 10 ? 2 : 3;
     if (Math.abs(entry.compact.length - compact.length) <= limit) {
@@ -63,12 +68,12 @@ export function mountCatalogSearch(desktop, panel, locale) {
       catalog = fetch('/assets/catalog-search-' + locale + '.json').then(response => {
         if (!response.ok) throw new Error('Catalog unavailable');
         return response.json();
-      }).then(rows => rows.map(([label, href]) => {
-        const slug = href.split('/').at(-2);
-        const aliases = [normalize(label), normalize(slug)];
-        const words = [...new Set(aliases.join(' ').split(' '))];
-        const type = href.includes('/mobile/apps/') ? 1 : href.includes('/games/apps/') ? 2 : 0;
-        return { label, href, aliases, words, type, compact: aliases[0].replaceAll(' ', '') };
+      }).then(rows => rows.filter(row=>Array.isArray(row)&&typeof row[0]==='string'&&typeof row[1]==='string'&&/^\/(?!\/)/.test(row[1])).map(([label,href,type,keywords='',extra='']) => {
+        const slug=href.split('/').filter(Boolean).at(-1)||'home';
+        const aliases=[normalize(label),normalize(slug),normalize(extra)];
+        const words=[...new Set(aliases.join(' ').split(' '))];
+        const key=normalize(keywords);
+        return {label,href,aliases,words,type:type||(href.includes('/mobile/apps/')?'mobile':href.includes('/games/apps/')?'games':'pc'),keywords:key,keywordWords:[...new Set(key.split(' '))],compact:aliases[0].replaceAll(' ','')};
       })).catch(error => {
         catalog = undefined;
         throw error;
@@ -161,7 +166,7 @@ export function mountCatalogSearch(desktop, panel, locale) {
         ranked = entries.map(entry => ({ entry, score: score(entry, query, compact, words) }))
           .filter(item => Number.isFinite(item.score))
           .sort((a, b) => a.score - b.score || a.entry.label.length - b.entry.label.length || a.entry.label.localeCompare(b.entry.label, locale))
-          .slice(0, 7);
+          .slice(0, 10);
         const best = ranked[0];
         status.textContent = !best ? text.empty : best.score >= 8 ? text.suggestion + ' ' + best.entry.label : '';
         options = ranked.map(({ entry }, i) => {
@@ -173,7 +178,7 @@ export function mountCatalogSearch(desktop, panel, locale) {
           a.setAttribute('aria-selected', 'false');
           const name = make('span', '', entry.label);
           name.dir = 'auto';
-          a.append(name, make('small', '', text.types[entry.type]));
+          a.append(name, make('small', '', text.types[entry.type] || text.types.app));
           return a;
         });
         list.append(...options);

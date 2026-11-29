@@ -101,6 +101,7 @@ jobs:
         run: |
           python -m pip install beautifulsoup4
           python auto_agent/seo_enhance.py
+          python auto_agent/search_index.py
       - name: Browser test card contrast and horizontal touch/mouse scrolling
         run: |
           npm install --prefix /tmp/nexdo-browser --no-save playwright
@@ -118,6 +119,7 @@ jobs:
           python auto_agent/first_paint.py
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-first-paint.cjs
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-hero-rotation.cjs
+          NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-site-search.cjs
       - name: Verify localized blog magazine
         run: NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-blog-magazine.cjs
       - name: Deploy existing nexdo Worker assets
