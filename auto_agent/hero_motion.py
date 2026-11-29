@@ -61,6 +61,62 @@ HERO_COPY={
     ]
   ]
 }
+HERO_LINES={
+  "": [
+    [
+      "Your Global Destination",
+      "for Apps, Games & Software"
+    ],
+    [
+      "The World of Digital Tools.",
+      "Unlocked."
+    ],
+    [
+      "Find Anything.",
+      "Download Faster."
+    ],
+    [
+      "Every Platform.",
+      "Endless Possibilities."
+    ]
+  ],
+  "fr": [
+    [
+      "Votre destination mondiale",
+      "pour les applications, jeux et logiciels"
+    ],
+    [
+      "Le monde des outils numériques.",
+      "À votre portée."
+    ],
+    [
+      "Trouvez tout.",
+      "Téléchargez plus vite."
+    ],
+    [
+      "Toutes les plateformes.",
+      "Des possibilités infinies."
+    ]
+  ],
+  "ar": [
+    [
+      "وجهتك العالمية",
+      "للتطبيقات والألعاب والبرامج"
+    ],
+    [
+      "عالم الأدوات الرقمية.",
+      "بين يديك."
+    ],
+    [
+      "اعثر على كل ما تحتاجه.",
+      "حمّل بسرعة أكبر."
+    ],
+    [
+      "كل المنصات.",
+      "إمكانيات لا حدود لها."
+    ]
+  ]
+}
 def install_rotator(soup,hero,locale):
     content=hero.select_one('.nexdo-motion-copy')
     if not content:return
@@ -69,7 +125,13 @@ def install_rotator(soup,hero,locale):
     if not title or not description:return
     slides=HERO_COPY[locale]
     title.clear()
-    title.string=slides[0][0]
+    pairs=HERO_LINES[locale]
+    assert all(' '.join(pair)==slide[0] for pair,slide in zip(pairs,slides))
+    for i,line in enumerate(pairs[0]):
+        span=soup.new_tag('span',attrs={'class':'nexdo-hero-line'})
+        span.string=line+(' ' if i==0 else '')
+        title.append(span)
+    content['data-hero-lines']=json.dumps(pairs,ensure_ascii=False,separators=(',',':'))
     description.clear()
     description.string=slides[0][1]
     content['data-nexdo-hero-rotation']=json.dumps(slides,ensure_ascii=False,separators=(',',':'))

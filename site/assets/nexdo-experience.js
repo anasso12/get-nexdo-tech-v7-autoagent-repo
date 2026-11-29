@@ -17,18 +17,38 @@ let toggle=null;applyTheme(theme);
 for(const copy of document.querySelectorAll('[data-nexdo-hero-rotation]')){
  if(!/^\/(?:(?:fr|ar)\/)?(?:index\.html)?$/.test(location.pathname))continue;
  const h=copy.querySelector('[data-hero-title]'),p=copy.querySelector('[data-hero-description]');
- let slides;try{slides=JSON.parse(copy.dataset.nexdoHeroRotation)}catch{continue}
+ let slides,lines;try{slides=JSON.parse(copy.dataset.nexdoHeroRotation);lines=JSON.parse(copy.dataset.heroLines)}catch{continue}
  if(!h||!p||!Array.isArray(slides)||slides.length!==4||!slides.every(s=>Array.isArray(s)&&s.length===2&&s.every(t=>typeof t==='string')))continue;
+ if(!Array.isArray(lines)||lines.length!==slides.length||!lines.every((pair,i)=>Array.isArray(pair)&&pair.length===2&&pair.join(' ')===slides[i][0]))continue;
  const interval=3000,media=matchMedia('(prefers-reduced-motion: reduce)');
  let index=0,timer=null,paused=media.matches;
  const words={en:['Pause rotating headline','Resume rotating headline'],fr:['Mettre le titre en pause','Reprendre le défilement du titre'],ar:['إيقاف تبديل العنوان','استئناف تبديل العنوان']}[lang];
  const control=document.createElement('button');control.type='button';control.className='nexdo-hero-rotation-control';
  const actions=copy.querySelector('.hero-actions')||copy;
  actions.append(control);
- function show(i){index=i;h.textContent=slides[i][0];p.textContent=slides[i][1];}
+ function show(i){
+  index=i;
+  h.replaceChildren(...lines[i].map((line,n)=>{
+   const span=document.createElement('span');span.className='nexdo-hero-line';span.textContent=line+(n===0?' ':'');return span;
+  }));
+  p.textContent=slides[i][1];
+ }
  function measure(){
-  h.style.minHeight='';p.style.minHeight='';
-  let hh=0,ph=0;const current=index;
+  h.style.removeProperty('--nexdo-hero-fit-size');h.style.minHeight='';p.style.minHeight='';
+  const current=index,baseSize=parseFloat(getComputedStyle(h).fontSize);
+  const available=h.clientWidth;
+  let widest=0;
+  for(let i=0;i<slides.length;i++){
+   show(i);
+   for(const line of h.children){
+    const range=document.createRange();range.selectNodeContents(line);
+    widest=Math.max(widest,range.getBoundingClientRect().width);
+   }
+  }
+  if(available>0&&widest>available){
+   h.style.setProperty('--nexdo-hero-fit-size',Math.floor(baseSize*(available-3)/widest*10)/10+'px');
+  }
+  let hh=0,ph=0;
   for(let i=0;i<slides.length;i++){show(i);hh=Math.max(hh,h.getBoundingClientRect().height);ph=Math.max(ph,p.getBoundingClientRect().height);}
   show(current);h.style.minHeight=Math.ceil(hh)+'px';p.style.minHeight=Math.ceil(ph)+'px';
  }

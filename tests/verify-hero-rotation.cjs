@@ -15,6 +15,12 @@ for(const [locale,route] of [['en','/'],['fr','/fr/'],['ar','/ar/']]){
   const expected=slides[i%4];
   await page.waitForFunction(t=>document.querySelector('[data-hero-title]').textContent===t,expected[0],{timeout:6500});
   assert.equal(await box.locator('[data-hero-description]').textContent(),expected[1]);
+  const geometry=await box.locator('[data-hero-title]').evaluate(h=>{
+   const lines=[...h.querySelectorAll('.nexdo-hero-line')];return {count:lines.length,lines:lines.map(line=>{const range=document.createRange();range.selectNodeContents(line);return {width:range.getBoundingClientRect().width,height:line.getBoundingClientRect().height,top:line.getBoundingClientRect().top};}),width:h.clientWidth};
+  });
+  assert.equal(geometry.count,2);
+  assert(geometry.lines[1].top>geometry.lines[0].top,'Headline must be two lines');
+  assert(geometry.lines.every(line=>line.width<=geometry.width+1),'Headline text overflows: '+JSON.stringify(geometry));
  }
  await button.click();
  const stopped=await box.locator('[data-hero-title]').textContent();

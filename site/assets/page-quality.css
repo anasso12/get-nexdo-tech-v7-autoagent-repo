@@ -890,3 +890,8 @@ html:not([data-theme="dark"]) body .nexdo-platform-mark.mark-mono img{filter:non
 html body .hero.nexdo-motion-hero [data-nexdo-hero-rotation] h1{overflow-wrap:break-word;text-wrap:balance}
 html body .nexdo-hero-rotation-control{display:inline-grid;place-items:center;min-width:44px;min-height:44px;padding:0;border:0;background:transparent;color:var(--ink);cursor:pointer;font:600 16px/1 inherit;box-shadow:none}
 html body .nexdo-hero-rotation-control:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:4px}
+
+/* Two intentional headline lines, with a shared fitted size across all four slides. */
+html body .hero.nexdo-motion-hero [data-nexdo-hero-rotation] h1[data-hero-title]{font-size:var(--nexdo-hero-fit-size,clamp(23px,3.65vw,53px))!important;line-height:1.12!important;text-wrap:normal;letter-spacing:-.025em}
+html body .hero.nexdo-motion-hero [data-nexdo-hero-rotation] h1[data-hero-title] .nexdo-hero-line{display:block;white-space:nowrap;font:inherit;line-height:inherit!important;overflow-wrap:normal;word-break:normal}
+@media(max-width:690px){html body .hero.nexdo-motion-hero [data-nexdo-hero-rotation] h1[data-hero-title]{font-size:var(--nexdo-hero-fit-size,clamp(17px,5.5vw,34px))!important}}
