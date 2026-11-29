@@ -10851,5 +10851,726 @@
         "limitations": "احرص على تنزيل إصدار جاهز مسبقاً بدلاً من البناء من المصدر للاستخدام اليومي. تعتمد القيود والميزات على الجهاز المضيف وأدوات سطر الأوامر المتوافقة."
       }
     }
+  },
+  {
+    "id": "rullerzhou-afk/clawd-on-desk",
+    "slug": "clawd-on-desk",
+    "name": "clawd-on-desk",
+    "description": "A pixel desktop pet that watches Claude Code, Codex, Cursor & other AI coding agents — so you don't have to.",
+    "stars": 6836,
+    "last_release": "2026-11-21T08:35:21Z",
+    "last_push": "2026-11-27T07:50:17Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "Clawd-on-Desk-1.7.0-amd64.deb",
+      "Clawd-on-Desk-1.7.0-arm64.dmg",
+      "Clawd-on-Desk-1.7.0-x64.dmg",
+      "Clawd-on-Desk-1.7.0-x86_64.AppImage",
+      "Clawd-on-Desk-Setup-1.7.0-arm64.exe",
+      "Clawd-on-Desk-Setup-1.7.0-x64.exe"
+    ],
+    "repo_url": "https://github.com/rullerzhou-afk/clawd-on-desk",
+    "release_url": "https://github.com/rullerzhou-afk/clawd-on-desk/releases/tag/v1.7.0",
+    "topics": [
+      "claude-code",
+      "codex",
+      "copilot",
+      "cursor",
+      "desktop-pet",
+      "electron",
+      "gemini",
+      "pixel-art",
+      "svg-animation"
+    ],
+    "category": "Creative",
+    "score": 76.118,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "Homebrew Casks",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/rullerzhou-afk/clawd-on-desk/main/assets/icon.png",
+    "copy": {
+      "en": {
+        "title": "clawd-on-desk Download & Desktop Guide | NEXDO",
+        "meta_description": "Download clawd-on-desk, a pixel desktop pet that reacts to AI coding agents like Claude Code and Codex in real time. View installation and system notes.",
+        "keyword": "clawd-on-desk desktop pet",
+        "summary": "clawd-on-desk is a pixel desktop pet application that reacts to AI coding agents in real time, featuring animated states driven by agent hooks and logs. It tracks sessions side by side for tools like Claude Code, Codex, Cursor, and Copilot, providing visual status indicators and permission controls. Users can manage tasks with live agent status, permission bubbles, and session HUDs directly on their desktop.",
+        "benefits": "Monitor multiple AI coding agent sessions simultaneously without watching terminal windows manually. Keep track of progress through animated pet states, permission alerts, and session summaries.",
+        "install": "Download the latest installer package for your operating system from the official GitHub releases page. Run the setup file or application package to launch the software on your desktop.",
+        "limitations": "Building from source requires additional developer tooling and node modules which take up significant storage space. Integration behavior depends on compatible external AI coding tools and proper hook configuration."
+      },
+      "fr": {
+        "title": "clawd-on-desk Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez clawd-on-desk, un animal de compagnie virtuel en pixel art qui réagit aux agents de code IA en temps réel. Guide d'installation et notes.",
+        "keyword": "clawd-on-desk animal virtuel bureau",
+        "summary": "clawd-on-desk est un animal de compagnie virtuel en pixel art qui réagit en temps réel aux agents de codage IA, affichant des états animés basés sur des crochets et des journaux. Il suit les sessions côte à côte pour des outils tels que Claude Code, Codex, Cursor et Copilot, offrant des indicateurs visuels et des contrôles de permission. Les utilisateurs peuvent surveiller l'état des agents et les notifications directement sur leur bureau.",
+        "benefits": "Surveillez plusieurs sessions d'agents de codage IA simultanément sans examiner manuellement les fenêtres de terminal. Suivez la progression grâce à des états animés, des alertes de permission et des résumés de session.",
+        "install": "Téléchargez le dernier programme d'installation pour votre système d'exploitation depuis la page officielle des versions sur GitHub. Exécutez le fichier de configuration ou le paquet d'application pour lancer le logiciel.",
+        "limitations": "La compilation à partir du code source nécessite des outils de développement supplémentaires et des modules Node qui occupent un espace de stockage important. Le comportement d'intégration dépend des outils d'IA compatibles."
+      },
+      "ar": {
+        "title": "تحميل clawd-on-desk ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل clawd-on-desk، وهو حيوان أليف رقمي على سطح المكتب يتفاعل مع وكلاء البرمجة الذكية في الوقت الفعلي. دليل التثبيت والملاحظات.",
+        "keyword": "clawd-on-desk حيوان أليف سطح المكتب",
+        "summary": "تطبيق clawd-on-desk هو حيوان أليف رقمي على سطح المكتب يتفاعل مع وكلاء البرمجة المدعومين بالذكاء الاصطناعي في الوقت الفعلي، ويتميز بحالات متحركة مدفوعة بخافظات وألواح السجلات. يتتبع الجلسات جنباً إلى جنب لأدوات مثل Claude Code وCodex وCursor وCopilot، مما يوفر مؤشرات حالة مرئية وتحكم في الأذونات. يمكن للمستخدمين إدارة المهام باستخدام حالات الوكلاء المباشرة وفقاعات الأذونات.",
+        "benefits": "راقب جلسات وكلاء البرمجة الذكية المتعددة في نفس الوقت دون الحاجة لمراقبة نوافذ الطرفية يدوياً. تتبع التقدم من خلال حالات الحيوان الأليف المتحركة وتنبيهات الأذونات وملخصات الجلسات.",
+        "install": "قم بتنزيل أحدث حزمة تثبيت لنظام تشغيلك من صفحة الإصدارات الرسمية على GitHub. قم بتشغيل ملف الإعداد أو حزمة التطبيق لبدء تشغيل البرنامج على سطح المكتب لديك.",
+        "limitations": "يتطلب البناء من المصدر أدوات تطوير إضافية ووحدات لغة Node التي تستهلك مساحة تخزين كبيرة. يعتمد سلوك التكامل على أدوات البرمجة الذكية الخارجية المتوافقة وتكوين الإخطاف المناسب."
+      }
+    }
+  },
+  {
+    "id": "athasdev/athas",
+    "slug": "athas",
+    "name": "athas",
+    "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+    "stars": 3293,
+    "last_release": "2026-11-26T12:12:29Z",
+    "last_push": "2026-11-28T16:39:58Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "Athas-0.19.1-1.aarch64.rpm",
+      "Athas-0.19.1-1.x86_64.rpm",
+      "Athas_0.19.1_aarch64.AppImage",
+      "Athas_0.19.1_aarch64.dmg",
+      "Athas_0.19.1_amd64.AppImage",
+      "Athas_0.19.1_amd64.deb",
+      "Athas_0.19.1_arm64-setup.exe",
+      "Athas_0.19.1_arm64.deb"
+    ],
+    "repo_url": "https://github.com/athasdev/athas",
+    "release_url": "https://github.com/athasdev/athas/releases/tag/v0.19.1",
+    "topics": [
+      "ade",
+      "agentic",
+      "ai",
+      "athas",
+      "code-editor",
+      "cross-platform",
+      "editor",
+      "gpui",
+      "ide",
+      "lightweight",
+      "rust",
+      "text-editor",
+      "vim",
+      "wasm"
+    ],
+    "category": "Creative",
+    "score": 76.061,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "Homebrew Casks",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/athasdev/athas/main/.github/assets/logo.png",
+    "copy": {
+      "en": {
+        "title": "Athas Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Athas, a lightweight, cross-platform code editor written in Rust. Explore Git support, AI agents, and installation steps.",
+        "keyword": "Athas code editor",
+        "summary": "Athas is a lightweight, cross-platform code editor written in Rust and rendered via GPUI. It includes built-in Git support, AI agents, syntax highlighting, LSP support, vim keybindings, an integrated terminal, database viewers, and collaboration capabilities. Prebuilt packages and installation scripts are provided for multiple desktop operating systems.",
+        "benefits": "Provides integrated developer tools like Git support and AI agents inside a GPU-accelerated code editor. Offers cross-platform compatibility with package manager options and manual binary downloads.",
+        "install": "Run the official install script via curl for macOS and Linux or PowerShell for Windows, or use supported package managers like Homebrew, APT, and DNF. You can also download prebuilt binaries directly from the official GitHub releases repository.",
+        "limitations": "Distributed under the GNU Affero General Public License version 3 with absolutely no warranty. Building from source requires installing specific development libraries and dependencies depending on your Linux distribution."
+      },
+      "fr": {
+        "title": "Télécharger Athas : Guide du Logiciel de Bureau | NEXDO",
+        "meta_description": "Téléchargez Athas, un éditeur de code multiplateforme léger écrit en Rust. Découvrez ses fonctionnalités et son installation.",
+        "keyword": "éditeur de code Athas",
+        "summary": "Athas est un éditeur de code multiplateforme léger écrit en Rust et affiché par le GPU avec GPUI. Il intègre la prise en charge de Git, des agents IA, la coloration syntaxique, le support LSP, des raccourcis vim et un terminal intégré. Des packages précompilés et des scripts d'installation sont disponibles pour les principaux systèmes d'exploitation.",
+        "benefits": "Intègre des outils de développement essentiels tels que le support Git et des agents d'intelligence artificielle dans une interface accélérée par GPU. Offre une compatibilité multiplateforme avec des gestionnaires de paquets et des téléchargements manuels.",
+        "install": "Exécutez le script d'installation officiel via curl pour macOS et Linux ou PowerShell pour Windows, ou utilisez les gestionnaires de paquets pris en charge comme Homebrew, APT et DNF. Vous pouvez également récupérer les packages précompilés sur le dépôt GitHub officiel.",
+        "limitations": "Distribué sous licence AGPL-3.0 sans aucune garantie, et la compilation manuelle nécessite l'installation préalable de nombreuses bibliothèques de développement sous Linux."
+      },
+      "ar": {
+        "title": "تنزيل محرر الكود Athas ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Athas، محرر أكواد خفيف الوزن ومتعدد المنصات مكتوب بلغة Rust. تعرف على خطوات التثبيت والميزات.",
+        "keyword": "محرر الكود Athas",
+        "summary": "Athas هو محرر أكواد خفيف الوزن ومتعدد المنصات، مكتوب بلغة Rust ويتم رسمه عبر وحدة معالجة الرسومات باستخدام GPUI. يتضمن دعماً لـ Git، ووكلاء الذكاء الاصطناعي، وتسليط الضوء على بناء الجملة، واختصارات vim، ومحطة طرفية مدمجة. تتوفر الحزم الجاهزة للنصوص البرمجية عبر مستودع الناشر الرسمي.",
+        "benefits": "يوفر أدوات مطور مدمجة مثل دعم Git ووكلاء الذكاء الاصطناعي داخل محرر أكواد مدعوم بوحدة معالجة الرسومات. يقدم توافقاً عبر منصات مختلفة مع خيارات مدير الحزم والتنزيلات اليدوية.",
+        "install": "قم بتشغيل نص التثبيت الرسمي عبر curl لنظامي macOS وLinux أو PowerShell لنظام Windows، أو استخدم مدير الحزم المدعوم مثل Homebrew وAPT وDNF. يمكنك أيضاً تنزيل الحزم المصممة مسبقاً من صفحة إصدارات GitHub الرسمية.",
+        "limitations": "يتم توفير البرنامج بموجب ترخيص GNU Affero General Public License الإصدار 3 دون أي ضمان. يتطلب البناء من المصدر تثبيت مكتبات تطوير محددة تبعاً لتوزيعة Linux المستخدمة."
+      }
+    }
+  },
+  {
+    "id": "ys-ll/uniterm",
+    "slug": "uniterm",
+    "name": "uniterm",
+    "description": "All-in-one terminal covering 30+ protocols — SSH, RDP, SFTP, databases, Kubernetes and more. With a built-in AI Agent that runs multi-turn shell commands autonomously.",
+    "stars": 1302,
+    "last_release": "2026-11-28T16:20:40Z",
+    "last_push": "2026-11-28T16:37:14Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "uniterm-darwin-amd64-v2.0.0.dmg",
+      "uniterm-darwin-arm64-v2.0.0.dmg",
+      "uniterm-linux-amd64-v2.0.0.deb",
+      "uniterm-linux-amd64-v2.0.0.rpm",
+      "uniterm-linux-arm64-v2.0.0.deb",
+      "uniterm-linux-arm64-v2.0.0.rpm",
+      "uniterm-windows-amd64-installer-v2.0.0.exe",
+      "uniterm-windows-arm64-installer-v2.0.0.exe"
+    ],
+    "repo_url": "https://github.com/ys-ll/uniterm",
+    "release_url": "https://github.com/ys-ll/uniterm/releases/tag/v2.0.0",
+    "topics": [
+      "ai-agent",
+      "containerd",
+      "cross-platform",
+      "database-client",
+      "docker",
+      "elasticsearch",
+      "kubernetes",
+      "mosh",
+      "nerdctl",
+      "podman",
+      "rdp",
+      "sftp",
+      "spice",
+      "ssh",
+      "telnet",
+      "terminal",
+      "vnc",
+      "wails",
+      "xterm",
+      "zmodem"
+    ],
+    "category": "Developer",
+    "score": 75.875,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/ys-ll/uniterm/main/build/appicon.png",
+    "copy": {
+      "en": {
+        "title": "uniTerm Download & Desktop Guide | NEXDO",
+        "meta_description": "Download uniTerm, an all-in-one desktop terminal supporting over 30 protocols like SSH, RDP, and databases, featuring an autonomous AI Agent.",
+        "keyword": "uniTerm download",
+        "summary": "uniTerm is an all-in-one terminal solution covering over 30 protocols including SSH, RDP, SFTP, databases, and Kubernetes. It features a built-in AI Agent capable of running multi-turn shell commands autonomously. Distributed under the Apache-2.0 license, it serves developer and system administration workflows.",
+        "benefits": "Provides multi-protocol remote access and database management within a single interface. Integrates an autonomous AI agent for running shell commands across multiple turns.",
+        "install": "Obtain the appropriate installation package for your operating system directly from the official GitHub repository releases page. Run the downloaded installer or package to set up uniTerm on your desktop system.",
+        "limitations": "Ensure you verify compatibility with your specific operating system architecture before downloading the installer assets from the repository."
+      },
+      "fr": {
+        "title": "uniTerm Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez uniTerm, un terminal de bureau tout-en-un prenant en charge plus de 30 protocoles, doté d'un agent IA autonome.",
+        "keyword": "telecharger uniTerm",
+        "summary": "uniTerm est un terminal tout-en-un prenant en charge plus de 30 protocoles, parmi lesquels SSH, RDP, SFTP, des bases de données et Kubernetes. Il intègre un agent IA capable d'exécuter des commandes shell de manière autonome sur plusieurs tours. Ce logiciel sous licence Apache-2.0 répond aux besoins d'administration système et de développement.",
+        "benefits": "Permet de gérer l'accès distant multi-protocole et les bases de données depuis une interface unique. Intègre un agent d'intelligence artificielle pour automatiser des séquences de commandes shell.",
+        "install": "Récupérez le package d'installation adapté à votre système d'exploitation depuis la page officielle des versions sur GitHub. Exécutez ensuite le fichier téléchargé pour finaliser l'installation.",
+        "limitations": "Vérifiez attentivement la compatibilité de l'architecture de votre système avant de lancer le processus d'installation."
+      },
+      "ar": {
+        "title": "uniTerm تحميل وتطبيق سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل uniTerm، محطة طرفية شاملة تدعم أكثر من 30 بروتوكولاً مثل SSH وRDP مع وكيل ذكاء اصطناعي مدمج.",
+        "keyword": "تحميل uniTerm",
+        "summary": "يُعد uniTerm برنامج محطة طرفية شامل يغطي أكثر من 30 بروتوكولاً بما في ذلك SSH وRDP وSFTP وقواعد البيانات وKubernetes. يتميز بوجود وكيل ذكاء اصطناعي مدمج يمكنه تشغيل أوامر النظام بشكل مستقل عبر عدة مراحل. يتم توفير البرنامج تحت رخصة Apache-2.0 لتلبية احتياجات إدارة الأنظمة.",
+        "benefits": "يوفر إمكانية الوصول عن بُعد عبر بروتوكولات متعددة وإدارة قواعد البيانات من واجهة واحدة. يدمج وكيلاً ذكياً لتنفيذ أوامر الصدفة بشكل مستقل ومتابعته النتائج.",
+        "install": "احصل على حزمة التثبيت المناسبة لنظام تشغيلك مباشرة من صفحة الإصدارات الرسمية على مستودع GitHub. قم بتشغيل المثبت الذي تم تنزيله لإعداد البرنامج على جهازك.",
+        "limitations": "تأكد من توافق حزمة التثبيت مع بنية نظام التشغيل الخاص بك قبل البدء في عملية التنزيل."
+      }
+    }
+  },
+  {
+    "id": "eigent-ai/eigent",
+    "slug": "eigent",
+    "name": "eigent",
+    "description": "Eigent: The Open Source Cowork Desktop - Local and Free Alternative to Claude Cowork and Codex",
+    "stars": 15918,
+    "last_release": "2026-11-17T13:33:58Z",
+    "last_push": "2026-11-27T10:13:47Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "Eigent-1.0.8-arm64.dmg",
+      "Eigent-1.0.8.AppImage",
+      "Eigent-1.0.8.dmg",
+      "Eigent.Setup.1.0.8.exe"
+    ],
+    "repo_url": "https://github.com/eigent-ai/eigent",
+    "release_url": "https://github.com/eigent-ai/eigent/releases/tag/v1.0.8",
+    "topics": [
+      "agent-framework",
+      "agent-skills",
+      "agentic-ai",
+      "agentic-workflow",
+      "claude-cowork",
+      "claude-cowork-alternative",
+      "claude-cowork-free",
+      "desktop-agent",
+      "multi-agent-systems"
+    ],
+    "category": "Utilities",
+    "score": 75.723,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "Homebrew Casks",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/eigent-ai/eigent/main/build/icon.png",
+    "copy": {
+      "en": {
+        "title": "Eigent Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Eigent for desktop. Open source Cowork desktop application with local deployment options and multi-agent workflow support.",
+        "keyword": "Eigent desktop",
+        "summary": "Eigent is an open source Cowork desktop application designed to build, manage, and deploy custom AI workflows through multi-agent coordination. It provides a local deployment option for complete data control and supports model agnostic configurations with built-in browser and terminal toolkits. Users can run parallel execution tasks or single-agent harnesses to automate complex workflows.",
+        "benefits": "It offers local deployment for standalone data control and supports multiple AI models of your choice. Multi-agent coordination enables parallel execution to handle complex automated tasks effectively.",
+        "install": "Download the appropriate installer asset directly from the official GitHub releases repository. Run the downloaded setup file or application image on your desktop system.",
+        "limitations": "Cloud-connected mode requires Node.js version 18-22 and external account registration. Standalone local deployment requires managing local backend servers and model dependencies."
+      },
+      "fr": {
+        "title": "Télécharger Eigent et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez Eigent pour bureau. Application de bureau Cowork open source avec options de déploiement local et coordination multi-agents.",
+        "keyword": "Eigent bureau",
+        "summary": "Eigent est une application de bureau Cowork open source conçue pour créer, gérer et déployer des flux de travail IA personnalisés. Elle propose un déploiement local pour un contrôle complet des données et prend en charge des configurations agnostiques en matière de modèles. Les utilisateurs peuvent exécuter des tâches parallèles pour automatiser des processus complexes.",
+        "benefits": "Elle offre un déploiement local pour un contrôle total des données et prend en charge divers modèles d'IA. La coordination multi-agents permet une exécution parallèle pour automatiser les tâches.",
+        "install": "Téléchargez l'installateur approprié directement depuis le dépôt officiel des versions GitHub. Exécutez le fichier d'installation ou l'image d'application sur votre système.",
+        "limitations": "Le mode connecté au cloud nécessite Node.js versions 18 à 22 ainsi qu'un enregistrement de compte. Le déploiement local nécessite la gestion de serveurs dorsaux."
+      },
+      "ar": {
+        "title": "تنزيل Eigent ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل تطبيق سطح المكتب Eigent المفتوح المصدر لإنشاء سير العمل وإدارتها باستخدام الوكلاء المتعددين والنشر المحلي.",
+        "keyword": "تنزيل Eigent",
+        "summary": "تطبيق Eigent هو تطبيق سطح مكتب Cowork مفتوح المصدر مصمم لبناء وإدارة ونشر سير عمل الذكاء الاصطناعي المخصصة من خلال تنسيق متعدد الوكلاء. يوفر خيار نشر محلي لتحكم كامل بالبيانات ويدعم نماذج مختلفة مع أدوات متكاملة للمتصفح الطرفي. يمكن للمستخدمين تشغيل مهام تنفيذ متوازية لأتمتة سير العمل المعقدة.",
+        "benefits": "يوفر النشر المحلي للتحكم الكامل بالبيانات ويدعم نماذج الذكاء الاصطناعي المختلفة. يتيح التنسيق بين الوكلاء المتعددين التنفيذ المتوازي لمعالجة المهام بفعالية.",
+        "install": "قم بتنزيل حزمة المثبت المناسبة مباشرة من مستودع الإصدارات الرسمي على جيت هب. قم بتشغيل ملف الإعداد الذي تم تنزيله على نظام سطح المكتب لديك.",
+        "limitations": "يتطلب وضع الاتصال السحابي تثبيت Node.js من الإصدار 18 إلى 22 مع تسجيل الحساب. يتطلب النشر المحلي المستقل إدارة خوادم خلفية محلية."
+      }
+    }
+  },
+  {
+    "id": "HyNetworks/hysteria",
+    "slug": "hysteria",
+    "name": "hysteria",
+    "description": "Hysteria is powerful, lightning-fast, and censorship-resistant open-source proxy software",
+    "stars": 23238,
+    "last_release": "2026-11-15T01:17:25Z",
+    "last_push": "2026-11-28T22:06:10Z",
+    "license": "MIT",
+    "assets": [
+      "hysteria-windows-386.exe",
+      "hysteria-windows-amd64-avx.exe",
+      "hysteria-windows-amd64.exe",
+      "hysteria-windows-arm64.exe"
+    ],
+    "repo_url": "https://github.com/HyNetworks/hysteria",
+    "release_url": "https://github.com/HyNetworks/hysteria/releases/tag/app/v2.14.0",
+    "topics": [
+      "censorship-circumvention",
+      "golang",
+      "http-proxy",
+      "hysteria",
+      "proxy",
+      "quic",
+      "relay",
+      "reliable-udp",
+      "socks5",
+      "tun",
+      "vpn"
+    ],
+    "category": "Security",
+    "score": 74.094,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/HyNetworks/hysteria/master/logo.svg",
+    "copy": {
+      "en": {
+        "title": "hysteria Download & Desktop Guide | NEXDO",
+        "meta_description": "Download hysteria open-source proxy software for Windows. Review features, MIT license details, and official repository setup steps.",
+        "keyword": "hysteria proxy download",
+        "summary": "Hysteria is an open-source proxy software designed to operate over unreliable and lossy networks using a customized QUIC protocol. It features censorship resistance by masquerading as standard HTTP/3 traffic and supports multiple modes like SOCKS5 and TCP/UDP forwarding. Distributed under the MIT license, it offers cross-platform builds and integration options.",
+        "benefits": "Delivers network performance capabilities through a customized QUIC protocol designed for lossy connections. Provides flexible operation modes including SOCKS5, HTTP Proxy, and TCP/UDP forwarding.",
+        "install": "Visit the official GitHub releases page at https://github.com/HyNetworks/hysteria/releases/tag/app/v2.14.0. Download the appropriate Windows binary asset such as hysteria-windows-amd64.exe for your system architecture.",
+        "limitations": "Requires proper server-side infrastructure configuration and technical familiarity to set up custom authentication and routing modes effectively."
+      },
+      "fr": {
+        "title": "hysteria : Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez le logiciel proxy open-source hysteria pour Windows. Consultez les fonctionnalités, la licence MIT et les étapes d'installation officielles.",
+        "keyword": "télécharger hysteria proxy",
+        "summary": "Hysteria est un logiciel proxy open-source conçu pour fonctionner sur des réseaux instables grâce à un protocole QUIC personnalisé. Il intègre des capacités de résistance à la censure en se faisant passer pour du trafic HTTP/3 standard et prend en charge divers modes tels que SOCKS5 et le transfert TCP/UDP. Distribué sous licence MIT, il propose des versions multiplateformes.",
+        "benefits": "Offre des fonctionnalités de performance réseau basées sur un protocole QUIC personnalisé pour les connexions difficiles. Prend en charge des modes flexibles incluant SOCKS5, HTTP Proxy et le transfert TCP/UDP.",
+        "install": "Accédez à la page officielle des versions GitHub sur https://github.com/HyNetworks/hysteria/releases/tag/app/v2.14.0. Téléchargez le fichier exécutable Windows adapté à votre architecture, tel que hysteria-windows-amd64.exe.",
+        "limitations": "Nécessite une configuration d'infrastructure côté serveur adéquate ainsi qu'une familiarité technique pour paramétrer l'authentification."
+      },
+      "ar": {
+        "title": "تحميل برنامج hysteria ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج البروكسي مفتوح المصدر hysteria لنظام ويندوز. اطلع على الميزات، ترخيص MIT، وخطوات التثبيت من المصدر الرسمي.",
+        "keyword": "تحميل برنامج hysteria",
+        "summary": "هيستيريا هو برنامج بروكسي مفتوح المصدر مصمم للعمل عبر شبكات غير موثوقة باستخدام بروتوكول QUIC مخصص. يوفر مقاومة للرقابة من خلال التمويه في شكل حركة مرور HTTP/3 القياسية ويدعم أوضاع تشغيل متعددة مثل SOCKS5 وتوجيه TCP/UDP. يتم توزيعه بموجب ترخيص MIT ويقدم إصدارات لمختلف المنصات.",
+        "benefits": "يوفر إمكانيات أداء الشبكة من خلال بروتوكول QUIC مخصص مصمم للاتصالات ضعيفة الجودة. يدعم أوضاع تشغيل مرنة تشمل SOCKS5 ووكيل HTTP وتوجيه TCP/UDP.",
+        "install": "قم بزيارة صفحة الإصدارات الرسمية على جيت هاب في https://github.com/HyNetworks/hysteria/releases/tag/app/v2.14.0. قم بتنزيل ملف تشغيل ويندوز المناسب لبنية جهازك مثل hysteria-windows-amd64.exe.",
+        "limitations": "يتطلب إعداد بنية تحتية مناسبة للخادم ومعرفة تقنية لضبط المصادقة المخصصة وأضاع التوجيه بشكل فعلي."
+      }
+    }
+  },
+  {
+    "id": "markrahq/markra",
+    "slug": "markra",
+    "name": "markra",
+    "description": "A WYSIWYG Markdown editor with native AI. Fully open source. Free to use. Your data stays local.",
+    "stars": 982,
+    "last_release": "2026-11-29T01:44:19Z",
+    "last_push": "2026-11-29T01:26:30Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "Markra_2.14.11_linux_arm64.AppImage",
+      "Markra_2.14.11_linux_arm64.deb",
+      "Markra_2.14.11_linux_arm64.rpm",
+      "Markra_2.14.11_linux_x64.AppImage",
+      "Markra_2.14.11_linux_x64.deb",
+      "Markra_2.14.11_linux_x64.rpm",
+      "Markra_2.14.11_macos_arm64.dmg",
+      "Markra_2.14.11_macos_x64.dmg"
+    ],
+    "repo_url": "https://github.com/markrahq/markra",
+    "release_url": "https://github.com/markrahq/markra/releases/tag/v2.14.11",
+    "topics": [
+      "ai-editor",
+      "ai-writing",
+      "desktop-app",
+      "local-first",
+      "markdown-editor",
+      "react",
+      "tauri",
+      "typescript",
+      "wysiwyg-markdown"
+    ],
+    "category": "Creative",
+    "score": 73.555,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "v2",
+    "logo_url": "https://raw.githubusercontent.com/markrahq/markra/v2/apps/desktop/app-icon.svg",
+    "copy": {
+      "en": {
+        "title": "markra Download & Desktop Guide | NEXDO",
+        "meta_description": "Download markra, an open-source WYSIWYG Markdown editor with native AI. Keep your data local and manage files directly on disk.",
+        "keyword": "markra markdown editor",
+        "summary": "markra is an open-source, local-first WYSIWYG Markdown editor featuring native AI integration. Users can edit documents in source or WYSIWYG modes while keeping files stored locally as plain text on disk. It includes optional AI features to polish, rewrite, or expand content with user review before changes are applied.",
+        "benefits": "Provides a local-first writing environment where files remain on your disk by default. Integrates native AI capabilities directly into the editing workflow with preview controls.",
+        "install": "Download the latest desktop installation assets directly from the official GitHub releases page. Alternatively, macOS users can install the application using Homebrew.",
+        "limitations": "Optional AI requests and remote storage functions will contact external services that you configure. Files are stored locally by default, but specific integrations require manual configuration."
+      },
+      "fr": {
+        "title": "Télécharger markra : Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez markra, un éditeur Markdown WYSIWYG open source doté d'une IA native. Conservez vos données localement sur disque.",
+        "keyword": "markra editeur markdown",
+        "summary": "markra est un éditeur Markdown WYSIWYG open source axé sur la confidentialité locale, intégrant une intelligence artificielle native. Il permet d'éditer des documents tout en conservant les fichiers sous forme de texte brut sur le disque. L'application offre des commandes d'IA optionnelles pour réviser ou réécrire le contenu après validation.",
+        "benefits": "Offre un espace de travail local où les fichiers restent enregistrés sur votre disque par défaut. Intègre des commandes d'IA directement dans le flux d'écriture avec aperçu préalable.",
+        "install": "Téléchargez les derniers paquets pour le bureau depuis la page officielle des versions sur GitHub. Sur macOS, l'installation est également possible via Homebrew.",
+        "limitations": "Les requêtes d'IA optionnelles et la synchronisation WebDAV communiquent avec les services externes configurés par l'utilisateur."
+      },
+      "ar": {
+        "title": "تحميل برنامج markra ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتحميل markra، محرر ماركدون مفتوح المصدر مع ذكاء اصطناعي مدمج. حافظ على بياناتك محلية على القرص.",
+        "keyword": "محرر markra markdown",
+        "summary": "برنامج markra هو محرر ماركدون مفتوح المصدر يعتمد على التخزين المحلي مع تكامل للذكاء الاصطناعي. يتيح للمستخدمين تحرير المستندات في وضع WYSIWYG مع الاحتفاظ بالملفات كملفات نصية عادية على القرص. تتضمن المنصة وظائف ذكاء اصطناعي اختيارية للمساعدة في صياغة المحتوى وتعديله مع مراجعة التغييرات.",
+        "benefits": "يوفر بيئة كتابة محلية حيث تبقى الملفات على قرصك الثابت افتراضياً. يدمج وظائف الذكاء الاصطناعي في سير عمل الكتابة مع إمكانية المعاينة قبل التطبيق.",
+        "install": "قم بتنزيل أحدث حزم سطح المكتب مباشرة من صفحة الإصدارات الرسمية على جيت هاب. يمكن لمستخدمي نظام ماك أو إس التثبيت باستخدام مدير الحزم هوم برو.",
+        "limitations": "تتواصل طلبات الذكاء الاصطناعي الاختيارية والتخزين السحابي مع الخدمات الخارجية التي تقوم بتكوينها يدويًا."
+      }
+    }
+  },
+  {
+    "id": "matthiasn/lotti",
+    "slug": "lotti",
+    "name": "lotti",
+    "description": "A private logbook with a staff of personal AI assistants. Agents read what you record and propose what to do next — you approve the changes. End-to-end encrypted sync between your own devices — servers only ever see ciphertext. Local AI optional.",
+    "stars": 1209,
+    "last_release": "2026-11-29T00:43:39Z",
+    "last_push": "2026-11-29T03:31:59Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "Lotti-1.1.112-x86_64.AppImage",
+      "Lotti.dmg"
+    ],
+    "repo_url": "https://github.com/matthiasn/lotti",
+    "release_url": "https://github.com/matthiasn/lotti/releases/tag/1.1.112%2B4502",
+    "topics": [
+      "agentic",
+      "agentic-ai",
+      "agentic-workflow",
+      "ai",
+      "ai-agents",
+      "android-app",
+      "end-to-end-encryption",
+      "flutter",
+      "health",
+      "ios",
+      "journaling",
+      "linux-app",
+      "local-first",
+      "macos",
+      "matrix",
+      "privacy",
+      "speech-recognition",
+      "task-management",
+      "task-manager",
+      "time-tracker"
+    ],
+    "category": "Security",
+    "score": 73.539,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/matthiasn/lotti/main/flatpak/app_icon_256.png",
+    "copy": {
+      "en": {
+        "title": "Lotti Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Lotti for desktop to manage tasks, time, and journal entries locally. Review end-to-end encrypted sync, optional AI features, and install steps.",
+        "keyword": "Lotti desktop download",
+        "summary": "Lotti is a local-first personal task manager, time tracker, and journal that stores records in a local SQLite database on your device. It includes optional AI agents that read your logs to propose changes, while requiring your approval before applying updates. End-to-end encrypted synchronization is supported across your devices using a Matrix homeserver that only sees ciphertext.",
+        "benefits": "Keeps your tasks, journals, and time tracking data locally on your device without requiring a proprietary cloud account. Offers optional local or user-provided AI inference with strict user confirmation rules for any proposed changes.",
+        "install": "Obtain the software from the official repository release page or designated application catalogs. Follow the publisher documentation to complete setup on your desktop environment.",
+        "limitations": "Requires you to bring your own API key for AI providers or configure local models if you wish to use agent suggestions. Syncing requires setting up an end-to-end encrypted relay through a Matrix homeserver."
+      },
+      "fr": {
+        "title": "Télécharger Lotti et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez Lotti pour gérer vos tâches, votre temps et votre journal localement. Consultez la synchronisation chiffrée de bout en bout et les étapes.",
+        "keyword": "télécharger Lotti bureau",
+        "summary": "Lotti est un gestionnaire de tâches personnel, un suivi du temps et un journal axé sur le local qui conserve vos données dans une base de données SQLite. Il intègre des agents IA facultatifs qui suggèrent des modifications que vous devez approuver explicitement. La synchronisation chiffrée de bout en bout s'effectue via un serveur relais Matrix qui ne traite que du texte chiffré.",
+        "benefits": "Conserve vos données localement sur votre appareil sans compte cloud obligatoire ni télémétrie. Permet d'utiliser des fournisseurs d'IA de votre choix ou d'exécuter des modèles locaux avec approbation requise.",
+        "install": "Récupérez le logiciel depuis la page officielle des versions du dépôt ou le catalogue d'applications indiqué. Suivez la documentation de l'éditeur pour finaliser l'installation.",
+        "limitations": "Nécessite vos propres clés d'API pour les fonctionnalités d'IA ou la configuration de modèles locaux. La synchronisation demande un serveur Matrix configuré pour le chiffrement de bout en bout."
+      },
+      "ar": {
+        "title": "تحميل برنامج Lotti ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج Lotti لإدارة المهام والوقت والمذكرات محلياً. تعرف على خيارات التزامنا المشفر ومساعدي الذكاء الاصطناعي وخطوات التثبيت.",
+        "keyword": "تحميل برنامج Lotti",
+        "summary": "لوتي هو مدير مهام شخصي ومتعقب للوقت ومجلة تعتمد على التخزين المحلي في قاعدة بيانات SQLite على جهازك. يتضمن وكلاء ذكاء اصطناعي اختياريين يقترحون تعديلات تتطلب موافقتك الصريحة قبل التطبيق. يدعم البرنامج المزامنة المشفرة من الطرف إلى الطرف عبر خادم Matrix الذي يرى البيانات المشفرة فقط.",
+        "benefits": "يحفظ بياناتك المهنية والشخصية محلياً على جهازك دون الحاجة لحساب سحابي مركزي أو تتبع. يتيح ربط مفاتيح مزودي الذكاء الاصطناعي حسب اختيارك أو تشغيل نماذج محلية مع قواعد تحكم صارمة.",
+        "install": "قم بتنزيل التطبيق من صفحة الإصدارات الرسمية للمستودع أو كتالوج التطبيقات المعتمد. اتبع توثيق الناشر لإكمال عملية الإعداد على سطح المكتب لديك.",
+        "limitations": "يتطلب إحضار مفتاح خاص بك لخدمات الذكاء الاصطناعي أو إعداد نماذج محلية لاستخدام الميزات الذكية. تتطلب المزامنة إعداد خادم Matrix يدعم التشفير الكامل."
+      }
+    }
+  },
+  {
+    "id": "generalaction/emdash",
+    "slug": "emdash",
+    "name": "emdash",
+    "description": "Emdash Classic is the open-source desktop app for running coding agents in parallel. Use your favorite agents in isolated Git worktrees, locally or over SSH.",
+    "stars": 6315,
+    "last_release": "2026-11-19T20:04:27Z",
+    "last_push": "2026-11-29T03:31:31Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "emdash-aarch64.rpm",
+      "emdash-amd64.deb",
+      "emdash-arm64.AppImage",
+      "emdash-arm64.deb",
+      "emdash-arm64.dmg",
+      "emdash-x64.dmg",
+      "emdash-x64.exe",
+      "emdash-x64.msi"
+    ],
+    "repo_url": "https://github.com/generalaction/emdash",
+    "release_url": "https://github.com/generalaction/emdash/releases/tag/v1.2.13",
+    "topics": [
+      "agenticdevelopment",
+      "agenticdevelopmentenvironment",
+      "ai",
+      "claude-code",
+      "cli",
+      "coding-agents",
+      "codingagents",
+      "containerization",
+      "docker",
+      "gitworktrees",
+      "jira",
+      "linear",
+      "llm",
+      "openai",
+      "opensource",
+      "orchestration",
+      "parallel-agents",
+      "parallelexecution",
+      "terminal"
+    ],
+    "category": "Developer",
+    "score": 73.304,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/generalaction/emdash/main/apps/emdash-desktop/src/assets/images/emdash/icon-light.png",
+    "copy": {
+      "en": {
+        "title": "emdash Download & Desktop Guide | NEXDO",
+        "meta_description": "Download emdash to run coding agents in parallel within isolated Git worktrees locally or over SSH. Review the open-source desktop app guide.",
+        "keyword": "emdash desktop app",
+        "summary": "Emdash Classic is an open-source desktop application designed to run multiple coding agents concurrently. It isolates each agent within separate Git worktrees and branches, either locally or across remote machines via SSH. Users can manage integrations, review diffs, and handle pull requests from a unified interface.",
+        "benefits": "Enables parallel execution of multiple coding agents without managing multiple terminal windows. Isolates each agent securely within dedicated Git worktrees and branches.",
+        "install": "Acquire the application installer from the official GitHub releases page or repository. Follow platform-specific instructions for macOS, Windows, or Linux to complete setup.",
+        "limitations": "Agent CLIs may transmit code, prompts, and context to their respective third-party providers depending on the configuration selected."
+      },
+      "fr": {
+        "title": "Télécharger emdash & Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez emdash pour exécuter des agents de codage en parallèle dans des worktrees Git isolés localement ou via SSH. Guide de l'application open-source.",
+        "keyword": "application de bureau emdash",
+        "summary": "Emdash Classic est une application de bureau open-source conçue pour exécuter plusieurs agents de codage en parallèle. Elle isole chaque agent dans des worktrees et des branches Git distincts, que ce soit localement ou sur des machines distantes via SSH. Les utilisateurs peuvent examiner les différences et gérer les demandes de tirage depuis une interface unique.",
+        "benefits": "Permet l'exécution simultanée de plusieurs agents de codage sans jongler avec les terminaux. Isole chaque agent dans son propre worktree et sa propre branche Git.",
+        "install": "Récupérez le programme d'installation de l'application depuis la page officielle des versions GitHub. Suivez les instructions spécifiques à votre système d'exploitation pour terminer l'installation.",
+        "limitations": "Les agents CLI peuvent envoyer du code et des invites à leurs propres fournisseurs selon le service choisi."
+      },
+      "ar": {
+        "title": "تحميل emdash ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل emdash لتشغيل وكلاء الترميز بشكل متوازٍ داخل مساحات عمل Git معزولة محلياً أو عبر SSH. دليل تطبيق سطح المكتب مفتوح المصدر.",
+        "keyword": "تطبيق سطح المكتب emdash",
+        "summary": "إيمداش كلاسيك هو تطبيق سطح مكتب مفتوح المصدر مصمم لتشغيل وكلاء ترميز متعددين بالتوازي. يقوم بعزل كل وكيل داخل مساحات عمل وفروع Git مستقلة، سواء محلياً أو عبر أجهزة بعيدة باستخدام SSH. يمكن للمستخدمين مراجعة التغييرات وإدارة طلبات السحب من واجهة موحدة.",
+        "benefits": "يسهل التنفيذ المتوازي لوكلاء الترميز المتعددين دون الحاجة لإدارة نوافذ طرفية متعددة. يعزل كل وكيل داخل مساحة عمل وفروع Git مخصصة.",
+        "install": "احصل على مثبت التطبيق من صفحة إصدارات GitHub الرسمية. اتبع الإرشادات الخاصة بمنصتك لإتمام عملية التثبيت.",
+        "limitations": "قد تقوم واجهات أوامر الوكلاء بإرسال التعليمات البرمجية والسياق إلى موفري خدماتهم الخارجيين بناءً على الاختيار."
+      }
+    }
+  },
+  {
+    "id": "agentrq/agentrq",
+    "slug": "agentrq",
+    "name": "agentrq",
+    "description": "AgentRQ: Human-in-loop realtime conversational task manager for AI Agents. Self-hosted! Control your own agents from wherever you want Mobile, Web, Desktop. Designed to work well with your own Claude subscriptions and any harness with ACP support.",
+    "stars": 1199,
+    "last_release": "2026-11-28T19:52:24Z",
+    "last_push": "2026-11-29T01:44:23Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "AgentRQ-0.19.16-arm64.AppImage",
+      "AgentRQ-0.19.16-arm64.dmg",
+      "AgentRQ-0.19.16-x64.dmg",
+      "AgentRQ-0.19.16.AppImage",
+      "agentrq-desktop_0.19.16_amd64.deb",
+      "agentrq-desktop_0.19.16_arm64.deb",
+      "AgentRQ-Setup-0.19.16.exe",
+      "agentrqd_windows_amd64.exe"
+    ],
+    "repo_url": "https://github.com/agentrq/agentrq",
+    "release_url": "https://github.com/agentrq/agentrq/releases/tag/v0.19.16",
+    "topics": [
+      "a2ui",
+      "acp-client",
+      "acp-gateway",
+      "agentic-ai",
+      "agentic-workflow",
+      "agents",
+      "ai-memory",
+      "claude-code",
+      "claude-plugin",
+      "dsh-plugin",
+      "gemini-cli-extension",
+      "hermes-agent",
+      "mcp",
+      "mcp-memory",
+      "mcp-server",
+      "mcp-skills",
+      "opencode",
+      "task",
+      "task-manager",
+      "task-scheduler"
+    ],
+    "category": "Creative",
+    "score": 73.496,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/agentrq/agentrq/main/.claude-plugin/icon.png",
+    "copy": {
+      "en": {
+        "title": "agentrq Download & Desktop Guide | NEXDO",
+        "meta_description": "Download agentrq for desktop. Human-in-loop realtime conversational task manager for AI agents with self-hosted options.",
+        "keyword": "agentrq desktop download",
+        "summary": "AgentRQ is a self-hosted, human-in-loop realtime conversational task manager designed for AI agents. It functions as a shared workspace utilizing the Model Context Protocol to coordinate tasks between users and AI models like Claude. Users can track agent workflows, manage visual task boards, and review tool call histories.",
+        "benefits": "Enables synchronized real-time collaboration between human operators and AI agents across a unified workspace. Features built-in task scheduling, event-driven workflows, and comprehensive tool call history tracking.",
+        "install": "Obtain the official installer or package directly from the verified GitHub repository releases page. Select the correct desktop executable or package matching your operating system architecture to begin setup.",
+        "limitations": "Requires self-hosting setup and compatibility with supported harness environments or AI subscriptions such as Claude."
+      },
+      "fr": {
+        "title": "Télécharger agentrq et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez agentrq pour le bureau. Gestionnaire de tâches conversationnel en temps réel avec humain dans la boucle pour agents IA.",
+        "keyword": "agentrq telecharger bureau",
+        "summary": "AgentRQ est un gestionnaire de tâches conversationnel auto-hébergé en temps réel conçu pour les agents IA. Il sert d'espace de travail partagé utilisant le Model Context Protocol pour coordonner les tâches entre les utilisateurs et les modèles d'IA comme Claude. Les utilisateurs peuvent suivre les flux de travail des agents, gérer des tableaux de tâches visuels et examiner l'historique des appels d'outils.",
+        "benefits": "Permet une collaboration synchronisée en temps réel entre les opérateurs humains et les agents IA dans un espace de travail unifié. Comprend la planification des tâches intégrée, des flux de travail basés sur des événements et un suivi complet de l'historique des appels d'outils.",
+        "install": "Procurez-vous le programme d'installation ou le paquet officiel directement depuis la page des versions du dépôt GitHub vérifié. Sélectionnez l'exécutable de bureau ou le paquet correspondant à l'architecture de votre système d'exploitation pour lancer l'installation.",
+        "limitations": "Nécessite une configuration d'auto-hébergement et une compatibilité avec les environnements compatibles ou les abonnements IA tels que Claude."
+      },
+      "ar": {
+        "title": "تنزيل agentrq ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل agentrq لسطح المكتب. مدير مهام محادثة في الوقت الفعلي يتضمن التدخل البشري لوكلاء الذكاء الاصطناعي.",
+        "keyword": "تحميل agentrq سطح المكتب",
+        "summary": "AgentRQ هو مدير مهام محادثة ذاتي الاستضافة في الوقت الفعلي للوكلاء الذكاء الاصطناعي. يعمل مساحة عمل مشتركة تستخدم بروتوكول سياق النموذج لتنسيق المهام بين المستخدمين ونماذج الذكاء الاصطناعي مثل Claude. يمكن للمستخدمين تتبع تدفقات عمل الوكلاء، وإدارة لوحات المهام المرئية، ومراجعة سجلات استدعاء الأدوات.",
+        "benefits": "يتيح تعاوناً متزامناً في الوقت الفعلي بين المشغلين البشر ووكلاء الذكاء الاصطناعي عبر مساحة عمل موحدة. يتضمن جدولة المهام المدمجة، وتدفقات العمل المستندة إلى الأحداث، وتتبعاً شاملاً لتاريخ استدعاء الأدوات.",
+        "install": "احصل على مثبت أو حزمة التطبيق الرسمية مباشرة من صفحة الإصدارات في مستودع GitHub التحقق منه. حدد ملف التنفيذ أو الحزمة المناسبة لسطح المكتب والمتوافقة مع بنية نظام تشغيلك لبدء الإعداد.",
+        "limitations": "يتطلب إعداد استضافة ذاتية والتوافق مع بيئات العمل مدعومة أو اشتراكات الذكاء الاصطناعي مثل Claude."
+      }
+    }
+  },
+  {
+    "id": "fif7y/dimble",
+    "slug": "dimble",
+    "name": "dimble",
+    "description": "A calm menu bar, done the native way. Hides the icons you don't need until you do.",
+    "stars": 1380,
+    "last_release": "2026-11-27T16:52:20Z",
+    "last_push": "2026-11-29T02:57:07Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "Dimble-0.4.1.dmg"
+    ],
+    "repo_url": "https://github.com/fif7y/dimble",
+    "release_url": "https://github.com/fif7y/dimble/releases/tag/v0.4.1",
+    "topics": [
+      "bartender-alternative",
+      "ice-alternative",
+      "macos",
+      "macos-app",
+      "menu-bar",
+      "menu-bar-manager",
+      "menubar",
+      "menubar-app",
+      "status-bar",
+      "statusbar",
+      "swift",
+      "swiftui",
+      "utility"
+    ],
+    "category": "Developer",
+    "score": 73.179,
+    "trends": [],
+    "selected_date": "2026-11-29",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/fif7y/dimble/main/docs/assets/app-icon.svg",
+    "copy": {
+      "en": {
+        "title": "Dimble Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Dimble for macOS to manage menu bar icons. Open source GPL-3.0 utility with layout editor and native hiding options.",
+        "keyword": "Dimble macOS menu bar manager",
+        "summary": "Dimble is a menu bar manager designed for macOS 27 or later that hides unnecessary menu bar icons until requested. It features a native layout editor to organize items into visible, hidden, and always hidden sections. The software is distributed under the GPL-3.0 license and operates without accounts or analytics.",
+        "benefits": "It keeps active items accessible while reducing visual clutter in the macOS menu bar. Users can reveal hidden elements through hovers, clicks, or keyboard shortcuts.",
+        "install": "Download the Dimble-0.4.1.dmg asset directly from the official GitHub releases page. Ensure your system meets the requirement of running macOS 27 or later before installation.",
+        "limitations": "Certain system icons such as the Clock and Control Center are protected by macOS and appear locked within the layout editor."
+      },
+      "fr": {
+        "title": "Dimble Téléchargement et Guide macOS | NEXDO",
+        "meta_description": "Téléchargez Dimble pour macOS afin de gérer les icônes de la barre des menus. Utilitaire open source GPL-3.0 avec éditeur de disposition.",
+        "keyword": "Dimble gestionnaire barre des menus macOS",
+        "summary": "Dimble est un gestionnaire de barre des menus pour macOS 27 ou version ultérieure qui masque les icônes superflues jusqu'à ce que vous en ayez besoin. Il intègre un éditeur de disposition pour organiser les éléments en sections visibles, masquées ou toujours masquées. Ce logiciel est distribué sous licence GPL-3.0 sans collecte de données analytiques.",
+        "benefits": "Il permet de nettoyer l'interface de la barre des menus tout en gardant un accès rapide aux fonctions essentielles. Les icônes cachées peuvent être affichées au survol, par un clic ou via des raccourcis.",
+        "install": "Téléchargez le fichier Dimble-0.4.1.dmg depuis la page officielle des versions sur GitHub. Vérifiez que votre ordinateur exécute macOS 27 ou une version plus récente.",
+        "limitations": "Certains éléments protégés par le système, comme l'Horloge et le Centre de contrôle, restent verrouillés dans l'éditeur de disposition."
+      },
+      "ar": {
+        "title": "تحميل برنامج Dimble ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Dimble لنظام macOS لإدارة أيقونات شريط القوائم. أداة مفتوحة المصدر برخصة GPL-3.0 مع محرر تخطيط.",
+        "keyword": "Dimble مدير شريط القوائم macOS",
+        "summary": "برنامج Dimble هو مدير لشريط القوائم لنظام macOS 27 أو الأحدث يقوم بإخفاء أيقونات شريط القوائم غير الضرورية حتى تحتاج إليها. يتضمن محرر تخطيط لتنظيم العناصر في أقسام مرئية ومخفية ومخفية دائماً. يتم توزيع البرنامج بموجب ترخيص GPL-3.0 دون حسابات أو تتبع للتحليلات.",
+        "benefits": "يساعد في تقليل الفوضى البصرية في شريط القوائم مع إبقاء العناصر النشطة في متناول اليد. يمكن للمستخدمين إظهار العناصر المخفية من خلال التمرير أو النقر أو اختصارات لوحة المفاتيح.",
+        "install": "قم بتنزيل ملف Dimble-0.4.1.dmg مباشرة من صفحة الإصدارات الرسمية على GitHub. تأكد من أن جهازك يعمل بنظام macOS 27 أو أحدث قبل التثبيت.",
+        "limitations": "بعض أيقونات النظام مثل الساعة ومركز التحكم محمية بواسطة نظام macOS وتظهر مقفلة داخل محرر التخطيط."
+      }
+    }
   }
 ]
