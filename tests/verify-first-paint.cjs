@@ -5,19 +5,24 @@ const assert=require('node:assert/strict');
   const context=await browser.newContext({viewport:{width,height:850},reducedMotion:'reduce'});
   await context.addInitScript(t=>localStorage.setItem('nexdo-theme',t),theme);
   const page=await context.newPage();
+  let release,gate;
   await page.route('**/*',async r=>{
    const u=new URL(r.request().url());
    if(u.hostname!=='127.0.0.1')return r.abort();
-   if(u.pathname.includes('nexdo-critical-ui-'))await new Promise(resolve=>setTimeout(resolve,650));
+   if(u.pathname.includes('nexdo-critical-ui-'))await gate;
    return r.continue();
   });
   for(const path of ['/','/fr/mobile/','/ar/games/','/apps/blender/','/blog/']){
+   gate=new Promise(resolve=>{release=resolve;});
    await page.goto('http://127.0.0.1:8765'+path,{waitUntil:'commit'});
    await page.locator('html.nexdo-ui-pending').waitFor({state:'attached',timeout:5000});
    assert.equal(await page.locator('html').getAttribute('data-theme'),theme);
    await page.locator('.header').waitFor({state:'attached'});
-   const during=await page.locator('.header :is(.nav,.v-head)').evaluate(e=>getComputedStyle(e).visibility);
-   assert.equal(during,'hidden','Legacy navigation visible before final UI: '+path);
+   try{
+    const during=await page.locator('.header :is(.nav,.v-head)').evaluate(e=>({visibility:getComputedStyle(e).visibility,pending:document.documentElement.classList.contains('nexdo-ui-pending')}));
+    assert.equal(during.pending,true,'Guard released before critical bundle: '+path);
+    assert.equal(during.visibility,'hidden','Legacy navigation visible before final UI: '+path);
+   }finally{release();}
    await page.locator('html.nexdo-ui-pending').waitFor({state:'detached',timeout:6000});
    await page.locator('.header .nexdo-theme-toggle').waitFor({state:'visible'});
    assert.equal(await page.locator('.nexdo-global-links a[href$="/blog/"]').count(),1);

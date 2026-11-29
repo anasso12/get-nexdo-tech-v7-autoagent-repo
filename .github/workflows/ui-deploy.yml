@@ -117,6 +117,7 @@ jobs:
         run: |
           python auto_agent/first_paint.py
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-first-paint.cjs
+          NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-hero-rotation.cjs
       - name: Verify localized blog magazine
         run: NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-blog-magazine.cjs
       - name: Deploy existing nexdo Worker assets
