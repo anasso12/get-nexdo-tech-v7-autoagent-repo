@@ -18,7 +18,30 @@
       "category": "MCP server",
       "kind": "mcp",
       "discovered_at": "2026-11-29",
-      "score": 90
+      "score": 90,
+      "copy": {
+        "en": {
+          "title": "io.github.j0hanz/filesystem-mcp",
+          "meta_description": "Discover io.github.j0hanz/filesystem-mcp, a filesystem MCP server that enables LLMs to read, write, search, diff, patch, and manage local files.",
+          "summary": "io.github.j0hanz/filesystem-mcp is a filesystem Model Context Protocol server listed in the official registry. It is designed to enable large language models to interact with local files.",
+          "why": "This tool provides specific capabilities for LLMs to read, write, search, diff, patch, and manage local files. It integrates directly through the MCP setup structure.",
+          "caution": "Review the setup documentation carefully to ensure proper platform compatibility and understand the local file access permissions required for operation."
+        },
+        "fr": {
+          "title": "io.github.j0hanz/filesystem-mcp",
+          "meta_description": "Découvrez io.github.j0hanz/filesystem-mcp, un serveur MCP de système de fichiers permettant aux LLM de lire, écrire, rechercher, patcher et gérer des fichiers locaux.",
+          "summary": "io.github.j0hanz/filesystem-mcp est un serveur MCP de système de fichiers répertorié dans le registre officiel. Il permet aux grands modèles de langage d'interagir avec les fichiers locaux.",
+          "why": "Cet outil offre des fonctionnalités spécifiques pour permettre aux LLM de lire, écrire, rechercher, comparer, patcher et gérer des fichiers locaux. Il s'intègre via la configuration MCP.",
+          "caution": "Examinez attentivement la documentation de configuration pour vérifier la compatibilité des plateformes et comprendre les autorisations d'accès aux fichiers locaux requises."
+        },
+        "ar": {
+          "title": "io.github.j0hanz/filesystem-mcp",
+          "meta_description": "تعرف على io.github.j0hanz/filesystem-mcp، خادم نظام ملفات يمكن نماذج اللغة الكبيرة من قراءة وكتابة والبحث في الملفات المحلية وإدارتها.",
+          "summary": "يُعد io.github.j0hanz/filesystem-mcp خادم نظام ملفات مدرجاً في السجل الرسمي لبروتوكول سياق النموذج. وهو مصمم تمكين نماذج اللغة الكبيرة من التفاعل مع الملفات المحلية.",
+          "why": "يوفر هذه الأداة إمكانات محددة تتيح لنماذج اللغة قراءة الملفات، وكتابتها، والبحث فيها، وإنشاء فروقها، وتصحيحها، وإدارتها. يتكامل هذا الخادم من خلال هيكل إعداد بروتوكول السياق.",
+          "caution": "راجع وثائق الإعداد بعناية لضمان توافق النظام الأساسي المناسب وفهم أذونات الوصول إلى الملفات المحلية المطلوبة للتشغيل."
+        }
+      }
     },
     {
       "id": "mcp-registry-io.github.automations-project/airtable-user-mcp",
@@ -36,7 +59,30 @@
       "category": "MCP server",
       "kind": "mcp",
       "discovered_at": "2026-11-29",
-      "score": 90
+      "score": 90,
+      "copy": {
+        "en": {
+          "title": "io.github.Automations-Project/airtable-user-mcp",
+          "meta_description": "Explore io.github.Automations-Project/airtable-user-mcp on the official MCP registry to manage Airtable bases, schemas, and fields.",
+          "summary": "This Model Context Protocol server helps users interact with Airtable bases. It facilitates managing schemas, field operations, views, and formula validation.",
+          "why": "It provides structured integration capabilities for managing Airtable resources directly through supported protocol interfaces. Users can streamline database interactions such as schema adjustments and field management.",
+          "caution": "Compatibility depends on your specific protocol client setup and environment configuration. Ensure you review the required permissions and integration parameters before deployment."
+        },
+        "fr": {
+          "title": "io.github.Automations-Project/airtable-user-mcp",
+          "meta_description": "Découvrez io.github.Automations-Project/airtable-user-mcp sur le registre officiel MCP pour gérer vos bases et schémas Airtable.",
+          "summary": "Ce serveur Model Context Protocol permet d'interagir avec les bases Airtable. Il facilite la gestion des schémas, des champs, des vues et de la validation des formules.",
+          "why": "Il offre des fonctionnalités d'intégration structurées pour gérer les ressources Airtable directement via les interfaces de protocole compatibles. Les utilisateurs peuvent ainsi optimiser les interactions avec leurs bases de données.",
+          "caution": "La compatibilité dépend de votre configuration client et de votre environnement. Vérifiez les paramètres d'intégration et les autorisations requises avant toute utilisation."
+        },
+        "ar": {
+          "title": "io.github.Automations-Project/airtable-user-mcp",
+          "meta_description": "استكشف io.github.Automations-Project/airtable-user-mcp على سجل MCP الرسمي لإدارة قواعد بيانات ومخططات Airtable.",
+          "summary": "يساعد خادم بروتوكول سياق النموذج هذا المستخدمين في التعامل مع قواعد بيانات Airtable. ويسهل إدارة المخططات وعمليات الحقول والتحقق من الصيغ.",
+          "why": "يوفر إمكانيات تكامل منظمة لإدارة موارد Airtable مباشرة عبر واجهات البروتوكول المدعومة. يمكن للمستخدمين تبسيط تفاعلات قواعد البيانات مثل تعديلات المخططات وإدارة الحقول.",
+          "caution": "يعتمد التوافق على إعدادات العميل المحددة وتكوين البيئة الخاصة بك. تأكد من مراجعة الصلاحيات المطلوبة ومعلمات التكامل قبل نشر الخدمة."
+        }
+      }
     },
     {
       "id": "mcp-registry-io.github.didroai/sap-ui-automation",
@@ -54,7 +100,30 @@
       "category": "MCP server",
       "kind": "mcp",
       "discovered_at": "2026-11-29",
-      "score": 90
+      "score": 90,
+      "copy": {
+        "en": {
+          "title": "io.github.DidroAI/sap-ui-automation",
+          "meta_description": "Explore io.github.DidroAI/sap-ui-automation to enable MCP agents to view and drive SAP GUI, Web GUI, and Fiori screens.",
+          "summary": "io.github.DidroAI/sap-ui-automation is an MCP server listed on the Official MCP Registry. It enables agents to view and drive SAP GUI, Web GUI, and Fiori screens with configurable write approvals.",
+          "why": "This tool provides integration capabilities for agents to interact with multiple SAP interfaces. It includes configurable write approvals to help manage actions performed on the target screens.",
+          "caution": "Review the setup instructions thoroughly and verify compatibility with your specific MCP environment and target SAP configurations before deployment."
+        },
+        "fr": {
+          "title": "io.github.DidroAI/sap-ui-automation",
+          "meta_description": "Découvrez io.github.DidroAI/sap-ui-automation pour permettre aux agents MCP d'afficher et de piloter les écrans SAP GUI, Web GUI et Fiori.",
+          "summary": "io.github.DidroAI/sap-ui-automation est un serveur MCP répertorié sur le registre officiel MCP. Il permet aux agents de visualiser et de piloter les écrans SAP GUI, Web GUI et Fiori avec des approbations d'écriture configurables.",
+          "why": "Cet outil offre des capacités d'intégration permettant aux agents d'interagir avec plusieurs interfaces SAP. Il intègre des approbations d'écriture configurables pour aider à gérer les actions exécutées sur les écrans cibles.",
+          "caution": "Examinez attentivement les instructions d'installation et vérifiez la compatibilité avec votre environnement MCP spécifique et vos configurations SAP cibles avant le déploiement."
+        },
+        "ar": {
+          "title": "io.github.DidroAI/sap-ui-automation",
+          "meta_description": "استكشف io تمكين وكلات MCP من عرض والتحكم في شاشات SAP GUI و Web GUI و Fiori.",
+          "summary": "يُعد io.github.DidroAI/sap-ui-automation خادم MCP مدرجاً في سجل MCP الرسمي. يتيح للوكلات عرض والتحكم في شاشات SAP GUI و Web GUI و Fiori مع موافقات كتابة قابلة للتكوين.",
+          "why": "يوفر هذه الأداة إمكانيات تكامل تتيح للوكلات التفاعل مع واجهات SAP متعددة. يتضمن موافقات كتابة قابلة للتكوين للمساعدة في إدارة الإجراءات التي يتم تنفيذها على الشاشات المستهدفة.",
+          "caution": "راجع تعليمات الإعداد بدقة وتأكد من التوافق مع بيئة MCP الخاصة بك وتكوينات SAP المستهدفة قبل بدء النشر."
+        }
+      }
     },
     {
       "id": "github-1224172037",
@@ -75,7 +144,30 @@
       "discovered_at": "2026-11-29",
       "kind": "mcp",
       "stars": 31775,
-      "score": 4.502099226815287
+      "score": 4.502099226815287,
+      "copy": {
+        "en": {
+          "title": "dbx",
+          "meta_description": "Explore dbx, a lightweight cross-platform database client supporting over 100 database systems with built-in AI, CLI, desktop, and Docker options.",
+          "summary": "dbx is a lightweight cross-platform database client designed to connect with over 100 database systems, including MySQL, PostgreSQL, SQLite, and MongoDB. It offers multiple deployment options such as desktop application, Docker, CLI, and includes built-in AI and MCP server capabilities.",
+          "why": "This tool provides broad compatibility across numerous database types within a single client interface. It accommodates varied workflows by offering desktop, Docker, and command-line access methods.",
+          "caution": "Ensure your environment meets the setup requirements for Docker or desktop operation, and review system permissions or resource usage when connecting to external databases."
+        },
+        "fr": {
+          "title": "dbx",
+          "meta_description": "Découvrez dbx, un client de base de données multiplateforme léger prenant en charge plus de 100 systèmes avec IA et options de déploiement.",
+          "summary": "dbx est un client de base de données multiplateforme léger conçu pour se connecter à plus de 100 systèmes de bases de données, notamment MySQL, PostgreSQL, SQLite et MongoDB. Il propose plusieurs options de déploiement telles que l'application de bureau, Docker, une interface en ligne de commande et intègre des fonctionnalités d'IA et de serveur MCP.",
+          "why": "Cet outil offre une vaste compatibilité avec de nombreux types de bases de données au sein d'une interface unique. Il s'adapte à divers flux de travail en proposant des modes d'accès de bureau, Docker et en ligne de commande.",
+          "caution": "Assurez-vous que votre environnement répond aux exigences de configuration pour Docker ou le fonctionnement sur bureau, et vérifiez les autorisations requises lors de la connexion à des bases de données."
+        },
+        "ar": {
+          "title": "dbx",
+          "meta_description": "تعرف على dbx، عميل قاعدة بيانات خفيف الوزن ومتعدد منصات التشغيل يدعم أكثر من 100 نظام قواعد بيانات مع أدوات ذكاء اصطناعي.",
+          "summary": "يعتبر dbx عميل قاعدة بيانات خفيف الوزن ومتعدد المنصات مصمم للاتصال بأكثر من 100 نظام قواعد بيانات، بما في ذلك MySQL وPostgreSQL وSQLite وMongoDB. ويوفر خيارات نشر متعددة تشمل سطح المكتب، وDocker، وواجهة سطر الأوامر، بالإضافة إلى ميزات الذكاء الاصطناعي وخادم MCP المدمج.",
+          "why": "يوفر هذا التطبيق توافقًا واسعًا عبر العديد من أنواع قواعد البيانات ضمن واجهة عميل واحدة، ويلائم مختلف سير العمل عبر توفير طرق وصول متعددة.",
+          "caution": "تأكد من أن بيئتك تلبي متطلبات الإعداد لتشغيل Docker أو سطح المكتب، وقم بمراجعة أذونات النظام واستخدام الموارد عند الاتصال بقواعد البيانات الخارجية."
+        }
+      }
     },
     {
       "id": "github-960665821",
@@ -96,7 +188,30 @@
       "discovered_at": "2026-11-29",
       "kind": "mcp",
       "stars": 17753,
-      "score": 4.249296215544277
+      "score": 4.249296215544277,
+      "copy": {
+        "en": {
+          "title": "mcp-for-beginners",
+          "meta_description": "Explore the mcp-for-beginners open-source curriculum to learn Model Context Protocol fundamentals using .NET, Java, TypeScript, and Python examples.",
+          "summary": "This repository provides an educational curriculum focused on the basics of the Model Context Protocol. It includes practical examples across multiple programming languages to assist developers in building AI workflows.",
+          "why": "The project offers structured learning materials for developers interested in service orchestration and modular AI integration. It covers essential techniques for setting up sessions and managing secure workflows.",
+          "caution": "This is a technical developer resource hosted on GitHub; ensure your local development environment meets the specific language requirements and dependencies before attempting to run the provided code."
+        },
+        "fr": {
+          "title": "mcp-for-beginners",
+          "meta_description": "Découvrez le programme mcp-for-beginners pour apprendre les bases du protocole MCP avec des exemples en .NET, Java, TypeScript et Python.",
+          "summary": "Ce dépôt propose un programme éducatif axé sur les fondamentaux du Model Context Protocol. Il contient des exemples pratiques dans divers langages de programmation pour aider les développeurs à concevoir des flux de travail IA.",
+          "why": "Le projet fournit des ressources structurées pour les développeurs souhaitant intégrer l'orchestration de services et des architectures modulaires. Il détaille les techniques nécessaires à la configuration des sessions et à la sécurisation des flux.",
+          "caution": "Il s'agit d'une ressource technique hébergée sur GitHub ; assurez-vous que votre environnement de développement local répond aux exigences spécifiques des langages et aux dépendances avant d'exécuter le code fourni."
+        },
+        "ar": {
+          "title": "mcp-for-beginners",
+          "meta_description": "استكشف منهج mcp-for-beginners لتعلم أساسيات بروتوكول سياق النموذج باستخدام أمثلة برمجية بلغات .NET وJava وTypeScript وPython.",
+          "summary": "يقدم هذا المستودع منهجاً تعليمياً يركز على أساسيات بروتوكول سياق النموذج (MCP). يتضمن أمثلة عملية عبر لغات برمجة متعددة لمساعدة المطورين في بناء سير عمل الذكاء الاصطناعي.",
+          "why": "يوفر المشروع مواد تعليمية منظمة للمطورين المهتمين بتنسيق الخدمات وتكامل الذكاء الاصطناعي المعياري. يغطي المنهج التقنيات الأساسية لإعداد الجلسات وإدارة سير العمل بشكل آمن.",
+          "caution": "هذا المورد مخصص للمطورين ومستضاف على منصة GitHub؛ تأكد من أن بيئة التطوير المحلية لديك تلبي متطلبات اللغات والتبعيات المحددة قبل محاولة تشغيل الكود البرمجي المقدم."
+        }
+      }
     },
     {
       "id": "github-950564038",
@@ -117,7 +232,30 @@
       "discovered_at": "2026-11-29",
       "kind": "mcp",
       "stars": 16262,
-      "score": 4.211200662000257
+      "score": 4.211200662000257,
+      "copy": {
+        "en": {
+          "title": "unity-mcp",
+          "meta_description": "Connect your AI assistant to the Unity Editor using unity-mcp. Manage assets, control scenes, and automate development tasks via the MCP protocol.",
+          "summary": "unity-mcp is a bridge designed to link AI assistants with the Unity Editor environment. It provides a framework for LLMs to interact with project assets and automate specific development workflows.",
+          "why": "This tool enables AI models to perform tasks like scene management and script editing directly within Unity. It serves as an integration layer for developers looking to incorporate LLM assistance into their Unity project management.",
+          "caution": "This is a technical integration requiring manual setup via GitHub; ensure you review the repository documentation for compatibility and security permissions before granting AI access to your project files."
+        },
+        "fr": {
+          "title": "unity-mcp",
+          "meta_description": "Connectez votre assistant IA à l'éditeur Unity avec unity-mcp. Gérez vos ressources et automatisez vos tâches de développement via le protocole MCP.",
+          "summary": "unity-mcp est une passerelle conçue pour relier les assistants IA à l'environnement de l'éditeur Unity. Il fournit un cadre permettant aux modèles de langage d'interagir avec les ressources du projet et d'automatiser certains flux de travail.",
+          "why": "Cet outil permet aux modèles d'IA d'effectuer des tâches telles que la gestion de scènes et l'édition de scripts directement dans Unity. Il sert de couche d'intégration pour les développeurs souhaitant incorporer l'assistance LLM dans la gestion de leurs projets.",
+          "caution": "Il s'agit d'une intégration technique nécessitant une configuration manuelle via GitHub ; veuillez consulter la documentation du dépôt pour vérifier la compatibilité et les autorisations de sécurité avant d'accorder à l'IA l'accès à vos fichiers de projet."
+        },
+        "ar": {
+          "title": "unity-mcp",
+          "meta_description": "اربط مساعد الذكاء الاصطناعي الخاص بك بمحرر Unity باستخدام unity-mcp. قم بإدارة الأصول وأتمتة مهام التطوير عبر بروتوكول MCP.",
+          "summary": "يعد unity-mcp جسراً مصمماً لربط مساعدي الذكاء الاصطناعي ببيئة محرر Unity. يوفر إطار عمل لنماذج اللغة للتفاعل مع أصول المشروع وأتمتة سير عمل التطوير.",
+          "why": "تتيح هذه الأداة لنماذج الذكاء الاصطناعي تنفيذ مهام مثل إدارة المشاهد وتحرير النصوص البرمجية مباشرة داخل Unity. تعمل كطبقة تكامل للمطورين الذين يتطلعون إلى دمج مساعدة الذكاء الاصطناعي في إدارة مشاريعهم.",
+          "caution": "هذا تكامل تقني يتطلب إعداداً يدوياً عبر GitHub؛ تأكد من مراجعة وثائق المستودع للتحقق من التوافق وأذونات الأمان قبل منح الذكاء الاصطناعي حق الوصول إلى ملفات مشروعك."
+        }
+      }
     },
     {
       "id": "github-77145066",
@@ -138,7 +276,30 @@
       "discovered_at": "2026-11-29",
       "kind": "mcp",
       "stars": 16209,
-      "score": 4.209783014848515
+      "score": 4.209783014848515,
+      "copy": {
+        "en": {
+          "title": "docker-android",
+          "meta_description": "Explore docker-android, a containerized solution for running Android environments with noVNC, video recording, and MCP server integration.",
+          "summary": "docker-android is a container-based project that facilitates the deployment of Android environments within Docker. It includes support for noVNC, video recording capabilities, and an integrated Model Context Protocol (MCP) server.",
+          "why": "This tool provides a structured way to containerize Android instances for specific development or testing workflows. It incorporates an MCP server, which allows for interaction between the containerized environment and AI-agent frameworks.",
+          "caution": "This project requires technical knowledge of Docker and container orchestration. Users should review the repository documentation for system requirements and be aware that running Android in a container may involve complex permission and resource management."
+        },
+        "fr": {
+          "title": "docker-android",
+          "meta_description": "Découvrez docker-android, une solution conteneurisée pour exécuter des environnements Android avec noVNC, enregistrement vidéo et serveur MCP.",
+          "summary": "docker-android est un projet basé sur des conteneurs qui facilite le déploiement d'environnements Android au sein de Docker. Il inclut la prise en charge de noVNC, des capacités d'enregistrement vidéo et un serveur Model Context Protocol (MCP) intégré.",
+          "why": "Cet outil offre une méthode structurée pour conteneuriser des instances Android destinées à des flux de travail de développement ou de test spécifiques. Il intègre un serveur MCP, permettant l'interaction entre l'environnement conteneurisé et des frameworks d'agents IA.",
+          "caution": "Ce projet nécessite des connaissances techniques en matière de Docker et d'orchestration de conteneurs. Les utilisateurs doivent consulter la documentation du dépôt pour les prérequis système et garder à l'esprit que l'exécution d'Android dans un conteneur peut impliquer une gestion complexe des permissions et des ressources."
+        },
+        "ar": {
+          "title": "docker-android",
+          "meta_description": "اكتشف docker-android، وهو حل حاويات لتشغيل بيئات أندرويد مع دعم noVNC وتسجيل الفيديو وخادم MCP.",
+          "summary": "يعد docker-android مشروعاً يعتمد على الحاويات لتسهيل نشر بيئات أندرويد داخل Docker. يتضمن المشروع دعماً لـ noVNC، وإمكانيات تسجيل الفيديو، وخادم بروتوكول سياق النموذج (MCP) المدمج.",
+          "why": "توفر هذه الأداة طريقة منظمة لاحتواء مثيلات أندرويد ضمن حاويات لسير عمل التطوير أو الاختبار. كما يدمج خادم MCP، مما يسمح بالتفاعل بين البيئة المضمنة وأطر عمل وكلاء الذكاء الاصطناعي.",
+          "caution": "يتطلب هذا المشروع معرفة تقنية بـ Docker وإدارة الحاويات. يجب على المستخدمين مراجعة وثائق المستودع لمعرفة متطلبات النظام، مع العلم أن تشغيل أندرويد داخل حاوية قد يتضمن إدارة معقدة للأذونات والموارد."
+        }
+      }
     },
     {
       "id": "github-1186219527",
@@ -159,7 +320,30 @@
       "discovered_at": "2026-11-29",
       "kind": "mcp",
       "stars": 16022,
-      "score": 4.204743832688799
+      "score": 4.204743832688799,
+      "copy": {
+        "en": {
+          "title": "TREK",
+          "meta_description": "Explore the TREK open-source travel planning tool featuring real-time collaboration, budget tracking, and an integrated MCP server for data connectivity.",
+          "summary": "TREK is an open-source travel planning platform designed for collaborative itinerary management and budget tracking. It functions as a progressive web application that supports offline access and includes an integrated Model Context Protocol server.",
+          "why": "The platform provides a centralized system for organizing travel logistics, including packing lists and journals. Its inclusion of an MCP server allows for potential integration with AI assistants to facilitate data-driven travel planning.",
+          "caution": "As an open-source project, users should review the repository documentation for setup requirements, as this is not a standard consumer app and may require technical configuration for full functionality."
+        },
+        "fr": {
+          "title": "TREK",
+          "meta_description": "Découvrez TREK, un outil open-source de planification de voyage avec gestion budgétaire, collaboration en temps réel et serveur MCP intégré.",
+          "summary": "TREK est une plateforme open-source conçue pour la gestion collaborative d'itinéraires et le suivi des budgets de voyage. Cette application web progressive permet une consultation hors ligne et intègre un serveur conforme au protocole MCP.",
+          "why": "L'outil centralise les aspects logistiques des voyages, tels que les listes de bagages et les journaux de bord. La présence d'un serveur MCP facilite l'interopérabilité avec des systèmes d'IA pour une planification assistée.",
+          "caution": "En tant que projet open-source, cet outil nécessite une configuration technique préalable. Veuillez consulter la documentation sur GitHub pour comprendre les prérequis d'installation et les limitations de compatibilité."
+        },
+        "ar": {
+          "title": "TREK",
+          "meta_description": "استكشف TREK، أداة مفتوحة المصدر لتخطيط الرحلات تتضمن ميزات التعاون، إدارة الميزانية، وخادم MCP مدمج لتنظيم البيانات.",
+          "summary": "تعد TREK منصة مفتوحة المصدر مخصصة لإدارة مسارات الرحلات بشكل تعاوني وتتبع الميزانيات. تعمل الأداة كتطبيق ويب تقدمي يدعم الوصول دون اتصال بالإنترنت وتتضمن خادمًا مدمجًا لبروتوكول سياق النموذج (MCP).",
+          "why": "توفر المنصة نظامًا مركزيًا لتنظيم لوجستيات السفر، بما في ذلك قوائم التعبئة ومذكرات الرحلات. يتيح دمج خادم MCP إمكانية الربط مع أنظمة الذكاء الاصطناعي لتسهيل عملية التخطيط القائمة على البيانات.",
+          "caution": "بما أن هذا المشروع مفتوح المصدر، فإنه يتطلب إعدادًا تقنيًا خاصًا. يرجى مراجعة وثائق المستودع على GitHub لفهم متطلبات التثبيت والتأكد من توافق النظام مع احتياجاتك قبل البدء."
+        }
+      }
     },
     {
       "id": "github-1124295269",
@@ -180,7 +364,30 @@
       "discovered_at": "2026-11-29",
       "kind": "mcp",
       "stars": 14059,
-      "score": 4.147985320683805
+      "score": 4.147985320683805,
+      "copy": {
+        "en": {
+          "title": "QuantDinger",
+          "meta_description": "Explore QuantDinger, an open-source, self-hosted Agentic Trading OS for strategy development, backtesting, and multi-asset execution via MCP.",
+          "summary": "QuantDinger is an open-source, self-hosted platform designed for agentic trading and financial strategy development. It provides a unified stack for research, backtesting, and multi-asset execution.",
+          "why": "The software supports Python-based strategy development and factor discovery for quantitative research. It includes integrated risk controls and monitoring tools within an auditable, self-hosted environment.",
+          "caution": "As a self-hosted technical stack, users must manage their own server infrastructure and security. Ensure you review the codebase for compatibility with your specific trading APIs and understand the risks associated with automated financial execution."
+        },
+        "fr": {
+          "title": "QuantDinger",
+          "meta_description": "Découvrez QuantDinger, un système d'exploitation de trading agentique open-source pour la recherche, le backtesting et l'exécution multi-actifs via MCP.",
+          "summary": "QuantDinger est une plateforme open-source auto-hébergée conçue pour le trading agentique et le développement de stratégies financières. Elle offre une pile complète pour la recherche, le backtesting et l'exécution multi-actifs.",
+          "why": "Le logiciel permet le développement de stratégies en Python et la découverte de facteurs pour la recherche quantitative. Il intègre des outils de contrôle des risques et de surveillance au sein d'un environnement auditable.",
+          "caution": "En tant que solution auto-hébergée, les utilisateurs doivent gérer leur propre infrastructure serveur et leur sécurité. Examinez le code source pour vérifier la compatibilité avec vos API de trading et comprenez les risques liés à l'exécution financière automatisée."
+        },
+        "ar": {
+          "title": "QuantDinger",
+          "meta_description": "اكتشف QuantDinger، نظام تشغيل تداول مفتوح المصدر للبحث والاختبار الخلفي وتنفيذ الأصول المتعددة عبر بروتوكول MCP.",
+          "summary": "QuantDinger عبارة عن منصة مفتوحة المصدر ومستضافة ذاتياً مصممة للتداول المعتمد على الوكلاء وتطوير الاستراتيجيات المالية. توفر المنصة حزمة متكاملة للبحث والاختبار الخلفي وتنفيذ الأصول المتعددة.",
+          "why": "يدعم البرنامج تطوير الاستراتيجيات القائمة على لغة بايثون واكتشاف العوامل للبحث الكمي. كما يتضمن أدوات مدمجة للتحكم في المخاطر والمراقبة ضمن بيئة قابلة للتدقيق.",
+          "caution": "باعتباره نظاماً تقنياً مستضافاً ذاتياً، يجب على المستخدمين إدارة البنية التحتية للخادم والأمان الخاص بهم. تأكد من مراجعة الكود المصدري للتأكد من توافقه مع واجهات برمجة تطبيقات التداول الخاصة بك وفهم المخاطر المرتبطة بالتنفيذ المالي الآلي."
+        }
+      }
     },
     {
       "id": "github-1017550802",
@@ -222,7 +429,30 @@
       "discovered_at": "2026-11-29",
       "kind": "mcp",
       "stars": 13839,
-      "score": 4.141136090120739
+      "score": 4.141136090120739,
+      "copy": {
+        "en": {
+          "title": "typescript-sdk by modelcontextprotocol",
+          "meta_description": "Access the official TypeScript SDK for Model Context Protocol. A technical resource for developers building MCP servers and clients.",
+          "summary": "The typescript-sdk provides a structured framework for developers to implement Model Context Protocol servers and clients using TypeScript. It serves as an official resource for integrating MCP standards into existing development environments.",
+          "why": "This SDK simplifies the implementation of the Model Context Protocol by providing standardized types and communication methods. It is maintained by the modelcontextprotocol organization to ensure alignment with the protocol specifications.",
+          "caution": "This is a developer-focused library requiring technical knowledge of TypeScript and MCP architecture. Ensure your environment meets all dependency requirements before integration."
+        },
+        "fr": {
+          "title": "typescript-sdk par modelcontextprotocol",
+          "meta_description": "Accédez au SDK TypeScript officiel pour le protocole MCP. Une ressource technique pour les développeurs de serveurs et clients MCP.",
+          "summary": "Le typescript-sdk offre un cadre structuré permettant aux développeurs de mettre en œuvre des serveurs et des clients Model Context Protocol en TypeScript. Il constitue une ressource officielle pour intégrer les normes MCP dans vos environnements de développement.",
+          "why": "Ce SDK facilite l'implémentation du protocole MCP en fournissant des types et des méthodes de communication standardisés. Il est maintenu par l'organisation modelcontextprotocol pour garantir la conformité avec les spécifications du protocole.",
+          "caution": "Il s'agit d'une bibliothèque destinée aux développeurs nécessitant des connaissances techniques en TypeScript et en architecture MCP. Vérifiez les dépendances nécessaires avant toute intégration."
+        },
+        "ar": {
+          "title": "typescript-sdk من modelcontextprotocol",
+          "meta_description": "احصل على حزمة تطوير البرمجيات TypeScript الرسمية لبروتوكول MCP. مورد تقني للمطورين لبناء خوادم وعملاء MCP.",
+          "summary": "توفر حزمة typescript-sdk إطار عمل منظم للمطورين لتنفيذ خوادم وعملاء بروتوكول سياق النموذج (MCP) باستخدام TypeScript. تعمل هذه الحزمة كمورد رسمي لدمج معايير MCP في بيئات التطوير الحالية.",
+          "why": "تعمل هذه الحزمة على تبسيط تنفيذ بروتوكول MCP من خلال توفير أنواع وطرق اتصال موحدة. تتم صيانة الحزمة بواسطة منظمة modelcontextprotocol لضمان التوافق مع مواصفات البروتوكول.",
+          "caution": "هذه مكتبة موجهة للمطورين وتتطلب معرفة تقنية بلغة TypeScript وهندسة MCP. تأكد من استيفاء جميع متطلبات التبعية في بيئة عملك قبل البدء في الدمج."
+        }
+      }
     },
     {
       "id": "github-954963562",
@@ -834,7 +1064,20 @@
       "score": 3.666705136119899
     }
   ],
-  "published": [],
-  "failures": {},
+  "published": [
+    "github-1124295269",
+    "github-1186219527",
+    "github-1224172037",
+    "github-77145066",
+    "github-862578138",
+    "github-950564038",
+    "github-960665821",
+    "mcp-registry-io.github.automations-project/airtable-user-mcp",
+    "mcp-registry-io.github.didroai/sap-ui-automation",
+    "mcp-registry-io.github.j0hanz/filesystem-mcp"
+  ],
+  "failures": {
+    "github-1017550802": "Thin or incorrect localized copy en"
+  },
   "source_note": "Multiple public catalogs; canonical publisher verification required; see SOURCE logs"
 }
