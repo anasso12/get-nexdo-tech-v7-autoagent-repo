@@ -234,16 +234,15 @@ if __name__=='__main__':stage()
             except (TypeError,ValueError):continue
             revised=normalize_json(data)
             if revised!=data:node.string=json.dumps(revised,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
-        indexable[canonical]=(file,soup)
+        indexable[canonical]=[(node.get('hreflang'),node.get('href')) for node in soup.head.find_all('link',rel='alternate',hreflang=True)]
         new=str(soup)
         if new!=old:file.write_text(new,encoding='utf-8')
-    for canonical,(file,soup) in indexable.items():
+    for canonical,alternates in indexable.items():
         entry=ET.SubElement(root,q('url'))
         ET.SubElement(entry,q('loc')).text=canonical
         if canonical in lastmod:ET.SubElement(entry,q('lastmod')).text=lastmod[canonical]
         seen=set()
-        for node in soup.head.find_all('link',rel='alternate',hreflang=True):
-            href=node.get('href');lang=node.get('hreflang')
+        for lang,href in alternates:
             if href in indexable and lang and lang not in seen:
                 ET.SubElement(entry,'{'+xhtml+'}link',{'rel':'alternate','hreflang':lang,'href':href})
                 seen.add(lang)
