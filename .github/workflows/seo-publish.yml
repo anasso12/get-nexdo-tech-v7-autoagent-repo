@@ -139,6 +139,7 @@ jobs:
           npm install --prefix /tmp/nexdo-browser --no-save playwright
           /tmp/nexdo-browser/node_modules/.bin/playwright install --with-deps chromium
           python -m http.server 8765 --bind 127.0.0.1 --directory site >/tmp/nexdo-http.log 2>&1 &
+          NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-hero-rotation.cjs
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-card-scroll.cjs
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-signal-strips.cjs
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-faq-consent.cjs

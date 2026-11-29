@@ -885,3 +885,8 @@ html[dir="rtl"] .nexdo-new-badge{letter-spacing:0}
 html body .nexdo-platform-mark.mark-brand-color img{filter:none!important;opacity:1!important;mix-blend-mode:normal!important}
 html[data-theme="dark"] body .nexdo-platform-mark.mark-mono img{filter:invert(1)!important;opacity:1!important}
 html:not([data-theme="dark"]) body .nexdo-platform-mark.mark-mono img{filter:none!important;opacity:1!important}
+
+/* Homepage rotating hero: stable copy dimensions and accessible pause control. */
+html body .hero.nexdo-motion-hero [data-nexdo-hero-rotation] h1{overflow-wrap:break-word;text-wrap:balance}
+html body .nexdo-hero-rotation-control{display:inline-grid;place-items:center;min-width:44px;min-height:44px;padding:0;border:0;background:transparent;color:var(--ink);cursor:pointer;font:600 16px/1 inherit;box-shadow:none}
+html body .nexdo-hero-rotation-control:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:4px}
