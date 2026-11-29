@@ -124,7 +124,7 @@ def route_for(relative):
     if relative.name == "index.html":
         path = relative.parent.as_posix()
         return "/" if path == "." else "/" + path + "/"
-    return "/" + relative.as_posix()
+    return "/" + relative.as_posix().removesuffix(".html")
 
 
 def set_meta(page, key, value):
