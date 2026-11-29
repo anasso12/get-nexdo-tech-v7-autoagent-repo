@@ -50,6 +50,40 @@ ITEMS += [
  ('edge','https://www.google.com/s2/favicons?domain=microsoftedge.microsoft.com&sz=64',('Edge Add-ons','Edge Add-ons','Edge Add-ons'),''),
  ('opera',SI+'opera.svg',('Opera Add-ons','Opera Add-ons','Opera Add-ons'),'mono'),
 ]
+# Original multicolor artwork plus Simple Icons reference brand colors.
+BRAND_ASSETS={
+ "winget": "https://raw.githubusercontent.com/microsoft/winget-cli/master/.github/images/WindowsPackageManager_Assets/UWP/StoreLogo.scale-200_altform-colorful_theme-light.png",
+ "apkpure": "https://www.google.com/s2/favicons?domain=apkpure.com&sz=64",
+ "hf": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+ "steam": "https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=64",
+ "edge": "https://www.google.com/s2/favicons?domain=microsoftedge.microsoft.com&sz=64",
+ "scoop": "https://www.google.com/s2/favicons?domain=scoop.sh&sz=64",
+ "gitlab": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/gitlab/gitlab-original.svg",
+ "chrome": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/chrome/chrome-original.svg",
+ "firefox": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/firefox/firefox-original.svg",
+ "opera": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/opera/opera-original.svg",
+ "wordpress": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/wordpress/wordpress-original.svg",
+ "woocommerce": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/woocommerce/woocommerce-original.svg",
+ "npm": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/npm/npm-original-wordmark.svg",
+ "homebrew": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/homebrew/homebrew-original.svg",
+ "aur": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/archlinux/archlinux-original.svg",
+ "snapcraft": "https://cdn.simpleicons.org/snapcraft/82BEA0",
+ "sourceforge": "https://cdn.simpleicons.org/sourceforge/FF6600",
+ "fdroid": "https://cdn.simpleicons.org/fdroid/1976D2",
+ "appgallery": "https://cdn.simpleicons.org/huawei/FF0000",
+ "amazon": "https://cdn.simpleicons.org/amazon/FF9900",
+ "gog": "https://cdn.simpleicons.org/gogdotcom/86328A",
+ "itch": "https://cdn.simpleicons.org/itchdotio/FA5C5C",
+ "samsung": "https://cdn.simpleicons.org/samsung/1428A0",
+ "lg": "https://cdn.simpleicons.org/lg/A50034",
+ "codecanyon": "https://cdn.simpleicons.org/envato/87E64B",
+ "producthunt": "https://cdn.simpleicons.org/producthunt/DA552F"
+}
+# Authentic monochrome brands keep their black/white treatment for contrast.
+ITEMS += [
+ ('homebrew',BRAND_ASSETS['homebrew'],('Homebrew','Homebrew','Homebrew'),''),
+ ('aur',BRAND_ASSETS['aur'],('Arch AUR','Arch AUR','Arch AUR'),''),
+ ('scoop',BRAND_ASSETS['scoop'],('Scoop','Scoop','Scoop'),'')]
 SYMBOLS={
  'cap':'<svg viewBox="0 0 32 32" fill="currentColor"><path d="M1 11 16 4l15 7-15 7L1 11zm6 5 9 4 9-4v8c-5 4-13 4-18 0zM29 13h2v12h-2z"/></svg>',
  'layers':'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="m16 3 13 7-13 7-13-7zM3 16l13 7 13-7M3 22l13 7 13-7"/></svg>',
@@ -67,8 +101,13 @@ def insert(soup,hero,locale):
         group=soup.new_tag('ul',attrs={'class':'nexdo-platform-marquee-group'})
         if copy:group['aria-hidden']='true'
         for key,src,names,kind in ITEMS:
+            if key in BRAND_ASSETS:
+                src=BRAND_ASSETS[key]
+                kind='brand-color'
+            elif src and kind=='':
+                kind='brand-color'
             li=soup.new_tag('li',attrs={'class':'nexdo-platform-marquee-item'})
-            mark=soup.new_tag('span',attrs={'class':'nexdo-platform-mark mark-'+kind,'aria-hidden':'true'})
+            mark=soup.new_tag('span',attrs={'class':'nexdo-platform-mark mark-'+kind,'data-brand':key,'aria-hidden':'true'})
             if kind in SYMBOLS:
                 mark.append(BeautifulSoup(SYMBOLS[kind],'html.parser').svg)
             else:
