@@ -1,0 +1,50 @@
+name: AppBrain API connection test
+on:
+  push:
+    paths: ['.github/workflows/appbrain-check.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      APPBRAIN_API_KEY: ${{ secrets.APPBRAIN_API_KEY }}
+    steps:
+      - name: Test authenticated demo app and search
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os,json,sys,re
+          from urllib.request import Request,urlopen
+          from urllib.parse import urlencode
+          from urllib.error import HTTPError
+          key=os.environ.get('APPBRAIN_API_KEY','').strip()
+          if not key:
+              sys.exit('APPBRAIN_API_KEY missing')
+          print('Secret configured',flush=True)
+          def call(endpoint, params):
+              try:
+                  url='https://api.appbrain.com/v2/info/'+endpoint+'?'+urlencode(dict(params,apikey=key))
+                  with urlopen(Request(url,headers={'Accept':'application/json','User-Agent':'NEXDO-Catalog/1.0'}),timeout=25) as response:
+                      payload=json.load(response)
+                      print(endpoint,'HTTP',response.status,flush=True)
+                      return payload
+              except HTTPError as e:
+                  sys.exit(endpoint+' HTTP '+str(e.code))
+              except Exception as e:
+                  sys.exit(endpoint+' '+type(e).__name__)
+          demo=call('getapp',{'package':'com.apptornado.dotmatch'})
+          if demo.get('package')!='com.apptornado.dotmatch':
+              sys.exit('Unexpected demo response schema')
+          print('Demo app identity verified; description:',bool(demo.get('description')),'icon:',bool(demo.get('iconUrl')),flush=True)
+          data=call('search',{'query':'Android TV games','platform':'ANDROID','limit':10,'offset':0})
+          apps=data.get('apps')
+          if not isinstance(apps,list):
+              sys.exit('Invalid search response schema')
+          valid=[x for x in apps if isinstance(x,dict) and re.fullmatch(r'[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+',str(x.get('package','')))]
+          print('Search apps:',len(apps),'valid package IDs:',len(valid),'with icons:',sum(bool(x.get('iconUrl')) for x in valid),flush=True)
+          if not valid:sys.exit('Search returned no usable packages')
+          print('APPBRAIN CONNECTION TEST PASSED',flush=True)
+          PY
