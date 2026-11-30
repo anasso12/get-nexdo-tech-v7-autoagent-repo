@@ -227,17 +227,24 @@ def games_candidates(existing):
                         seen.add(x['id']);x['daily_group']='mobile';mobile.append(x)
             if len(mobile)>=40:break
     mobile.sort(key=lambda x:-x['score'])
-    pc=pc_candidates(existing)+web_games(existing)
-    # De-duplicate upstream PC identities before applying the quota.
     from independent_sources import gog_candidates,play_candidates,apkpure_candidates
-    if len(pc)<30:pc+=gog_candidates(existing|{x['id'] for x in pc})
+    from additional_game_sources import xbox_candidates,bazaar_game_seeds
+    from source_discovery import run
+    # Always query all three named PC sources, independently of a source's failure.
+    pc=[]
+    for label,provider in [('Steam',pc_candidates),('Xbox',xbox_candidates),('GOG',gog_candidates),('Web games',web_games)]:
+        batch=run(label,lambda:provider(existing|{x['id'] for x in pc}))
+        pc.extend(batch)
     pc=list({x['id']:x for x in pc}.values())
     for x in pc:x['daily_group']='pc'
-    tv=tv_candidates(existing)
-    # Reserve verified TV identities before filling mobile quota.
+    # Prefer verified Google Play games; Bazaar supplies exact package leads.
+    tv=run('Google Play TV games',lambda:play_candidates(existing,tv=True))
+    seeds=run('Cafe Bazaar game discovery',bazaar_game_seeds)
+    if len(tv)<30 and seeds:
+        tv+=run('Cafe Bazaar via Google Play verification',lambda:play_candidates(existing|{x['id'] for x in tv},tv=True,seed_packages=seeds))
+    if len(tv)<30:tv+=run('Apple TV games',lambda:tv_candidates(existing|{x['id'] for x in tv}))
     tv_ids={x['id'] for x in tv}
     mobile=[x for x in mobile if x['id'] not in tv_ids]
-    if len(tv)<30:tv+=play_candidates(existing|{x['id'] for x in tv},tv=True)
     if len(mobile)<30:mobile+=play_candidates(existing|{x['id'] for x in mobile+tv},kind='games')
     if len(tv)<30:tv+=apkpure_candidates(existing|{x['id'] for x in tv},kind='games',tv=True)
     if len(mobile)<30:mobile+=apkpure_candidates(existing|{x['id'] for x in mobile+tv},kind='games')
@@ -250,7 +257,7 @@ def games_candidates(existing):
     mobile=[x for x in mobile if x['id'] not in tv_ids]
     if len(mobile)<30:mobile+=run('Mobile game catalog fallback',lambda:android_candidates(existing|tv_ids|{x['id'] for x in mobile},kind='games'))
     for x in tv:x['daily_group']='tv'
-    return mobile[:30]+pc[:30]+tv[:30]
+    return mobile[:30]+pc[:90]+list({x['id']:x for x in tv}.values())[:60]
 
 def discover(kind):
     STATE.mkdir(parents=True,exist_ok=True)

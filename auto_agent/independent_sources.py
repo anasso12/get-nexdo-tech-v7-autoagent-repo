@@ -16,7 +16,7 @@ def structured(soup):
     for tag in soup.select('script[type="application/ld+json"]'):
         try:yield from walk(json.loads(tag.string or tag.get_text()))
         except (ValueError,TypeError):continue
-def play_candidates(existing,kind='games',tv=False):
+def play_candidates(existing,kind='games',tv=False,seed_packages=None):
     import verticals as v
     if tv:
         pages=['https://play.google.com/store/apps/collection/promotion_3000e24_androidtv_games_all?hl=en-US','https://play.google.com/store/games?device=tv&hl=en-US']
@@ -26,11 +26,15 @@ def play_candidates(existing,kind='games',tv=False):
         terms=('AI chatbot','AI assistant','AI companion','AI voice assistant') if kind=='mobile' else ('puzzle games','racing games','arcade games')
         pages=['https://play.google.com/store/search?'+urlencode({'q':t,'c':'apps','hl':'en-US'}) for t in terms]
     ids=set();seen=set(existing);out=[]
+    if seed_packages is not None:pages=['https://cafebazaar.ir/game']
     for page in pages:
         try:
-            soup=BeautifulSoup(fetch(page),'html.parser')
-            for a in soup.select('a[href*="/store/apps/details?"]'):
-                ident=parse_qs(urlparse(a['href']).query).get('id',[''])[0]
+            if seed_packages is not None:
+                candidates=seed_packages
+            else:
+                soup=BeautifulSoup(fetch(page),'html.parser')
+                candidates=[parse_qs(urlparse(a['href']).query).get('id',[''])[0] for a in soup.select('a[href*="/store/apps/details?"]')]
+            for ident in candidates:
                 if not re.fullmatch(r'[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+',ident) or ident in ids or 'play-'+ident in seen:continue
                 ids.add(ident)
                 url='https://play.google.com/store/apps/details?'+urlencode({'id':ident,'hl':'en-US','gl':'US'})
@@ -41,7 +45,7 @@ def play_candidates(existing,kind='games',tv=False):
                     name=str(data.get('name') or '').strip();desc=BeautifulSoup(str(data.get('description') or ''),'html.parser').get_text(' ',strip=True)
                     cat=str(data.get('applicationCategory') or '')
                     if kind=='games' and not re.search('game',cat,re.I):continue
-                    if tv and '/store/search?' in page:
+                    if tv and (seed_packages is not None or '/store/search?' in page):
                         # Only accept explicit publisher statements that the app supports TV.
                         # A keyword match in the title, search result or device query alone is insufficient.
                         tv_support=re.search(r'(?:support(?:s|ed)?|compatib(?:le|ility)|works?|play(?:able)?|available|designed|optimized|optimised|built|made|ready|version|enjoy|experience|for)\b[^.!?\n]{0,65}\b(?:Android TV|Google TV|NVIDIA SHIELD TV)\b|\b(?:Android TV|Google TV|NVIDIA SHIELD TV)\b[^.!?\n]{0,65}\b(?:support(?:s|ed)?|compatib(?:le|ility)|version|gamepad|remote control|controller|playable)\b',desc,re.I)
@@ -69,7 +73,7 @@ def play_candidates(existing,kind='games',tv=False):
                         tag=detail.select_one('meta[name="author"]');publisher=tag.get('content','') if tag else ''
                     aid='play-'+ident;seen.add(aid)
                     platform='Android TV' if tv else 'Android'
-                    out.append(dict(id=aid,slug=v.slug(name)+'-'+v.slug(ident),name=name[:85],publisher=publisher[:110],description=desc[:1800],image=im,image_kind='third_party_app_artwork' if fallback else 'official_app_artwork',image_source_url=fallback['source_url'] if fallback else url,url=url,source_url=url,source='Google Play',source_type='google_play',platform=platform,platform_links={'android':url},category=cat,kind=kind,discovered_at=v.DATE,score=85,tv_verified=tv,daily_group='tv' if tv else 'mobile',compatibility_source=page if tv else url))
+                    out.append(dict(id=aid,slug=v.slug(name)+'-'+v.slug(ident),name=name[:85],publisher=publisher[:110],description=desc[:1800],image=im,image_kind='third_party_app_artwork' if fallback else 'official_app_artwork',image_source_url=fallback['source_url'] if fallback else url,url=url,source_url=url,source='Google Play',source_type='google_play',platform=platform,platform_links={'android':url},category=cat,kind=kind,discovered_at=v.DATE,score=85,tv_verified=tv,daily_group='tv' if tv else 'mobile',compatibility_source=(url if seed_packages is not None or '/store/search?' in page else page) if tv else url,discovery_source='Cafe Bazaar' if seed_packages is not None else 'Google Play'))
                     if len(out)>=30:return out
                 except Exception as ex:print('WARN Google Play detail',ident,str(ex)[:120])
         except Exception as ex:print('WARN Google Play collection',str(ex)[:140])

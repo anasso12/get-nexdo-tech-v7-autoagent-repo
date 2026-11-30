@@ -34,7 +34,7 @@ def game_options(a,sites,packages):
         for k,u in KNOWN.get(id,{}).items():out.append((k,u))
         if id in packages and not any(k=='android' for k,u in out):out.append(('android','https://play.google.com/store/apps/details?id='+packages[id]))
         if sites.get(id) and not any(k=='website' for k,u in out):out.append(('website',sites[id]))
-    elif a.get('source_type') in ('steam_store','gog_store'):
+    elif a.get('source_type') in ('steam_store','gog_store','xbox_store'):
         out.append(('publisher',url))
     elif a.get('source_type')=='google_play':
         out.append(('android',url))
@@ -56,8 +56,13 @@ def pc_candidates(existing):
         try:
             search=BeautifulSoup(__import__('independent_sources').fetch('https://store.steampowered.com/search/?maxprice=free&category1=998&supportedlang=english&ndl=1'),'html.parser')
             ids=list(dict.fromkeys(ids+[int(m.group(1)) for a in search.select('a[href*="/app/"]') if (m:=re.search(r'/app/(\d+)',a.get('href','')))]))
+            for page in (2,3,4,5):
+                try:
+                    more=BeautifulSoup(__import__('independent_sources').fetch('https://store.steampowered.com/search/?maxprice=free&category1=998&supportedlang=english&ndl=1&page='+str(page)),'html.parser')
+                    ids=list(dict.fromkeys(ids+[int(m.group(1)) for a in more.select('a[href*="/app/"]') if (m:=re.search(r'/app/(\d+)',a.get('href','')))]))
+                except Exception as exc:print('WARN Steam pagination',page,type(exc).__name__,flush=True)
         except Exception as ex:print('WARN Steam free search',str(ex)[:120])
-        for id in ids[:70]:
+        for id in ids[:160]:
             if 'steam-'+str(id) in existing:continue
             try:
                 d=get('https://store.steampowered.com/api/appdetails?'+urlencode({'appids':id,'cc':'us','l':'english'})).get(str(id),{}).get('data',{})
@@ -70,6 +75,7 @@ def pc_candidates(existing):
                 links={}
                 if str(d.get('website') or '').startswith('https://'):links['website']=d['website']
                 out.append(dict(id='steam-'+str(id),slug=v.slug(name)+'-steam-'+str(id),name=name,publisher=', '.join(d.get('publishers',[])),description=desc,image=d.get('header_image',''),url=url,source_url=url,source='Steam',source_type='steam_store',platform=' / '.join(platforms),platform_links=links,category='PC game',kind='games',discovered_at=v.DATE,chart_rank=None,score=100))
+                if len(out)>=30:break
             except Exception as e:print('WARN Steam game',id,str(e)[:80])
     except Exception as e:print('WARN Steam discovery',str(e)[:100])
     return out
