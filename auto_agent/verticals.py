@@ -278,7 +278,7 @@ def discover(kind):
             options.extend([a for a in merged.values() if daily_group(a)==group])
     else:
         merged={a['id']:a for a in prior.get('queue',[])}
-        merged.update({a['id']:a for a in options[:40]})
+        merged.update({a['id']:a for a in options[:(100 if kind=='tv-apps' else 40)]})
         options=list(merged.values())
     if not options:
         q.write_text(json.dumps({'kind':kind,'date':DATE,'queue':[],'published':prior.get('published',[]),'failures':prior.get('failures',{}),'discovery_error':'No verifiable candidates from configured sources'},ensure_ascii=False,indent=2),encoding='utf-8')
@@ -545,11 +545,16 @@ def publish(kind):
     from game_platforms import daily_group
     groups=('mobile','pc','tv')
     totals={g:sum(a['id'] in daily and daily_group(a)==g for a in hist) for g in groups} if kind=='games' else {}
+    from tv_quota import counts as tv_counts,game_limit,app_limit
+    tv_games,tv_apps=tv_counts(STATE,DATE) if kind in ('games','tv-apps') else (0,0)
+    limits={'mobile':MAX_DAILY,'pc':MAX_DAILY,'tv':game_limit(tv_apps)}
+    target=app_limit(tv_games) if kind=='tv-apps' else MAX_DAILY
+    if kind=='tv-apps':print(f'TV APPS target {target}; verified TV games already published {tv_games}/10',flush=True)
     for app in data['queue']:
         if kind=='games':
             group=daily_group(app)
-            if group not in totals or totals[group]>=MAX_DAILY:continue
-        elif len(daily)>=MAX_DAILY:break
+            if group not in totals or totals[group]>=limits[group]:continue
+        elif len(daily)>=target:break
         if app['id'] in known:continue
         if app['id'] in daily:continue
         if kind=='mobile' and not (AI_TITLE.search(app['name']) or CHAT_TITLE.search(app['name'])):
@@ -583,8 +588,10 @@ def publish(kind):
     rebuild(kind)
     if kind=='games':
         for group in groups:
-            print(f'GAMES QUOTA {group}: {totals[group]}/{MAX_DAILY}')
-            if totals[group]<MAX_DAILY:print(f'::warning::Games {group} verified quota incomplete; retry on next scheduled run')
+            print(f'GAMES QUOTA {group}: {totals[group]}/{limits[group]}')
+            if totals[group]<limits[group]:
+                if group=='tv':print(f'TV games shortfall {limits[group]-totals[group]}; substitute verified TV apps',flush=True)
+                else:print(f'::warning::Games {group} verified quota incomplete; retry on next scheduled run')
     print('COMPLETED',kind,'new this run',done,'total today',len(daily),'catalog total',len(hist),flush=True)
 
 def audit():

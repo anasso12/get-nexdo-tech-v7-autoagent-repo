@@ -26,17 +26,24 @@ def build():
         rows.append({'category':name,'published':done,'target':target,'candidates':len(found),'reasons':dict(reasons)})
     pc=load(DAY+'.json',{})
     for cat in CATS:add('PC '+cat,pc,[x for x in pc.get('queue',[]) if x.get('category')==cat],pc.get('published',[]))
+    from tv_quota import counts,app_limit
+    tv_games,tv_apps=counts(STATE,DAY)
+    tv_game_target=min(10,tv_games)
+    tv_app_target=app_limit(tv_games)
     for k in ('mobile','games','wordpress-plugins','ai-tools','mcp','browser-extensions','tv-apps'):
         q=load(k+'-'+DAY+'.json',{})
         if k=='games':
-            for g in ('mobile','pc','tv'):add(g.upper()+' Games',q,[x for x in q.get('queue',[]) if group(x)==g],q.get('published',[]))
-        else:add(k,q,q.get('queue',[]),q.get('published',[]))
+            for g in ('mobile','pc','tv'):add(g.upper()+' Games',q,[x for x in q.get('queue',[]) if group(x)==g],q.get('published',[]),target=tv_game_target if g=='tv' else 10)
+        else:add(k,q,q.get('queue',[]),q.get('published',[]),target=tv_app_target if k=='tv-apps' else 10)
     blog=[x for x in load('blog-published.json',[]) if x.get('date')==DAY]
     rows.append({'category':'Blog articles','published':len(blog),'target':5,'candidates':None,'reasons':{} if len(blog)>=5 else {'See editorial workflow for Gemini, evidence or validation errors':1}})
     return rows
 def main():
     rows=build();out=['# NEXDO publishing report — '+DAY,'','Counts are recorded publications in repository state, not proof of live deployment. Localized copies count once.','','| Category | Published | Target | Missing | Candidates |','|---|---:|---:|---:|---:|']
     for r in rows:out.append(f"| {r['category']} | {r['published']} | {r['target']} | {max(0,r['target']-r['published'])} | {r['candidates'] if r['candidates'] is not None else '—'} |")
+    tvg=next(r for r in rows if r['category']=='TV Games')
+    tva=next(r for r in rows if r['category']=='tv-apps')
+    out+=['',f"TV combined: {tvg['published']} games + {tva['published']} apps / 20. Missing TV games are reassigned to TV apps (up to 20)."]
     done=sum(r['published'] for r in rows);target=sum(r['target'] for r in rows)
     out+=['',f'**Total: {done}/{target}**','','## Recorded blockers']
     for r in rows:

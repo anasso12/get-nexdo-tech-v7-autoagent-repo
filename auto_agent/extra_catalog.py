@@ -72,8 +72,13 @@ def candidates(kind,existing):
             out.extend(run('TV app catalog fallback',lambda:android_candidates(seen|{a['id'] for a in out},kind='tv-apps',tv=True)))
     return sorted(out,key=lambda a:a['score'],reverse=True)
 def quota():
+    from tv_quota import counts,app_limit
+    tv_games,tv_apps=counts(v.STATE,v.DATE)
     for kind in v.EXTRA_KINDS:
         p=v.queue_path(kind);data=json.loads(p.read_text()) if p.exists() else {}
-        n=len(data.get('published',[]));print(f'QUOTA {kind}: {n}/10')
-        if n<10:print(f'::warning::{kind} daily target incomplete; retry on next scheduled run')
+        target=app_limit(tv_games) if kind=='tv-apps' else 10
+        n=tv_apps if kind=='tv-apps' else len(data.get('published',[]))
+        print(f'QUOTA {kind}: {n}/{target}')
+        if n<target:print(f'::warning::{kind} daily target incomplete; retry on next scheduled run')
+    print(f'TV COMBINED: {tv_games} games + {tv_apps} apps = {tv_games+tv_apps}/20')
 if __name__=='__main__':quota()
