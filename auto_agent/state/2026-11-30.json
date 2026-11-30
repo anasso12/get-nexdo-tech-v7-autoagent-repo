@@ -3002,7 +3002,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "feat/harness-backend"
+      "default_branch": "feat/harness-backend",
+      "logo_url": "https://raw.githubusercontent.com/androoAGI/starnet/feat/harness-backend/.github/media/starnet-logo-glow.png",
+      "copy": {
+        "en": {
+          "title": "starnet Download & Desktop Guide | NEXDO",
+          "meta_description": "Download starnet v0.15.4 for Windows and macOS. A local-first desktop agent harness for pixel-art station workflows.",
+          "keyword": "starnet desktop harness",
+          "summary": "StarNet is a local-first desktop agent harness that visualizes real AI workflows within a pixel-art space station. Users bring their own API keys to run concurrent agents with bounded permissions, actual model calls, and local file storage. The interface projects live runtime state directly from local execution without simulated activity.",
+          "benefits": "Organize concurrent agents into distinct workspaces with configurable permissions and local memory persistence. Connect external messaging channels and Model Context Protocol servers to execute multi-step workflows.",
+          "install": "Obtain official desktop builds from the verified GitHub release repository. Select the appropriate installer for your Windows or macOS environment.",
+          "limitations": "Linux packages are internal build artifacts only and are not supported public release targets. Ensure you review local security practices and API spend ledgers."
+        },
+        "fr": {
+          "title": "starnet Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez starnet v0.15.4 pour Windows et macOS. Un outil d'agents IA de bureau local avec interface en pixel art.",
+          "keyword": "starnet bureau agent",
+          "summary": "StarNet est un outil d'agents de bureau axé sur le local qui exécute de vrais flux de travail IA dans une station spatiale en pixel art. Les utilisateurs fournissent leurs propres clés pour gérer des agents simultanés dotés de permissions spécifiques et d'un stockage local. L'interface affiche l'état réel du runtime sans simulation artificielle.",
+          "benefits": "Gérez plusieurs agents simultanés dans des espaces de travail séparés avec des permissions délimitées et un historique local. Connectez des services externes et des serveurs MCP pour étendre les capacités d'exécution.",
+          "install": "Récupérez les versions de bureau officielles depuis le dépôt GitHub vérifié. Choisissez le programme d'installation correspondant à votre système Windows ou macOS.",
+          "limitations": "Les paquets Linux sont des artéfacts internes et ne constituent pas une cible de publication publique prise en charge. Surveillez attentivement les coûts d'utilisation des API."
+        },
+        "ar": {
+          "title": "starnet تحميل وتطبيق سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل starnet الإصدار 0.15.4 لنظامي التشغيل Windows و macOS. بيئة عمل محلية لوكلاء الذكاء الاصطناعي.",
+          "keyword": "starnet سطح المكتب وكيل",
+          "summary": "StarNet هو نظام سطح مكتب محلي لعمل وكلاء الذكاء الاصطناعي ضمن محطة فضاء بتصميم بكسل. يقوم المستخدمون بإحضار مفاتيحهم الخاصة لتشغيل وكلاء متزامنين بصلاحيات محدودة وتنفيذ مهام حقيقية. تعرض الواجهة حالة التشغيل الفعلي مباشرة من التنفيذ المحلي دون محاكاة مزيفة.",
+          "benefits": "تنظيم وكلاء متزامنين في مساحات عمل منفصلة مع صلاحيات محددة وتخزين محلي للسجلات. ربط قنوات مراسلة خارجية وخوادم بروتوكول سياق النموذج لتنفيذ سير عمل متعدد الخطوات.",
+          "install": "احصل على إصدارات سطح المكتب الرسمية من مستودع GitHub التحقق. حدد ملف التثبيت المناسب لنظام التشغيل Windows أو macOS الخاص بك.",
+          "limitations": "حزم لينكس هي عناصر بناء داخلية فقط وليست هدفا عاما للإصدارات المدعومة. راقب بعناية تكاليف واجهات برمجة التطبيقات وسجلات الإنفاق المحلية."
+        }
+      }
     },
     {
       "id": "Windshiftapp/core",
@@ -3107,7 +3137,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/vjousse/concentre/main/website/static/logo.png",
+      "copy": {
+        "en": {
+          "title": "concentre Download & Desktop Guide | NEXDO",
+          "meta_description": "Download concentre, a focus and pomodoro timer (formerly pomodorolm). Manage focus sessions with custom round numbers, themes, and tray integration.",
+          "keyword": "concentre download",
+          "summary": "Concentré (formerly known as pomodorolm) is a focus and pomodoro timer designed to help manage productivity workflows. Users can customize round numbers, focus and break durations, default session labels, and utilize built-in or custom themes. The application includes desktop notifications, optional tray icon integration, and color gradients based on remaining time.",
+          "benefits": "Users can personalize session parameters and visual themes to suit their workflow preferences. The software supports tray minimization, optional audio cues, and multi-platform availability across Linux, macOS, and Windows.",
+          "install": "Download the appropriate installation asset for your operating system from the official GitHub releases page. Alternatively, use package managers like winget or yay depending on your supported system environment.",
+          "limitations": "The command-line interface is currently a work in progress with restricted functionality. Package names and identifiers may still reference the former name pomodorolm."
+        },
+        "fr": {
+          "title": "concentre Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez concentre, un minuteur de concentration et pomodoro (anciennement pomodorolm). Gérez vos sessions avec des thèmes et des options de bureau.",
+          "keyword": "concentre télécharger",
+          "summary": "Concentré (anciennement pomodorolm) est un minuteur de concentration et de type pomodoro conçu pour gérer les sessions de travail. Il permet de configurer le nombre de tours, les temps de pause, les libellés de session ainsi que des thèmes personnalisés. L'outil intègre des notifications de bureau, une icône de systétration et des gradients de couleur selon le temps restant.",
+          "benefits": "L'application offre une flexibilité de personnalisation des sessions et des thèmes visuels. Elle prend en charge l'affichage multiplateforme et la minimisation dans la barre des tâches pour les environnements pris en charge.",
+          "install": "Téléchargez le fichier d'installation correspondant à votre système d'exploitation depuis la page officielle des versions GitHub. Vous pouvez également utiliser des gestionnaires de paquets pris en charge selon votre environnement.",
+          "limitations": "L'interface en ligne de commande reste un travail en cours aux fonctionnalités limitées. Les identifiants de paquets peuvent conserver l'ancienne appellation pomodorolm."
+        },
+        "ar": {
+          "title": "concentre تحميل وتطبيق سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل concentre، مؤقت التركيز وتقنية بومودورو (المعروف سابقاً باسم pomodorolm). إدارة جلسات العمل مع ثيمات وإشعارات سطح المكتب.",
+          "keyword": "concentre تحميل التطبيق",
+          "summary": "كونسونتري (المعروف سابقاً باسم pomodorolm) هو مؤقت تركيز وبومودورو مصمم للمساعدة في إدارة جلسات العمل وتخصيص أوقات الاستراحة. يتيح للمستخدمين تعديل عدد الجولات، وتخصيص الثيمات، وإعداد الإشعارات مع تدرجات لونية تعتمد على الوقت المتبقي.",
+          "benefits": "يوفر البرنامج إمكانية تخصيص معايير الجلسات والثيمات البصرية بما يتناسب مع تفضيلات المستخدم. يدعم التطبيق التشغيل على أنظمة تشغيل متعددة وتصغير النافذة إلى شريط النظام.",
+          "install": "قم بتنزيل ملف التثبيت المناسب لنظام تشغيلك من صفحة الإصدارات الرسمية على جيت هب. بدلاً من ذلك، يمكن استخدام مدير الحزم المتوافق مع نظام التشغيل لديك للتثبيت.",
+          "limitations": "واجهة سطر الأوامر لا تزال قيد التطوير بوظائف محدودة. قد تحتفظ أسماء الحزم بالمعرفات القديمة لـ pomodorolm."
+        }
+      }
     },
     {
       "id": "gnoviawan/troupe",
@@ -3314,7 +3374,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/VelornLabs/velorn/main/build/icon.png",
+      "copy": {
+        "en": {
+          "title": "velorn Download & Desktop Guide | NEXDO",
+          "meta_description": "Download velorn v0.4.4 open-source AI video workstation for Windows, Mac, and Linux. Explore generative workflows, local agent control, and timelines.",
+          "keyword": "velorn desktop video editor",
+          "summary": "Velorn is an open-source desktop video editor and AI video workstation designed around creative timelines, generative workflows, and local agent control. It integrates project management, timeline editing, captions, effects, and export into a single project-based application. The software includes dedicated Visuals and Sound tabs that connect to cloud services or local ComfyUI instances for media generation.",
+          "benefits": "Users can execute built-in local and cloud generation workflows, edit clips across tracks with transitions, and manage assets inside a unified project structure. It supports custom ComfyUI workflow JSON integration and local agent editorial tools via MCP.",
+          "install": "Download the packaged desktop application directly from the official GitHub releases page. Select the appropriate installer or portable asset for your Windows, macOS, or Linux system.",
+          "limitations": "Velorn is not a replacement for ComfyUI and requires external keys, credits, or a local ComfyUI instance to utilize its generative cloud and local workflow features."
+        },
+        "fr": {
+          "title": "velorn Téléchargement & Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez velorn v0.4.4, station de travail vidéo IA open-source pour Windows, Mac et Linux. Découvrez les flux de génération et le montage.",
+          "keyword": "velorn editeur video ia",
+          "summary": "Velorn est un éditeur vidéo de bureau open-source et une station de travail vidéo IA construite autour de chronologies créatives, de flux génératifs et du contrôle d'agents locaux. Il combine la gestion de projets, le montage sur timeline, les sous-titres, les effets et l'exportation dans une seule application. Le logiciel intègre des onglets Visuels et Son pour générer des médias via des services cloud ou des instances ComfyUI locales.",
+          "benefits": "Les utilisateurs peuvent exécuter des flux de génération locaux et cloud, éditer des clips sur pistes avec des transitions et organiser leurs projets. Il prend en charge l'intégration de flux de travail ComfyUI personnalisés et des outils éditoriaux MCP.",
+          "install": "Téléchargez l'application de bureau empaquetée depuis la page officielle des versions sur GitHub. Choisissez le fichier d'installation ou portable correspondant à votre système Windows, macOS ou Linux.",
+          "limitations": "Velorn ne remplace pas ComfyUI et nécessite des clés externes, des crédits ou une instance ComfyUI locale pour faire fonctionner ses fonctionnalités génératives."
+        },
+        "ar": {
+          "title": "velorn تحميل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل velorn v0.4.4 محطة عمل فيديو الذكاء الاصطناعي مفتوحة المصدر لأنظمة ويندوز وماك وليونكس. استكشف تدفقات العمل والتحكم المحلي.",
+          "keyword": "velorn محرر فيديو سطح المكتب",
+          "summary": "فيلورن هو محرر فيديو سطح مكتب مفتوح المصدر ومحطة عمل فيديو للذكاء الاصطناعي مصممة حول الجداول الزمنية الإبداعية وتدفقات العمل التوليدية والتحكم المحلي للوكلاء. يجمع البرنامج بين إدارة المشاريع وتحرير الخط الزمني والتسميات التوضيحية والتؤثيرات والتصدير في تطبيق واحد. يتضمن التطبيق علامات تبويب مرئية وصوتية متصلة بخدمات سحابية أو مثيلات ComfyUI المحلية لتوليد الوسائط.",
+          "benefits": "يمكن للمستخدمين تشغيل تدفقات العمل التوليدية المحلية والسحابية، وتحرير المقاطع عبر المسارات مع الانتقالات، وتنظيم الأصول داخل هيكل مشروع موحد. يدعم التطبيق تكامل تدفقات العمل المخصصة لـ ComfyUI وأدوات التحرير عبر بروتوكول MCP.",
+          "install": "قم بتنزيل تطبيق سطح المكتب الحزمي مباشرة من صفحة الإصدارات الرسمية على جيثب. اختر المثبت أو الأصول المحمولة المناسبة لنظام التشغيل ويندوز أو ماك أو لينكس لديك.",
+          "limitations": "فيلورن ليس بديلاً عن ComfyUI ويتطلب مفاتيح خارجية أو أرصدة أو مثيل ComfyUI محلي للاستفادة من ميزات التوليد السحابية والمحلية."
+        }
+      }
     },
     {
       "id": "justhil/pi-app",
@@ -3458,7 +3548,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/WeftCut/WeftCut/main/apps/desktop/build/icon.png",
+      "copy": {
+        "en": {
+          "title": "WeftCut Download & Desktop Guide | NEXDO",
+          "meta_description": "Download WeftCut, a free open-source AI video editor for macOS, Windows and Linux that connects to MCP clients for timeline control.",
+          "keyword": "WeftCut",
+          "summary": "WeftCut is a free, open-source video editor designed to be driven by AI agents through any MCP client. It features a full non-linear editing timeline, manual editing capabilities, and a localhost Model Context Protocol server that publishes editing tools.",
+          "benefits": "Users can let an AI agent drive the video editing process or perform edits entirely by hand in a full non-linear editor. The application supports A/B-roll timelines, keyframes, effects, and role-based audio mixing.",
+          "install": "On macOS with Homebrew, run brew install --cask weftcut. For Windows, Linux, or alternative macOS setups, download the matching installer directly from the official GitHub releases page.",
+          "limitations": "The software is under active development, meaning features and user interface elements may change before version 1.0.0."
+        },
+        "fr": {
+          "title": "WeftCut Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez WeftCut, un éditeur vidéo IA open-source gratuit pour macOS, Windows et Linux, pilotable via des clients MCP.",
+          "keyword": "WeftCut",
+          "summary": "WeftCut est un logiciel de montage vidéo open-source et gratuit conçu pour être contrôlé par des agents IA via n'importe quel client MCP. Il propose une timeline de montage non linéaire complète, des outils manuels et un serveur MCP local.",
+          "benefits": "Il permet de confier le montage à un agent IA ou de travailler manuellement sur une interface de montage complète. L'application intègre des pistes A/B-roll, des images clés, des effets et un mixeur audio.",
+          "install": "Sur macOS avec Homebrew, exécutez brew install --cask weftcut. Pour Windows, Linux ou d'autres configurations macOS, téléchargez l'installeur correspondant depuis la page officielle des versions sur GitHub.",
+          "limitations": "Le logiciel est en cours de développement actif, ce qui signifie que les fonctionnalités et l'interface peuvent évoluer avant la version 1.0.0."
+        },
+        "ar": {
+          "title": "WeftCut تحميل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل WeftCut، وهو محرر فيديو مجاني ومفتوح المصدر يعمل بالذكاء الاصطناعي لنظام التشغيل ماك، ويندوز، وليناكس.",
+          "keyword": "WeftCut",
+          "summary": "WeftCut هو محرر فيديو مجاني ومفتوح المصدر مصمم لتمكين وكلاء الذكاء الاصطناعي من التحكم بخط الزمن عبر عملاء MCP. يتضمن محررًا غير خطي كامل، وأدوات تعديل يدوية، وخادم بروتوكول سياق النموذج المحلي.",
+          "benefits": "يمكن المستخدمين من السماح لوكيل الذكاء الاصطناعي بإدارة التحرير أو إجراء التعديلات يدوياً بالكامل. يدعم التطبيق خطوط زمنية متعددة، وإطارات مفتاحية، وتأثيرات، ومميزات تحكم صوتي.",
+          "install": "على نظام ماك باستخدام Homebrew، قم بتنفيذ الأمر brew install --cask weftcut. بالنسبة لنظام ويندوز أو ليناكس أو خيارات ماك الأخرى، قم بتنزيل المثبت المناسب مباشرة من صفحة الإصدارات الرسمية على GitHub.",
+          "limitations": "البرنامج لا يزال قيد التطوير النشط، مما يعني أن الميزات واجهة المستخدم قد تتغير قبل إصدار النسخة 1.0.0."
+        }
+      }
     },
     {
       "id": "chapar-rest/chapar",
@@ -3678,7 +3798,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/kylejckson/PaintFE/main/assets/icons/app_icon.png",
+      "copy": {
+        "en": {
+          "title": "PaintFE Download & Desktop Guide | NEXDO",
+          "meta_description": "Download PaintFE, a lightweight, open-source desktop image editor with layers, filters, and scripting for Windows, macOS, and Linux.",
+          "keyword": "PaintFE desktop image editor",
+          "summary": "PaintFE is a lightweight, open-source image editor built in Rust for Windows, macOS, and Linux. It provides layers, brushes, filters, color adjustments, selection tools, and built-in Rhai scripting capabilities. Users can run it as a portable application or utilize specific desktop package formats.",
+          "benefits": "Offers robust tools including layer management, filters, and animation support for various editing tasks. Features a portable executable design that allows for immediate use on supported desktop operating systems.",
+          "install": "Visit the official GitHub releases page to obtain the appropriate package for your desktop environment, such as Windows executables or Linux DEB and RPM builds. Ensure you download the correct asset matching your system architecture before running the software.",
+          "limitations": "Arabic language usage requires a bundled font and is subject to current RTL interface limitations as noted in the documentation."
+        },
+        "fr": {
+          "title": "Télécharger PaintFE & Guide du Bureau",
+          "meta_description": "Téléchargez PaintFE, un éditeur d'images open-source léger avec calques et filtres pour Windows, macOS et Linux.",
+          "keyword": "éditeur d'images PaintFE",
+          "summary": "PaintFE est un éditeur d'images léger et open-source conçu en Rust pour Windows, macOS et Linux. Il intègre des calques, des pinceaux, des filtres, des ajustements de couleur, des outils de sélection et un système de script Rhai. L'application est disponible sous forme d'exécutable portable ou via des paquets dédiés.",
+          "benefits": "Permet une édition d'images complète grâce à la gestion des calques, aux filtres variés et au support des animations. Fournit des formats portables et des paquets de distribution adaptés aux environnements de bureau.",
+          "install": "Rendez-vous sur la page officielle des versions GitHub pour récupérer le fichier correspondant à votre système d'exploitation, tel que l'exécutable Windows ou les paquets Linux. Vérifiez l'architecture de votre machine avant de lancer le programme.",
+          "limitations": "L'utilisation de la langue arabe nécessite une police intégrée et présente certaines limites actuelles concernant l'affichage de droite à gauche."
+        },
+        "ar": {
+          "title": "تحميل برنامج PaintFE ودليل سطح المكتب",
+          "meta_description": "قم بتنزيل PaintFE، وهو محرر صور مفتوح المصدر خفيف الوزن لأنظمة ويندوز وماك ولينكس مع طبقات ومرشحات.",
+          "keyword": "محرر الصور PaintFE",
+          "summary": "برنامج PaintFE هو محرر صور خفيف الوزن ومفتوح المصدر مكتوب بلغة Rust لأنظمة ويندوز وماك ولينكس. يوفر طبقات وفرش ومرشحات وتعديلات للألوان وأدوات تحديد بالإضافة إلى محرك نصوص برمجية مدمج. يتوفر التطبيق كملف قابل للتنفيذ محمول أو عبر حزم مخصصة لسطح المكتب.",
+          "benefits": "يوفر أدوات تحرير متقدمة تشمل إدارة الطبقات والمرشحات ودعم الرسوم المتحركة لمختلف المهام الإبداعية. يتميز بتصميمه المحمول الذي يتيح التشغيل المباشر على أنظمة التشغيل المدعومة.",
+          "install": "قم بزيارة صفحة الإصدارات الرسمية على جيت هب للحصول على الحزمة المناسبة لنظام التشغيل الخاص بك، مثل ملفات ويندوز أو حزم لينكس. تأكد من تنزيل الإصدار المتوافق مع بنية جهازك قبل تشغيل البرنامج.",
+          "limitations": "استخدام اللغة العربية يتطلب خطاً مدمجاً ويخضع لبعض القيود الحالية الخاصة باتجاه النص من اليمين لليسر."
+        }
+      }
     },
     {
       "id": "dannysmith/astro-editor",
@@ -3707,7 +3857,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "Homebrew Casks",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/dannysmith/astro-editor/main/website/public/icon.png",
+      "copy": {
+        "en": {
+          "title": "astro-editor Download & Desktop Guide | NEXDO",
+          "meta_description": "Download astro-editor for desktop. Read Zod schemas, transform frontmatter into smart forms, and edit Markdown files easily.",
+          "keyword": "astro-editor desktop",
+          "summary": "astro-editor is a desktop utility designed to read Zod schemas and transform frontmatter into structured forms for Astro content collections. It features an interface inspired by iA Writer, providing validation, proper field types, and MDX component insertion. Users can manage markdown and MDX files with local frontmatter editing capabilities.",
+          "benefits": "Transforms collection schemas into smart forms with validation and proper field types. Integrates local editing tools with support for MDX component insertion.",
+          "install": "Download the appropriate installation asset for your desktop operating system from the official GitHub repository. Complete the standard local setup process to begin managing your collection files.",
+          "limitations": "Requires compatible Astro content collections and Zod schemas to function properly. Features depend on local environment configuration and project setup."
+        },
+        "fr": {
+          "title": "astro-editor Téléchargement & Guide | NEXDO",
+          "meta_description": "Téléchargez astro-editor pour le bureau. Lisez les schémas Zod, transformez le frontmatter en formulaires et éditez du contenu Markdown.",
+          "keyword": "astro-editor bureau",
+          "summary": "astro-editor est un utilitaire de bureau conçu pour lire les schémas Zod et transformer le frontmatter en formulaires intelligents pour les collections de contenu Astro. Il offre une interface inspirée de iA Writer avec prise en charge de la validation, des types de champs et de l'insertion de composants MDX. Les utilisateurs peuvent gérer leurs fichiers markdown et MDX de manière structurée.",
+          "benefits": "Convertit les schémas de collection en formulaires intelligents avec validation et types de champs adaptés. Intègre des outils d'édition locale pour l'insertion de composants MDX.",
+          "install": "Téléchargez le fichier d'installation correspondant à votre système d'exploitation depuis le dépôt GitHub officiel. Suivez la procédure d'installation standard pour configurer l'application.",
+          "limitations": "Nécessite des collections de contenu Astro compatibles et des schémas Zod pour fonctionner correctement. Les fonctionnalités dépendent de la configuration locale du projet."
+        },
+        "ar": {
+          "title": "تحميل برنامج astro-editor ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج astro-editor لسطح المكتب. قراءة مخططات Zod وتحويل بيانات المقدمة إلى نماذج ذكية وتحرير ملفات Markdown.",
+          "keyword": "astro-editor سطح المكتب",
+          "summary": "برنامج astro-editor هو أداة سطح مكتب مصممة لقراءة مخططات Zod وتحويل بيانات المقدمة إلى نماذج ذكية لمجموعات محتوى Astro. يوفر واجهة مستوحاة من iA Writer مع التحقق من الصحة وأنواع الحقول المناسبة وإدراج مكونات MDX. يتيح للمستخدمين إدارة ملفات Markdown وMDX بشكل منظم.",
+          "benefits": "يتحول مخططات المجموعات إلى نماذج ذكية مع التحقق من الصحة وأنواع الحقول الصحيحة. يدمج أدوات التحرير المحلي مع دعم لإدراج مكونات MDX.",
+          "install": "قم بتنزيل ملف التثبيت المناسب لنظام التشغيل الخاص بك من مستودع GitHub الرسمي. أكمل خطوات الإعداد المحلية القياسية لبدء استخدام التطبيق.",
+          "limitations": "يتطلب مجموعات محتوى Astro متوافقة ومخططات Zod لكي يعمل بشكل صحيح. تعتمد الميزات على تكوين البيئة المحلية وإعداد المشروع."
+        }
+      }
     },
     {
       "id": "zxcloli666/SoundCloud-Desktop",
@@ -3751,7 +3931,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/zxcloli666/SoundCloud-Desktop/main/_refs/logo.png",
+      "copy": {
+        "en": {
+          "title": "SoundCloud-Desktop Download & Desktop Guide | NEXDO",
+          "meta_description": "Download SoundCloud-Desktop for Windows, Linux, and macOS. Unofficial client featuring voice controls, moments, and media playback options.",
+          "keyword": "SoundCloud-Desktop",
+          "summary": "SoundCloud-Desktop is an unofficial desktop client designed for Windows, Linux, and macOS platforms. It offers alternative desktop interactions such as voice assistance, curated 30-second track moments, and built-in clip playback. The project operates under the MIT license.",
+          "benefits": "Enables desktop interaction with audio content through dedicated client builds. Includes distinct workflow features like local voice recognition capabilities and track preview feeds.",
+          "install": "Retrieve the appropriate setup file or package directly from the official GitHub releases repository. Follow the standard installation prompts for your respective operating system.",
+          "limitations": "As an unofficial third-party client, functionality depends on the stability and availability of underlying service APIs. Performance and feature availability may vary across different operating systems."
+        },
+        "fr": {
+          "title": "SoundCloud-Desktop Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez SoundCloud-Desktop pour Windows, Linux et macOS. Client non officiel offrant des commandes vocales et des aperçus de pistes.",
+          "keyword": "SoundCloud-Desktop",
+          "summary": "SoundCloud-Desktop est un client de bureau non officiel conçu pour Windows, Linux et macOS. Il propose des fonctionnalités alternatives telles que l'assistance vocale locale et un flux de moments musicaux. Ce logiciel est distribué sous licence MIT.",
+          "benefits": "Permet une utilisation de la plateforme audio directement depuis le bureau avec des outils de lecture intégrés. Fournit des options de navigation par extraits et des commandes vocales.",
+          "install": "Téléchargez le fichier d'installation ou le paquet adapté depuis le dépôt officiel des versions sur GitHub. Exécutez ensuite le programme d'installation selon votre système d'exploitation.",
+          "limitations": "En tant qu'application tierce non officielle, son bon fonctionnement dépend des interfaces de service prises en charge. Certaines fonctions peuvent nécessiter des configurations spécifiques."
+        },
+        "ar": {
+          "title": "SoundCloud-Desktop تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل SoundCloud-Desktop لأنظمة التشغيل Windows وLinux وmacOS. عميل غير رسمي يوفر ميزات صوتية وعرض مسارات.",
+          "keyword": "SoundCloud-Desktop",
+          "summary": "برنامج SoundCloud-Desktop هو عميل سطح مكتب غير رسمي مخصص لأنظمة ويندوز ولينكس وماك أو إس. يوفر واجهة بديلة للتعامل مع المحتوى الصوتي تتضمن المساعدة الصوتية وعرض مقاطع الأغاني القصيرة. المشروع مرخص بموجب ترخيص MIT.",
+          "benefits": "يمنح المستخدمين إمكانية الوصول إلى المحتوى الصوتي عبر تطبيق سطح مكتب مستقل. يضم أدوات تفاعلية مثل التعرف المحلي على الأصوات وعرض المقاطع المفضلة.",
+          "install": "قم بتحميل ملف التثبيت المناسب مباشرة من مستودع الإصدارات الرسمي على جيثب. اتبع خطوات التثبيت القياسية الخاصة بنظام تشغيل جهازك.",
+          "limitations": "باعتباره تطبيق طرف ثالث غير رسمي، فإن استمرارية عمله تعتمد على توافر واستقرار واجهات الخدمات المستخدمة. قد تختلف كفاءة بعض الميزات باختلاف نظام التشغيل."
+        }
+      }
     },
     {
       "id": "xushengfeng/eSearch",
@@ -3801,7 +4011,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/xushengfeng/eSearch/master/assets/icon.svg",
+      "copy": {
+        "en": {
+          "title": "eSearch Download & Desktop Guide | NEXDO",
+          "meta_description": "Download eSearch desktop software for Windows, Linux, and macOS. Explore features like offline OCR, screen recording, translation, and advanced screenshot tools.",
+          "keyword": "eSearch",
+          "summary": "eSearch is a cross-platform desktop utility providing screen capture, offline OCR, translation, and recording tools. Built for Windows, Linux, and macOS, it integrates multiple functions like image search, screen pinning, and omnidirectional scrolling screenshots into a single interface.",
+          "benefits": "It offers built-in offline OCR capabilities and comprehensive screen recording features that handle both system audio and microphone inputs. Users can perform advanced image editing, text extraction, and multi-engine translation directly from their desktop.",
+          "install": "Obtain the appropriate installation package for your system from the official GitHub releases page or the official download site. Follow the standard setup prompts for your operating system to complete the installation.",
+          "limitations": "Windows 7 and Windows 8 are no longer supported because underlying Electron dependencies have dropped compatibility for those operating systems."
+        },
+        "fr": {
+          "title": "Télécharger eSearch | Guide de Bureau NEXDO",
+          "meta_description": "Téléchargez le logiciel de bureau eSearch pour Windows, Linux et macOS. Découvrez la ROC hors ligne, la capture d'écran, la traduction et l'enregistrement.",
+          "keyword": "eSearch",
+          "summary": "eSearch est un utilitaire de bureau multiplateforme offrant des outils de capture d'écran, de ROC hors ligne, de traduction et d'enregistrement. Conçu pour Windows, Linux et macOS, il intègre plusieurs fonctions telles que la recherche d'images, l'épinglage d'écran et des captures défilantes.",
+          "benefits": "Il propose des capacités de ROC hors ligne intégrées et des fonctions d'enregistrement d'écran complètes gérant l'audio du système et les microphones. Les utilisateurs peuvent effectuer des retouches d'images avancées et des traductions multi-moteurs directement depuis leur bureau.",
+          "install": "Obtenez le package d'installation approprié pour votre système à partir de la page officielle des versions GitHub ou du site de téléchargement officiel. Suivez les instructions de configuration standard de votre système d'exploitation pour terminer l'installation.",
+          "limitations": "Windows 7 et Windows 8 ne sont plus pris en charge car les dépendances sous-jacentes d'Electron ont abandonné la compatibilité avec ces systèmes."
+        },
+        "ar": {
+          "title": "تحميل eSearch ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب eSearch لأنظمة ويندوز، لينكس، وماك. استكشف ميزات التعرف البصري على الحروف دون اتصال، وتسجيل الشاشة، والترجمة.",
+          "keyword": "eSearch",
+          "summary": "برنامج eSearch هو أداة مساعدة لسطح المكتب تدعم أنظمة متعددة وتوفر ميزات التقاط الشاشة، والتعرف الضوئي على الحروف بدون اتصال بالإنترنت، والترجمة، وأدوات التسجيل. صُمم لأنظمة ويندوز ولينكس وماك، ويجمع وظائف متعددة مثل البحث بالصور وتثبيت الشاشة ولقطات الشاشة التمريرية في واجهة واحدة.",
+          "benefits": "يوفر إمكانيات التعرف البصري على الحروف بدون اتصال وميزات تسجيل شاملة للشاشة تدعم صوت النظام والميكروفون. يمكن للمستخدمين إجراء تحرير متقدم للصور واستخراج النصوص والترجمة متعددة المحركات مباشرة من سطح المكتب.",
+          "install": "احصل على حزمة التثبيت المناسبة لنظامك من صفحة إصدارات GitHub الرسمية أو موقع التنزيل الرسمي. اتبع إرشادات الإعداد القياسية الخاصة بنظام تشغيلك لإكمال التثبيت.",
+          "limitations": "لم يعد نظاما ويندوز 7 وويندوز 8 مدعومين نظراً لأن تبعيات Electron الأساسية أوقفت توافقها مع تلك الأنظمة."
+        }
+      }
     },
     {
       "id": "Nriver/trilium-translation",
@@ -3954,7 +4194,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Tavotto/Tavotto/main/assets/icon/icon.svg",
+      "copy": {
+        "en": {
+          "title": "Tavotto Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Tavotto desktop software to edit matplotlib and AI-generated research figures, check journal rules, and arrange multi-panel layouts.",
+          "keyword": "Tavotto desktop guide",
+          "summary": "Tavotto is an open-source desktop utility designed to help researchers make figures publication-ready. It allows users to edit matplotlib and AI-generated figures on a canvas, arrange multi-panel pages in millimeters, and verify journal rules before exporting. The underlying scripts remain untouched while edits are saved separately.",
+          "benefits": "Enables direct editing of elements like titles, legends, and curves without altering source scripts. Includes built-in checks for journal publication rules such as font floor, column width, and DPI requirements.",
+          "install": "Obtain the official installer assets directly from the Tavotto GitHub releases repository. Select the appropriate setup file for your operating system and complete the local installation steps.",
+          "limitations": "Currently supports matplotlib outputs and specific publication profile rules. Ensure your workflow aligns with the tool's supported script frameworks before finalizing exports."
+        },
+        "fr": {
+          "title": "Guide de téléchargement et bureau Tavotto | NEXDO",
+          "meta_description": "Téléchargez Tavotto pour modifier des figures de recherche matplotlib et IA, vérifier les règles des revues et gérer des mises en page multipanneaux.",
+          "keyword": "guide bureau Tavotto",
+          "summary": "Tavotto est un outil de bureau open-source conçu pour finaliser des figures scientifiques. Il permet de modifier des graphiques matplotlib ou générés par IA sur un canevas, de structurer des pages multipanneaux en millimètres et de vérifier les consignes des revues avant exportation. Les scripts d'origine ne sont pas modifiés et chaque édition est enregistrée séparément.",
+          "benefits": "Permet d'ajuster les titres, légendes et courbes sur un canevas sans toucher au code source. Intègre une vérification des profils de publication pour respecter les exigences de format.",
+          "install": "Téléchargez les fichiers d'installation officiels depuis le dépôt des versions GitHub de Tavotto. Choisissez l'exécutable correspondant à votre système d'exploitation pour procéder à l'installation.",
+          "limitations": "Prend en charge les formats de sortie matplotlib et les profils de publication configurés. Vérifiez la compatibilité de vos scripts avant l'exportation finale."
+        },
+        "ar": {
+          "title": "دليل تنزيل وتطبيق سطح المكتب Tavotto | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب Tavotto لتعديل رسومات الأبحاث المستندة إلى matplotlib والذكاء الاصطناعي، والتحقق من قواعد المجلات.",
+          "keyword": "دليل سطح المكتب Tavotto",
+          "summary": "Tavotto هو أداة مفتوحة المصدر لسطح المكتب تهدف إلى تجهيز الرسوم البيانية العلمية للنشر. يتيح للمستخدمين تعديل رسومات matplotlib وتلك الناتجة عن الذكاء الاصطناعي على لوحة عمل، وتخطيط الصفحات متعددة اللوحات، والتحقق من قواعد المجلات قبل التصدير. تبقى البرامج النصية الأصلية كما هي بينما يتم حفظ التعديلات بشكل منفصل.",
+          "benefits": "يسهل تعديل العناصر مثل العناوين والمفاتيح والمنحنيات دون المساس بالنصوص البرمجية الأصلية. يتيح مراجعة القواعد الخاصة بالنشر مثل حجم الخط وعرض الأعمدة ودقة الطباعة.",
+          "install": "احصل على حزم التثبيت الرسمية مباشرة من مستودع إصدارات Tavotto على GitHub. حدد ملف الإعداد المناسب لنظام التشغيل لديك واتبع خطوات التثبيت المحلية.",
+          "limitations": "يدعم المخرجات الناتجة عن matplotlib وقواعد ملفات تعريف النشر المحددة. تأكد من توافق سير العمل لديك مع إمكانيات الأداة قبل التصدير."
+        }
+      }
     },
     {
       "id": "h3pdesign/Neon-Vision-Editor",
@@ -4053,7 +4323,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "develop"
+      "default_branch": "develop",
+      "logo_url": "https://raw.githubusercontent.com/MeanEYE/Sunflower/develop/images/sunflower.png",
+      "copy": {
+        "en": {
+          "title": "Sunflower Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Sunflower, a customizable twin-panel file manager for Linux supporting GNOME and Wayland. Review installation steps and system constraints.",
+          "keyword": "Sunflower file manager Linux",
+          "summary": "Sunflower is a small and highly customizable twin-panel file manager for Linux designed to integrate with the GNOME desktop environment and Wayland compositors. It features a tabbed interface, built-in terminal emulator, remote location browsing via GIO, and support for Python-based plugins. Users can manage files using a keyboard-oriented workflow with fully configurable shortcuts.",
+          "benefits": "Provides a twin-panel layout with tabbed sessions and remote location access for protocols like SFTP and FTP. Includes background file operations with queueing and extensibility through Python plugins.",
+          "install": "Download the official DEB or RPM package matching your Linux distribution from the GitHub releases page. Install the package using your system's package manager following standard local procedures.",
+          "limitations": "Relies on external dependencies and requires proper setup if running directly from source or utilizing specific plugins."
+        },
+        "fr": {
+          "title": "Sunflower Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez Sunflower, un gestionnaire de fichiers à double panneau pour Linux compatible GNOME et Wayland. Consultez les étapes d'installation.",
+          "keyword": "Sunflower gestionnaire de fichiers Linux",
+          "summary": "Sunflower est un gestionnaire de fichiers à double panneau compact et personnalisable pour Linux, conçu pour s'intégrer à l'environnement de bureau GNOME et aux compositeurs Wayland. Il offre une interface à onglets, un émulateur de terminal intégré, la navigation dans des emplacements distants via GIO et la prise en charge de plugins Python. Les utilisateurs peuvent gérer leurs fichiers grâce à un flux de travail orienté clavier avec des raccourcis configurables.",
+          "benefits": "Offre une disposition à double panneau avec des sessions par onglets et un accès aux emplacements distants pour des protocoles tels que SFTP et FTP. Comprend des opérations de fichiers en arrière-plan avec mise en file d'attente et une extensibilité via des plugins Python.",
+          "install": "Téléchargez le paquet DEB ou RPM officiel correspondant à votre distribution Linux depuis la page des versions GitHub. Installez le paquet à l'aide du gestionnaire de paquets de votre système en suivant les procédures locales standard.",
+          "limitations": "Dépend de bibliothèques externes et nécessite une configuration appropriée en cas d'exécution directe à partir du code source."
+        },
+        "ar": {
+          "title": "Sunflower تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Sunflower، مدير ملفات ثنائي اللوحة لنظام لينكس يدعم بيئة جنوم وWayland. راجع خطوات التثبيت والقيود.",
+          "keyword": "Sunflower مدير الملفات لينكس",
+          "summary": "برنامج Sunflower هو مدير ملفات صغير وقابل للتخصيص بشكل كبير لنظام لينكس، مصمم ليتكامل مع بيئة سطح المكتب جنوم ومواد التركيب Wayland. يتميز بواجهة ذات علامات تبويب، ومحطة طرفية مدمجة، وتصفح المواقع البعيدة عبر GIO، ودعم الإضافات القائمة على لغة بايثون. يمكن للمستخدمين إدارة الملفات باستخدام سير عمل موجه لوحة المفاتيح مع اختصارات قابلة للتكوين بالكامل.",
+          "benefits": "يوفر تخطيطاً ثنائي اللوحة مع جلسات بأعلام تبويب ووصول إلى المواقع البعيدة بروتوكولات مثل SFTP وFTP. يتضمن عمليات ملفات في الخلفية مع قوائم انتظار وقابلية للتوسع من خلال إضافات بايثون.",
+          "install": "قم بتنزيل حزمة DEB أو RPM الرسمية المتوافقة مع توزيعة لينكس الخاصة بك من صفحة إصدارات GitHub. قم بتثبيت الحزمة باستخدام مدير الحزم في نظامك باتباع الإجراءات المحلية القياسية.",
+          "limitations": "يعتمد على تبعيات خارجية ويتطلب إعداداً صحيحاً عند التشغيل مباشرة من المصدر أو استخدام إضافات محددة."
+        }
+      }
     },
     {
       "id": "izwi-ai/izwi",
@@ -9542,7 +9842,17 @@
     "mindwtr",
     "outl",
     "clipbara",
-    "overlay"
+    "overlay",
+    "starnet",
+    "concentre",
+    "velorn",
+    "weftcut",
+    "paintfe",
+    "astro-editor",
+    "soundcloud-desktop",
+    "esearch",
+    "tavotto",
+    "sunflower"
   ],
   "failures": {
     "codex": "No verified app logo in publisher README or repository",
@@ -9558,7 +9868,10 @@
     "virtnbdbackup": "No verified app logo in publisher README or repository",
     "neomacs": "No verified app logo in publisher README or repository",
     "rclone": "No verified app logo in publisher README or repository",
-    "espconnect": "No verified app logo in publisher README or repository"
+    "espconnect": "No verified app logo in publisher README or repository",
+    "core": "No verified app logo in publisher README or repository",
+    "nomo": "No verified app logo in publisher README or repository",
+    "pluton": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "codex": 2,
@@ -9604,7 +9917,20 @@
     "mindwtr": 1,
     "outl": 1,
     "clipbara": 1,
-    "overlay": 1
+    "overlay": 1,
+    "starnet": 1,
+    "core": 1,
+    "nomo": 2,
+    "concentre": 1,
+    "velorn": 1,
+    "weftcut": 1,
+    "pluton": 2,
+    "paintfe": 1,
+    "astro-editor": 1,
+    "soundcloud-desktop": 1,
+    "esearch": 1,
+    "tavotto": 1,
+    "sunflower": 1
   },
   "target_per_category": 10,
   "available_by_category": {
