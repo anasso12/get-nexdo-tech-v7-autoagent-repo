@@ -62,6 +62,8 @@ jobs:
       - name: Bootstrap directory pages
         if: steps.choice.outputs.mode == 'bootstrap'
         run: python auto_agent/verticals.py --mode bootstrap
+      - name: Compile all Python agent modules before discovery
+        run: python -m compileall -q auto_agent tests
       - name: Test shared TV quota policy
         run: python -m unittest discover -s tests -p test_tv_quota.py
       - name: Check Gemini credential

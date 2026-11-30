@@ -16,7 +16,7 @@ def structured(soup):
     for tag in soup.select('script[type="application/ld+json"]'):
         try:yield from walk(json.loads(tag.string or tag.get_text()))
         except (ValueError,TypeError):continue
-def play_candidates(existing,kind='games',tv=False,seed_packages=None,seed_source='Cafe Bazaar')
+def play_candidates(existing,kind='games',tv=False,seed_packages=None,seed_source='Cafe Bazaar'):
     import verticals as v
     if tv:
         pages=['https://play.google.com/store/apps/collection/promotion_3000e24_androidtv_games_all?hl=en-US','https://play.google.com/store/games?device=tv&hl=en-US']
