@@ -16,7 +16,7 @@ def structured(soup):
     for tag in soup.select('script[type="application/ld+json"]'):
         try:yield from walk(json.loads(tag.string or tag.get_text()))
         except (ValueError,TypeError):continue
-def play_candidates(existing,kind='games',tv=False,seed_packages=None):
+def play_candidates(existing,kind='games',tv=False,seed_packages=None,seed_source='Cafe Bazaar')
     import verticals as v
     if tv:
         pages=['https://play.google.com/store/apps/collection/promotion_3000e24_androidtv_games_all?hl=en-US','https://play.google.com/store/games?device=tv&hl=en-US']
@@ -26,7 +26,7 @@ def play_candidates(existing,kind='games',tv=False,seed_packages=None):
         terms=('AI chatbot','AI assistant','AI companion','AI voice assistant') if kind=='mobile' else ('puzzle games','racing games','arcade games')
         pages=['https://play.google.com/store/search?'+urlencode({'q':t,'c':'apps','hl':'en-US'}) for t in terms]
     ids=set();seen=set(existing);out=[]
-    if seed_packages is not None:pages=['https://cafebazaar.ir/game']
+    if seed_packages is not None:pages=['https://cafebazaar.ir/game' if seed_source=='Cafe Bazaar' else 'https://play.google.com/store/games']
     for page in pages:
         try:
             if seed_packages is not None:
@@ -73,7 +73,7 @@ def play_candidates(existing,kind='games',tv=False,seed_packages=None):
                         tag=detail.select_one('meta[name="author"]');publisher=tag.get('content','') if tag else ''
                     aid='play-'+ident;seen.add(aid)
                     platform='Android TV' if tv else 'Android'
-                    out.append(dict(id=aid,slug=v.slug(name)+'-'+v.slug(ident),name=name[:85],publisher=publisher[:110],description=desc[:1800],image=im,image_kind='third_party_app_artwork' if fallback else 'official_app_artwork',image_source_url=fallback['source_url'] if fallback else url,url=url,source_url=url,source='Google Play',source_type='google_play',platform=platform,platform_links={'android':url},category=cat,kind=kind,discovered_at=v.DATE,score=85,tv_verified=tv,daily_group='tv' if tv else 'mobile',compatibility_source=(url if seed_packages is not None or '/store/search?' in page else page) if tv else url,discovery_source='Cafe Bazaar' if seed_packages is not None else 'Google Play'))
+                    out.append(dict(id=aid,slug=v.slug(name)+'-'+v.slug(ident),name=name[:85],publisher=publisher[:110],description=desc[:1800],image=im,image_kind='third_party_app_artwork' if fallback else 'official_app_artwork',image_source_url=fallback['source_url'] if fallback else url,url=url,source_url=url,source='Google Play',source_type='google_play',platform=platform,platform_links={'android':url},category=cat,kind=kind,discovered_at=v.DATE,score=85,tv_verified=tv,daily_group='tv' if tv else 'mobile',compatibility_source=(url if seed_packages is not None or '/store/search?' in page else page) if tv else url,discovery_source=seed_source if seed_packages is not None else 'Google Play'))
                     if len(out)>=30:return out
                 except Exception as ex:print('WARN Google Play detail',ident,str(ex)[:120])
         except Exception as ex:print('WARN Google Play collection',str(ex)[:140])

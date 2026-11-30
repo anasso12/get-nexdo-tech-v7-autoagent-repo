@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Verify production with curl, without treating a blocked client as success."""
-import json,subprocess,tempfile,time,re
+import json,subprocess,tempfile,time,re,xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import urljoin
 BASE='https://nexdo.tech'
@@ -24,10 +24,23 @@ for path in ('/', '/mobile/', '/games/', '/latest/?lang=fr'):
     assert p.stdout.strip()=='301 '+BASE+path,(path,p.stdout)
     print('DOMAIN MIGRATION 301:',path,flush=True)
 mapping=json.loads(Path('public-url-live-check.json').read_text())
-sitemap=get('/sitemap.xml')
-for old,new in mapping.items():
-    assert '<loc>'+BASE+new+'</loc>' in sitemap,new
-    assert '<loc>'+BASE+old+'</loc>' not in sitemap,old
+# Validate the staged sitemap first, then allow bounded propagation time.
+def locations(xml):
+    return {node.text for node in ET.fromstring(xml).iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
+expected={BASE+new for new in mapping.values()}
+obsolete={BASE+old for old in mapping}
+local=locations(Path('site/sitemap.xml').read_text(encoding='utf-8'))
+assert expected<=local,('Staged sitemap missing',sorted(expected-local)[:10])
+assert not obsolete&local,('Staged sitemap retains old URLs',sorted(obsolete&local)[:10])
+for attempt in range(6):
+    sitemap=get('/sitemap.xml?nexdo_verify='+str(time.time_ns()))
+    live=locations(sitemap)
+    missing=expected-live;stale=obsolete&live
+    if not missing and not stale:break
+    print('Sitemap propagation check',attempt+1,'missing',len(missing),'obsolete',len(stale),flush=True)
+    if attempt<5:time.sleep(10)
+else:
+    raise AssertionError(('Live sitemap differs from staged sitemap',sorted(missing)[:10],sorted(stale)[:10]))
 for prefix in ('/mobile/apps/','/games/apps/','/fr/mobile/apps/','/ar/games/apps/'):
     old,new=next((a,b) for a,b in mapping.items() if a.startswith(prefix))
     status,headers,_=request(old)

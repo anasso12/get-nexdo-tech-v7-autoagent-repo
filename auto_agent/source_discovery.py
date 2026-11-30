@@ -153,6 +153,16 @@ def android_candidates(existing,kind='mobile',tv=False):
     import verticals as v
     from independent_sources import apkpure_icon
     seen=set(existing);out=[];tv_ids=set()
+    if tv and kind=='games':
+        # Directly verify every AppBrain/F-Droid lead on its actual Google Play listing.
+        # The small TV landing collection is not an exhaustive compatibility list.
+        from independent_sources import play_candidates
+        leads={}
+        for source,ident in android_seeds('tv-games'):
+            leads.setdefault(source,[]).append(ident)
+        for source,ids in leads.items():
+            out.extend(run(source+' TV game detail verification',lambda:play_candidates(seen|{x['id'] for x in out},kind='games',tv=True,seed_packages=ids,seed_source=source)))
+        return out[:30]
     if tv:
         page='https://play.google.com/store/'+('games' if kind=='games' else 'apps')+'?device=tv&hl=en-US'
         try:
