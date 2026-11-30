@@ -927,7 +927,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/wm94i/Work-Review/main/src-tauri/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "Work-Review Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Work-Review for desktop. Automatically track apps, visited websites, and time spent with this local-first personal work review tool.",
+          "keyword": "Work-Review desktop",
+          "summary": "Work-Review is a local-first personal desktop application designed to record context and help you review your day. It automatically organizes used applications, visited websites, window titles, usage time, and optional screenshots into a unified timeline. You can generate daily reports and query your local records using optional AI configurations.",
+          "benefits": "Automatically records your foreground apps, browser pages, and usage duration to reduce manual note-taking. Generates periodic reviews and Markdown exports from data stored locally by default.",
+          "install": "Visit the official GitHub releases page to find the appropriate installation asset for your operating system. Download the installer or package corresponding to your desktop environment to set up the software.",
+          "limitations": "Work records are stored locally by default, but enabling cloud models, web tools, external MCP, or remote storage will transmit relevant content to your configured services. AI and remote integrations remain optional and depend on your own API keys or services."
+        },
+        "fr": {
+          "title": "Work-Review Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Work-Review pour ordinateur. Suivez automatiquement vos applications, sites web visités et temps passé grâce à cet outil local.",
+          "keyword": "Work-Review bureau",
+          "summary": "Work-Review est une application de bureau personnelle axée sur le stockage local pour enregistrer le contexte de travail et analyser votre journée. Elle organise automatiquement les applications utilisées, les sites web visités, les titres de fenêtres et le temps d'utilisation dans une chronologie unifiée. L'outil permet de générer des rapports quotidiens et d'interroger vos registres locaux via des modèles optionnels.",
+          "benefits": "Enregistre automatiquement vos applications au premier plan et la durée d'utilisation pour limiter la prise de notes manuelle. Permet de générer des bilans périodiques et des exportations au format Markdown à partir de données stockées localement par défaut.",
+          "install": "Rendez-vous sur la page officielle des versions GitHub pour trouver l'élément d'installation adapté à votre système d'exploitation. Téléchargez le programme d'installation ou le paquet correspondant à votre environnement de bureau.",
+          "limitations": "Les enregistrements de travail sont stockés localement par défaut, mais l'activation de modèles cloud, d'outils web ou de stockage distant enverra le contenu concerné vers les services configurés. Les fonctionnalités d'intelligence artificielle et les intégrations externes sont facultatives."
+        },
+        "ar": {
+          "title": "Work-Review تحميل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Work-Review لسطح المكتب. تلق/تتبع التطبيقات والمواقع وواجهات المستخدم تلقائياً باستخدام هذه الأداة الشخصية المحلية.",
+          "keyword": "Work-Review سطح المكتب",
+          "summary": "تطبيق Work-Review هو أداة شخصية لسطح المكتب تعتمد على التخزين المحلي لتسجيل سياق العمل ومساعدتك في مراجعة يومك. يقوم بتنظيم التطبيقات المستخدمة والمواقع المزورة وعناوين النوافذ وأوقات الاستخدام تلقائياً ضمن جدول زمني موحد. تتيح لك الأداة إنشاء تقارير يومية واستعلام السجلات المحلية باستخدام نماذج الذكاء الاصطناعي الاختيارية.",
+          "benefits": "يسجل تلقائياً التطبيقات النشطة وصفحات المتصفح ومدة الاستخدام لتقليل الحاجة إلى تدوين الملاحظات اليدوية. يولد مراجعات دورية وتصديرات بتنسيق ماركداون من بيانات مخزنة محلياً بشكل افتراضي.",
+          "install": "قم بزيارة صفحة الإصدارات الرسمية على جيثب للعثور على حزمة التثبيت المناسبة لنظام تشغيلك. قم بتنزيل ملف الإعداد أو الحزمة البرمجية المتوافقة مع بيئة سطح المكتب لديك لإتمام التثبيت.",
+          "limitations": "يتم تخزين سجلات العمل محلياً بشكل افتراضي، ولكن تفعيل نماذج السحابة أو أدوات الويب أو خدمات المزامنة الخارجية سيؤدي إلى إرسال المحتوى ذي الصلة إلى الخدمات التي تقوم بإعدادها. تظل تكاملات الذكاء الاصطناعي والخدمات الخارجية اختيارية."
+        }
+      }
     },
     {
       "id": "ShayanAbbas1/dbdelve",
@@ -973,7 +1003,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/ShayanAbbas1/dbdelve/main/assets/icon/dbdelve.svg",
+      "copy": {
+        "en": {
+          "title": "dbdelve Download & Desktop Guide | NEXDO",
+          "meta_description": "Download dbdelve, a fast, native, cross-platform database client written in Rust and GPUI. Review install steps, database support, and limitations.",
+          "keyword": "dbdelve database client",
+          "summary": "dbdelve is a cross-platform, multi-engine database client written in Rust and GPUI without Electron or JVM dependencies. It is designed to offer a lightweight interface supporting numerous database engines, including Postgres, MySQL, SQLite, and MongoDB, alongside ODBC connectivity. Users can manage connections, inspect query plans, import data files, and customize themes.",
+          "benefits": "Built with Rust and GPUI for memory efficiency and responsive rendering of large tables. Includes connection isolation with customizable title bar colors to distinguish environments.",
+          "install": "Download the appropriate installer or AppImage package from the official GitHub releases page. Alternatively, use command-line methods such as the Homebrew cask or curl script as documented in the publisher repository.",
+          "limitations": "The macOS build may require clearing quarantine flags if not notarized. Certain advanced database engines require an installed ODBC driver to connect."
+        },
+        "fr": {
+          "title": "dbdelve Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez dbdelve, un client de base de données natif et rapide écrit en Rust et GPUI. Consultez les étapes d'installation et la compatibilité.",
+          "keyword": "client de base de données dbdelve",
+          "summary": "dbdelve est un client de base de données multi-moteur multiplateforme développé en Rust avec GPUI, sans Electron ni JVM. Il offre une interface légère prenant en charge divers moteurs de bases de données tels que Postgres, MySQL, SQLite et MongoDB, ainsi que l'accès via ODBC. L'application permet d'organiser les connexions, d'analyser les plans de requêtes et d'importer des fichiers de données.",
+          "benefits": "Conçu en Rust et GPUI pour optimiser l'utilisation de la mémoire et assurer le défilement fluide de grands ensembles de données. Offre une isolation des connexions avec des colorations de barre de titre pour sécuriser les environnements.",
+          "install": "Téléchargez le programme d'installation ou le fichier AppImage depuis la page officielle des versions sur GitHub. Vous pouvez également utiliser les méthodes en ligne de commande comme le cask Homebrew tel que documenté par l'éditeur.",
+          "limitations": "La version macOS peut nécessiter de contourner les alertes de quarantaine du système. Certains systèmes de bases de données nécessitent un pilote ODBC distinct pour fonctionner."
+        },
+        "ar": {
+          "title": "تحميل برنامج dbdelve ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل dbdelve، وهو عميل قواعد بيانات سريع ومحلي مكتوب بلغة Rust و GPUI. اطلع على خطوط التثبيت، محركات الدعم، والقيود.",
+          "keyword": "عميل قواعد البيانات dbdelve",
+          "summary": "برنامج dbdelve هو عميل قواعد بيانات متعدد المحركات ومنصات التشغيل مكتوب بلغة Rust باستخدام إطار عمل GPUI بدون اعتماديات Electron أو JVM. يوفر واجهة خفيفة تدعم العديد من محركات قواعد بيانات مثل Postgres و MySQL و SQLite و MongoDB، بالإضافة إلى الاتصال عبر ODBC. يتيح للمستخدمين تنظيم الاتصالات، فحص خطط الاستعلام، واستيراد ملفات البيانات.",
+          "benefits": "مصمم بلغة Rust و GPUI لكفاءة الذاكرة وعرض الجداول الكبيرة بسلاسة. يتضمن عزل الاتصالات مع ألوان مخصصة لشريط العنوان للتمييز بين بيئات العمل.",
+          "install": "قم بتنزيل حزمة المثبت المناسبة أو ملف AppImage من صفحة الإصدارات الرسمية على GitHub. بدلاً من ذلك، استخدم طرق سطر الأوامر مثل Homebrew أو سكربت التحميل كما هو موضح في المستودع الرسمي.",
+          "limitations": "قد تتطلب نسخة macOS إزالة علامة الحجر الصحي يدوياً إذا لم توثق رسمياً. تتطلب بعض محركات قواعد بيانات ODBC تثبيت المشغل الخارجي بشكل منفصل."
+        }
+      }
     },
     {
       "id": "psygreg/linuxtoys",
@@ -1006,7 +1066,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/psygreg/linuxtoys/master/p3/app/icons/linuxtoys.svg",
+      "copy": {
+        "en": {
+          "title": "linuxtoys Download & Desktop Guide | NEXDO",
+          "meta_description": "Download linuxtoys for Linux systems. Access tools, tweaks, and a software manager compatible with multiple distributions.",
+          "keyword": "linuxtoys download",
+          "summary": "linuxtoys is a software distribution platform and software manager designed for Linux systems. It provides tools and tweaks through an intuitive interface across multiple Linux distributions and architectures. The utility aims to simplify access to powerful Linux functionality and application installation.",
+          "benefits": "Provides an integrated software manager and utility platform for various Linux distributions. Supports x86-64 and AArch64 architectures with architecture-aware packages.",
+          "install": "Run the automated installation script in your terminal using curl to automatically select the correct package for your distribution. Alternatively, choose manual installation by downloading the script and executing it after setting proper permissions.",
+          "limitations": "Support for non-systemd init systems is limited, meaning some application features cannot be offered on those setups. Nix installations disable the built-in self-updater and version gate in favor of Nix profile management."
+        },
+        "fr": {
+          "title": "linuxtoys Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez linuxtoys pour Linux. Gérez des outils, des réglages et des logiciels compatibles avec de nombreuses distributions.",
+          "keyword": "télécharger linuxtoys",
+          "summary": "linuxtoys est une plateforme de distribution et un gestionnaire de logiciels conçu pour les systèmes Linux. Il regroupe des outils et des réglages via une interface intuitive pour de nombreuses distributions et architectures. Cet utilitaire vise à simplifier l'accès aux fonctionnalités avancées de Linux.",
+          "benefits": "Offre un gestionnaire de logiciels intégré et une plateforme d'utilitaires pour diverses distributions Linux. Prend en charge les architectures x86-64 et AArch64 avec des paquets adaptés.",
+          "install": "Exécutez le script d'installation automatisé dans votre terminal via curl pour sélectionner automatiquement le paquet adapté à votre distribution. Vous pouvez également opter pour une installation manuelle en téléchargeant le script et en l'exécutant.",
+          "limitations": "La prise en charge des systèmes d'initialisation sans systemd est limitée, ce qui restreint certaines fonctionnalités de l'application. Les installations sous Nix désactivent le système de mise à jour automatique intégré."
+        },
+        "ar": {
+          "title": "linuxtoys تحميل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل linuxtoys لنظام لينكس. احصل على أدوات، وتعديلات، ومدير برامج متوافق مع توزيعات متعددة.",
+          "keyword": "تحميل linuxtoys",
+          "summary": "تطبيق linuxtoys هو منصة لتوزيع البرمجيات وإدارة الحزم مصممة لنظام لينكس. يوفر أدوات وتعديلات عبر واجهة بديهية لمختلف توزيعات ومعماريات لينكس. تهدف الأداة إلى تبسيط الوصول إلى وظائف لينكس القوية وتثبيت التطبيقات.",
+          "benefits": "يوفر مدير برمجيات متكاملاً ومنصة أدوات لمختلف توزيعات لينكس. يدعم معماريات x86-64 وAArch64 عبر حزم متوافقة مع خصائص الجهاز.",
+          "install": "قم بتشغيل نص التثبيت التلقائي في جهازك الطرفي باستخدام أمر curl لتحديد حزمة التثبيت الصحيحة لتوزيعتك تلقائياً. بدلاً من ذلك، اختر التثبيت اليدوي عن طريق تنزيل النص البرمجي وتنفيده.",
+          "limitations": "الدعم لأنظمة الإقلاع التي لا تعتمد على systemd محدود، مما يمنع توفير بعض ميزات التطبيق عليها. عمليات التثبيت عبر Nix تعطل ميزة التحديث التلقائي المدمجة لصالح إدارة ملفات تعريف Nix."
+        }
+      }
     },
     {
       "id": "vpnhood/VpnHood",
@@ -1049,7 +1139,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "develop"
+      "default_branch": "develop",
+      "logo_url": "https://raw.githubusercontent.com/vpnhood/VpnHood/develop/docs/images/platforms/linux-logo.webp",
+      "copy": {
+        "en": {
+          "title": "VpnHood Download & Desktop Guide | NEXDO",
+          "meta_description": "Download VpnHood for Windows x64. Explore this open-source .NET VPN featuring deep packet inspection resistance, split tunneling, and a kill switch.",
+          "keyword": "VpnHood",
+          "summary": "VpnHood is an open-source VPN written in C# on .NET, covering the engine, apps, and server. It is designed to resist deep packet inspection by making VPN traffic resemble ordinary web browsing. The software supports protocols such as UDP, TCP, and QUIC over IPv4 and IPv6.",
+          "benefits": "Provides features like smart proxies, split tunneling, and no DNS leaks to maintain connection privacy. Includes a persistent kill switch and automatic reconnection mechanisms for network changes.",
+          "install": "Download the official Windows installer asset directly from the verified GitHub repository. Run the executable file to set up the VpnHood client on your system.",
+          "limitations": "Ensure your environment meets the compatibility requirements for the Windows x64 build. Review network configurations carefully when using split tunneling or custom proxies."
+        },
+        "fr": {
+          "title": "Télécharger VpnHood : Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez VpnHood pour Windows x64. Découvrez ce VPN open-source sur .NET résistant à l'inspection paquets en profondeur et doté d'un kill switch.",
+          "keyword": "VpnHood",
+          "summary": "VpnHood est un VPN open-source écrit en C# sur .NET, incluant le moteur, les applications et le serveur. Il est conçu pour résister à l'inspection approfondie des paquets en faisant passer le trafic VPN pour de la navigation web ordinaire. Le logiciel prend en charge des protocoles tels que UDP, TCP et QUIC.",
+          "benefits": "Offre des fonctionnalités telles que les proxys intelligents, la division du tunnel et l'absence de fuites DNS pour préserver la confidentialité. Il intègre un kill switch persistant et des mécanismes de reconnexion automatique.",
+          "install": "Téléchargez l'exécutable officiel pour Windows x64 directement depuis le dépôt GitHub vérifié. Lancez le fichier téléchargé pour installer le client VpnHood sur votre machine.",
+          "limitations": "Vérifiez que votre environnement prend en charge la version Windows x64. Analysez attentivement la configuration réseau lors de l'utilisation de proxys personnalisés."
+        },
+        "ar": {
+          "title": "تحميل VpnHood ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتحميل VpnHood لنظام ويندوز. استكشف شبكة افتراضية مفتوحة المصدر مكتوبة بلغة .NET ومقاومة للفحص العميق للحزم.",
+          "keyword": "VpnHood",
+          "summary": "VpnHood هو برنامج شبكة افتراضية خاصة مفتوح المصدر مكتوب بلغة C# على .NET، ويغطي المحرك والتطبيقات والخادم. تم تصميم البرنامج لمقاومة الفحص العميق للحزم بحيث يبدو حركة مرور الشبكة كالتصفح العادي لزيادة الخصوصية. يدعم البرنامج بروتوكولات متعددة مثل UDP وTCP وQUIC.",
+          "benefits": "يوفر ميزات مثل الوكلاء الأذكياء والانقسام النفقي ومنع تسرب DNS للحفاظ على الخصوصية. يتضمن مفتاح إيقاف طوارئ دائم وآليات إعادة اتصال تلقائية عند تغير الشبكة.",
+          "install": "قم بتنزيل ملف التثبيت الرسمي لنظام ويندوز مباشرة من مستودع GitHub المتحقق منه. قم بتشغيل الملف التنفيذي لإعداد العميل على جهازك.",
+          "limitations": "تأكد من توافق نظام التشغيل لديك مع إصدار ويندوز 64-bit المتوفر. راجع تكوينات الشبكة بعناية عند استخدام النفق المنقسم أو الوكلاء الخارجيين."
+        }
+      }
     },
     {
       "id": "InlitX/streak",
@@ -1086,7 +1206,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/InlitX/streak/main/ios/Runner/Assets.xcassets/AppIcon-accent.appiconset/icon.png",
+      "copy": {
+        "en": {
+          "title": "Streak Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Streak desktop application for offline habit tracking. Learn requirements, installation steps, and limitations for this open source tool.",
+          "keyword": "Streak desktop download",
+          "summary": "Streak is a minimal, private, and ad-free habit tracker built using Flutter. It allows users to log habits in a single tap, maintain momentum, and watch their streaks grow entirely offline. The application operates under the GPL-3.0 license and is designed without accounts or tracking.",
+          "benefits": "Users can track their daily routines privately without ads or external server tracking. All data is kept offline on your device for complete personal control.",
+          "install": "To install the software, visit the official GitHub releases page. Download the appropriate setup file such as Streak-windows-x64-setup.exe for Windows or the AppImage for Linux.",
+          "limitations": "The software is provided as an open-source tool under the GPL-3.0 license with offline functionality, meaning cloud sync features are absent."
+        },
+        "fr": {
+          "title": "Streak : Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau Streak pour le suivi des habitudes hors ligne. Consultez les étapes d'installation et les contraintes.",
+          "keyword": "télécharger Streak bureau",
+          "summary": "Streak est un outil de suivi des habitudes minimaliste, privé et sans publicité, développé avec Flutter. Il permet d'enregistrer des habitudes en un seul geste et de suivre sa progression entièrement hors ligne. L'application fonctionne sous licence GPL-3.0 sans nécessiter de compte ni de suivi.",
+          "benefits": "Les utilisateurs peuvent suivre leurs routines quotidiennes en toute confidentialité, sans publicité ni suivi par des serveurs externes. Toutes les données sont conservées hors ligne sur votre appareil.",
+          "install": "Pour installer le logiciel, rendez-vous sur la page officielle des versions GitHub. Téléchargez le fichier d'installation approprié, tel que Streak-windows-x64-setup.exe pour Windows ou l'AppImage pour Linux.",
+          "limitations": "Ce logiciel open source sous licence GPL-3.0 fonctionne entièrement hors ligne, ce qui signifie qu'aucune fonctionnalité de synchronisation cloud n'est incluse."
+        },
+        "ar": {
+          "title": "تحميل برنامج Streak ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب Streak لتتبع العادات دون اتصال بالإنترنت. تعرف على متطلبات التثبيت والقيود.",
+          "keyword": "تحميل برنامج Streak",
+          "summary": "Streak هو متعقب عادات بسيط وخاص وخالٍ من الإعلانات تم إنشاؤه باستخدام إطار عمل Flutter. يتيح للمستخدمين تسجيل العادات بنقرة واحدة ومراقبة تقدمهم بالكامل دون اتصال بالإنترنت. يعمل التطبيق تحت رخصة GPL-3.0 وتم تصميمه دون الحاجة لحسابات أو تتبع.",
+          "benefits": "يمكن للمستخدمين تتبع روتينهم اليومي بشكل خاص ودون إعلانات أو خوادم تتبع خارجية. يتم الاحتفاظ بجميع البيانات دون اتصال على جهازك لتحكم شخصي كامل.",
+          "install": "لتثبيت البرنامج، قم بزيارة صفحة الإصدارات الرسمية على GitHub. قم بتنزيل ملف الإعداد المناسب مثل Streak-windows-x64-setup.exe لنظام ويندوز أو ملف AppImage لنظام لينكس.",
+          "limitations": "يتم توفير البرنامج كأداة مفتوحة المصدر بموجب ترخيص GPL-3.0 مع وظائف تعمل دون اتصال بالإنترنت، مما يعني غياب ميزات المزامنة السحابية."
+        }
+      }
     },
     {
       "id": "ActivityWatch/activitywatch",
@@ -1170,7 +1320,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/aayushch/laya/main/ui/src-tauri/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "Laya Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Laya desktop application for local-first AI notification management. Review features, constraints, and get the official release link.",
+          "keyword": "Laya desktop app",
+          "summary": "Laya is an open-source, local-first AI notification command center that aggregates updates from Slack, Gmail, GitHub, Jira, Notion, Outlook, and Calendar. It utilizes local LLMs via Ollama and LM Studio, or cloud models via bring-your-own-keys, to present processed Action Cards for approval. The software routes events to specialized AI personas and supports cross-platform context association.",
+          "benefits": "Aggregates notifications from multiple professional platforms into a single interface. Processes events locally or via cloud models to stage actionable responses.",
+          "install": "Download the official installer or package matching your operating system directly from the verified GitHub repository releases page. Execute the downloaded setup file following standard desktop installation prompts.",
+          "limitations": "Requires configuration of external tool integrations and compatible local LLM providers or API keys to function effectively as an aggregation hub."
+        },
+        "fr": {
+          "title": "Laya Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau Laya pour la gestion des notifications IA locales. Consultez les fonctionnalités et le lien officiel.",
+          "keyword": "application de bureau Laya",
+          "summary": "Laya est un centre de commande de notifications IA open-source et local qui regroupe les mises à jour de Slack, Gmail, GitHub, Jira, Notion, Outlook et Calendar. Il utilise des LLM locaux via Ollama et LM Studio, ou des modèles cloud avec vos propres clés, pour présenter des cartes d'action prêtes à être approuvées. Le logiciel route les événements vers des personas IA spécialisés et prend en charge l'association de contextes.",
+          "benefits": "Regroupe les notifications de plusieurs plateformes professionnelles dans une interface unique. Traite les événements localement ou via des modèles cloud pour préparer des réponses exploitables.",
+          "install": "Téléchargez le programme d'installation officiel ou le paquet correspondant à votre système d'exploitation directement depuis la page des versions du dépôt GitHub vérifié. Exécutez le fichier d'installation téléchargé en suivant les instructions standard.",
+          "limitations": "Nécessite la configuration d'intégrations d'outils externes et de fournisseurs LLM locaux compatibles ou de clés API pour fonctionner efficacement."
+        },
+        "ar": {
+          "title": "تنزيل تطبيق سطح المكتب Laya ودليل الاستخدام | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب Laya لإدارة إشعارات الذكاء الاصطناعي المحلية. راجع الميزات والقيود ورابط الإصدار الرسمي.",
+          "keyword": "تطبيق سطح المكتب Laya",
+          "summary": "Laya هو مركز قيادة لإشعارات الذكاء الاصطناعي مفتوح المصدر ومرتكز على التخزين المحلي، يجمع التحديثات من Slack وGmail وGitHub وJira وNotion وOutlook وCalendar. يستიدم نماذج لغوية محلية عبر Ollama وLM Studio أو نماذج سحابية عبر مفاتيح خاصة لعرض بطاقات إجراءات جاهزة للموافقة. يوجه البرنامج الأحداث إلى شخصيات ذكاء اصطناعي متخصصة ويدعم ربط السياق عبر المنصات.",
+          "benefits": "يجمع الإشعارات من منصات مهنية متعددة في واجهة واحدة. يعالج الأحداث محلياً أو عبر نماذج سحابية لتجهيز استجابات قابلة للتنفيذ.",
+          "install": "قم بتنزيل المثبت الرسمي أو الحزمة المواتية لنظام تشغيلك مباشرة من صفحة الإصدارات في مستودع GitHub التحقق منه. شغل ملف الإعداد الذي تم تنزيله باتباع مطالبات التثبيت القياسية لسطح المكتب.",
+          "limitations": "يتطلب تكوين عمليات تكامل الأدوات الخارجية ومزودي النماذج اللغوية المحلية المتوافقة أو مفاتيح واجهة برمجة التطبيقات ليعمل بفعالية كمركز تجميع."
+        }
+      }
     },
     {
       "id": "VoltiusApp/voltius",
@@ -1220,7 +1400,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/VoltiusApp/voltius/main/src-tauri/icons/128x128.png",
+      "copy": {
+        "en": {
+          "title": "Voltius Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Voltius, a local-first SSH, SFTP, and Serial client for Windows, Linux, and macOS. Review installation steps, features, and constraints.",
+          "keyword": "Voltius download",
+          "summary": "Voltius is a local-first SSH, SFTP, and Serial client built with Rust and Tauri. It offers features such as split terminal panes, port forwarding, container monitoring, and end-to-end encrypted synchronization. Users can run it without an account, utilizing local storage or custom sync configurations.",
+          "benefits": "Provides multi-platform remote server management tools including a dual-pane file transfer system and persistent terminal sessions. Supports importing configurations from tools like PuTTY and Termius.",
+          "install": "Visit the official GitHub repository releases page to download the correct installer package for your operating system. Execute the downloaded setup file or package following standard desktop installation procedures.",
+          "limitations": "Some collaborative capabilities such as real-time cloud sync and team vaults require paid add-ons or Pro subscriptions. The software status is currently listed as beta."
+        },
+        "fr": {
+          "title": "Télécharger Voltius : Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez Voltius, un client SSH, SFTP et série local pour Windows, Linux et macOS. Consultez les étapes d'installation et les fonctionnalités.",
+          "keyword": "télécharger Voltius",
+          "summary": "Voltius est un client SSH, SFTP et série orienté local, conçu avec Rust et Tauri. Il intègre la gestion de sessions persistantes, le transfert de fichiers et des outils de surveillance des conteneurs. Aucune création de compte n'est obligatoire pour utiliser les fonctions de base.",
+          "benefits": "Il permet de gérer des connexions distantes via des terminaux divisés et un gestionnaire de fichiers bi-volet. Les utilisateurs peuvent importer des données depuis d'autres clients de terminaux courants.",
+          "install": "Rendez-vous sur la page des versions du dépôt GitHub officiel pour récupérer le fichier d'installation adapté à votre système. Lancez le programme téléchargé pour finaliser la mise en place sur votre bureau.",
+          "limitations": "Certaines options avancées de synchronisation en temps réel et de gestion d'équipe font partie d'abonnements payants. Le logiciel est actuellement en phase bêta."
+        },
+        "ar": {
+          "title": "تحميل برنامج Voltius للسطح المكتب | NEXDO",
+          "meta_description": "قم بتحميل Voltius، عميل SSH وSFTP وتسلسلي لأنظمة ويندوز ولينكس وماك. تعرف على خطوات التثبيت والميزات والقيود التقنية.",
+          "keyword": "تحميل Voltius",
+          "summary": "فولتيوس هو عميل SSH وSFTP وتسلسلي يركز على التخزين المحلي، مصمم باستخدام لغة Rust وإطار عمل Tauri. يوفر المجلدات والتبويبات، وإدارة الحاويات، ومزامنة مشفرة من端 إلى end دون الحاجة لحساب إلزامي.",
+          "benefits": "يتيح إدارة الخوادم البعيدة عبر نوافذ طرفية مقسمة ومدير ملفات ثنائي اللوحة. يدعم استيراد الإعدادات من عملاء آخرين مثل PuTTY وTermius.",
+          "install": "انتقل إلى صفحة الإصدارات الرسمية في مستودع GitHub لتحميل حزمة التثبيت الملائمة لنظام تشغيلك. شغّل الملف المنزَل واتبع الخطوات القياسية لإتمام التثبيت.",
+          "limitations": "تتطلب بعض الميزات التعاونية مثل المزامنة السحابية الفورية ومخازن الفرق اشتراكات مدفوعة. البرنامج حالياً في مرحلة الإصدار التجريبي."
+        }
+      }
     },
     {
       "id": "tigicion/dao-code",
@@ -1337,7 +1547,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/jithin-sabu/purge-app/main/Assets/purge-iOS-Default-1024x1024@1x.png",
+      "copy": {
+        "en": {
+          "title": "purge-app Download & Desktop Guide | NEXDO",
+          "meta_description": "Download purge-app for macOS to clear cache and junk files safely. Open-source native Mac app sends items to the Trash by default.",
+          "keyword": "purge-app macOS cache cleaner",
+          "summary": "purge-app is a free, open-source native Mac application designed to clear cache and junk files that accumulate on macOS. It identifies unnecessary files, explains what each one is, and moves them to the Trash by default so they can be restored if needed. The software requires macOS 13 or later.",
+          "benefits": "Helps free up storage space on your Mac by locating accumulated cache and junk files. Moves deleted items to the Trash by default, allowing you to easily recover files if necessary.",
+          "install": "Download the Purgev1.18.1.dmg file from the official GitHub releases page. Open the downloaded image and drag Purge to your Applications folder.",
+          "limitations": "Some files are deleted permanently rather than sent to the Trash. Full Disk Access is optional and required only for scanning specific locations like App Store caches and large files."
+        },
+        "fr": {
+          "title": "purge-app Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez purge-app pour macOS afin de nettoyer les caches et fichiers inutiles en toute sécurité. Application open-source native pour Mac.",
+          "keyword": "purge-app nettoyer cache mac",
+          "summary": "purge-app est une application native Mac gratuite et open-source conçue pour nettoyer les caches et les fichiers indésirables accumulés sur macOS. Elle identifie les éléments superflus et les envoie par défaut dans la Corbeille pour permettre une restauration éventuelle. Le logiciel nécessite macOS 13 ou une version ultérieure.",
+          "benefits": "Permet de libérer de l'espace de stockage sur votre Mac en localisant les caches et fichiers inutiles. Envoie les fichiers supprimés dans la Corbeille par défaut pour faciliter leur récupération.",
+          "install": "Téléchargez le fichier .dmg depuis la page officielle des versions sur GitHub. Ouvrez-le et faites glisser Purge vers le dossier Applications.",
+          "limitations": "Certains éléments sont supprimés de manière définitive au lieu d'être envoyés dans la Corbeille. L'accès complet au disque est optionnel mais nécessaire pour analyser l'ensemble des caches et des fichiers volumineux."
+        },
+        "ar": {
+          "title": "purge-app تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق purge-app لنظام macOS لتنظيف الملفات المؤقتة والملفات غير الضرورية بأمان. تطبيق مفتوح المصدر لأجهزة ماك.",
+          "keyword": "purge-app تنظيف ماك ذاكرة التخزين المؤقت",
+          "summary": "تطبيق purge-app هو أداة مجانية ومفتوحة المصدر لأجهزة ماك مخصصة لمسح ذاكرة التخزين المؤقت والملفات غير الضرورية المتراكمة على نظام macOS. يحدد التطبيق الملفات غير الهامة وينقلها إلى سلة المهملات افتراضياً ليتسنى استرجاعها عند الحاجة. يتطلب تشغيل البرنامج نظام macOS 13 أو أحدث.",
+          "benefits": "يساعد في توفير مساحة تخزين على جهاز ماك من خلال تحديد الملفات المؤقتة والمهملات المتراكمة. ينقل الملفات المحذوفة إلى سلة المهملات افتراضياً مما يتيح لك استعادتها بسهولة.",
+          "install": "قم بتنزيل ملف .dmg من صفحة الإصدارات الرسمية على جيثب. افتح الملف واسحب تطبيق purge إلى مجلد التطبيقات لديك.",
+          "limitations": "بعض الملفات يتم حذفها بشكل دائم بدلاً من نقلها إلى سلة المهملات. صلاحية الوصول الكامل القرص اختيارية ومطلوبة فقط لفحص مواقع محددة مثل ذاكرة التخزين المؤقت لمتجر التطبيقات والملفات الكبيرة."
+        }
+      }
     },
     {
       "id": "hhyqhh/inno-agent",
@@ -1372,7 +1612,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/hhyqhh/inno-agent/main/build/icon.png",
+      "copy": {
+        "en": {
+          "title": "inno-agent Download & Desktop Guide | NEXDO",
+          "meta_description": "Download inno-agent, an open-source personal learning desktop agent featuring three-layer memory, proactive scheduling, and a practice lab for macOS and Windows.",
+          "keyword": "inno-agent desktop download",
+          "summary": "inno-agent is an open-source personal learning agent built with a three-layer memory architecture, proactive scheduler, and a workspace-scoped Practice Lab. It features an Electron-based desktop app for macOS and Windows that helps organize long-term educational support through an inspectable learner profile and native wiki. The software operates as a single-process tool designed for individual learners rather than multi-user server deployments.",
+          "benefits": "Provides structured long-term educational support via an inspectable L1 learner profile, L2 wiki knowledge base, and cross-conversation L3 recall. Integrates personal messaging channels and an in-browser terminal practice lab without modifying its underlying SDK kernel.",
+          "install": "Retrieve the appropriate installer or AppImage bundle for your macOS or Windows operating system directly from the official GitHub releases page. Run the setup package or move the application to your desktop environment to start the single-user workspace.",
+          "limitations": "Operates under a strict single-process architecture with no multi-user concurrency, horizontal scaling, or built-in authentication model. Busy prompt queues will return session busy blockers rather than silently queuing background tasks."
+        },
+        "fr": {
+          "title": "Télécharger inno-agent et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez inno-agent, un agent d'apprentissage personnel open source avec mémoire à trois couches, pour macOS et Windows.",
+          "keyword": "inno-agent télécharger bureau",
+          "summary": "inno-agent est un agent d'apprentissage personnel open source doté d'une architecture de mémoire à trois couches, d'un planificateur proactif et d'un laboratoire de pratique. Il propose une application de bureau basée sur Electron pour macOS et Windows afin d'organiser le soutien pédagogique à long terme. Le logiciel fonctionne comme un outil monoprocessus conçu pour des utilisateurs individuels.",
+          "benefits": "Offre un suivi pédagogique structuré à long terme grâce à un profil d'apprenant L1, une base de connaissances wiki L2 et un rappel L3 inter-conversations. Intègre des canaux de messagerie personnels et un laboratoire de pratique avec terminal sans modifier le noyau du SDK sous-jacent.",
+          "install": "Téléchargez le programme d'installation ou le paquet AppImage correspondant à votre système macOS ou Windows directement depuis la page officielle des versions GitHub. Exécutez le paquet d'installation pour configurer votre espace de travail.",
+          "limitations": "Fonctionne selon une architecture monoprocessus stricte sans prise en charge de la concurrence multi-utilisateur, de la mise à l'échelle horizontale ou de l'authentification. Les files d'attente occupées renvoient des alertes de blocage au lieu de traiter les tâches en arrière-plan."
+        },
+        "ar": {
+          "title": "تحميل برنامج inno-agent ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل inno-agent، وهو وكيل تعلم شخصي مفتوح المصدر يضم ذاكرة من ثلاث طبقات وجدولة استباقية لأنظمة ماك ويندوز.",
+          "keyword": "تحميل inno-agent سطح المكتب",
+          "summary": "inno-agent هو وكيل تعلم شخصي مفتوح المصدر يتميز ببنية ذاكرة من ثلاث طبقات ومجدول استباقي ومختبر ممارسة مخصص. يوفر تطبيق سطح مكتب يعتمد على إلكترون لنظامي التشغيل ماك ويندوز للمساعدة في تنظيم الدعم التعليمي على المدى الطويل. يعمل البرنامج كأداة أحادية العملية مصممة للمتعلمين الأفراد وليس لنشر الخوادم متعددة المستخدمين.",
+          "benefits": "يوفر دعماً تعليمياً منظماً طويل المدى عبر ملف تعريف المتعلم للطبقة الأولى، وقاعدة معارف الويكي للطبقة الثانية، والاسترجاع عبر المحادثات للطبقة الثالثة. يدمج قنوات مراسلة شخصية ومختبر ممارسة دون تعديل نواة حزمة تطوير البرامج الأساسية.",
+          "install": "احصل على المثبت المناسب أو حزمة AppImage لنظام تشغيل ماك أو ويندوز مباشرة من صفحة الإصدارات الرسمية على جيت هب. قم بتشغيل حزمة الإعداد لبدء تشغيل مساحة العمل أحادية المستخدم.",
+          "limitations": "يعمل تحت بنية صارمة أحادية العملية بدون دعم التزامن لعدة مستخدمين أو التوسع الأفقي أو نماذج المصادقة. تؤدي قوائم الانتظار المشغولة إلى إرجاع تفاصيل حظر الجلسة بدلاً من الانتظار بصمت."
+        }
+      }
     },
     {
       "id": "Ceceliaee/patina",
@@ -1444,7 +1714,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/PM-Shawn/Abu-Cowork/main/builtin-plugin-market/apps/ecommerce/assets/logo.svg",
+      "copy": {
+        "en": {
+          "title": "Abu-Cowork Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Abu-Cowork, an open-source local-first AI office assistant for your desktop. Review installation steps, system requirements, and features.",
+          "keyword": "Abu-Cowork desktop assistant",
+          "summary": "Abu-Cowork is an open-source, local-first AI office assistant designed for desktop environments. Users can describe a file or desired result in one sentence, allowing the software to plan and execute tasks such as reading local files, writing documents, and running commands. It supports multiple integrations including Claude, OpenAI, DeepSeek, and Ollama.",
+          "benefits": "It provides autonomous planning and task execution directly on your machine while keeping data local and privacy-safe. Features include a workspace file tree, code canvas, and support for multi-agent parallel execution.",
+          "install": "Obtain the official installer package from the verified GitHub releases repository. Run the downloaded setup executable or disk image to complete the installation on your desktop system.",
+          "limitations": "High-risk tasks require user confirmation through plan mode, and proper functionality depends on configuring compatible AI model providers or local endpoints."
+        },
+        "fr": {
+          "title": "Télécharger Abu-Cowork et Guide | NEXDO",
+          "meta_description": "Téléchargez Abu-Cowork, un assistant bureautique IA open-source et local pour votre bureau. Consultez les étapes d'installation et les fonctionnalités.",
+          "keyword": "Abu-Cowork assistant de bureau",
+          "summary": "Abu-Cowork est un assistant bureautique IA open-source, axé sur le local, conçu pour les environnements de bureau. Les utilisateurs décrivent le résultat souhaité en une phrase, et le logiciel planifie et exécute des tâches telles que la lecture de fichiers et l'exécution de commandes. Il prend en charge des intégrations telles que Claude, OpenAI, DeepSeek et Ollama.",
+          "benefits": "Il offre une planification autonome et une exécution de tâches directement sur votre machine tout en préservant la confidentialité des données. Les fonctionnalités comprennent un arbre de fichiers de l'espace de travail et une exécution multi-agents en parallèle.",
+          "install": "Obtenez le paquet d'installation officiel depuis le dépôt de versions GitHub vérifié. Exécutez le programme d'installation ou l'image disque téléchargée pour finaliser l'installation sur votre système.",
+          "limitations": "Les tâches à haut risque nécessitent une confirmation de l'utilisateur via le mode plan, et le bon fonctionnement dépend de la configuration de fournisseurs de modèles d'IA compatibles."
+        },
+        "ar": {
+          "title": "تحميل Abu-Cowork ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Abu-Cowork، وهو مساعد مكتب ذكي مفتوح المصدر ومحلي لسطح المكتب. راجع خطوات التثبيت والميزات المتاحة.",
+          "keyword": "مساعد سطح المكتب Abu-Cowork",
+          "summary": "Abu-Cowork هو مساعد مكتب ذكي مفتوح المصدر ويعتمد على التخزين المحلي ومصمم لأجهزة سطح المكتب. يتيح للمستخدمين وصف النتيجة المطلوبة في جملة واحدة ليقوم البرنامج بالتخطيط وتنفيذ مهام مثل قراءة الملفات المحلية وكتابة المستندات. وهو يدعم مزودين متعددين مثل Claude و OpenAI و DeepSeek و Ollama.",
+          "benefits": "يوفر تخطيطاً مستقلاً وتنفيذ المهام مباشرة على جهازك مع الحفاظ على خصوصية البيانات محلياً. تتضمن الميزات شجرة ملفات مساحة العمل ودعم تنفيذ المهام المتعددة المتوازية.",
+          "install": "احصل على حزمة التثبيت الرسمية من مستودع الإصدارات التحقق منه على GitHub. قم بتشغيل ملف الإعداد أو قرص التثبيت الذي تم تنزيله لإكمال العملية على نظامك.",
+          "limitations": "تتطلب المهام عالية المخاطر تأكيد المستخدم من خلال وضع التخطيط، كما يعتمد التشغيل السليم على تكوين موظفي أو نقاط نهاية نماذج الذكاء الاصطناعي المتوافقة."
+        }
+      }
     },
     {
       "id": "juntaosun/ComeCut",
@@ -7145,14 +7445,28 @@
     "mac-apk",
     "gonavi",
     "aider-desk",
-    "sshpilot"
+    "sshpilot",
+    "work-review",
+    "dbdelve",
+    "linuxtoys",
+    "vpnhood",
+    "streak",
+    "laya",
+    "voltius",
+    "purge-app",
+    "inno-agent",
+    "abu-cowork"
   ],
   "failures": {
     "codex": "No verified app logo in publisher README or repository",
     "rtk": "No verified app logo in publisher README or repository",
     "vnote": "No verified app logo in publisher README or repository",
     "kitty": "No verified app logo in publisher README or repository",
-    "app-store-connect-cli": "No verified app logo in publisher README or repository"
+    "app-store-connect-cli": "No verified app logo in publisher README or repository",
+    "activitywatch": "No verified app logo in publisher README or repository",
+    "dao-code": "No verified app logo in publisher README or repository",
+    "rocket-chat-electron": "No verified app logo in publisher README or repository",
+    "patina": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "codex": 2,
@@ -7169,7 +7483,21 @@
     "mac-apk": 1,
     "gonavi": 1,
     "aider-desk": 1,
-    "sshpilot": 1
+    "sshpilot": 1,
+    "work-review": 1,
+    "dbdelve": 1,
+    "linuxtoys": 1,
+    "vpnhood": 1,
+    "streak": 1,
+    "activitywatch": 2,
+    "laya": 1,
+    "voltius": 1,
+    "dao-code": 2,
+    "rocket-chat-electron": 3,
+    "purge-app": 1,
+    "inno-agent": 1,
+    "patina": 1,
+    "abu-cowork": 1
   },
   "target_per_category": 10,
   "available_by_category": {
