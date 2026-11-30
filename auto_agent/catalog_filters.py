@@ -57,6 +57,14 @@ def run():
             if not select or not grid:continue
             for old in soup.select('.v-game-tabs, main .categories'):old.decompose()
             parent=select.parent
+            # Homepage discovery uses the global header search and category rails.
+            # Keep legacy controls in the DOM only for existing catalog initialization.
+            if path==folder/'index.html' and parent:
+                parent['data-nexdo-home-toolbar']='1'
+                parent['hidden']=''
+            elif parent:
+                parent.attrs.pop('data-nexdo-home-toolbar',None)
+                parent.attrs.pop('hidden',None)
             if parent:parent['class']=[c for c in parent.get('class',[]) if c!='v-one-platform']
             select.clear()
             select['aria-label']=words[0]

@@ -3,11 +3,18 @@ const {chromium}=require('playwright');const assert=require('node:assert/strict'
 for(const width of [320,390,1366]){
 const ctx=await browser.newContext({viewport:{width,height:900},reducedMotion:'reduce'});
 const page=await ctx.newPage();await page.route('**/*',r=>new URL(r.request().url()).hostname==='127.0.0.1'?r.continue():r.abort());
-for(const path of ['/','/latest/','/security-tools.html','/mobile/','/games/','/ar/']){
+for(const path of ['/','/latest/','/security-tools.html','/mobile/','/games/','/fr/','/ar/']){
  await page.goto('http://127.0.0.1:8765'+path);
  await page.locator('.header .nexdo-theme-toggle').waitFor();
  await page.evaluate(()=>localStorage.setItem('nexdo-cookie-consent-v1','reject'));
  const toolbar=page.locator('main :is(.toolbar,.v-toolbox)').first();
+ if(path==='/'||path==='/ar/'||path==='/fr/'){
+  assert(await toolbar.isHidden(),'Homepage secondary filters must be hidden');
+  assert(await page.locator('#osFilter').isHidden());
+  assert(await page.locator('#sortFilter').isHidden());
+  assert.equal(await page.locator('.nexdo-catalog-search--desktop').count(),1);
+  continue;
+ }
  await toolbar.waitFor();
  await page.waitForFunction(()=>getComputedStyle(document.querySelector('main select')).backgroundImage.includes('data:image/svg+xml'));
  for(const theme of ['light','dark']){

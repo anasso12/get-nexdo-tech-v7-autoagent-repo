@@ -908,3 +908,6 @@ html body .hero.nexdo-motion-hero [data-hero-title] .nexdo-hero-line{min-height:
 html body .hero.nexdo-motion-hero [data-hero-title] .nexdo-hero-caret::after{content:'';display:inline-block;vertical-align:-.05em;height:.9em;width:2px;margin-inline-start:2px;background:currentColor;animation:nexdo-typing-caret .65s step-end infinite}
 @keyframes nexdo-typing-caret{50%{opacity:0}}
 @media(prefers-reduced-motion:reduce){html body .hero.nexdo-motion-hero [data-hero-title] .nexdo-hero-caret::after{display:none}}
+
+/* Homepage only: no secondary filter/sort toolbar or reserved blank space. */
+html body main .toolbar[data-nexdo-home-toolbar],html body main .v-toolbox[data-nexdo-home-toolbar]{display:none!important;margin:0!important;padding:0!important;min-height:0!important}
