@@ -4399,7 +4399,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/izwi-ai/izwi/main/images/app-icon.png",
+      "copy": {
+        "en": {
+          "title": "izwi Download & Desktop Guide | NEXDO",
+          "meta_description": "Download izwi for desktop to run local voice AI, speech-to-text, text-to-speech, and voice cloning on your machine with an OpenAI-compatible API.",
+          "keyword": "izwi desktop app",
+          "summary": "Izwi is an open-source voice AI application that runs entirely on your machine to handle speech-to-text, text-to-speech, voice cloning, diarization, and voice chat. It provides a desktop app, web UI, and CLI, while exposing an OpenAI-compatible API server for local developer workflows. Models download once from Hugging Face so inference can run locally without external cloud services or API keys.",
+          "benefits": "Enables local voice interactions, transcription, and text-to-speech generation directly on your hardware. Supplies an OpenAI-compatible API server for local development and tool calling.",
+          "install": "Download the appropriate installer from the official GitHub releases page for your operating system. Follow standard local platform installation steps and handle any initial security prompts for unsigned builds.",
+          "limitations": "Desktop builds are not currently code-signed, requiring manual authorization during initial launch. Models require adequate local system resources and memory."
+        },
+        "fr": {
+          "title": "izwi Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau izwi pour exécuter une IA vocale locale, de la synthèse et de la reconnaissance vocale sur votre machine.",
+          "keyword": "application de bureau izwi",
+          "summary": "Izwi est une application d'IA vocale open-source fonctionnant entièrement sur votre machine pour gérer la reconnaissance vocale, la synthèse vocale, le clonage de voix et le chat vocal. Elle offre une interface de bureau, web et CLI tout en proposant un serveur API compatible OpenAI pour les développeurs. Les modèles se téléchargent une seule fois depuis Hugging Face pour fonctionner hors ligne sans clé API cloud.",
+          "benefits": "Permet des interactions vocales locales, des transcriptions et de la synthèse vocale directement sur votre matériel. Fournit un serveur API compatible OpenAI pour les flux de développement locaux.",
+          "install": "Téléchargez le programme d'installation correspondant depuis la page officielle des versions GitHub pour votre système d'exploitation. Suivez les étapes d'installation locales standard et approuvez manuellement les builds non signés si nécessaire.",
+          "limitations": "Les versions de bureau ne sont pas encore signées numériquement, ce qui nécessite une autorisation manuelle au premier lancement. Les modèles exigent des ressources système locales adaptées."
+        },
+        "ar": {
+          "title": "izwi تحميل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب izwi لتشغيل الذكاء الاصطناعي الصوتي المحلي، تحويل الكلام إلى نص، واستنساخ الأصوات على جهازك.",
+          "keyword": "تطبيق سطح المكتب izwi",
+          "summary": "Izwi هو تطبيق ذكاء اصطناعي صوتي مفتوح المصدر يعمل بالكامل على جهازك للتعامل مع وتحويل الكلام إلى نص، والنصوص إلى كلام، واستنساخ الأصوات، والدردشة الصوتية. يوفر واجهة سطح مكتب، وواجهة ويب، واسطر أوامر، مع توفير خادم واجهة برمجة تطبيقات متوافق مع OpenAI للمطورين المحليين. يتم تنزيل النماذج مرة واحدة من Hugging Face لتعمل محلياً دون الحاجة لخدمات سحابة أو مفتاح API.",
+          "benefits": "يتيح التفاعلات الصوتية المحلية، والنسخ، وتوليد الكلام إلى نص مباشرة على أجهزتك. يوفر خادم واجهة برمجة تطبيقات متوافق مع OpenAI لتطوير الأدوات المحلية.",
+          "install": "قم بتنزيل المثبت المناسب من صفحة الإصدارات الرسمية على GitHub لنظام تشغيلك. اتبع خطوات التثبيت المحلية القياسية وتجاوز أي تنبيهات أمنية أولية للإصدارات غير الموقعّة.",
+          "limitations": "إصدارات سطح المكتب غير موقعة حالياً، مما يتطلب إذناً يدويناً عند التشغيل الأول. تتطلب النماذج موارد نظام محلية كافية ومساحة ذاكرة ملائمة."
+        }
+      }
     },
     {
       "id": "ferraridamiano/ConverterNOW",
@@ -5295,7 +5325,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "Homebrew Casks",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/qishibo/AnotherRedisDesktopManager/master/src/assets/logo.png",
+      "copy": {
+        "en": {
+          "title": "AnotherRedisDesktopManager Download & Desktop Guide | NEXDO",
+          "meta_description": "Download AnotherRedisDesktopManager for Linux, Windows, and Mac. Learn installation steps and requirements for this Redis desktop manager GUI.",
+          "keyword": "AnotherRedisDesktopManager",
+          "summary": "AnotherRedisDesktopManager is a desktop GUI client designed for managing Redis databases across Linux, Windows, and Mac platforms. According to publisher documentation, it is built to handle massive keys without crashing during loading. Users can manage their databases using compatible operating systems and select package formats suited to their environment.",
+          "benefits": "This utility helps developers manage Redis keys and instances efficiently through a graphical interface. It handles large sets of keys without unexpected interruptions.",
+          "install": "Download the latest release package from the official GitHub repository for your operating system. Double-click the installer or run the appropriate package manager command to set it up.",
+          "limitations": "Certain systems like macOS may require executing a quarantine removal command if the application fails to open initially. Linux snap users might need to configure permissions manually for private keys."
+        },
+        "fr": {
+          "title": "Télécharger AnotherRedisDesktopManager | Guide de bureau",
+          "meta_description": "Téléchargez AnotherRedisDesktopManager pour Linux, Windows et Mac. Consultez les instructions d'installation de ce client GUI pour Redis.",
+          "keyword": "AnotherRedisDesktopManager",
+          "summary": "AnotherRedisDesktopManager est un client GUI de bureau conçu pour administrer des bases de données Redis sur Linux, Windows et Mac. D'après la documentation de l'éditeur, il gère les clés volumineuses sans planter lors du chargement. Les utilisateurs peuvent exploiter ce logiciel sur les systèmes compatibles pris en charge.",
+          "benefits": "Cet outil simplifie la gestion des instances Redis via une interface graphique dédiée. Il permet de manipuler de grandes quantités de clés de manière stable.",
+          "install": "Téléchargez le dernier paquet de publication depuis le dépôt officiel GitHub pour votre système d'exploitation. Double-cliquez sur le fichier ou utilisez le gestionnaire de paquets adapté pour lancer l'installation.",
+          "limitations": "Sous macOS, une commande spécifique peut s'avérer nécessaire pour contourner les restrictions de quarantaine si l'application refuse de s'ouvrir. Des ajustements de permissions peuvent être requis sous Linux."
+        },
+        "ar": {
+          "title": "تنزيل AnotherRedisDesktopManager ودليل سطح المكتب",
+          "meta_description": "قم بتنزيل AnotherRedisDesktopManager لأنظمة Linux وWindows وMac. تعرف على خطوات التثبيت لهذا العميل الرسومي لقواعد بيانات Redis.",
+          "keyword": "AnotherRedisDesktopManager",
+          "summary": "تطبيق AnotherRedisDesktopManager هو واجهة رسومية لسطح المكتب تهدف إلى إدارة قواعد بيانات Redis عبر أنظمة Linux وWindows وMac. وفقاً لوثائق الناشر، تم تصميمه للتعامل مع المفاتيح الضخمة دون حدوث أعطال أثناء التحميل. يمكن للمستخدمين تثبيت الحزم الملائمة لأنظمتهم المعتمدة.",
+          "benefits": "يساعد هذا البرنامج المطورين في التعامل مع قواعد بيانات Redis عبر واجهة مستخدم رسومية. يتميز بقدرته على معالجة مجموعات كبيرة من المفاتيح باستقرار.",
+          "install": "قم بتنزيل أحدث حزمة إصدار من مستودع GitHub الرسمي المتوافق مع نظام تشغيلك. انقر نقراً مزدوجاً فوق الملف أو استخدم أداة إدارة الحزم المناسبة لإتمام التثبيت.",
+          "limitations": "قد تتطلب بعض الأنظمة مثل macOS تنفيذ أمر إزالة الحجر الصحي إذا تعذر فتح التطبيق مباشرة. قد يحتاج مستخدمو Linux إلى ضبط الأذونات يدوياً لمفاتيح الوصول."
+        }
+      }
     },
     {
       "id": "astudentinearth/darkwrite",
@@ -5977,7 +6037,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/Foundry376/Mailspring/master/app/static/images/mailspring.png",
+      "copy": {
+        "en": {
+          "title": "Mailspring Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Mailspring for Windows, Mac, and Linux. Read the desktop software guide covering open-source features, system requirements, and installation.",
+          "keyword": "Mailspring desktop client",
+          "summary": "Mailspring is an open-source email client built with TypeScript, Electron, and React, utilizing a local C++ sync engine. It features a Unified Inbox, snooze functionality, mail rules, templates, and a plugin architecture for customization. The software is designed to operate locally on your computer without routing credentials through cloud storage.",
+          "benefits": "The local C++ sync engine reduces resource usage compared to older iterations, helping preserve battery life on portable devices. Users can extend the application functionality through custom themes and plugins.",
+          "install": "Obtain official compiled installer packages or executables directly from the getmailspring download page or the GitHub repository releases. Follow the platform-specific installation steps for Windows, Mac, or Linux distributions.",
+          "limitations": "Certain advanced features require unlocking a monthly Mailspring Pro subscription. Source compilation requires appropriate development dependencies and environment configurations."
+        },
+        "fr": {
+          "title": "Télécharger Mailspring | Guide et Logiciel de Bureau",
+          "meta_description": "Téléchargez Mailspring pour Windows, Mac et Linux. Consultez le guide du logiciel de bureau détaillant les fonctionnalités et l'installation.",
+          "keyword": "client mail Mailspring",
+          "summary": "Mailspring est un client de messagerie open source développé avec TypeScript, Electron et React, utilisant un moteur de synchronisation local en C++. Il propose une boîte de réception unifiée, des règles de messagerie, des modèles et une architecture de plugins. L'application s'exécute localement sur votre ordinateur sans transmettre vos identifiants au cloud.",
+          "benefits": "Le moteur de synchronisation en C++ réduit l'utilisation des ressources par rapport aux versions précédentes, ce qui aide à préserver l'autonomie de la batterie. Les utilisateurs peuvent personnaliser l'interface avec des thèmes et des plugins.",
+          "install": "Récupérez les programmes d'installation officiels et compilés directement depuis la page de téléchargement getmailspring ou le dépôt GitHub. Suivez les instructions adaptées à votre système d'exploitation Windows, Mac ou Linux.",
+          "limitations": "Certaines fonctionnalités avancées nécessitent un abonnement mensuel payant Mailspring Pro. La compilation à partir du code source requiert des outils de développement spécifiques."
+        },
+        "ar": {
+          "title": "تحميل برنامج Mailspring | دليل سطح المكتب",
+          "meta_description": "قم بتحميل بريد Mailspring لأنظمة ويندوز، ماك، وليونكس. اقرأ دليل البرنامج المكتبي الذي يغطي المزايا والتثبيت.",
+          "keyword": "عميل البريد Mailspring",
+          "summary": "مايلسبริง هو عميل بريد إلكتروني مفتوح المصدر تم تطويره باستخدام TypeScript و Electron و React، ويستخدم محرك مزامنة محلي مكتوب بلغة C++. يتضمن صندوق بريد موحد، وقواعد للبريد، وقوالب، وهيكلية إضافات قابلة للتخصيص. يعمل التطبيق محلياً على حاسوبك دون إرسال بيانات اعتماد البريد السحابي.",
+          "benefits": "يقلل محرك المزامنة المحلي بلغة C++ من استهلاك الموارد مقارنة بالإصدارات السابقة للمساعدة في الحفاظ على عمر البطارية. يمكن للمستخدمين توسيع وظائف التطبيق من خلال السمات والإضافات المخصصة.",
+          "install": "احصل على حزم التثبيت الرسمية المجمعة مباشرة من صفحة تحميل getmailspring أو من إصدارات مستودع GitHub. اتبع خطوات التثبيت الخاصة بنظام التشغيل لديك سواء كان ويندوز أو ماك أو لينكس.",
+          "limitations": "تتطلب بعض المزايا المتقدمة اشتراكاً شهرياً في باقة Mailspring Pro. يتطلب بناء البرنامج من المصدر توفر بيئة التطوير والأدوات اللازمة."
+        }
+      }
     },
     {
       "id": "t4t5/rencal",
@@ -6095,7 +6185,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/txthinking/brook/master/docs/images/brook.png",
+      "copy": {
+        "en": {
+          "title": "brook Download & Desktop Guide | NEXDO",
+          "meta_description": "Download brook desktop tool for Windows. Read instructions for this cross-platform programmable network tool from the official repository.",
+          "keyword": "brook desktop tool",
+          "summary": "Brook is a cross-platform programmable network utility designed to handle various connectivity tasks. The software is distributed via its official GitHub repository under the GPL-3.0 license. Users can deploy the application on desktop environments using provided installation binaries.",
+          "benefits": "It provides programmable networking features suitable for custom infrastructure setups. The tool supports multiple operating systems and architecture formats.",
+          "install": "Obtain the appropriate installation asset such as Brook.msix or executable files directly from the official GitHub releases page. Ensure you download the version matching your system architecture before executing local setup.",
+          "limitations": "Configuration requires technical familiarity with networking tools and command-line parameters. Users must independently manage server and client configurations."
+        },
+        "fr": {
+          "title": "Télécharger brook : Guide du logiciel | NEXDO",
+          "meta_description": "Téléchargez l'outil réseau brook pour Windows. Consultez les instructions pour cet utilitaire programmable depuis le dépôt officiel.",
+          "keyword": "télécharger brook",
+          "summary": "Brook est un outil réseau programmable multiplateforme conçu pour gérer diverses tâches de connectivité. Le logiciel est distribué via son dépôt GitHub officiel sous licence GPL-3.0. Les utilisateurs peuvent déployer l'application sur des environnements de bureau à l'aide des binaires fournis.",
+          "benefits": "Il offre des fonctionnalités réseau programmables adaptées aux configurations d'infrastructure personnalisées. L'outil prend en charge plusieurs systèmes d'exploitation et formats d'architecture.",
+          "install": "Téléchargez le fichier d'installation approprié, tel que Brook.msix ou les exécutables, directement depuis la page officielle des versions GitHub. Assurez-vous de choisir la version correspondant à votre architecture système avant l'installation.",
+          "limitations": "La configuration nécessite des connaissances techniques en matière d'outils réseau et de paramètres. Les utilisateurs doivent gérer eux-mêmes les configurations."
+        },
+        "ar": {
+          "title": "تحميل برنامج brook ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتحميل أداة الشبكة brook لنظام ويندوز. اقرأ تعليمات هذه الأداة البرمجية عبر المستودع الرسمي.",
+          "keyword": "تحميل brook",
+          "summary": "برنامج brook هو أداة شبكات برمجية متعددة المنصات مصممة للتعامل مع مهام الاتصال المختلفة. يتم توفير البرنامج عبر مستودع GitHub الرسمي الخاص به بموجب ترخيص GPL-3.0. يمكن للمستخدمين نشر التطبيق على بيئات سطح المكتب باستخدام الملفات الثنائية المتاحة.",
+          "benefits": "يوفر ميزات شبكية برمجية مناسبة لإعدادات البنية التحتية المخصصة. يدعم التطبيق أنظمة تشغيل متعددة وتنسيقات بنية مختلفة.",
+          "install": "احصل على ملف التثبيت المناسب مثل Brook.msix أو الملفات التنفيذية مباشرة من صفحة الإصدارات الرسمية على GitHub. تأكد من تنزيل الإصدار المتوافق مع بنية نظامك قبل البدء في الإعداد.",
+          "limitations": "تتطلب عملية التثبيت والإعداد معرفة تقنية بأدوات الشبكات ومعاملات الأوامر. يجب على المستخدمين إدارة إعدادات الخادم والعميل بشكل مستقل."
+        }
+      }
     },
     {
       "id": "MarkEdit-app/MarkEdit",
@@ -6253,7 +6373,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/Playa-Cyrene/Cyrene-Agent/master/src/renderer/music/assets/logo.png",
+      "copy": {
+        "en": {
+          "title": "Cyrene-Agent Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Cyrene-Agent, an open-source Live2D desktop AI companion for Windows based on Cyrene. Read installation steps, requirements, and features.",
+          "keyword": "Cyrene-Agent download",
+          "summary": "Cyrene-Agent is an open-source desktop AI agent built with Electron and TypeScript, featuring a Live2D character companion for Windows. It provides chat, work assistance, code collaboration, and learning modes backed by personalized memory engines and multi-platform channel support.",
+          "benefits": "Provides an interactive Live2D desktop character with multiple chat modes and voice interaction capabilities. Integrates tool calls, document generation, and personalized memory management for daily tasks.",
+          "install": "Download the official Cyrene-Setup-1.3.7.exe package directly from the verified GitHub repository releases page. Prebuilt setup packages allow Windows users to run the application without installing supplementary build tools.",
+          "limitations": "Features like automated mouse and keyboard actions depend specifically on the Windows environment. Some enhanced embedding capabilities require installing optional models separately."
+        },
+        "fr": {
+          "title": "Télécharger Cyrene-Agent - Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez Cyrene-Agent, un agent IA de bureau Live2D open-source pour Windows. Consultez les étapes d'installation et les fonctionnalités.",
+          "keyword": "Cyrene-Agent télécharger",
+          "summary": "Cyrene-Agent est un agent IA de bureau open-source développé avec Electron et TypeScript, intégrant un compagnon de personnage Live2D pour Windows. Il propose des modes de discussion, d'assistance au travail, de collaboration sur le code et d'accompagnement à l'apprentissage.",
+          "benefits": "Offre un personnage de bureau Live2D interactif avec plusieurs modes de conversation et des capacités d'interaction vocale. Intègre des appels d'outils, la génération de documents et une gestion de mémoire personnalisée.",
+          "install": "Téléchargez le paquet officiel Cyrene-Setup-1.3.7.exe directement depuis la page des versions du dépôt GitHub vérifié. Les programmes d'installation précompilés permettent aux utilisateurs Windows d'exécuter l'application sans outils de compilation supplémentaires.",
+          "limitations": "Certaines fonctionnalités d'automatisation dépendent spécifiquement de l'environnement Windows. Des capacités d'intégration avancées nécessitent l'installation de modèles optionnels."
+        },
+        "ar": {
+          "title": "تحميل Cyrene-Agent ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Cyrene-Agent، وهو وكيل ذكاء اصطناعي مكتبي مفتوح المصدر بتصميم Live2D لنظام التشغيل Windows. اقرأ خطوات التثبيت والميزات.",
+          "keyword": "تحميل Cyrene-Agent",
+          "summary": "Cyrene-Agent هو وكيل ذكاء اصطناعي لسطح المكتب مفتوح المصدر تم تطويره باستخدام Electron وTypeScript، ويتميز بمرافق شخصية Live2D لنظام Windows. يوفر أوضاع محادثة ومساعدة في العمل وتعاون في البرمجة ودعم التعلم المدعوم بمحركات ذاكرة مخصصة.",
+          "benefits": "يوفر شخصية سطح مكتب تفاعلية بتقنية Live2D مع أوضاع محادثة متعددة وقدرات تفاعل صوتي. يدمج استدعاء الأدوات وتوليد المستندات وإدارة الذاكرة المخصصة للمهام اليومية.",
+          "install": "قم بتنزيل حزمة Cyrene-Setup-1.3.7.exe الرسمية مباشرة من صفحة الإصدارات في مستودع GitHub التحقق منه. تتيح الحزم الجاهزة للمستخدمين تشغيل التطبيق دون الحاجة لتثبيت أدوات بناء إضافية.",
+          "limitations": "تعتمد بعض ميزات التشغيل الآلي بشكل خاص على بيئة نظام Windows. تتطلب بعض قدرات تضمين البيانات المتقدمة تثبيت نماذج اختيارية بشكل منفصل."
+        }
+      }
     },
     {
       "id": "SidhuK/Glyph",
@@ -6903,7 +7053,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/Salvanza/salvanza_client/master/gui/Icon.png",
+      "copy": {
+        "en": {
+          "title": "salvanza_client Download & Desktop Guide | NEXDO",
+          "meta_description": "Download salvanza_client for Windows and Linux. Open-source backup client for Proxmox Backup Server offering folder and whole-machine backups.",
+          "keyword": "salvanza_client",
+          "summary": "salvanza_client is an open-source backup client designed to work with Proxmox Backup Server on Windows and Linux systems. It supports folder backups and whole-machine disk images with features like encryption, deduplication, and physical-to-virtual capabilities. Users can manage operations using the desktop application, background service, or command line interface.",
+          "benefits": "Enables folder and whole-machine backups on both Windows and Linux environments. Provides flexible restore options including file recovery, rollbacks, and bare-metal restoration.",
+          "install": "Download the appropriate installer package, such as the MSI for Windows or DEB/RPM for Linux, from the official GitHub releases page. Execute the downloaded file and follow the standard setup prompts to complete the installation.",
+          "limitations": "This is an independent community project not officially affiliated with Proxmox Server Solutions GmbH. Compatibility is subject to the specifications outlined in the publisher documentation."
+        },
+        "fr": {
+          "title": "salvanza_client Téléchargement & Guide | NEXDO",
+          "meta_description": "Téléchargez salvanza_client pour Windows et Linux. Client de sauvegarde open-source pour Proxmox Backup Server prenant en charge dossiers et machines.",
+          "keyword": "salvanza_client",
+          "summary": "salvanza_client est un client de sauvegarde open-source conçu pour fonctionner avec Proxmox Backup Server sur Windows et Linux. Il permet de réaliser des sauvegardes de dossiers et d'images disques complètes avec prise en charge du chiffrement et de la déduplication. Les utilisateurs peuvent utiliser l'application de bureau, le service d'arrière-plan ou l'interface de commande.",
+          "benefits": "Permet des sauvegardes de dossiers et de machines entières sous Windows et Linux. Offre des options de restauration flexibles incluant la récupération de fichiers et le retour en arrière.",
+          "install": "Téléchargez le paquet d'installation approprié, tel que le fichier MSI pour Windows ou DEB/RPM pour Linux, depuis la page officielle des versions sur GitHub. Exécutez le fichier téléchargé et suivez les instructions de configuration pour terminer l'installation.",
+          "limitations": "Il s'agit d'un projet communautaire indépendant non affilié officiellement à Proxmox Server Solutions GmbH. La compatibilité dépend des spécifications de la documentation de l'éditeur."
+        },
+        "ar": {
+          "title": "salvanza_client تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل salvanza_client لنظامي التشغيل ويندوز وليناكس. عميل نسخ احتياطي مفتوح المصدر لخادم Proxmox Backup Server.",
+          "keyword": "salvanza_client",
+          "summary": "يعتبر salvanza_client عميل نسخ احتياطي مفتوح المصدر مصمم للعمل مع Proxmox Backup Server على نظامي التشغيل ويندوز وليناكس. يدعم نسخ المجلدات وصور الأقراص الكاملة للأجهزة مع ميزات مثل التشفير وإلغاء التكرار. يمكن للمستخدمين إدارة العمليات باستخدام تطبيق سطح المكتب أو خدمة الخلفية أو واجهة سطر الأوامر.",
+          "benefits": "يوفر إمكانية عمل نسخ احتياطي للمجلدات والأجهزة بالكامل على بيئات ويندوز وليناكس. يتيح خيارات استعادة مرنة تتضمن استعادة الملفات الفردية وعمليات التراجع.",
+          "install": "قم بتنزيل حزمة التثبيت المناسبة، مثل ملف MSI لنظام ويندوز أو حزم DEB/RPM لنظام ليناكس، من صفحة الإصدارات الرسمية على جيت هب. قم بتشغيل الملف المنزل واتبع خطوات الإعداد القياسية لإكمال التثبيت.",
+          "limitations": "هذا مشروع مجتمعي مستقل غير تابع رسمياً لشركة Proxmox Server Solutions GmbH. توافق النظام يخضع للشروط المذكورة في وثائق الناشر."
+        }
+      }
     },
     {
       "id": "aqm857886159/Nomi",
@@ -6994,7 +7174,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/WINBIGFOX/TimeScribe/main/public/icon.png",
+      "copy": {
+        "en": {
+          "title": "TimeScribe Download & Desktop Guide | NEXDO",
+          "meta_description": "Download TimeScribe for Windows and macOS. Track work hours offline with no cloud storage, registration, or paywalls. Read the desktop user guide.",
+          "keyword": "TimeScribe download",
+          "summary": "TimeScribe is a modern, private desktop time tracking application built for macOS and Windows. It operates 100% offline without requiring user registration, cloud sync, or subscription payments. Users can monitor work hours, analyze daily patterns, categorize project tasks, and calculate billings locally.",
+          "benefits": "Users maintain complete control of their data since all records remain stored directly on the local device. The software enables one-click tracking, automated idle detection, and data exports to PDF, Excel, and CSV formats.",
+          "install": "Download the official installation assets from the GitHub releases page or the official application catalog. Run the appropriate setup executable for Windows or the DMG file for macOS to begin offline time tracking.",
+          "limitations": "Right-to-left languages like Arabic, Hebrew, and Persian may have rendering limitations when exporting documents to PDF format due to underlying rendering engine constraints."
+        },
+        "fr": {
+          "title": "Télécharger TimeScribe - Guide du Logiciel Bureau",
+          "meta_description": "Téléchargez TimeScribe pour Windows et macOS. Suivez vos heures de travail hors ligne sans cloud, sans inscription ni abonnement.",
+          "keyword": "télécharger TimeScribe",
+          "summary": "TimeScribe est une application de bureau moderne et privée conçue pour le suivi du temps sur macOS et Windows. Elle fonctionne entièrement hors ligne, sans nécessiter de compte utilisateur, de stockage dans le cloud ni de frais d'abonnement. L'outil permet d'enregistrer les heures de travail, de visualiser les habitudes hebdomadaires et de gérer la facturation des projets en local.",
+          "benefits": "Toutes les données restent stockées sur votre appareil personnel pour préserver votre confidentialité. Le programme prend en charge le suivi en un clic, la détection d'inactivité et l'exportation des données au format PDF, Excel ou CSV.",
+          "install": "Récupérez le programme d'installation officiel depuis le dépôt GitHub ou le catalogue d'applications. Exécutez le fichier d'installation correspondant pour Windows ou l'image DMG pour macOS afin d'utiliser l'outil.",
+          "limitations": "Les exportations PDF en langues s'écrivant de droite à gauche peuvent présenter des contraintes d'affichage en raison de limitations techniques du moteur de rendu."
+        },
+        "ar": {
+          "title": "تحميل تطبيق TimeScribe - دليل سطح المكتب",
+          "meta_description": "قم بتنزيل TimeScribe لأنظمة ويندوز وماك لتتبع ساعات العمل دون اتصال بالإنترنت، بدون سحابة أو تسجيل أو رسوم خفية.",
+          "keyword": "تحميل TimeScribe",
+          "summary": "تطبيق TimeScribe هو برمجية حديثة وخاصة لتتبع الوقت على أنظمة تشغيل ماك ووييندوز بشكل محلّي بالكامل. يعمل البرنامج دون الحاجة إلى اتصال سحابي أو إنشاء حساب مستخدم أو دفع رسوم اشتراك. يتيح للمستخدمين مراقبة ساعات العمل وتحليل الأنماط اليومية وحساب تكاليف المشاريع مباشرة من أجهزتهم.",
+          "benefits": "يحافظ البرنامج على الخصوصية الكاملة من خلال تخزين جميع سجلات العمل محلياً على الجهاز الخاص بالمستخدم. كما يدعم تتبع المهام بنقرة واحدة، والكشف التلقائي عن الخمول، وتصدير التقارير بصيغ متعددة.",
+          "install": "قم بتحميل حزمة التثبيت الرسمية المعتمدة من مستودع GitHub أو كتالوج التطبيقات المتاح. شغّل ملف الإعداد المناسب لنظام ويندوز أو ملف DMG لنظام ماك لبدء الاستخدام.",
+          "limitations": "قد تواجه النصوص التي تكتب من اليمين لليسار بعض قيود العرض عند تصدير المستندات إلى صيغة PDF نظراً لقيود محرك التصدير الحالي."
+        }
+      }
     },
     {
       "id": "moneymanagerex/moneymanagerex",
@@ -7218,7 +7428,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/tiddly-gittly/TidGi-Desktop/master/build-resources/icon.png",
+      "copy": {
+        "en": {
+          "title": "TidGi-Desktop Download & Desktop Guide | NEXDO",
+          "meta_description": "Download TidGi-Desktop, a privacy-focused knowledge management desktop application based on TiddlyWiki with automated Git backup capabilities.",
+          "keyword": "TidGi-Desktop download",
+          "summary": "TidGi-Desktop is a privacy-conscious personal knowledge base application built on TiddlyWiki. It features automated Git backup management, blog deployment capabilities, and a REST API designed for web-clipping and connection with external apps like Anki. The software is distributed under the MPL-2.0 license as a cross-platform desktop tool.",
+          "benefits": "Users retain complete control over their local data while utilizing built-in TiddlyWiki plugins. The app facilitates automated version control through Git and supports web clipping workflows.",
+          "install": "Obtain the appropriate installation package directly from the official GitHub releases repository. Follow the platform-specific installation steps provided in the publisher documentation.",
+          "limitations": "Unsigned macOS releases may require manual security bypass steps to open. Homebrew installations for macOS may face deprecation warnings related to Gatekeeper checks."
+        },
+        "fr": {
+          "title": "Télécharger TidGi-Desktop et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez TidGi-Desktop, une application de bureau de gestion des connaissances axée sur la confidentialité basée sur TiddlyWiki.",
+          "keyword": "télécharger TidGi-Desktop",
+          "summary": "TidGi-Desktop est une application de bureau de gestion des connaissances personnelles axée sur la confidentialité, construite sur TiddlyWiki. Elle propose une gestion automatisée des sauvegardes Git, des fonctions de déploiement de blogs et une API REST conçue pour la capture web et la connexion avec des applications externes. Ce logiciel est distribué sous licence MPL-2.0.",
+          "benefits": "Les utilisateurs gardent le contrôle total de leurs données locales tout en utilisant les plugins TiddlyWiki intégrés. L'application facilite le contrôle de version automatisé via Git et prend en charge les flux de capture web.",
+          "install": "Obtenez le paquet d'installation approprié directement depuis le dépôt officiel des versions sur GitHub. Suivez les étapes d'installation spécifiques à votre plateforme fournies dans la documentation.",
+          "limitations": "Les versions macOS non signées peuvent nécessiter des étapes de contournement de sécurité manuelles. Les installations Homebrew pour macOS peuvent faire l'objet d'avertissements de dépréciation."
+        },
+        "ar": {
+          "title": "تنزيل TidGi-Desktop ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل TidGi-Desktop، تطبيق سطح مكتب لإدارة المعرفة يركز على الخصوصية ومبني على TiddlyWiki مع نسخ احتياطي تلقائي عبر Git.",
+          "keyword": "تنزيل TidGi-Desktop",
+          "summary": "TidGi-Desktop هو تطبيق سطح مكتب لإدارة المعرفة الشخصية يركز على الخصوصية ومبني على TiddlyWiki. يتضمن إدارة النسخ الاحتياطي التلقائي عبر Git وإمكانيات النشر كمدونة واجهة برمجة تطبيقات REST مصممة للربط مع تطبيقات خارجية. يتم توزيع البرنامج بموجب ترخيص MPL-2.0.",
+          "benefits": "يحتفظ المستخدمون بالسيطرة الكاملة على بياناتهم المحلية أثناء استخدام إضافات TiddlyWiki المدمجة. يسهل التطبيق التحكم الآلي في الإصدارات من خلال Git ويدعم سير عمل قص المحتوى من الويب.",
+          "install": "احصل على حزمة التثبيت المناسبة مباشرة من مستودع إصدارات GitHub الرسمي. اتبع خطوات التثبيت الخاصة بالنظام الأساسي الواردة في وثائق الناشر.",
+          "limitations": "قد تتطلب إصدارات macOS غير الموقعة خطوات تجاوز أمان يدوية لفتحها. قد تواجه تثبيتات Homebrew تحذيرات إيقاف تتعلق بفحص نظام الأمان."
+        }
+      }
     },
     {
       "id": "feather-wallet/feather",
@@ -7318,7 +7558,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/IJHack/QtPass/main/artwork/icon.png",
+      "copy": {
+        "en": {
+          "title": "QtPass Download & Desktop Guide | NEXDO",
+          "meta_description": "Download QtPass, a multi-platform graphical user interface for the standard Unix password manager. Read installation steps and system constraints.",
+          "keyword": "QtPass",
+          "summary": "QtPass is a multi-platform graphical user interface designed for pass, the standard Unix password manager. It offers native widgets, built-in TOTP support, Git integration, and multi-recipient encryption options. Users can manage passwords securely across operating systems like Linux, BSD, macOS, and Windows.",
+          "benefits": "Provides an intuitive graphical interface for managing Unix password stores with integrated GPG and Git support. Includes built-in TOTP support and configurable shoulder surfing protection without needing external extensions.",
+          "install": "Download the official release assets directly from the GitHub repository or the official project website. Follow the platform-specific instructions, such as using package managers or handling un-notarized or unsigned application warnings.",
+          "limitations": "The application relies on external tools like gpg2 and pass, and macOS or Windows binaries may require manual handling due to lack of notarization or code signing."
+        },
+        "fr": {
+          "title": "Télécharger QtPass | Guide du Logiciel de Bureau",
+          "meta_description": "Téléchargez QtPass, une interface graphique multiplateforme pour le gestionnaire de mots de passe Unix pass. Consultez les étapes d'installation et contraintes.",
+          "keyword": "QtPass",
+          "summary": "QtPass est une interface graphique multiplateforme pour pass, le gestionnaire de mots de passe standard sous Unix. Elle intègre des widgets natifs, la prise en charge de TOTP, la gestion Git et des options de chiffrement multi-destinataires. Les utilisateurs peuvent ainsi gérer leurs mots de passe sur Linux, BSD, macOS et Windows.",
+          "benefits": "Fournit une interface graphique intuitive pour administrer les répertoires de mots de passe avec un support GPG et Git intégré. Intègre la gestion des codes TOTP et une protection configurable contre l'espionnage visuel.",
+          "install": "Téléchargez les fichiers officiels depuis le dépôt GitHub ou le site web du projet. Suivez les instructions spécifiques à votre système, en tenant compte des avertissements liés aux applications non signées ou non notarisées.",
+          "limitations": "L'application dépend d'outils externes tels que gpg2 et pass, et les binaires pour macOS ou Windows peuvent nécessiter des manipulations manuelles en raison de l'absence de signature de code."
+        },
+        "ar": {
+          "title": "تحميل برنامج QtPass | دليل سطح المكتب",
+          "meta_description": "قم بتنزيل QtPass، وهي واجهة رسومية متعددة المنصات لمدير كلمات المرور Unix pass. اقرأ خطوات التثبيت والقيود التقنية.",
+          "keyword": "QtPass",
+          "summary": "برنامج QtPass هو واجهة رسومية متعددة المنصات لبرنامج pass، وهو مدير كلمات المرور القياسي لنظام يونكس. يوفر واجهات أصلية، ودعماً مدمجاً لكلمات المرور المؤقتة لمرة واحدة (TOTP)، وتكامل Git، وخيارات التشفير متعدد المستلمين. يمكن للمستخدمين إدارة كلمات المرور عبر أنظمة مثل لينكس وبيه إس دي وماك أوس ويندوز.",
+          "benefits": "يوفر واجهة رسومية بديهية لإدارة مخازن كلمات المرور مع دعم مدمج لـ GPG وGit. يتضمن دعماً مدمجاً لـ TOTP وحماية قابلة للتكوين ضد التجسس البصري دون الحاجة لتثبيت إضافات خارجية.",
+          "install": "قم بتنزيل ملفات الإصدار الرسمية مباشرة من مستودع جيت هاب أو موقع المشروع الرسمي. اتبع التعليمات الخاصة بنظام التشغيل الخاص بك مع التعامل مع التحذيرات المتعلقة بالتطبيقات غير الموقعة عند اللزوم.",
+          "limitations": "يعتمد التطبيق على أدوات خارجية مثل gpg2 وpass، وقد تتطلب الملفات الثنائية لنظامي macOS أو Windows خطوات يدوية إضافية بسبب عدم توقيع التعليمات البرمجية حالياً."
+        }
+      }
     },
     {
       "id": "hsr88/mouzi",
@@ -7361,7 +7631,37 @@
       "trends": [],
       "selected_date": "2026-11-30",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/hsr88/mouzi/main/public/mouzilogo.png",
+      "copy": {
+        "en": {
+          "title": "mouzi Download & Desktop Guide | NEXDO",
+          "meta_description": "Download mouzi, a free, privacy-first automatic file organizer for Windows and Linux that sorts your Downloads folder from the system tray.",
+          "keyword": "mouzi file organizer",
+          "summary": "Mouzi is a privacy-first automatic file organizer that quietly runs in your system tray to keep your Downloads folder tidy. It monitors selected folders in the background and sorts files based on custom rules, extensions, or regex patterns. Distributed under the MIT license, it is built with Rust and React using Tauri.",
+          "benefits": "Automatically sorts incoming files into designated folders according to customizable rules and dynamic paths. Operates quietly in the background from the system tray with minimal resource usage.",
+          "install": "Download the appropriate setup, portable binary, or package from the official GitHub releases page or repository. Choose the correct format for your Windows or Linux environment to begin installation.",
+          "limitations": "Ensure you verify compatibility with your specific operating system version. Custom rules require proper configuration to avoid misplacing important files."
+        },
+        "fr": {
+          "title": "Télécharger mouzi et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez mouzi, un organiseur de fichiers automatique gratuit et respectueux de la vie privée pour Windows et Linux.",
+          "keyword": "mouzi tri de fichiers",
+          "summary": "Mouzi est un organiseur de fichiers automatique axé sur la confidentialité qui s'exécute discrètement dans la barre des tâches pour ranger votre dossier Téléchargements. Il surveille les dossiers sélectionnés en arrière-plan et trie les fichiers à l'aide de règles personnalisables. Distribué sous licence MIT, l'outil utilise un backend Rust et une interface React.",
+          "benefits": "Trie automatiquement les nouveaux fichiers dans des dossiers dédiés selon des règles configurables. Fonctionne discrètement en arrière-plan depuis la barre des tâches avec une faible consommation de ressources.",
+          "install": "Téléchargez le binaire portable, le programme d'installation ou le paquet approprié depuis la page officielle des versions sur GitHub. Sélectionnez le format correspondant à votre système Windows ou Linux pour procéder.",
+          "limitations": "Vérifiez la compatibilité avec votre version spécifique du système d'exploitation. Une configuration incorrecte des règles personnalisées peut entraîner un classement inattendu des fichiers."
+        },
+        "ar": {
+          "title": "تحميل mouzi ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتحميل mouzi، منظف ملفات تلقائي مجاني يركز على الخصوصية لنظامي ويندوز لينكس لترتيب مجلد التنزيلات.",
+          "keyword": "mouzi تنظيم الملفات",
+          "summary": "موذي (Mouzi) هو منظف ملفات تلقائي يركز على الخصوصية يعمل بهدوء في علبة النظام للحفاظ على ترتيب مجلد التنزيلات الخاص بك. يراقب المجلدات المحددة في الخلفية ويقوم بترتيب الملفات استناداً إلى قواعد مخصصة أو أنماط التعبير المنتظم. تم تطويره باستخدام Rust و React ومرخص برخصة MIT.",
+          "benefits": "يقوم بتصنيف الملفات الواردة تلقائياً في مجلدات مخصصة وفقاً لقواعد قابلة للتعديل. يعمل بهدوء في الخلفية من علبة النظام مع الحد الأدنى من استهلاك الموارد.",
+          "install": "قم بتحميل الملف القابل للتنفيذ أو الحزمة المناسبة من صفحة الإصدارات الرسمية على GitHub. اختر التنسيق الصحيح لنظام التشغيل ويندوز أو لينكس لبدء التثبيت.",
+          "limitations": "تأكد من توافق البرنامج مع إصدار نظام التشغيل لديك. تتطلب القواعد المخصصة ضبطاً دقيقاً لتجنب توجيه الملفات إلى غير أماكنها."
+        }
+      }
     },
     {
       "id": "AQBot-Desktop/AQBot",
@@ -10174,7 +10474,17 @@
     "soundcloud-desktop",
     "esearch",
     "tavotto",
-    "sunflower"
+    "sunflower",
+    "izwi",
+    "anotherredisdesktopmanager",
+    "mailspring",
+    "brook",
+    "cyrene-agent",
+    "salvanza-client",
+    "timescribe",
+    "tidgi-desktop",
+    "qtpass",
+    "mouzi"
   ],
   "failures": {
     "codex": "No verified app logo in publisher README or repository",
@@ -10193,7 +10503,14 @@
     "espconnect": "No verified app logo in publisher README or repository",
     "core": "No verified app logo in publisher README or repository",
     "nomo": "No verified app logo in publisher README or repository",
-    "pluton": "No verified app logo in publisher README or repository"
+    "pluton": "No verified app logo in publisher README or repository",
+    "vykar": "No verified app logo in publisher README or repository",
+    "moonlight-qt": "No verified app logo in publisher README or repository",
+    "docker-credential-helpers": "No verified app logo in publisher README or repository",
+    "slackdump": "No verified app logo in publisher README or repository",
+    "cli": "No verified app logo in publisher README or repository",
+    "i2pd": "No verified app logo in publisher README or repository",
+    "compartment": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "codex": 2,
@@ -10252,7 +10569,24 @@
     "soundcloud-desktop": 1,
     "esearch": 1,
     "tavotto": 1,
-    "sunflower": 1
+    "sunflower": 1,
+    "izwi": 1,
+    "vykar": 2,
+    "anotherredisdesktopmanager": 1,
+    "moonlight-qt": 2,
+    "docker-credential-helpers": 2,
+    "slackdump": 2,
+    "mailspring": 1,
+    "brook": 1,
+    "cyrene-agent": 1,
+    "cli": 2,
+    "i2pd": 2,
+    "salvanza-client": 1,
+    "timescribe": 1,
+    "compartment": 2,
+    "tidgi-desktop": 1,
+    "qtpass": 1,
+    "mouzi": 1
   },
   "target_per_category": 10,
   "available_by_category": {
