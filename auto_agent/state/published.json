@@ -13694,5 +13694,711 @@
         "limitations": "يجب ملاحظة أنه على الرغم من دعم إضافات Raycast، قد تتطلب بعض الوظائف إعدادات إضافية لضمان عملها بشكل كامل عبر أنظمة التشغيل المختلفة."
       }
     }
+  },
+  {
+    "id": "fastfetch-cli/fastfetch",
+    "slug": "fastfetch",
+    "name": "fastfetch",
+    "description": "A maintained, feature-rich and performance oriented, neofetch like system information tool.",
+    "stars": 25501,
+    "last_release": "2026-11-28T05:58:37Z",
+    "last_push": "2026-11-30T00:46:11Z",
+    "license": "MIT",
+    "assets": [
+      "fastfetch-freebsd-amd64.pkg",
+      "fastfetch-linux-aarch64-polyfilled.deb",
+      "fastfetch-linux-aarch64-polyfilled.rpm",
+      "fastfetch-linux-aarch64.deb",
+      "fastfetch-linux-aarch64.rpm",
+      "fastfetch-linux-amd64-polyfilled.deb",
+      "fastfetch-linux-amd64-polyfilled.rpm",
+      "fastfetch-linux-amd64.deb"
+    ],
+    "repo_url": "https://github.com/fastfetch-cli/fastfetch",
+    "release_url": "https://github.com/fastfetch-cli/fastfetch/releases/tag/2.72.0",
+    "topics": [
+      "bsdfetch",
+      "command-line",
+      "fastfetch",
+      "fetch",
+      "flashfetch",
+      "hacktoberfest",
+      "macfetch",
+      "neofetch",
+      "terminal",
+      "winfetch"
+    ],
+    "category": "Developer",
+    "score": 90.179,
+    "trends": [],
+    "selected_date": "2026-11-30",
+    "discovery_source": "GitHub",
+    "default_branch": "dev",
+    "logo_url": "https://raw.githubusercontent.com/fastfetch-cli/fastfetch/dev/src/logo/logo.svg",
+    "copy": {
+      "en": {
+        "title": "fastfetch Download & Desktop Guide | NEXDO",
+        "meta_description": "Download fastfetch, a performance-oriented system information tool written in C. Read use cases, official install steps, and system constraints.",
+        "keyword": "fastfetch system information tool",
+        "summary": "Fastfetch is a maintained, performance-oriented system information tool similar to neofetch, written mainly in C. It fetches system details and displays them visually in the terminal. The software supports multiple operating systems including Linux, macOS, Windows, and various BSD variants.",
+        "benefits": "It provides a customizable and visually appealing way to view system specifications directly in the command line. The program is actively maintained with a focus on execution performance.",
+        "install": "Users can obtain the software via the official repository releases page or package managers depending on their operating system. For Debian and Ubuntu systems, download the proper architecture .deb package from the official GitHub releases page and install it.",
+        "limitations": "Fastfetch is only actively tested on x86-64 and aarch64 platforms, meaning functionality on other architectures is not guaranteed. Additionally, some Linux distributions may provide outdated versions through their default package repositories."
+      },
+      "fr": {
+        "title": "fastfetch Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez fastfetch, un outil d'information système orienté performance écrit en C. Consultez les cas d'usage et les étapes d'installation.",
+        "keyword": "fastfetch outil information système",
+        "summary": "Fastfetch est un outil d'information système maintenu et orienté vers les performances, similaire à neofetch et écrit principalement en C. Il récupère les détails du système pour les afficher visuellement dans le terminal. Le logiciel prend en charge plusieurs systèmes d'exploitation, notamment Linux, macOS, Windows et divers BSD.",
+        "benefits": "Il offre un moyen personnalisable et visuellement attrayant de consulter les spécifications système directement dans la ligne de commande. Le programme est maintenu activement avec un accent particulier sur la performance d'exécution.",
+        "install": "Les utilisateurs peuvent se procurer le logiciel via la page officielle des versions du dépôt ou via des gestionnaires de paquets selon leur système. Pour Debian et Ubuntu, téléchargez le paquet .deb correspondant à votre architecture depuis la page officielle des versions GitHub.",
+        "limitations": "Fastfetch est testé activement uniquement sur les architectures x86-64 et aarch64, ce qui signifie que son fonctionnement sur d'autres plateformes n'est pas garanti. De plus, certaines distributions Linux peuvent proposer des versions obsolètes dans leurs dépôts par défaut."
+      },
+      "ar": {
+        "title": "تنزيل fastfetch ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل fastfetch، وهي أداة معلومات نظام تركز على الأداء ومكتوبة بلغة C. اقرأ حالات الاستخدام وخطوات التثبيت الرسمية.",
+        "keyword": "أداة معلومات النظام fastfetch",
+        "summary": "تعد fastfetch أداة معلومات نظام صُممت لتركز على الأداء والصيانة، وهي شبيهة بأداة neofetch ومكتوبة أساساً بلغة C. تقوم الأداة جلب تفاصيل النظام وعرضها بصرياً داخل وحدة الطرفية. يدعم البرنامج أنظمة تشغيل متعددة بما في ذلك لينكس وماك أو إس وویندوز ومختلف أنواع BSD.",
+        "benefits": "يوفر طريقة قابلة للتخصصة وجذابة بصرياً لعرض مواصفات النظام مباشرة في سطر الأوامر. البرنامج مُدار بنشاط مع التركيز على أداء التنفيذ.",
+        "install": "يمكن للمستخدمين الحصول على البرنامج عبر صفحة الإصدارات الرسمية للمستودع أو من خلال مدير الحزم وفقاً لنظام التشغيل لديهم. بالنسبة لأنظمة دبيان وأوبونتو، قم بتنزيل حزمة .deb المناسبة لبنيتك من صفحة إصدارات GitHub الرسمية.",
+        "limitations": "يتم اختبار fastfetch بنشاط فقط على منصات x86-64 و aarch64، مما يعني أن التشغيل على منصات أخرى غير مضمون. بالإضافة إلى ذلك، قد توفر بعض توزيعات لينكس إصدارات قديمة عبر مستودعات الحزم الافتراضية الخاصة بها."
+      }
+    }
+  },
+  {
+    "id": "crmne/spotifast",
+    "slug": "spotifast",
+    "name": "spotifast",
+    "description": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.",
+    "stars": 10935,
+    "last_release": "2026-11-29T18:47:40Z",
+    "last_push": "2026-11-29T18:15:58Z",
+    "license": "MIT",
+    "assets": [
+      "spotifast-0.17.3-1.aarch64.rpm",
+      "spotifast-0.17.3-1.x86_64.rpm",
+      "spotifast-0.17.3-aarch64.AppImage",
+      "spotifast-0.17.3-x86_64.AppImage",
+      "spotifast-v0.17.3-aarch64-pc-windows-msvc.msi",
+      "spotifast-v0.17.3-macos-universal.dmg",
+      "spotifast-v0.17.3-x86_64-pc-windows-msvc.msi",
+      "spotifast_0.17.3_amd64.deb"
+    ],
+    "repo_url": "https://github.com/crmne/spotifast",
+    "release_url": "https://github.com/crmne/spotifast/releases/tag/v0.17.3",
+    "topics": [
+      "audio",
+      "cross-platform",
+      "desktop-app",
+      "egui",
+      "gui",
+      "librespot",
+      "linux",
+      "macos",
+      "mpris",
+      "music",
+      "music-player",
+      "rust",
+      "spotify",
+      "spotify-client",
+      "spotify-connect",
+      "windows"
+    ],
+    "category": "Creative",
+    "score": 86.966,
+    "trends": [],
+    "selected_date": "2026-11-30",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/crmne/spotifast/main/docs/assets/images/logo.svg",
+    "copy": {
+      "en": {
+        "title": "spotifast Download & Desktop Guide | NEXDO",
+        "meta_description": "Download spotifast for Linux, macOS, and Windows. A lightweight, native Rust desktop client for local playback, libraries, and Spotify Connect.",
+        "keyword": "spotifast desktop client",
+        "summary": "Spotifast is a lightweight, native music application built in Rust for Linux, macOS, and Windows. It provides access to your Spotify library, local playback, and Spotify Connect without using a browser engine. Playback requires a Spotify Premium account, while free accounts are limited to browsing and searching.",
+        "benefits": "The application offers a native interface for managing your music library, browsing playlists, and handling local files at any sample rate. It supports multiple playback integrations, including a built-in player and Spotify Soloist routing options.",
+        "install": "Obtain the appropriate installation package from the official GitHub repository releases page. Follow the platform-specific installation steps for your Linux, macOS, or Windows system.",
+        "limitations": "Audio playback requires an active Spotify Premium subscription, as free accounts cannot play music through Spotifast. Certain audio features and visualizers depend on your specific operating system and playback mode."
+      },
+      "fr": {
+        "title": "Télécharger spotifast et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez spotifast pour Linux, macOS et Windows. Un client de bureau natif léger en Rust pour la lecture locale et Spotify Connect.",
+        "keyword": "client de bureau spotifast",
+        "summary": "Spotifast est une application musicale native et légère développée en Rust pour Linux, macOS et Windows. Elle gère votre bibliothèque musicale, la lecture locale et Spotify Connect sans nécessiter de moteur de navigateur. La lecture audio nécessite un compte Spotify Premium, les comptes gratuits étant limités à la navigation et à la recherche.",
+        "benefits": "L'application offre une interface native pour explorer vos playlists et écouter vos fichiers locaux avec une prise en charge complète des fréquences d'échantillonnage. Elle intègre des options de lecture flexibles et des outils de personnalisation audio selon la plateforme.",
+        "install": "Téléchargez le paquet d'installation correspondant à votre système depuis la page officielle des versions sur le dépôt GitHub. Procédez ensuite à l'installation selon les instructions spécifiques à votre système d'exploitation.",
+        "limitations": "La lecture de musique nécessite impérativement un abonnement Spotify Premium valide. Certaines fonctionnalités visuelles ou d'égalisation dépendent des limitations de l'OS et du mode de lecture choisi."
+      },
+      "ar": {
+        "title": "تنزيل spotifast ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل spotifast لأنظمة لينكس وماماك ونوافذ. تطبيق سطح مكتب خفيف بلغة Rust للتشغيل المحلي وإدارة مكتبة Spotify.",
+        "keyword": "عميل سطح المكتب spotifast",
+        "summary": "تطبيق spotifast هو برنامج موسيقى خفيف الوزن ومكتوب بلغة Rust لأنظمة لينكس، ماك أو إس، ونوافذ، يوفر إدارة المكتبة والتشغيل المحلي وSpotify Connect. يتطلب تشغيل الموسيقى اشتراك Spotify Premium، بينما تقتصر الحسابات المجانية على التصفح والبحث فقط.",
+        "benefits": "يوفر التطبيق واجهة أصلية لإدارة مكتبة الموسيقى وقوائم التشغيل وتشغيل الملفات المحلية بمعدلات أخذ عينات مختلف. كما يدعم خيارات تشغيل متعددة تتضمن مشغلاً مدمجاً وتوجيه الصوت عبر خيارات مرنة.",
+        "install": "احصل على حزمة التثبيت المناسبة لنظامك من صفحة الإصدارات الرسمية في مستودع GitHub. اتبع خطوات التثبيت القياسية الخاصة بنظام التشغيل لديك لاستكمال الإعداد.",
+        "limitations": "يتطلب تشغيل الصوت حساب Spotify Premium نشطاً حيث لا يمكن للحسابات المجانية التشغيل من خلاله. تختلف بعض الميزات المرئية وتأثيرات الصوت بناءً على نظام التشغيل وطريقة التشغيل المتاحة."
+      }
+    }
+  },
+  {
+    "id": "gptme/gptme",
+    "slug": "gptme",
+    "name": "gptme",
+    "description": "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!",
+    "stars": 4498,
+    "last_release": "2026-11-29T17:06:24Z",
+    "last_push": "2026-11-29T21:27:40Z",
+    "license": "MIT",
+    "assets": [
+      "gptme-0.38.0-1.x86_64.rpm",
+      "gptme_0.38.0_aarch64.dmg",
+      "gptme_0.38.0_amd64.AppImage",
+      "gptme_0.38.0_amd64.deb",
+      "gptme_0.38.0_x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/gptme/gptme",
+    "release_url": "https://github.com/gptme/gptme/releases/tag/v0.38.0",
+    "topics": [
+      "agent",
+      "agents",
+      "ai-agents",
+      "ai-assistant",
+      "anthropic",
+      "autonomous-agents",
+      "chatbot",
+      "chatgpt",
+      "cli",
+      "code-generation",
+      "deepseek",
+      "llm",
+      "llm-agent",
+      "llm-apps",
+      "local-first",
+      "openai",
+      "openrouter",
+      "python",
+      "rag",
+      "terminal"
+    ],
+    "category": "Developer",
+    "score": 82.336,
+    "trends": [],
+    "selected_date": "2026-11-30",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/gptme/gptme/master/tauri/app-icon.png",
+    "copy": {
+      "en": {
+        "title": "gptme Download & Desktop Guide | NEXDO",
+        "meta_description": "Download gptme, a terminal-based personal AI agent for writing code, using local tools, and browsing the web. Read installation and limitations.",
+        "keyword": "gptme download",
+        "summary": "gptme is a personal AI agent that operates in your terminal, equipped with local tools to write code, use the terminal, and browse the web. It functions as a provider-agnostic, local-first assistant that can be deployed on laptops, SSH sessions, tmux, or headless servers. The software supports multiple model providers and local setups via Ollama or OpenAI-compatible servers.",
+        "benefits": "It provides local tools for writing code and browsing the web directly within your terminal environment. Users can configure it with various model providers or run it locally based on their preferences.",
+        "install": "Acquire the desktop application installers or assets directly from the official GitHub release repository. Select the appropriate package matching your operating system and follow standard local setup procedures.",
+        "limitations": "Requires careful management of API keys or local model configurations. Operational constraints depend on the selected provider capabilities and terminal environment resources."
+      },
+      "fr": {
+        "title": "Télécharger gptme et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez gptme, un agent IA personnel en terminal pour coder, utiliser des outils locaux et naviguer sur le web. Consultez l'installation.",
+        "keyword": "télécharger gptme",
+        "summary": "gptme est un agent IA personnel fonctionnant dans votre terminal et doté d'outils locaux pour rédiger du code, utiliser le terminal et naviguer sur le web. Il s'agit d'un assistant indépendant des fournisseurs et axé sur le local qui peut s'exécuter sur des ordinateurs portables, des sessions SSH ou des serveurs. Le logiciel prend en charge divers fournisseurs de modèles ainsi que des configurations locales via Ollama.",
+        "benefits": "Il intègre des outils locaux pour écrire du code et parcourir le web directement depuis l'environnement du terminal. Il permet de s'interfacer avec de multiples fournisseurs de modèles ou des serveurs compatibles.",
+        "install": "Obtenez les installeurs et paquets de l'application de bureau directement depuis le dépôt officiel des versions sur GitHub. Choisissez le fichier correspondant à votre système d'exploitation pour procéder à l'installation.",
+        "limitations": "Nécessite une gestion attentive des clés d'API ou des configurations de modèles locaux. Les performances dépendent des ressources du terminal et du fournisseur choisi."
+      },
+      "ar": {
+        "title": "تحميل برنامج gptme ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل gptme، وهو وكيل ذكاء اصطناعي شخصي للطرفية كتابة التعليمات البرمجية واستخدام الأدوات المحلية. اقرأ خطوات التثبيت والقيود.",
+        "keyword": "تحميل gptme",
+        "summary": "برنامج gptme هو وكيل ذكاء اصطناعي شخصي يعمل في واجهة الطرفية الخاصة بك، ومزود بأدوات محلية لكتابة التعليمات البرمجية واستخدام سطر الأوامر وتصفح الويب. يعمل كمساعد مستقل عن مزود الخدمة ومرتكز على الجهاز المحلي، ويمكن تشغيله على أجهزة الحواسيب المحمولة أو جلسات SSH أو الخوادم. يدعم البرنامج العديد من موظفي النماذج والإعدادات المحلية عبر خوادم متوافقة.",
+        "benefits": "يوفر أدوات محلية لكتابة التعليمات البرمجية وتصفح الويب مباشرة داخل بيئة الطرفية الخاصة بك. يتيح للمستخدمين ربطه بمختلف مزودي النماذج أو تشغيله محلياً حسب الرغبة.",
+        "install": "احصل على مثبتات تطبيق سطح المكتب والملفات مباشرة من مستودع الإصدارات الرسمي على جيت هب. اختر الحزمة المناسبة لنظام تشغيلك واتبع إجراءات الاعداد المحلية القياسية.",
+        "limitations": "يتطلب إدارة دقيقة لمفاتيح واجهة برمجة التطبيقات أو إعدادات النماذج المحلية. تعتمد القيود التشغيلية على إمكانيات المزود المحدد وموارد بيئة الطرفية."
+      }
+    }
+  },
+  {
+    "id": "compozy/compozy",
+    "slug": "compozy",
+    "name": "compozy",
+    "description": "An operating system for AI agents. The autonomous control plane for your agents: see and steer every Claude Code, Codex, and Cursor session. Always-on agents check in on their own, and you step in only when one needs you.",
+    "stars": 2923,
+    "last_release": "2026-11-29T23:51:40Z",
+    "last_push": "2026-11-29T23:53:42Z",
+    "license": "MIT",
+    "assets": [
+      "compozy-0.8.1-1.aarch64.rpm",
+      "compozy-0.8.1-1.x86_64.rpm",
+      "CompozyOS-0.8.1-linux-x64.AppImage",
+      "CompozyOS-0.8.1-linux-x64.deb",
+      "CompozyOS-0.8.1-mac-arm64.dmg",
+      "CompozyOS-0.8.1-mac-x64.dmg",
+      "CompozyOS-0.8.1-win-x64.exe",
+      "compozy_0.8.1_amd64.deb"
+    ],
+    "repo_url": "https://github.com/compozy/compozy",
+    "release_url": "https://github.com/compozy/compozy/releases/tag/v0.8.1",
+    "topics": [
+      "acp",
+      "agent-client-protocol",
+      "agent-orchestration",
+      "ai-agents",
+      "automation",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agents",
+      "cursor",
+      "developer-tools",
+      "golang",
+      "local-first",
+      "mcp"
+    ],
+    "category": "Developer",
+    "score": 79.19,
+    "trends": [],
+    "selected_date": "2026-11-30",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/compozy/compozy/main/desktop/build/icon.png",
+    "copy": {
+      "en": {
+        "title": "compozy Download & Desktop Guide | NEXDO",
+        "meta_description": "Download compozy for desktop to manage autonomous AI agent sessions, track workflows, and handle approvals across Claude Code, Codex, and Cursor.",
+        "keyword": "compozy desktop",
+        "summary": "compozy is an operating system and autonomous control plane designed to manage AI agents like Claude Code, Codex, and Cursor sessions. It replaces manual looping, cron jobs, and webhooks by running agent CLIs as sessions that outlive the terminal. Users can view all active sessions, handle permissions, and step in only when human approval or intervention is required.",
+        "benefits": "It consolidates parallel agent sessions into a single interface with dedicated status columns like Needs you and Working. Built-in loops, schedules, and worktrees help agents operate on separate checkouts of the same repository without manual glue code.",
+        "install": "Download the software using the official repository release assets or execute the verified installation script from the official source. Review the documentation for specific setup instructions regarding macOS, Linux, and Windows platforms.",
+        "limitations": "The current user experience is technical, requiring familiarity with a local daemon, terminal operations, and configuration files. Building from source operates without the sign-in gate and excludes Compozy Cloud features."
+      },
+      "fr": {
+        "title": "compozy Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez compozy pour gérer les sessions d'agents IA autonomes, suivre les flux de travail et centraliser les approbations sur le bureau.",
+        "keyword": "compozy bureau",
+        "summary": "compozy est un système d'exploitation et un plan de contrôle autonome conçu pour administrer des sessions d'agents IA tels que Claude Code, Codex et Cursor. Il regroupe des sessions qui survivent au terminal et permet de superviser l'activité de plusieurs agents en parallèle. L'outil gère les boucles, les planifications et les autorisations pour n'alerter l'utilisateur qu'en cas de décision requise.",
+        "benefits": "Il centralise les sessions d'agents dans une interface organisée par colonnes d'état telles que Nécessite votre intervention ou En cours. Les environnements de travail isolés permettent à des agents parallèles d'interagir sur le même dépôt de manière structurée.",
+        "install": "Téléchargez l'application à partir des composants de la version officielle ou utilisez le script d'installation vérifié fourni par l'éditeur. Consultez la documentation officielle pour connaître les options de déploiement sur macOS, Linux et Windows.",
+        "limitations": "L'utilisation actuelle requiert des compétences techniques, notamment la manipulation d'un démon local et de fichiers de configuration. La compilation à partir du code source désactive la passerelle de connexion et les fonctions de cloud associées."
+      },
+      "ar": {
+        "title": "تنزيل compozy ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل compozy لسطح المكتب لإدارة جلسات وكلاء الذكاء الاصطناعي المستقلة وتتبع سير العمل ومتابعة الموافقات المطلوبة بكفاءة.",
+        "keyword": "compozy سطح المكتب",
+        "summary": "برنامج compozy هو نظام تشغيل وطبقة تحكم مستقلة مصممة لإدارة جلسات وكلاء الذكاء الاصطناعي مثل Claude Code وCodex وCursor. يتيح البرنامج تشغيل وكلاء متعددين بشكل متوازٍ والاحتفاظ بجلسات تتجاوز نافذة الطرفية التقليدية. يقوم النظام بتنظيم الحلقات والجداول الزمنية والأذونات بحيث يتدخل المستخدم فقط عند الحاجة إلى قرار بشري.",
+        "benefits": "يجمع جلسات الوكلاء المتوازية في واجهة واحدة منظمة بأعمدة الحالة مثل تحتاج إليك قيد العمل والانتظار. تتيح مساحات العمل للوكلاء التعامل مع نفس المستودع بشكل مستقل دون الحاجة إلى إعدادات يدوية معقدة.",
+        "install": "يمكنك تنزيل التطبيق عبر حزم الإصدارات الرسمية المتاحة في مستودع الناشر أو استخدام سكريبت التثبيت المعتمد. يرجى مراجعة الوثائق الرسمية للحصول على تفاصيل التثبيت على أنظمة التشغيل المختلفة ماك و لينكس و ويندوز.",
+        "limitations": "التجربة الحالية تتطلب خلفية تقنية ومعرفة بالتعامل مع العمليات المحلية وملفات التكوين. يؤدي بناء التطبيق من المصدر إلى تشغيله بدون بوابة تسجيل الدخول وبدون ميزات السحابة الخاصة."
+      }
+    }
+  },
+  {
+    "id": "ananthakumaran/paisa",
+    "slug": "paisa",
+    "name": "paisa",
+    "description": "Paisa – Personal Finance Manager. https://paisa.fyi demo: https://demo.paisa.fyi",
+    "stars": 3238,
+    "last_release": "2026-11-27T17:21:20Z",
+    "last_push": "2026-11-27T14:01:50Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "paisa-app-linux-amd64.deb",
+      "paisa-app-macos-amd64.dmg",
+      "paisa-app-macos-arm64.dmg",
+      "paisa-app-windows-amd64.exe",
+      "paisa-cli-windows-amd64.exe"
+    ],
+    "repo_url": "https://github.com/ananthakumaran/paisa",
+    "release_url": "https://github.com/ananthakumaran/paisa/releases/tag/v0.8.1",
+    "topics": [
+      "ledger",
+      "ledger-cli",
+      "personal-finance",
+      "plaintext-accounting",
+      "visualization"
+    ],
+    "category": "Utilities",
+    "score": 78.223,
+    "trends": [],
+    "selected_date": "2026-11-30",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/ananthakumaran/paisa/master/desktop/build/appicon.png",
+    "copy": {
+      "en": {
+        "title": "paisa Download & Desktop Guide | NEXDO",
+        "meta_description": "Download paisa, a personal finance manager built on ledger-cli. Get official desktop installation steps, system assets, and software constraints.",
+        "keyword": "paisa desktop",
+        "summary": "Paisa is a desktop personal finance manager that builds directly on top of the ledger-cli double-entry accounting tool. It provides a web-based user interface to help users track their personal finances and transactions locally. The software is distributed under the AGPL-3.0 license via its official GitHub repository.",
+        "benefits": "Integrates with ledger-cli to offer a structured double-entry accounting workflow for personal finance tracking. Features a web user interface for managing financial data conveniently on desktop systems.",
+        "install": "Download the appropriate installer asset such as the .deb, .dmg, or .exe file directly from the official GitHub releases page. Run the downloaded package on your compatible operating system to complete setup.",
+        "limitations": "Requires familiarity with ledger-cli double-entry accounting principles. Personal use cases are primarily supported, and users should report bugs or check the repository for troubleshooting."
+      },
+      "fr": {
+        "title": "Télécharger paisa - Guide de bureau | NEXDO",
+        "meta_description": "Téléchargez paisa, un gestionnaire de finances personnelles basé sur ledger-cli. Consultez les étapes d'installation et les contraintes.",
+        "keyword": "paisa bureau",
+        "summary": "Paisa est un gestionnaire de finances personnelles de bureau qui s'appuie sur l'outil de comptabilité en partie double ledger-cli. Il propose une interface utilisateur web pour aider les utilisateurs à suivre leurs finances personnelles localement. Le logiciel est distribué sous licence AGPL-3.0 via son dépôt GitHub officiel.",
+        "benefits": "S'intègre avec ledger-cli pour offrir un flux de travail comptable structuré en partie double. Dispose d'une interface utilisateur web pour gérer facilement les données financières sur le bureau.",
+        "install": "Téléchargez l'actif d'installation approprié, tel que le fichier .deb, .dmg ou .exe, directement depuis la page officielle des versions GitHub. Exécutez le paquet téléchargé sur votre système d'exploitation compatible.",
+        "limitations": "Nécessite une familiarité avec les principes comptables de ledger-cli. Les cas d'utilisation personnelle sont principalement pris en charge par l'outil."
+      },
+      "ar": {
+        "title": "تحميل برنامج paisa ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل paisa، مدير الشؤون المالية الشخصية المبني على ledger-cli. تعرف على خطوات التثبيت الرسمية والقيود.",
+        "keyword": "paisa سطح المكتب",
+        "summary": "بيسا (paisa) هو برنامج لترتيب وإدارة الشؤون المالية الشخصية يتم بناؤه فوق أداة المحاسبة ذات القيد المزدوج ledger-cli. يوفر واجهة مستخدم تعتمد على الويب لمساعدة المستخدمين على تتبع أموالهم ومعاملاتهم محلياً. يتم توزيع البرنامج بموجب ترخيص AGPL-3.0 عبر مستودع GitHub الرسمي الخاص به.",
+        "benefits": "يتكامل مع ledger-cli لتوفير تدفق عمل محاسبي منظم بالقيد المزدوج لتتبع التمويل الشخصي. يحتوي على واجهة مستخدم ويب لإدارة البيانات المالية بسهولة على أنظمة سطح المكتب.",
+        "install": "قم بتنزيل ملف التثبيت المناسب مثل ملف .deb أو .dmg أو .exe مباشرة من صفحة الإصدارات الرسمية على GitHub. قم بتشغيل الحزمة التي تم تنزيلها على نظام التشغيل المتوافق لديك لإكمال الإعداد.",
+        "limitations": "يتطلب الإلمام بمبادئ المحاسبة ذات القيد المزدوج الخاصة بـ ledger-cli. يغطي البرنامج حالات الاستخدام الشخصي بشكل أساسي."
+      }
+    }
+  },
+  {
+    "id": "Sylinko/Everywhere",
+    "slug": "everywhere",
+    "name": "Everywhere",
+    "description": "On-screen aware AI assistant for your desktop. Uses current app context, multiple LLMs, and MCP tools to help you act across apps.",
+    "stars": 6379,
+    "last_release": "2026-11-25T10:58:28Z",
+    "last_push": "2026-11-29T15:24:58Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "Everywhere-Linux-x64-v0.9.0.deb",
+      "Everywhere-Linux-x64-v0.9.0.rpm",
+      "Everywhere-macOS-arm64-v0.9.0.pkg",
+      "Everywhere-macOS-x64-v0.9.0.pkg",
+      "Everywhere-Windows-x64-Setup-v0.9.0.exe"
+    ],
+    "repo_url": "https://github.com/Sylinko/Everywhere",
+    "release_url": "https://github.com/Sylinko/Everywhere/releases/tag/v0.9.0",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "ai-assistant",
+      "avalonia",
+      "claude",
+      "deepseek",
+      "desktop-app",
+      "flow-state",
+      "gemini",
+      "hermes-agent",
+      "mcp",
+      "on-screen-awareness",
+      "openai",
+      "openclaw",
+      "personal",
+      "skills"
+    ],
+    "category": "Utilities",
+    "score": 77.757,
+    "trends": [],
+    "selected_date": "2026-11-30",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/Sylinko/Everywhere/main/src/Everywhere.Core/Assets/Icons/everywhere.png",
+    "copy": {
+      "en": {
+        "title": "Everywhere Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Everywhere, an on-screen aware AI assistant for desktop. Read installation steps, requirements, and use cases.",
+        "keyword": "Everywhere desktop AI assistant",
+        "summary": "Everywhere is an on-screen aware AI assistant designed for desktop environments. It utilizes current application context, multiple large language models, and Model Context Protocol tools to help users interact across different apps without manual copying or screenshots.",
+        "benefits": "It provides context-aware assistance directly on your desktop through a shortcut key. Users can troubleshoot errors, summarize text, or draft communications seamlessly within their current workflow.",
+        "install": "Visit the official GitHub releases page to download the appropriate installer for your operating system. Run the setup file to complete the installation process on your desktop.",
+        "limitations": "Ensure you review system compatibility and handle API keys or model configurations carefully as required by the software architecture."
+      },
+      "fr": {
+        "title": "Everywhere Guide de Téléchargement et Bureau | NEXDO",
+        "meta_description": "Téléchargez Everywhere, un assistant IA conscient de l'écran pour bureau. Découvrez les étapes d'installation et les usages.",
+        "keyword": "Everywhere assistant IA bureau",
+        "summary": "Everywhere est un assistant IA interactif conscient de l'écran conçu pour le bureau. Il exploite le contexte des applications en cours, plusieurs modèles de langage et des outils MCP pour aider les utilisateurs à agir à travers différentes applications.",
+        "benefits": "Il offre une aide contextuelle directement sur votre bureau via un raccourci clavier. Les utilisateurs peuvent résoudre des erreurs, résumer des textes ou rédiger des e-mails sans quitter leur flux de travail.",
+        "install": "Rendez-vous sur la page officielle des versions GitHub pour télécharger le programme d'installation adapté à votre système d'exploitation. Exécutez le fichier pour finaliser l'installation sur votre bureau.",
+        "limitations": "Vérifiez la compatibilité du système et configurez prudemment vos clés d'API ou paramètres de modèles selon les besoins du logiciel."
+      },
+      "ar": {
+        "title": "دليل تنزيل وتطبيق سطح المكتب Everywhere | NEXDO",
+        "meta_description": "قم بتنزيل Everywhere، مساعد الذكاء الاصطناعي المدرك للشاشة لسطح المكتب. اقرأ خطوات التثبيت والمتطلبات وحالات الاستخدام.",
+        "keyword": "مساعد الذكاء الاصطناعي Everywhere لسطح المكتب",
+        "summary": "Everywhere هو مساعد ذكاء اصطناعي تفاعلي مدرك للشاشة مصمم لبيئات سطح المكتب. يستفيد من سياق التطبيق الحالي ونماذج لغوية متعددة وأدوات بروتوكول سياق النموذج لمساعدة المستخدمين عبر التطبيقات المختلفة.",
+        "benefits": "يقدم مساعدة واعية بالسياق مباشرة على سطح المكتب من خلال مفتاح اختصار. يمكن للمستخدمين استكشاف الأخطاء وإصلاحها، أو تلخيص النصوص، أو صياغة الرسائل بسلاسة.",
+        "install": "قم بزيارة صفحة الإصدارات الرسمية على GitHub لتنزيل ملف التثبيت المناسب لنظام التشغيل الخاص بك. قم بتشغيل ملف الإعداد لإكمال عملية التثبيت على سطح المكتب.",
+        "limitations": "تأكد من مراجعة توافق النظام والتعامل بحذر مع مفاتيح واجهة برمجة التطبيقات أو تكوينات النماذج وفقًا لما تتطلبه بنية البرمجيات."
+      }
+    }
+  },
+  {
+    "id": "kksimp/Mac.apk",
+    "slug": "mac-apk",
+    "name": "Mac.apk",
+    "description": "Mac.apk: Run Android apps natively on Apple Silicon Macs",
+    "stars": 4511,
+    "last_release": "2026-11-26T00:13:43Z",
+    "last_push": "2026-11-28T00:05:42Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "macapk.dmg"
+    ],
+    "repo_url": "https://github.com/kksimp/Mac.apk",
+    "release_url": "https://github.com/kksimp/Mac.apk/releases/tag/v1.0.2404",
+    "topics": [
+      "android",
+      "android-apps",
+      "android-on-mac",
+      "apple-silicon",
+      "apple-silicon-mac",
+      "arm64",
+      "compatibility-layer",
+      "macos",
+      "macos-app",
+      "metal"
+    ],
+    "category": "Utilities",
+    "score": 77.551,
+    "trends": [],
+    "selected_date": "2026-11-30",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/kksimp/Mac.apk/main/images/mac_apk_icon.svg",
+    "copy": {
+      "en": {
+        "title": "Mac.apk Download & Desktop Guide | NEXDO",
+        "meta_description": "Learn how to download and use Mac.apk on Apple Silicon. Run Android apps natively as macOS processes without virtual machines.",
+        "keyword": "Mac.apk desktop utility",
+        "summary": "Mac.apk is a utility designed to run Android apps natively on Apple Silicon Macs without using an emulator or virtual machine. Apps execute on the CPU at native speed and appear as ordinary macOS processes in your Dock with standard window controls. The software implements the Android application environment directly on top of macOS.",
+        "benefits": "Android apps integrate into macOS by matching light and dark themes, supporting window resizing, and running through the Mac's GPU. It provides an alternative way to launch mobile software and game packages directly from your desktop.",
+        "install": "Download the disk image from the official repository releases and drag Mac.apk into your Applications folder. Open the application and follow the on-screen setup prompts to install the required runtime.",
+        "limitations": "This software is early alpha development under active implementation, meaning some apps may not run correctly or may encounter issues like blank screens and input bugs."
+      },
+      "fr": {
+        "title": "Mac.apk Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez et découvrez Mac.apk pour exécuter des applications Android nativement sur les Mac Apple Silicon sans émulateur.",
+        "keyword": "utilitaire Mac.apk",
+        "summary": "Mac.apk est un utilitaire conçu pour exécuter des applications Android de manière native sur les Mac équipés d'Apple Silicon, sans machine virtuelle ni émulateur. Les applications s'exécutent à la vitesse native du processeur et apparaissent comme des processus macOS ordinaires dans le Dock. Le logiciel met en œuvre l'environnement d'application Android directement au-dessus de macOS.",
+        "benefits": "Les applications Android s'intègrent à macOS en prenant en charge le redimensionnement des fenêtres et en s'adaptant aux thèmes clair et sombre. L'outil permet d'exécuter des packages mobiles directement sur le bureau sans surcouche Linux.",
+        "install": "Téléchargez l'image disque depuis les versions officielles du dépôt et faites glisser Mac.apk dans le dossier Applications. Ouvrez l'application et cliquez sur Installer à côté du runtime pour finaliser l'installation.",
+        "limitations": "Ce logiciel est en phase alpha précoce et en développement actif, ce qui signifie que certaines applications peuvent ne pas fonctionner ou présenter des problèmes d'affichage."
+      },
+      "ar": {
+        "title": "تنزيل Mac.apk ودليل سطح المكتب | NEXDO",
+        "meta_description": "تعرف على كيفية تنزيل واستخدام Mac.apk لتشغيل تطبيقات أندرويد بشكل أصلي على أجهزة أبل سيليكون دون محاكي.",
+        "keyword": "أداة Mac.apk",
+        "summary": "تعد Mac.apk أداة مصممة لتشغيل تطبيقات أندرويد بشكل أصلي على أجهزة ماك المزودة بمعالجات أبل سيليكون دون استخدام محاكي أو جهاز افتراضي. تنفذ التطبيقات على وحدة المعالجة المركزية بالسرعة الأصلية وتظهر كعمليات عادية لنظام macOS في شريط التطبيقات. ينفذ البرنامج بيئة تطبيقات أندرويد مباشرة فوق نظام التشغيل.",
+        "benefits": "تتكامل تطبيقات أندرويد مع نظام ماك عبر دعم إعادة تحجيم النوافذ والتوافق مع الوضعين الفاتح والداكن. يوفر البرنامج طريقة بديلة لتشغيل حزم الأجهزة المحمولة وبرامج الألعاب مباشرة من سطح المكتب.",
+        "install": "قم بتنزيل صورة القرص من الإصدارات الرسمية للمستودع واسحب Mac.apk إلى مجلد التطبيقات. افتح البرنامج وانقر فوق تثبيت بجوار وقت التشغيل في الزاوية اليسرى العليا لإكمال الإعداد.",
+        "limitations": "هذا البرمجيات في مرحلة ألفا مبكرة وتحت التطوير النشط، مما يعني أن بعض التطبيقات قد لا تعمل بشكل صحيح أو تواجه مشكلات في العرض."
+      }
+    }
+  },
+  {
+    "id": "Syngnat/GoNavi",
+    "slug": "gonavi",
+    "name": "GoNavi",
+    "description": "High-performance multi-data-source database client — ~30MB, AI & MCP ready, zero Electron bloat. | 高性能多数据源数据库客户端：约 30MB，AI 与 MCP 就绪，告别 Electron 膨胀。",
+    "stars": 2112,
+    "last_release": "2026-11-29T13:49:12Z",
+    "last_push": "2026-11-29T15:14:59Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "GoNavi-1.2.4-MacOS-Amd64.dmg",
+      "GoNavi-1.2.4-MacOS-Arm64.dmg",
+      "GoNavi-1.2.4-Windows-Amd64-Installer.msi",
+      "GoNavi-1.2.4-Windows-Amd64-Portable.exe",
+      "GoNavi-1.2.4-Windows-Arm64-Installer.msi",
+      "GoNavi-1.2.4-Windows-Arm64-Portable.exe"
+    ],
+    "repo_url": "https://github.com/Syngnat/GoNavi",
+    "release_url": "https://github.com/Syngnat/GoNavi/releases/tag/v1.2.4",
+    "topics": [
+      "ai",
+      "cross-platform",
+      "database-client",
+      "database-gui",
+      "desktop-app",
+      "developer-tools",
+      "golang",
+      "kafka",
+      "mcp",
+      "model-context-protocol",
+      "mongodb",
+      "mqtt",
+      "mysql",
+      "oracle-database",
+      "postgresql",
+      "react",
+      "redis",
+      "sql-client",
+      "typescript",
+      "wails"
+    ],
+    "category": "Developer",
+    "score": 76.146,
+    "trends": [],
+    "selected_date": "2026-11-30",
+    "discovery_source": "GitHub",
+    "default_branch": "dev",
+    "logo_url": "https://raw.githubusercontent.com/Syngnat/GoNavi/dev/assets/sponsors/apismart-logo.png",
+    "copy": {
+      "en": {
+        "title": "GoNavi Download & Desktop Guide | NEXDO",
+        "meta_description": "Download GoNavi desktop client, a high-performance multi-data-source database tool built with Wails and React. View installation steps and requirements.",
+        "keyword": "GoNavi download",
+        "summary": "GoNavi is a high-performance cross-platform database client designed to connect to multiple data sources like SQL, cache, vector, MQ, and search repositories. Built using Wails and React, it features native speed and agent-ready capabilities without Electron bloat. Installers are approximately 20 to 30 MB in size depending on the target platform.",
+        "benefits": "Provides a unified cockpit for managing diverse databases like MySQL, Postgres, Redis, and Kafka. Includes first-class MCP support and multi-provider AI integration for drafting queries while retaining schema control.",
+        "install": "Download the appropriate installer asset for your operating system from the official GitHub releases page. Follow the standard setup prompts on your desktop machine to complete the installation.",
+        "limitations": "RAM consumption and runtime memory usage differ from installer file sizes, and performance varies by operating system environment."
+      },
+      "fr": {
+        "title": "Télécharger GoNavi & Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez le client de base de données GoNavi, un outil multi-sources performant conçu avec Wails et React. Consultez les étapes d'installation.",
+        "keyword": "GoNavi télécharger",
+        "summary": "GoNavi est un client de base de données multi-sources haute performance permettant de se connecter à des bases SQL, des caches, des vecteurs et des moteurs de recherche. Construit avec Wails et React, il offre une vitesse native sans l'encombrement d'Electron. Les programmes d'installation pèsent environ 20 à 30 Mo selon la plateforme.",
+        "benefits": "Offre un espace de travail unifié pour gérer diverses bases de données telles que MySQL, Postgres, Redis et Kafka. Intègre un support MCP et des fonctionnalités d'IA pour assister la rédaction de requêtes.",
+        "install": "Téléchargez le fichier d'installation correspondant à votre système d'exploitation depuis la page officielle des versions GitHub. Exécutez le fichier téléchargé et suivez les instructions de configuration à l'écran.",
+        "limitations": "La consommation de mémoire vive au moment de l'exécution diffère de la taille du fichier d'installation et varie selon l'environnement."
+      },
+      "ar": {
+        "title": "تحميل برنامج GoNavi ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل عميل قواعد البيانات GoNavi عالي الأداء، وهو أداة متعددة مصادر البيانات مصممة بـ Wails وReact. اطلع على خطوات التثبيت.",
+        "keyword": "تحميل GoNavi",
+        "summary": "GoNavi هو عميل قاعدة بيانات متعدد مصادر البيانات عالي الأداء مصمم للاتصال بقواعد البيانات العلائقية، وذاكرة التخزين المؤقت، وأنظمة البحث. تم بناؤه باستخدام Wails وReact لتوفير سرعة أصلية دون تضخم إلكترون. تتراوح أحجام المثبتات بين 20 و30 ميجابايت تقريبًا حسب النظام المستهدف.",
+        "benefits": "يوفر واجهة موحدة لإدارة قواعد بيانات متنوعة مثل MySQL وPostgres وRedis وKafka. يتضمن دعم MCP مدمج وتكامل الذكاء الاصطناعي للمساعدة في صياغة الاستعلامات.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة لنظام تشغيلك من صفحة الإصدارات الرسمية على GitHub. اتبع خطوات الإعداد القياسية على جهازك لإتمام عملية التثبيت بنجاح.",
+        "limitations": "يختلف استهلاك ذاكرة الوصول العشوائي (RAM) أثناء التشغيل عن حجم ملف التثبيت، وقد تتباين الأداء باختلاف بيئة نظام التشغيل."
+      }
+    }
+  },
+  {
+    "id": "magiksoft/aider-desk",
+    "slug": "aider-desk",
+    "name": "aider-desk",
+    "description": "Platform for AI-powered software engineers",
+    "stars": 1485,
+    "last_release": "2026-11-29T18:51:23Z",
+    "last_push": "2026-11-29T21:35:33Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "aider-desk-0.94.0-arm64.AppImage",
+      "aider-desk-0.94.0-macos-arm64.dmg",
+      "aider-desk-0.94.0-macos-x64.dmg",
+      "aider-desk-0.94.0-setup.exe",
+      "aider-desk-0.94.0-x86_64.AppImage",
+      "aider-desk-0.94.0.aarch64.rpm",
+      "aider-desk-0.94.0.AppImage",
+      "aider-desk-0.94.0.x86_64.rpm"
+    ],
+    "repo_url": "https://github.com/magiksoft/aider-desk",
+    "release_url": "https://github.com/magiksoft/aider-desk/releases/tag/v0.94.0",
+    "topics": [
+      "ai",
+      "ai-coding",
+      "ai-coding-tools",
+      "ai-developer-tools",
+      "ai-development",
+      "coding",
+      "electron-app"
+    ],
+    "category": "Developer",
+    "score": 75.861,
+    "trends": [],
+    "selected_date": "2026-11-30",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/magiksoft/aider-desk/main/build/icon.png",
+    "copy": {
+      "en": {
+        "title": "aider-desk Download & Desktop Guide | NEXDO",
+        "meta_description": "Download aider-desk 0.94.0 for desktop. Review open-source AI orchestration platform features, constraints, and installation steps from the official repository.",
+        "keyword": "aider-desk download",
+        "summary": "aider-desk is an open-source agentic platform and orchestration layer designed for professional software engineers. It provides transparent and steerable AI-assisted development while letting users keep their existing IDEs and Git workflows. The software enables project and task management, Git worktrees integration, and smart context handling.",
+        "benefits": "Users can steer AI behavior and inspect proposed code changes before they are applied to the codebase. It integrates alongside existing developer tools without imposing proprietary lock-in.",
+        "install": "Download the latest release package matching your operating system from the official GitHub releases page. Run the downloaded executable or installer to complete setup.",
+        "limitations": "Requires careful management of AI context and system resources when handling multiple repositories and tasks simultaneously."
+      },
+      "fr": {
+        "title": "aider-desk Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez aider-desk 0.94.0 pour bureau. Consultez les fonctionnalités, les limites et les étapes d'installation de cette plateforme open-source.",
+        "keyword": "aider-desk télécharger",
+        "summary": "aider-desk est une plateforme agentique open-source et une couche d'orchestration conçue pour les ingénieurs logiciels professionnels. Elle offre un développement assisté par IA transparent et contrôlable tout en permettant de conserver les environnements de travail et flux Git habituels. Le logiciel gère les projets, les tâches et l'intégration de worktrees Git.",
+        "benefits": "Les utilisateurs peuvent piloter le comportement de l'ia et examiner chaque modification proposée avant son application. L'outil s'intègre directement aux environnements existants sans imposer de verrouillage propriétaire.",
+        "install": "Téléchargez la dernière version correspondant à votre système d'exploitation depuis la page officielle des versions GitHub. Exécutez ensuite le fichier installeur récupéré pour finaliser l'installation.",
+        "limitations": "Nécessite une gestion attentive du contexte de l'ia et des ressources système lors du traitement simultané de plusieurs dépôts."
+      },
+      "ar": {
+        "title": "تحميل aider-desk ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل aider-desk 0.94.0 لسطح المكتب. استعرض ميزات منصة التنظيم المفتوحة المصدر، والقيود، خطوات التثبيت من المستودع الرسمي.",
+        "keyword": "تحميل aider-desk",
+        "summary": "تعتبر منصة aider-desk أداة مفتوحة المصدر لتنسيق مهام التطوير بمساعدة الذكاء الاصطناعي والموجهة للمهندسين المحترفين. تتيح المنصة تتبع التغييرات والتحكم بسلوك الذكاء الاصطناعي مع الحفاظ على بيئات العمل وأوامر Git الحالية. تدعم المنصة إدارة المشاريع والمهام واستخدام مستودعات العمل المعزولة.",
+        "benefits": "تتيح للمستخدمين توجيه سلوك الذكاء الاصطناعي ومراجعة التغييرات المقترحة قبل تطبيقها على التعليمات البرمجية. تتكامل الأداة بجانب أدوات المطورين الحالية دون فرض قيود احتكارية.",
+        "install": "قم بتنزيل أحدث إصدار متوافق مع نظام تشغيلك من صفحة الإصدارات الرسمية على جيت هب. قم بتشغيل الملف القابل للتنفيذ لتحويل وتثبيت التطبيق.",
+        "limitations": "تتطلب إدارة دقيقة لسياق الذكاء الاصطناعي وموارد النظام عند التعامل مع مستودعات متعددة في وقت واحد."
+      }
+    }
+  },
+  {
+    "id": "mfat/sshpilot",
+    "slug": "sshpilot",
+    "name": "sshpilot",
+    "description": "User-friendly, cross-platform SSH client & connection manager",
+    "stars": 1167,
+    "last_release": "2026-11-29T12:27:12Z",
+    "last_push": "2026-11-29T19:44:54Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "sshpilot-6.5.4-1.fc45.aarch64.rpm",
+      "sshpilot-6.5.4-1.fc45.x86_64.rpm",
+      "sshpilot-6.5.4-linux-x86_64.AppImage",
+      "SSHPilot-6.5.4-windows-x86_64-setup.exe",
+      "sshPilot-macOS-6.5.4-aarch64.dmg",
+      "sshPilot-macOS-6.5.4-x86_64.dmg",
+      "sshpilot_6.5.4-1_amd64.deb",
+      "sshpilot_6.5.4-1_arm64.deb"
+    ],
+    "repo_url": "https://github.com/mfat/sshpilot",
+    "release_url": "https://github.com/mfat/sshpilot/releases/tag/v6.5.4",
+    "topics": [
+      "gnome",
+      "linux",
+      "ssh",
+      "ssh-client",
+      "ssh-tunnel",
+      "terminal"
+    ],
+    "category": "Developer",
+    "score": 75.305,
+    "trends": [],
+    "selected_date": "2026-11-30",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/mfat/sshpilot/main/src/sshpilot/resources/sshpilot.png",
+    "copy": {
+      "en": {
+        "title": "sshpilot Download & Desktop Guide | NEXDO",
+        "meta_description": "Download sshpilot, a user-friendly cross-platform SSH client and connection manager. Read installation steps and features.",
+        "keyword": "sshpilot download",
+        "summary": "SSH Pilot is a cross-platform SSH and SFTP client designed for Linux, macOS, and Windows environments. It provides a connection manager, integrated terminal with split view, a dual-pane SFTP file manager, and a graphical Docker container manager. Users can manage keys, configure known hosts, and utilize secure storage backends.",
+        "benefits": "Integrates with existing SSH configurations and supports secure key transfers. Provides built-in backup tools and script snippets for efficient server administration.",
+        "install": "Download the setup files directly from the official GitHub releases page. Alternatively, use package managers or repositories as documented by the publisher.",
+        "limitations": "Some attached RPM packages may require specific installation commands or dependency resolution on newer Fedora versions."
+      },
+      "fr": {
+        "title": "Télécharger sshpilot et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez sshpilot, un client SSH et gestionnaire de connexions multiplateforme. Consultez les étapes d'installation.",
+        "keyword": "télécharger sshpilot",
+        "summary": "SSH Pilot est un client SSH et SFTP convivial pour Linux, macOS et Windows. Il intègre un gestionnaire de connexions, un terminal avec vue partagée, un gestionnaire de fichiers SFTP à double volet et un gestionnaire graphique de conteneurs Docker. Les utilisateurs peuvent gérer leurs clés, configurer les hôtes connus et utiliser divers backends de stockage sécurisé.",
+        "benefits": "S'intègre aux configurations SSH existantes et prend en charge le transfert sécurisé de clés. Fournit des outils de sauvegarde intégrés et des extraits de code pour l'administration des serveurs.",
+        "install": "Téléchargez les fichiers d'installation directement depuis la page officielle des versions GitHub. Vous pouvez également utiliser les gestionnaires de paquets recommandés par l'éditeur.",
+        "limitations": "Certains paquets RPM fournis peuvent nécessiter des commandes d'installation spécifiques ou la gestion des dépendances sur les versions récentes de Fedora."
+      },
+      "ar": {
+        "title": "تحميل sshpilot ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل sshpilot، وهو عميل SSH متعدد المنصات ومزود بإدارة الاتصالات. اقرأ خطوات التثبيت والميزات.",
+        "keyword": "تحميل sshpilot",
+        "summary": "إس إس إتش بايلوت هو عميل SSH و SFTP سهل الاستخدام لأنظمة لينكس وماك وندوز. يوفر مدير الاتصالات، وطرفية مدمجة مع دعم العرض المقسم، ومدير ملفات SFTP ثنائي اللوحة، ومدير حاويات Docker رسومي. يمكن للمستخدمين إدارة المفاتيح، وتكوين المضيفين المعروفين، واستخدام خلفيات التخزين الآمنة.",
+        "benefits": "يتكامل مع تكوينات SSH الحالية ويدعم نقل المفاتيح بشكل آمن. يوفر أدوات نسخ احتياطي مدمجة ومقتطفات أوامر لإدارة الخوادم بكفاءة.",
+        "install": "قم بتنزيل ملفات الإعداد مباشرة من صفحة الإصدارات الرسمية على GitHub. بدلاً من ذلك، استخدم مدير الحزم أو المستودعات كما هو موضح من قبل الناشر.",
+        "limitations": "قد تتطلب بعض حزم RPM المرفقة أوامر تثبيت محددة أو معالجة التبعيات على إصدارات فدورا الأحدث."
+      }
+    }
   }
 ]
