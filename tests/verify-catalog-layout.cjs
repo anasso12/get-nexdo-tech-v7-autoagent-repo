@@ -1,6 +1,6 @@
 const {chromium}=require('playwright');const assert=require('node:assert/strict');
 (async()=>{const browser=await chromium.launch();try{
-for(const width of [390,1366]){const mobile=width<961;const ctx=await browser.newContext({viewport:{width,height:900},isMobile:mobile,hasTouch:mobile,reducedMotion:'reduce'});const page=await ctx.newPage();await page.route('**/*',r=>new URL(r.request().url()).hostname==='127.0.0.1'?r.continue():r.abort());
+for(const width of [390,1366]){const mobile=width<961;const ctx=await browser.newContext({viewport:{width,height:900},isMobile:mobile,hasTouch:mobile,reducedMotion:'reduce'});const page=await ctx.newPage();await page.addInitScript(()=>localStorage.setItem('nexdo-cookie-consent-v1','reject'));await page.route('**/*',r=>new URL(r.request().url()).hostname==='127.0.0.1'?r.continue():r.abort());
 for(const path of ['/security-tools.html','/productivity-apps.html','/creative-software.html','/system-utilities.html','/developer-tools.html','/mobile/','/games/','/latest/']){
  await page.goto('http://127.0.0.1:8765'+path);const side=page.locator('.nexdo-category-sidebar');await side.waitFor();
  const card=page.locator('.nexdo-directory-tile').first();await card.waitFor();assert.equal(await card.locator('.nexdo-app-rating').count(),1);assert.equal(await card.locator('.nexdo-directory-desc').count(),1);
@@ -32,10 +32,15 @@ for(const path of ['/security-tools.html','/productivity-apps.html','/creative-s
  const next=page.locator('.nexdo-page-next');if(await next.isEnabled()&&await next.isVisible()){const first=await page.locator('.nexdo-directory-row:not(.nexdo-page-hidden) a').first().getAttribute('href');await next.click();assert(await page.locator('.nexdo-directory-row:not(.nexdo-page-hidden)').count()<=8);assert.notEqual(await page.locator('.nexdo-directory-row:not(.nexdo-page-hidden) a').first().getAttribute('href'),first);await page.locator('.nexdo-page-prev').click();assert.equal(await page.locator('.nexdo-directory-row:not(.nexdo-page-hidden) a').first().getAttribute('href'),first)}
  }
  if(mobile&&path==='/games/'){
- const row=page.locator('.nexdo-directory-row').first();await row.scrollIntoViewIfNeeded();
- const r=await row.boundingBox(),x=r.x+r.width*.8,y=r.y+r.height*.5,cdp=await ctx.newCDPSession(page);
+ // Test the real scrollable rail rather than an arbitrary point possibly covered by sticky UI.
+ const row=page.locator('.nexdo-directory-row').first();
+ await row.evaluate(e=>{e.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});e.scrollLeft=0;});
+ await page.waitForFunction(()=>{const e=document.querySelector('.nexdo-directory-row');return e&&e.scrollWidth>e.clientWidth+10});
+ const point=await row.evaluate(e=>{const r=e.getBoundingClientRect();for(const fy of [.5,.35,.65]){const x=r.left+r.width*.8,y=r.top+r.height*fy;if(e.contains(document.elementFromPoint(x,y)))return {x,y,width:r.width}}return null});
+ assert(point,'No unobstructed touch point on games rail');
+ const {x,y,width:railWidth}=point,cdp=await ctx.newCDPSession(page);
  await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x,y}]});
- for(let k=1;k<=12;k++){await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:x-r.width*.045*k,y}]});await page.waitForTimeout(18)}
+ for(let k=1;k<=14;k++){await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:x-railWidth*.045*k,y}]});await page.waitForTimeout(25)}
  await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});await cdp.detach();
  await page.waitForFunction(()=>document.querySelector('.nexdo-directory-row').scrollLeft>10);
  assert.equal(new URL(page.url()).pathname,path);
