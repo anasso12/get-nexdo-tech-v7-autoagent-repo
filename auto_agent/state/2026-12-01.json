@@ -1165,7 +1165,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/razzant/claudexor/main/apps/macos/ClaudexorApp/Sources/ClaudexorApp/Resources/AppIcon.png",
+      "copy": {
+        "en": {
+          "title": "claudexor Download & Desktop Guide | NEXDO",
+          "meta_description": "Download claudexor, a multi-harness control plane for Claude Code, Codex, Cursor, and OpenCode with quota-aware rotation and shared context.",
+          "keyword": "claudexor",
+          "summary": "Claudexor is a local-first control plane designed for AI coding agents. It provides quota-aware rotation across multiple subscriptions, shared thread context, and cross-model review behind a single typed interface. The software runs locally with files as the source of truth and includes no telemetry.",
+          "benefits": "Enables cross-model review and shared thread context across multiple coding agents. Offers quota-aware rotation across multiple subscriptions with local-first file handling.",
+          "install": "Obtain the installation asset Claudexor-6.6.0.dmg from the official GitHub release repository. Follow standard installation procedures for macOS desktop environments as documented by the publisher.",
+          "limitations": "Windows support is partial, and subscription access does not guarantee zero incremental charges or provider-paid credits."
+        },
+        "fr": {
+          "title": "claudexor Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez claudexor, un plan de contrôle multi-agents pour Claude Code, Codex, Cursor et OpenCode avec rotation de quotas et contexte partagé.",
+          "keyword": "claudexor",
+          "summary": "Claudexor est un plan de contrôle local pour les agents de codage IA que vous utilisez déjà. Il permet la rotation selon les quotas à travers plusieurs abonnements, le contexte de fil partagé et la révision inter-modèles. Tout s'exécute sur votre machine sans télémétrie.",
+          "benefits": "Permet une rotation consciente des quotas sur plusieurs abonnements et offre un contexte de fil partagé. Fonctionne localement avec les fichiers comme source de vérité sans télémétrie.",
+          "install": "Téléchargez le fichier d'installation Claudexor-6.6.0.dmg depuis le dépôt de versions officiel sur GitHub. Appliquez les étapes d'installation standard pour macOS indiquées par l'éditeur.",
+          "limitations": "La prise en charge de Windows est partielle et l'accès aux abonnements n'garantit pas l'absence de frais supplémentaires."
+        },
+        "ar": {
+          "title": "تحميل برنامج claudexor ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل claudexor، لوحة تحكم متعددة الحزم لبرمجة وكلاء الذكاء الاصطناعي مع تدوير الحصص وإدارة السياق المشترك.",
+          "keyword": "claudexor",
+          "summary": "كلودكسور هي لوحة تحكم محلية الصنع لوكلاء البرمجة المدعومين بالذكاء الاصطناعي. تتيح إدارة الحصص والتدوير عبر الاشتراكات المتعددة وسياق المحادثة المشترك والمراجعة عبر النماذج المختلفة. يعمل البرنامج محلياً بالكامل دون استخدام أي أدوات قياس عن بعد.",
+          "benefits": "يوفر تدوير الحصص عبر اشتراكات متعددة وسياق محادثة مشترك للمراجعة. يعمل محلياً مع الاعتماد على الملفات كمصدر أساسي للحقيقة.",
+          "install": "احصل على ملف التثبيت Claudexor-6.6.0.dmg من مستفري الإصدارات الرسمي على جيت هاب. اتبع خطوات التثبيت القياسية الموضحة من قِبل الناشر لنظام التشغيل macOS.",
+          "limitations": "دعم نظام ويندوز جزئي، ولا يضمن الوصول إلى الاشتراكات غياب الرسوم الإضافية."
+        }
+      }
     },
     {
       "id": "yuxino/Kiri",
@@ -1284,7 +1314,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/dark-hxx/CLI-Manager/master/src/assets/app-icon-32.png",
+      "copy": {
+        "en": {
+          "title": "CLI-Manager Download & Desktop Guide | NEXDO",
+          "meta_description": "Download CLI-Manager, a multi-project AI CLI workspace for local terminals, SSH hosts, and mobile-assisted developer workflows.",
+          "keyword": "CLI-Manager",
+          "summary": "CLI-Manager is a desktop application designed to enhance AI CLI workflows by integrating local and SSH terminals, multi-project management, and historical tracking into a single workspace. It supports deep integration with tools like Claude Code and Codex, offering real-time hook notifications, session statistics, and Git Worktree isolation. Users can manage multiple coding agents and analyze token usage through a unified dashboard.",
+          "benefits": "Provides real-time token tracking, session statistics, and workflow integration for multiple AI coding tools. Includes support for SSH remote development, split-pane layouts, and mobile-assisted browser access.",
+          "install": "Download the appropriate installation asset from the official GitHub repository releases page. Execute the downloaded package to complete setup on your desktop system.",
+          "limitations": "Linux support is currently experimental and may require feedback. Certain AI session sources provide read-only support or lack full diff and recovery capabilities."
+        },
+        "fr": {
+          "title": "CLI-Manager Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez CLI-Manager, un espace de travail CLI IA multi-projet pour terminaux locaux, hôtes SSH et flux de travail mobiles.",
+          "keyword": "CLI-Manager",
+          "summary": "CLI-Manager est une application de bureau conçue pour améliorer les flux de travail CLI d'IA en regroupant les terminaux locaux et SSH, la gestion multi-projet et l'historique dans un espace unique. L'application intègre des outils tels que Claude Code et Codex, offrant des notifications en temps réel, des statistiques de session et une isolation Git Worktree. Elle permet de surveiller l'utilisation des jetons et de gérer divers agents de codage.",
+          "benefits": "Fournit un suivi des jetons en temps réel et une gestion centralisée pour plusieurs outils de codage IA. Prend en charge le développement distant SSH et l'accès via un navigateur mobile.",
+          "install": "Téléchargez le fichier d'installation approprié depuis la page officielle des versions sur GitHub. Exécutez le programme téléchargé pour terminer l'installation sur votre bureau.",
+          "limitations": "La prise en charge de Linux est actuellement expérimentale. Certaines sources de session IA offrent uniquement un accès en lecture seule ou manquent de fonctionnalités de restauration."
+        },
+        "ar": {
+          "title": "CLI-Manager تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل CLI-Manager، مساحة عمل تفاعلية متعددة المشاريع للأوامر الطرفية المحلية ومضيفي SSH وسير عمل المطورين.",
+          "keyword": "CLI-Manager",
+          "summary": "CLI-Manager هو تطبيق سطح مكتب مصمم لتحسين سير عمل واجهة سطر الأوامر للذكاء الاصطناعي من خلال دمج المحطات الطرفية المحلية ومضيفي SSH وإدارة المشاريع المتعددة في مساحة عمل واحدة. يوفر التطبيق تكاملاً عميقاً مع أدوات مثل Claude Code وCodex، مما يتيح إشعارات فورية وإحصائيات للجلسات وإدارة سجلات الاستخدام. يمكن للمستخدمين تتبع استهلاك الرموز وإدارة وكلاء البرمجة المتعددين عبر لوحة تحكم موحدة.",
+          "benefits": "يوفر تتبعاً فورياً للرموز وإحصائيات الجلسات لعدة أدوات برمجة تعتمد على الذكاء الاصطناعي. يدعم التطوير عن بعد عبر SSH وإمكانية الوصول عبر متصفح الأجهزة المحمولة.",
+          "install": "قم بتنزيل حزمة التثبيت المناسبة من صفحة الإصدارات الرسمية على مستودع GitHub. ثم قم بتشغيل الملف المُنزّل لإكمال التثبيت على نظام سطح المكتب لديك.",
+          "limitations": "دعم نظام لينكس يعد تجريبياً حالياً وقد يتطلب تقديم ملاحظات. توفر بعض مصادر جلسات الذكاء الاصطناعي دعماً للقراءة فقط أو تفتقر إلى ميزات الاسترداد الكاملة."
+        }
+      }
     },
     {
       "id": "noodle-rest/noodle",
@@ -1402,7 +1462,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/realskyrin/capcap/main/design/appIcon.svg",
+      "copy": {
+        "en": {
+          "title": "capcap Download & Desktop Guide | NEXDO",
+          "meta_description": "Download capcap, a lightweight native macOS menu bar screenshot tool. Features region capture, window snapping, annotations, and local history.",
+          "keyword": "capcap macos screenshot tool",
+          "summary": "capcap is a lightweight native macOS menu bar screenshot tool that allows users to capture regions or snap to windows by double-tapping the Command key. It includes an annotation editor, scrolling capture, image beautification options, and a local history panel. Operating without telemetry or subscription requirements, it runs natively as an AppKit utility.",
+          "benefits": "Users can quickly capture, annotate, and beautify screen regions with pixel-level precision. The application supports local history access and optional cloud image hosting configuration without third-party dependencies.",
+          "install": "Download the official capcap-1.7.27-macos.dmg package from the GitHub releases repository. Ensure your system meets the macOS 14+ requirement and grant necessary accessibility and screen recording permissions upon first launch.",
+          "limitations": "Requires macOS 14.0 or later along with specific system permissions for screen capture and accessibility features to function correctly."
+        },
+        "fr": {
+          "title": "capcap Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez capcap, un outil de capture d'écran natif et léger pour la barre des menus macOS. Capture de zone, annotations et historique local.",
+          "keyword": "capcap outil capture d'ecran macos",
+          "summary": "capcap est un outil de capture d'écran natif et léger pour la barre des menus macOS qui permet de capturer des zones ou des fenêtres en appuyant deux fois sur la touche Commande. Il intègre un éditeur d'annotations, une capture défilante, des options d'embellissement d'image et un panneau d'historique local. Fonctionnant sans télémétrie ni abonnement, il s'exécute de manière native en tant qu'utilitaire AppKit.",
+          "benefits": "Les utilisateurs peuvent capturer, annoter et embellir rapidement des zones d'écran avec une précision au pixel près. L'application prend en charge l'accès à l'historique local et la configuration facultative d'hébergement d'images dans le cloud sans dépendances tierces.",
+          "install": "Téléchargez le paquet officiel capcap-1.7.27-macos.dmg depuis le dépôt des versions GitHub. Assurez-vous que votre système répond aux exigences de macOS 14+ et accordez les autorisations d'accessibilité et d'enregistrement d'écran nécessaires lors du premier lancement.",
+          "limitations": "Nécessite macOS 14.0 ou une version ultérieure ainsi que des autorisations système spécifiques pour la capture d'écran et les fonctionnalités d'accessibilité."
+        },
+        "ar": {
+          "title": "capcap Download & Desktop Guide | NEXDO",
+          "meta_description": "تحميل capcap، أداة التقاط شاشة خفيفة الوزن لشريط قائمة نظام macOS. يدعم التقاط المناطق، النوافذ، التعليقات التوضيحية، والسجل المحلي.",
+          "keyword": "capcap أداة التقاط الشاشة macOS",
+          "summary": "أداة capcap هي أداة خفيفة الوزن أصلية لالتقاط الشاشة في شريط قائمة macOS تتيح للمستخدمين التقاط مناطق محددة أو النوافذ عن طريق النقر المزدوج على مفتاح الأوامر. تتضمن محرر تعليقات توضيحية، والتقاط التمرير، وخيارات تجميل الصور، ولوحة سجل محلي. تعمل بدون قيود القياس عن بعد أو الاشتراكات، وتعمل بشكل أصلي كأداة AppKit.",
+          "benefits": "يمكن للمستخدمين التقاط وتجميل مناطق الشاشة بدقة على مستوى البكسل. يدعم التطبيق الوصول إلى السجل المحلي والتكوين الاختياري لاستضافة الصور السحابية بدون تبعيات خارجية.",
+          "install": "قم بتنزيل حزمة capcap-1.7.27-macos.dmg الرسمية من مستودع إصدارات GitHub. تأكد من أن جهازك يوافق متطلبات macOS 14+ ومنح الأذونات اللازمة لإمكانية الوصول وتسجيل الشاشة عند التشغيل الأول.",
+          "limitations": "يتطلب نظام macOS 14.0 أو أحدث بالإضافة إلى أذونات النظام المحددة لالتقاط الشاشة وميزات إمكانية الوصول لكي يعمل بشكل صحيح."
+        }
+      }
     },
     {
       "id": "rclone/rclone",
@@ -1493,7 +1583,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Dpro-at/Girru/main/packages/mobile/ios/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "copy": {
+        "en": {
+          "title": "Girru Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Girru desktop assistant to manage local or remote LLMs with privacy-first design. Read system installation steps and software limitations.",
+          "keyword": "Girru desktop assistant",
+          "summary": "Girru is an open-source AI desktop assistant designed to run local or remote large language models with a privacy-first approach and zero initial setup. It functions as an operating system for AI agents, uniting agents, models, tools, and projects into a single workspace. Users can connect various providers and local-runtimes while keeping control of their hardware and accounts.",
+          "benefits": "It provides a unified workspace with shared memory for multiple AI agents and models. The open-source code and local-first architecture keep user data under personal control.",
+          "install": "Obtain the correct application installer package for your operating system from the official GitHub releases page. Execute the downloaded setup file to launch the assistant on your desktop.",
+          "limitations": "GDPR, DSGVO, and EU AI Act compliance mentions are design targets rather than formal certifications. Mobile and smartwatch companion applications are currently listed as roadmap items."
+        },
+        "fr": {
+          "title": "Télécharger Girru et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez l'assistant de bureau Girru pour gérer des LLM locaux ou distants avec un design axé sur la confidentialité. Consultez l'installation et les limites.",
+          "keyword": "assistant de bureau Girru",
+          "summary": "Girru est un assistant de bureau IA open-source conçu pour exécuter des modèles de langage locaux ou distants avec une approche axée sur la confidentialité et sans configuration requise. Il fait office de système d'exploitation pour agents IA, regroupant agents, modèles, outils et projets dans un espace de travail unifié. Les utilisateurs peuvent connecter divers fournisseurs tout en gardant le contrôle de leur matériel.",
+          "benefits": "Il offre un espace de travail unifié avec une mémoire partagée pour plusieurs agents et modèles d'intelligence artificielle. L'architecture locale et open-source garantit que les données restent sous le contrôle de l'utilisateur.",
+          "install": "Récupérez le package d'installation adapté à votre système d'exploitation depuis la page officielle des versions sur GitHub. Exécutez le fichier téléchargé pour lancer l'assistant sur votre bureau.",
+          "limitations": "Les mentions de conformité GDPR, DSGVO et EU AI Act correspondent à des objectifs de conception et non à des certifications formelles. Les applications compagnons mobiles et montres connectées figurent sur la feuille de route."
+        },
+        "ar": {
+          "title": "تحميل برنامج Girru ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل مساعد سطح المكتب Girru لإدارة نماذج اللغة المحلية أو البعيدة بتصميم يركز على الخصوصية. اقرأ خطوات التثبيت والقيود.",
+          "keyword": "مساعد سطح المكتب Girru",
+          "summary": "Girru هو مساعد ذكاء اصطناعي لسطح المكتب مفتوح المصدر مصمم لتشغيل نماذج اللغة الكبيرة المحلية أو البعيدة مع تركيز على الخصوصية ودون الحاجة إلى إعداد مسبق. يعمل كنظام تشغيل لوكلاء الذكاء الاصطناعي، يجمع الوكلاء والنماذج والأدوات والمشاريع في مساحة عمل واحدة. يمكن للمستخدمين ربط مزودين مختلفين مع الحفاظ على التحكم الكامل بأجهزتهم.",
+          "benefits": "يوفر مساحة عمل موحدة بذاكرة مشتركة لعدة وكلاء ونماذج ذكاء اصطناعي. تضمن البنية المعتمدة على التشغيل المحلي والمصدر المفتوح بقاء بيانات المستخدم تحت سيطرته الشخصية.",
+          "install": "احصل على حزمة تثبيت التطبيق المناسبة لنظام التشغيل الخاص بك من صفحة الإصدارات الرسمية على GitHub. قم بتنفيذ ملف الإعداد الذي تم تنزيله لتشغيل المساعد على سطح المكتب الخاص بك.",
+          "limitations": "تعتبر الإشارات إلى الامتثال للائحة حماية البيانات العامة GDPR وأحكام الاتحاد الأوروبي أهدافاً تصميمية وليست شهادات رسمية. تطبيقات المرافق للأجهزة المحمولة والساعات الذكية مدرجة ضمن خطة التطوير المستقبلية."
+        }
+      }
     },
     {
       "id": "thelastoutpostworkshop/ESPConnect",
@@ -1579,7 +1699,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/yuezk/GlobalProtect-openconnect/main/apps/gpauth/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "GlobalProtect-openconnect Download & Desktop Guide | NEXDO",
+          "meta_description": "Download GlobalProtect-openconnect desktop client for Windows, macOS, and Linux. Read installation steps, supported SSO authentication, and system proxy options.",
+          "keyword": "GlobalProtect-openconnect desktop",
+          "summary": "GlobalProtect-openconnect is a desktop GlobalProtect VPN client built on OpenConnect for Windows, macOS, Linux, FreeBSD, and OpenBSD. It supports browser-based SAML SSO, MFA, YubiKey hardware tokens, client certificates, and local SOCKS5 proxy modes. The software is provided under the GPL-3.0 license as an independent project not affiliated with Palo Alto Networks.",
+          "benefits": "Enables connection to GlobalProtect networks using modern authentication methods like hardware tokens and SAML SSO. Offers flexibility through system VPN tunneling or local SOCKS5 and HTTP proxy configurations for individual applications.",
+          "install": "Download the appropriate installer for your operating system directly from the official GitHub releases repository. Run the setup file and follow the administrative prompts to complete installation on your desktop system.",
+          "limitations": "This independent application is not endorsed or supported by Palo Alto Networks, and users should verify compatibility with their corporate gateway configurations."
+        },
+        "fr": {
+          "title": "GlobalProtect-openconnect : Guide de Téléchargement | NEXDO",
+          "meta_description": "Téléchargez GlobalProtect-openconnect pour Windows, macOS et Linux. Consultez les étapes d'installation, l'authentification SSO et les options de proxy.",
+          "keyword": "GlobalProtect-openconnect bureau",
+          "summary": "GlobalProtect-openconnect est un client VPN GlobalProtect de bureau basé sur OpenConnect pour Windows, macOS, Linux, FreeBSD et OpenBSD. Il prend en charge l'authentification SSO SAML par navigateur, la MFA, les clés YubiKey, les certificats clients et les modes proxy SOCKS5 locaux. Ce logiciel est distribué sous licence GPL-3.0 en tant que projet indépendant sans lien avec Palo Alto Networks.",
+          "benefits": "Permet de se connecter aux réseaux GlobalProtect en utilisant des méthodes d'authentification modernes telles que les clés matérielles et le SSO SAML. Offre une flexibilité via un tunnel VPN système ou des configurations de proxy local SOCKS5 et HTTP.",
+          "install": "Téléchargez le programme d'installation correspondant à votre système d'exploitation directement depuis le dépôt officiel des versions sur GitHub. Exécutez le fichier de configuration et approuvez les invites administratives pour terminer l'installation.",
+          "limitations": "Cette application indépendante n'est ni affiliée ni approuvée par Palo Alto Networks, et les utilisateurs doivent vérifier la compatibilité avec leurs configurations de passerelle d'entreprise."
+        },
+        "ar": {
+          "title": "تحميل برنامج GlobalProtect-openconnect ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل عميل سطح المكتب GlobalProtect-openconnect لنظام التشغيل Windows وmacOS وLinux. اقرأ خطوات التثبيت وطرق المصادقة المدعومة.",
+          "keyword": "GlobalProtect-openconnect سطح المكتب",
+          "summary": "برنامج GlobalProtect-openconnect هو عميل شبكة افتراضية خاصة لسطح المكتب مبني على OpenConnect لأنظمة Windows وmacOS وLinux وFreeBSD وOpenBSD. يدعم المصادقة الاحادية عبر المتصفح SAML SSO والمصادقة متعددة العوامل ومفاتيح الأمان وشهادات العملاء وووضعي وكيل SOCKS5 المحلي. يتم توفير البرنامج تحت رخصة GPL-3.0 كمشروع مستقل غير تابع لشركة Palo Alto Networks.",
+          "benefits": "يتيح الاتصال بشبكات GlobalProtect باستخدام طرق مصادقة حديثة مثل المفاتيح الأدمية وSAML SSO. يتيح مرونة عبر نفق VPN للنظام أو تكوينات وكيل SOCKS5 وHTTP المحلية لتطبيقات فردية.",
+          "install": "قم بتنزيل المثبت المناسب لنظام التشغيل الخاص بك مباشرة من مستودع الإصدارات الرسمي على GitHub. قم بتشغيل ملف الإعداد والموافقة على مطالبات المسؤول لإكمال التثبيت على نظام سطح المكتب الخاص بك.",
+          "limitations": "هذا التطبيق المستقل غير معتمد أو مرتبط بـ Palo Alto Networks، ويجب على المستخدمين التحقق من التوافق مع إعدادات بوابة المؤسسة الخاصة بهم."
+        }
+      }
     },
     {
       "id": "Changan-Su/Forsion",
@@ -1621,7 +1771,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Changan-Su/Forsion/main/desktop/build/icon.png",
+      "copy": {
+        "en": {
+          "title": "Forsion Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Forsion, a local-first second-brain desktop workbench combining your local files and AI assistants on your computer. Get setup details.",
+          "keyword": "Forsion desktop download",
+          "summary": "Forsion is a local-first second-brain desktop workbench designed to keep your notes, files, and projects directly on your computer while an integrated AI works alongside you. The software provides a block-based Markdown editor, databases, whiteboards, and customizable dashboard widgets that run locally. Users can interact with built-in agents like Tangu to read local files, answer queries, and maintain plain-text records.",
+          "benefits": "Combines local file management with AI assistance for streamlined organization and task handling. Features a block editor, databases, and widgets stored directly on your computer in open formats.",
+          "install": "Visit the official GitHub releases page to download the appropriate installer for your operating system, such as Forsion-2.14.4-x64.exe for Windows or the corresponding macOS and AppImage packages. Run the downloaded setup file to complete installation on your desktop.",
+          "limitations": "Requires adequate local storage and system resources to handle local file indexing and AI agent operations. Performance depends on the specific hardware configuration of your local machine."
+        },
+        "fr": {
+          "title": "Forsion Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Forsion, un établi de second cerveau axé sur le local combinant vos fichiers et une assistance IA sur votre bureau. Consultez les détails.",
+          "keyword": "Forsion bureau télécharger",
+          "summary": "Forsion est un atelier de bureau axé sur le local qui rassemble vos notes, fichiers et projets sur votre ordinateur, tandis qu'une IA travaille à vos côtés. Le logiciel intègre un éditeur Markdown en blocs, des bases de données, des tableaux blancs et des widgets de tableau de bord personnalisables. Les utilisateurs peuvent dialoguer avec des agents intégrés pour analyser les fichiers locaux et conserver des dossiers en texte brut.",
+          "benefits": "Associe la gestion de fichiers locaux à une assistance IA pour structurer vos projets. Offre un éditeur de blocs et des bases de données stockées directement sur votre machine.",
+          "install": "Accédez à la page officielle des versions sur GitHub pour télécharger le fichier d'installation adapté à votre système, tel que Forsion-2.14.4-x64.exe pour Windows ou les paquets macOS et AppImage correspondants. Exécutez le fichier téléchargé pour finaliser l'installation.",
+          "limitations": "Nécessite un espace de stockage local suffisant pour l'indexation des fichiers et les opérations des agents d'intelligence artificielle. Les performances varient selon la configuration matérielle de votre ordinateur."
+        },
+        "ar": {
+          "title": "تحميل برنامج Forsion ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Forsion، وهو برنامج مكتب محلي يجمع بين ملفاتك المحلية ومساعدي الذكاء الاصطناعي على جهازك. تعرف على خطوات التثبيت.",
+          "keyword": "تحميل Forsion لسطح المكتب",
+          "summary": "برنامج Forsion هو منصة عمل محلية لسطح المكتب تجمع ملاحظاتك وملفاتك ومشروعاتك في مكان واحد على حاسوبك بينما يعمل الذكاء الاصطناعي معك. يوفر البرنامج محرراً لملاحظات Markdown وقواعد بيانات وسبضاء بيضاء وأدوات لوحة تحكم مخصصة تعمل محلياً. يمكن للمستخدمين التفاعل مع الوكلاء المدمجين لقراءة الملفات المحلية والاحتفاظ بسجلات نصية بسيطة.",
+          "benefits": "يجمع بين إدارة الملفات المحلية ومساعدة الذكاء الاصطناعي لتنظيم المهام والبيانات. يتضمن محرراً للكتل وقواعد بيانات محفوظة مباشرة على حاسوبك بتنسيقات مفتوحة.",
+          "install": "قم بزيارة صفحة الإصدارات الرسمية على GitHub لتنزيل ملف التثبيت المناسب لنظام التشغيل لديك، مثل Forsion-2.14.4-x64.exe لنظام ويندوز أو حزم macOS و AppImage المطابقة. شغّل الملف الذي تم تنزيله لإتمام التثبيت على جهازك.",
+          "limitations": "يتطلب مساحة تخزين محلية وموارد كافية للتعامل مع فهرسة الملفات وعمليات وكلاء الذكاء الاصطناعي. قد تختلف الأداء اعتماداً على مواصفات الجهاز المحلي لديك."
+        }
+      }
     },
     {
       "id": "clawwork-ai/ClawWork",
@@ -2228,7 +2408,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/SidhuK/Glyph/main/.github/assets/logo.png",
+      "copy": {
+        "en": {
+          "title": "Glyph Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Glyph for macOS on Apple Silicon. Explore features like local Markdown editing, SQLite search, and offline-first private workspaces.",
+          "keyword": "Glyph desktop workspace",
+          "summary": "Glyph is a private desktop workspace designed for macOS on Apple Silicon, storing notes as plain Markdown files on your machine. It offers a local SQLite search index, organizational spaces, built-in AI tool connections, and various productivity features without requiring a cloud account.",
+          "benefits": "Your files remain locally stored as Markdown documents, giving you full ownership and offline access. Built-in SQLite indexing enables fast searching while keeping your data confined to your Mac.",
+          "install": "Install Glyph using Homebrew with the command brew install --cask sidhuk/glyph/glyph or manually download the latest .dmg file from the official GitHub releases page and drag the application into your Applications folder.",
+          "limitations": "Official builds include a 7-day free trial, after which a one-time license purchase from Gumroad is required. The software runs specifically on Apple Silicon Macs."
+        },
+        "fr": {
+          "title": "Glyph Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Glyph pour macOS sur Apple Silicon. Espace de travail privé hors ligne pour notes Markdown, recherche SQLite et outils IA.",
+          "keyword": "Glyph application bureau",
+          "summary": "Glyph est un espace de travail de bureau privé pour macOS sous Apple Silicon qui stocke les notes sous forme de fichiers Markdown ordinaires. Il intègre une recherche locale via SQLite, des outils d'intelligence artificielle optionnels et une structure de dossiers locale sans compte cloud.",
+          "benefits": "Les notes sont enregistrées localement sous forme de fichiers Markdown pour un accès hors ligne total. L'indexation SQLite locale permet une recherche rapide sans envoyer vos informations sur un serveur distant.",
+          "install": "Installez Glyph via Homebrew avec la commande brew install --cask sidhuk/glyph/glyph ou téléchargez manuellement le dernier fichier .dmg depuis la page officielle des versions GitHub et glissez l'application dans le dossier Applications.",
+          "limitations": "Les versions officielles proposent un essai gratuit de 7 jours, après quoi une licence unique payante est requise. Le logiciel fonctionne exclusivement sur les Mac équipés d'Apple Silicon."
+        },
+        "ar": {
+          "title": "تنزيل تطبيق Glyph ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Glyph لنظام macOS على أجهزة Apple Silicon. مساحة عمل خاصة للملاحظات النصية بصيغة Markdown وبحث محلي.",
+          "keyword": "برنامج Glyph للكمبيوتر",
+          "summary": "تطبيق Glyph هو مساحة عمل مكتبية خاصة لنظام macOS على أجهزة Apple Silicon لتخزين الملاحظات كملفات Markdown عادية على جهازك. يتضمن مؤشر بحث محلي SQLite وأدوات ذكاء اصطناعي مدمجة وخيارات تنظيمية تعمل دون الحاجة إلى حساب سحابي.",
+          "benefits": "تبقى ملفاتك مخزنة محلياً كمستندات Markdown مما يمنحك ملكية كاملة وسهولة الوصول دون إنترنت. يتيح مؤشر SQLite المحلي إمكانية البحث الفوري مع الحفاظ على سرية بياناتك على جهاز Mac الخاص بك.",
+          "install": "قم بتثبيت Glyph باستخدام Homebrew عبر تنفيذ الأمر brew install --cask sidhuk/glyph/glyph أو قم بتنزيل أحدث ملف .dmg يدويًا من صفحة إصدارات GitHub الرسمية واسحب التطبيق إلى مجلد التطبيقات.",
+          "limitations": "تتضمن الإصدارات الرسمية فترة تجريبية مجانية مدتها 7 أيام، وبعدها يلزم شراء ترخيص لمرة واحدة. يعمل البرنامج تحديداً على أجهزة Mac المزودة بمعالجات Apple Silicon."
+        }
+      }
     },
     {
       "id": "plutonhq/pluton",
@@ -2448,7 +2658,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/dupitydumb/Audion/master/static/logo.png",
+      "copy": {
+        "en": {
+          "title": "Audion Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Audion, an open-source local music player for desktop libraries. Read installation steps, supported formats, and system constraints.",
+          "keyword": "Audion desktop music player",
+          "summary": "Audion is an open-source, local-first music player designed to manage and play audio files from your own library. It features synchronized lyrics, theme customization, plugins, and native decoders for common formats like FLAC, MP3, and AAC. The application operates without requiring an external account or continuous internet connection.",
+          "benefits": "Enjoys support for a wide range of audio codecs and offers organization tools like automated library scanning and smart playlists. Users can access synchronized lyrics and customize the interface using themes and plugins.",
+          "install": "Download the appropriate installation asset, such as the .exe, .dmg, or Linux package, from the official GitHub repository releases page. Execute the downloaded file following standard desktop application installation procedures for your operating system.",
+          "limitations": "Requires local audio files to function as a music player since it does not include an inherent streaming content catalog. Performance with exceptionally large libraries may vary depending on local system hardware resources."
+        },
+        "fr": {
+          "title": "Audion Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez Audion, un lecteur de musique local et open-source pour bibliothèques. Consultez les étapes d'installation et les contraintes.",
+          "keyword": "lecteur de musique Audion",
+          "summary": "Audion est un lecteur de musique local open-source conçu pour gérer et écouter les fichiers audio de votre propre bibliothèque. Il comprend des paroles synchronisées, des thèmes personnalisés, des plugins et des décodeurs natifs pour les formats courants tels que FLAC, MP3 et AAC. L'application fonctionne sans nécessiter de compte externe ni de connexion Internet permanente.",
+          "benefits": "Prend en charge de nombreux codecs audio et propose des outils d'organisation tels que l'analyse automatisée de la bibliothèque et des listes de lecture intelligentes. Les utilisateurs peuvent afficher des paroles synchronisées et personnaliser l'interface via des thèmes.",
+          "install": "Téléchargez le fichier d'installation correspondant, tel que le .exe, le .dmg ou le paquet Linux, depuis la page officielle des versions sur le dépôt GitHub. Exécutez le fichier téléchargé en suivant les procédures standard d'installation de bureau de votre système d'exploitation.",
+          "limitations": "Nécessite des fichiers audio locaux pour fonctionner car il ne comprend pas de catalogue de streaming intégré. Les performances avec des bibliothèques extrêmement volumineuses peuvent varier selon les ressources matérielles."
+        },
+        "ar": {
+          "title": "Audion تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Audion، مشغل موسيقى محلي مفتوح المصدر للمكتبات. اقرأ خطوات التثبيت والقيود التقنية.",
+          "keyword": "مشغل موسيقى Audion",
+          "summary": "برنامج Audion هو مشغل موسيقى محلي مفتوح المصدر مصمم لإدارة وتشغيل الملفات الصوتية من مكتبتك الخاصة. يتضمن كلمات أغاني متزامنة، وتخصيص السمات، والإضافات، وفك التشفير الأصلي للتنسيقات الشائعة مثل FLAC وMP3 وAAC. يعمل التطبيق دون الحاجة إلى حساب خارجي أو اتصال مستمر بالإنترنت.",
+          "benefits": "يوفر دعمًا لمجموعة واسعة من ترميزات الصوت ويقدم أدوات تنظيم مثل فحص المكتبة تلقائياً وقوائم التشغيل الذكية. يمكن للمستخدمين الاستفادة من كلمات الأغاني المتزامنة وتخصيص واجهة الاستخدام عبر السمات.",
+          "install": "قم بتنزيل ملف التثبيت المناسب، مثل ملف .exe أو .dmg أو حزمة لينكس، من صفحة الإصدارات الرسمية في مستودع GitHub. قم بتشغيل الملف المنزل باتباع إجراءات تثبيت تطبيقات سطح المكتب القياسية لنظام التشغيل لديك.",
+          "limitations": "يتطلب ملفات صوتية محلية ليعمل مشغلاً للموسيقى نظراً لعدم تضمنه كتالوج محتوى بث مدمج. قد تختلف الأداء مع المكتبات الكبيرة للغاية وفقاً لموارد الأجهزة المحلية."
+        }
+      }
     },
     {
       "id": "kaanozhan/Frame",
@@ -2522,7 +2762,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Kabanya/Pomodoist/main/apps/flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png",
+      "copy": {
+        "en": {
+          "title": "Pomodoist Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Pomodoist for desktop. An open-source, self-hosted task manager and Pomodoro timer featuring a 3D desktop companion.",
+          "keyword": "Pomodoist desktop",
+          "summary": "Pomodoist is an open-source, self-hosted task manager and Pomodoro timer combined with an animated 3D desktop companion named Pomo. It allows users to capture tasks, organize schedules, and track focus time using configurable work intervals. The application integrates task lists with focus sessions to help manage daily productivity.",
+          "benefits": "Users can organize daily tasks using multiple views like kanban and priority matrix while tracking work intervals. An animated 3D companion stays on the desktop to reflect focus states and breaks.",
+          "install": "Download the software package directly from the official GitHub repository releases page. Choose the appropriate installer file, such as Pomodoist-Setup.exe for Windows or the AppImage for Linux.",
+          "limitations": "The application requires self-hosting configuration or access to supported hosting environments. Features depend on the current AGPL-3.0 open-source release codebase."
+        },
+        "fr": {
+          "title": "Pomodoist Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Pomodoist pour le bureau. Un gestionnaire de tâches open-source avec minuteur Pomodoro et compagnon 3D.",
+          "keyword": "Pomodoist bureau",
+          "summary": "Pomodoist est un gestionnaire de tâches open-source auto-hébergé avec un minuteur Pomodoro et un compagnon 3D animé nommé Pomo. Il permet aux utilisateurs de capturer des tâches, d'organiser des plannings et de suivre le temps de concentration. L'application combine des listes de tâches avec des sessions de productivité.",
+          "benefits": "Les utilisateurs peuvent organiser leurs tâches quotidiennes via différentes vues tout en suivant leurs intervalles de travail. Un compagnon 3D animé s'affiche sur le bureau pour refléter les sessions de concentration et de pause.",
+          "install": "Téléchargez le package logiciel directement depuis la page des versions du dépôt GitHub officiel. Choisissez le fichier d'installation approprié, tel que Pomodoist-Setup.exe pour Windows ou l'AppImage pour Linux.",
+          "limitations": "L'application nécessite une configuration d'auto-hébergement ou un accès à des environnements pris en charge. Les fonctionnalités dépendent du code de la licence AGPL-3.0."
+        },
+        "ar": {
+          "title": "تحميل برنامج Pomodoist ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Pomodoist لسطح المكتب. مدير مهام مفتوح المصدر ومؤقت بومودورو مع رفيق سطح مكتب ثلاثي الأبعاد.",
+          "keyword": "Pomodoist سطح المكتب",
+          "summary": "برنامج Pomodoist هو مدير مهام ومؤقت بومودورو مفتوح المصدر وقابل للاستضافة الذاتية، ويتميز بوجود رفيق سطح مكتب ثلاثي الأبعاد متحرك يسمى بومو. يتيح التطبيق للمستخدمين التقاط المهام، وتنظيم الجداول الزمنية، وتتبع وقت التركيز باستخدام فترات عمل قابلة للتخصيص. يدمج التطبيق قوائم المهام مع جلسات التركيز للمساعدة في إدارة الإنتاجية اليومية.",
+          "benefits": "يمكن للمستخدمين تنظيم المهام اليومية باستخدام طرق عرض مختلفة مثل لوحات كانبان أثناء تتبع فترات العمل. يظل الرفيق المتحرك ثلاثي الأبعاد على سطح المكتب ليعكس حالات التركيز وفترات الراحة.",
+          "install": "قم بتنزيل حزمة البرنامج مباشرة من صفحة الإصدارات في مستودع GitHub الرسمي. اختر ملف التثبيت المناسب، مثل Pomodoist-Setup.exe لنظام ويندوز أو AppImage لنظام لينكس.",
+          "limitations": "يتطلب التطبيق إعداد الاستضافة الذاتية أو الوصول إلى بيئات استضافة مدعومة. تعتمد الميزات على قاعدة رمز إصدار الترخيص المفتوح AGPL-3.0 الحالي."
+        }
+      }
     },
     {
       "id": "ljtn/epiq",
@@ -2590,7 +2860,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/kawayiYokami/P-ai/main/src-tauri/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "P-ai Download & Desktop Guide | NEXDO",
+          "meta_description": "Download P-ai desktop AI assistant for long-running tasks, local memory, and workspace automation. Review version details and official setup steps.",
+          "keyword": "P-ai desktop AI assistant",
+          "summary": "P-ai is a self-growing desktop AI assistant designed for long-running tasks, long-term memory, agent delegation, and workspace automation. Built with a Rust backend and a Vue 3 frontend, it stores all data locally without intermediate servers. The system supports multi-agent group chats, global hotkeys, scheduled tasks, and remote integrations.",
+          "benefits": "Users can run multiple parallel sessions with customizable personas and local data storage. The platform provides tools for automated task handling, document reading, and multi-angle AI review of code changes.",
+          "install": "Download the appropriate setup asset for your operating system from the official GitHub releases repository. Run the installer or package file following standard local application setup procedures.",
+          "limitations": "Requires careful management of API providers and tool execution settings. Performance and concurrency depend on local system resources and configured LLM capabilities."
+        },
+        "fr": {
+          "title": "P-ai Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez l'assistant IA de bureau P-ai pour les tâches de longue durée et l'automatisation. Consultez les instructions d'installation officielles.",
+          "keyword": "assistant IA de bureau P-ai",
+          "summary": "P-ai est un système de travail IA de bureau auto-évolutif conçu pour les tâches prolongées, la mémoire à long terme et l'automatisation d'espaces de travail. Développé avec un backend en Rust et un frontend Vue 3, il stocke toutes les données localement sur l'appareil. Il prend en charge les discussions de groupe multi-agents, les raccourcis globaux et les tâches planifiées.",
+          "benefits": "Il permet de gérer plusieurs sessions parallèles avec des personnalités configurables et un stockage de données entièrement local. L'application intègre des outils de lecture de documents et de révision des modifications de code par l'IA.",
+          "install": "Téléchargez le fichier d'installation correspondant à votre système depuis le dépôt officiel des versions sur GitHub. Exécutez le paquet ou le programme d'installation selon la procédure standard.",
+          "limitations": "Nécessite une configuration minutieuse des fournisseurs d'API et des outils d'exécution. Les performances dépendent des ressources de votre machine."
+        },
+        "ar": {
+          "title": "تحميل برنامج P-ai ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل مساعد الذكاء الاصطناعي لسطح المكتب P-ai للمهام الطويلة والأتمتة. اطلع على خطوات التثبيت الرسمية من المصدر الموثوق.",
+          "keyword": "مساعد الذكاء الاصطناعي P-ai",
+          "summary": "برنامج P-ai هو نظام عمل ذكاء اصطناعي لسطح المكتب مصمم للمهام طويلة الأجل، الذاكرة المستمرة، تفويض الوكلاء، وأتمتة مساحة العمل. يعتمد على خلفية برمجية بلغة Rust وواجهة Vue 3، ويخزن كافة البيانات محلياً دون خوادم وسيطة. يدعم النظام الدردشة الجماعية، الاختصارات العالمية، والمهام المجدولة.",
+          "benefits": "يمكن للمستخدمين تشغيل جلسات متوازية متعددة مع شخصيات قابلة للتخصيص وتخزين محلي بالكامل. يتيح النظام أدوات لقراءة المستندات والمراجعة التلقائية لتغييرات التعليمات البرمجية.",
+          "install": "قم بتنزيل ملف التثبيت المناسب لنظام التشغيل الخاص بك من مستفودع الإصدارات الرسمي على جيت هب. شغِّل الحزمة أو برنامج الإعداد وفقاً لخطوات تثبيت التطبيقات المحلية المعتادة.",
+          "limitations": "يتطلب إدارة دقيقة لمزودي واجهات برمجة التطبيقات وإعدادات تنفيذ الأدوات. تعتمد الكفاءة على موارد النظام المحلي وقدرات نموذج اللغات المستخدم."
+        }
+      }
     },
     {
       "id": "polyrainbow/neno",
@@ -6535,7 +6835,17 @@
     "openclip",
     "pulse",
     "mdhero",
-    "agentty"
+    "agentty",
+    "claudexor",
+    "cli-manager",
+    "capcap",
+    "girru",
+    "globalprotect-openconnect",
+    "forsion",
+    "glyph",
+    "audion",
+    "pomodoist",
+    "p-ai"
   ],
   "failures": {
     "codex": "No verified app logo in publisher README or repository",
@@ -6547,7 +6857,18 @@
     "activitywatch": "No verified app logo in publisher README or repository",
     "yapa-2": "No verified app logo in publisher README or repository",
     "codeaf": "No verified app logo in publisher README or repository",
-    "patina": "No verified app logo in publisher README or repository"
+    "patina": "No verified app logo in publisher README or repository",
+    "virtnbdbackup": "No verified app logo in publisher README or repository",
+    "kiri": "No verified app logo in publisher README or repository",
+    "neomacs": "No verified app logo in publisher README or repository",
+    "rclone": "No verified app logo in publisher README or repository",
+    "espconnect": "No verified app logo in publisher README or repository",
+    "core": "No verified app logo in publisher README or repository",
+    "nomo": "No verified app logo in publisher README or repository",
+    "pluton": "No verified app logo in publisher README or repository",
+    "mnemo": "No verified app logo in publisher README or repository",
+    "trilium-translation": "No verified app logo in publisher README or repository",
+    "epiq": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "codex": 2,
@@ -6569,7 +6890,28 @@
     "patina": 2,
     "pulse": 1,
     "mdhero": 1,
-    "agentty": 1
+    "agentty": 1,
+    "virtnbdbackup": 2,
+    "claudexor": 1,
+    "kiri": 2,
+    "neomacs": 2,
+    "cli-manager": 1,
+    "capcap": 1,
+    "rclone": 2,
+    "girru": 1,
+    "espconnect": 2,
+    "globalprotect-openconnect": 1,
+    "forsion": 1,
+    "core": 3,
+    "nomo": 2,
+    "glyph": 1,
+    "pluton": 2,
+    "mnemo": 3,
+    "trilium-translation": 3,
+    "audion": 1,
+    "pomodoist": 1,
+    "epiq": 1,
+    "p-ai": 1
   },
   "target_per_category": 10,
   "available_by_category": {
