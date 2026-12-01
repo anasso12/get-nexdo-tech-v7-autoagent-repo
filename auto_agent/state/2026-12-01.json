@@ -6263,7 +6263,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Harry-kp/vortix/main/assets/logo.png",
+      "copy": {
+        "en": {
+          "title": "vortix Download & Desktop Guide | NEXDO",
+          "meta_description": "Download vortix for desktop. Explore this keyboard-driven VPN terminal UI for WireGuard and OpenVPN with real-time telemetry and a kill switch.",
+          "keyword": "vortix VPN terminal UI",
+          "summary": "Vortix is a terminal user interface for WireGuard and OpenVPN that offers multi-tunnel control, real-time telemetry, and a kill switch. It is designed for users who want keyboard-driven visibility into their network traffic instead of heavy desktop VPN clients. The application orchestrates native system implementations like wg-quick and openvpn rather than acting as a standalone protocol provider.",
+          "benefits": "Provides multi-connection handling, split-tunneling, profile management, and leak detection for IPv4, IPv6, and DNS policies. Users can monitor throughput, latency, jitter, packet loss, and encryption state directly from a terminal or CLI.",
+          "install": "Download the matching package from the official GitHub releases page. Install Debian and Ubuntu packages using sudo apt install ./vortix_0.6.0_amd64.deb or arm64 equivalents.",
+          "limitations": "Protocol tools such as wireguard-tools and openvpn must be installed separately unless using channels that bundle them. Changing tunnels, routes, DNS, or firewall settings requires root privileges."
+        },
+        "fr": {
+          "title": "vortix Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez vortix pour bureau. Découvrez cette interface terminal VPN pour WireGuard et OpenVPN avec télémétrie en temps réel et coupe-circuit.",
+          "keyword": "vortix terminal VPN",
+          "summary": "Vortix est une interface utilisateur en terminal pour WireGuard et OpenVPN qui propose un contrôle multi-tunnel, une télémétrie en temps réel et un coupe-circuit. Elle s'adresse aux utilisateurs cherchant une visibilité pilotée par clavier sur leur trafic réseau sans client VPN lourd. L'application orchestre les implémentations système natives telles que wg-quick et openvpn.",
+          "benefits": "Offre une gestion multi-connexion, un tunnel fractionné, la gestion des profils et la détection de fuites pour les politiques IPv4, IPv6 et DNS. Permet de surveiller le débit, la latence, la gigue et l'état de chiffrement depuis un terminal.",
+          "install": "Téléchargez le paquet correspondant depuis la page officielle des versions sur GitHub. Installez les paquets Debian et Ubuntu avec la commande sudo apt install ./vortix_0.6.0_amd64.deb ou équivalent arm64.",
+          "limitations": "Les outils de protocole comme wireguard-tools et openvpn doivent être installés séparément selon le canal. La modification des tunnels, routes, DNS ou pare-feu nécessite des privilèges root."
+        },
+        "ar": {
+          "title": "vortix تحميل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل vortix لسطح المكتب. استكشف واجهة طرفية لشبكة VPN لـ WireGuard وOpenVPN مع قياس عن بعد في الوقت الفعلي ومفتاح إيقاف الطوارئ.",
+          "keyword": "vortix واجهة طرفية VPN",
+          "summary": "Vortix هي واجهة مستخدم طرفية لـ WireGuard وOpenVPN توفر تحكمًا متعدد الأنفاق، وقياسًا عن بعد في الوقت الفعلي، ومفتاح إيقاف الطوارئ. تم تصميمها للمستخدمين الذين يفضلون رؤية حركة مرور الشبكة الخاصة بهم عبر لوحة المفاتيح بدلاً من عملاء سطح المكتب الثقيلة. يقوم التطبيق بتنظيم تطبيقات النظام الأساسية مثل wg-quick وopenvpn.",
+          "benefits": "يوفر إمكانية التعامل مع اتصالات متعددة، والأنفاق المقسمة، وإدارة ملفات التعريف، وكشف التسرب لسياسات IPv4 وIPv6 وDNS. يتيح للمستخدمين مراقبة الإنتاجية، والزمن، وفقدان الحزم، وحالة التشفير مباشرة.",
+          "install": "قم بتنزيل الحزمة المطابقة من صفحة إصدارات GitHub الرسمية. تثبيت حزم Debian وUbuntu باستخدام الأمر sudo apt install ./vortix_0.6.0_amd64.deb أو ما يعادله لـ arm64.",
+          "limitations": "يجب تثبيت أدوات البروتوكول مثل wireguard-tools وopenvpn بشكل منفصل ما لم يتم استخدام قنوات تدمجها مسبقًا. يتطلب تغيير الأنفاق، أو المسارات، أو نظام أسماء النطاقات، أو جدار الحماية صلاحيات الجذر."
+        }
+      }
     },
     {
       "id": "RoderickQiu/wnr",
@@ -6337,7 +6367,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "Homebrew Casks",
-      "default_branch": "dev"
+      "default_branch": "dev",
+      "logo_url": "https://raw.githubusercontent.com/greymass/anchor/master/internals/img/anchor.png",
+      "copy": {
+        "en": {
+          "title": "Anchor Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Anchor desktop wallet for Vaulta, EOS, WAX, and Telos networks. Review open-source features, installation steps, and system utilities.",
+          "keyword": "anchor wallet desktop",
+          "summary": "Anchor is an open-source desktop wallet designed for Antelope networks like Vaulta, EOS, WAX, and Telos. It provides a user interface for token transfers, resource management, and governance functions. Users can also utilize locally encrypted key storage and optional Ledger hardware integration.",
+          "benefits": "Provides locally encrypted key storage using AES-256 to keep private keys secure on your machine. Integrates with external applications using the eosio-signing-request protocol.",
+          "install": "Download the appropriate installer for your operating system from the official GitHub releases page at https://github.com/greymass/anchor/releases. Follow the platform-specific installation process to complete the setup.",
+          "limitations": "Ensure you verify download URLs to avoid phishing risks and check shasum256 hashes against official publisher signatures."
+        },
+        "fr": {
+          "title": "Télécharger Anchor et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez le portefeuille de bureau Anchor pour les réseaux Vaulta, EOS, WAX et Telos. Consultez les fonctionnalités open source et l'installation.",
+          "keyword": "portefeuille bureau anchor",
+          "summary": "Anchor est un portefeuille de bureau open source conçu pour les réseaux Antelope tels que Vaulta, EOS, WAX et Telos. Il offre une interface pour les transferts de jetons, la gestion des ressources et la gouvernance. Les utilisateurs bénéficient d'un stockage de clés chiffré localement.",
+          "benefits": "Fournit un stockage de clés chiffré localement par AES-256 pour garder vos clés privées en sécurité. Permet une intégration optionnelle avec des appareils matériels.",
+          "install": "Téléchargez le programme d'installation correspondant depuis la page officielle des versions GitHub à l'adresse https://github.com/greymass/anchor/releases. Suivez ensuite la procédure d'installation spécifique à votre système d'exploitation.",
+          "limitations": "Vérifiez attentivement les URL de téléchargement pour éviter les risques de phishing et contrôlez les signatures de l'éditeur."
+        },
+        "ar": {
+          "title": "تحميل برنامج Anchor ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل محفظة سطح المكتب Anchor لشبكات Vaulta وEOS وWAX وTelos. اطلع على الميزات المفتوحة المصدر وخطوات التثبيت الآمنة.",
+          "keyword": "محفظة انشور سطح المكتب",
+          "summary": "انشور هي محفظة سطح مكتب مفتوحة المصدر مصممة لشبكات Antelope مثل Vaulta وEOS وWAX وTelos. توفر واجهة مستخدم لتحويل الرموز المميزة، وإدارة الموارد، ووظائف الحوكمة. تتضمن المحفظة تخزين مفاتيح مشفر محلياً وتكامل اختياري مع الأجهزة الخارجية.",
+          "benefits": "توفير تخزين مفاتيح مشفر محلياً باستخدام AES-256 للحفاظ على الأمان على جهازك. التكامل مع التطبيقات الخارجية باستخدام بروتوكول توقيع المعاملات.",
+          "install": "قم بتنزيل المثبت المناسب لنظام التشغيل الخاص بك من صفحة اصدارات جيثب الرسمية على https://github.com/greymass/anchor/releases. اتبع خطوات التثبيت الخاصة بنظام تشغيلك لإكمال الإعداد.",
+          "limitations": "تأكد من التحقق من روابط التنزيل لتجنب مواقع التصيد الاحتيالي ومطابقة التواقيع الرسمية للناشر."
+        }
+      }
     },
     {
       "id": "bsharper/atv-desktop-remote",
@@ -6361,7 +6421,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "Homebrew Casks",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/bsharper/atv-desktop-remote/main/app/icon.png",
+      "copy": {
+        "en": {
+          "title": "atv-desktop-remote Download & Desktop Guide | NEXDO",
+          "meta_description": "Download atv-desktop-remote to control your Apple TV from your desktop. Read setup steps, keyboard mappings, and platform constraints.",
+          "keyword": "atv-desktop-remote desktop app",
+          "summary": "atv-desktop-remote is a simple menubar utility designed to let users control an Apple TV directly from a desktop environment. It maps keyboard keys to remote functions and supports pairing with one or more Apple TV devices. The application is distributed under the MIT license with prebuilt binaries for macOS and Windows.",
+          "benefits": "Enables convenient desktop control of your Apple TV with mapped keyboard shortcuts and long-press simulations. Runs quietly from the system menubar or system tray for quick access.",
+          "install": "Download the appropriate setup file or DMG from the official GitHub releases page. Alternatively, macOS users with Homebrew can install it using the command line.",
+          "limitations": "The application requires initial pairing with an Apple TV upon first launch. It is cobbled together from multiple projects and may have specific functional constraints."
+        },
+        "fr": {
+          "title": "atv-desktop-remote Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez atv-desktop-remote pour contrôler votre Apple TV depuis votre bureau. Consultez les étapes d'installation et les raccourcis.",
+          "keyword": "atv-desktop-remote application bureau",
+          "summary": "atv-desktop-remote est un utilitaire de barre des menus permettant de contrôler un Apple TV depuis votre ordinateur. L'application associe des touches du clavier à des fonctions de télécommande et gère l'appairage avec plusieurs appareils. Elle est disponible sous licence MIT avec des versions pour macOS et Windows.",
+          "benefits": "Permet de piloter facilement votre Apple TV à l'aide de raccourcis clavier et de simulations d'appui long. S'exécute discrètement depuis la barre des menus pour un accès rapide.",
+          "install": "Téléchargez le fichier d'installation ou le fichier DMG depuis la page officielle des versions GitHub. Les utilisateurs de macOS disposant de Homebrew peuvent également l'installer via le terminal.",
+          "limitations": "L'application nécessite un appairage initial avec l'Apple TV lors du premier lancement. Sa conception s'appuie sur plusieurs projets combinés, ce qui peut engendrer des limites."
+        },
+        "ar": {
+          "title": "atv-desktop-remote تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق atv-desktop-remote للتحكم في تلفزيون Apple من سطح المكتب. تعرف على خطوات التثبيت ورسم خرائط لوحة المفاتيح.",
+          "keyword": "atv-desktop-remote تطبيق سطح المكتب",
+          "summary": "تطبيق atv-desktop-remote هو أداة بسيطة لشريط القوائم تتيح لك التحكم في تلفزيون Apple من سطح المكتب. يقوم بتعيين مفاتيح لوحة المفاتيح لوظائف وحدة التحكم عن بعد ويدعم الاقتران بأجهزة متعددة. يتم توفير التطبيق برخصة MIT مع حزم تثبيت جاهزة لأنظمة macOS و Windows.",
+          "benefits": "يتيح التحكم المريح في تلفزيون Apple باستخدام اختصارات لوحة المفاتيح ومحاكاة الضغط المطول. يعمل بهدوء من شريط النظام للوصول السريع.",
+          "install": "قم بتنزيل ملف الإعداد المناسب أو ملف DMG من صفحة الإصدارات الرسمية على GitHub. بدلاً من ذلك، يمكن لمستخدمي macOS الذين يمتلكون Homebrew التثبيت عبر سطر الأوامر.",
+          "limitations": "يتطلب التطبيق اقترانًا أوليًا بتلفزيون Apple عند التشغيل لأول مرة. تم تجميع المشروع من عدة مشاريع وقد يحتوي على قيود تشغيلية محددة."
+        }
+      }
     },
     {
       "id": "BradGroux/veritas-kanban",
@@ -6537,7 +6627,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Juwan-Hwang/Zephyr/main/apps/desktop/src/app-icon.png",
+      "copy": {
+        "en": {
+          "title": "Zephyr Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Zephyr, a modern lightweight Mihomo and Clash Meta GUI client built with Tauri and Rust. Read system integration and security details.",
+          "keyword": "Zephyr Mihomo GUI client",
+          "summary": "Zephyr is a modern, lightweight, and secure Mihomo and Clash Meta GUI client built using Tauri and Rust. It provides a visual interface for managing proxy configurations, subscriptions, and network traffic modes. The software includes security boundaries, a Prism Engine for rule management, and system tray integration.",
+          "benefits": "Provides an intuitive graphical interface for managing Mihomo and Clash Meta proxy configurations. Features built-in rule management, traffic monitoring, and system proxy control.",
+          "install": "Go to the official GitHub releases page to acquire the latest version for your system. Run the downloaded installer package or unpack the archive to begin using the application.",
+          "limitations": "The publisher notes that security measures are deployed, but stability, security, and performance have not been fully verified; users should evaluate risks before use."
+        },
+        "fr": {
+          "title": "Zephyr Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez Zephyr, un client GUI Mihomo et Clash Meta moderne et léger développé avec Tauri et Rust. Consultez les détails d'installation.",
+          "keyword": "Zephyr client GUI Mihomo",
+          "summary": "Zephyr est un client GUI Mihomo et Clash Meta moderne, léger et sécurisé, conçu avec Tauri et Rust. Il offre une interface graphique pour gérer les configurations de proxy, les abonnements et le trafic réseau. Le logiciel intègre un moteur de règles Prism Engine ainsi qu'une gestion native des proxys système.",
+          "benefits": "Offre une interface visuelle pour la gestion des configurations de proxy Mihomo et Clash Meta. Comprend des outils de gestion des abonnements et le contrôle du trafic en temps réel.",
+          "install": "Rendez-vous sur la page officielle des versions sur GitHub pour obtenir la dernière version disponible. Exécutez le programme d'installation ou décompressez l'archive pour lancer l'application.",
+          "limitations": "L'éditeur indique que la sécurité, la stabilité et les performances ne doivent pas être considérées comme pleinement vérifiées ; les utilisateurs doivent évaluer les risques."
+        },
+        "ar": {
+          "title": "Zephyr تنزيل و دليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Zephyr، وهو عميل واجهة رسumية خفيف الوزن لـ Mihomo و Clash Meta مصمم باستخدام Tauri و Rust. اطلع على تفاصيل التثبيت والأمان.",
+          "keyword": "Zephyr عميل Mihomo GUI",
+          "summary": "برنامج Zephyr هو عميل واجهة رسومية حديث وخفيف وآمن لـ Mihomo و Clash Meta تم بناؤه باستخدام Tauri و Rust. يوفر الواجهة اللازمة لإدارة إعدادات الوكيل، والاشتراكات، وحركة مرور الشبكة. يتضمن البرنامج تدابير أمان ومحرك قواعد مدمج لإدارة الاتصالات.",
+          "benefits": "يوفر واجهة رسومية بديهية لإدارة إعدادات الوكيل لـ Mihomo و Clash Meta. يتضمن أدوات مدمجة لإدارة الاشتراكات والتحكم في وضع النظام.",
+          "install": "انتقل إلى صفحة الإصدارات الرسمية على GitHub للحصول على أحدث إصدار متاح. قم بتشغيل برنامج التثبيت أو فك ضغط الملف لاستخدام التطبيق.",
+          "limitations": "يشير الناشر إلى أن الأمان والاستقرار والأداء لم يتم التحقق منها بالكامل، وينبغي للمستخدمين تقييم المخاطر بأنفسهم قبل الاستخدام."
+        }
+      }
     },
     {
       "id": "ahmet-cetinkaya/whph",
@@ -6649,7 +6769,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Eppie-io/Eppie-App/main/src/Eppie.App/Eppie.App/Assets/Icons/icon.svg",
+      "copy": {
+        "en": {
+          "title": "Eppie-App Download & Desktop Guide | NEXDO",
+          "meta_description": "Explore Eppie-App desktop client with PGP support and providerless email features. Read installation steps and limitations for this Apache-2.0 software.",
+          "keyword": "Eppie-App desktop",
+          "summary": "Eppie-App is an open-source email client designed to offer alternative communication tools, including conventional IMAP/SMTP support and experimental peer-to-peer capabilities. It allows users to set up a local account via a mnemonic seed phrase and manage encrypted local backups. The software features PGP encryption support and compatibility with major email providers such as Gmail and Outlook.",
+          "benefits": "Users can manage conventional email accounts while exploring experimental decentralized messaging protocols. The software supports local account creation using a mnemonic seed phrase and includes encrypted local backup options.",
+          "install": "Download the official MSIX bundle from the GitHub repository releases page. Execute the downloaded package on a supported Windows environment to complete the application setup.",
+          "limitations": "The software is early in development, and decentralized peer-to-peer networks may not be enabled in stable releases. Stable channels currently function primarily as conventional email clients with additional security features."
+        },
+        "fr": {
+          "title": "Téléchargement Eppie-App & Guide Bureau | NEXDO",
+          "meta_description": "Découvrez le client de messagerie Eppie-App avec prise en charge PGP. Consultez les instructions d'installation et les limites de ce logiciel Apache-2.0.",
+          "keyword": "Eppie-App bureau",
+          "summary": "Eppie-App est un client de messagerie open source conçu pour fournir des outils de communication alternatifs, incluant la prise en charge IMAP/SMTP conventionnelle et des fonctions pair à pair expérimentales. Il permet de configurer un compte local à l'aide d'une phrase mnémonique et de gérer des sauvegardes locales chiffrées. Le logiciel prend en charge le chiffrement PGP et la compatibilité avec les principaux fournisseurs de messagerie.",
+          "benefits": "Les utilisateurs peuvent gérer des boîtes aux lettres classiques tout en testant des protocoles de messagerie décentralisés expérimentaux. Le programme intègre la création de comptes locaux par phrase mnémonique et des options de sauvegarde chiffrée.",
+          "install": "Téléchargez le fichier MSIX officiel depuis la page des versions du dépôt GitHub. Exécutez le paquet téléchargé sur un environnement Windows compatible pour finaliser l'installation.",
+          "limitations": "Ce logiciel en est au début de son développement et le réseau décentralisé pair à pair peut ne pas être activé dans les versions stables. Les canaux stables fonctionnent principalement comme des clients de messagerie conventionnels."
+        },
+        "ar": {
+          "title": "تحميل برنامج Eppie-App ودليل سطح المكتب | NEXDO",
+          "meta_description": "استكشف عميل البريد الإلكتروني Eppie-App مع دعم التشفير. اقرأ خطوات التثبيت والقيود لهذا البرمجيات المفتوحة تحت ترخيص Apache-2.0.",
+          "keyword": "Eppie-App سطح المكتب",
+          "summary": "تطبيق Eppie-App هو عميل بريد إلكتروني مفتوح المصدر مصمم لتوفير أدوات ارتباط بديلة تتضمن دعم IMAP/SMTP التقليدي وإمكانيات تجريبية نظير إلى نظير. يتيح للمستخدمين إنشاء حساب محلي عبر عبارة استرداد وإدارة النسخ الاحتياطية المحلية المشفرة. يدعم البرنامج تشفير PGP والتوافق مع موفري البريد الإلكتروني الرئيسيين مثل جيميل وأوتلوك.",
+          "benefits": "يمكن للمستخدمين إدارة حسابات البريد الإلكتروني التقليدية مع استكشاف بروتوكولات مراسلة لامركزية تجريبية. يدعم البرنامج إنشاء حساب محلي باستخدام عبارة مرور أولية ويتضمن خيارات النسخ الاحتياطي المشفر محلياً.",
+          "install": "قم بتنزيل حزمة MSIX الرسمية من صفحة الإصدارات في مستودع جيت هب. قم بتشغيل الحزمة التي تم تنزيلها على بيئة ويندوز مدعومة لإكمال تثبيت التطبيق.",
+          "limitations": "البرنامج في مراحل التطوير المبكرة، وقد لا يتم تفعيل شبكات النظير إلى نظير اللامركزية في الإصدارات المستقرة. تعمل القنوات المستقرة حالياً كعملاء بريد إلكتروني تقليدية ذات ميزات أمان إضافية."
+        }
+      }
     },
     {
       "id": "raydac/netbeans-mmd-plugin",
@@ -6989,7 +7139,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/FriesI23/mhabit/main/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png",
+      "copy": {
+        "en": {
+          "title": "mhabit Download & Desktop Guide | NEXDO",
+          "meta_description": "Download mhabit, an open-source habit tracker for Windows and macOS with local-first storage, smart scoring, and WebDAV sync.",
+          "keyword": "mhabit desktop guide",
+          "summary": "mhabit is an open-source habit tracking software designed with local-first storage and privacy-focused features. It offers smart scoring, growth charts, and WebDAV synchronization capabilities across multiple operating systems. Users can track micro habits without needing an external account.",
+          "benefits": "Provides cross-device synchronization through WebDAV and features a local-first storage architecture for privacy. Includes a smart scoring system and growth charts to monitor daily habit progress.",
+          "install": "Obtain the application installation files directly from the official GitHub repository releases page. Select the appropriate desktop package format for your operating system to set up the software.",
+          "limitations": "Ensure you configure your own WebDAV server if you require synchronization across multiple devices. The software relies on manual setup for certain advanced configurations."
+        },
+        "fr": {
+          "title": "mhabit : Téléchargement et Guide de Bureau",
+          "meta_description": "Téléchargez mhabit, un suivi d'habitudes open-source pour Windows et macOS avec stockage local et synchronisation WebDAV.",
+          "keyword": "mhabit guide bureau",
+          "summary": "mhabit est un logiciel de suivi des habitudes open-source doté d'un stockage local et d'une conception axée sur la confidentialité. Il intègre un système de notation intelligent, des graphiques de croissance et une synchronisation WebDAV. Cette application permet de suivre ses micro-habitudes sans nécessiter de compte en ligne.",
+          "benefits": "Permet la synchronisation entre appareils via WebDAV tout en conservant une architecture de stockage locale. Intègre des graphiques de progression et un système de notation intelligent pour analyser les habitudes.",
+          "install": "Récupérez les fichiers d'installation de l'application directement depuis la page officielle des versions sur le dépôt GitHub. Choisissez le format de paquet de bureau adapté à votre système d'exploitation.",
+          "limitations": "Nécessite la configuration d'un serveur WebDAV externe si vous souhaitez synchroniser vos données entre plusieurs appareils."
+        },
+        "ar": {
+          "title": "تحميل برنامج mhabit ودليل سطح المكتب",
+          "meta_description": "قم بتنزيل mhabit، وهو برنامج تتبع عادات مفتوح المصدر لأنظمة سطح المكتب مع تخزين محلي ومزامنة WebDAV.",
+          "keyword": "تنزيل mhabit",
+          "summary": "برنامج mhabit هو أداة مفتوحة المصدر لتتبع العادات تتميز بالتخزين المحلي والتصميم الذي يركز على خصوصية المستخدم. يوفر نظام نقاط ذكي ورسوم بيانية للنمو وإمكانية مزامنة البيانات عبر WebDAV. يتيح للمستخدمين تتبع العادات اليومية دون الحاجة إلى إنشاء حساب خارجي.",
+          "benefits": "يوفر إمكانية مزامنة البيانات بين الأجهزة عبر WebDAV مع الاعتماد على التخزين المحلي للخصوصية. يتضمن نظام نقاط ذكي ومخططات نمو لمتابعة تقدم العادات يومياً.",
+          "install": "احصل على ملفات تثبيت التطبيق مباشرة من صفحة الإصدارات الرسمية في مستودع GitHub. اختر تنسيق حزمة سطح المكتب المناسب لنظام التشغيل الخاص بك لإتمام الإعداد.",
+          "limitations": "يجب إعداد خادم WebDAV خاص بك إذا كنت بحاجة إلى مزامنة البيانات عبر أجهزة متعددة."
+        }
+      }
     },
     {
       "id": "raphamorim/rio",
@@ -7468,7 +7648,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/SoftEtherVPN/SoftEtherVPN/master/resources/softether-vpn.svg",
+      "copy": {
+        "en": {
+          "title": "SoftEtherVPN Download & Desktop Guide | NEXDO",
+          "meta_description": "Download SoftEtherVPN for desktop. Read verified use cases, Apache-2.0 license details, and safe installation steps from official repositories.",
+          "keyword": "SoftEtherVPN download",
+          "summary": "SoftEtherVPN is a cross-platform, multi-protocol VPN software supporting SSL-VPN, OpenVPN, IPsec, and other standards within a single server program. It is licensed under the Apache-2.0 license and provides features such as Ethernet-bridging, NAT-traversal, and built-in dynamic-DNS support. The master repository offers development code, while stable editions are hosted separately.",
+          "benefits": "Supports multiple widely-used VPN protocols through a single server program for flexible deployment. Provides cross-platform compatibility and high-speed throughput performance with low resource usage.",
+          "install": "Obtain the stable binaries or installer files directly from the official GitHub repository at https://github.com/SoftEtherVPN/SoftEtherVPN_Stable. Run the downloaded executable file matching your desktop system architecture to complete the setup.",
+          "limitations": "The main developer repository contains experimental codes, so non-developer users should ensure they access the designated stable channel to avoid unstable builds."
+        },
+        "fr": {
+          "title": "Télécharger SoftEtherVPN - Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez SoftEtherVPN sur bureau. Consultez les cas d'usage vérifiés, la licence Apache-2.0 et les étapes d'installation sécurisées.",
+          "keyword": "télécharger SoftEtherVPN",
+          "summary": "SoftEtherVPN est un logiciel VPN multi-protocole et multiplateforme prenant en charge SSL-VPN, OpenVPN, IPsec et d'autres standards au sein d'un même programme serveur. Il est distribué sous licence Apache-2.0 et propose des fonctions de pontage Ethernet, de traversée NAT et de DNS dynamique intégré. Le dépôt principal contient du code de développement, tandis que les versions stables sont hébergées séparément.",
+          "benefits": "Prend en charge plusieurs protocoles VPN populaires via un unique programme serveur pour un déploiement flexible. Offre une compatibilité multiplateforme et des performances de haut débit avec une faible utilisation des ressources.",
+          "install": "Récupérez les binaires stables ou les fichiers d'installation directement depuis le dépôt GitHub officiel sur https://github.com/SoftEtherVPN/SoftEtherVPN_Stable. Exécutez le fichier exécutable téléchargé correspondant à l'architecture de votre système pour terminer l'installation.",
+          "limitations": "Le dépôt de développement principal contient des codes expérimentaux ; les utilisateurs non développeurs doivent utiliser le canal stable désigné pour éviter les versions instables."
+        },
+        "ar": {
+          "title": "تحميل SoftEtherVPN ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل SoftEtherVPN لسطح المكتب. اقرأ حالات الاستخدام المتحقق منها، تفاصيل ترخيص Apache-2.0، وخطوات التثبيت الآمنة من المصادر الرسمية.",
+          "keyword": "تحميل SoftEtherVPN",
+          "summary": "برنامج SoftEtherVPN هو برمجية شبكة خاصة افتراضية متعددة البروتوكولات ومتوافقة مع عدة منصات تدعم بروتوكولات مثل SSL-VPN و OpenVPN و IPsec ضمن برنامج خادم واحد. يحمل البرنامج ترخيص Apache-2.0 ويوفر ميزات مثل جسر إيثرنت واجتياز NAT ودعم نظام أسماء النطاقات الديناميكي. يوفر المستودع الرئيسي رموزاً تجريبية بينما تتوفر الإصدارات المستقرة في مكان منفصل.",
+          "benefits": "يدعم العديد من بروتوكولات VPN الشائعة من خلال برنامج خادم واحد لن نشر مرن. يوفر توافقاً عبر مختلف المنصات وأداء إنتاجية عالي السرعة مع استهلاك منخفض للموارد.",
+          "install": "احصل على الملفات الثنائية المستقرة أو ملفات التثبيت مباشرة من مستودع GitHub الرسمي على الرابط https://github.com/SoftEtherVPN/SoftEtherVPN_Stable. قم بتشغيل ملف التثبيت الذي تم تنزيله والذي يتوافق مع معمّارية نظام سطح المكتب لديك لإكمال الإعداد.",
+          "limitations": "يحتوي مستودع المطور الرئيسي على رموز تجريبية، لذا يجب على المستخدمين العاديين التأكد من الوصول إلى القناة المستقرة المحددة لتجنب الإصدارات غير المستقرة."
+        }
+      }
     },
     {
       "id": "yyjeqhc/webcodex",
@@ -7550,7 +7760,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/openvetta/open-vetta/main/packages/plugins/externals/cowart-vetta/assets/app-icon.png",
+      "copy": {
+        "en": {
+          "title": "open-vetta Download & Desktop Guide | NEXDO",
+          "meta_description": "Download open-vetta, an open-source, local-first AI desktop workspace for projects, files, and extensible workflows. Review installation and limitations.",
+          "keyword": "open-vetta desktop",
+          "summary": "Open-vetta is an open-source, local-first AI agent desktop workspace designed for handling real work tasks. It integrates project files, local tools, and reusable capabilities into a single environment under user control. Users can connect supported providers or local inference while maintaining visibility over tool calls and execution trails.",
+          "benefits": "Provides a local-first environment where projects, sessions, and files remain within your chosen control. Integrates code, documents, data, and tools into one task flow with viewable execution steps.",
+          "install": "Obtain the application files from the official GitHub release page. Download the appropriate package such as Vetta-0.6.35.AppImage, vetta-0.6.35.x86_64.rpm, or vetta_0.6.35_amd64.deb for your system environment.",
+          "limitations": "Requires careful management of external model connections and local permissions. Running from source depends on specific toolchains like Bun and Node.js."
+        },
+        "fr": {
+          "title": "Télécharger open-vetta & Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez open-vetta, un espace de travail IA open-source axé sur le local pour les projets et les flux de travail. Consultez l'installation.",
+          "keyword": "open-vetta bureau",
+          "summary": "Open-vetta est un agent IA open-source axé sur le local conçu pour les tâches de bureau réelles. Il intègre des fichiers de projet, des outils locaux et des fonctionnalités extensibles dans un environnement unique sous le contrôle de l'utilisateur. Les utilisateurs peuvent connecter des fournisseurs pris en tout en gardant une visibilité sur les appels d'outils.",
+          "benefits": "Offre un espace de travail local où les projets, sessions et fichiers restent sous votre contrôle. Permet de travailler avec du code, des documents et des outils dans un seul flux de tâches.",
+          "install": "Récupérez les fichiers de l'application depuis la page officielle des versions GitHub. Téléchargez le paquet approprié tel que Vetta-0.6.35.AppImage, vetta-0.6.35.x86_64.rpm ou vetta_0.6.35_amd64.deb pour votre environnement.",
+          "limitations": "Nécessite une gestion prudente des connexions de modèles externes et des autorisations locales. L'exécution à partir du code source dépend de chaînes d'outils spécifiques."
+        },
+        "ar": {
+          "title": "تنزيل open-vetta ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل open-vetta، مساحة عمل ذكاء اصطناعي مفتوحة المصدر محلية للمشاريع والملفات. مراجعة خطوات التثبيت والقيود.",
+          "keyword": "open-vetta سطح المكتب",
+          "summary": "برنامج open-vetta هو وكيل ذكاء اصطناعي لسطح المكتب مفتوح المصدر ومحلي المنشأ مصمم لإنجاز المهام الحقيقية. يدمج ملفات المشاريع والأدوات المحلية والقدرات القابلة للاستخدام في بيئة عمل واحدة تحت سيطرة المستخدم. يتيح للمستخدمين ربط الموفرين المدعومين مع الحفاظ على وضوح مسار التنفيذ.",
+          "benefits": "يوفر بيئة عمل محلية تظل فيها المشاريع الجلسات والملفات ضمن خيار السيطرة الخاص بك. يجمع بين التعليمات البرمجية والمستندات والأدوات في تدفق مهمة واحد.",
+          "install": "احصل على ملفات التطبيق من صفحة الإصدارات الرسمية على GitHub. قم بتنزيل الحزمة المناسبة مثل Vetta-0.6.35.AppImage أو vetta-0.6.35.x86_64.rpm أو vetta_0.6.35_amd64.deb حسب بيئة نظامك.",
+          "limitations": "يتطلب إدارة دقيقة لاتصالات النماذج الخارجية والأذونات المحلية. يعتمد التشغيل من المصدر على أدوات محددة مثل Bun و Node.js."
+        }
+      }
     },
     {
       "id": "tomasz-tomczyk/crit",
@@ -7875,7 +8115,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/gaopengbin/geo-downloader/main/src-tauri/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "geo-downloader Download & Desktop Guide | NEXDO",
+          "meta_description": "Download geo-downloader for Windows, macOS, and Linux. Free open-source geospatial data downloader for OpenStreetMap, XYZ tiles, GeoTIFF, and 3D Tiles.",
+          "keyword": "geo-downloader desktop",
+          "summary": "GeoD is a free and open-source desktop tool designed for browsing OpenStreetMap layers, downloading OSM vector features, and exporting data from authorized XYZ tile services. Available for Windows, macOS, and Linux, it facilitates geospatial tasks like downloading GeoTIFF, 3D Tiles, and Esri Wayback data. The software does not bundle map data, requiring users to supply their own authorized third-party services.",
+          "benefits": "Enables multi-task parallel downloading of map tiles and vector features with adjustable concurrency and zoom level constraints. Users can export data into formats like GeoTIFF with geographic coordinates or crop imagery using polygon boundaries.",
+          "install": "Visit the official GitHub repository releases page to find the appropriate installation package for your operating system. Download either the Windows setup executable, macOS DMG file, or Linux AppImage and DEB packages to begin installation.",
+          "limitations": "Does not come with built-in map data; users must acquire proper authorization and comply with third-party service terms and regulations. Standard OpenStreetMap tile servers prohibit bulk scraping or offline downloading."
+        },
+        "fr": {
+          "title": "geo-downloader Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez geo-downloader pour Windows, macOS et Linux. Outil open-source de téléchargement de données géospatiales pour OpenStreetMap et dalles XYZ.",
+          "keyword": "geo-downloader bureau",
+          "summary": "GeoD est un outil de bureau libre et gratuit pour parcourir les couches OpenStreetMap, télécharger des éléments vectoriels OSM et exporter des données de services de dalles XYZ autorisés. Fonctionnant sous Windows, macOS et Linux, il gère les formats GeoTIFF, 3D Tiles et Esri Wayback. Le logiciel n'intègre aucune donnée cartographique par défaut.",
+          "benefits": "Permet le téléchargement parallèle multitâche de dalles cartographiques avec une concurrence réglable et des contraintes de niveau de zoom. Les utilisateurs peuvent exporter les données au format GeoTIFF géoréférencé ou rogner les images via des limites polygonales.",
+          "install": "Accédez à la page des versions du dépôt GitHub officiel pour récupérer le programme d'installation correspondant à votre système d'exploitation. Téléchargez l'exécutable pour Windows, l'image DMG pour macOS ou les paquets AppImage et DEB pour Linux.",
+          "limitations": "Ne contient pas de données cartographiques intégrées, ce qui oblige l'utilisateur à obtenir des autorisations valides auprès de services tiers. Les serveurs de dalles OpenStreetMap standards interdisent le téléchargement massif ou hors ligne."
+        },
+        "ar": {
+          "title": "geo-downloader تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل geo-downloader لنأنظمة ويندوز، ماك، وليناكس. أداة بيانات جغرافية مكانية مفتوحة المصدر لخرائط OpenStreetMap وبلاط XYZ.",
+          "keyword": "تنزيل geo-downloader",
+          "summary": "جيو دي هي أداة سطح مكتب مجانية ومفتوحة المصدر لتصفح طبقات OpenStreetMap وتنزيل ميزات المتجهات وتصدير البيانات من خدمات بلاط XYZ المصرح بها. تعمل الأداة على أنظمة ويندوز وماك وليناكس وتدعم التعامل مع تنسيقات البيانات الجغرافية مثل GeoTIFF و3D Tiles. لا تتضمن البرمجية أي بيانات خرائط مدمجة.",
+          "benefits": "تتيح التنزيل المتوازي متعدد المهام لبلاط الخرائط وميزات المتجهات مع معدلات متزامنة قابلة للتعديل. يمكن للمستخدمين تصدير البيانات إلى تنسيقات مثل GeoTIFF مع إحداثيات جغرافية أو اقتصاص الصور باستخدام حدود مضلعة.",
+          "install": "قم بزيارة صفحة الإصدارات في مستودع GitHub الرسمي للعثور على حزمة التثبيت المناسبة لنظام تشغيلك. قم بتنزيل ملف الإعداد لويندوز، أو ملف DMG لماك، أو حزم AppImage وDEB لنظام ليناكس لبدء التثبيت.",
+          "limitations": "لا يأتي البرنامج مع بيانات خرائط مدمجة، ويجب على المستخدمين الحصول على التفويض المناسب والالتزام بشروط خدمات الطرف الثالث. تمنع خوادم بلاط OpenStreetMap القياسية الكشط الجماعي أو التنزيل دون اتصال."
+        }
+      }
     },
     {
       "id": "liuzhao1225/codex-account-switcher",
@@ -7953,7 +8223,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/AffPapa/neantik/main/Resources/NeAntikIcon.png",
+      "copy": {
+        "en": {
+          "title": "NeAntik Download & Desktop Guide | NEXDO",
+          "meta_description": "Download NeAntik for macOS Apple Silicon. Open-source local anti-detect browser manager with built-in Chromium, proxy support, and Keychain integration.",
+          "keyword": "NeAntik Mac download",
+          "summary": "NeAntik is an open-source local browser profile manager designed for Mac computers with Apple Silicon. It runs a built-in Chromium and separate WebKit engine entirely locally without requiring an account, cloud connection, or telemetry. Users can manage isolated profiles, configure proxies, and store credentials securely using Keychain.",
+          "benefits": "Maintains isolated local profiles to keep cookies and website data strictly separated. Operates without requiring an account, cloud sync, or telemetry for enhanced privacy.",
+          "install": "Go to the official GitHub releases page and download the notarized DMG or ZIP asset for NeAntik. Ensure you download the compiled application package rather than the source code repository.",
+          "limitations": "Requires macOS 14 or newer and an Apple Silicon processor. WebKit profiles using proxies require macOS 15.4 or newer."
+        },
+        "fr": {
+          "title": "NeAntik Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez NeAntik pour Mac Apple Silicon. Gestionnaire de profils de navigateur anti-détection local et open source avec Chromium intégré et proxy.",
+          "keyword": "NeAntik Mac télécharger",
+          "summary": "NeAntik est un gestionnaire local open source de profils de navigateur isolés pour les ordinateurs Mac équipés d'Apple Silicon. Il intègre un moteur Chromium et un WebKit séparé fonctionnant entièrement en local, sans compte obligatoire, sans cloud et sans télémétrie. L'application permet de créer des profils persistants, de gérer des proxys et d'utiliser le Keychain d'Apple.",
+          "benefits": "Conserve les cookies et les données de navigation dans des profils locaux et isolés. Fonctionne sans aucun compte utilisateur, stockage cloud ou télémétrie.",
+          "install": "Accédez à la page officielle des versions sur GitHub pour télécharger le fichier DMG ou ZIP signé et notarié. Veillez à ne pas télécharger le code source brut, mais bien l'installateur de l'application.",
+          "limitations": "Requiert macOS 14 ou une version ultérieure avec un processeur Apple Silicon. Les profils WebKit avec proxy nécessitent macOS 15.4 ou plus récent."
+        },
+        "ar": {
+          "title": "تحميل NeAntik ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل NeAntik لأجهزة Mac المزودة بشرائح Apple Silicon. مدير ملفات تعريف متصفح محلي مفتوح المصدر مع Chromium مدمج ودعم الوكيل.",
+          "keyword": "تحميل NeAntik ماك",
+          "summary": "برنامج NeAntik هو مدير محلي مفتوح المصدر لملفات تعريف المتصفح المعزولة لأجهزة ماك المزودة بمعالجات Apple Silicon. يعمل المتصفح بمحرك Chromium مدمج وWebKit منفصل محلياً بالكامل دون الحاجة إلى حساب أو سحابة أو تتبع للبيانات. يتيح التطبيق للمستخدمين إنشاء ملفات تعريف مستقلة وإدارة الخوادم الوسيطة وحفظ بيانات الاعتماد محلياً.",
+          "benefits": "يحافظ على ملفات تعريف الارتباط وبيانات المواقع ضمن ملفات تعريف محلية معزولة تماماً. يعمل دون الحاجة إلى إنشاء حساب أو الاتصال بالسحابة أو إرسال بيانات القياس عن بعد.",
+          "install": "انتقل إلى صفحة الإصدارات الرسمية على GitHub لتنزيل ملف DMG أو ZIP الموقع والموثق لبرنامج NeAntik. تأكد من تنزيل حزمة التطبيق الجاهزة بدلاً من مستودع الشيفرة المصدرية.",
+          "limitations": "يتطلب نظام تشغيل macOS 14 أو أحدث مع معالج Apple Silicon. تتطلب ملفات تعريف WebKit التي تستخدم خوادم وسيطة إصدار macOS 15.4 أو أحدث."
+        }
+      }
     },
     {
       "id": "ClementTsang/bottom",
@@ -8506,7 +8806,17 @@
     "shell360",
     "go-hass-agent",
     "moneymanagerex",
-    "feather"
+    "feather",
+    "vortix",
+    "anchor",
+    "atv-desktop-remote",
+    "zephyr",
+    "eppie-app",
+    "mhabit",
+    "softethervpn",
+    "open-vetta",
+    "geo-downloader",
+    "neantik"
   ],
   "failures": {
     "codex": "No verified app logo in publisher README or repository",
@@ -8541,7 +8851,8 @@
     "cli": "No verified app logo in publisher README or repository",
     "i2pd": "No verified app logo in publisher README or repository",
     "webman-mod": "No verified app logo in publisher README or repository",
-    "compartment": "No verified app logo in publisher README or repository"
+    "compartment": "No verified app logo in publisher README or repository",
+    "snx-rs": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "codex": 2,
@@ -8614,9 +8925,20 @@
     "shell360": 1,
     "go-hass-agent": 1,
     "moneymanagerex": 1,
-    "webman-mod": 1,
-    "compartment": 1,
-    "feather": 1
+    "webman-mod": 2,
+    "compartment": 2,
+    "feather": 1,
+    "vortix": 1,
+    "anchor": 1,
+    "atv-desktop-remote": 1,
+    "zephyr": 1,
+    "eppie-app": 1,
+    "mhabit": 1,
+    "snx-rs": 2,
+    "softethervpn": 1,
+    "open-vetta": 1,
+    "geo-downloader": 1,
+    "neantik": 1
   },
   "target_per_category": 10,
   "available_by_category": {
