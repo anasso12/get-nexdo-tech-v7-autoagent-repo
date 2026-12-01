@@ -1,4 +1,4 @@
-/* Integration checks for GET.NEXDO app-detail-only Smart Link and catalog routing. */
+/* Integration checks for separate sponsored links and official catalog routing. */
 'use strict';
 const fs=require('node:fs');
 const assert=require('node:assert/strict');
@@ -120,7 +120,7 @@ function detailLink(file,url,selector){
  btn.dispatchEvent(click);
  assert(!click.defaultPrevented,file+' official action must use native link');
  assert.equal(opened,null,file+' official action must never open Smart Link');
- const banners=w.document.querySelectorAll('[data-nexdo-sponsored]');assert.equal(banners.length,1,file+' must have one sponsored banner');const offer=banners[0].querySelector('a');assert.equal(offer.href,'https://hub.hoprly.com/s?p=o0J6y2e3W0TU7Js');assert.equal(offer.target,'_blank');assert(offer.rel.includes('sponsored'));
+ const banners=w.document.querySelectorAll('[data-nexdo-sponsored]');assert.equal(banners.length,1,file+' must have one sponsored banner');assert(banners[0].previousElementSibling.matches('.detail-hero,.v-detail'),file+' sponsored banner must be below full detail hero');const offer=banners[0].querySelector('a');assert.equal(offer.href,'https://hub.hoprly.com/s?p=o0J6y2e3W0TU7Js');assert.equal(offer.target,'_blank');assert(offer.rel.includes('sponsored'));
  assert.equal(w.sessionStorage.getItem(KEY),null,file+' should not create any locker context');
  assert(btn.href.startsWith('https://'),file+' original official download must stay available');
  w.close();

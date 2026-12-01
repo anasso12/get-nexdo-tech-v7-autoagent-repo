@@ -7,7 +7,7 @@ html[data-theme=dark] .nexdo-sponsored[data-design=chip]{--deal-image:url('/asse
 html[data-theme=dark] .nexdo-sponsored[data-design=rings]{--deal-image:url('/assets/deal-backgrounds/dark-rings.webp')}
 .nexdo-sponsored-art{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(90deg,var(--deal-bg) 0%,var(--deal-bg) 34%,transparent 100%),var(--deal-image);background-position:center,right center;background-size:cover;pointer-events:none}
 [dir=rtl] .nexdo-sponsored-art{transform:scaleX(-1)}
-.nexdo-sponsored-copy{max-width:66%;display:grid;justify-items:start;gap:7px;position:relative}
+.nexdo-sponsored-copy{max-width:min(66%,680px);display:grid;justify-items:start;gap:7px;position:relative}
 .nexdo-sponsored-label,.nexdo-sponsored-copy small{font-size:12px;color:var(--deal-muted);font-weight:500}
 .nexdo-sponsored-copy h2{margin:0!important;font-size:clamp(20px,2.4vw,30px);line-height:1.2;color:var(--deal-ink)!important}
 .nexdo-sponsored-copy p{margin:0;color:var(--deal-muted)!important;font-size:14px;line-height:1.5}
