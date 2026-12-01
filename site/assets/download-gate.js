@@ -1,22 +1,9 @@
-/* GET.NEXDO: Catalog buttons navigate to app details. Official actions on
-   details open the optional partner offer separately from the official URL. */
+/* NEXDO: catalog navigation and separate, opt-in sponsored offers. */
 (()=>{'use strict';
 if(window.__nexdoDownloadGateReady)return;
 window.__nexdoDownloadGateReady=true;
 const APP_DETAIL_PATH=/^\/(?:fr\/|ar\/)?(?:apps|mobile\/apps|games\/apps|wordpress-plugins\/apps|ai-tools\/apps|mcp\/apps|browser-extensions\/apps|tv-apps\/apps)\/[^/]+\/?(?:index\.html)?$/;
 const SMART_LINK='https://hub.hoprly.com/s?p=o0J6y2e3W0TU7Js';
-function officialUrl(url){
- try{
-  const u=new URL(url,location.href);
-  const host=u.hostname.toLowerCase();
-  if(u.protocol!=='https:'||u.username||u.password||!host||
-     host==='nexdo.tech'||host==='get.nexdo.tech'||host==='localhost'||host.endsWith('.localhost')||
-     host.endsWith('.internal')||host.endsWith('.local'))return null;
-  if(host==='127.0.0.1'||host==='0.0.0.0'||/^10\./.test(host)||
-     /^192\.168\./.test(host)||/^172\.(1[6-9]|2\d|3[01])\./.test(host))return null;
-  return u.href;
- }catch{return null}
-}
 function internalAppPage(card){
  const link=card.querySelector('.app-detail-link[href], .nexdo-brand-detail[href], .v-card-intro h2 a[href], h2 a[href], a.v-image[href], .nexdo-flip-download[href]');
  if(!link)return null;
@@ -51,22 +38,63 @@ document.addEventListener('click',e=>{
  if(!a)return;
  try{const u=new URL(a.href,location.href);if(u.origin===location.origin)a.removeAttribute('target')}catch{}
 },true);
-if(APP_DETAIL_PATH.test(location.pathname))document.addEventListener('click',e=>{
- if(e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
- const target=e.target;
- if(!(target instanceof Element))return;
- const anchor=target.closest('a[href]');
- if(anchor?.hasAttribute('data-nexdo-review-link'))return;
- if(!anchor||!anchor.matches([
-  '.detail-hero .nexdo-platform-grid .nexdo-platform-download',
-  '.v-detail .nexdo-platform-grid .nexdo-platform-download',
-  '.detail-hero .detail-buttons .nexdo-publisher-source',
-  '.v-detail .v-primary'
- ].join(',')))return;
- const source=officialUrl(anchor.href);
- if(!source)return;
- e.preventDefault();e.stopImmediatePropagation();
- try{window.open(SMART_LINK,'_blank','noopener,noreferrer')}catch{}
- location.assign(source);
-},true);
+
+// One banner, immediately after the page hero; no sponsored redirects on official links.
+function sponsoredBanner(){
+ if(document.querySelector('[data-nexdo-sponsored]')||document.querySelector('meta[name="robots"][content*="noindex"]'))return;
+ const main=document.querySelector('main');if(!main)return;
+ const hero=main.querySelector('.detail-hero,.v-hero,.blog-hero,.nexdo-category-hero,.hero,.nexdo-policy-intro,.blog-article-hero,.article-hero')||
+   main.querySelector('.v-detail .v-detail-head,.v-detail .v-detail-top,article > header')||
+   main.querySelector('h1')?.parentElement;
+ if(!hero||hero===main||!main.contains(hero))return;
+ const lang=(document.documentElement.lang||'en').slice(0,2);
+ const copy={
+ en:[
+ ['Discover Premium Tech Deals','Explore offers from our advertising partners.','Explore Partner Offers'],
+ ['What Else Is Out There?','Discover digital promotions from our partners.','Discover Partner Deals'],
+ ['Explore Beyond the Download','Browse optional offers for your digital journey.','View Sponsored Offers'],
+ ['Your Next Tech Discovery','Explore partner promotions at your own pace.','Explore Offers'],
+ ['A Fresh Look at Digital Deals','See what our advertising partners are offering.','Browse Partner Deals'],
+ ['Make Room for New Discoveries','Discover optional digital offers beyond the catalog.','Discover Offers'],
+ ['Curious About More?','Take a look at promotions from our advertising partners.','View Partner Offers'],
+ ['Find Something Different','Explore a selection of optional partner promotions.','Browse Offers'],
+ ['Discover New Possibilities','See available partner promotions; terms may vary.','Explore Partner Deals']],
+ fr:[
+ ['Découvrez les offres Tech','Explorez les offres de nos partenaires publicitaires.','Explorer les offres partenaires'],
+ ['Et si vous exploriez davantage ?','Découvrez les promotions numériques de nos partenaires.','Découvrir les offres'],
+ ['Au-delà du téléchargement','Parcourez les offres facultatives de nos partenaires.','Voir les offres sponsorisées'],
+ ['Votre prochaine découverte Tech','Explorez les promotions partenaires à votre rythme.','Explorer les offres'],
+ ['Un nouveau regard sur les offres','Découvrez les promotions de nos partenaires publicitaires.','Parcourir les offres'],
+ ['Place aux découvertes','Découvrez des offres numériques facultatives en dehors du catalogue.','Découvrir les offres'],
+ ['Envie d’en savoir plus ?','Consultez les promotions de nos partenaires publicitaires.','Voir les offres partenaires'],
+ ['Découvrez autre chose','Explorez des promotions partenaires facultatives.','Parcourir les offres'],
+ ['Explorez de nouvelles possibilités','Consultez les promotions disponibles ; les conditions peuvent varier.','Explorer les offres partenaires']],
+ ar:[
+ ['اكتشف العروض التقنية المميزة','استكشف عروض شركائنا الإعلانيين.','استكشف عروض الشركاء'],
+ ['ماذا يمكنك اكتشافه أيضاً؟','تعرّف على العروض الرقمية من شركائنا.','اكتشف عروض الشركاء'],
+ ['اكتشف ما وراء التحميل','تصفح عروضاً اختيارية لرحلتك الرقمية.','عرض الإعلانات الممولة'],
+ ['اكتشافك التقني القادم','استكشف عروض الشركاء بالوتيرة التي تناسبك.','استكشف العروض'],
+ ['نظرة جديدة على العروض الرقمية','تعرّف على عروض شركائنا الإعلانيين.','تصفح عروض الشركاء'],
+ ['مساحة لاكتشافات جديدة','اكتشف عروضاً رقمية اختيارية خارج الدليل.','اكتشف العروض'],
+ ['هل ترغب في اكتشاف المزيد؟','ألق نظرة على عروض شركائنا الإعلانيين.','عرض عروض الشركاء'],
+ ['اكتشف شيئاً مختلفاً','استكشف عروضاً اختيارية من الشركاء.','تصفح العروض'],
+ ['اكتشف إمكانات جديدة','اطلع على العروض المتاحة؛ قد تختلف الشروط.','استكشف عروض الشركاء']]
+ };
+ const labels={en:['Sponsored · Partner offers','Optional · Not required for downloads','Pause offer rotation','Resume offer rotation'],fr:['Sponsorisé · Offres partenaires','Facultatif · Non requis pour télécharger','Mettre en pause','Reprendre le défilement'],ar:['إعلان ممول · عروض الشركاء','اختياري · غير مطلوب للتحميل','إيقاف التبديل','استئناف التبديل']};
+ const slides=copy[lang]||copy.en,w=labels[lang]||labels.en;
+ const el=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value)n.textContent=value;return n};
+ const section=el('section','nexdo-sponsored');section.dataset.nexdoSponsored='1';section.setAttribute('aria-label',w[0]);
+ const art=el('div','nexdo-sponsored-art');art.setAttribute('aria-hidden','true');
+ const content=el('div','nexdo-sponsored-copy'),label=el('span','nexdo-sponsored-label',w[0]),title=el('h2'),desc=el('p'),cta=el('a','nexdo-sponsored-cta'),note=el('small',null,w[1]),pause=el('button','nexdo-sponsored-pause','Ⅱ');
+ cta.href=SMART_LINK;cta.target='_blank';cta.rel='sponsored nofollow noopener noreferrer';pause.type='button';pause.setAttribute('aria-label',w[2]);pause.setAttribute('aria-pressed','false');
+ content.append(label,title,desc,cta,note);section.append(art,content,pause);
+ const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/sponsored-offer.css';document.head.append(css);
+ let index=0,paused=false;const reduced=window.matchMedia?.('(prefers-reduced-motion: reduce)');
+ function show(){const [h,d,b]=slides[index];title.textContent=h;desc.textContent=d;cta.textContent=b+' ↗';section.dataset.design=['gift','chip','rings'][index%3]}
+ show();hero.after(section);
+ const timer=window.setInterval(()=>{if(!section.isConnected){clearInterval(timer);return}if(paused||reduced?.matches||document.hidden||section.contains(document.activeElement)||section.matches(':hover'))return;index=(index+1)%slides.length;show()},5000);
+ pause.addEventListener('click',()=>{paused=!paused;pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-pressed',String(paused));pause.setAttribute('aria-label',w[paused?3:2])});
+ if(reduced?.matches)pause.hidden=true;
+}
+sponsoredBanner();
 })();

@@ -1,0 +1,18 @@
+/* One optional, responsive sponsored section; theme-specific local artwork. */
+.nexdo-sponsored{--deal-ink:#142b49;--deal-muted:#344e70;--deal-accent:#1559c5;--deal-btn:#fff;--deal-bg:#eaf2ff;--deal-image:url('/assets/deal-backgrounds/light-gift.webp');position:relative;isolation:isolate;overflow:hidden;box-sizing:border-box;width:100%;max-width:1200px;margin:18px auto 24px;padding:clamp(18px,3vw,32px);min-height:180px;border-radius:18px;background:var(--deal-bg);color:var(--deal-ink);display:flex;align-items:center}
+.nexdo-sponsored[data-design=chip]{--deal-image:url('/assets/deal-backgrounds/light-chip.webp')}
+.nexdo-sponsored[data-design=rings]{--deal-image:url('/assets/deal-backgrounds/light-rings.webp')}
+html[data-theme=dark] .nexdo-sponsored{--deal-ink:#faf7ef;--deal-muted:#ddd3bc;--deal-accent:#e3be63;--deal-btn:#17130a;--deal-bg:#171613;--deal-image:url('/assets/deal-backgrounds/dark-gift.webp')}
+html[data-theme=dark] .nexdo-sponsored[data-design=chip]{--deal-image:url('/assets/deal-backgrounds/dark-chip.webp')}
+html[data-theme=dark] .nexdo-sponsored[data-design=rings]{--deal-image:url('/assets/deal-backgrounds/dark-rings.webp')}
+.nexdo-sponsored-art{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(90deg,var(--deal-bg) 0%,var(--deal-bg) 34%,transparent 100%),var(--deal-image);background-position:center,right center;background-size:cover;pointer-events:none}
+[dir=rtl] .nexdo-sponsored-art{transform:scaleX(-1)}
+.nexdo-sponsored-copy{max-width:66%;display:grid;justify-items:start;gap:7px;position:relative}
+.nexdo-sponsored-label,.nexdo-sponsored-copy small{font-size:12px;color:var(--deal-muted);font-weight:500}
+.nexdo-sponsored-copy h2{margin:0!important;font-size:clamp(20px,2.4vw,30px);line-height:1.2;color:var(--deal-ink)!important}
+.nexdo-sponsored-copy p{margin:0;color:var(--deal-muted)!important;font-size:14px;line-height:1.5}
+.nexdo-sponsored-cta{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:9px;background:var(--deal-accent);color:var(--deal-btn)!important;text-decoration:none;font-weight:650;font-size:14px;line-height:1.3}
+.nexdo-sponsored-cta:hover{text-decoration:underline}.nexdo-sponsored-cta:focus-visible,.nexdo-sponsored-pause:focus-visible{outline:2px solid var(--deal-accent);outline-offset:3px}
+.nexdo-sponsored-pause{position:absolute;inset-block-start:10px;inset-inline-end:10px;min-width:34px;min-height:34px;border:0;border-radius:8px;background:var(--deal-bg);color:var(--deal-ink);cursor:pointer}
+@media(max-width:600px){.nexdo-sponsored{min-height:205px;padding:16px;margin:12px auto 18px;border-radius:14px}.nexdo-sponsored-copy{max-width:82%}.nexdo-sponsored-art{background-image:linear-gradient(90deg,var(--deal-bg) 0%,var(--deal-bg) 44%,transparent 100%),var(--deal-image)}.nexdo-sponsored-copy h2{font-size:20px}.nexdo-sponsored-copy p{font-size:13px}}
+@media(prefers-reduced-motion:no-preference){.nexdo-sponsored-art{transition:background-image .35s ease}}

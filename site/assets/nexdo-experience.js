@@ -263,21 +263,11 @@ if(!isHome){
  (pager||directory).after(section);
  return;
 }
-const banner=el('div','nexdo-offer-banner'),copy=el('div'),title=el('strong',null,'🎁  '+t.deal),description=el('p',null,t.offerDesc),offer=el('a',null,t.offerAction+' →');
-offer.href=disclosurePath;
-// The disclosure is an internal page; never open a partner tab for navigation.
-copy.append(title,description);banner.append(copy,offer);
 const explore=el('a','nexdo-explore-all','↓  '+t.explore+' →');explore.href='#library';
-// Keep the static marquee immediately after the hero, before every dynamic section.
-const marquee=hero.nextElementSibling?.matches('.nexdo-platform-marquee')?hero.nextElementSibling:document.querySelector('.nexdo-platform-marquee');
-if(marquee&&hero.nextElementSibling!==marquee)hero.after(marquee);
-banner.classList.add('nexdo-deal-banner');
-const art=el('div','nexdo-deal-backgrounds');
-art.setAttribute('aria-hidden','true');
-for(const design of ['gift','chip','rings']){
- art.append(el('span','nexdo-deal-slide nexdo-deal-slide--'+design));
-}
-banner.prepend(art);
+// Preserve the sponsored section immediately after the hero; keep the marquee next.
+const marquee=document.querySelector('.nexdo-platform-marquee');
+const sponsored=hero.nextElementSibling?.matches('[data-nexdo-sponsored]')?hero.nextElementSibling:null;
+if(marquee&&(sponsored||hero).nextElementSibling!==marquee)(sponsored||hero).after(marquee);
 const metrics=document.querySelector('main .metrics');
 if(metrics){
  metrics.classList.add('nexdo-aura-metrics','nexdo-counter-strip','nexdo-signal-strip');
@@ -322,6 +312,6 @@ if(metrics){
  if(!reduced&&'IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){roll();observer.disconnect()}},{threshold:.12});observer.observe(metrics)}else roll();
 }
 section.classList.add('nexdo-aura-showcase');
-section.append(banner,heading,grid,explore);
+section.append(heading,grid,explore);
 (marquee||hero).insertAdjacentElement('afterend',section);
 })();

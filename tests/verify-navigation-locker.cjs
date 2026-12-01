@@ -118,8 +118,9 @@ function detailLink(file,url,selector){
  assert(btn,file+' missing official action '+selector);
  const click=new w.MouseEvent('click',{bubbles:true,cancelable:true,button:0});
  btn.dispatchEvent(click);
- assert(click.defaultPrevented,file+' official action not intercepted');
- assert.equal(opened,'https://hub.hoprly.com/s?p=o0J6y2e3W0TU7Js',file+' wrong Smart Link destination');
+ assert(!click.defaultPrevented,file+' official action must use native link');
+ assert.equal(opened,null,file+' official action must never open Smart Link');
+ const banners=w.document.querySelectorAll('[data-nexdo-sponsored]');assert.equal(banners.length,1,file+' must have one sponsored banner');const offer=banners[0].querySelector('a');assert.equal(offer.href,'https://hub.hoprly.com/s?p=o0J6y2e3W0TU7Js');assert.equal(offer.target,'_blank');assert(offer.rel.includes('sponsored'));
  assert.equal(w.sessionStorage.getItem(KEY),null,file+' should not create any locker context');
  assert(btn.href.startsWith('https://'),file+' original official download must stay available');
  w.close();
@@ -149,4 +150,4 @@ detailCTA('site/games/apps/candywrapper-harmonyhoney/index.html','/games/apps/ca
 assert(!gateJS.includes("locker.html?app="),'old Locker route still active in download gateway');
 assert(!gateJS.includes('sessionStorage.setItem'),'Smart Link gateway must not require locker session');
 assert.deepEqual(errors,[],'Unexpected DOM errors');
-console.log('PASS: catalog CTAs open app detail only; official app-detail actions open Hoprly Smart Link in new tab and official source stays in original tab.');
+console.log('PASS: catalog CTAs open app detail only; official app-detail actions are independent of optional sponsored offer links.');

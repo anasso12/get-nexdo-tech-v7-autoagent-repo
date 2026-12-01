@@ -36,23 +36,6 @@ if(!data||!valid(data.url)||typeof data.created!=='number'||Date.now()-data.crea
  status.textContent=msg.missing;return;
 }
 if(title)title.textContent=String(data.name||'').slice(0,110);
-if(data.popupMode===true){
- official.hidden=true;
- status.textContent=msg.popup;
-}else{
- official.href=data.url;
- official.textContent=msg[data.kind]||msg.pc;
- official.hidden=false;
- status.textContent=msg.fallback;
-}
-// Best effort: browsers may restrict third-party modal invocation on load.
-function launch(){
- if(typeof window._CJ!=='function')return false;
- try{window._CJ();return true}catch{return false}
-}
-function autoLaunch(){
- if(!launch())status.textContent=(data.popupMode===true?msg.popup+' ':'')+msg.unavailable;
-}
-if(document.readyState==='complete')autoLaunch();
-else window.addEventListener('load',autoLaunch,{once:true});
+{official.href=data.url;official.textContent=msg[data.kind]||msg.pc;official.hidden=false;status.textContent='';}
+
 })();
