@@ -1,0 +1,32 @@
+name: NEXDO — Search Console 453 URL priority audit
+on:
+  push:
+    paths:
+      - 'auto_agent/search_console_priority.py'
+      - 'auto_agent/search_console/crawled-alternate-2026-12-01.json.zlib.b64'
+      - '.github/workflows/search-console-priority.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: nexdo-search-console-priority
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'beautifulsoup4>=4.12,<5'
+      - name: Audit original export URLs
+        run: |
+          python -m py_compile auto_agent/search_console_priority.py
+          python auto_agent/search_console_priority.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: search-console-453-priority-results
+          path: /tmp/nexdo-priority/
