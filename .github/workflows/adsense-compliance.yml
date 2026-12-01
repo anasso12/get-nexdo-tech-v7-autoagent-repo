@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'auto_agent/adsense_compliance.py'
+      - 'site/ads.txt'
       - '.github/workflows/adsense-compliance.yml'
   schedule:
     - cron: '17 22 * * *'
@@ -68,7 +69,22 @@ jobs:
           curl -fsSL --max-time 30 -o /tmp/nexdo-live-gate.js https://nexdo.tech/assets/download-gate.js
           grep -Fq "cta.target='_blank'" /tmp/nexdo-live-gate.js
           if grep -Fq 'window.open(' /tmp/nexdo-live-gate.js; then exit 1; fi
-          if [ -n "$ADSENSE_PUBLISHER_ID" ]; then
+          if [ -f site/ads.txt ]; then
             curl -fsSL --max-time 30 https://nexdo.tech/ads.txt -o /tmp/nexdo-ads.txt
-            grep -Fq "${ADSENSE_PUBLISHER_ID#ca-}" /tmp/nexdo-ads.txt
+            python - <<'PY'
+          from pathlib import Path
+          import urllib.request
+          from bs4 import BeautifulSoup
+          expected={x.strip() for x in Path('site/ads.txt').read_text().splitlines() if x.strip().startswith('google.com,')}
+          actual={x.strip() for x in Path('/tmp/nexdo-ads.txt').read_text().splitlines()}
+          assert expected and expected.issubset(actual), 'Live ads.txt mismatch'
+          publisher=next(iter(expected)).split(',')[1].strip()
+          for suffix in ('/','/fr/','/ar/'):
+              req=urllib.request.Request('https://nexdo.tech'+suffix,headers={'User-Agent':'NEXDO-Ownership-QA/1.0'})
+              with urllib.request.urlopen(req,timeout=30) as resp:
+                  soup=BeautifulSoup(resp.read(),'html.parser')
+              tags=soup.select('head meta[name="google-adsense-account"]')
+              assert len(tags)==1 and tags[0].get('content')=='ca-'+publisher,suffix
+          print('LIVE ADS.TXT + ADSENSE OWNERSHIP TAG VERIFIED')
+          PY
           fi

@@ -18,15 +18,17 @@ LEGACY={
 'Publisher links are free. An optional partner offer may open in another tab; it is never required for a download.':'Official publisher links are independent of optional sponsored offers.',
 'Unlock our optional guides':'Explore optional guides'}
 def configure_adsense():
-    publisher=os.getenv('ADSENSE_PUBLISHER_ID','').strip()
+    f=SITE/'ads.txt'
+    lines=f.read_text(encoding='utf-8').splitlines() if f.exists() else []
+    known={parts[1].strip() for line in lines if len(parts:=line.split(','))>=3 and parts[0].strip().lower()=='google.com' and parts[2].strip().upper()=='DIRECT' and ID_RE.fullmatch(parts[1].strip())}
+    if len(known)>1:raise ValueError('Multiple direct Google publisher IDs; owner must resolve')
+    publisher=os.getenv('ADSENSE_PUBLISHER_ID','').strip() or next(iter(known),'')
     if publisher.startswith('ca-'):publisher=publisher[3:]
     if not publisher:
         print('ADSENSE OWNER ACTION: supply actual ADSENSE_PUBLISHER_ID; no fabricated ads.txt or tag')
         return False
     if not ID_RE.fullmatch(publisher) or publisher=='pub-'+'0'*16:raise ValueError('Invalid AdSense publisher ID')
-    f=SITE/'ads.txt'
     line=f'google.com, {publisher}, DIRECT, f08c47fec0942fa0'
-    lines=f.read_text(encoding='utf-8').splitlines() if f.exists() else []
     # Do not silently overwrite another Google account.
     if any(x.strip().startswith('google.com,') and x.strip()!=line for x in lines):
         raise ValueError('Existing Google ads.txt seller differs; owner must resolve')
@@ -34,7 +36,10 @@ def configure_adsense():
     f.write_text('\n'.join(lines)+'\n',encoding='utf-8')
     for prefix in ('','fr/','ar/'):
         p=SITE/prefix/'index.html';s=BeautifulSoup(p.read_text(encoding='utf-8'),'html.parser')
-        for m in s.select('meta[name="google-adsense-account"]'):m.decompose()
+        tags=s.select('meta[name="google-adsense-account"]')
+        if len(tags)==1 and tags[0].get('content')=='ca-'+publisher and tags[0].parent==s.head:continue
+        if any(m.get('content') not in ('ca-'+publisher,None,'') for m in tags):raise ValueError('Existing AdSense verification account differs')
+        for m in tags:m.decompose()
         s.head.append(s.new_tag('meta',attrs={'name':'google-adsense-account','content':'ca-'+publisher}))
         p.write_text(str(s),encoding='utf-8')
     print('ADSENSE: ads.txt and ownership meta tags configured; ad serving not enabled')

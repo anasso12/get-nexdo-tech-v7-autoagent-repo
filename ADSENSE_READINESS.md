@@ -1,6 +1,6 @@
 # NEXDO AdSense readiness
 The preflight is a technical and editorial screening aid, not a guarantee of Google approval or a substitute for human review.
-- Set the repository variable ADSENSE_PUBLISHER_ID to the real pub- plus 16 digits from the existing AdSense account. Run AdSense compliance preflight. It writes ads.txt and the ownership meta tag to localized homepages; never enables ad serving. Do not create a second account.
+- Owner supplied the real publisher ID; it is stored in public site/ads.txt as required by Google. Optional repository variable ADSENSE_PUBLISHER_ID may match this ID, but is not required. Run AdSense compliance preflight. It writes ads.txt and the ownership meta tag to localized homepages; never enables ad serving. Do not create a second account.
 - In AdSense > Privacy & messaging create and publish a certified European regulations message (or configure another certified TCF CMP). Existing cookie consent only covers optional analytics/marketing; it is not a certified CMP. Coordinate both before enabling AdSense scripts.
 - In Cloudflare Security Events find the actual blog 403 rule and adjust only the responsible false-positive rule; allow genuine verified search bots where necessary. Do not disable WAF globally or spoof Googlebot.
 - In GA4 define internal traffic by known IP, then use Testing mode before activating the filter; changes cannot recover excluded data.

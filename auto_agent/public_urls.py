@@ -166,6 +166,9 @@ def stage():
             if (SITE/alt.strip('/')/'index.html').is_file():ET.SubElement(entry,'{'+xhtml+'}link',{'rel':'alternate','hreflang':lang,'href':BASE+alt})
     tree.write(sitemap_path,encoding='utf-8',xml_declaration=True)
     rebuild_canonical_sitemap()
+    # Keep owner verification tags present after every production rebuild.
+    from adsense_compliance import configure_adsense
+    configure_adsense()
     write_search_indexes(mapping)
     from first_paint import run as prepare_first_paint
     prepare_first_paint()
