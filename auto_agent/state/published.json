@@ -19251,5 +19251,670 @@
         "limitations": "خاصية إخفاء مؤشر الماوس غير مدعومة على أنظمة لينكس حالياً. تتطلب المتطلبات الأساسية نظام macOS 14.0+ أو Windows 10 Build 19041+ أو توزيعات Linux الحديثة."
       }
     }
+  },
+  {
+    "id": "99percentpeople/weblink",
+    "slug": "weblink",
+    "name": "weblink",
+    "description": "Control your desktop from a browser, with P2P chat, file sharing, voice, video, and screen sharing powered by WebRTC.",
+    "stars": 929,
+    "last_release": "2026-11-17T15:59:17Z",
+    "last_push": "2026-11-28T08:19:07Z",
+    "license": "MIT",
+    "assets": [
+      "Weblink-windows-x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/99percentpeople/weblink",
+    "release_url": "https://github.com/99percentpeople/weblink/releases/tag/v1.3.8",
+    "topics": [
+      "chat",
+      "file-transfer",
+      "p2p",
+      "pwa",
+      "remote-desktop",
+      "tauri-app",
+      "video-chat",
+      "webapp",
+      "webrtc"
+    ],
+    "category": "Creative",
+    "score": 56.066,
+    "trends": [],
+    "selected_date": "2026-12-01",
+    "discovery_source": "GitHub",
+    "default_branch": "public",
+    "logo_url": "https://raw.githubusercontent.com/99percentpeople/weblink/public/apps/www/public/logo.svg",
+    "copy": {
+      "en": {
+        "title": "weblink Download & Desktop Guide | NEXDO",
+        "meta_description": "Download weblink for Windows to control your desktop, chat, share files, and stream media via WebRTC. Read the installation and usage guide.",
+        "keyword": "weblink desktop download",
+        "summary": "weblink is an MIT-licensed desktop software designed to control your Windows computer from a browser using WebRTC technology. It enables P2P chat, file sharing, voice, video, and screen sharing capabilities. History, device identity, and permissions remain stored locally within the client profile.",
+        "benefits": "Facilitates direct device-to-device communication including file transfers, media calls, and screen recording. Permits remote operation of an authorized Windows host via a browser interface.",
+        "install": "Download the official Weblink-windows-x64-setup.exe asset directly from the GitHub releases page. Follow the setup prompts on your Windows desktop to complete the installation.",
+        "limitations": "Joining a room does not automatically grant remote control permissions, as access must be explicitly managed and paired. Connections rely on WebRTC peer-to-peer functionality with TURN relaying when direct paths are unavailable."
+      },
+      "fr": {
+        "title": "weblink Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez weblink pour Windows pour contrôler votre bureau, discuter et partager des fichiers via WebRTC. Consultez le guide d'installation.",
+        "keyword": "weblink application bureau",
+        "summary": "weblink est un logiciel de bureau sous licence MIT permettant de contrôler votre ordinateur Windows depuis un navigateur grâce à la technologie WebRTC. Il intègre des fonctions de discussion P2P, de partage de fichiers, ainsi que des appels audio, vidéo et de partage d'écran. L'historique et l'identité des appareils sont conservés localement dans le profil client.",
+        "benefits": "Permet les transferts de fichiers directs, les appels multimédias et l'enregistrement d'écran entre appareils. Offre la possibilité de piloter un hôte Windows autorisé depuis un navigateur.",
+        "install": "Téléchargez l'installateur officiel Weblink-windows-x64-setup.exe depuis la page des versions GitHub. Exécutez le fichier sur votre bureau Windows pour procéder à l'installation.",
+        "limitations": "Rejoindre une salle ne donne pas automatiquement accès au contrôle à distance sans un jumelage et des permissions explicites. Les connexions dépendent du protocole WebRTC et d'un relais TURN si nécessaire."
+      },
+      "ar": {
+        "title": "تحميل برنامج weblink ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج weblink لنظام ويندوز للتحكم بسطح المكتب، الدردشة، ومشاركة الملفات عبر WebRTC. اقرأ دليل التثبيت والاستخدام.",
+        "keyword": "تحميل weblink سطح المكتب",
+        "summary": "برنامج weblink هو برنامج مكتبي مرخص برخصة MIT يتيح التحكم بجهاز ويندوز الخاص بك من خلال المتصفح باستخدام تقنية WebRTC. يوفر ميزات الدردشة من نظير لنظير، ومشاركة الملفات، والصوت، والفيديو، ومشاركة الشاشة. يتم الاحتفاظ بسجل البيانات وهوية الجهاز والصلاحيات محلياً داخل ملف تعريف العميل.",
+        "benefits": "يسهل الاتصال المباشر بين الأجهزة بما في ذلك عمليات نقل الملفات والمكالمات الإعلامية. يتيح التشغيل عن بعد لمضيف ويندوز مصرح به عبر واجهة المتصفح.",
+        "install": "قم بتنزيل ملف التثبيت الرسمي Weblink-windows-x64-setup.exe مباشرة من صفحة الإصدارات على جيثب. اتبع خطوات المعالج على سطح مكتب ويندوز لإتمام التثبيت.",
+        "limitations": "الانضمام إلى غرفة لا يمنح تلقائياً صلاحيات التحكم عن بعد حيث يجب إدارة الأذن والاقتران صراحةً. تعتمد الاتصالات على تقنية WebRTC مع استخدام خوادم الوساطة عند الحاجة."
+      }
+    }
+  },
+  {
+    "id": "astudentinearth/darkwrite",
+    "slug": "darkwrite",
+    "name": "darkwrite",
+    "description": "Notes as it should have been. Built for people who just want to write, without nonsense.",
+    "stars": 326,
+    "last_release": "2026-11-21T19:59:29Z",
+    "last_push": "2026-12-01T01:15:02Z",
+    "license": "MPL-2.0",
+    "assets": [
+      "Darkwrite-Installer.dmg",
+      "Darkwrite-Installer.exe",
+      "Darkwrite.AppImage",
+      "Darkwrite.deb"
+    ],
+    "repo_url": "https://github.com/astudentinearth/darkwrite",
+    "release_url": "https://github.com/astudentinearth/darkwrite/releases/tag/v1.3.2-beta.1",
+    "topics": [
+      "cross-platform",
+      "css",
+      "editor",
+      "electron",
+      "javascript",
+      "linux",
+      "linux-app",
+      "macos",
+      "notes-app",
+      "notion-alternative",
+      "productivity",
+      "todo",
+      "todo-app",
+      "typescript",
+      "windows"
+    ],
+    "category": "Productivity",
+    "score": 55.759,
+    "trends": [],
+    "selected_date": "2026-12-01",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "dev",
+    "logo_url": "https://raw.githubusercontent.com/astudentinearth/darkwrite/dev/res/icons/darkwrite_icon.svg",
+    "copy": {
+      "en": {
+        "title": "darkwrite Download & Desktop Guide | NEXDO",
+        "meta_description": "Download darkwrite for desktop. An offline productivity note-taking tool with formatting, themes, and local storage. Get the official installer.",
+        "keyword": "darkwrite desktop app",
+        "summary": "darkwrite is a productivity note-taking application designed for offline use without tracking, ads, subscriptions, or forced AI features. It offers a rich editor supporting headings, lists, tables, code blocks, file links, and customizable themes, fonts, and icons. All user notes remain stored locally on the host device.",
+        "benefits": "Users can write completely offline with local storage and full data export capabilities to prevent vendor lock-in. The software provides deep customization options for fonts, themes, icons, and note styling without external data collection.",
+        "install": "Visit the official GitHub releases page to find the appropriate desktop package for your operating system. Download the matching installer or executable directly from the repository assets.",
+        "limitations": "Releases up to v1.3.2-beta.1 fall under prior GNU AGPLv3 terms, while newer code follows the MPL-2.0 license. This application is currently distributed as a beta release."
+      },
+      "fr": {
+        "title": "darkwrite Guide et Téléchargement Bureau | NEXDO",
+        "meta_description": "Téléchargez darkwrite pour bureau. Un outil de prise de notes hors ligne avec formatage et stockage local. Obtenez l'installeur officiel.",
+        "keyword": "darkwrite application bureau",
+        "summary": "darkwrite est une application de productivité pour la prise de notes conçue pour un usage hors ligne, sans suivi, sans publicité, sans abonnement ni intelligence artificielle forcée. Elle propose un éditeur riche prenant en charge les en-têtes, les listes, les tableaux, les blocs de code et des thèmes personnalisables. Toutes les notes des utilisateurs sont conservées localement sur l'appareil.",
+        "benefits": "Les utilisateurs peuvent rédiger leurs notes entièrement hors ligne avec un stockage local et des options d'exportation de données pour éviter l'enfermement propriétaire. Le logiciel offre des possibilités de personnalisation des polices et des thèmes sans collecte de données externes.",
+        "install": "Visitez la page officielle des versions sur GitHub pour trouver le paquet de bureau adapté à votre système d'exploitation. Téléchargez le programme d'installation correspondant directement depuis les ressources du dépôt.",
+        "limitations": "Les versions jusqu'à v1.3.2-beta.1 sont soumises aux conditions de la licence GNU AGPLv3, tandis que le code récent suit la licence MPL-2.0. Cette application est actuellement distribuée en version bêta."
+      },
+      "ar": {
+        "title": "darkwrite تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل darkwrite لسطح المكتب. أداة إنتاجية لتدوين الملاحظات بدون اتصال بالإنترنت مع دعم التنسيق والتخزين المحلي. احصل على المثبت الرسمي.",
+        "keyword": "تطبيق darkwrite لسطح المكتب",
+        "summary": "تطبيق darkwrite هو أداة إنتاجية لتدوين الملاحظات مصممة للاستخدام بدون اتصال بالإنترنت دون تتبع أو إعلانات أو اشتراكات أو ميزات ذكاء اصطناعي إجبارية. يوفّر محرراً غنياً يدعم العناوين، والقوائم، والجداول، وكتل التعليمات البرمجية، وتخصيص المظهر والخطوط. يتم تخزين جميع ملاحظات المستخدم محلياً على الجهاز.",
+        "benefits": "يمكن للمستخدمين الكتابة دون اتصال بالكامل مع تخزين محلي وإمكانيات كاملة لتصدير البيانات لمنع تقييد الخيارات. يوفر البرنامج خيارات تخصيص عميقة للخطوط والسمات والأيقونات دون جمع أي بيانات خارجية.",
+        "install": "تفضل بزيارة صفحة الإصدارات الرسمية على جيثب للعثور على حزمة سطح المكتب المناسبة لنظام تشغيلك. قم بتنزيل مثبت التطبيق أو الملف التنفيذي مباشرة من ملفات المستودع.",
+        "limitations": "تخضع الإصدارات حتى الإصدار v1.3.2-beta.1 لشروط ترخيص GNU AGPLv3 السابقة، بينما تتبع الرموز الأحدث ترخيص MPL-2.0. يتم توزيع هذا التطبيق حالياً كإصدار تجريبي."
+      }
+    }
+  },
+  {
+    "id": "Duecki1/CalibRaw",
+    "slug": "calibraw",
+    "name": "CalibRaw",
+    "description": "Free, open-source RAW editor for Linux, Android, Windows and macOS. GPU-accelerated, non-destructive, with masks, HDR merge and local AI.",
+    "stars": 369,
+    "last_release": "2026-11-19T17:15:12Z",
+    "last_push": "2026-11-30T16:58:00Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "CalibRaw-aarch64.AppImage",
+      "CalibRaw-amd64.deb",
+      "CalibRaw-arm64.deb",
+      "CalibRaw-windows-arm64-setup.exe",
+      "CalibRaw-windows-x86_64-setup.exe",
+      "CalibRaw-x86_64.AppImage"
+    ],
+    "repo_url": "https://github.com/Duecki1/CalibRaw",
+    "release_url": "https://github.com/Duecki1/CalibRaw/releases/tag/v1.5.1",
+    "topics": [
+      "android",
+      "android-app",
+      "editing",
+      "egui",
+      "foss",
+      "gpu",
+      "gpu-acceleration",
+      "image-processing",
+      "linux",
+      "macos",
+      "masks",
+      "photo-editing",
+      "photo-editor",
+      "photo-management",
+      "photography",
+      "raw",
+      "raw-editor",
+      "rust",
+      "wgpu",
+      "windows"
+    ],
+    "category": "Creative",
+    "score": 54.054,
+    "trends": [],
+    "selected_date": "2026-12-01",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/Duecki1/CalibRaw/main/packaging/icons/calibraw.svg",
+    "copy": {
+      "en": {
+        "title": "CalibRaw Download & Desktop Guide | NEXDO",
+        "meta_description": "Download CalibRaw, a free and open-source GPU-accelerated RAW photo editor for Linux, Windows, and macOS with non-destructive workflows.",
+        "keyword": "CalibRaw desktop download",
+        "summary": "CalibRaw is a free, open-source RAW photo editor designed for Linux, Windows, and macOS systems. It features a non-destructive, GPU-accelerated processing pipeline with local AI tools, masking capabilities, and HDR merging. The application operates entirely offline without requiring user accounts or subscriptions.",
+        "benefits": "Users can edit RAW image files using sliders, tone curves, and color grading panels while performing local AI tasks like subject masking and denoising. The software processes images natively on the device via Vulkan, Direct3D 12, or Metal graphics backends.",
+        "install": "Obtain the installation files from the official GitHub releases page or repository. Choose the appropriate format such as the Windows setup executable or Linux AppImage package for your specific hardware architecture.",
+        "limitations": "Requires a compatible GPU supporting Vulkan, Direct3D 12, or Metal; systems lacking these APIs will fall back to slow software rendering or display an unsupported graphics driver notice."
+      },
+      "fr": {
+        "title": "CalibRaw Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez CalibRaw, un éditeur RAW open source accéléré par GPU pour Linux, Windows et macOS, avec des outils de masquage local.",
+        "keyword": "télécharger CalibRaw bureau",
+        "summary": "CalibRaw est un éditeur de photos RAW gratuit et open source compatible avec Linux, Windows et macOS. Il propose un flux de développement non destructif accéléré par processeur graphique, incluant des masques IA locaux et une fusion HDR. L'ensemble s'exécute localement sur l'appareil sans abonnement ni compte utilisateur.",
+        "benefits": "L'application permet d'ajuster la lumière, les courbes de tonalité et la colorimétrie tout en exploitant des outils d'intelligence artificielle locaux. Le traitement s'appuie directement sur les moteurs graphiques Vulkan, Direct3D 12 ou Metal de l'appareil.",
+        "install": "Récupérez les fichiers d'installation depuis la page officielle des versions GitHub. Sélectionnez l'exécutable d'installation pour Windows ou le paquet AppImage adapté à votre architecture Linux.",
+        "limitations": "Nécessite un processeur graphique compatible Vulkan, Direct3D 12 ou Metal, sous peine de basculer sur un rendu logiciel lent ou d'afficher un message d'incompatibilité."
+      },
+      "ar": {
+        "title": "CalibRaw تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل CalibRaw، وهو محرر صور RAW مجاني ومفتوح المصدر مع تسريع معالج الرسومات لأنظمة لينكس ويندوز وماك.",
+        "keyword": "تنزيل برنامج CalibRaw",
+        "summary": "كاليب رو (CalibRaw) هو محرر صور بصيغة RAW مجاني ومفتوح المصدر لأنظمة لينكس وويندوز وماك. يوفر مساحة عمل غير متلفة مع تسريع بمعالج الرسومات وأدوات ذكاء اصطناعي محلية وميزات دمج HDR. يعمل التطبيق محلياً على جهازك بالكامل دون الحاجة إلى حساب أو اشتراك.",
+        "benefits": "يتيح للمستخدمين تعديل ملفات الصور باستخدام المنحنيات ومؤشرات الألوان وإجراء مهام الذكاء الاصطناعي المحلية مثل عزل الأجسام وتقليل التشويش. تتم معالجة الرسومات مباشرة عبر واجهات برمجة التطبيقات المتوافقة مثل Vulkan أو Direct3D 12 أو Metal.",
+        "install": "احصل على ملفات التثبيت من صفحة الإصدارات الرسمية على غيت هب. اختر حزمة التثبيت الملائمة لنظام التشغيل الخاص بك سواء كان ويندوز أو حزم لينكس المتوافقة.",
+        "limitations": "يتطلب بطاقة رسومات تدعم Vulkan أو Direct3D 12 أو Metal، وإلا فسوف يعتمد النظام على المعالجة البرمجية البطيئة أو يعرض إشعار عدم دعم المشغل."
+      }
+    }
+  },
+  {
+    "id": "getreu/tp-note",
+    "slug": "tp-note",
+    "name": "tp-note",
+    "description": "Tp-Note: File-Centric Markdown Note-Taking (Gitlab mirror)",
+    "stars": 145,
+    "last_release": "2026-11-23T20:50:40Z",
+    "last_push": "2026-11-30T19:24:35Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "tpnote-1.27.6-x64.msi",
+      "tpnote_1.27.6_amd64.deb"
+    ],
+    "repo_url": "https://github.com/getreu/tp-note",
+    "release_url": "https://github.com/getreu/tp-note/releases/tag/v1.27.6",
+    "topics": [
+      "markdown",
+      "note-taking",
+      "rust",
+      "rust-lang",
+      "template-engine"
+    ],
+    "category": "Productivity",
+    "score": 53.586,
+    "trends": [],
+    "selected_date": "2026-12-01",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/getreu/tp-note/master/assets/tpnote.svg",
+    "copy": {
+      "en": {
+        "title": "tp-note Download & Desktop Guide | NEXDO",
+        "meta_description": "Download tp-note, a file-centric Markdown note-taking tool for desktop. Read official installation steps, features, and use cases.",
+        "keyword": "tp-note download",
+        "summary": "Tp-Note is a file-centric Markdown note-taking tool written in Rust designed for desktop and console environments. It captures clipboard content or HTML into template-driven Markdown files with synchronized filenames without using a database. Users can view and manage plain Markdown files through an internal web server and text editor.",
+        "benefits": "It provides clipboard integration to quickly save and edit content as organized note files. The template system and metadata automation keep filenames and YAML headers synchronized.",
+        "install": "Visit the official GitHub releases page to download the appropriate precompiled binary for your system. Locate the official installation assets such as tpnote-1.27.6-x64.msi or tpnote_1.27.6_amd64.deb from the repository.",
+        "limitations": "Notes rely entirely on local file storage and synchronized filenames, which requires careful manual directory organization. An AI has not tested this software, so consult the user manual for proper configuration."
+      },
+      "fr": {
+        "title": "Guide de téléchargement tp-note | NEXDO",
+        "meta_description": "Téléchargez tp-note, un outil de prise de notes Markdown centré sur les fichiers pour bureau. Consultez les étapes d'installation et fonctionnalités.",
+        "keyword": "tp-note telecharger",
+        "summary": "Tp-Note est un outil de prise de notes Markdown centré sur les fichiers, conçu pour les environnements de bureau et console. Il capture le contenu du presse-papiers pour créer des fichiers Markdown pilotés par des modèles avec des noms synchronisés, sans base de données. Les utilisateurs peuvent gérer et afficher des fichiers Markdown locaux via un navigateur web et un éditeur de texte.",
+        "benefits": "Il offre une intégration du presse-papiers pour enregistrer rapidement des informations sous forme de notes structurées. L'automatisation des métadonnées maintient les en-têtes et les noms de fichiers synchronisés.",
+        "install": "Accédez à la page officielle des versions sur GitHub pour télécharger le fichier binaire précompilé adapté à votre système. Récupérez les composants officiels tels que tpnote-1.27.6-x64.msi ou tpnote_1.27.6_amd64.deb depuis le dépôt.",
+        "limitations": "L'application repose entièrement sur le stockage de fichiers locaux, ce qui nécessite une organisation rigoureuse des répertoires. Ce logiciel n'a pas été testé par une IA."
+      },
+      "ar": {
+        "title": "تنزيل تطبيق tp-note ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل tp-note، أداة تدوين ملاحظات بلغة ماركداون لسطح المكتب. تعرف على خطوات التثبيت الرسمية والميزات واستخداماتها.",
+        "keyword": "تنزيل tp-note",
+        "summary": "تطبيق Tp-Note هو أداة لتدوين الملاحظات بلغة ماركداون تعتمد على الملفات، مصممة لبيئات سطح المكتب وحدة الأوامر. تلتقط الأداة محتوى الحافظة لإنشاء ملفات ماركداون مدعومة بقوالب مع أسماء ملفات متزامنة دون الحاجة لقاعدة بيانات. تتيح الأداة للمستخدمين عرض وإدارة ملفات ماركداون المحلية عبر خادم ويب محرر للنصوص.",
+        "benefits": "يوفر التطبيق تكاملاً مع الحافظة لحفظ محتوى النصوص بسرعة كملفات ملاحظات منظمة. يضمن نظام القوالب الأوتوماتيكي مزامنة أسماء الملفات مع رؤوس البيانات الوصفية.",
+        "install": "قم بزيارة صفحة الإصدارات الرسمية على جيثب لتنزيل الملف الثنائي المناسب لنظام تشغيلك. اختر حزم التثبيت الرسمية مثل tpnote-1.27.6-x64.msi أو tpnote_1.27.6_amd64.deb من المستودع.",
+        "limitations": "يعتمد البرنامج تماماً على تخزين الملفات محلياً، مما يتطلب تنظيماً دقيقاً للمجلدات من قبل المستخدم. لم يتم اختبار هذا البرنامج بواسطة الذكاء الاصطناعي."
+      }
+    }
+  },
+  {
+    "id": "freedomofpress/dangerzone",
+    "slug": "dangerzone",
+    "name": "dangerzone",
+    "description": "Take potentially dangerous PDFs, office documents, or images and convert them to safe PDFs",
+    "stars": 5860,
+    "last_release": "2026-10-22T18:48:41Z",
+    "last_push": "2026-11-30T12:50:49Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "Dangerzone-0.11.1-arm64.dmg",
+      "Dangerzone-0.11.1-i686.dmg",
+      "Dangerzone-0.11.1.msi"
+    ],
+    "repo_url": "https://github.com/freedomofpress/dangerzone",
+    "release_url": "https://github.com/freedomofpress/dangerzone/releases/tag/v0.11.1",
+    "topics": [],
+    "category": "Utilities",
+    "score": 47.715,
+    "trends": [],
+    "selected_date": "2026-12-01",
+    "discovery_source": "Homebrew Casks",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/freedomofpress/dangerzone/main/share/icon.png",
+    "copy": {
+      "en": {
+        "title": "Dangerzone Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Dangerzone to convert potentially untrusted PDFs, office documents, and images into safe PDFs using isolated sandboxing techniques.",
+        "keyword": "Dangerzone desktop utility",
+        "summary": "Dangerzone is a desktop utility designed to process potentially untrusted documents such as email attachments, PDFs, office files, and images. It functions by converting these input files into a safe PDF format through an isolated sandbox process. Specifically, the software renders the document into raw pixel data of RGB color values inside the sandbox, then rebuilds a fresh PDF outside of it.",
+        "benefits": "Provides an automated sandboxing process to handle untrusted files. Converts complex documents and images into sanitized PDF outputs.",
+        "install": "Retrieve the official installer assets from the verified GitHub repository release page. Run the provided installation package according to your operating system requirements.",
+        "limitations": "Requires careful adherence to system documentation for proper setup. Processing involves multiple conversion steps which may affect handling speed."
+      },
+      "fr": {
+        "title": "Dangerzone Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez Dangerzone pour convertir des PDF, documents et images potentiellement non sécurisés en PDF sûrs grâce à un bac à sable isolé.",
+        "keyword": "utilitaire bureau Dangerzone",
+        "summary": "Dangerzone est un utilitaire de bureau conçu pour traiter des documents potentiellement non vérifiés tels que des pièces jointes, des PDF, des fichiers bureautiques et des images. Il fonctionne en convertissant ces fichiers d'entrée en un format PDF sécurisé via un processus d'isolation en bac à sable. Le logiciel convertit le document en données de pixels brutes composées de valeurs de couleur RGB dans le bac à sable, puis reconstitue un nouveau PDF à l'extérieur de celui-ci.",
+        "benefits": "Offre un processus automatisé de bac à sable pour traiter les fichiers non vérifiés. Convertit des documents et des images complexes en fichiers PDF aseptisés.",
+        "install": "Récupérez les fichiers d'installation officiels depuis la page de version du dépôt GitHub vérifié. Exécutez le paquet d'installation fourni en suivant les exigences de votre système d'exploitation.",
+        "limitations": "Nécessite le respect attentif de la documentation système pour une configuration correcte. Le traitement implique de multiples étapes de conversion qui peuvent influer sur la vitesse d'exécution."
+      },
+      "ar": {
+        "title": "تحميل برنامج Dangerzone ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج Dangerzone لتحويل ملفات PDF والمستندات والصور غير الموثوقة المحتملة إلى ملفات PDF آمنة باستخدام تقنيات العزل.",
+        "keyword": "أداة سطح المكتب Dangerzone",
+        "summary": "Dangerzone هي أداة لسطح المكتب مصممة لمعالجة المستندات التي قد تكون غير موثوقة مثل مرفقات البريد الإلكتروني وملفات PDF ومستندات المكتب والصور. تعمل الأداة عن طريق تحويل هذه الملفات إلى تنسيق PDF آمن من خلال عملية عزل بيئية. يقوم البرنامج بتحويل المستند إلى بيانات بكسل خام لألوان RGB داخل بيئة معزولة، ثم يعيد بناء ملف PDF جديد خارجها.",
+        "benefits": "يوفر عملية عزل آلية للتعامل مع الملفات غير الموثوقة. يحول المستندات والصور المعقدة إلى مخرجات PDF معقمة.",
+        "install": "احصل على حزم التثبيت الرسمية من صفحة الإصدارات في مستودع GitHub المتحقق منه. قم بتشغيل حزمة التثبيت المقدمة وفقًا لمتطلبات نظام التشغيل الخاص بك.",
+        "limitations": "يتطلب التزاماً دقيقاً بوثائق النظام للإعداد السليم. تتضمن المعالجة خطوات تحويل متعددة قد تؤثر على سرعة الأداء."
+      }
+    }
+  },
+  {
+    "id": "westpoint-io/mimik",
+    "slug": "mimik",
+    "name": "mimik",
+    "description": "🎬 A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots 📖",
+    "stars": 1963,
+    "last_release": "2026-11-05T17:02:38Z",
+    "last_push": "2026-12-01T02:58:17Z",
+    "license": "MIT",
+    "assets": [
+      "Mimik-1.2.0-amd64.deb",
+      "Mimik-1.2.0-x86_64.AppImage",
+      "Mimik-1.2.0-x86_64.rpm",
+      "Mimik-1.2.0.exe"
+    ],
+    "repo_url": "https://github.com/westpoint-io/mimik",
+    "release_url": "https://github.com/westpoint-io/mimik/releases/tag/desktop-v1.2.0",
+    "topics": [
+      "browser-extension",
+      "chrome-extension",
+      "documentation",
+      "firefox-extension",
+      "guide-generator",
+      "local-first",
+      "manifest-v3",
+      "privacy-first",
+      "productivity",
+      "react",
+      "screenshot",
+      "step-by-step-guide",
+      "tutorial",
+      "typescript",
+      "workflow",
+      "wxt"
+    ],
+    "category": "Security",
+    "score": 45.715,
+    "trends": [],
+    "selected_date": "2026-12-01",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "dev",
+    "logo_url": "https://raw.githubusercontent.com/westpoint-io/mimik/dev/apps/extension/public/icon.svg",
+    "copy": {
+      "en": {
+        "title": "mimik Download & Desktop Guide | NEXDO",
+        "meta_description": "Download mimik for desktop to capture browser workflows into annotated step-by-step guides locally. Read the installation and limitations guide.",
+        "keyword": "mimik desktop app",
+        "summary": "Mimik is a browser extension and desktop application designed to turn clicks and browser workflows into step-by-step guides with annotated screenshots. Operating locally with an MIT license, it automatically records clicks, form inputs, keyboard shortcuts, and page navigations. Users can optionally narrate, edit guides, use smart blur for sensitive data, and export the final documentation.",
+        "benefits": "Automatically captures browser actions into structured guides with highlighted screenshots without requiring an account or cloud storage. Offers local operation, manual and smart blurring options, and multi-format export capabilities.",
+        "install": "Visit the official GitHub repository releases page to download the appropriate installer for your desktop environment, such as the .exe, .deb, .rpm, or .AppImage files. Ensure you verify the downloaded file from the verified publisher repository before execution.",
+        "limitations": "Smart blur scans text nodes and input values in the top frame, meaning content inside iframes or cross-origin frames is skipped entirely and must be checked manually."
+      },
+      "fr": {
+        "title": "Télécharger mimik et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez l'application de bureau mimik pour capturer des flux de travail en guides étape par étape avec captures d'écran. Consultez le guide d'installation.",
+        "keyword": "application de bureau mimik",
+        "summary": "Mimik est une extension de navigateur et une application de bureau qui transforme les flux de travail en guides étape par étape accompagnés de captures d'écran annotées. Fonctionnant entièrement en local sous licence MIT, l'application enregistre automatiquement les clics, les saisies et les navigations pour générer des documentations partageables.",
+        "benefits": "Convertit automatiquement les actions du navigateur en guides structurés avec des captures d'écran annotées, le tout localement sans compte requis. Fournit des outils de floutage intelligent et des options d'exportation multiples.",
+        "install": "Accédez à la page des versions du dépôt GitHub officiel pour télécharger l'installateur de bureau adapté à votre système, tel que .exe, .deb, .rpm ou .AppImage. Téléchargez uniquement à partir de la source officielle du fournisseur.",
+        "limitations": "Le floutage intelligent ignore le contenu situé à l'intérieur des iframes ou des cadres inter-origines, ce qui nécessite une vérification manuelle de chaque capture."
+      },
+      "ar": {
+        "title": "تحميل برنامج mimik ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل تطبيق سطح المكتب mimik لالتقاط خطوات المتصفح وتحويلها إلى أدلة مصورة محلياً. اقرأ متطلبات التثبيت والقيود.",
+        "keyword": "تطبيق سطح المكتب mimik",
+        "summary": "ميميك هو امتداد للمتصفح وتطبيق سطح مكتب يتيح تحويل خطوات تصفح الويب إلى أدلة مشروحة مع لقطات شاشة محددة. يعمل محلياً بالكامل بموجب ترخيص MIT، حيث يسجل النقرات، وإدخالات النماذج، والاختصارات لتوليد أدلة واضحة دون الحاجة لحساب أو سحابة.",
+        "benefits": "يحول إجراءات المتصفح تلقائياً إلى أدلة منظمة مع لقطات شاشة بارزة دون تخزين سحابي أو حساب إلزامي. يوفر ميزات التعتيم الذكي للمعلومات الحساسة وخيارات تصدير متعددة.",
+        "install": "تفضل بزيارة صفحة الإصدارات الرسمية في مستودع GitHub لتنزيل ملف التثبيت المناسب لبيئة سطح المكتب لديك، مثل ملفات .exe أو .deb أو .rpm أو .AppImage. احرص على التحميل حصرياً من المصدر الرسمي المعتمد للمرشح.",
+        "limitations": "خاصية التعتيم الذكي لا تغطي المحتوى الموجود داخل الإطارات الفرعية (iframes)، مما يتطلب مراجعة يدوية لضمان خلو لقطات الشاشة من البيانات الحساسة."
+      }
+    }
+  },
+  {
+    "id": "nashaofu/shell360",
+    "slug": "shell360",
+    "name": "shell360",
+    "description": "Shell360 is a cross-platform SSH and SFTP client.",
+    "stars": 1162,
+    "last_release": "2026-11-06T02:37:34Z",
+    "last_push": "2026-11-21T12:30:16Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "Shell360-0.2.8-1.x86_64.rpm",
+      "Shell360_0.2.8_aarch64.dmg",
+      "Shell360_0.2.8_amd64.AppImage",
+      "Shell360_0.2.8_amd64.deb",
+      "Shell360_0.2.8_arm64-setup-webview.exe",
+      "Shell360_0.2.8_arm64-setup.exe",
+      "Shell360_0.2.8_x64-setup-webview.exe",
+      "Shell360_0.2.8_x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/nashaofu/shell360",
+    "release_url": "https://github.com/nashaofu/shell360/releases/tag/v0.2.8",
+    "topics": [
+      "cross-platform",
+      "rust",
+      "sftp",
+      "ssh",
+      "ssh-client",
+      "tauri",
+      "tauri-app"
+    ],
+    "category": "Utilities",
+    "score": 44.382,
+    "trends": [],
+    "selected_date": "2026-12-01",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/nashaofu/shell360/master/ios/shell360/Assets.xcassets/AppIcon.appiconset/logo.png",
+    "copy": {
+      "en": {
+        "title": "Shell360 Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Shell360, a cross-platform SSH and SFTP client. Review desktop installation steps via official GitHub, package managers, and system constraints.",
+        "keyword": "Shell360 download",
+        "summary": "Shell360 is a cross-platform SSH and SFTP client designed for remote development, server management, and secure file transfer. It provides tools for authentication, port forwarding, and file management across multiple operating systems. Users can manage connections with support for custom themes and configuration synchronization.",
+        "benefits": "It supports multiple authentication methods including public keys, certificates, and multi-factor authentication. Users can also utilize built-in SFTP file management and local, remote, or dynamic port forwarding.",
+        "install": "Download the latest version from the official GitHub releases page or use package managers like winget install nashaofu.shell360 on Windows or brew install --cask shell360 on macOS. Verify platform compatibility before executing setup binaries.",
+        "limitations": "Ensure proper configuration of SSH keys and network permissions to avoid connection failures. Review the GNU General Public License v3.0 terms regarding usage constraints."
+      },
+      "fr": {
+        "title": "Télécharger Shell360 et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez Shell360, un client SSH et SFTP multiplateforme. Consultez les étapes d'installation de bureau via GitHub et les gestionnaires de paquets.",
+        "keyword": "télécharger Shell360",
+        "summary": "Shell360 est un client SSH et SFTP multiplateforme conçu pour le développement à distance, la gestion de serveurs et le transfert de fichiers sécurisé. L'application offre des fonctionnalités d'authentification, de transfert de port et de gestion de fichiers. Elle permet aux utilisateurs de synchroniser des configurations sur différents systèmes d'exploitation.",
+        "benefits": "Il prend en charge plusieurs méthodes d'authentification, y compris les clés publiques et l'authentification multifacteur. Il intègre également des capacités de gestion de fichiers SFTP et de transfert de port.",
+        "install": "Téléchargez la dernière version depuis la page officielle des versions GitHub ou utilisez des gestionnaires de paquets comme winget install nashaofu.shell360 sur Windows. Vérifiez la compatibilité des binaires avec votre système d'exploitation.",
+        "limitations": "Vérifiez la configuration de vos clés SSH et des autorisations réseau pour prévenir les échecs de connexion. Consultez les conditions de la licence GPL-3.0."
+      },
+      "ar": {
+        "title": "تنزيل Shell360 ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Shell360، وهو عميل SSH وSFTP متعدد المنصات. مراجعة خطوات التثبيت عبر مستودع GitHub الرسمي ومديرات الحزم.",
+        "keyword": "تنزيل Shell360",
+        "summary": "برنامج Shell360 هو عميل SSH وSFTP متعدد المنصات مصمم للتطوير عن بعد، وإدارة الخوادم، ونقل الملفات بشكل آمن. يوفر أدوات للمصادقة وتوجيه المنافذ وإدارة الملفات عبر أنظمة تشغيل مختلفة. يمكن للمستخدمين إدارة الاتصالات مع دعم الثيمات المخصصة ومزامنة الإعدادات.",
+        "benefits": "يدعم طرق مصادقة متعددة بما في ذلك المفاتيح العامة والمصادقة متعددة العوامل. كما يوفر إمكانية إدارة ملفات SFTP المدمجة وتوجيه المنافذ.",
+        "install": "قم بتنزيل أحدث إصدار من صفحة إصدارات GitHub الرسمية أو استخدم مدير الحزم winget install nashaofu.shell360 على نظام ويندوز. تأكد من توافق الملفات الثنائية مع جهازك قبل التشغيل.",
+        "limitations": "تأكد من تكوين مفاتيح SSH وامتيازات الشبكة بشكل صحيح لتجنب أخطاء الاتصال. راجع شروط ترخيص GNU General Public License v3.0 لمعقيود الاستخدام."
+      }
+    }
+  },
+  {
+    "id": "joshuar/go-hass-agent",
+    "slug": "go-hass-agent",
+    "name": "go-hass-agent",
+    "description": "A Home Assistant, native app for desktop/laptop devices.",
+    "stars": 607,
+    "last_release": "2026-11-08T23:28:59Z",
+    "last_push": "2026-11-28T04:21:10Z",
+    "license": "MIT",
+    "assets": [
+      "go-hass-agent-14.19.0-1.aarch64.rpm",
+      "go-hass-agent-14.19.0-1.armv6.rpm",
+      "go-hass-agent-14.19.0-1.armv7.rpm",
+      "go-hass-agent-14.19.0-1.x86_64.rpm",
+      "go-hass-agent_14.19.0_amd64.deb",
+      "go-hass-agent_14.19.0_arm64.deb",
+      "go-hass-agent_14.19.0_armv6.deb",
+      "go-hass-agent_14.19.0_armv7.deb"
+    ],
+    "repo_url": "https://github.com/joshuar/go-hass-agent",
+    "release_url": "https://github.com/joshuar/go-hass-agent/releases/tag/v14.19.0",
+    "topics": [
+      "automation",
+      "go",
+      "golang-app",
+      "hass",
+      "home-assistant",
+      "home-automation",
+      "linux-app",
+      "monitoring-tool",
+      "mqtt",
+      "scripting"
+    ],
+    "category": "Utilities",
+    "score": 44.498,
+    "trends": [],
+    "selected_date": "2026-12-01",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/joshuar/go-hass-agent/main/web/content/go-hass-agent.png",
+    "copy": {
+      "en": {
+        "title": "go-hass-agent Download & Desktop Guide | NEXDO",
+        "meta_description": "Download go-hass-agent to integrate desktop and laptop devices with Home Assistant. Review installation steps, open-source license, and system requirements.",
+        "keyword": "go-hass-agent",
+        "summary": "go-hass-agent is a native application designed for desktop and laptop devices to integrate with Home Assistant. It exposes sensors, controls, and events directly from the host device into your Home Assistant environment. The software is released under an MIT license and is maintained via its official GitHub repository.",
+        "benefits": "Enables direct integration between desktop computers and a Home Assistant setup. Exposes various host sensors, controls, and system events for monitoring purposes.",
+        "install": "Obtain the installation packages from the official GitHub releases page. Select the appropriate package format, such as .deb or .rpm, matching your system architecture.",
+        "limitations": "Ensure you verify compatibility with your specific Linux distribution and architecture before applying packages. Manual configuration may be required for optimal setup."
+      },
+      "fr": {
+        "title": "Télécharger go-hass-agent et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez go-hass-agent pour intégrer des ordinateurs de bureau et portables à Home Assistant. Consultez les étapes d'installation et la licence.",
+        "keyword": "go-hass-agent",
+        "summary": "go-hass-agent est une application native conçue pour les ordinateurs de bureau et portables afin de s'intégrer à Home Assistant. Elle expose des capteurs, des contrôles et des événements directement depuis l'appareil hôte vers votre environnement Home Assistant. Le logiciel est distribué sous licence MIT et géré via son dépôt GitHub officiel.",
+        "benefits": "Permet une intégration directe entre les ordinateurs de bureau et une installation Home Assistant. Expose divers capteurs hôtes, contrôles et événements système à des fins de surveillance.",
+        "install": "Téléchargez les paquets d'installation depuis la page officielle des versions sur GitHub. Sélectionnez le format de paquet approprié, tel que .deb ou .rpm, correspondant à votre architecture système.",
+        "limitations": "Assurez-vous de vérifier la compatibilité avec votre distribution Linux et votre architecture avant d'appliquer les paquets."
+      },
+      "ar": {
+        "title": "تحميل go-hass-agent ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل go-hass-agent لربط أجهزة سطح المكتب والأجهزة المحمولة مع Home Assistant. مراجعة خطوات التثبيت والترخيص.",
+        "keyword": "go-hass-agent",
+        "summary": "تطبيق go-hass-agent هو تطبيق أصلي مخصص لأجهزة سطح المكتب والأجهزة المحمولة للتكامل مع Home Assistant. يقوم بعرض المستشعرات والتحكم والحدث مباشرة من الجهاز المضيف إلى بيئة Home Assistant الخاصة بك. يتم توفير البرنامج تحت رخصة MIT ويتم صيانته عبر مستودع GitHub الرسمي.",
+        "benefits": "يتيح التكامل المباشر بين أجهزة الكمبيوتر المكتبية وإعداد Home Assistant. يعرض مختلف مستشعرات الجهاز المضيف وعناصر التحكم وأحداث النظام لأغراض المراقبة.",
+        "install": "احصل على حزم التثبيت من صفحة الإصدارات الرسمية على GitHub. حدد تنسيق الحزم المناسب، مثل .deb أو .rpm، بما يتوافق مع بنية نظامك.",
+        "limitations": "تأكد من التحقق من التوافق مع توزيعة Linux الخاصة بك وبنيتها قبل تطبيق الحزم."
+      }
+    }
+  },
+  {
+    "id": "moneymanagerex/moneymanagerex",
+    "slug": "moneymanagerex",
+    "name": "moneymanagerex",
+    "description": "Money Manager Ex is an easy to use, money management application built with wxWidgets",
+    "stars": 2299,
+    "last_release": "2026-08-31T15:26:43Z",
+    "last_push": "2026-11-30T04:17:57Z",
+    "license": "GPL-2.0",
+    "assets": [
+      "mmex-1.9.4-Darwin.dmg",
+      "mmex-1.9.4-win32.exe",
+      "mmex-1.9.4-win64.exe",
+      "mmex_1.9.4-Ubuntu.22.04.jammy_amd64.deb",
+      "mmex_1.9.4-Ubuntu.24.04.noble_amd64.deb"
+    ],
+    "repo_url": "https://github.com/moneymanagerex/moneymanagerex",
+    "release_url": "https://github.com/moneymanagerex/moneymanagerex/releases/tag/v1.9.4",
+    "topics": [
+      "budget-manager",
+      "c-plus-plus",
+      "cash-flow",
+      "cmake",
+      "cpp",
+      "cryptocurrency",
+      "data-visualization",
+      "finance",
+      "gui",
+      "linux",
+      "macos",
+      "money",
+      "money-manager",
+      "personal-finance",
+      "qif",
+      "sqlite3",
+      "stock",
+      "windows",
+      "wxwidgets"
+    ],
+    "category": "Utilities",
+    "score": 42.838,
+    "trends": [],
+    "selected_date": "2026-12-01",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/moneymanagerex/moneymanagerex/master/resources/mmexlogo.png",
+    "copy": {
+      "en": {
+        "title": "moneymanagerex Download & Desktop Guide | NEXDO",
+        "meta_description": "Download moneymanagerex for desktop to organize finances, track cash flow, and manage accounts locally using a standard SQLite database.",
+        "keyword": "moneymanagerex desktop",
+        "summary": "moneymanagerex is a free, open-source personal finance application built with wxWidgets. It helps users organize finances, track cash flow, manage checking or savings accounts, and handle budgeting locally. The software utilizes a nonproprietary SQLite database secured with AES.",
+        "benefits": "Tracks multiple account types including checking, credit cards, savings, and investments with nested categories. Generates reports with graphs and charts and supports CSV or QIF data imports.",
+        "install": "Visit the official GitHub repository releases page to select the appropriate installer asset for your operating system. Download the file corresponding to your system environment to set up the application.",
+        "limitations": "Users must manage their own data backups and handle manual file transfers if syncing across multiple devices."
+      },
+      "fr": {
+        "title": "moneymanagerex Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez moneymanagerex pour organiser vos finances personnelles, suivre les flux de trésorerie et gérer vos comptes localement.",
+        "keyword": "moneymanagerex bureau",
+        "summary": "moneymanagerex est une application de finances personnelles libre et open-source conçue avec wxWidgets. Elle aide à organiser les finances, suivre les flux de trésorerie et gérer les comptes bancaires ou d'investissement. Le logiciel utilise une base de données SQLite non propriétaire avec chiffrement AES.",
+        "benefits": "Permet le suivi de comptes multiples et la prise en charge de catégories imbriquées. Fournit des rapports graphiques simples et prend en charge l'importation de fichiers CSV ou QIF.",
+        "install": "Accédez à la page officielle des versions sur le dépôt GitHub pour choisir l'installateur adapté à votre système d'exploitation. Téléchargez le fichier correspondant pour installer l'application.",
+        "limitations": "Les utilisateurs doivent gérer leurs propres sauvegardes de données et effectuer des transferts manuels pour la synchronisation."
+      },
+      "ar": {
+        "title": "تحميل برنامج moneymanagerex ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل moneymanagerex لسطح المكتب لتنظيم الشؤون المالية وتتبع التدفق النقدي وإدارة الحسابات محلياً باستخدام قاعدة بيانات SQLite.",
+        "keyword": "moneymanagerex سطح المكتب",
+        "summary": "moneymanagerex هو تطبيق إدارة أموال شخصي مجاني ومفتوح المصدر مبني باستخدام wxWidgets. يساعد في تنظيم الشؤون المالية وتتبع التدفق النقدي وإدارة حسابات التوفير والاستثمار محلياً. يستخدم البرنامج قاعدة بيانات SQLite غير احتكارية مؤمنة بـ AES.",
+        "benefits": "يتيح تتبع أنواع متعددة من الحسابات المصرفية مع فئات فرعية غير محدودة. يدعم إعداد تقارير الرسوم البيانية البسيطة واستيراد بيانات الملفات بتنسيق CSV أو QIF.",
+        "install": "تفضل بزيارة صفحة الإصدارات الرسمية على مستودع GitHub لاختيار حزمة التثبيت المناسبة لنظام تشغيلك. قم بتنزيل الملف المخصص لبيئة نظامك لبدء استخدام التطبيق.",
+        "limitations": "يجب على المستخدمين إدارة نسخهم الاحتياطية للبيانات بأنفسهم والتعامل مع عمليات النقل اليدوية للملفات."
+      }
+    }
+  },
+  {
+    "id": "feather-wallet/feather",
+    "slug": "feather",
+    "name": "feather",
+    "description": "A free and open-source Monero desktop wallet.",
+    "stars": 649,
+    "last_release": "2026-11-02T10:39:35Z",
+    "last_push": "2026-11-22T16:13:21Z",
+    "license": "BSD-3-Clause",
+    "assets": [
+      "feather-2.9.1-a.AppImage",
+      "feather-2.9.1-arm64.AppImage",
+      "feather-2.9.1-riscv64.AppImage",
+      "feather-2.9.1.AppImage",
+      "FeatherWalletSetup-2.9.1.exe"
+    ],
+    "repo_url": "https://github.com/feather-wallet/feather",
+    "release_url": "https://github.com/feather-wallet/feather/releases/tag/2.9.1",
+    "topics": [],
+    "category": "Utilities",
+    "score": 38.647,
+    "trends": [],
+    "selected_date": "2026-12-01",
+    "discovery_source": "Homebrew Casks",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/feather-wallet/feather/master/src/assets/images/feather.png",
+    "copy": {
+      "en": {
+        "title": "feather Download & Desktop Guide | NEXDO",
+        "meta_description": "Download feather, a free and open-source Monero desktop wallet for Linux, Tails, macOS, and Windows. Read installation and usage guidance.",
+        "keyword": "feather monero wallet",
+        "summary": "Feather is a free and open-source Monero desktop wallet written in C++ using the Qt framework. It functions as a small, fast, and beginner-friendly application while offering advanced features for experienced users. The software runs on modern hardware, virtual machines, and live operating systems.",
+        "benefits": "It comes with sane defaults suitable for most users and can be configured for advanced threat models. The application serves as a testing ground for experimental features and aligns with CLI capabilities.",
+        "install": "You can download Feather from the official release page or website. Review the documentation for setup assistance and verify downloads using GPG.",
+        "limitations": "Users should consult the official repository and documentation for proper configuration, release signing key verification, and troubleshooting support."
+      },
+      "fr": {
+        "title": "feather Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez feather, un portefeuille de bureau Monero gratuit et open-source pour Linux, Tails, macOS et Windows. Consultez le guide d'installation.",
+        "keyword": "portefeuille monero feather",
+        "summary": "Feather est un portefeuille de bureau Monero gratuit et open-source développé en C++ avec le framework Qt. Il est conçu pour être compact, rapide et accessible aux débutants tout en proposant des fonctionnalités avancées pour les utilisateurs expérimentés. L'outil s'exécute sur du matériel moderne, des machines virtuelles et des systèmes d'exploitation live.",
+        "benefits": "Il intègre des configurations par défaut adaptées à la majorité des utilisateurs et peut être ajusté pour des modèles de menaces spécifiques. Il fait également office d'espace de test pour des fonctionnalités expérimentales.",
+        "install": "Vous pouvez télécharger Feather depuis le site officiel ou la page des versions. Il est recommandé de consulter la documentation et de vérifier les téléchargements avec GPG.",
+        "limitations": "Pensez à vérifier la clé de signature des versions et à consulter la documentation officielle pour résoudre d'éventuels problèmes de configuration."
+      },
+      "ar": {
+        "title": "feather تنزيل وفديل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل feather، محفظة سطح مكتب Monero مجانية ومفتوحة المصدر لنظام التشغيل Linux و Tails و macOS و Windows. اقرأ دليل التثبيت.",
+        "keyword": "محفظة feather monero",
+        "summary": "Feather هي محفظة سطح مكتب Monero مجانية ومفتوحة المصدر مكتوبة بلغة C++ باستخدام إطار عمل Qt. تم تصميم التطبيق ليكون صغير الحجم وسريعاً ومناسباً للمبتدئين مع توفير ميزات متقدمة للمستخدمين ذوي الخبرة. تعمل المحفظة بكفاءة على الأجهزة الحديثة والافتراضية وأنظمة التشغيل الحية.",
+        "benefits": "تأتي المحفظة بإعدادات افتراضية مناسبة لمعظم المستخدمين ويمكن تهيئتها لتناسب نماذج التهديدات المختلفة. كما تعد بيئة اختبار للميزات التجريبية التي قد يتم اعتمادها لاحقاً.",
+        "install": "يمكنك تنزيل Feather من صفحة الإصدارات الرسمية أو الموقع الإلكتروني. راجع وثائق المساعدة للتثبيت وتحقق من التنزيلات باستخدام GPG.",
+        "limitations": "يُرجى التحقق من مفتاح توقيع الإصدارات ومراجعة الوثائق الرسمية للحصول على إرشادات الأمان وحل المشكلات المحتملة."
+      }
+    }
   }
 ]
