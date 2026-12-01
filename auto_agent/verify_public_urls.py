@@ -59,3 +59,17 @@ status,_,body=request('/nexdo-missing-page-coverage-test-404/')
 assert status==404,('Expected real 404 status',status)
 assert 'NEXDO · HTTP 404' in body,'Custom 404 asset missing'
 print('LIVE CUSTOM 404 VERIFIED',flush=True)
+
+# The five historical .html aliases must now use permanent canonical redirects.
+from canonical_aliases import HTML_ALIASES
+from bs4 import BeautifulSoup
+for alias in HTML_ALIASES:
+    target=alias.removesuffix('.html')
+    status,headers,_=request(alias)
+    locations_found=re.findall(r'^location:\s*(.+)\r?$',headers,re.I|re.M)
+    assert status==301,(alias,status)
+    assert locations_found and urljoin(BASE,locations_found[-1].strip())==BASE+target,(alias,locations_found)
+    soup=BeautifulSoup(get(target),'html.parser')
+    canon=soup.select('head link[rel="canonical"]')
+    assert len(canon)==1 and canon[0].get('href')==BASE+target and BASE+target in live,target
+    print('LIVE PERMANENT HTML ALIAS:',alias,'->',target,flush=True)

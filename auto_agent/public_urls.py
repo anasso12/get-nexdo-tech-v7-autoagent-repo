@@ -129,6 +129,10 @@ def stage():
     for old,new in sorted(mapping.items()):
         rules.append(f'{old} {new} 301')
         rules.append(f'{old.rstrip("/")} {new} 301')
+    # Exact historical HTML aliases identified in the December 1 coverage export.
+    # Explicit static redirects override Cloudflare's default temporary HTML normalization.
+    from canonical_aliases import permanent_html_aliases
+    rules.extend(permanent_html_aliases(SITE))
     redirects=SITE/'_redirects'
     if redirects.exists():raise RuntimeError('Unexpected existing redirect file; merge rules before deployment')
     if len(rules)>2000:raise RuntimeError('Static redirect budget exceeded; migrate to scalable redirect storage')

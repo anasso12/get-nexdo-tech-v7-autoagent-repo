@@ -21,6 +21,7 @@ on:
       - 'auto_agent/platform_marquee.py'
       - 'site/assets/page-quality.css'
       - 'auto_agent/public_urls.py'
+      - 'auto_agent/canonical_aliases.py'
       - 'auto_agent/coverage_audit.py'
       - 'auto_agent/public-url-map.json'
       - 'auto_agent/verify_public_urls.py'
@@ -158,3 +159,11 @@ jobs:
       - name: Verify updated live page SEO and AdSense ownership
         if: steps.commit.outputs.changed == 'true' || github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         run: bash auto_agent/verify_live_seo.sh
+      - name: Recheck all 72 Search Console technical URLs after deployment
+        run: python auto_agent/search_console_technical.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: post-deploy-coverage-72
+          path: /tmp/nexdo-technical-coverage/
+          if-no-files-found: ignore

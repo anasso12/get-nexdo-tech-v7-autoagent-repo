@@ -1,0 +1,28 @@
+name: NEXDO — AdSense evidence and image rights review
+on:
+  push:
+    paths:
+      - '.github/workflows/adsense-evidence-review.yml'
+      - 'auto_agent/image-rights-evidence.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'beautifulsoup4>=4.12,<5'
+      - name: Produce evidence inventory in disposable checkout (no deployment)
+        run: python auto_agent/adsense_compliance.py --report /tmp/nexdo-adsense-audit.json --rights-csv /tmp/nexdo-image-rights.csv
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nexdo-image-rights-and-adsense-evidence
+          path: |
+            /tmp/nexdo-adsense-audit.json
+            /tmp/nexdo-image-rights.csv
