@@ -53,3 +53,9 @@ for prefix in ('/mobile/apps/','/games/apps/','/fr/mobile/apps/','/ar/games/apps
 css=get('/assets/nexdo-design-system.css')
 assert 'V21: seamless mobile header' in css,'New mobile header CSS not deployed'
 print('LIVE header CSS and all staged sitemap entries verified',flush=True)
+
+# A missing URL must return a true 404, never a soft-404 homepage or offer.
+status,_,body=request('/nexdo-missing-page-coverage-test-404/')
+assert status==404,('Expected real 404 status',status)
+assert 'NEXDO · HTTP 404' in body,'Custom 404 asset missing'
+print('LIVE CUSTOM 404 VERIFIED',flush=True)

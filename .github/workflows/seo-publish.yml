@@ -21,6 +21,7 @@ on:
       - 'auto_agent/platform_marquee.py'
       - 'site/assets/page-quality.css'
       - 'auto_agent/public_urls.py'
+      - 'auto_agent/coverage_audit.py'
       - 'auto_agent/public-url-map.json'
       - 'auto_agent/verify_public_urls.py'
       - '.github/workflows/seo-publish.yml'
@@ -49,7 +50,7 @@ jobs:
         with:
           node-version: '22'
       - name: Compile deployment and logo generators
-        run: python -m py_compile auto_agent/public_urls.py auto_agent/platform_marquee.py auto_agent/social_previews.py
+        run: python -m py_compile auto_agent/public_urls.py auto_agent/platform_marquee.py auto_agent/social_previews.py auto_agent/coverage_audit.py
       - name: Install HTML parser
         run: python -m pip install beautifulsoup4
       - name: Refresh checkout after other publishers finish

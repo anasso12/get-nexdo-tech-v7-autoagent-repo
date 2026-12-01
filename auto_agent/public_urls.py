@@ -174,6 +174,9 @@ def stage():
     prepare_first_paint()
     from social_previews import run as prepare_social_previews
     prepare_social_previews(SITE)
+    # Stage only: never feed error pages into source content generators.
+    from coverage_audit import stage_coverage_repairs
+    stage_coverage_repairs(SITE,mapping)
     print('Sitemap includes every staged localized route:',len(mapping))
     print(f'SEO URL staging complete: {len(mapping)} localized routes; {len(rules)} permanent redirects')
     # Artifact for live smoke check; outside served site.
