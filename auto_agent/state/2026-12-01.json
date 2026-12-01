@@ -2918,7 +2918,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/polyrainbow/neno/main/public/assets/app-icon/logo.svg",
+      "copy": {
+        "en": {
+          "title": "NENO Download & Desktop Guide | NEXDO",
+          "meta_description": "Download NENO for macOS to build a personal knowledge graph using local plain-text files. Read the desktop installation and system requirements guide.",
+          "keyword": "NENO macOS desktop app",
+          "summary": "NENO is a desktop note-taking application designed to help users create a personal knowledge graph stored directly on their device. It saves notes as human-readable plain-text files inside a user-selected folder, preventing vendor lock-in. The software supports file previews, programmable JavaScript blocks, automatic Git versioning, and direct repository syncing.",
+          "benefits": "Provides full data ownership by storing notes as plain text files in a local folder of your choice. Enables advanced note linking, multimedia previews, and automated Git-based version history.",
+          "install": "Download the latest NENO DMG file from the official GitHub releases page. Open the downloaded image and drag the application to your chosen folder, noting that initial launches require bypassing macOS Gatekeeper or clearing quarantine attributes due to unsigned binaries.",
+          "limitations": "Requires macOS running on Apple Silicon hardware and will not function on Intel-based Macs. The application build is unsigned, requiring manual security workarounds on first launch."
+        },
+        "fr": {
+          "title": "Télécharger NENO : Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez NENO pour macOS pour créer un graphe de connaissances personnel avec des fichiers texte brut locaux. Guide d'installation et limites.",
+          "keyword": "application de bureau NENO macOS",
+          "summary": "NENO est une application de prise de notes de bureau qui permet de créer un graphe de connaissances personnel géré localement. Elle enregistre les notes sous forme de fichiers texte brut dans un dossier choisi par l'utilisateur, évitant ainsi tout enfermement propriétaire. L'outil prend en charge les aperçus de fichiers, les blocs JavaScript programmables et le versionnage Git automatique.",
+          "benefits": "Garantit la propriété totale des données en enregistrant les notes dans des fichiers texte brut locaux. Offre des fonctionnalités de liaison rapide, d'intégration multimédia et de synchronisation via Git.",
+          "install": "Téléchargez le fichier DMG de NENO depuis la page officielle des versions GitHub. Ouvrez-le et déplacez l'application vers le dossier de votre choix, puis contournez les restrictions de Gatekeeper lors du premier lancement si nécessaire.",
+          "limitations": "Nécessite macOS sur une architecture Apple Silicon et ne s'exécute pas sur les Mac équipés de processeurs Intel. La version fournie n'est pas signée, ce qui nécessite une manipulation manuelle au premier lancement."
+        },
+        "ar": {
+          "title": "تحميل تطبيق NENO ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل NENO لنظام macOS لإنشاء رسم بياني للمعرفة الشخصية باستخدام ملفات نصية محلية. تعرف على متطلبات التثبيت والقيود.",
+          "keyword": "تطبيق سطح المكتب NENO",
+          "summary": "NENO هو تطبيق ملاحظات لسطح المكتب يساعدك على بناء رسم بياني لمعرفتك الشخصية المخزنة مباشرة على جهازك. يحفظ التطبيق الملاحظات كملفات نصية عادية قابلة للقراءة في مجلد يختاره المستخدم لتجنب تقييد البرامج المغلقة. يدعم البرنامج معاينة الملفات، وكتل JavaScript البرمجية، والتحكم في الإصدارات عبر Git.",
+          "benefits": "يوفر ملكية كاملة للبيانات عن طريق حفظ الملاحظات كملفات نصية عادية في مجلد محلي من اختيارك. يتيح ربط الملاحظات، معاينة الوسائط المتعددة، وإدارة النسخ التاريخية تلقائياً.",
+          "install": "قم بتنزيل ملف DMG الأحدث من صفحة إصدارات GitHub الرسمية. افتح الملف واسحب التطبيق إلى مجلد التطبيقات أو أي مكان تفضله، مع ملاحظة ضرورة تجاوز إعدادات الأمان لـ macOS عند التشغيل الأول نظراً لعدم توقيع الحزمة.",
+          "limitations": "يتطلب تشغيل النظام على أجهزة Mac بمعالجات Apple Silicon ولا يعمل على أجهزة Intel. بناء التطبيق غير موقع، مما يتطلب إجراءً أمنياً يدوياً عند الفتح الأول."
+        }
+      }
     },
     {
       "id": "fosrl/newt",
@@ -2990,7 +3020,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/ferraridamiano/ConverterNOW/master/assets/logo.png",
+      "copy": {
+        "en": {
+          "title": "ConverterNOW Download & Desktop Guide | NEXDO",
+          "meta_description": "Download ConverterNOW for desktop. Access real-time unit conversions, currency updates, and built-in calculator features on Windows and Linux.",
+          "keyword": "ConverterNOW desktop",
+          "summary": "ConverterNOW is an open-source unit conversion utility designed to provide immediate, real-time calculations as you type. It features a built-in calculator, daily currency exchange updates, and customizable unit organization. Available across multiple platforms, it functions as a practical tool for handling diverse measurement types.",
+          "benefits": "Users can execute quick calculations and manage currency conversions without navigating complex menus. The software allows customization of unit preferences and supports both light and dark display themes.",
+          "install": "Download the official Windows installer, MSIX package, or Linux AppImage directly from the verified GitHub releases repository. Alternatively, Windows users can install the application via Winget using the official package identifier.",
+          "limitations": "Internet access is required specifically for fetching daily currency exchange updates. Platform compatibility depends on the specific binary package chosen for your desktop operating system."
+        },
+        "fr": {
+          "title": "ConverterNOW Téléchargement & Guide | NEXDO",
+          "meta_description": "Téléchargez ConverterNOW pour bureau. Effectuez des conversions d'unités en temps réel, des calculs de devises et utilisez la calculatrice intégrée.",
+          "keyword": "ConverterNOW bureau",
+          "summary": "ConverterNOW est un utilitaire de conversion d'unités open source conçu pour fournir des calculs instantanés dès la saisie. Il intègre une calculatrice, des taux de change actualisés quotidiennement et une organisation personnalisable des unités. Cet outil multiplateforme simplifie la gestion de divers types de mesures.",
+          "benefits": "Les utilisateurs peuvent réaliser des calculs rapides et suivre les taux de change sans menus complexes. Le logiciel permet de réorganiser les unités selon les préférences et offre des modes clair et sombre.",
+          "install": "Téléchargez l'installeur Windows officiel, le paquet MSIX ou l'AppImage Linux directement depuis le dépôt GitHub vérifié. Les utilisateurs de Windows peuvent également l'installer via Winget en utilisant l'identifiant officiel.",
+          "limitations": "Une connexion Internet est nécessaire uniquement pour récupérer les mises à jour quotidiennes des devises. La compatibilité dépend du format binaire sélectionné pour votre système."
+        },
+        "ar": {
+          "title": "تحميل برنامج ConverterNOW ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل ConverterNOW لسطح المكتب. احصل على تحويلات الوحدات الفورية، وتحديثات العملات، وميزات الآلة الحاسبة المدمجة على ويندوز وليكس.",
+          "keyword": "ConverterNOW سطح المكتب",
+          "summary": "ConverterNOW هو تطبيق مفتوح المصدر لتحويل الوحدات يوفر حسابات فورية أثناء الكتابة. يتضمن البرنامج آلة حاسبة مدمجة، وتحديثات يومية لأسعار صرف العملات، وإمكانية تخصيص وترتيب الوحدات. إنه أداة عملية تدعم منصات متعددة للتعامل مع قياسات متنوعة.",
+          "benefits": "يمكن للمستخدمين إجراء حسابات سريعة وإدارة تحويلات العملات دون التنقل عبر قوائم معقدة. يتيح البرنامج تخصيص تفضيلات الوحدات ويدعم الوضعين الفاتح والداكن للعرض.",
+          "install": "قم بتنزيل حزمة التثبيت الرسمية لنظام ويندوز أو حزمة AppImage لنظام لينكس مباشرة من مستودع GitHub التحقق منه. بدلاً من ذلك، يمكن لمستخدمي ويندوز تثبيت التطبيق عبر أداة Winget باستخدام معرف الحزمة الرسمي.",
+          "limitations": "الإنترنت مطلوب خصيصاً لجلب تحديثات أسعار صرف العملات اليومية. تتوقف توافقية المنصة على الملف الثنائي المحدد الذي تم تنزيله لنظام التشغيل الخاص بك."
+        }
+      }
     },
     {
       "id": "incldue/CineFlow",
@@ -3024,7 +3084,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/incldue/CineFlow/main/build/icon.png",
+      "copy": {
+        "en": {
+          "title": "CineFlow Download & Desktop Guide | NEXDO",
+          "meta_description": "Download CineFlow, a desktop movie and show recommendation client featuring natural language search, dynamic island mode, and multi-source management.",
+          "keyword": "CineFlow desktop app",
+          "summary": "CineFlow is a customizable desktop application designed for movie and show recommendations, featuring cross-source real-time search, TMDB metadata integration, and local settings storage under the MIT license. It supports natural language searches, an in-app player with history management, network acceleration options, and a dynamic island minimization mode.",
+          "benefits": "Users can manage multiple video sources and search using natural language or traditional keywords to find media quickly. The application includes a resume-playback history feature and local settings management to maintain privacy without embedding keys in source code.",
+          "install": "Visit the official GitHub releases page to download the correct installer for your operating system, such as Setup.exe for Windows or DMG for macOS. Linux users can download the AppImage file, make it executable using chmod +x, and run it directly.",
+          "limitations": "Only installation packages support direct in-place upgrades while portable or unpacked versions deploy to standard locations without altering legacy directories. TMDB API keys or read access tokens must be configured manually by the user upon first launch."
+        },
+        "fr": {
+          "title": "Télécharger CineFlow - Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez CineFlow, une application de bureau pour films et séries avec recherche en mode langage naturel, îlot dynamique et gestion multi-sources.",
+          "keyword": "application de bureau CineFlow",
+          "summary": "CineFlow est une application de bureau personnalisable pour la découverte de films et de programmes sous licence MIT, intégrant les métadonnées TMDB. Elle propose une recherche multi-sources en temps réel, un mode îlot dynamique minimisé, ainsi qu'un suivi de lecture intégré et sécurisé en local.",
+          "benefits": "L'outil permet de centraliser la recherche sur plusieurs sources de streaming et de filtrer les publicités automatiquement pendant la lecture. Les préférences et clés d'API sont conservées uniquement sur la machine locale pour plus de contrôle.",
+          "install": "Accédez au dépôt officiel GitHub pour télécharger la dernière version adaptée à votre système, comme le fichier Setup.exe pour Windows ou DMG pour macOS. Les utilisateurs de Linux doivent attribuer les droits d'exécution au fichier AppImage avec chmod +x avant de le lancer.",
+          "limitations": "Seules les versions d'installation gèrent les mises à jour directes par écrasement, tandis que les versions portables nécessitent une configuration distincte. Une clé API TMDB valide reste indispensable pour afficher correctement les métadonnées de films."
+        },
+        "ar": {
+          "title": "تحميل برنامج CineFlow وتطبيق سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل CineFlow، تطبيق سطح مكتب للاستعلام عن الأفلام والعروض مع دعم البحث باللغة الطبيعية وضع الجزيرة الديناميكية.",
+          "keyword": "تطبيق سطح المكتب CineFlow",
+          "summary": "CineFlow هو تطبيق سطح مكتب مخصص لاقتراح الأفلام والبرامج التلفزيونية برخصة MIT، ويدمج بيانات TMDB الوصفية وإدارة المصادر المتعددة. يوفر التطبيق بحثاً فورياً عبر مصادر متعددة، وضع الجزيرة الديناميكية عند التصغير، وميزة استئناف التشغيل المحلي.",
+          "benefits": "يساعد التطبيق المستخدمين على البحث باستخدام الكلمات المفتاحية العادية أو اللغة الطبيعية، وإدارة مصادر الفيديو المختلفة في واجهة واحدة. كما يحفظ الإعدادات محلياً على الجهاز لضمان الخصوصية.",
+          "install": "توجَّه إلى صفحة الإصدارات الرسمية على GitHub لتنزيل ملف التثبيت المناسب لنظام التشغيل لديك، مثل ملف التثبيت لنظام ويندوز أو حزم DMG لنظام ماك. يمكن لمستخدمي لينكس تحميل ملف AppImage ومنحه صلاحيات التنفيذ عبر الأوامر ثم تشغيله مباشرة.",
+          "limitations": "فقط حزم التثبيت القياسية تدعم التحديث المباشر، بينما تتطلب النسخ المحمولة التعامل اليدوي مع المجلدات. يلزم توفير مفتاح API خاص بـ TMDB أو رمز وصول لقراءة البيانات الوصفية عند بدء الاستخدام لأول مرة."
+        }
+      }
     },
     {
       "id": "VoidenHQ/voiden",
@@ -3071,7 +3161,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/VoidenHQ/voiden/main/apps/electron/logo-dark.png",
+      "copy": {
+        "en": {
+          "title": "voiden Download & Desktop Guide | NEXDO",
+          "meta_description": "Download voiden to design, test, and document APIs locally in plain Markdown. Explore this offline, Git-native workspace client desktop guide.",
+          "keyword": "voiden api client",
+          "summary": "Voiden is an offline API client that allows developers and technical writers to design, test, and document APIs using plain Markdown files. It features a Git-native workflow, letting you compose requests with API blocks, reuse components, and manage everything locally without cloud lock-in. Supporting protocols like REST, GraphQL, gRPC, and WebSockets via plugins, it avoids proprietary workspaces.",
+          "benefits": "Enables local-first API management using plain text and Git branches for collaboration. Supports importing collections from Postman, Insomnia, and Swagger or OpenAPI.",
+          "install": "Download the appropriate installer package from the official GitHub release repository. Complete the standard desktop setup for your operating system to begin using the workspace.",
+          "limitations": "Requires manual management of files via Git since there is no default cloud sync or proprietary team workspace provided."
+        },
+        "fr": {
+          "title": "Télécharger voiden - Guide du Logiciel de Bureau",
+          "meta_description": "Téléchargez voiden pour concevoir, tester et documenter des API localement en Markdown. Guide de bureau pour ce client d'API hors ligne et natif Git.",
+          "keyword": "client api voiden",
+          "summary": "Voiden est un client d'API hors ligne permettant aux développeurs de concevoir, tester et documenter des API à l'aide de fichiers texte brut Markdown. Il offre un flux de travail natif Git, vous permettant de composer des requêtes avec des blocs d'API et de tout gérer localement sans dépendance au cloud. Il prend en charge des protocoles tels que REST, GraphQL et gRPC via des plugins modulaires.",
+          "benefits": "Permet une gestion des API locale avec des fichiers texte brut et le contrôle de version Git. Prend en charge l'importation de collections depuis Postman, Insomnia et Swagger ou OpenAPI.",
+          "install": "Téléchargez le paquet d'installation approprié depuis le dépôt officiel des versions GitHub. Exécutez le programme d'installation sur votre système d'exploitation pour démarrer.",
+          "limitations": "Nécessite une gestion manuelle des fichiers via Git car aucune synchronisation cloud native n'est imposée."
+        },
+        "ar": {
+          "title": "تحميل برنامج voiden دليل سطح المكتب",
+          "meta_description": "قم بتنزيل voiden لتصميم واختبار وتوثيق واجهات برمجة التطبيقات محلياً باستخدام ملفات Markdown. دليل تطبيق سطح المكتب العابر للإنترنت والمدمج مع Git.",
+          "keyword": "voiden عميل api",
+          "summary": "برنامج Voiden هو عميل واجهات برمجة تطبيقات يعمل دون اتصال بالإنترنت، يتيح للمطورين تصميم واختبار وتوثيق الواجهات باستخدام ملفات Markdown العادية. يوفر بيئة عمل تعتمد على Git بشكل أصلي، مما يتيح لك تكوين الطلبات وإعادة استخدام المكونات محلياً دون الحاجة لخدمات سحابية. يدعم بروتوكولات مثل REST و GraphQL و gRPC عبر إضافات قابلة للتثبيت.",
+          "benefits": "يتيح إدارة واجهات برمجة التطبيقات محلياً باستخدام النصوص البسيطة وفروع Git للتعاون. يدعم استيراد المجموعات من Postman و Insomnia و Swagger أو OpenAPI.",
+          "install": "قم بتنزيل حزمة التثبيت المناسبة من مستودع الإصدارات الرسمي على GitHub. أكمل خطوات التثبيت القياسية على نظام التشغيل الخاص بك للبدء.",
+          "limitations": "يتطلب إدارة يدوية للملفات عبر Git نظراً لعدم وجود مزامنة سحابية إجبارية أو مساحة عمل مغلقة."
+        }
+      }
     },
     {
       "id": "NexaFlowFrance/OpenFamily",
@@ -3114,7 +3234,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/NexaFlowFrance/OpenFamily/main/client/public/icon-512.png",
+      "copy": {
+        "en": {
+          "title": "OpenFamily Download & Desktop Guide | NEXDO",
+          "meta_description": "Download OpenFamily for desktop. Manage shopping lists, calendars, and tasks with this open-source, self-hosted family organizer.",
+          "keyword": "OpenFamily desktop",
+          "summary": "OpenFamily is an open-source, self-hosted family organizer designed to keep data under your control by running on your own server. It combines shopping lists, tasks, a shared calendar, meal planning, recipes, a pantry, and a household budget in one place. Windows users can utilize an installer without Docker.",
+          "benefits": "Users maintain full control of their family data by hosting the application locally or on their own server. It provides an all-in-one productivity suite including shared calendars, budgeting, and shopping lists.",
+          "install": "Obtain the Windows installer executable from the official GitHub release page. Run the setup file on your desktop system following standard prompts.",
+          "limitations": "Self-hosting requires managing your own server infrastructure unless opting for the hosted alternative. Certain advanced features like local AI assistants require additional setup."
+        },
+        "fr": {
+          "title": "Télécharger OpenFamily et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez OpenFamily pour le bureau. Gérez listes de courses, calendriers et tâches avec cet organiseur familial auto-hébergé.",
+          "keyword": "OpenFamily bureau",
+          "summary": "OpenFamily est un organiseur familial open-source et auto-hébergé conçu pour garder le contrôle de vos données sur votre propre serveur. Il regroupe listes de courses, tâches, calendrier partagé, planification des repas, recettes, inventaire et budget familial. Les utilisateurs Windows disposent d'un installateur sans Docker.",
+          "benefits": "Les utilisateurs gardent le contrôle total de leurs données familiales en hébergeant l'application localement. Elle offre une suite complète incluant des calendriers partagés et un suivi budgétaire.",
+          "install": "Récupérez le fichier d'installation Windows depuis la page officielle des versions GitHub. Exécutez le programme d'installation sur votre système de bureau en suivant les instructions.",
+          "limitations": "L'auto-hébergement nécessite la gestion de votre propre infrastructure serveur. Certaines fonctions avancées requièrent une configuration supplémentaire."
+        },
+        "ar": {
+          "title": "تنزيل OpenFamily ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل OpenFamily لسطح المكتب. إدارة قوائم التسوق والتقويمات والمهام باستخدام هذا المنظم العائلي مفتوح المصدر والمستضاف ذاتياً.",
+          "keyword": "OpenFamily سطح المكتب",
+          "summary": "OpenFamily هو منظم عائلي مفتوح المصدر ومستضاف ذاتياً مصمم للحفاظ على التحكم في بياناتك من خلال تشغيله على خادمك الخاص. يجمع بين قوائم التسوق، والمهام، والتقويم المشترك، وتخطيط الوجبات، والوصفات، ومخزن المؤن، وميزانية الأسرة في مكان واحد. يمكن لمستخدمي ويندوز استخدام المثبت بدون دوركر.",
+          "benefits": "يحافظ المستخدمون على التحكم الكامل في بيانات عائلاتهم عن طريق استضافة التطبيق محلياً. يوفر حزمة إنتاجية متكاملة تتضمن تقويمات مشتركة وميزانية.",
+          "install": "احصل على ملف تثبيت ويندوز من صفحة إصدارات GitHub الرسمية. قم بتشغيل ملف الإعداد على نظام سطح المكتب الخاص بك باتباع الإرشادات.",
+          "limitations": "تتطلب الاستضافة الذاتية إدارة البنية التحتية للخادم الخاص بك. تتطلب بعض الميزات المتقدمة تكويناً إضافياً."
+        }
+      }
     },
     {
       "id": "borgbase/vykar",
@@ -3260,7 +3410,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/mifi/lossless-cut/master/src/renderer/src/icon.svg",
+      "copy": {
+        "en": {
+          "title": "lossless-cut Download & Desktop Guide | NEXDO",
+          "meta_description": "Download lossless-cut for desktop. Fast, lossless video and audio cutting, trimming, and remuxing powered by FFmpeg without quality loss.",
+          "keyword": "lossless-cut desktop",
+          "summary": "lossless-cut is a cross-platform FFmpeg GUI designed for fast, lossless operations on video and audio files. It allows users to trim, cut, merge, and remux media without re-encoding, helping save storage space by discarding unwanted data quickly. The software aims to handle large files from cameras, drones, or other recording devices efficiently through direct data copying.",
+          "benefits": "Users can quickly extract good parts from large media files without undergoing slow re-encoding processes. It supports track manipulation, format changing, and segment merging while preserving the original quality.",
+          "install": "Visit the official repository releases page to download the appropriate manual executable for your operating system. Alternatively, find official installation packages via supported application stores like Snapcraft or direct repository links.",
+          "limitations": "Merging files or segments typically requires identical codecs to function properly. Operations are limited to what underlying FFmpeg data copying supports without full re-encoding."
+        },
+        "fr": {
+          "title": "lossless-cut Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez lossless-cut pour bureau. Découpage, rognage et remuxage vidéo et audio rapides et sans perte propulsés par FFmpeg.",
+          "keyword": "lossless-cut bureau",
+          "summary": "lossless-cut est une interface graphique FFmpeg multiplateforme conçue pour effectuer des opérations rapides et sans perte sur les fichiers audio et vidéo. Elle permet de rogner, couper, fusionner et remuxer des médias sans réencodage, facilitant l'économie d'espace de stockage. Le logiciel traite efficacement les fichiers volumineux provenant de caméras ou de drones grâce à la copie directe de données.",
+          "benefits": "Les utilisateurs peuvent extraire rapidement des segments de grands fichiers multimédias sans subir un réencodage lent. L'outil prend en charge la modification des pistes et le changement de format tout en préservant la qualité d'origine.",
+          "install": "Accédez à la page officielle des versions du dépôt pour télécharger l'exécutable adapté à votre système d'exploitation. Vous pouvez également consulter les options d'installation officielles répertoriées sur les boutiques d'applications prises en charge.",
+          "limitations": "La fusion de fichiers ou de segments nécessite généralement des codecs identiques pour fonctionner correctement. Les opérations dépendent des capacités de copie directe de données d'FFmpeg."
+        },
+        "ar": {
+          "title": "lossless-cut تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل lossless-cut لسطح المكتب. قطع وتشذيب وإعادة توجيه ملفات الفيديو والصوت بسرعة ودون فقدان الجودة مدعومًا بـ FFmpeg.",
+          "keyword": "lossless-cut سطح المكتب",
+          "summary": "برنامج lossless-cut هو واجهة رسومية متعددة المنصات لـ FFmpeg مصممة لإجراء عمليات سريعة ودون فقدان الجودة على ملفات الفيديو والصوت. يتيح للمستخدمين تشذيب وقطع ودمج الوسائط دون إعادة ترميز، مما يساعد في توفير مساحة التخزين عن طريق التخلص من البيانات غير الضرورية بسرعة. يهدف البرنامج إلى التعامل بكفاءة مع الملفات الكبيرة من الكاميرات أو الطائرات بدون طيار من خلال نسخ البيانات المباشر.",
+          "benefits": "يمكن للمستخدمن استخراج الأجزاء الجيدة بسرعة من ملفات الوسائط الكبيرة دون الحاجة لعمليات إعادة ترميز بطيئة. يدعم البرنامج إدارة المسارات وتغيير التنسيقات مع الحفاظ على الجودة الأصلية.",
+          "install": "تفضل بزيارة صفحة الإصدارات الرسمية للمستودع لتنزيل الملف التنفيذي اليدوي المناسب لنظام التشغيل الخاص بك. بدلاً من ذلك، يمكنك العثور على خيارات تثبيت رسمية عبر متاجر التطبيقات المدعومة أو روابط المستودع المباشرة.",
+          "limitations": "يتطلب دمج الملفات أو المقاطع عادةً أن تكون الترميزات متطابقة لكي يعمل بشكل صحيح. تقتصر العمليات على ما يدعمه نسخ البيانات المباشر عبر أدوات FFmpeg الأساسية."
+        }
+      }
     },
     {
       "id": "sxyazi/yazi",
@@ -3347,7 +3527,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/oratis/LISA/main/packaging/mac-client/Resources/app-icon-1024.png",
+      "copy": {
+        "en": {
+          "title": "LISA Download & Desktop Guide | NEXDO",
+          "meta_description": "Download LISA open-source AI personal assistant for Mac. Plan, write, and manage personal knowledge using the signed dmg.",
+          "keyword": "LISA Mac app",
+          "summary": "LISA is an open-source AI personal assistant designed for planning, writing, and personal knowledge management on macOS. It helps users plan days, draft messages, and coordinate coding agents through a menu-bar Island and web workspace. The application supports various providers including Anthropic, OpenAI, Gemini, and local models.",
+          "benefits": "Provides tools for personal knowledge bases, file-backed identity, and cross-session memory. Coordinates coding agents and manages everyday planning and writing tasks directly from your Mac.",
+          "install": "Download the signed and notarized Lisa-Suite.dmg file directly from the official GitHub releases page. Drag Lisa to your Applications folder and open it to complete the initial setup.",
+          "limitations": "Cloud and Mac instances are separate, meaning histories, memories, and credentials do not automatically sync. Local tools require your Mac to remain running and reachable."
+        },
+        "fr": {
+          "title": "Télécharger LISA pour Mac - Guide et Fichier DMG | NEXDO",
+          "meta_description": "Téléchargez l'assistant personnel IA open-source LISA pour macOS. Gérez vos connaissances et la planification.",
+          "keyword": "LISA application Mac",
+          "summary": "LISA est un assistant personnel IA open-source conçu pour la planification, l'écriture et la gestion des connaissances personnelles sur Mac. Il permet d'organiser sa journée, de rédiger des messages et de coordonner des agents de codage via un espace de travail web. L'application est compatible avec différents fournisseurs d'IA et modèles locaux.",
+          "benefits": "Permet de créer une base de connaissances personnelles et de conserver une mémoire évolutive entre les sessions. Offre des outils de coordination pour les agents de codage directement depuis votre machine.",
+          "install": "Téléchargez le fichier Lisa-Suite.dmg signé et notarisé depuis la page officielle des versions GitHub. Glissez ensuite l'application Lisa dans votre dossier Applications et lancez-la.",
+          "limitations": "Les instances Cloud et Mac fonctionnent séparément et ne synchronisent pas automatiquement leurs historiques ou identifiants. Les outils locaux nécessitent que votre Mac soit allumé et accessible."
+        },
+        "ar": {
+          "title": "تحميل برنامج LISA للسطح المكتب ودليل الاستخدام | NEXDO",
+          "meta_description": "قم بتنزيل مساعد الذكاء الاصطناعي الشخصي مفتوح المصدر LISA لنظام ماك. خطط، واكتب، وادير معرفتك الشخصية.",
+          "keyword": "تطبيق LISA لنظام ماك",
+          "summary": "برنامج LISA هو مساعد شخصي مدعوم بالذكاء الاصطناعي ومفتوح المصدر مخصص للتخطيط والكتابة وإدارة المعرفة الشخصية على أجهزة ماك. يتيح للمستخدمين تخطيط الأيام، وصياغة الرسائل، وتنسيق وكلاء البرمجة عبر مساحة عمل ويب ومساحة شريط القوائم. يدعم التطبيق نماذج محلية ومزودين متعددين مثل أنثروبيك وأوبن إي آي وجيميني.",
+          "benefits": "يوفر أدوات لبناء قواعد المعرفة الشخصية والاحتفاظ بالذاكرة والهوية المستندة إلى الملفات عبر الجلسات. يتيح إدارة وتنسيق مهام البرمجة والتخطيط اليومي مباشرة من جهاز ماك الخاص بك.",
+          "install": "قم بتنزيل ملف Lisa-Suite.dmg الموقع والموثق من صفحة الإصدارات الرسمية على جيت هب. اسحب تطبيق LISA إلى مجلد التطبيقات وافتحه لبدء الإعداد الأولي.",
+          "limitations": "نسخ السحاب وماك منفصلة، مما يعني أن السجلات والذاكرة وبيانات الاعتماد لا تتم مزامنتها تلقائياً. تتطلب الأدوات المحلية أن يكون جهاز ماك الخاص بك قيد التشغيل وقابلاً للوصول."
+        }
+      }
     },
     {
       "id": "campfirium/foliole",
@@ -3381,7 +3591,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "dev"
+      "default_branch": "dev",
+      "logo_url": "https://raw.githubusercontent.com/campfirium/foliole/dev/build/icon.png",
+      "copy": {
+        "en": {
+          "title": "Foliole Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Foliole, an approachable incremental reading desktop app. Review open source features, local first data storage, and installation steps.",
+          "keyword": "Foliole desktop app",
+          "summary": "Foliole is an approachable incremental reading desktop application designed to help users process and schedule reading materials. It incorporates native incremental reading workflows, FSRS scheduling, and support for complex content formats like Markdown, EPUB, and PDF. The software operates on a local first model with a SQLite database and Markdown mirror.",
+          "benefits": "It brings reading materials together from local files, web documents, Obsidian notes, and external indexed folders. Users can utilize FSRS scheduling and extract passages without leaving their primary reading workflow.",
+          "install": "Download the official installer for your operating system from the GitHub releases page. Run the downloaded executable or package file to set up the software on your desktop.",
+          "limitations": "The application is currently in beta, and the Linux version is noted as experimental. It relies on local storage and local network synchronization without a central cloud system."
+        },
+        "fr": {
+          "title": "Foliole Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Foliole, une application de lecture incrémentielle pour bureau. Découvrez les fonctionnalités open source et les étapes d'installation.",
+          "keyword": "application bureau Foliole",
+          "summary": "Foliole est une application de bureau de lecture incrémentielle conçue pour aider les utilisateurs à traiter et planifier leurs supports de lecture. Elle intègre des flux de travail de lecture incrémentielle native, la planification FSRS et la prise en charge de formats de contenu complexes tels que Markdown, EPUB et PDF. Le logiciel fonctionne selon un modèle local d'abord avec une base de données SQLite et un miroir Markdown.",
+          "benefits": "Il rassemble des documents provenant de fichiers locaux, de documents web, de notes Obsidian et de dossiers indexés externes. Les utilisateurs peuvent exploiter la planification FSRS et extraire des passages sans quitter leur flux de lecture.",
+          "install": "Téléchargez le programme d'installation officiel correspondant à votre système d'exploitation depuis la page des versions GitHub. Exécutez le fichier téléchargé pour configurer le logiciel sur votre bureau.",
+          "limitations": "L'application est actuellement en version bêta et la version Linux est considérée comme expérimentale. Elle repose sur un stockage local et une synchronisation sur réseau local sans système de cloud central."
+        },
+        "ar": {
+          "title": "تحميل برنامج Foliole ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتحميل Foliole، تطبيق سطح المكتب للقراءة التزايدية. استعرض الميزات مفتوحة المصدر وتخزين البيانات المحلي خطوات التثبيت الرسمية.",
+          "keyword": "تطبيق سطح المكتب Foliole",
+          "summary": "تطبيق Foliole هو برنامج لسطح المكتب مخصص للقراءة التزايدية يهدف إلى مساعدة المستخدمين في معالجة وتنظيم مواد القراءة الخاصة بهم. يدمج التطبيق مهام القراءة التزايدية الأصلية، وجدولة FSRS، ودعم تنسيقات المحتوى المعقدة مثل Markdown وEPUB وPDF. يعمل البرنامج بنهج محلي أولاً مع قاعدة بيانات SQLite ومجلد مرآة Markdown.",
+          "benefits": "يجمع مواد القراءة من الملفات المحلية، ومستندات الويب، وملاحظات Obsidian، والمجلدات الخارجية المفهرسة. يمكن للمستخدمين الاستفادة من جدول FSRS واستخراج المقاطع دون مغادرة بيئة القراءة الأساسية.",
+          "install": "قم بتنزيل المثبت الرسمي لنظام تشغيلك من صفحة إصدارات GitHub. ثم قم بتشغيل الملف الذي تم تنزيله لإعداد البرنامج على سطح المكتب لديك.",
+          "limitations": "التطبيق حاليًا في مرحلة التجريب (beta)، وتُعد نسخة لينكس تجريبية. يعتمد التطبيق على التخزين المحلي والمزامنة عبر الشبكة المحلية فقط دون وجود نظام سحابي مركزي."
+        }
+      }
     },
     {
       "id": "amir1376/ab-download-manager",
@@ -3422,7 +3662,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/amir1376/ab-download-manager/master/desktop/app/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "ab-download-manager Download & Desktop Guide | NEXDO",
+          "meta_description": "Explore ab-download-manager desktop software. Read about features, open-source license details, and safe installation steps from official channels.",
+          "keyword": "ab-download-manager desktop",
+          "summary": "ab-download-manager is a free and open-source desktop utility designed to help users organize and handle file downloads efficiently. It features built-in queues, schedulers, browser extensions, and multiple user interface themes. The application is licensed under the Apache-2.0 license.",
+          "benefits": "Users can efficiently organize file transfers using custom queues and scheduling tools. The software offers browser integration extensions and multiple UI themes with a modern layout.",
+          "install": "Download the appropriate installer asset directly from the official GitHub releases page or the project website. Alternatively, Windows users can install it via winget or scoop, and macOS users can utilize Homebrew.",
+          "limitations": "The publisher warns that versions found outside official channels or app stores should be considered unsafe. An AI has not independently tested this application."
+        },
+        "fr": {
+          "title": "ab-download-manager Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Découvrez le logiciel de bureau ab-download-manager. Consultez les fonctionnalités, la licence open source et les étapes d'installation officielles.",
+          "keyword": "ab-download-manager bureau",
+          "summary": "ab-download-manager est un utilitaire de bureau gratuit et open source conçu pour aider les utilisateurs à organiser et gérer leurs téléchargements de fichiers. Il comprend des files d'attente intégrées, des planificateurs, des extensions de navigateur et plusieurs thèmes d'interface. L'application est régie par la licence Apache-2.0.",
+          "benefits": "Les utilisateurs peuvent organiser efficacement les transferts de fichiers grâce à des files d'attente personnalisées et des outils de planification. Le logiciel intègre des extensions de navigateur et divers thèmes d'interface moderne.",
+          "install": "Téléchargez le fichier d'installation approprié directement depuis la page officielle des versions GitHub ou le site Web du projet. Les utilisateurs de Windows peuvent également l'installer via winget ou scoop, et les utilisateurs de macOS via Homebrew.",
+          "limitations": "L'éditeur avertit que les versions trouvées en dehors des canaux officiels doivent être considérées comme non sécurisées. Cette application n'a pas été testée par une IA."
+        },
+        "ar": {
+          "title": "ab-download-manager تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "استكشف تطبيق سطح المكتب ab-download-manager. اقرأ عن الميزات وتفاصيل ترخيص المصدر المفتوح وخطوات التثبيت الآمنة من القنوات الرسمية.",
+          "keyword": "ab-download-manager سطح المكتب",
+          "summary": "برنامج ab-download-manager هو أداة سطح مكتب مجانية ومفتوحة المصدر مصممة لمساعدة المستخدمين على إدارة وتنظيم تنزيلات الملفات بكفاءة. يتضمن قوائم انتظار وجداول زمنية وإضافات للمتصفح وخصائص سمات متعددة واجهات حديثة. البرنامج مرخص بموجب ترخيص Apache-2.0.",
+          "benefits": "يمكن للمستخدمين تنظيم عمليات نقل الملفات بكفاءة باستخدام قوائم الانتظار المخصصة وأدوات الجدولة. يوفر البرنامج إضافات لتكامل المتصفح وسمات واجهة متعددة بتصميم حديث.",
+          "install": "قم بتنزيل حزمة التثبيت المناسبة مباشرة من صفحة إصدارات GitHub الرسمية أو موقع المشروع. بدلاً من ذلك، يمكن لمستخدمي ويندوز التثبيت عبر winget أو scoop، ويمكن لمستخدمي ماك أو إس استخدام Homebrew.",
+          "limitations": "يحذر الناشر من أن الإصدارات التي يتم العثور عليها خارج القنوات الرسمية يجب اعتبارها غير آمنة. لم يتم اختبار هذا التطبيق بواسطة الذكاء الاصطناعي بشكل مستقل."
+        }
+      }
     },
     {
       "id": "webadderallorg/Recordly",
@@ -3456,7 +3726,37 @@
       "trends": [],
       "selected_date": "2026-12-01",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/webadderallorg/Recordly/main/services/recordly-share/worker/icon-64.png",
+      "copy": {
+        "en": {
+          "title": "Recordly Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Recordly for macOS, Windows, and Linux. Open-source screen recorder and editor with auto-zooms, cursor effects, and timeline editing.",
+          "keyword": "Recordly desktop",
+          "summary": "Recordly is an open-source desktop application designed for creating polished demo videos, walkthroughs, and product captures. It combines screen recording with built-in editing features such as auto-zooms, cursor polish, webcam overlays, and styled frame compositions. Users can capture displays or windows alongside system and microphone audio before refining footage on a drag-and-drop timeline.",
+          "benefits": "Provides built-in motion-driven presentation tools without requiring separate video editing software. Saves editing state and allows project resumption using standard project files.",
+          "install": "Download the official installer assets from the verified GitHub repository releases page. Choose the appropriate installer file for macOS, Windows, or Linux to begin setup.",
+          "limitations": "Cursor hiding is not supported on Linux environments. Platform requirements specify macOS 14.0+, Windows 10 Build 19041+, or modern Linux distributions."
+        },
+        "fr": {
+          "title": "Télécharger Recordly | Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Recordly pour macOS, Windows et Linux. Enregistreur d'écran et éditeur open source avec zooms automatiques et édition chronologique.",
+          "keyword": "Recordly bureau",
+          "summary": "Recordly est une application de bureau open source conçue pour créer des vidéos de démonstration et des tutoriels soignés. Elle associe l'enregistrement d'écran à des outils de présentation intégrés tels que les zooms automatiques, la personnalisation du curseur et des cadres stylisés. Les utilisateurs peuvent capturer des écrans avec audio et affiner leurs séquences sur une timeline intuitive.",
+          "benefits": "Intègre des outils de présentation animée sans nécessiter de logiciel de montage vidéo séparé. Permet d'enregistrer et de rouvrir les projets via des fichiers dédiés.",
+          "install": "Téléchargez les fichiers d'installation officiels depuis la page des versions du dépôt GitHub vérifié. Choisissez l'exécutable adapté à votre système d'exploitation macOS, Windows ou Linux.",
+          "limitations": "La désactivation du curseur n'est pas prise en charge sous Linux. Nécessite macOS 14.0+, Windows 10 Build 19041+ ou des distributions Linux modernes."
+        },
+        "ar": {
+          "title": "تحميل برنامج Recordly للسطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Recordly لنظام التشغيل macOS وWindows وLinux. مسجل شاشة ومحرر مفتوح المصدر مزود بميزات التكبير التلقائي وتعديل المؤشر.",
+          "keyword": "تنزيل Recordly",
+          "summary": "Recordly هو تطبيق سطح مكتب مفتوح المصدر مصمم لإنشاء مقاطع فيديو توضيحية وعروض تقديمية مصقولة. يجمع التطبيق بين تسجیل الشاشة وأدوات التحرير المدمجة مثل التكبير التلقائي، وتنسيق المؤشر، وإطارات العرض الأنيقة. يمكن للمستخدمين تسجيل الشاشات أو النوافذ مع الصوت ثم تحرير اللقطات باستخدام الجدول الزمني السحب والإفلات.",
+          "benefits": "يوفر أدوات عرض حركة مدمجة دون الحاجة إلى برنامج تحرير فيديو منفصل. يدعم حفظ واستئناف العمل باستخدام ملفات المشاريع المخصصة.",
+          "install": "قم بتنزيل حزم التثبيت الرسمية من صفحة الإصدارات في مستودع GitHub التحقق منها. اختر ملف الإعداد المناسب لنظام التشغيل macOS أو Windows أو Linux لبدء التثبيت.",
+          "limitations": "خاصية إخفاء مؤشر الماوس غير مدعومة على أنظمة لينكس حالياً. تتطلب المتطلبات الأساسية نظام macOS 14.0+ أو Windows 10 Build 19041+ أو توزيعات Linux الحديثة."
+        }
+      }
     },
     {
       "id": "oipoistar/tinta",
@@ -7049,7 +7349,17 @@
     "glyph",
     "audion",
     "pomodoist",
-    "p-ai"
+    "p-ai",
+    "neno",
+    "converternow",
+    "cineflow",
+    "voiden",
+    "openfamily",
+    "lisa",
+    "lossless-cut",
+    "foliole",
+    "ab-download-manager",
+    "recordly"
   ],
   "failures": {
     "codex": "No verified app logo in publisher README or repository",
@@ -7072,7 +7382,10 @@
     "pluton": "No verified app logo in publisher README or repository",
     "mnemo": "No verified app logo in publisher README or repository",
     "trilium-translation": "No verified app logo in publisher README or repository",
-    "epiq": "No verified app logo in publisher README or repository"
+    "epiq": "No verified app logo in publisher README or repository",
+    "newt": "No verified app logo in publisher README or repository",
+    "vykar": "No verified app logo in publisher README or repository",
+    "phosphene": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "codex": 2,
@@ -7114,8 +7427,21 @@
     "trilium-translation": 3,
     "audion": 1,
     "pomodoist": 1,
-    "epiq": 1,
-    "p-ai": 1
+    "epiq": 3,
+    "p-ai": 1,
+    "neno": 1,
+    "newt": 2,
+    "converternow": 1,
+    "cineflow": 1,
+    "voiden": 1,
+    "openfamily": 1,
+    "vykar": 2,
+    "phosphene": 2,
+    "lossless-cut": 2,
+    "lisa": 1,
+    "foliole": 1,
+    "ab-download-manager": 1,
+    "recordly": 1
   },
   "target_per_category": 10,
   "available_by_category": {
