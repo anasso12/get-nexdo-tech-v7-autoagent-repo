@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """NEXDO compliance preflight: factual checks, not Google approval or legal clearance."""
-import argparse, collections, json, os, re
+import argparse, collections, csv, json, os, re
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
@@ -38,6 +39,51 @@ def configure_adsense():
         p.write_text(str(s),encoding='utf-8')
     print('ADSENSE: ads.txt and ownership meta tags configured; ad serving not enabled')
     return True
+def configure_search_console():
+    token=os.getenv('SEARCH_CONSOLE_HTML_TOKEN','').strip()
+    if not token:
+        print('SEARCH CONSOLE OWNER ACTION: verify Domain property with DNS; optional HTML token is for URL-prefix property only')
+        return False
+    if not re.fullmatch(r'[A-Za-z0-9_-]{10,200}',token):
+        raise ValueError('Supply only the Google site verification meta content, not HTML')
+    p=SITE/'index.html'
+    original=p.read_text(encoding='utf-8')
+    soup=BeautifulSoup(original,'html.parser')
+    tags=soup.select('meta[name="google-site-verification"]')
+    if not any(t.get('content')==token for t in tags):
+        soup.head.append(soup.new_tag('meta',attrs={'name':'google-site-verification','content':token}))
+        p.write_text(str(soup),encoding='utf-8')
+    print('SEARCH CONSOLE: HTML token installed; owner still must verify URL-prefix property')
+    return True
+
+def image_origin(src):
+    host=(urlsplit(src).hostname or '').lower()
+    if host in ('upload.wikimedia.org','commons.wikimedia.org'):
+        return 'Wikimedia file: check individual license and attribution'
+    if host in ('raw.githubusercontent.com','github.com','avatars.githubusercontent.com','opengraph.githubassets.com','githubusercontent.com') or host.endswith('.githubusercontent.com'):
+        return 'Repository artwork: check asset-specific license and trademark terms'
+    if host.endswith(('.mzstatic.com','.googleusercontent.com','.steamstatic.com','.gog-statics.com')) or host in ('ps.w.org','addons.mozilla.org','image.winudf.com','image.apkpure.com','static.apkpure.com','huggingface.co'):
+        return 'Store/registry artwork: check reuse terms and publisher authorization'
+    return 'Third-party or publisher site: verify rights holder and permitted use'
+
+def rights_inventory(report,output):
+    ledger_path=ROOT/'auto_agent/image-rights-evidence.json'
+    ledger=json.loads(ledger_path.read_text(encoding='utf-8')) if ledger_path.exists() else {}
+    rows=[]
+    for url,pages in sorted(report['remote_images'].items()):
+        rec=ledger.get(url,{})
+        evidence=rec.get('evidence_url','')
+        licensed=rec.get('status')=='approved' and bool(rec.get('license') and rec.get('reviewed_by') and rec.get('reviewed_at')) and urlsplit(evidence).scheme=='https'
+        status='documented_approval' if licensed else 'needs_review'
+        rows.append({'image_url':url,'host':urlsplit(url).hostname,'origin_category':image_origin(url),'status':status,'license':rec.get('license',''),'evidence_url':evidence,'attribution':rec.get('attribution',''),'reviewed_by':rec.get('reviewed_by',''),'reviewed_at':rec.get('reviewed_at',''),'affected_pages':len(pages),'example_page':pages[0]})
+    report['image_rights_counts']=dict(collections.Counter(row['status'] for row in rows))
+    report['image_rights_inventory']=rows
+    if output:
+        with Path(output).open('w',encoding='utf-8-sig',newline='') as f:
+            keys=['image_url','host','origin_category','status','license','evidence_url','attribution','reviewed_by','reviewed_at','affected_pages','example_page']
+            w=csv.DictWriter(f,fieldnames=keys);w.writeheader();w.writerows(rows)
+    return rows
+
 def normalized(s):return ' '.join(s.casefold().split())
 def inspect_page(p,report):
     raw=p.read_text(encoding='utf-8');s=BeautifulSoup(raw,'html.parser')
@@ -85,7 +131,8 @@ def inspect_page(p,report):
         if u.scheme in ('https','http') and u.hostname not in ('nexdo.tech','get.nexdo.tech'):
             # Origin evidence is not proof of a commercial image license.
             report['remote_image_hosts'][u.hostname or 'unknown']+=1
-            report['remote_images'].setdefault(src,rel)
+            pages=report['remote_images'].setdefault(src,[])
+            if rel not in pages:pages.append(rel)
         elif src.startswith('/') and not (SITE/src.split('?',1)[0].lstrip('/')).is_file():
             report['missing_local_images'].add(src)
     for a in main.select('a[href]'):
@@ -93,11 +140,14 @@ def inspect_page(p,report):
         if 'hub.hoprly.com/' in url and ('sponsored' not in a.get('rel',[]) or a.get('target')!='_blank'):
             report['unexpected_smart_links'].append(rel)
     if changed:p.write_text(str(s),encoding='utf-8');report['pages_cleaned']+=1
-def run(output=None):
+def run(output=None,rights_csv=None):
     configured=configure_adsense()
+    search_token_configured=configure_search_console()
     report={'app_pages':0,'pages_cleaned':0,'duplicate_paragraphs_removed':0,'editorial_review_needed':[],'source_review_needed':[],'remote_image_hosts':collections.Counter(),'remote_images':{},'missing_local_images':set(),'unexpected_smart_links':[],'adsense_owner_configured':configured,'rights_status':'Remote image origin recorded; permissions and trademarks need evidence, not automatically cleared','smart_link_status':'Destination varies by location/device; owner/provider review required; no automated affiliate clicks'}
     for p in sorted(SITE.rglob('*.html')):inspect_page(p,report)
     report['missing_local_images']=sorted(report['missing_local_images'])
+    report['search_console_html_token_configured']=search_token_configured
+    rights_inventory(report,rights_csv)
     gate=(SITE/'assets/download-gate.js').read_text()
     if 'window.open(' in gate or "cta.target='_blank'" not in gate or 'autoLaunch' in (SITE/'assets/locker-continue.js').read_text():
         raise RuntimeError('Automatic offer launch or unsafe offer link regression')
@@ -111,4 +161,4 @@ def validate_distinct(copy,fields):
         if any(not v for v in vals) or len(set(vals))!=len(vals):
             raise ValueError('Repeated or missing editorial field: '+lang)
 if __name__=='__main__':
-    parser=argparse.ArgumentParser();parser.add_argument('--report');args=parser.parse_args();run(args.report)
+    parser=argparse.ArgumentParser();parser.add_argument('--report');parser.add_argument('--rights-csv');args=parser.parse_args();run(args.report,args.rights_csv)

@@ -32,17 +32,26 @@ for(const path of ['/security-tools.html','/productivity-apps.html','/creative-s
  const next=page.locator('.nexdo-page-next');if(await next.isEnabled()&&await next.isVisible()){const first=await page.locator('.nexdo-directory-row:not(.nexdo-page-hidden) a').first().getAttribute('href');await next.click();assert(await page.locator('.nexdo-directory-row:not(.nexdo-page-hidden)').count()<=8);assert.notEqual(await page.locator('.nexdo-directory-row:not(.nexdo-page-hidden) a').first().getAttribute('href'),first);await page.locator('.nexdo-page-prev').click();assert.equal(await page.locator('.nexdo-directory-row:not(.nexdo-page-hidden) a').first().getAttribute('href'),first)}
  }
  if(mobile&&path==='/games/'){
- // Test the real scrollable rail rather than an arbitrary point possibly covered by sticky UI.
- const row=page.locator('.nexdo-directory-row').first();
- await row.evaluate(e=>{e.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});e.scrollLeft=0;});
- await page.waitForFunction(()=>{const e=document.querySelector('.nexdo-directory-row');return e&&e.scrollWidth>e.clientWidth+10});
- const point=await row.evaluate(e=>{const r=e.getBoundingClientRect();for(const fy of [.5,.35,.65]){const x=r.left+r.width*.8,y=r.top+r.height*fy;if(e.contains(document.elementFromPoint(x,y)))return {x,y,width:r.width}}return null});
- assert(point,'No unobstructed touch point on games rail');
- const {x,y,width:railWidth}=point,cdp=await ctx.newCDPSession(page);
- await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x,y}]});
- for(let k=1;k<=14;k++){await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:x-railWidth*.045*k,y}]});await page.waitForTimeout(25)}
- await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});await cdp.detach();
- await page.waitForFunction(()=>document.querySelector('.nexdo-directory-row').scrollLeft>10);
+ // A real native gesture on a visible, unobstructed rail; preserve the scrolling assertion.
+ const row=page.locator('.nexdo-directory-row:not(.nexdo-page-hidden)').first();
+ await row.evaluate(e=>{e.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});e.scrollLeft=0});
+ await page.waitForFunction(()=>{const e=document.querySelector('.nexdo-directory-row:not(.nexdo-page-hidden)');return e&&e.scrollWidth>e.clientWidth+10});
+ const cdp=await ctx.newCDPSession(page);
+ try{
+  for(let attempt=0;attempt<3;attempt++){
+   await row.evaluate(e=>{e.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});e.scrollLeft=0});
+   const point=await row.evaluate(e=>{const r=e.getBoundingClientRect();for(const fy of [.5,.35,.65,.2,.8]){const y=r.top+r.height*fy,x=r.left+r.width*.82,endX=r.left+r.width*.18;if(y>0&&y<innerHeight&&[x,(x+endX)/2,endX].every(v=>e.contains(document.elementFromPoint(v,y))))return {x,y,endX}}return null});
+   assert(point,'No unobstructed horizontal touch path on games rail');
+   const {x,y,endX}=point;
+   await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x,y}]});
+   for(let k=1;k<=18;k++){await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:x+(endX-x)*k/18,y}]});await page.waitForTimeout(25)}
+   await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+   await page.waitForTimeout(450);
+   if(await row.evaluate(e=>e.scrollLeft>10))break;
+  }
+ }finally{await cdp.detach()}
+ const gesture=await row.evaluate(e=>({scrollLeft:e.scrollLeft,scrollWidth:e.scrollWidth,clientWidth:e.clientWidth,touchAction:getComputedStyle(e).touchAction,overflowX:getComputedStyle(e).overflowX}));
+ assert(gesture.scrollLeft>10,'Native games rail swipe failed: '+JSON.stringify(gesture));
  assert.equal(new URL(page.url()).pathname,path);
  const search=page.locator('#v-search');await search.fill('Word Search');await page.waitForFunction(()=>[...document.querySelectorAll('.nexdo-directory-row')].every(r=>[...r.children].every(c=>!c.hidden)));
  await search.fill('');
