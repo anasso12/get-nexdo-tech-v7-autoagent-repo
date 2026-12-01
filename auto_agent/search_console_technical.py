@@ -73,6 +73,6 @@ def main():
     summary={'checked':len(rows),'results':counts,'needs_review':len(pending),'note':'Current HTTP results; not a Search Console validation result.'}
     (OUT/'summary.json').write_text(json.dumps(summary,indent=2))
     print('TECHNICAL COVERAGE',json.dumps(summary),flush=True)
-    for r in pending:print('REVIEW',r['result'],r['status'],r['url'],flush=True)
+    for r in pending:print('REVIEW',json.dumps(r,ensure_ascii=False),flush=True)
     if pending:raise SystemExit(1)
 if __name__=='__main__':main()

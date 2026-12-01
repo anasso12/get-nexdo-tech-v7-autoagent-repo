@@ -1,0 +1,21 @@
+name: NEXDO — Post-deployment SEO and ownership recheck
+on:
+  push:
+    paths:
+      - 'auto_agent/verify_live_seo.sh'
+      - '.github/workflows/live-seo-recheck.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'beautifulsoup4>=4.12,<5'
+      - name: Verify production SEO and AdSense owner configuration
+        run: bash auto_agent/verify_live_seo.sh
