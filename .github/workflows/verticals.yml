@@ -265,9 +265,12 @@ jobs:
           assert 'site-lang-dropdown' in nav and 'root.append(language,menu)' in nav and 'site-category-dropdown' in nav, 'Mobile premium menu bundle incomplete'
           assert "['security','/security-tools.html']" in nav and "['developer','/developer-tools.html']" in nav, 'Header sections missing in deployed script'
           gate=get('/assets/download-gate.js')
-          assert "window.open(SMART_LINK,'_blank','noopener,noreferrer')" in gate and "location.assign(source)" in gate and "internalAppPage(card)" in gate and "sessionStorage.setItem" not in gate, 'Smart Link gateway or official navigation missing'
+          assert "window.open(" not in gate and "location.assign(source)" not in gate and "internalAppPage(card)" in gate and "sessionStorage.setItem" not in gate, 'Unexpected automatic offer or catalog navigation missing'
+          assert "cta.href=SMART_LINK" in gate and "cta.target='_blank'" in gate and "sponsored nofollow noopener noreferrer" in gate and "hero.after(section)" in gate, 'Opt-in sponsored banner missing'
+          offer_css=get('/assets/sponsored-offer.css')
+          assert 'light-gift.webp' in offer_css and 'dark-gift.webp' in offer_css and 'nexdo-sponsored' in offer_css, 'Sponsored banner styling missing'
           cont=get('/assets/locker-continue.js')
-          assert "official-continue" in cont and "autoLaunch" in cont, 'Legacy direct-visit fallback missing'
+          assert "official-continue" in cont and "autoLaunch" not in cont and "window._CJ" not in cont, 'Legacy official fallback missing or launches an offer automatically'
           for locale in ('','fr/','ar/'):
               offer=get('/'+locale+'locker.html')
               assert 'id="official-continue"' in offer and 'id="locker-view-offer"' not in offer, 'Unexpected second locker button in '+locale
@@ -291,7 +294,7 @@ jobs:
                       path='/'+locale+kind+'/apps/'+slug+'/'
                       soup=BeautifulSoup(get(path),'html.parser')
                       assert soup.select_one('script[src="/assets/verticals.js"]'),path
-          print('LIVE NAVIGATION + SMART LINK QA PASSED: all sections, PC/mobile/games routes and legacy fallback in EN/FR/AR')
+          print('LIVE NAVIGATION + OPT-IN SPONSORED QA PASSED: all sections, PC/mobile/games routes and legacy fallback in EN/FR/AR')
           PY_LIVE
       - name: Report remaining quota after catch-up
         if: always() && steps.choice.outputs.mode == 'publish'
