@@ -18,6 +18,11 @@ const base=(process.env.OFFER_TEST_BASE||'http://127.0.0.1:8765').replace(/\/$/,
   assert((await popup.locator('a').getAttribute('rel')).includes('sponsored'));
   assert.equal(await popup.locator('a').getAttribute('href'),'https://hub.hoprly.com/s?p=o0J6y2e3W0TU7Js');
   assert(await popup.locator('.nexdo-offer-popup-wall .nexdo-hero-column').count()>0,'Hero animation background missing');
+  await popup.locator('.nexdo-offer-gift svg').waitFor({state:'visible',timeout:15000});
+  await page.waitForFunction(()=>document.querySelector('[data-nexdo-offer-popup]')?.dataset.giftReady==='1');
+  const gift=await popup.locator('.nexdo-offer-gift svg').evaluate(svg=>({paths:svg.querySelectorAll('path').length,viewBox:svg.getAttribute('viewBox')}));
+  assert(gift.paths>10&&gift.viewBox,'Original vector gift not rendered');
+
   const b=await popup.boundingBox();assert(b&&b.x>=0&&b.y>=0&&b.x+b.width<=width+1&&b.y+b.height<=821,'Popup outside viewport');
   assert.equal(page.context().pages().length,1,'No unsolicited external tab');
   await popup.locator('.nexdo-offer-popup-close').click();assert.equal(await popup.count(),0);

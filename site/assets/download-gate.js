@@ -98,6 +98,35 @@ const timer=window.setInterval(()=>{if(!section.isConnected){clearInterval(timer
  pause.addEventListener('click',()=>{paused=!paused;pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-pressed',String(paused));pause.setAttribute('aria-label',w[paused?3:2])});
  if(reduced?.matches)pause.hidden=true;
 }
+// Local pinned Lottie renderer; only load when the homepage offer is actually shown.
+let giftPlayerPromise;
+function loadGiftPlayer(){
+ if(window.lottie?.loadAnimation)return Promise.resolve(window.lottie);
+ if(!giftPlayerPromise)giftPlayerPromise=new Promise((resolve,reject)=>{
+  const script=document.createElement('script');script.src='/assets/vendor/lottie-light-5.12.2.min.js';script.async=true;
+  script.onload=()=>window.lottie?.loadAnimation?resolve(window.lottie):reject(new Error('Lottie renderer unavailable'));
+  script.onerror=()=>reject(new Error('Lottie renderer failed'));document.head.append(script);
+ }).catch(error=>{giftPlayerPromise=null;throw error});
+ return giftPlayerPromise;
+}
+function mountGift(popup,host,reduced){
+ let animation=null,disposed=false,ready=false;
+ const sync=()=>{
+  if(!animation||!ready||disposed)return;
+  if(reduced?.matches){animation.goToAndStop(58,true);return}
+  if(document.hidden||popup.hasAttribute('data-animation-paused'))animation.pause();else animation.play();
+ };
+ Promise.all([loadGiftPlayer(),fetch('/assets/animations/gift-box-white.json').then(r=>{if(!r.ok)throw new Error('Gift asset unavailable');return r.json()})]).then(([player,data])=>{
+  if(disposed||!popup.isConnected)return;
+  // Keep the uploaded JSON intact on disk; omit only its opaque white background in the renderer.
+  data.layers=data.layers.filter(layer=>!(layer.ty===1&&layer.nm==='White Solid 1'));
+  animation=player.loadAnimation({container:host,renderer:'svg',loop:true,autoplay:false,animationData:data,rendererSettings:{preserveAspectRatio:'xMidYMid meet',progressiveLoad:false}});
+  animation.addEventListener('DOMLoaded',()=>{if(disposed)return;ready=true;popup.dataset.giftReady='1';sync()});
+  animation.addEventListener('data_failed',()=>{if(!disposed){animation?.destroy();animation=null;ready=false;delete popup.dataset.giftReady}});
+ }).catch(()=>{if(!disposed)delete popup.dataset.giftReady});
+ document.addEventListener('visibilitychange',sync);reduced?.addEventListener?.('change',sync);
+ return {sync,destroy(){disposed=true;document.removeEventListener('visibilitychange',sync);reduced?.removeEventListener?.('change',sync);animation?.destroy();animation=null}};
+}
 function scheduleOfferPopup(hero,copy,labels,lang,el){
  const key='nexdo-partner-popup-shown-v2';
  try{if(sessionStorage[key])return}catch{}
@@ -133,13 +162,15 @@ function scheduleOfferPopup(hero,copy,labels,lang,el){
   const later=el('button','nexdo-offer-popup-later',strings[1]);later.type='button';
   const pause=el('button','nexdo-offer-popup-pause','Ⅱ');pause.type='button';pause.setAttribute('aria-label',strings[2]);pause.setAttribute('aria-pressed','false');
   const reduced=window.matchMedia?.('(prefers-reduced-motion: reduce)');
+  const gift=el('div','nexdo-offer-gift');gift.setAttribute('aria-hidden','true');gift.setAttribute('inert','');
+  let giftController=null;
   if(reduced?.matches)pause.hidden=true;
-  pause.addEventListener('click',()=>{const paused=popup.toggleAttribute('data-animation-paused');pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-label',strings[paused?3:2]);pause.setAttribute('aria-pressed',String(paused))});
-  function dismiss(){document.removeEventListener('keydown',escape);popup.remove()}
+  pause.addEventListener('click',()=>{const paused=popup.toggleAttribute('data-animation-paused');pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-label',strings[paused?3:2]);pause.setAttribute('aria-pressed',String(paused));giftController?.sync()});
+  function dismiss(){giftController?.destroy();document.removeEventListener('keydown',escape);popup.remove()}
   function escape(event){if(event.key==='Escape'&&!event.defaultPrevented)dismiss()}
   close.addEventListener('click',dismiss);later.addEventListener('click',dismiss);cta.addEventListener('click',()=>window.setTimeout(dismiss,0));
   document.addEventListener('keydown',escape);
-  content.append(label,title,desc,cta,note,later);popup.append(art,content,pause,close);document.body.append(popup);
+  content.append(label,title,desc,cta,note,later);popup.append(art,gift,content,pause,close);document.body.append(popup);giftController=mountGift(popup,gift,reduced);
   try{sessionStorage[key]='1'}catch{}
  }
  window.setTimeout(open,5000);
