@@ -3448,5 +3448,497 @@
       "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
       "An exhaustive review of design tool hover areas"
     ]
+  },
+  {
+    "slug": "evaluating-mcp-tooling-a-practical-guide-for-agentic-systems-2026-12-01",
+    "date": "2026-12-01",
+    "bucket": "mcp",
+    "art": "ai",
+    "copy": {
+      "en": {
+        "title": "Evaluating MCP Tooling: A Practical Guide for Agentic Systems",
+        "description": "Compare pipeshub-ai, nightingale, dashboard-icons, serena, and FunASR to optimize your AI agent infrastructure and data connectivity.",
+        "keyword": "MCP server comparison for AI agents",
+        "intro": "As AI agents become central to modern workflows, the Model Context Protocol (MCP) has emerged as a vital standard for connecting these agents to external data and tools. Selecting the right MCP server depends heavily on your specific operational needs, whether you are managing enterprise search, monitoring system metrics, or building complex coding environments. This guide evaluates five distinct MCP-compatible tools to help you determine which components best fit your current technical architecture and automation requirements.",
+        "sections": [
+          {
+            "heading": "Enterprise Data Connectivity with pipeshub-ai",
+            "body": "For organizations requiring deep integration with internal knowledge bases, pipeshub-ai serves as a robust context layer. It is designed to handle permission-aware search across more than 30 sources, including Slack, Google Drive, Jira, GitHub, and Microsoft 365. By providing cited answers for both human users and AI agents, it bridges the gap between fragmented enterprise data and intelligent processing. Its support for self-hosted or cloud deployments makes it a versatile choice for teams prioritizing data sovereignty and secure, context-rich AI interactions."
+          },
+          {
+            "heading": "System Monitoring and Alerting via nightingale",
+            "body": "When your AI agent needs to act as a system administrator or monitor infrastructure health, nightingale provides a specialized solution. It is an open-source, self-hosted platform focused on metrics, logs, and database monitoring. By including a built-in AI agent and an MCP server, it allows agents to query system performance data directly. This integration is particularly useful for automated incident response workflows where an agent needs to interpret log data or trigger alerts based on real-time system metrics."
+          },
+          {
+            "heading": "Visual Asset Management with dashboard-icons",
+            "body": "The dashboard-icons project offers a practical utility for developers building agentic interfaces. With over 3,400 curated icons and logos available in SVG, PNG, and WEBP formats, it simplifies the visual representation of tools and services within dashboards. Its MCP server support extends this utility to various environments, including Claude Code, Codex, ChatGPT, Cursor, Hermes, and OpenClaw. This tool is essential for teams focused on creating intuitive, visually consistent interfaces for their AI-driven applications and agent management consoles."
+          },
+          {
+            "heading": "Advanced Coding Environments with serena",
+            "body": "serena positions itself as an IDE specifically for your AI agent. It provides a powerful MCP toolkit focused on coding tasks, offering advanced semantic retrieval and editing capabilities. By enabling agents to navigate and modify codebases with high precision, it serves as a critical component for automated software development pipelines. If your primary goal is to enhance the coding proficiency of your agents, serena offers the specialized functionality required to handle complex repository interactions and semantic code analysis effectively."
+          },
+          {
+            "heading": "Speech Processing and ASR with FunASR",
+            "body": "FunASR is a comprehensive open-source toolkit designed for speech recognition, inference, and streaming ASR pipelines. Beyond basic transcription, it supports VAD, punctuation, and speaker diarization, making it highly effective for voice-enabled AI applications. Its compatibility with OpenAI-compatible and MCP serving allows developers to integrate sophisticated audio processing directly into agent workflows. This is an ideal choice for projects involving real-time voice interaction, meeting transcription, or any scenario where audio data must be converted into actionable text for an agent."
+          }
+        ],
+        "conclusion": "Choosing the right MCP server requires balancing your specific functional needs—whether data search, system monitoring, visual assets, coding, or audio processing—with your deployment environment. By evaluating these tools based on their core capabilities, you can build a more efficient and capable agentic infrastructure.",
+        "hero_alt": "A conceptual illustration of interconnected digital nodes representing AI agent infrastructure.",
+        "mid_alt": "A diagram showing the five tools: pipeshub-ai, nightingale, dashboard-icons, serena, and FunASR as nodes in an MCP network.",
+        "category": "MCP"
+      },
+      "fr": {
+        "title": "Évaluation des outils MCP : Guide pratique pour les systèmes agents",
+        "description": "Comparez pipeshub-ai, nightingale, dashboard-icons, serena et FunASR pour optimiser votre infrastructure d'agents IA et la connectivité des données.",
+        "keyword": "Comparaison de serveurs MCP pour agents IA",
+        "intro": "À mesure que les agents IA deviennent centraux dans les flux de travail modernes, le protocole MCP est devenu une norme vitale pour connecter ces agents aux données et outils externes. Le choix du bon serveur MCP dépend fortement de vos besoins opérationnels spécifiques, qu'il s'agisse de gérer la recherche en entreprise, de surveiller des métriques système ou de construire des environnements de codage complexes. Ce guide évalue cinq outils compatibles MCP pour vous aider à déterminer lesquels correspondent le mieux à votre architecture technique.",
+        "sections": [
+          {
+            "heading": "Connectivité des données d'entreprise avec pipeshub-ai",
+            "body": "Pour les organisations nécessitant une intégration profonde avec leurs bases de connaissances internes, pipeshub-ai sert de couche de contexte robuste. Il est conçu pour gérer la recherche avec gestion des permissions sur plus de 30 sources, incluant Slack, Google Drive, Jira, GitHub et Microsoft 365. En fournissant des réponses citées pour les humains et les agents, il comble le fossé entre les données fragmentées et le traitement intelligent. Son support pour les déploiements auto-hébergés ou cloud en fait un choix polyvalent."
+          },
+          {
+            "heading": "Surveillance système et alertes via nightingale",
+            "body": "Lorsque votre agent IA doit agir en tant qu'administrateur système ou surveiller la santé de l'infrastructure, nightingale fournit une solution spécialisée. C'est une plateforme open-source auto-hébergée axée sur les métriques, les journaux et la surveillance de bases de données. En incluant un agent IA intégré et un serveur MCP, il permet aux agents d'interroger directement les données de performance du système. Cette intégration est particulièrement utile pour les flux de travail de réponse aux incidents automatisés."
+          },
+          {
+            "heading": "Gestion des actifs visuels avec dashboard-icons",
+            "body": "Le projet dashboard-icons offre une utilité pratique pour les développeurs construisant des interfaces agentiques. Avec plus de 3 400 icônes et logos curatés disponibles en formats SVG, PNG et WEBP, il simplifie la représentation visuelle des outils au sein des tableaux de bord. Son support de serveur MCP étend cette utilité à divers environnements, incluant Claude Code, Codex, ChatGPT, Cursor, Hermes et OpenClaw. Cet outil est essentiel pour les équipes axées sur la création d'interfaces intuitives et cohérentes."
+          },
+          {
+            "heading": "Environnements de codage avancés avec serena",
+            "body": "serena se positionne comme un IDE spécifiquement pour votre agent IA. Il fournit une boîte à outils MCP puissante axée sur les tâches de codage, offrant des capacités de récupération sémantique et d'édition avancées. En permettant aux agents de naviguer et de modifier les bases de code avec une grande précision, il sert de composant critique pour les pipelines de développement logiciel automatisés. Si votre objectif est d'améliorer la compétence de codage de vos agents, serena offre les fonctionnalités spécialisées nécessaires."
+          },
+          {
+            "heading": "Traitement de la parole et ASR avec FunASR",
+            "body": "FunASR est une boîte à outils open-source complète conçue pour la reconnaissance vocale, l'inférence et les pipelines ASR en streaming. Au-delà de la transcription de base, il prend en charge le VAD, la ponctuation et la diarisation des locuteurs, ce qui le rend très efficace pour les applications IA vocales. Sa compatibilité avec le service MCP permet aux développeurs d'intégrer un traitement audio sophistiqué directement dans les flux de travail des agents. C'est un choix idéal pour les projets impliquant une interaction vocale en temps réel."
+          }
+        ],
+        "conclusion": "Le choix du bon serveur MCP nécessite d'équilibrer vos besoins fonctionnels spécifiques avec votre environnement de déploiement. En évaluant ces outils, vous pouvez construire une infrastructure agentique plus efficace.",
+        "hero_alt": "Illustration conceptuelle de nœuds numériques interconnectés représentant l'infrastructure d'agents IA.",
+        "mid_alt": "Diagramme montrant les cinq outils : pipeshub-ai, nightingale, dashboard-icons, serena et FunASR comme nœuds dans un réseau MCP.",
+        "category": "MCP"
+      },
+      "ar": {
+        "title": "تقييم أدوات MCP: دليل عملي لأنظمة الوكلاء الذكية",
+        "description": "قارن بين pipeshub-ai وnightingale وdashboard-icons وserena وFunASR لتحسين بنية وكلاء الذكاء الاصطناعي لديك.",
+        "keyword": "مقارنة خوادم MCP لوكلاء الذكاء الاصطناعي",
+        "intro": "مع تزايد أهمية وكلاء الذكاء الاصطناعي في سير العمل الحديث، أصبح بروتوكول سياق النموذج (MCP) معياراً حيوياً لربط هؤلاء الوكلاء بالبيانات والأدوات الخارجية. يعتمد اختيار خادم MCP المناسب بشكل كبير على احتياجاتك التشغيلية المحددة، سواء كنت تدير بحثاً مؤسسياً، أو تراقب مقاييس النظام، أو تبني بيئات برمجة معقدة. يقيم هذا الدليل خمس أدوات متوافقة مع MCP لمساعدتك في تحديد المكونات التي تناسب بنيتك التقنية الحالية.",
+        "sections": [
+          {
+            "heading": "اتصال بيانات المؤسسة مع pipeshub-ai",
+            "body": "بالنسبة للمؤسسات التي تتطلب تكاملاً عميقاً مع قواعد المعرفة الداخلية، يعمل pipeshub-ai كطبقة سياق قوية. تم تصميمه للتعامل مع البحث المدرك للأذونات عبر أكثر من 30 مصدراً، بما في ذلك Slack وGoogle Drive وJira وGitHub وMicrosoft 365. من خلال توفير إجابات موثقة لكل من البشر والوكلاء، فإنه يسد الفجوة بين البيانات المجزأة والمعالجة الذكية. إن دعمه للنشر الذاتي أو السحابي يجعله خياراً مرناً للفرق التي تعطي الأولوية لسيادة البيانات وتفاعلات الذكاء الاصطناعي الآمنة."
+          },
+          {
+            "heading": "مراقبة النظام والتنبيهات عبر nightingale",
+            "body": "عندما يحتاج وكيل الذكاء الاصطناعي الخاص بك إلى العمل كمسؤول نظام أو مراقبة صحة البنية التحتية، يوفر nightingale حلاً متخصصاً. إنها منصة مفتوحة المصدر ذاتية الاستضافة تركز على المقاييس والسجلات ومراقبة قواعد البيانات. من خلال تضمين وكيل ذكاء اصطناعي وخادم MCP، فإنه يسمح للوكلاء بالاستعلام عن بيانات أداء النظام مباشرة. يعد هذا التكامل مفيداً بشكل خاص لسير عمل الاستجابة للحوادث المؤتمتة حيث يحتاج الوكيل إلى تفسير بيانات السجل أو إطلاق تنبيهات بناءً على مقاييس النظام في الوقت الفعلي."
+          },
+          {
+            "heading": "إدارة الأصول المرئية مع dashboard-icons",
+            "body": "يوفر مشروع dashboard-icons أداة عملية للمطورين الذين يبنون واجهات وكلاء. مع أكثر من 3400 أيقونة وشعار منسق متاح بتنسيقات SVG وPNG وWEBP، فإنه يبسط التمثيل المرئي للأدوات والخدمات داخل لوحات المعلومات. يمتد دعم خادم MCP الخاص به إلى بيئات مختلفة، بما في ذلك Claude Code وCodex وChatGPT وCursor وHermes وOpenClaw. تعد هذه الأداة ضرورية للفرق التي تركز على إنشاء واجهات بديهية ومتسقة بصرياً لتطبيقاتهم المعتمدة على الذكاء الاصطناعي."
+          },
+          {
+            "heading": "بيئات البرمجة المتقدمة مع serena",
+            "body": "تضع serena نفسها كبيئة تطوير متكاملة (IDE) مخصصة لوكيل الذكاء الاصطناعي الخاص بك. إنها توفر مجموعة أدوات MCP قوية تركز على مهام البرمجة، وتوفر قدرات استرجاع دلالي وتحرير متقدمة. من خلال تمكين الوكلاء من التنقل وتعديل قواعد التعليمات البرمجية بدقة عالية، فإنها تعمل كمكون حاسم لخطوط أنابيب تطوير البرمجيات المؤتمتة. إذا كان هدفك الأساسي هو تعزيز كفاءة البرمجة لدى وكلائك، فإن serena توفر الوظائف المتخصصة اللازمة للتعامل مع التفاعلات المعقدة."
+          },
+          {
+            "heading": "معالجة الكلام وASR مع FunASR",
+            "body": "FunASR هي مجموعة أدوات مفتوحة المصدر شاملة مصممة للتعرف على الكلام والاستدلال وخطوط أنابيب ASR المتدفقة. بالإضافة إلى النسخ الأساسي، فهي تدعم VAD وعلامات الترقيم وتحديد هوية المتحدث، مما يجعلها فعالة للغاية لتطبيقات الذكاء الاصطناعي التي تعمل بالصوت. يسمح توافقها مع خدمة MCP للمطورين بدمج معالجة الصوت المتطورة مباشرة في سير عمل الوكيل. هذا خيار مثالي للمشاريع التي تتضمن تفاعلاً صوتياً في الوقت الفعلي أو نسخ الاجتماعات."
+          }
+        ],
+        "conclusion": "يتطلب اختيار خادم MCP المناسب موازنة احتياجاتك الوظيفية المحددة مع بيئة النشر الخاصة بك. من خلال تقييم هذه الأدوات بناءً على قدراتها الأساسية، يمكنك بناء بنية تحتية أكثر كفاءة وقدرة للوكلاء الذكية.",
+        "hero_alt": "رسم توضيحي مفاهيمي لعقد رقمية مترابطة تمثل بنية تحتية لوكلاء الذكاء الاصطناعي.",
+        "mid_alt": "رسم بياني يوضح الأدوات الخمس: pipeshub-ai وnightingale وdashboard-icons وserena وFunASR كعقد في شبكة MCP.",
+        "category": "MCP"
+      }
+    },
+    "tools": [
+      {
+        "id": "github-944080744",
+        "name": "pipeshub-ai",
+        "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.",
+        "source": "https://github.com/pipeshub-ai/pipeshub-ai",
+        "path": "/mcp/apps/pipeshub-ai-pipeshub-ai-944080744/",
+        "platform": "MCP / see setup",
+        "date": "2026-11-27",
+        "stars": 4165
+      },
+      {
+        "id": "github-244694886",
+        "name": "nightingale",
+        "description": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
+        "source": "https://github.com/ccfos/nightingale",
+        "path": "/mcp/apps/ccfos-nightingale-244694886/",
+        "platform": "MCP / see setup",
+        "date": "2026-11-30",
+        "stars": 13529
+      },
+      {
+        "id": "github-525443495",
+        "name": "dashboard-icons",
+        "description": "3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw.",
+        "source": "https://github.com/homarr-labs/dashboard-icons",
+        "path": "/mcp/apps/homarr-labs-dashboard-icons-525443495/",
+        "platform": "MCP / see setup",
+        "date": "2026-11-30",
+        "stars": 9186
+      },
+      {
+        "id": "github-953683578",
+        "name": "serena",
+        "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
+        "source": "https://github.com/oraios/serena",
+        "path": "/mcp/apps/oraios-serena-953683578/",
+        "platform": "MCP / see setup",
+        "date": "2026-11-28",
+        "stars": 31762
+      },
+      {
+        "id": "github-569959091",
+        "name": "FunASR",
+        "description": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.",
+        "source": "https://github.com/modelscope/FunASR",
+        "path": "/mcp/apps/modelscope-funasr-569959091/",
+        "platform": "MCP / see setup",
+        "date": "2026-11-28",
+        "stars": 21153
+      }
+    ],
+    "signals": [
+      "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "A Visual Guide to Agent Harnesses",
+      "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "People must remain in control of the future",
+      "Show HN: Device, a free open-source DAW for Mac, Windows and Linux"
+    ]
+  },
+  {
+    "slug": "choosing-the-right-game-for-your-specific-playstyle-and-platform-2026-12-01",
+    "date": "2026-12-01",
+    "bucket": "games",
+    "art": "games",
+    "copy": {
+      "en": {
+        "title": "Choosing the right game for your specific playstyle and platform",
+        "description": "Compare top gaming titles across PC and mobile to find the perfect experience for your next session, whether you want action, puzzles, or social fun.",
+        "keyword": "best games for PC and mobile",
+        "intro": "Selecting the right game depends heavily on your available hardware and the type of experience you seek. Whether you are looking for a deep, immersive RPG on your PC or a quick, satisfying puzzle on your mobile device, the current landscape offers diverse options. This guide evaluates five distinct titles—Food Hunt: Pixel Puzzle, Tomb of the Mask: Pixel Maze, Where Winds Meet, THE FINALS, and Wavelength—to help you determine which fits your gaming habits best.",
+        "sections": [
+          {
+            "heading": "Immersive PC Adventures: Where Winds Meet",
+            "body": "For players seeking a deep, narrative-driven experience, Where Winds Meet stands out as an open-world action-adventure RPG set in ancient China. This title is designed for Windows platforms and focuses on character progression, taking you from a humble wanderer to a master of martial arts. It is the ideal choice if you have a PC setup and want to invest time into a sprawling world where your reputation as a hero or chaos-bringer is built through exploration and combat mastery."
+          },
+          {
+            "heading": "High-Octane Competitive Action: THE FINALS",
+            "body": "If your preference leans toward fast-paced, competitive multiplayer, THE FINALS offers a unique take on the FPS genre. Available on Windows, this free-to-play game show environment emphasizes environmental destruction, allowing you to manipulate the arena to your advantage. It is best suited for players who enjoy high-intensity sessions and tactical team play. Unlike the slower-paced RPGs, this title requires quick reflexes and constant adaptation to the changing battlefield, making it a staple for competitive PC gamers."
+          },
+          {
+            "heading": "Satisfying Mobile Puzzles: Food Hunt and Tomb of the Mask",
+            "body": "Mobile gaming often serves as a bridge between busy moments, and both Food Hunt: Pixel Puzzle and Tomb of the Mask: Pixel Maze excel here. Food Hunt is a color-sorting puzzle that turns pixel art into a board to be cleared, perfect for those who enjoy methodical, visually pleasing tasks. Conversely, Tomb of the Mask offers an arcade-style, procedurally generated vertical labyrinth. While Food Hunt is about precision and color, Tomb of the Mask is about speed, reflexes, and navigating traps, providing two distinct flavors of mobile engagement."
+          },
+          {
+            "heading": "Social and Party Dynamics: Wavelength",
+            "body": "Gaming is not always a solitary pursuit, and Wavelength is specifically engineered for social interaction. As a digital adaptation of a board game, it supports 2 to 10+ players, making it an excellent choice for gatherings or remote play with friends. The core mechanic involves reading your friends' minds by placing clues on a spectrum. It is the most accessible title in this list, requiring no high-end hardware or intense skill, focusing instead on communication and shared laughter."
+          },
+          {
+            "heading": "Methodology for Selecting Your Next Game",
+            "body": "To choose the right game, first identify your platform: Windows users have access to expansive titles like Where Winds Meet and THE FINALS, while iOS/iPadOS users have a wealth of portable options like Food Hunt, Tomb of the Mask, and Wavelength. Next, consider your time commitment: RPGs and competitive shooters demand focus, whereas mobile puzzles and party games are better for short bursts or social settings. By matching these categories to your current schedule and hardware, you can ensure your next download provides the intended experience."
+          }
+        ],
+        "conclusion": "Whether you are looking for the scale of an open-world RPG, the intensity of a competitive shooter, or the social connection of a party game, these five titles cover a broad spectrum of gaming needs. Evaluate your platform and your mood to make the best choice.",
+        "hero_alt": "A digital illustration showing a split screen between a PC monitor displaying an RPG landscape and a mobile device showing a colorful puzzle game.",
+        "mid_alt": "A diagram showing the five games categorized by platform and genre: PC (Where Winds Meet, THE FINALS) and Mobile (Food Hunt, Tomb of the Mask, Wavelength).",
+        "category": "Games"
+      },
+      "fr": {
+        "title": "Choisir le bon jeu selon votre style de jeu et votre plateforme",
+        "description": "Comparez les meilleurs titres sur PC et mobile pour trouver l'expérience parfaite, qu'il s'agisse d'action, de réflexion ou de divertissement social.",
+        "keyword": "meilleurs jeux PC et mobile",
+        "intro": "Le choix d'un jeu dépend de votre matériel et du type d'expérience recherchée. Que vous souhaitiez un RPG immersif sur PC ou un puzzle satisfaisant sur mobile, le marché actuel offre des options variées. Ce guide évalue cinq titres : Food Hunt: Pixel Puzzle, Tomb of the Mask: Pixel Maze, Where Winds Meet, THE FINALS et Wavelength pour vous aider à choisir.",
+        "sections": [
+          {
+            "heading": "Aventures PC immersives : Where Winds Meet",
+            "body": "Pour les joueurs en quête d'une expérience narrative profonde, Where Winds Meet est un RPG d'action en monde ouvert situé dans la Chine ancienne. Disponible sur Windows, ce titre se concentre sur la progression du personnage, vous faisant passer de simple vagabond à maître des arts martiaux. C'est le choix idéal si vous disposez d'un PC et souhaitez vous investir dans un monde vaste où votre réputation se construit à travers l'exploration et la maîtrise du combat."
+          },
+          {
+            "heading": "Action compétitive intense : THE FINALS",
+            "body": "Si vous préférez le multijoueur compétitif, THE FINALS propose une approche unique du FPS. Disponible sur Windows, ce jeu gratuit met l'accent sur la destruction environnementale, vous permettant de manipuler l'arène. Il est parfait pour les joueurs qui aiment les sessions intenses et le jeu tactique en équipe. Contrairement aux RPG, ce titre exige des réflexes rapides et une adaptation constante, ce qui en fait un incontournable pour les joueurs PC compétitifs."
+          },
+          {
+            "heading": "Puzzles mobiles satisfaisants : Food Hunt et Tomb of the Mask",
+            "body": "Le jeu mobile sert souvent de pause, et Food Hunt: Pixel Puzzle ainsi que Tomb of the Mask: Pixel Maze excellent dans ce domaine. Food Hunt est un puzzle de tri de couleurs transformant l'art pixelisé en plateau à vider, idéal pour ceux qui aiment les tâches méthodiques. À l'inverse, Tomb of the Mask propose un labyrinthe vertical généré de manière procédurale. Alors que Food Hunt mise sur la précision, Tomb of the Mask privilégie la vitesse et les réflexes."
+          },
+          {
+            "heading": "Dynamique sociale : Wavelength",
+            "body": "Le jeu n'est pas toujours solitaire, et Wavelength est conçu pour l'interaction sociale. Adaptation numérique d'un jeu de société, il prend en charge de 2 à 10+ joueurs, ce qui en fait un excellent choix pour les réunions ou le jeu à distance. Le mécanisme consiste à lire dans les pensées de vos amis en plaçant des indices sur un spectre. C'est le titre le plus accessible de cette liste, axé sur la communication et le partage plutôt que sur la compétence technique."
+          },
+          {
+            "heading": "Méthodologie pour choisir votre prochain jeu",
+            "body": "Pour choisir le bon jeu, identifiez d'abord votre plateforme : les utilisateurs Windows ont accès à des titres vastes comme Where Winds Meet et THE FINALS, tandis que les utilisateurs iOS/iPadOS disposent d'options portables comme Food Hunt, Tomb of the Mask et Wavelength. Ensuite, considérez votre temps disponible : les RPG et les jeux de tir demandent de la concentration, tandis que les puzzles et les jeux de société sont parfaits pour des sessions courtes. En alignant ces critères, vous trouverez le jeu idéal."
+          }
+        ],
+        "conclusion": "Que vous recherchiez l'envergure d'un RPG, l'intensité d'un jeu de tir ou la connexion sociale d'un jeu de société, ces cinq titres couvrent un large éventail de besoins.",
+        "hero_alt": "Illustration numérique montrant un écran divisé entre un PC affichant un RPG et un mobile affichant un puzzle coloré.",
+        "mid_alt": "Diagramme classant les cinq jeux par plateforme et genre : PC (Where Winds Meet, THE FINALS) et Mobile (Food Hunt, Tomb of the Mask, Wavelength).",
+        "category": "Jeux"
+      },
+      "ar": {
+        "title": "اختيار اللعبة المناسبة لأسلوب لعبك ومنصتك المفضلة",
+        "description": "قارن بين أفضل الألعاب على الكمبيوتر والهاتف المحمول للعثور على التجربة المثالية، سواء كنت تبحث عن الأكشن أو الألغاز أو الترفيه الاجتماعي.",
+        "keyword": "أفضل ألعاب الكمبيوتر والهاتف",
+        "intro": "يعتمد اختيار اللعبة المناسبة بشكل كبير على الأجهزة المتاحة لديك ونوع التجربة التي تبحث عنها. سواء كنت ترغب في لعبة تقمص أدوار غامرة على جهاز الكمبيوتر أو لغز سريع وممتع على هاتفك، فإن المشهد الحالي يقدم خيارات متنوعة. يقيم هذا الدليل خمسة عناوين متميزة لمساعدتك في تحديد ما يناسب عاداتك في اللعب.",
+        "sections": [
+          {
+            "heading": "مغامرات الكمبيوتر الغامرة: Where Winds Meet",
+            "body": "بالنسبة للاعبين الذين يبحثون عن تجربة عميقة تعتمد على القصة، تبرز لعبة Where Winds Meet كلعبة تقمص أدوار ومغامرات في عالم مفتوح تدور أحداثها في الصين القديمة. تم تصميم هذا العنوان لمنصات ويندوز ويركز على تطور الشخصية، حيث تأخذك من متجول بسيط إلى سيد في فنون الدفاع عن النفس. إنه الخيار المثالي إذا كان لديك جهاز كمبيوتر وترغب في استثمار الوقت في عالم واسع حيث تبني سمعتك كبطل أو صانع للفوضى من خلال الاستكشاف وإتقان القتال."
+          },
+          {
+            "heading": "أكشن تنافسي عالي السرعة: THE FINALS",
+            "body": "إذا كانت تفضيلاتك تميل نحو الألعاب التنافسية متعددة اللاعبين، فإن لعبة THE FINALS تقدم منظوراً فريداً لنوع ألعاب التصويب. تتوفر هذه اللعبة على ويندوز، وتركز على التدمير البيئي، مما يسمح لك بالتلاعب بالساحة لصالحك. إنها الأنسب للاعبين الذين يستمتعون بجلسات عالية الكثافة واللعب التكتيكي الجماعي. على عكس ألعاب تقمص الأدوار الأبطأ، تتطلب هذه اللعبة ردود فعل سريعة وتكيفاً مستمراً مع ساحة المعركة المتغيرة، مما يجعلها أساسية للاعبي الكمبيوتر التنافسيين."
+          },
+          {
+            "heading": "ألغاز الهاتف المحمول الممتعة: Food Hunt و Tomb of the Mask",
+            "body": "غالباً ما تكون ألعاب الهاتف المحمول بمثابة جسر بين اللحظات المزدحمة، وتتفوق كل من Food Hunt: Pixel Puzzle و Tomb of the Mask: Pixel Maze في هذا المجال. Food Hunt هي لغز لفرز الألوان يحول فن البكسل إلى لوحة يجب مسحها، وهي مثالية لأولئك الذين يستمتعون بالمهام المنهجية. على العكس من ذلك، تقدم Tomb of the Mask متاهة عمودية تم إنشاؤها إجرائياً بأسلوب الأركيد. بينما تتعلق Food Hunt بالدقة والألوان، تتعلق Tomb of the Mask بالسرعة وردود الفعل."
+          },
+          {
+            "heading": "الديناميكيات الاجتماعية: Wavelength",
+            "body": "اللعب ليس دائماً نشاطاً فردياً، وقد تم تصميم Wavelength خصيصاً للتفاعل الاجتماعي. بصفتها اقتباساً رقمياً للعبة لوحية، فهي تدعم من 2 إلى 10 لاعبين أو أكثر، مما يجعلها خياراً ممتازاً للتجمعات أو اللعب عن بعد مع الأصدقاء. تتضمن الآلية الأساسية قراءة أفكار أصدقائك من خلال وضع أدلة على طيف معين. إنها العنوان الأكثر سهولة في هذه القائمة، حيث لا تتطلب أجهزة متطورة أو مهارة مكثفة، بل تركز على التواصل والضحك المشترك."
+          },
+          {
+            "heading": "منهجية اختيار لعبتك القادمة",
+            "body": "لاختيار اللعبة المناسبة، حدد أولاً منصتك: يتمتع مستخدمو ويندوز بإمكانية الوصول إلى عناوين واسعة مثل Where Winds Meet و THE FINALS، بينما يمتلك مستخدمو iOS/iPadOS ثروة من الخيارات المحمولة مثل Food Hunt و Tomb of the Mask و Wavelength. بعد ذلك، ضع في اعتبارك التزامك بالوقت: تتطلب ألعاب تقمص الأدوار وألعاب التصويب التنافسية تركيزاً، بينما تعد ألغاز الهاتف والألعاب الاجتماعية أفضل للجلسات القصيرة. من خلال مطابقة هذه الفئات مع جدولك وأجهزتك، يمكنك ضمان أن توفر لعبتك القادمة التجربة المطلوبة."
+          }
+        ],
+        "conclusion": "سواء كنت تبحث عن حجم لعبة تقمص أدوار في عالم مفتوح، أو كثافة لعبة تصويب تنافسية، أو التواصل الاجتماعي في لعبة جماعية، فإن هذه العناوين الخمسة تغطي مجموعة واسعة من احتياجات الألعاب.",
+        "hero_alt": "رسم توضيحي رقمي يظهر شاشة مقسمة بين شاشة كمبيوتر تعرض مشهد لعبة تقمص أدوار وجهاز محمول يعرض لعبة ألغاز ملونة.",
+        "mid_alt": "رسم بياني يوضح الألعاب الخمس مصنفة حسب المنصة والنوع: الكمبيوتر (Where Winds Meet, THE FINALS) والهاتف المحمول (Food Hunt, Tomb of the Mask, Wavelength).",
+        "category": "الألعاب"
+      }
+    },
+    "tools": [
+      {
+        "id": "apple-6769314786",
+        "name": "Food Hunt: Pixel Puzzle",
+        "description": "Every level is a pixel art masterpiece. Your ants will devour it - one color at a time.\n\nFood Hunt is a satisfying color sort puzzle where the puzzle board IS the art. Each level presents a hand-crafted pixel art image built entirely from colored blocks. Sort your ants by color, send them in, and watch them eat the picture clean - block by block, until the board is empty and the level is cleared.\n\nHOW TO PLAY\nThe board is filled with a pixel art ",
+        "source": "https://apps.apple.com/us/app/food-hunt-pixel-puzzle/id6769314786?uo=4",
+        "path": "/games/apps/food-hunt-pixel-puzzle-6769314786/",
+        "platform": "iOS / iPadOS",
+        "date": "2026-11-29",
+        "stars": null
+      },
+      {
+        "id": "apple-1057889290",
+        "name": "Tomb of the Mask: Pixel Maze",
+        "description": "Tomb of the Mask is an arcade game with an infinite procedurally generated vertical labyrinth. Seeking for adventure you get into a tomb where you find a strange mask. You put it on and suddenly realize that you can now climb walls - easily and promptly. And that's when all the fun begins. \n\nYou'll face a variety of traps, enemies, game mechanics and power-ups. And as far as time doesn't wait, get a grip and up you go.\n\nWe Love You. Enjoy.\n\n\nSUBS",
+        "source": "https://apps.apple.com/us/app/tomb-of-the-mask-pixel-maze/id1057889290?uo=4",
+        "path": "/games/apps/tomb-of-the-mask-pixel-maze-1057889290/",
+        "platform": "iOS / iPadOS",
+        "date": "2026-11-29",
+        "stars": null
+      },
+      {
+        "id": "steam-3564740",
+        "name": "Where Winds Meet",
+        "description": "Step into an open-world action-adventure RPG set in ancient China. Uncover the secrets of your own identity as you rise from a humble village wanderer to the sword master of the imperial capital. Learn martial arts and build your reputation as a hero or a bringer of chaos in this free wuxia world.",
+        "source": "https://store.steampowered.com/app/3564740/",
+        "path": "/games/apps/where-winds-meet-steam-3564740/",
+        "platform": "Windows",
+        "date": "2026-11-28",
+        "stars": null
+      },
+      {
+        "id": "steam-2073850",
+        "name": "THE FINALS",
+        "description": "THE FINALS is the ultimate free-to-play FPS Game Show. Compete across fast-paced Modes and stunning Arenas, with unparalleled, unscripted destruction that turns the environment into your greatest Weapon. Steal the Show!",
+        "source": "https://store.steampowered.com/app/2073850/",
+        "path": "/games/apps/the-finals-steam-2073850/",
+        "platform": "Windows",
+        "date": "2026-11-29",
+        "stars": null
+      },
+      {
+        "id": "apple-1512834505",
+        "name": "Wavelength",
+        "description": "Hot or cold. Soft or hard. Wizard or…not a wizard? Work together to decide where your clue falls on the spectrum – and win by reading your friends’ minds. Free to play, no ads, 2 to 10+ players, in the same room or across the world.\n\n“One of the best party games we’ve ever played” -Polygon\n“The best party game since Codenames” -Dicebreaker\nApple Editors’ Choice & Game of the Day\n\nAn evolution of the hit boardgame — with real-time dial movements, ",
+        "source": "https://apps.apple.com/us/app/wavelength/id1512834505?uo=4",
+        "path": "/games/apps/wavelength-1512834505/",
+        "platform": "iOS / iPadOS",
+        "date": "2026-11-28",
+        "stars": null
+      }
+    ],
+    "signals": [
+      "pokemon winds and waves starters",
+      "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "We Must Pace the Frontier, Part 2",
+      "Best Buy will officially sell physical media in stores again",
+      "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud"
+    ]
+  },
+  {
+    "slug": "selecting-the-right-mcp-enabled-tools-for-specialized-automation-workflows-2026-12-01",
+    "date": "2026-12-01",
+    "bucket": "automation",
+    "art": "ai",
+    "copy": {
+      "en": {
+        "title": "Selecting the Right MCP-Enabled Tools for Specialized Automation Workflows",
+        "description": "Compare pipeshub-ai, AiSOC, TREK, xerj, and nightingale to optimize your agentic infrastructure with specialized MCP-compatible automation solutions.",
+        "keyword": "MCP-enabled automation tools",
+        "intro": "As agentic systems evolve, the ability to integrate specialized tools via the Model Context Protocol (MCP) has become essential for efficient automation. This guide examines five distinct tools—pipeshub-ai, AiSOC, TREK, xerj, and nightingale—each offering unique capabilities for data retrieval, security, planning, and observability. By evaluating these options based on their core functionality and integration potential, we help you determine which architecture best suits your specific automation requirements and operational environment.",
+        "sections": [
+          {
+            "heading": "Contextual Data Retrieval with pipeshub-ai",
+            "body": "pipeshub-ai serves as an open-source context layer designed to bridge the gap between enterprise data sources and AI agents. It provides permission-aware search capabilities across more than 30 platforms, including Slack, Google Drive, Jira, GitHub, and Microsoft 365. By offering both self-hosted and cloud deployment options, it allows teams to maintain control over their data while providing agents with cited answers. Its integration via MCP and SDKs makes it a strong candidate for organizations needing to ground their AI agents in reliable, real-time enterprise context."
+          },
+          {
+            "heading": "Security Operations and Agent Triage with AiSOC",
+            "body": "AiSOC focuses on the critical intersection of AI and security operations. As an open-source platform, it facilitates alert fusion, LLM-agent triage, and investigations mapped to the MITRE ATT&CK framework. A standout feature is its replayable decision ledger, which documents every step an agent takes, providing necessary transparency for security audits. Because it runs without requiring external API keys and is AGPL-3.0 licensed, it is an excellent choice for security-conscious teams looking to integrate agentic triage into their existing workflows via its dedicated MCP server."
+          },
+          {
+            "heading": "Planning and Logistics Automation with TREK",
+            "body": "TREK offers a comprehensive approach to travel and logistics planning, functioning as an open-source platform that includes real-time collaboration, budget management, and packing lists. Beyond its user-facing features, it includes an AI-ready MCP server that allows agents to interact with its planet-wide place search and routing capabilities. This makes TREK a unique tool for automation scenarios involving complex scheduling, resource allocation, or location-based data, providing a structured environment for agents to assist in planning tasks that require both human-readable interfaces and machine-accessible data."
+          },
+          {
+            "heading": "High-Performance Search and Memory with xerj",
+            "body": "xerj is designed for high-performance indexing and retrieval, utilizing a single Rust binary to handle code, documentation, logs, and various file formats like JSONL, CSV, and PDFs. It supports BM25 full-text, vector, and hybrid search, making it a robust choice for agent memory and RAG (Retrieval-Augmented Generation) implementations. With an Elasticsearch-compatible API and the ability to serve hundreds of reference memory corpora, xerj is ideal for developers building agents that require fast, reliable access to large, diverse datasets without the overhead of complex infrastructure."
+          },
+          {
+            "heading": "Observability and Alerting with nightingale",
+            "body": "nightingale provides a self-hosted solution for monitoring metrics, logs, and databases, which is essential for maintaining the health of any automated system. Its inclusion of a built-in AI agent and an MCP server allows for proactive alerting and automated incident response. By integrating observability directly into the agentic workflow, nightingale enables teams to monitor their infrastructure and trigger agentic actions based on real-time data. This makes it a vital component for those looking to close the loop between system monitoring and automated remediation."
+          }
+        ],
+        "conclusion": "Choosing the right MCP-enabled tool depends on your primary automation goal: pipeshub-ai for enterprise context, AiSOC for security, TREK for logistics, xerj for search performance, or nightingale for observability. Evaluate your specific data sources and operational needs to select the best fit.",
+        "hero_alt": "A digital illustration showing interconnected nodes representing various AI automation tools and data streams.",
+        "mid_alt": "A diagram displaying the names pipeshub-ai, AiSOC, TREK, xerj, and nightingale connected to a central MCP hub.",
+        "category": "AI & automation"
+      },
+      "fr": {
+        "title": "Choisir les bons outils compatibles MCP pour vos flux d'automatisation",
+        "description": "Comparez pipeshub-ai, AiSOC, TREK, xerj et nightingale pour optimiser votre infrastructure d'agents avec des solutions d'automatisation compatibles MCP.",
+        "keyword": "outils d'automatisation compatibles MCP",
+        "intro": "À mesure que les systèmes d'agents évoluent, la capacité d'intégrer des outils spécialisés via le protocole MCP est devenue essentielle. Ce guide examine cinq outils distincts — pipeshub-ai, AiSOC, TREK, xerj et nightingale — chacun offrant des capacités uniques pour la récupération de données, la sécurité, la planification et l'observabilité. En évaluant ces options en fonction de leurs fonctionnalités principales, nous vous aidons à déterminer quelle architecture correspond le mieux à vos besoins d'automatisation.",
+        "sections": [
+          {
+            "heading": "Récupération de données contextuelles avec pipeshub-ai",
+            "body": "pipeshub-ai sert de couche de contexte open-source conçue pour relier les sources de données d'entreprise aux agents IA. Il offre des capacités de recherche sensibles aux permissions sur plus de 30 plateformes, incluant Slack, Google Drive, Jira, GitHub et Microsoft 365. En proposant des options de déploiement auto-hébergées ou dans le cloud, il permet aux équipes de garder le contrôle sur leurs données tout en fournissant aux agents des réponses sourcées. Son intégration via MCP en fait un candidat solide pour les organisations."
+          },
+          {
+            "heading": "Opérations de sécurité et triage par agent avec AiSOC",
+            "body": "AiSOC se concentre sur l'intersection critique entre l'IA et les opérations de sécurité. En tant que plateforme open-source, il facilite la fusion d'alertes, le triage par agent LLM et les enquêtes basées sur le framework MITRE ATT&CK. Une caractéristique notable est son registre de décision rejouable, qui documente chaque étape effectuée par un agent, offrant la transparence nécessaire pour les audits de sécurité. Fonctionnant sans clés API externes, c'est un excellent choix pour les équipes soucieuses de la sécurité."
+          },
+          {
+            "heading": "Automatisation de la planification et logistique avec TREK",
+            "body": "TREK propose une approche complète de la planification de voyages et de logistique, fonctionnant comme une plateforme open-source incluant la collaboration en temps réel, la gestion budgétaire et les listes de colisage. Au-delà de ses fonctionnalités utilisateur, il inclut un serveur MCP prêt pour l'IA qui permet aux agents d'interagir avec ses capacités de recherche de lieux et de routage à l'échelle mondiale. Cela fait de TREK un outil unique pour les scénarios d'automatisation impliquant une planification complexe ou une allocation de ressources."
+          },
+          {
+            "heading": "Recherche haute performance et mémoire avec xerj",
+            "body": "xerj est conçu pour l'indexation et la récupération haute performance, utilisant un seul binaire Rust pour gérer le code, la documentation, les journaux et divers formats de fichiers comme JSONL, CSV et PDF. Il prend en charge la recherche plein texte BM25, vectorielle et hybride, ce qui en fait un choix robuste pour les implémentations de mémoire d'agent et RAG. Avec une API compatible Elasticsearch, xerj est idéal pour les développeurs construisant des agents nécessitant un accès rapide à des jeux de données vastes et diversifiés."
+          },
+          {
+            "heading": "Observabilité et alertes avec nightingale",
+            "body": "nightingale fournit une solution auto-hébergée pour la surveillance des métriques, des journaux et des bases de données, essentielle pour maintenir la santé de tout système automatisé. Son inclusion d'un agent IA intégré et d'un serveur MCP permet des alertes proactives et une réponse aux incidents automatisée. En intégrant l'observabilité directement dans le flux de travail des agents, nightingale permet aux équipes de surveiller leur infrastructure et de déclencher des actions basées sur des données en temps réel."
+          }
+        ],
+        "conclusion": "Le choix de l'outil MCP dépend de votre objectif : pipeshub-ai pour le contexte, AiSOC pour la sécurité, TREK pour la logistique, xerj pour la recherche ou nightingale pour l'observabilité.",
+        "hero_alt": "Illustration numérique montrant des nœuds interconnectés représentant des outils d'automatisation IA.",
+        "mid_alt": "Diagramme affichant les noms pipeshub-ai, AiSOC, TREK, xerj et nightingale connectés à un hub MCP central.",
+        "category": "IA et automatisation"
+      },
+      "ar": {
+        "title": "اختيار أدوات الأتمتة المتوافقة مع بروتوكول MCP لسير العمل المتخصص",
+        "description": "قارن بين pipeshub-ai وAiSOC وTREK وxerj وnightingale لتحسين بنية الوكلاء لديك باستخدام حلول أتمتة متوافقة مع MCP.",
+        "keyword": "أدوات الأتمتة المتوافقة مع MCP",
+        "intro": "مع تطور أنظمة الوكلاء، أصبحت القدرة على دمج الأدوات المتخصصة عبر بروتوكول سياق النموذج (MCP) ضرورية للأتمتة الفعالة. يستعرض هذا الدليل خمس أدوات متميزة—pipeshub-ai وAiSOC وTREK وxerj وnightingale—حيث توفر كل منها قدرات فريدة لاسترجاع البيانات والأمن والتخطيط والمراقبة. من خلال تقييم هذه الخيارات بناءً على وظائفها الأساسية، نساعدك في تحديد البنية التي تناسب متطلبات الأتمتة الخاصة بك.",
+        "sections": [
+          {
+            "heading": "استرجاع البيانات السياقية باستخدام pipeshub-ai",
+            "body": "يعمل pipeshub-ai كطبقة سياق مفتوحة المصدر مصممة لربط مصادر بيانات المؤسسات بوكلاء الذكاء الاصطناعي. يوفر قدرات بحث تراعي الأذونات عبر أكثر من 30 منصة، بما في ذلك Slack وGoogle Drive وJira وGitHub وMicrosoft 365. من خلال توفير خيارات استضافة ذاتية أو سحابية، فإنه يسمح للفرق بالحفاظ على السيطرة على بياناتهم مع تزويد الوكلاء بإجابات موثقة. إن تكامله عبر MCP يجعله مرشحاً قوياً للمؤسسات التي تحتاج إلى ربط وكلائها بسياق مؤسسي موثوق."
+          },
+          {
+            "heading": "عمليات الأمن وتصنيف الوكلاء مع AiSOC",
+            "body": "يركز AiSOC على التقاطع الحرج بين الذكاء الاصطناعي وعمليات الأمن. كمنصة مفتوحة المصدر، فإنه يسهل دمج التنبيهات، وتصنيف وكلاء LLM، والتحقيقات المرتبطة بإطار عمل MITRE ATT&CK. إحدى الميزات البارزة هي سجل القرارات القابل لإعادة التشغيل، الذي يوثق كل خطوة يقوم بها الوكيل، مما يوفر الشفافية اللازمة لعمليات التدقيق الأمني. نظرًا لأنه يعمل بدون مفاتيح API خارجية، فهو خيار ممتاز للفرق المهتمة بالأمن التي تتطلع إلى دمج تصنيف الوكلاء في سير عملها."
+          },
+          {
+            "heading": "أتمتة التخطيط والخدمات اللوجستية مع TREK",
+            "body": "يقدم TREK نهجاً شاملاً لتخطيط السفر والخدمات اللوجستية، حيث يعمل كمنصة مفتوحة المصدر تتضمن التعاون في الوقت الفعلي، وإدارة الميزانية، وقوائم التعبئة. بالإضافة إلى ميزاته الموجهة للمستخدم، فإنه يتضمن خادم MCP جاهز للذكاء الاصطناعي يسمح للوكلاء بالتفاعل مع قدرات البحث عن الأماكن والتوجيه العالمية. هذا يجعل TREK أداة فريدة لسيناريوهات الأتمتة التي تتضمن جدولة معقدة أو تخصيص الموارد، مما يوفر بيئة منظمة للوكلاء للمساعدة في مهام التخطيط."
+          },
+          {
+            "heading": "البحث عالي الأداء والذاكرة مع xerj",
+            "body": "تم تصميم xerj للفهرسة والاسترجاع عالي الأداء، باستخدام ملف ثنائي واحد بلغة Rust للتعامل مع الكود والوثائق والسجلات وتنسيقات الملفات المختلفة مثل JSONL وCSV وPDF. وهو يدعم البحث الكامل BM25 والبحث المتجه والهجين، مما يجعله خياراً قوياً لتنفيذ ذاكرة الوكيل وRAG. مع واجهة برمجة تطبيقات متوافقة مع Elasticsearch، يعد xerj مثالياً للمطورين الذين يبنون وكلاء يحتاجون إلى وصول سريع وموثوق إلى مجموعات بيانات كبيرة ومتنوعة دون تعقيدات البنية التحتية."
+          },
+          {
+            "heading": "المراقبة والتنبيهات مع nightingale",
+            "body": "يوفر nightingale حلاً ذاتي الاستضافة لمراقبة المقاييس والسجلات وقواعد البيانات، وهو أمر ضروري للحفاظ على صحة أي نظام مؤتمت. إن تضمينه لوكيل ذكاء اصطناعي مدمج وخادم MCP يسمح بالتنبيه الاستباقي والاستجابة الآلية للحوادث. من خلال دمج المراقبة مباشرة في سير عمل الوكيل، يتيح nightingale للفرق مراقبة بنيتها التحتية وإطلاق إجراءات الوكيل بناءً على البيانات في الوقت الفعلي، مما يجعله مكوناً حيوياً لأولئك الذين يتطلعون إلى إغلاق الحلقة بين مراقبة النظام والمعالجة الآلية."
+          }
+        ],
+        "conclusion": "يعتمد اختيار أداة MCP المناسبة على هدف الأتمتة الأساسي لديك: pipeshub-ai للسياق المؤسسي، AiSOC للأمن، TREK للخدمات اللوجستية، xerj لأداء البحث، أو nightingale للمراقبة.",
+        "hero_alt": "رسم توضيحي رقمي يظهر عقدًا مترابطة تمثل أدوات أتمتة الذكاء الاصطناعي المختلفة.",
+        "mid_alt": "رسم بياني يعرض أسماء pipeshub-ai وAiSOC وTREK وxerj وnightingale متصلة بمركز MCP مركزي.",
+        "category": "الذكاء الاصطناعي والأتمتة"
+      }
+    },
+    "tools": [
+      {
+        "id": "github-944080744",
+        "name": "pipeshub-ai",
+        "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.",
+        "source": "https://github.com/pipeshub-ai/pipeshub-ai",
+        "path": "/mcp/apps/pipeshub-ai-pipeshub-ai-944080744/",
+        "platform": "MCP / see setup",
+        "date": "2026-11-27",
+        "stars": 4165
+      },
+      {
+        "id": "github-1226971975",
+        "name": "AiSOC",
+        "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
+        "source": "https://github.com/beenuar/AiSOC",
+        "path": "/mcp/apps/beenuar-aisoc-1226971975/",
+        "platform": "MCP / see setup",
+        "date": "2026-11-30",
+        "stars": 8576
+      },
+      {
+        "id": "github-1186219527",
+        "name": "TREK",
+        "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.",
+        "source": "https://github.com/liketrek/TREK",
+        "path": "/mcp/apps/liketrek-trek-1186219527/",
+        "platform": "MCP / see setup",
+        "date": "2026-11-29",
+        "stars": 16022
+      },
+      {
+        "id": "github-1284653133",
+        "name": "xerj",
+        "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+        "source": "https://github.com/xerj-org/xerj",
+        "path": "/mcp/apps/xerj-org-xerj-1284653133/",
+        "platform": "MCP / see setup",
+        "date": "2026-11-27",
+        "stars": 21647
+      },
+      {
+        "id": "github-244694886",
+        "name": "nightingale",
+        "description": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
+        "source": "https://github.com/ccfos/nightingale",
+        "path": "/mcp/apps/ccfos-nightingale-244694886/",
+        "platform": "MCP / see setup",
+        "date": "2026-11-30",
+        "stars": 13529
+      }
+    ],
+    "signals": [
+      "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "A Visual Guide to Agent Harnesses",
+      "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "People must remain in control of the future",
+      "Show HN: Device, a free open-source DAW for Mac, Windows and Linux"
+    ]
   }
 ]
