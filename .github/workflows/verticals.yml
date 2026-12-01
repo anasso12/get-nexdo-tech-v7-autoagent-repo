@@ -230,6 +230,12 @@ jobs:
           test -n "$CLOUDFLARE_ACCOUNT_ID"
           test -n "$CLOUDFLARE_API_TOKEN"
           python3 auto_agent/public_urls.py && npx --yes wrangler@4 deploy --config wrangler.jsonc && python3 auto_agent/verify_public_urls.py
+      - name: Verify live optional homepage offer popup in browser
+        if: (steps.commit.outputs.changed == 'true' || github.event_name == 'push') && env.ENABLE_WORKER_DEPLOY == 'true'
+        run: |
+          npm install --prefix /tmp/nexdo-popup-qa --no-save playwright
+          /tmp/nexdo-popup-qa/node_modules/.bin/playwright install --with-deps chromium
+          OFFER_TEST_BASE=https://nexdo.tech NODE_PATH=/tmp/nexdo-popup-qa/node_modules node tests/verify-offer-popup.cjs
       - name: Verify deployed directories
         if: (steps.commit.outputs.changed == 'true' || github.event_name == 'push') && env.ENABLE_WORKER_DEPLOY == 'true'
         run: |

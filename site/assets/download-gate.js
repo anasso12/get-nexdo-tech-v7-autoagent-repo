@@ -92,18 +92,20 @@ function sponsoredBanner(){
  let index=0,paused=false;const reduced=window.matchMedia?.('(prefers-reduced-motion: reduce)');
  function show(){const [h,d,b]=slides[index];title.textContent=h;desc.textContent=d;cta.textContent=b+' ↗';section.dataset.design=['gift','chip','rings'][index%3];if(index&&art.animate&&!reduced?.matches)art.animate([{opacity:.35},{opacity:1}],{duration:350,easing:'ease-out'})}
  show();hero.after(section);
- // No unsolicited promotional popup; only the under-hero banner.
+ // Owner-requested non-blocking home-only promotion. External offer remains opt-in.
+ if(/^\/(?:(?:fr|ar)\/)?(?:index\.html)?$/.test(location.pathname))scheduleOfferPopup(hero,slides[0],w,lang,el);
 const timer=window.setInterval(()=>{if(!section.isConnected){clearInterval(timer);return}if(paused||reduced?.matches||document.hidden||section.contains(document.activeElement)||section.matches(':hover'))return;index=(index+1)%slides.length;show()},5000);
  pause.addEventListener('click',()=>{paused=!paused;pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-pressed',String(paused));pause.setAttribute('aria-label',w[paused?3:2])});
  if(reduced?.matches)pause.hidden=true;
 }
 function scheduleOfferPopup(hero,copy,labels,lang,el){
- const key='nexdo-partner-popup-shown-v1';
+ const key='nexdo-partner-popup-shown-v2';
  try{if(sessionStorage[key])return}catch{}
  const strings={en:['Close sponsored offer','Not now','Pause background animation','Resume background animation'],fr:['Fermer l’offre sponsorisée','Pas maintenant','Mettre l’animation en pause','Reprendre l’animation'],ar:['إغلاق العرض الممول','ليس الآن','إيقاف حركة الخلفية','استئناف حركة الخلفية']}[lang]||['Close sponsored offer','Not now','Pause background animation','Resume background animation'];
  let opened=false;
  function open(){
-  if(opened||document.hidden)return;
+  if(opened)return;
+  if(document.hidden){const resume=()=>{if(!document.hidden){document.removeEventListener('visibilitychange',resume);open()}};document.addEventListener('visibilitychange',resume);return;}
   // Never interrupt a consent decision or keyboard entry. Wait until the page is free.
   const consent=document.querySelector('.nexdo-cookie-panel');
   const active=document.activeElement;
@@ -111,7 +113,6 @@ function scheduleOfferPopup(hero,copy,labels,lang,el){
    window.setTimeout(open,1000);return;
   }
   opened=true;
-  try{sessionStorage[key]='1'}catch{}
   const popup=el('aside','nexdo-sponsored nexdo-offer-popup');
   popup.dataset.nexdoOfferPopup='1';popup.dataset.design='gift';
   popup.setAttribute('role','region');popup.setAttribute('aria-label',labels[0]);
@@ -139,8 +140,9 @@ function scheduleOfferPopup(hero,copy,labels,lang,el){
   close.addEventListener('click',dismiss);later.addEventListener('click',dismiss);cta.addEventListener('click',()=>window.setTimeout(dismiss,0));
   document.addEventListener('keydown',escape);
   content.append(label,title,desc,cta,note,later);popup.append(art,content,pause,close);document.body.append(popup);
+  try{sessionStorage[key]='1'}catch{}
  }
- window.setTimeout(()=>{if(document.hidden){const visible=()=>{if(!document.hidden){document.removeEventListener('visibilitychange',visible);open()}};document.addEventListener('visibilitychange',visible)}else open()},5000);
+ window.setTimeout(open,5000);
 }
 sponsoredBanner();
 })();
