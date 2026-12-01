@@ -120,6 +120,7 @@ jobs:
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-first-paint.cjs
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-hero-rotation.cjs
           NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-site-search.cjs
+          NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-offer-popup.cjs
       - name: Verify localized blog magazine
         run: NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-blog-magazine.cjs
       - name: Deploy existing nexdo Worker assets
