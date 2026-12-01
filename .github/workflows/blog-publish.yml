@@ -66,12 +66,14 @@ jobs:
                   url='https://nexdo.tech/'+lang+'blog/'+r['slug']+'/'
                   for i in range(4):
                       try:
-                          with urllib.request.urlopen(url,timeout=25) as res:
+                          req=urllib.request.Request(url,headers={'User-Agent':'NEXDO-Editorial-QA/1.0','Accept':'text/html'})
+                          with urllib.request.urlopen(req,timeout=25) as res:
                               s=BeautifulSoup(res.read(),'html.parser')
                               assert s.find('link',rel='canonical')['href']==url
                               assert len(s.select('main figure'))==2
                           break
-                      except Exception:
+                      except Exception as exc:
+                          print(f'Article check failed: {url} attempt {i+1}: {exc}',flush=True)
                           if i==3:raise
                           time.sleep(4)
           print('Live localized blog article links verified')

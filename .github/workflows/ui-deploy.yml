@@ -68,7 +68,7 @@ jobs:
           gate=Path('site/assets/download-gate.js').read_text()
           legacy=Path('site/assets/downloads-v4.js').read_text()
           assert 'internalAppPage(card)' in gate
-          assert '.nexdo-platform-grid .nexdo-platform-download' in gate
+          assert 'window.open(' not in gate and "cta.target='_blank'" in gate
           assert '.detail-aside[data-nexdo-source-card] a' not in gate
           assert 'https://hub.hoprly.com/s?p=o0J6y2e3W0TU7Js' in gate
           assert 'locker.html?app=' not in gate

@@ -1,0 +1,71 @@
+name: NEXDO — AdSense compliance preflight
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'auto_agent/adsense_compliance.py'
+      - '.github/workflows/adsense-compliance.yml'
+  schedule:
+    - cron: '17 22 * * *'
+concurrency:
+  group: get-nexdo-auto-publish
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      ADSENSE_PUBLISHER_ID: ${{ vars.ADSENSE_PUBLISHER_ID }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      ENABLE_WORKER_DEPLOY: ${{ (vars.ENABLE_WORKER_DEPLOY == 'true' || secrets.ENABLE_WORKER_DEPLOY == 'true') && 'true' || 'false' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: git pull --ff-only origin "$GITHUB_REF_NAME"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install 'beautifulsoup4>=4.12,<5'
+      - name: Audit and clean existing content; configure real publisher ID if provided
+        run: |
+          python -m py_compile auto_agent/adsense_compliance.py
+          node --check site/assets/download-gate.js
+          node --check site/assets/downloads-v4.js
+          python auto_agent/adsense_compliance.py --report /tmp/nexdo-adsense-audit.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nexdo-adsense-audit
+          path: /tmp/nexdo-adsense-audit.json
+      - name: Commit cleaned pages
+        run: |
+          git config user.name 'NEXDO Compliance Agent'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site/
+          if ! git diff --cached --quiet; then
+            git commit -m "auto: AdSense compliance content cleanup"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+      - name: Deploy existing Worker
+        if: env.ENABLE_WORKER_DEPLOY == 'true'
+        run: |
+          python auto_agent/public_urls.py
+          npx --yes wrangler@4 deploy --config wrangler.jsonc
+      - name: Check public endpoints
+        if: env.ENABLE_WORKER_DEPLOY == 'true'
+        run: |
+          python auto_agent/verify_public_urls.py
+          curl -fsSL --max-time 30 -o /tmp/nexdo-live-gate.js https://nexdo.tech/assets/download-gate.js
+          grep -Fq "cta.target='_blank'" /tmp/nexdo-live-gate.js
+          if grep -Fq 'window.open(' /tmp/nexdo-live-gate.js; then exit 1; fi
+          if [ -n "$ADSENSE_PUBLISHER_ID" ]; then
+            curl -fsSL --max-time 30 https://nexdo.tech/ads.txt -o /tmp/nexdo-ads.txt
+            grep -Fq "${ADSENSE_PUBLISHER_ID#ca-}" /tmp/nexdo-ads.txt
+          fi

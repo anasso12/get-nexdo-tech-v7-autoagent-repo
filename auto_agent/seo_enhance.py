@@ -215,6 +215,8 @@ def run():
     from page_quality import run as improve_pages
     improve_pages()
     finish()
+    from adsense_compliance import run as compliance_preflight
+    compliance_preflight()
     print(f'SEO ENHANCED: {changed}/{total} indexable HTML pages; unique category intent, social metadata, real counts and image alts')
 
 if __name__=='__main__':run()

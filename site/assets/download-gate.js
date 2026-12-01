@@ -92,9 +92,8 @@ function sponsoredBanner(){
  let index=0,paused=false;const reduced=window.matchMedia?.('(prefers-reduced-motion: reduce)');
  function show(){const [h,d,b]=slides[index];title.textContent=h;desc.textContent=d;cta.textContent=b+' ↗';section.dataset.design=['gift','chip','rings'][index%3];if(index&&art.animate&&!reduced?.matches)art.animate([{opacity:.35},{opacity:1}],{duration:350,easing:'ease-out'})}
  show();hero.after(section);
- // Home-only, dismissible sponsored popup. One impression per browser-tab session.
- if(/^\/(?:(?:fr|ar)\/)?(?:index\.html)?$/.test(location.pathname))scheduleOfferPopup(hero,slides[0],w,lang,el);
- const timer=window.setInterval(()=>{if(!section.isConnected){clearInterval(timer);return}if(paused||reduced?.matches||document.hidden||section.contains(document.activeElement)||section.matches(':hover'))return;index=(index+1)%slides.length;show()},5000);
+ // No unsolicited promotional popup; only the under-hero banner.
+const timer=window.setInterval(()=>{if(!section.isConnected){clearInterval(timer);return}if(paused||reduced?.matches||document.hidden||section.contains(document.activeElement)||section.matches(':hover'))return;index=(index+1)%slides.length;show()},5000);
  pause.addEventListener('click',()=>{paused=!paused;pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-pressed',String(paused));pause.setAttribute('aria-label',w[paused?3:2])});
  if(reduced?.matches)pause.hidden=true;
 }

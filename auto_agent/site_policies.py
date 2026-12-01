@@ -69,15 +69,15 @@ POLICY_EXTRA = {
   "help": [
     [
       "Before installing",
-      "Check the publisher name, supported operating system, permissions and license. On the official store or developer site, follow its instructions. If a partner tab appears, it is separate from the official download; you may close it."
+      "Check the publisher name, supported operating system, permissions and license. On the official store or developer site, follow its instructions. Sponsored offers open only when you choose a clearly labeled offer link."
     ],
     [
       "Avant l’installation",
-      "Vérifiez l’éditeur, le système compatible, les autorisations et la licence. Suivez les instructions de la boutique ou du développeur. Une éventuelle offre partenaire est distincte du téléchargement officiel et peut être fermée."
+      "Vérifiez l’éditeur, le système compatible, les autorisations et la licence. Suivez les instructions de la boutique ou du développeur. Les offres sponsorisées ne s’ouvrent que si vous choisissez leur lien dédié."
     ],
     [
       "قبل التثبيت",
-      "تحقق من الناشر ونظام التشغيل والأذونات والترخيص. اتبع إرشادات المتجر أو المطور. إذا ظهرت نافذة عرض شريك فهي منفصلة عن التنزيل الرسمي ويمكن إغلاقها."
+      "تحقق من الناشر ونظام التشغيل والأذونات والترخيص. اتبع إرشادات المتجر أو المطور. تُفتح عروض الشركاء الممولة فقط عند اختيار رابط العرض المخصص."
     ]
   ],
   "contact": [
