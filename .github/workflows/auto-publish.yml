@@ -2,10 +2,11 @@ name: GET.NEXDO — Discover and auto-publish PC apps (Worker)
 
 on:
   # Explicit one-time publishing trigger for authorized maintainer commits.
-  # Only pushes changing agent.py with [publish-today] in commit message execute the job.
+  # Explicit [publish-today] generation or [recover-deploy] committed-assets recovery.
   push:
     paths:
       - 'auto_agent/agent.py'
+      - '.github/workflows/auto-publish.yml'
   schedule:
     # Discovery first, then up to ten individual publication slots. All times UTC.
     - cron: '17 6 * * *'
@@ -22,10 +23,10 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'Discover apps, publish one, or publish up to ten today'
+        description: 'Discover, publish a batch, or deploy already committed assets without generating apps'
         required: true
         type: choice
-        options: [discover, publish, publish_today]
+        options: [discover, publish, publish_today, deploy_existing]
         default: discover
 
 concurrency:
@@ -37,7 +38,7 @@ permissions:
 
 jobs:
   research-and-publish:
-    if: ${{ github.event_name != 'push' || contains(github.event.head_commit.message, '[publish-today]') }}
+    if: ${{ github.event_name != 'push' || contains(github.event.head_commit.message, '[publish-today]') || contains(github.event.head_commit.message, '[recover-deploy]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 55
     env:
@@ -66,8 +67,11 @@ jobs:
           REQUESTED: ${{ inputs.mode }}
           SCHEDULE: ${{ github.event.schedule }}
           EVENT_NAME: ${{ github.event_name }}
+          COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
         run: |
-          if [ "${EVENT_NAME}" = 'schedule' ] || [ "${EVENT_NAME}" = 'push' ] || [ "${REQUESTED}" = 'publish_today' ]; then
+          if [ "${REQUESTED}" = 'deploy_existing' ] || { [ "$EVENT_NAME" = 'push' ] && [[ "$COMMIT_MESSAGE" == *'[recover-deploy]'* ]]; }; then
+            echo 'mode=deploy_existing' >> "$GITHUB_OUTPUT"
+          elif [ "${EVENT_NAME}" = 'schedule' ] || [ "${EVENT_NAME}" = 'push' ] || [ "${REQUESTED}" = 'publish_today' ]; then
             echo 'mode=publish_today' >> "$GITHUB_OUTPUT"
           elif [ "${REQUESTED}" = 'discover' ] || [ "${SCHEDULE}" = '17 6 * * *' ]; then
             echo 'mode=discover' >> "$GITHUB_OUTPUT"
@@ -75,6 +79,7 @@ jobs:
             echo 'mode=publish' >> "$GITHUB_OUTPUT"
           fi
       - name: Check API key is configured
+        if: steps.choose.outputs.mode != 'deploy_existing'
         shell: bash
         run: |
           if [ -z "${GEMINI_API_KEY}" ]; then
@@ -105,6 +110,7 @@ jobs:
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
       - name: Discover or publish verified apps
+        if: steps.choose.outputs.mode != 'deploy_existing'
         shell: bash
         run: |
           MODE="${{ steps.choose.outputs.mode }}"
@@ -141,11 +147,17 @@ jobs:
         if: steps.choose.outputs.mode == 'publish' || steps.choose.outputs.mode == 'publish_today'
         run: python auto_agent/real_images.py --max-projects 120
       - name: Normalize shared header and optional locker across all pages
+        if: steps.choose.outputs.mode != 'deploy_existing'
         run: python auto_agent/normalize_site.py
       - name: Commit generated site and queue changes
         id: commit
         shell: bash
         run: |
+          if [ '${{ steps.choose.outputs.mode }}' = 'deploy_existing' ]; then
+            echo 'Deploying the latest committed catalog; no new apps generated.'
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           git config user.name 'GET.NEXDO Auto Agent'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add site/ auto_agent/state/
@@ -159,32 +171,23 @@ jobs:
             echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi
       - uses: actions/setup-node@v4
-        if: steps.commit.outputs.changed == 'true' && (steps.choose.outputs.mode == 'publish' || steps.choose.outputs.mode == 'publish_today')
+        if: steps.commit.outputs.changed == 'true' && (steps.choose.outputs.mode == 'publish' || steps.choose.outputs.mode == 'publish_today' || steps.choose.outputs.mode == 'deploy_existing')
         with:
           node-version: '22'
       - name: Verify Workers deployment configuration (offline)
-        if: steps.commit.outputs.changed == 'true' && (steps.choose.outputs.mode == 'publish' || steps.choose.outputs.mode == 'publish_today')
+        if: steps.commit.outputs.changed == 'true' && (steps.choose.outputs.mode == 'publish' || steps.choose.outputs.mode == 'publish_today' || steps.choose.outputs.mode == 'deploy_existing')
         shell: bash
         run: |
-          python - <<'PY_CHECK'
-          import json
-          from pathlib import Path
-          cfg=json.loads(Path('wrangler.jsonc').read_text())
-          assert cfg['name']=='nexdo', 'Refusing to target a Worker other than nexdo'
-          assert cfg['assets']['directory']=='./site', 'Expected ./site static assets'
-          assert cfg.get('workers_dev') is False, 'Worker routing is managed in dashboard'
-          assert not any(k in cfg for k in ('route','routes','main')), 'Unexpected Worker route or script config'
-          assert Path('site/index.html').is_file(), 'Site assets missing'
-          assert Path('site/sitemap.xml').is_file(), 'SEO sitemap missing'
-          print('Worker deploy preflight passed (no remote changes).')
-          PY_CHECK
+          python auto_agent/verify_worker_config.py
+          python tests/verify_worker_config.py
+          node tests/verify-canonical-redirects.mjs
       - name: Stop before live deploy until owner enables it
-        if: steps.commit.outputs.changed == 'true' && (steps.choose.outputs.mode == 'publish' || steps.choose.outputs.mode == 'publish_today') && env.ENABLE_WORKER_DEPLOY != 'true'
+        if: steps.commit.outputs.changed == 'true' && (steps.choose.outputs.mode == 'publish' || steps.choose.outputs.mode == 'publish_today' || steps.choose.outputs.mode == 'deploy_existing') && env.ENABLE_WORKER_DEPLOY != 'true'
         run: |
           echo 'Site generated and committed, but live Cloudflare Worker is intentionally unchanged.'
           echo 'Review Worker preview, then set Actions variable ENABLE_WORKER_DEPLOY=true to enable automatic live publishing.'
       - name: Publish static website to existing Cloudflare Worker nexdo
-        if: steps.commit.outputs.changed == 'true' && (steps.choose.outputs.mode == 'publish' || steps.choose.outputs.mode == 'publish_today') && env.ENABLE_WORKER_DEPLOY == 'true'
+        if: steps.commit.outputs.changed == 'true' && (steps.choose.outputs.mode == 'publish' || steps.choose.outputs.mode == 'publish_today' || steps.choose.outputs.mode == 'deploy_existing') && env.ENABLE_WORKER_DEPLOY == 'true'
         shell: bash
         run: |
           if [ -z "${CLOUDFLARE_ACCOUNT_ID}" ] || [ -z "${CLOUDFLARE_API_TOKEN}" ]; then

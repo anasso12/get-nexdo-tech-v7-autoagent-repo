@@ -215,14 +215,12 @@ jobs:
       - name: Safe Worker target check
         if: (steps.commit.outputs.changed == 'true' || github.event_name == 'push') && env.ENABLE_WORKER_DEPLOY == 'true'
         run: |
+          python auto_agent/verify_worker_config.py
+          node tests/verify-canonical-redirects.mjs
           python - <<'PY'
-          import json
           from pathlib import Path
-          c=json.loads(Path('wrangler.jsonc').read_text())
-          assert c['name']=='nexdo' and c['assets']['directory']=='./site'
-          assert c.get('workers_dev') is False and not any(k in c for k in ('main','route','routes'))
           for path in ('mobile','games','fr/mobile','ar/mobile','fr/games','ar/games'):
-              assert (Path('site')/path/'index.html').is_file()
+              assert (Path('site')/path/'index.html').is_file(),path
           PY
       - name: Deploy new catalogs to Cloudflare
         if: (steps.commit.outputs.changed == 'true' || github.event_name == 'push') && env.ENABLE_WORKER_DEPLOY == 'true'
