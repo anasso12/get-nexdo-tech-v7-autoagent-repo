@@ -7194,7 +7194,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/houqp/kiorg/main/assets/icons/1024x1024@2x.png",
+      "copy": {
+        "en": {
+          "title": "Kiorg Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Kiorg, a performance-focused desktop file manager featuring Vim-inspired keybindings, multi-tab support, and built-in content previews.",
+          "keyword": "Kiorg file manager",
+          "summary": "Kiorg is a performance-focused, cross-platform file manager designed with Vim-inspired key bindings and built using the egui framework. It provides developers and power users with multi-tab navigation, directory teleportation, and content previews for various file formats. The application runs as a self-contained binary with state persistence, customizable TOML themes, and a plugin system.",
+          "benefits": "Includes built-in file content previews for code, images, videos, PDFs, and EPUBs alongside an integrated terminal emulator. Offers fast rendering, bookmark support, and configurable shortcuts managed through TOML configuration files.",
+          "install": "Retrieve the latest pre-built binaries directly from the official GitHub releases page. Alternatively, compile and install the software from source using Cargo with the command cargo install --locked --git https://github.com/houqp/kiorg.git kiorg.",
+          "limitations": "Configuration requires manual editing of TOML files located in platform-specific directories. Custom themes and advanced keyboard remapping must also be set up textually."
+        },
+        "fr": {
+          "title": "Télécharger Kiorg - Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez Kiorg, un gestionnaire de fichiers de bureau axé sur les performances avec des raccourcis de type Vim et un aperçu des contenus.",
+          "keyword": "Kiorg gestionnaire de fichiers",
+          "summary": "Kiorg est un gestionnaire de fichiers multiplateforme axé sur les performances, doté de raccourcis clavier inspirés de Vim et développé avec le framework egui. Il offre une navigation par onglets, un système de téléportation de répertoires et un aperçu des contenus pour divers formats de fichiers. L'application fonctionne sous forme de binaire autonome avec persistance d'état et thèmes personnalisables en TOML.",
+          "benefits": "Intègre un émulateur de terminal, des signets pour un accès rapide et un système de prévisualisation prenant en charge le code, les images, les vidéos et les documents PDF. Permet de personnaliser entièrement les thèmes de couleurs et les raccourcis via des fichiers de configuration.",
+          "install": "Récupérez les binaires précompilés directement depuis la page officielle des versions sur GitHub. Vous pouvez également compiler et installer le logiciel à partir du code source en utilisant Cargo avec la commande cargo install.",
+          "limitations": "La configuration et la personnalisation des thèmes nécessitent l'édition manuelle de fichiers de configuration TOML. Les options avancées ne disposent pas d'une interface graphique dédiée."
+        },
+        "ar": {
+          "title": "تنزيل Kiorg ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Kiorg، مدير الملفات المخصص لسطح المكتب والمزود باختصارات لوحة مفاتيح مستوحاة من Vim ومعاينة للمحتوى.",
+          "keyword": "مدير الملفات Kiorg",
+          "summary": "Kiorg هو مدير ملفات عابر للأنصة يركز على الأداء ومصمم باختصارات لوحة مفاتيح مستوحاة من Vim باستخدام إطار عمل egui. يوفر للمستخدمين إمكانية التصفح عبر علامات التبويب متعددة، النقل السريع بين المجلدات، ومعاينة محتوى مختلف تنسيقات الملفات. يعمل التطبيق كملف ثنائي مستقل بذاته مع الحفاظ على حالة التطبيق ودعم السمات القابلة للتخصيص عبر ملفات TOML.",
+          "benefits": "يحتوي على محاكي طرفي مدمج ومعاينة لمحتوى الملفات بما في ذلك التعليمات البرمجية، الصور، الفيديوهات، وملفات PDF و EPUB. يدعم إشارات مرجعية للوصول السريع واختصارات قابلة للتعديل عبر ملفات التكوين.",
+          "install": "قم بتنزيل الملفات الثنائية الجهزة مباشرة من صفحة الإصدارات الرسمية على GitHub. بدلاً من ذلك، يمكنك بناء وتثبيت البرنامج من المصدر باستخدام أداة Cargo عبر الأمر المخصص.",
+          "limitations": "يتطلب تخصيص الإعدادات والسمات تعديل ملفات TOML اليدوية في الدلائل المخصصة لكل نظام تشغيل. لا توجد واجهة رسومية لإدارة كافة خيارات التكوين المتقدمة."
+        }
+      }
     },
     {
       "id": "saltmd/salt.md",
@@ -7332,7 +7362,8 @@
     "eqmac",
     "lrcget",
     "dootask",
-    "catime"
+    "catime",
+    "kiorg"
   ],
   "failures": {
     "simplenote-electron": "No verified app logo in publisher README or repository",
@@ -7448,7 +7479,8 @@
     "i2pd": 2,
     "webman-mod": 2,
     "pmg": 2,
-    "tirith": 2
+    "tirith": 2,
+    "kiorg": 1
   },
   "target_per_category": 10,
   "available_by_category": {
