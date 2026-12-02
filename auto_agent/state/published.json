@@ -20624,5 +20624,697 @@
         "limitations": "يتطلب نظام تشغيل macOS 14 أو أحدث مع معالج Apple Silicon. تتطلب ملفات تعريف WebKit التي تستخدم خوادم وسيطة إصدار macOS 15.4 أو أحدث."
       }
     }
+  },
+  {
+    "id": "zhukunpenglinyutong/desktop-cc-gui",
+    "slug": "desktop-cc-gui",
+    "name": "desktop-cc-gui",
+    "description": "Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, OpenCode, DeepSeek Harness and more in one GUI.",
+    "stars": 4638,
+    "last_release": "2026-12-01T15:06:36Z",
+    "last_push": "2026-12-01T15:12:46Z",
+    "license": "MIT",
+    "assets": [
+      "CC.GUI-1.2.7-1.x86_64.rpm",
+      "CC.GUI_1.2.7_amd64.AppImage",
+      "CC.GUI_1.2.7_x64-setup.exe",
+      "ccgui_1.2.7_aarch64.dmg",
+      "ccgui_1.2.7_x86_64.dmg"
+    ],
+    "repo_url": "https://github.com/zhukunpenglinyutong/desktop-cc-gui",
+    "release_url": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/releases/tag/v1.2.7",
+    "topics": [
+      "ai-coding",
+      "claude-code",
+      "codex",
+      "deepseek-harness",
+      "desktop-app",
+      "dsh",
+      "tauri",
+      "vibe-coding"
+    ],
+    "category": "Developer",
+    "score": 82.496,
+    "trends": [],
+    "selected_date": "2026-12-02",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/zhukunpenglinyutong/desktop-cc-gui/main/public/app-icon.png",
+    "copy": {
+      "en": {
+        "title": "desktop-cc-gui Download & Desktop Guide | NEXDO",
+        "meta_description": "Download desktop-cc-gui to manage multiple AI coding runtimes like Claude Code and DeepSeek Harness inside a single Tauri desktop graphical interface.",
+        "keyword": "desktop-cc-gui",
+        "summary": "desktop-cc-gui is an open-source multi-engine AI coding desktop client built with Tauri 2, React 18, and Rust. It aggregates command-line runtimes such as Claude Code, Codex CLI, and DeepSeek Harness into a unified graphical user interface. Users can select projects, chat with AI, inspect streaming outputs, and execute Git commits without using a terminal.",
+        "benefits": "Provides a graphical interface to interact with multiple AI coding CLI backends natively. Persists settings and session state locally on your machine.",
+        "install": "Visit the official GitHub repository releases page to download the installer asset matching your operating system. Execute the downloaded package to set up the desktop application on your computer.",
+        "limitations": "Feature compatibility varies depending on the specific command-line engine and its protocol adapter. Data privacy and transmission boundaries depend on the configured channel of each individual CLI."
+      },
+      "fr": {
+        "title": "desktop-cc-gui Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez desktop-cc-gui pour regrouper plusieurs moteurs de codage IA en ligne de commande dans une interface graphique de bureau Tauri unique.",
+        "keyword": "desktop-cc-gui",
+        "summary": "desktop-cc-gui est un client de bureau open-source multi-moteur pour le codage par IA, conçu avec Tauri 2 et Rust. Il réunit des outils en ligne de commande tels que Claude Code et DeepSeek Harness au sein d'une interface graphique unifiée. Les utilisateurs peuvent dialoguer avec l'IA, observer les flux en temps réel et valider des modifications Git.",
+        "benefits": "Remplace l'utilisation de multiples terminaux par une interface graphique centralisée. Conserve les paramètres et l'état des sessions de manière locale.",
+        "install": "Accédez à la page officielle des versions sur le dépôt GitHub pour télécharger le fichier d'installation correspondant à votre système. Exécutez le programme téléchargé pour finaliser l'installation sur votre bureau.",
+        "limitations": "La compatibilité des fonctionnalités dépend des capacités propres à chaque adaptateur de moteur. Les conditions de transmission des données respectent le canal configuré pour chaque outil."
+      },
+      "ar": {
+        "title": "desktop-cc-gui دليل التحميل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل desktop-cc-gui لإدارة محركات برمجة الذكاء الاصطناعي المتعددة عبر واجهة رسومية سطح مكتب واحدة مدعومة بإطار عمل Tauri.",
+        "keyword": "desktop-cc-gui",
+        "summary": "تطبيق desktop-cc-gui هو عميل سطح مكتب مفتوح المصدر لبرمجة الذكاء الاصطناعي متعدد المحركات مبني باستخدام Tauri وRust. يجمع أدوات سطر الأوامر مثل Claude Code وDeepSeek Harness ضمن واجهة رسومية موحدة. يمكن للمستخدمين اختيار المشاريع والتحدث مع الذكاء الاصطناعي ومتابعة مخرجات البث وإجراء عمليات Git دون الحاجة لطرفية.",
+        "benefits": "يوفر واجهة رسومية للتفاعل مع خلفيات سطر الأوامر الخاصة ببرمجة الذكاء الاصطناعي. يقوم بحفظ الإعدادات وحالة الجلسات محلياً على جهازك.",
+        "install": "قم بزيارة صفحة الإصدارات الرسمية على مستودع GitHub لتحميل حزمة التثبيت المناسبة لنظام تشغيلك. افتح الملف المُنزّل لإتمام إعداد تطبيق سطح المكتب على حاسوبك.",
+        "limitations": "تختلف توافقية الميزات بناءً على محرك سطر الأوامر المحدد ومحول البروتوكول الخاص به. تعتمد حدود خصوصية البيانات على القناة التي قمت بتكوينها لكل أداة على حدة."
+      }
+    }
+  },
+  {
+    "id": "jub0t/Concat",
+    "slug": "concat",
+    "name": "Concat",
+    "description": "The open-source CapCut & Edits alternative.",
+    "stars": 23935,
+    "last_release": "2026-11-27T09:10:30Z",
+    "last_push": "2026-12-01T17:37:06Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "Concat-0.2.13-aarch64.AppImage",
+      "Concat-0.2.13-linux-aarch64.deb",
+      "Concat-0.2.13-linux-aarch64.rpm",
+      "Concat-0.2.13-linux-x86_64.deb",
+      "Concat-0.2.13-linux-x86_64.rpm",
+      "Concat-0.2.13-macos-arm64.dmg",
+      "Concat-0.2.13-macos-x86_64.dmg",
+      "Concat-0.2.13-windows-x86_64-setup.exe"
+    ],
+    "repo_url": "https://github.com/jub0t/Concat",
+    "release_url": "https://github.com/jub0t/Concat/releases/tag/v0.2.13",
+    "topics": [
+      "ffmpeg",
+      "free-video-editor",
+      "model-context-protocol",
+      "non-linear-editor",
+      "offline-first",
+      "open-source-video-editor",
+      "self-hosted",
+      "video-editing",
+      "video-editing-automation",
+      "video-editing-software",
+      "video-editing-tools",
+      "video-editor",
+      "voice-cloning",
+      "youtube-automation",
+      "youtube-shorts"
+    ],
+    "category": "Creative",
+    "score": 86.248,
+    "trends": [],
+    "selected_date": "2026-12-02",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/jub0t/Concat/main/src/crates/concat/ui/assets/concat-logo.png",
+    "copy": {
+      "en": {
+        "title": "Concat Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Concat, a free and open-source cross-platform video editor with local processing, multi-track cutting, and AI features running offline.",
+        "keyword": "Concat video editor desktop",
+        "summary": "Concat is a free, open-source, and cross-platform video editor designed for tasks like multi-track cutting, auto-captions, voice isolation, and 4K export. It operates locally on your machine without requiring a subscription, account sign-up, or cloud upload. The software also features built-in tools such as an MCP server for AI agents and a JSON-RPC API for automated scripts.",
+        "benefits": "Enables completely local video editing without watermarks or forced cloud uploads. Includes built-in support for automation via a JSON-RPC API and an MCP server.",
+        "install": "Visit the official GitHub releases page at https://github.com/jub0t/Concat/releases to download the correct setup package or installer for your operating system. Run the downloaded file on your desktop machine to complete the installation.",
+        "limitations": "AI models for features like captions and voice isolation must be downloaded separately from the settings menu before offline use."
+      },
+      "fr": {
+        "title": "Concat Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez Concat, un éditeur vidéo libre et open-source multiplateforme avec traitement local, montage multipiste et fonctionnalités IA hors ligne.",
+        "keyword": "éditeur vidéo Concat bureau",
+        "summary": "Concat est un éditeur vidéo gratuit, open-source et multiplateforme conçu pour le montage multipiste, les sous-titres automatiques, l'isolation vocale et l'exportation 4K. Il s'exécute entièrement en local sur votre ordinateur sans nécessiter d'abonnement, de création de compte ni de téléversement cloud. Le logiciel intègre également un serveur MCP pour les agents IA ainsi qu'une API JSON-RPC pour les scripts automatisés.",
+        "benefits": "Permet un montage vidéo entièrement local sans filigranes ni téléversement obligatoire vers le cloud. Intègre des outils natifs pour l'automatisation via une API JSON-RPC et un serveur MCP.",
+        "install": "Visitez la page officielle des versions sur GitHub à l'adresse https://github.com/jub0t/Concat/releases pour télécharger le programme d'installation ou le paquet correspondant à votre système d'exploitation. Exécutez le fichier téléchargé sur votre poste de travail pour finaliser l'installation.",
+        "limitations": "Les modèles d'intelligence artificielle pour les sous-titres et l'isolation vocale doivent être téléchargés séparément depuis le menu des paramètres avant d'être utilisés hors ligne."
+      },
+      "ar": {
+        "title": "تحميل برنامج Concat ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج Concat، وهو محرر فيديو مجاني ومفتوح المصدر ومتعدد المنصات مع معالجة محلية، وقص متعدد المسارات، وميزات ذكاء اصطناعي تعمل بدون إنترنت.",
+        "keyword": "محرر الفيديو Concat سطح المكتب",
+        "summary": "برنامج Concat هو محرر فيديو مجاني ومفتوح المصدر ومتعدد المنصات مصمم لمهام مثل القص متعدد المسارات، والتعليقات التوضيحية التلقائية، وعزل الصوت، والتصدير بدقة 4K. يعمل البرنامج محلياً على جهازك دون الحاجة إلى اشتراك أو إنشاء حساب أو رفع الملفات السحابية. كما يتضمن البرنامج أدوات مدمجة مثل خادم MCP لوكلاء الذكاء الاصطناعي واجهة برمجة تطبيقات JSON-RPC للscrips النصية.",
+        "benefits": "يتيح تحرير الفيديو محلياً بالكامل دون علامات مائية أو تحميل إجباري للسحابة. يتضمن دعماً مدمجاً للأتمتة من خلال واجهة برمجة تطبيقات JSON-RPC وخادم MCP.",
+        "install": "قم بزيارة صفحة الإصدارات الرسمية على جيثب عبر الرابط https://github.com/jub0t/Concat/releases لتنزيل حزمة الإعداد أو المثبت المناسب لنظام التشغيل الخاص بك. قم بتشغيل الملف الذي تم تنزيله على جهاز سطح المكتب لإتمام التثبيت.",
+        "limitations": "يجب تنزيل نماذج الذكاء الاصطناعي للميزات مثل التسميات التوضيحية وعزل الصوت بشكل منفصل من قائمة الإعدادات قبل الاستخدام دون اتصال بالإنترنت."
+      }
+    }
+  },
+  {
+    "id": "str4d/rage",
+    "slug": "rage",
+    "name": "rage",
+    "description": "A simple, secure and modern file encryption tool (and Rust library) with small explicit keys, no config options, and UNIX-style composability.",
+    "stars": 3757,
+    "last_release": "2026-12-01T18:56:05Z",
+    "last_push": "2026-12-01T19:03:34Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "rage-musl_0.13.0-1_amd64.deb",
+      "rage-musl_0.13.0-1_arm64.deb",
+      "rage-musl_0.13.0-1_armhf.deb",
+      "rage_0.13.0-1_amd64.deb",
+      "rage_0.13.0-1_arm64.deb",
+      "rage_0.13.0-1_armhf.deb"
+    ],
+    "repo_url": "https://github.com/str4d/rage",
+    "release_url": "https://github.com/str4d/rage/releases/tag/v0.13.0",
+    "topics": [
+      "age-encryption",
+      "cli",
+      "curve25519",
+      "encryption",
+      "rust",
+      "rust-library",
+      "scrypt",
+      "secure-by-default",
+      "unix-philosophy",
+      "yubikey",
+      "zero-configuration"
+    ],
+    "category": "Security",
+    "score": 81.398,
+    "trends": [],
+    "selected_date": "2026-12-02",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://user-images.githubusercontent.com/1225294/132245842-fda4da6a-1cea-4738-a3da-2dc860861c98.png",
+    "copy": {
+      "en": {
+        "title": "rage Download & Desktop Guide | NEXDO",
+        "meta_description": "Download rage for desktop file encryption. Learn CLI usage, Apache-2.0 open-source licensing, and installation steps from the official repository.",
+        "keyword": "rage file encryption software",
+        "summary": "rage is a command-line file encryption utility implemented in Rust using the age format. It provides small explicit keys, post-quantum support, no configuration options, and UNIX-style composability for desktop environments. Users can encrypt files with passphrases, explicit recipients, SSH keys, or hardware PIV tokens via plugins.",
+        "benefits": "The tool supports multiple recipients and automated scripting through standard input and output streams. It also features PEM-encoded armor output and passphrase-encrypted identity files.",
+        "install": "Download the appropriate release assets directly from the official GitHub repository source. Alternatively, use supported package managers or build the tool using Cargo for Rust 1.87 and newer.",
+        "limitations": "The software lacks graphical user interface options and relies entirely on command-line inputs. Overwriting existing output files happens without additional confirmation prompts."
+      },
+      "fr": {
+        "title": "rage Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez rage pour le chiffrement de fichiers. Découvrez l'utilisation en ligne de commande, la licence Apache-2.0 et les sources officielles.",
+        "keyword": "logiciel de chiffrement de fichiers rage",
+        "summary": "rage est un outil de chiffrement de fichiers simple et moderne développé en Rust qui utilise le format age. Il intègre des clés explicites de petite taille, une prise en charge post-quantique et une conception sans options de configuration superflues. Il s'intègre aux environnements de bureau via une utilisation en ligne de commande de style UNIX.",
+        "benefits": "Il permet de chiffrer des fichiers pour plusieurs destinataires ou via des phrases passe et des clés SSH. L'outil prend également en charge le format de sortie encodé PEM.",
+        "install": "Téléchargez les binaires de la dernière version depuis le dépôt GitHub officiel. Vous pouvez également employer les gestionnaires de paquets compatibles ou l'outil Cargo.",
+        "limitations": "Ce programme fonctionne exclusivement en ligne de commande sans interface graphique intégrée. Les fichiers de sortie existants sont écrasés automatiquement sans avertissement préalable."
+      },
+      "ar": {
+        "title": "rage تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج rage لتشفير الملفات على سطح المكتب. تعرف على طريقة الاستخدام وتفاصيل الترخيص وخطوات التثبيت من المصدر الرسمية.",
+        "keyword": "تشفير الملفات rage",
+        "summary": "برنامج rage هو أداة حديثة وبسيطة لتشفير الملفات مكتوبة بلغة Rust وتستخدم تنسيق age. تتميز بمفاتيح صريحة وصغيرة الحجم، ودعم لما بعد الكم، وغياب خيارات الإعدادات المعقدة مع إمكانية التركيب بأسلوب أنظمة يونكس. تتيح الأداة للمستخدمين تأمين الملفات باستخدام كلمات المرور أو المفاتيح العامة أو مفاتيح SSH.",
+        "benefits": "تدعم الأداة التشفير لعدة مستلمين في نفس الوقت وإخراج النصوص بتنسيق PEM المشفر. كما توفر توافقية عالية مع رموز الأجهزة والرموز المميزة عبر الملحقات الإضافية.",
+        "install": "قم بتنزيل ملفات الإصدارات المطلوبة مباشرة من مستودع GitHub الرسمي الخاص بالمشروع. بدلاً من ذلك، يمكن استخدام مدير الحزم المناسب أو أداة بناء Rust المسمى Cargo.",
+        "limitations": "تفتقر الأداة إلى واجهة مستخدم رسومية وتعمل حصرياً من خلال سطر الأوامر. تتم عملية الكتابة فوق ملفات الإخراج الموجودة مسبقاً دون إرسال طلب تأكيد إضافي للمستخدم."
+      }
+    }
+  },
+  {
+    "id": "gruntwork-io/terragrunt",
+    "slug": "terragrunt",
+    "name": "terragrunt",
+    "description": "Terragrunt is a flexible orchestration tool that allows Infrastructure as Code written in OpenTofu/Terraform to scale.",
+    "stars": 9946,
+    "last_release": "2026-11-25T16:29:42Z",
+    "last_push": "2026-12-02T00:09:11Z",
+    "license": "MIT",
+    "assets": [
+      "terragrunt_windows_386.exe",
+      "terragrunt_windows_amd64.exe"
+    ],
+    "repo_url": "https://github.com/gruntwork-io/terragrunt",
+    "release_url": "https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.3",
+    "topics": [
+      "aws",
+      "cli",
+      "developer-tools",
+      "devops",
+      "opentofu",
+      "terraform"
+    ],
+    "category": "Developer",
+    "score": 79.272,
+    "trends": [],
+    "selected_date": "2026-12-02",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/gruntwork-io/terragrunt/main/.github/assets/terragrunt.png",
+    "copy": {
+      "en": {
+        "title": "terragrunt Download & Desktop Guide | NEXDO",
+        "meta_description": "Download terragrunt, a flexible orchestration tool for scaling OpenTofu and Terraform infrastructure code. Read desktop installation steps and limits.",
+        "keyword": "terragrunt desktop download",
+        "summary": "Terragrunt is a flexible orchestration tool designed to help scale Infrastructure as Code written in OpenTofu or Terraform. It assists developers in managing multiple infrastructure modules efficiently. The software is released under the MIT License.",
+        "benefits": "Helps scale infrastructure code written in OpenTofu and Terraform. Provides flexible orchestration capabilities for development environments.",
+        "install": "Download the appropriate Windows executable asset directly from the official GitHub repository releases page. Review the official getting started documentation for complete setup instructions.",
+        "limitations": "Requires existing knowledge of OpenTofu or Terraform. Specific hardware benchmarks and system requirements are not provided by the publisher."
+      },
+      "fr": {
+        "title": "terragrunt Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez terragrunt, un outil d'orchestration pour le code d'infrastructure OpenTofu et Terraform. Consultez les étapes d'installation.",
+        "keyword": "terragrunt télécharger bureau",
+        "summary": "Terragrunt est un outil d'orchestration flexible qui permet de mettre à l'échelle le code d'infrastructure écrit en OpenTofu ou Terraform. Il aide les développeurs à gérer des configurations complexes. Ce logiciel est publié sous licence MIT.",
+        "benefits": "Facilite la mise à l'échelle du code d'infrastructure OpenTofu et Terraform. Offre une flexibilité d'orchestration pour les flux de travail de développement.",
+        "install": "Téléchargez l'exécutable Windows approprié directement depuis la page officielle des versions GitHub. Consultez la documentation officielle pour finaliser l'installation.",
+        "limitations": "Nécessite des connaissances préalables sur OpenTofu ou Terraform. Les exigences matérielles exactes ne sont pas spécifiées par l'éditeur."
+      },
+      "ar": {
+        "title": "terragrunt تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل terragrunt، أداة تنسيق مرنة لتوسيع نطاق بنية التعليمات البرمجية OpenTofu وTerraform. اقرأ خطوات التثبيت.",
+        "keyword": "تنزيل terragrunt سطح المكتب",
+        "summary": "تيرجرونت هو أداة تنسيق مرنة تسمح بتوسيع نطاق البنية التحتية كرمز مكتوبة بلغة OpenTofu أو Terraform. يساعد المطورين في إدارة المشاريع بكفاءة. تم إصدار هذا البرنامج بموجب رخصة MIT.",
+        "benefits": "يساعد في توسيع نطاق تعليمات البنية التحتية البرمجية لـ OpenTofu وTerraform. يوفر قدرات تنسيق مرنة لبيئات العمل.",
+        "install": "قم بتنزيل ملف تشغيل Windows المناسب مباشرة من صفحة الإصدارات الرسمية على مستودع GitHub. راجع وثائق البدء الرسمية للحصول على إرشادات الإعداد الكاملة.",
+        "limitations": "يتطلب معرفة سابقة بـ OpenTofu أو Terraform. لم يتم توفير متطلبات الأجهزة المحددة بواسطة الناشر."
+      }
+    }
+  },
+  {
+    "id": "didriksg/Crisp",
+    "slug": "crisp",
+    "name": "Crisp",
+    "description": "Every display control macOS hides, in one menu bar app: sharp HiDPI/Retina scaling (no more blurry or tiny text), DDC brightness and volume, Extra Brightness past 100%, presets, virtual displays. Free and open source, a no-cost alternative to BetterDisplay and Lunar.",
+    "stars": 2577,
+    "last_release": "2026-12-02T00:45:08Z",
+    "last_push": "2026-12-02T00:54:16Z",
+    "license": "MIT",
+    "assets": [
+      "Crisp.dmg"
+    ],
+    "repo_url": "https://github.com/didriksg/Crisp",
+    "release_url": "https://github.com/didriksg/Crisp/releases/tag/v1.8.1",
+    "topics": [
+      "4k",
+      "apple-silicon",
+      "betterdisplay",
+      "brightness",
+      "brightness-control",
+      "ddc",
+      "display",
+      "display-manager",
+      "external-monitor",
+      "hidpi",
+      "mac",
+      "macos",
+      "macos-app",
+      "menu-bar",
+      "monitor",
+      "resolution",
+      "retina",
+      "scaling",
+      "swift",
+      "virtual-display"
+    ],
+    "category": "Developer",
+    "score": 77.333,
+    "trends": [],
+    "selected_date": "2026-12-02",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/didriksg/Crisp/main/docs/icon.png",
+    "copy": {
+      "en": {
+        "title": "Crisp Download & Desktop Guide | NEXDO",
+        "meta_description": "Manage macOS display controls, HiDPI scaling, and DDC brightness from your menu bar. Download Crisp for free via Homebrew or direct DMG install.",
+        "keyword": "Crisp macOS display control",
+        "summary": "Crisp is a menu bar utility for macOS designed to manage hidden display settings, external monitor brightness over DDC, and virtual displays. It provides HiDPI scaling options to correct text clarity issues on external monitors without requiring a paid license. The software operates natively as an open-source alternative for adjusting multi-monitor configurations.",
+        "benefits": "Enables custom HiDPI resolutions and smooth scaling adjustments on external displays beyond default system constraints. Integrates keyboard shortcut bindings and preset configurations to switch display arrangements and color profiles quickly.",
+        "install": "Install the application by running brew install --cask crisp in your terminal. Alternatively, download the signed Crisp.dmg file from the official repository and drag it to your Applications folder.",
+        "limitations": "Extra Brightness mode increases power consumption and can cause HDR video content to appear overblown while active. Certain hardware limitations may apply depending on monitor DDC protocol support."
+      },
+      "fr": {
+        "title": "Télécharger Crisp pour macOS | Guide et Bureau | NEXDO",
+        "meta_description": "Contrôlez les écrans externes, la mise à l'échelle HiDPI et la luminosité DDC sur macOS. Téléchargez Crisp gratuitement via Homebrew ou le fichier DMG.",
+        "keyword": "Crisp contrôle écran macOS",
+        "summary": "Crisp est un utilitaire de barre de menus pour macOS permettant de gérer les paramètres d'affichage cachés, la luminosité des moniteurs externes via DDC et les écrans virtuels. Il offre des options de mise à l'échelle HiDPI pour corriger la netteté du texte sur les écrans externes sans nécessiter de licence payante. Ce logiciel open source s'exécute nativement pour ajuster les configurations multi-écrans.",
+        "benefits": "Permet des résolutions HiDPI personnalisées et des ajustements de mise à l'échelle fluides sur les écrans externes au-delà des limites par défaut du système. Intègre des raccourcis clavier et des configurations prédéfinies pour basculer rapidement entre les dispositions d'affichage.",
+        "install": "Installez l'application en exécutant brew install --cask crisp dans votre terminal. Vous pouvez également télécharger le fichier Crisp.dmg signé depuis le dépôt officiel et le faire glisser dans votre dossier Applications.",
+        "limitations": "Le mode de luminosité supplémentaire augmente la consommation d'énergie et peut altérer le rendu des vidéos HDR lorsqu'il est actif. Certaines limites matérielles peuvent s'appliquer selon la prise en charge du protocole DDC par le moniteur."
+      },
+      "ar": {
+        "title": "تحميل برنامج Crisp لنظام ماك | دليل سطح المكتب | NEXDO",
+        "meta_description": "إدارة إعدادات الشاشة المخفية، وتحجيم HiDPI، وسطوع DDC من شريط القوائم في ماك. قم بتنزيل Crisp مجاناً عبر Homebrew أو بصيغة DMG.",
+        "keyword": "Crisp التحكم في شاشة ماك",
+        "summary": "كريسب هو أداة لشريط القوائم في نظام ماك مصممة لإدارة إعدادات العرض المخفية، وسطوع الشاشات الخارجية عبر DDC، والشاشات الافتراضية. توفر خيارات تحجيم HiDPI لتصحيح وضوح النص على الشاشات الخارجية دون الحاجة إلى ترخيص مدفوع. يعمل البرنامج بشكل أصلي كبديل مفتوح المصدر لتعديل تكوينات الشاشات المتعددة.",
+        "benefits": "يتيح دقة HiDPI مخصصة وتعديلات تحجيم سلسة على الشاشات الخارجية بما يتجاوز القيود الافتراضية للنظام. يدمج اختصارات لوحة المفاتيح وتكوينات الإعدادات المسبقة لتبديل ترتيب الشاشات وملفات الألوان بسرعة.",
+        "install": "قم بتثبيت التطبيق عن طريق تشغيل الأمر brew install --cask crisp في الجهاز الطرفي. أو بدلاً من ذلك، قم بتنزيل ملف Crisp.dmg الموقع من المستودع الرسمي واسحبه إلى مجلد التطبيقات لديك.",
+        "limitations": "يزيد وضع السطوع الإضافي من استهلاك الطاقة وقد يتسبب في ظهور محتوى فيديو HDR بصورة مبالغ فيها أثناء نشاطه. قد تطبق قيود معينة على الأجهزة اعتماداً على دعم بروتوكول DDC للشاشة."
+      }
+    }
+  },
+  {
+    "id": "DeadWaveWave/opencove",
+    "slug": "opencove",
+    "name": "opencove",
+    "description": "Your infinite canvas workspace for agents, tasks, knowledge, and research. An infinite canvas for Claude Code, Codex, terminals, tasks, and notes.",
+    "stars": 1657,
+    "last_release": "2026-12-01T09:18:14Z",
+    "last_push": "2026-12-02T01:46:27Z",
+    "license": "MIT",
+    "assets": [
+      "OpenCove-0.5.3-linux-amd64.deb",
+      "OpenCove-0.5.3-linux-x86_64.AppImage",
+      "OpenCove-0.5.3-mac-arm64.dmg",
+      "OpenCove-0.5.3-mac-x64.dmg",
+      "OpenCove-0.5.3-win-x64.exe"
+    ],
+    "repo_url": "https://github.com/DeadWaveWave/opencove",
+    "release_url": "https://github.com/DeadWaveWave/opencove/releases/tag/v0.5.3",
+    "topics": [
+      "agents",
+      "ai",
+      "ai-agents",
+      "canvas",
+      "claude-code",
+      "codex",
+      "desktop-app",
+      "electron",
+      "gemini",
+      "infinite-canvas",
+      "react",
+      "typescript"
+    ],
+    "category": "Developer",
+    "score": 75.882,
+    "trends": [],
+    "selected_date": "2026-12-02",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/DeadWaveWave/opencove/main/build/icon.png",
+    "copy": {
+      "en": {
+        "title": "opencove Download & Desktop Guide | NEXDO",
+        "meta_description": "Download opencove 0.5.3, an infinite canvas workspace for AI agents, terminals, and tasks. Get setup instructions for Windows, macOS, and Linux.",
+        "keyword": "opencove desktop download",
+        "summary": "Opencove is a spatial development workspace providing an infinite 2D canvas for managing AI coding agents like Claude Code and Codex alongside terminals, tasks, and notes. The application lets users run multiple sessions side by side, persist layouts across restarts, and snapshot workspace states into archives. Version 0.5.3 introduces fixes for terminal file links, separates CLI and desktop profiles, and resolves Windows CLI installation issues.",
+        "benefits": "Keep terminal output, task plans, and notes visible on a single infinite canvas to avoid linear chat amnesia. Isolate projects cleanly using directories and git worktrees while preserving execution history.",
+        "install": "Go to the official GitHub releases page to download the appropriate installer asset for your operating system such as Windows, macOS, or Linux. On macOS, if Gatekeeper blocks the unsigned app, run xattr -dr com.apple.quarantine /Applications/OpenCove.app in your terminal.",
+        "limitations": "The software is currently in alpha and recommended primarily for early adopters. macOS builds are not signed or notarized with an Apple Developer ID."
+      },
+      "fr": {
+        "title": "Télécharger opencove et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez opencove 0.5.3, un espace de travail infini pour agents IA et terminaux. Instructions d'installation pour Windows, macOS et Linux.",
+        "keyword": "télécharger opencove bureau",
+        "summary": "Opencove est un espace de travail spatial offrant une toile infinie pour gérer des agents de codage IA tels que Claude Code et Codex avec des terminaux, des tâches et des notes. L'application permet d'exécuter des sessions parallèles, de conserver les dispositions après redémarrage et d'archiver l'état des espaces. La version 0.5.3 corrige les liens de fichiers dans le terminal et sépare les profils CLI et bureau.",
+        "benefits": "Visualisez simultanément les sorties de terminaux, les plans de tâches et les notes sur une seule toile pour éliminer les pertes de contexte. Isolez les projets avec des répertoires et des worktrees git tout en préservant l'historique.",
+        "install": "Rendez-vous sur la page officielle des versions GitHub pour télécharger l'installateur correspondant à votre système d'exploitation. Sur macOS, si Gatekeeper bloque l'application non signée, exécutez xattr -dr com.apple.quarantine /Applications/OpenCove.app dans votre terminal.",
+        "limitations": "Le logiciel est actuellement en phase alpha et destiné aux utilisateurs avancés. Les versions pour macOS ne sont pas signées avec un identifiant développeur Apple."
+      },
+      "ar": {
+        "title": "تحميل برنامج opencove ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل opencove 0.5.3، مساحة عمل لوحة لا نهائية لوكلاء الذكاء الاصطناعي والمحطات الطرفية. تعليمات التثبيت لأنظمة ويندوز، ماك، ولينكس.",
+        "keyword": "تحميل opencove لسطح المكتب",
+        "summary": "أوبنكوف هو مساحة عمل مكانية توفر لوحة ثنائية الأبعاد لا نهائية لإدارة وكلاء البرمجة المدعومين بالذكاء الاصطناعي مثل Claude Code وCodex جنباً إلى جنب مع المحطات الطرفية والمهام والملاحظات. يتيح التطبيق للمستخدمين تشغيل جلسات متعددة جنبًا إلى جنب، الحفاظ على تخطيطات العمل عبر عمليات إعادة التشغيل، وأرشفة حالات مساحة العمل. تتضمن الإصدار 0.5.3 إصلاحات لروابط ملفات المحطة الطرفية وفصل ملفات تعريف واجهة الأوامر عن سطح المكتب.",
+        "benefits": "حافظ على ظهور مخرجات المحطة الطرفية وخطط المهام والملاحظات على لوحة واحدة لا نهائية لتجنب فقدان السياق. عزل المشاريع بوضوح باستخدام الدلائل ومجلدات عمل جيت مع الحفاظ على سجل التنفيذ.",
+        "install": "انتقل إلى صفحة إصدارات GitHub الرسمية لتنزيل ملف التثبيت المناسب لنظام التشغيل الخاص بك مثل ويندوز أو ماك أو لينكس. على نظام ماك، إذا قام حارس النظام بحظر التطبيق غير الموقع، قم بتنفيذ الأمر xattr -dr com.apple.quarantine /Applications/OpenCove.app في المحطة الطرفية.",
+        "limitations": "البرنامج في مرحلة ألفا حاليا ويُوصى به للمستخدمين المتقدمين والمتبنين الأوائل. إصدارات ماك غير موقعة أو معتمدة بمعرف مطور أبل."
+      }
+    }
+  },
+  {
+    "id": "telepresenceio/telepresence",
+    "slug": "telepresence",
+    "name": "telepresence",
+    "description": "Local development against a remote Kubernetes or OpenShift cluster",
+    "stars": 7336,
+    "last_release": "2026-11-25T03:32:46Z",
+    "last_push": "2026-12-01T20:53:03Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "telepresence-darwin-amd64.pkg",
+      "telepresence-darwin-arm64.pkg",
+      "telepresence-linux-amd64.deb",
+      "telepresence-linux-amd64.rpm",
+      "telepresence-linux-arm64.deb",
+      "telepresence-linux-arm64.rpm",
+      "telepresence-windows-amd64.msi",
+      "telepresence-windows-arm64.msi"
+    ],
+    "repo_url": "https://github.com/telepresenceio/telepresence",
+    "release_url": "https://github.com/telepresenceio/telepresence/releases/tag/v2.34.0",
+    "topics": [
+      "docker",
+      "kubernetes",
+      "local-development",
+      "minikube",
+      "proxy",
+      "tunnel",
+      "vpn"
+    ],
+    "category": "Security",
+    "score": 75.736,
+    "trends": [],
+    "selected_date": "2026-12-02",
+    "discovery_source": "GitHub",
+    "default_branch": "release/v2",
+    "logo_url": "https://raw.githubusercontent.com/telepresenceio/telepresence/release%2Fv2/docs/images/logo.png",
+    "copy": {
+      "en": {
+        "title": "telepresence Download & Desktop Guide | NEXDO",
+        "meta_description": "Download telepresence to connect your workstation to a remote Kubernetes or OpenShift cluster for local service development.",
+        "keyword": "telepresence download",
+        "summary": "Telepresence connects your workstation to a remote Kubernetes or OpenShift cluster. It allows you to code and debug a service locally using your own IDE and debugger while receiving real traffic from the cluster.",
+        "benefits": "Enables local development against a remote cluster without the container build, push, and deploy cycle. Supports four attachment modes and traffic filtering by HTTP header or path.",
+        "install": "Retrieve the official installer package or binary matching your operating system architecture from the verified GitHub release repository. Execute the setup steps as documented in the official client installation guide.",
+        "limitations": "Requires a running Kubernetes or OpenShift cluster and network access to establish the virtual network interface connection."
+      },
+      "fr": {
+        "title": "Télécharger telepresence - Guide du Logiciel | NEXDO",
+        "meta_description": "Téléchargez telepresence pour connecter votre station de travail à un cluster Kubernetes ou OpenShift distant.",
+        "keyword": "telepresence télécharger",
+        "summary": "Telepresence connecte votre station de travail à un cluster Kubernetes ou OpenShift distant. Il vous permet de coder et de déboguer un service localement tout en recevant du trafic réel du cluster.",
+        "benefits": "Permet un développement local sans passer par le cycle de construction, de publication et de déploiement de conteneurs. Offre quatre modes de fixation et un filtrage du trafic.",
+        "install": "Récupérez le paquet d'installation ou le binaire officiel correspondant à votre architecture depuis le dépôt GitHub vérifié. Suivez les instructions de la documentation officielle pour finaliser l'installation.",
+        "limitations": "Nécessite un cluster Kubernetes ou OpenShift fonctionnel ainsi qu'un accès réseau pour établir la connexion."
+      },
+      "ar": {
+        "title": "تحميل telepresence ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل telepresence لربط محطة العمل الخاصة بك بمجموعة Kubernetes أو OpenShift عن بعد.",
+        "keyword": "تحميل telepresence",
+        "summary": "يقوم Telepresence بتوصيل محطة العمل الخاصة بك بمجموعة Kubernetes أو OpenShift بعيدة. يتيح لك برمجة وتصحيح أخطاء الخدمة محلياً أثناء تلقي حركة المرور الحقيقية من المجموعة.",
+        "benefits": "يُمكّن من التطوير المحلي مقابل مجموعة بعيدة بدون دورة بناء ونشر الحاويات. يدعم أربعة أوضاع لإرفاق المرور وتصفية حركة المرور.",
+        "install": "احصل على حزمة التثبيت الرسمية أو الملف الثنائي المطابق لنظام التشغيل الخاص بك من مستودع GitHub التحقق منه. نفذ خطوات الإعداد كما هو موضح في دليل تثبيت العميل الرسمي.",
+        "limitations": "يتطلب وجود مجموعة Kubernetes أو OpenShift نشطة بالإضافة إلى اتصال بالشبكة لإنشاء اتصال الواجهة الافتراضية."
+      }
+    }
+  },
+  {
+    "id": "Stack-Cairn/LiveAgent",
+    "slug": "liveagent",
+    "name": "LiveAgent",
+    "description": "A fully functional AI Agent desktop client that supports Webui access and can be creatively customized and expanded!",
+    "stars": 2286,
+    "last_release": "2026-11-30T00:44:26Z",
+    "last_push": "2026-12-01T17:28:47Z",
+    "license": "MIT",
+    "assets": [
+      "LiveAgent-v2.0.41-Linux-x86_64.AppImage",
+      "LiveAgent-v2.0.41-Linux-x86_64.deb",
+      "LiveAgent-v2.0.41-Linux-x86_64.rpm",
+      "LiveAgent-v2.0.41-macOS-aarch64.dmg",
+      "LiveAgent-v2.0.41-macOS-x64.dmg",
+      "LiveAgent-v2.0.41-Windows-x64-Setup.exe",
+      "LiveAgent-v2.0.41-Windows-x64.msi"
+    ],
+    "repo_url": "https://github.com/Stack-Cairn/LiveAgent",
+    "release_url": "https://github.com/Stack-Cairn/LiveAgent/releases/tag/v2.0.41",
+    "topics": [
+      "ai-agents",
+      "ai-tools",
+      "claude-code",
+      "claude-desktop",
+      "codex",
+      "codex-app",
+      "desktop-app",
+      "fable",
+      "hermes",
+      "hermes-agent",
+      "mcp",
+      "oepnclaw",
+      "open-source",
+      "skills",
+      "tauri",
+      "typescript",
+      "webui"
+    ],
+    "category": "Utilities",
+    "score": 74.109,
+    "trends": [],
+    "selected_date": "2026-12-02",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/Stack-Cairn/LiveAgent/main/crates/agent-gui/src-tauri/icons/icon.png",
+    "copy": {
+      "en": {
+        "title": "LiveAgent Download & Desktop Guide | NEXDO",
+        "meta_description": "Download LiveAgent, a local-first AI agent desktop client for macOS, Windows, and Linux. Read the setup guide and software constraints.",
+        "keyword": "LiveAgent desktop client",
+        "summary": "LiveAgent is a local-first AI agent desktop client designed to integrate language model reasoning with local system tools. It offers multi-model access, local tool execution, and an MCP and Skills ecosystem for customizable AI workflows. The application is licensed under the MIT license and distributed via GitHub releases.",
+        "benefits": "Supports multi-model routing across different protocols and enables local system tool operations like file editing and command execution. Features a remote Gateway option for browser-based control and collaboration.",
+        "install": "Obtain the installation assets directly from the official GitHub releases page. Select the appropriate binary package for your macOS, Windows, or Linux operating system.",
+        "limitations": "Requires careful management of local system permissions since the agent can execute commands and modify files. AI testing status and benchmarks are unknown as this information is based on publisher documentation."
+      },
+      "fr": {
+        "title": "LiveAgent Téléchargement & Guide | NEXDO",
+        "meta_description": "Téléchargez LiveAgent, un client de bureau IA local pour macOS, Windows et Linux. Consultez le guide d'installation et les limites.",
+        "keyword": "client de bureau LiveAgent",
+        "summary": "LiveAgent est un client de bureau d'agent IA axé sur le stockage local qui intègre le raisonnement des modèles de langage aux outils système. Il propose un accès multi-modèle, une exécution d'outils locaux et un écosystème MCP et Skills personnalisable. L'application est sous licence MIT et disponible sur GitHub.",
+        "benefits": "Permet le routage multi-modèle et l'utilisation d'outils système locaux pour la gestion de fichiers et l'exécution de commandes. Intègre une passerelle distante pour le contrôle et la collaboration via un navigateur.",
+        "install": "Téléchargez les paquets d'installation depuis la page officielle des versions sur GitHub. Choisissez le fichier binaire adapté à votre système d'exploitation macOS, Windows ou Linux.",
+        "limitations": "Nécessite une gestion rigoureuse des autorisations du système local car l'agent peut modifier des fichiers et exécuter des commandes. Les performances exactes et les tests de l'application ne sont pas vérifiés par des tiers."
+      },
+      "ar": {
+        "title": "LiveAgent تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل LiveAgent، وهو عميل سطح مكتب ذكي محلي لأنظمة macOS وWindows وLinux. اقرأ دليل التثبيت والقيود التقنية.",
+        "keyword": "تنزيل LiveAgent",
+        "summary": "برنامج LiveAgent هو عميل سطح مكتب محلي للوكلاء الذكيين مصمم لدمج استدلال نماذج اللغة مع أدوات النظام المحلي. يوفر وصولاً متعدد النماذج، وتنفيذ الأدوات المحلية، وبيئة عمل قابلة للتخصيص عبر بروتوكول MCP والمهارات. البرنامج مرخص بموجب ترخيص MIT ومتاح عبر مستودع GitHub الرسمي.",
+        "benefits": "يدعم توجيه النماذج المتعددة ويمكّن الأداة من تشغيل مهام النظام المحلي مثل قراءة وكتابة الملفات وتنفيذ الأوامر. يتضمن خيار بوابة تحكم عن بعد للإدارة والتعاون من خلال المتصفح.",
+        "install": "احصل على حزم التثبيت مباشرة من صفحة الإصدارات الرسمية على GitHub. اختر ملف الثنائي المناسب لنظام التشغيل الخاص بك سواء كان macOS أو Windows أو Linux.",
+        "limitations": "يتطلب إدارة دقيقة لأذونات النظام المحلي نظراً لأن الوكلاء يمكنهم تعديل الملفات وتنفيذ الأوامر. تفاصيل الأداء والمعايير غير معلومة لعدم توفر تقييمات مستقلة."
+      }
+    }
+  },
+  {
+    "id": "scalacenter/bloop",
+    "slug": "bloop",
+    "name": "bloop",
+    "description": "Bloop is a build server and CLI tool to compile, test and run Scala fast from any editor or build tool.",
+    "stars": 944,
+    "last_release": "2026-12-01T10:53:32Z",
+    "last_push": "2026-12-01T19:26:01Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "bloop-x86_64-pc-win32.exe"
+    ],
+    "repo_url": "https://github.com/scalacenter/bloop",
+    "release_url": "https://github.com/scalacenter/bloop/releases/tag/v2.1.4",
+    "topics": [
+      "build-system",
+      "build-tools",
+      "compilation-server",
+      "developer-tools",
+      "java",
+      "productivity",
+      "scala"
+    ],
+    "category": "Creative",
+    "score": 74.05,
+    "trends": [],
+    "selected_date": "2026-12-02",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/scalacenter/bloop/main/website/static/img/impure-logo-bloop.png",
+    "copy": {
+      "en": {
+        "title": "bloop Download & Desktop Guide | NEXDO",
+        "meta_description": "Download bloop build server and CLI tool for Scala. Compile, test, and run Scala from any editor. View official setup steps and Apache-2.0 details.",
+        "keyword": "bloop desktop download",
+        "summary": "Bloop is a build server and command-line interface tool designed to compile, test, and run Scala code quickly from various editors and build tools. It integrates with existing Scala tooling and workflows to provide a streamlined experience for developers and build tool authors. The software is distributed under the Apache-2.0 license via the official repository.",
+        "benefits": "Enables fast compilation, testing, and execution of Scala code directly from your preferred editor. Integrates across multiple build tools and workflows to support bespoke developer setups.",
+        "install": "Review the setup documentation and obtain the Windows executable asset from the official GitHub releases page. Follow the instructions provided in the repository to complete installation on your computer or CI server.",
+        "limitations": "Requires familiarity with Scala development workflows and build environments. Specific compatibility constraints beyond the provided Windows asset are unverified."
+      },
+      "fr": {
+        "title": "Télécharger bloop pour Bureau : Guide et Instructions | NEXDO",
+        "meta_description": "Téléchargez l'outil CLI et serveur de build bloop pour Scala. Compilez et testez depuis n'importe quel éditeur. Consultez la source officielle.",
+        "keyword": "télécharger bloop bureau",
+        "summary": "Bloop est un serveur de build et un outil en ligne de commande permettant de compiler, tester et exécuter du code Scala rapidement depuis divers éditeurs. Il s'intègre avec les outils Scala existants pour prendre en charge de nombreux flux de travail de développement. Le logiciel est disponible sous licence Apache-2.0 via le dépôt officiel.",
+        "benefits": "Permet de compiler, tester et exécuter du code Scala directement depuis votre éditeur favori. Offre une intégration avec divers outils de build pour adapter les environnements de travail.",
+        "install": "Consultez la documentation de configuration et téléchargez l'exécutable Windows depuis la page officielle des versions GitHub. Suivez les instructions indiquées pour finaliser l'installation.",
+        "limitations": "Nécessite des connaissances préalables sur les environnements de développement Scala. Les contraintes de compatibilité matérielle spécifiques ne sont pas documentées."
+      },
+      "ar": {
+        "title": "تحميل برنامج bloop سطح المكتب ودليل الاستخدام | NEXDO",
+        "meta_description": "قم بتنزيل خادم الإنشاء وأداة سطر الأوامر bloop للغة سكالا. تتبع خطوات الإعداد الرسمية وتعرف على ترخيص Apache-2.0.",
+        "keyword": "تحميل bloop سطح المكتب",
+        "summary": "بلوب هو خادم إنشاء وأداة سطر أوامر تتيح تجميع واختبار وتشغيل شفرة سكالا بسرعة من أي محرر أو أداة إنشاء. يتكامل البرنامج مع بيئات العمل المختلفة وأدوات سكالا لتوفير تجربة تطوير مرنة. يُوزع البرنامج بموجب ترخيص Apache-2.0 من خلال المستودع الرسمي.",
+        "benefits": "يسهل تجميع واختبار وتنفيذ شفرة سكالا مباشرة من المحرر المفضل لديك. يتكامل مع مختلف أدوات الإنشاء لدعم سير عمل المطورين.",
+        "install": "راجع وثائق الإعداد واحصل على ملف التشغيل الخاص بنظام ويندوز من صفحة الإصدارات الرسمية على جيثب. اتبع الإرشادات الموجودة في المستودع لإكمال التثبيت على حاسوبك.",
+        "limitations": "يتطلب الإلمام بسير عمل تطوير سكالا. القيود التفصيلية للتوافق غير مُوثقة بخلاف الأصول المقدمة."
+      }
+    }
+  },
+  {
+    "id": "PurpleDoubleD/locally-uncensored",
+    "slug": "locally-uncensored",
+    "name": "locally-uncensored",
+    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "stars": 4842,
+    "last_release": "2026-11-23T16:29:36Z",
+    "last_push": "2026-12-01T23:38:17Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "Locally.Uncensored-3.1.3-1.x86_64.rpm",
+      "Locally.Uncensored_3.1.3_amd64.AppImage",
+      "Locally.Uncensored_3.1.3_amd64.deb",
+      "Locally.Uncensored_3.1.3_x64-setup.exe",
+      "Locally.Uncensored_3.1.3_x64_en-US.msi",
+      "LU_3.1.3_aarch64.dmg"
+    ],
+    "repo_url": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "release_url": "https://github.com/PurpleDoubleD/locally-uncensored/releases/tag/v3.1.3",
+    "topics": [
+      "agent",
+      "ai-chat",
+      "ai-studio",
+      "all-in-one",
+      "coding-agent",
+      "desktop-app",
+      "flux",
+      "image-generation",
+      "linux",
+      "llm",
+      "local-ai",
+      "local-llm",
+      "open-source",
+      "privacy",
+      "self-hosted",
+      "stable-diffusion",
+      "uncensored",
+      "uncensored-ai",
+      "video-generation",
+      "windows"
+    ],
+    "category": "Security",
+    "score": 72.12,
+    "trends": [],
+    "selected_date": "2026-12-02",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/logos/LU-monogram-bw.png",
+    "copy": {
+      "en": {
+        "title": "locally-uncensored Download & Desktop Guide | NEXDO",
+        "meta_description": "Download locally-uncensored for Windows, Linux, and macOS. Use local AI models for chat, coding agents, and media generation without Docker or terminals.",
+        "keyword": "locally-uncensored desktop app",
+        "summary": "locally-uncensored is an all-in-one desktop AI studio designed to run models directly on your machine without requiring Docker, terminal commands, or cloud connections. It combines text chat, a coding agent, image generation, and video creation within a single open source application licensed under AGPL-3.0. Users can perform tasks locally or utilize optional paid cloud features for larger models when hardware constraints require it.",
+        "benefits": "Executes AI workflows locally without setting up complex configuration files or command-line tools. Integrates multiple capabilities like coding assistance and multimedia generation into one unified interface.",
+        "install": "Retrieve the installation package matching your operating system directly from the official GitHub releases page. Run the downloaded executable or package file following standard desktop installation procedures.",
+        "limitations": "Local image and video generation requires dedicated graphics hardware with sufficient VRAM. Some antivirus tools may falsely flag the installer, and certain platform features like macOS support remain in beta or have untested components."
+      },
+      "fr": {
+        "title": "locally-uncensored Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez locally-uncensored pour Windows, Linux et macOS. Studio IA local pour le chat, le code et les médias sans Docker ni terminal.",
+        "keyword": "locally-uncensored application bureau",
+        "summary": "locally-uncensored est un studio d'intelligence artificielle de bureau tout-en-un conçu pour exécuter des modèles directement sur votre machine sans nécessiter Docker, de commandes de terminal ou de cloud. Il regroupe le chat textuel, un agent de codage, la génération d'images et la création de vidéos dans une seule application open source sous licence AGPL-3.0. Les utilisateurs peuvent effectuer des tâches localement ou opter pour des fonctions cloud payantes pour les grands modèles.",
+        "benefits": "Permet d'exécuter des flux de travail IA en local sans configurer d'outils en ligne de commande complexes. Intègre plusieurs fonctions telles que l'assistance au code et la génération multimédia dans une interface unifiée.",
+        "install": "Récupérez le package d'installation correspondant à votre système d'exploitation directement depuis la page officielle des versions GitHub. Exécutez le fichier téléchargé en suivant les procédures d'installation habituelles.",
+        "limitations": "La génération locale d'images et de vidéos nécessite une carte graphique dotée d'une VRAM suffisante. Certains antivirus peuvent signaler à tort l'installateur, et certaines fonctions sur macOS restent en version bêta."
+      },
+      "ar": {
+        "title": "locally-uncensored دليل التحميل وتطبيق سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل locally-uncensored لنظام التشغيل Windows وLinux وmacOS. استمتع بتشغيل نماذج الذكاء الاصطناعي محلياً دون الحاجة لبرنامج Docker.",
+        "keyword": "locally-uncensored تطبيق سطح المكتب",
+        "summary": "تطبيق locally-uncensored هو استوديو ذكاء اصطناعي مكتبي متكامل مصمم لتشغيل النماذج مباشرة على جهازك دون الحاجة إلى تشغيل Docker أو استخدام طرفية الأوامر أو الاتصال السحابي. يجمع التطبيق بين الدردشة النصية، ووكيل البرمجة، وتوليد الصور، وإنشاء الفيديو ضمن تطبيق مفتوح المصدر مرخص برخصة AGPL-3.0. يمكن للمسستخدمين تنفيذ المهام محلياً أو الاستفادة من الميزات السحابية الاختيارية المدفوعة للنماذج الكبيرة.",
+        "benefits": "يتيح تشغيل مهام الذكاء الاصطناعي محلياً دون إعداد ملفات تكوين معقدة أو أدوات سطر الأوامر. يدمج وظائف متعددة مثل المساعدة البرمجية وتوليد الوسائط في واجهة موحدة واحدة.",
+        "install": "احصل على حزمة التثبيت المتوافقة مع نظام تشغيلك مباشرة من صفحة الإصدارات الرسمية على GitHub. قم بتشغيل الملف المنزل باتباع إجراءات التثبيت القياسية لسطح المكتب.",
+        "limitations": "تتطلب عملية توليد الصور والفيديو محلياً وجود وحدة معالجة رسومية مخصصة ذات ذاكرة فيديو كافية. قد تطلق بعض برامج مكافحة الفيروسات تحذيرات خاطئة على المثبت، وبعض ميزات منصة macOS لا تزال في مرحلة التجربة."
+      }
+    }
   }
 ]
