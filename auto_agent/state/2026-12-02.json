@@ -954,7 +954,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/rockbenben/subtitle-translator/main/public/icon.png",
+      "copy": {
+        "en": {
+          "title": "subtitle-translator Download & Desktop Guide | NEXDO",
+          "meta_description": "Download subtitle-translator to batch translate subtitle files across 120+ languages while preserving timelines. Review system assets and installation.",
+          "keyword": "subtitle-translator desktop",
+          "summary": "subtitle-translator is a desktop and browser-based utility designed to process whole seasons of subtitle files in formats such as .srt, .ass, .vtt, and .lrc. It separates timecodes locally and sends dialogue to 8 traditional translation APIs or 27 LLM providers to prevent timeline disruption. Users can target 120+ languages simultaneously, utilizing parallel processing and local caching via IndexedDB.",
+          "benefits": "Processes hundreds of subtitle files at once while maintaining original timings and formatting. Exports multi-language outputs and supports bilingual subtitles or format conversions.",
+          "install": "Download the appropriate installation asset, such as the MSI, EXE, DEB, RPM, AppImage, or DMG package, directly from the official GitHub releases repository. Follow the platform-specific installation prompts to complete setup.",
+          "limitations": "Requires user-supplied API keys for translation providers, and processing speeds depend on the chosen traditional API or LLM backend."
+        },
+        "fr": {
+          "title": "subtitle-translator Download & Desktop Guide | NEXDO",
+          "meta_description": "Téléchargez subtitle-translator pour traduire par lot des fichiers de sous-titres en conservant les repères temporels. Consultez les options d'installation.",
+          "keyword": "subtitle-translator application bureau",
+          "summary": "subtitle-translator est un outil de traitement par lot de sous-titres pour les formats .srt, .ass, .vtt et .lrc. Il isole localement les codes temporels pour préserver la chronologie tout en envoyant les dialogues vers 27 fournisseurs LLM ou 8 API de traduction traditionnelles. L'application gère plus de 120 langues et prend en charge le traitement parallèle ainsi qu'un cache local via IndexedDB.",
+          "benefits": "Permet de traduire des saisons entières de sous-titres en un seul passage avec export multi-langues et option bilingue. Isole structurellement les données pour éviter toute altération du minutage.",
+          "install": "Téléchargez le fichier d'installation correspondant à votre système, tel que le paquet MSI, EXE, DEB, RPM, AppImage ou DMG, depuis le dépôt officiel des versions sur GitHub. Suivez ensuite les instructions de configuration propres à votre système d'exploitation.",
+          "limitations": "Nécessite la configuration de clés API personnelles pour les moteurs de traduction et les fournisseurs LLM."
+        },
+        "ar": {
+          "title": "subtitle-translator Download & Desktop Guide | NEXDO",
+          "meta_description": "قم بتنزيل subtitle-translator لترجمة ملفات الترجمة دفعات واحدة لأكثر من 120 لغة مع الحفاظ على التوقيت الزمني. اطلع على خطوات التثبيت.",
+          "keyword": "تطبيق subtitle-translator للdesktp",
+          "summary": "أداة subtitle-translator مخصصة لمعالجة وترجمة ملفات الترجمة مثل .srt و .ass و .vtt و .lrc دفعة واحدة. تقوم الأداة بفصل رموز التوقيت محلياً وإرسال الحوارات فقط إلى 8 واجهات برمجة تطبيقات تقليدية أو 27 مزود نموذج لغوي كبير لضمان عدم تأثر الخط الزمني. يدعم التطبيق أكثر من 120 لغة ومعالجة متوازية مع التخزين المؤقت محلياً.",
+          "benefits": "يتيح معالجة عدة ملفات ترجمة في وقت واحد مع الحفاظ على التوقيت الأصلي وإمكانية التصدير بلغات متعددة. يفصل البنية المحلية لتجنب أي تداخل في أوقات عرض النصوص.",
+          "install": "قم بتنزيل حزمة التثبيت المناسبة لنظام التشغيل لديك، مثل ملف MSI أو EXE أو DEB أو RPM أو AppImage أو DMG، من مستفود الإصدارات الرسمي على GitHub. اتبع خطوات التثبيت القياسية الخاصة بمنصتك لإتمام الإعداد.",
+          "limitations": "يتطلب إدخال مفاتيح واجهة برمجة التطبيقات الخاصة بمزودي الترجمة لإتمام العملية، وتعتمد السرعة على المزود المحدد."
+        }
+      }
     },
     {
       "id": "ActivityWatch/activitywatch",
@@ -1072,7 +1102,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/vivekchand/clawmetry/main/clawmetry/static/img/logo.svg",
+      "copy": {
+        "en": {
+          "title": "clawmetry Download & Desktop Guide | NEXDO",
+          "meta_description": "Download clawmetry desktop app for AI agent observability and governance. Monitor sessions, tool calls, and tokens from the official GitHub release.",
+          "keyword": "clawmetry desktop app",
+          "summary": "Clawmetry provides observability and governance for digital agents and physical AI. It lets you monitor sessions, tool calls, tokens, and spend across multiple agent runtimes in a single dashboard. The desktop application connects agent intent, telemetry, and operator policies.",
+          "benefits": "Tracks session timelines, tool-by-tool replays, and cost breakdowns per runtime. Supports both free agent runtimes and advanced options requiring paid plans.",
+          "install": "Download the official installer package from the verified GitHub repository releases page. Run the setup file on your local machine to complete the installation.",
+          "limitations": "Different runtimes expose varying levels of data, and observation does not automatically enable action blocking. Network calls include default anonymous install pings and version checks unless opted out."
+        },
+        "fr": {
+          "title": "clawmetry Download & Desktop Guide | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau clawmetry pour l'observabilité des agents IA. Suivez les sessions et les jetons depuis la source officielle GitHub.",
+          "keyword": "clawmetry application de bureau",
+          "summary": "Clawmetry offre des fonctionnalités d'observabilité et de gouvernance pour les agents numériques et l'IA physique. L'outil permet de surveiller les sessions, les appels d'outils, les jetons et les dépenses sur plusieurs environnements d'exécution d'agents. Il relie l'intention des robots, la télémétrie et les règles des opérateurs dans un tableau de bord unique.",
+          "benefits": "Permet de visualiser les historiques de session, les relectures d'appels d'outils et la répartition des coûts par moteur. Prend en charge des environnements gratuits ainsi que des options payantes.",
+          "install": "Téléchargez le programme d'installation officiel depuis la page des versions du dépôt GitHub vérifié. Exécutez le fichier sur votre machine pour lancer l'application.",
+          "limitations": "Les différents moteurs exposent des données variables et l'observation ne garantit pas le blocage des actions. Des vérifications de version et des signaux anonymes s'exécutent par défaut."
+        },
+        "ar": {
+          "title": "clawmetry Download & Desktop Guide | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب clawmetry لمراقبة وكلاء الذكاء الاصطناعي والحوكمة. تتبع الجلسات واستهلاك الرموز من مستودع GitHub الرسمي.",
+          "keyword": "تطبيق سطح المكتب clawmetry",
+          "summary": "يوفر برنامج clawmetry ميزات المراقبة والحوكمة للوكلاء الرقميين والذكاء الاصطناعي المادي. يتيح لك متابعة الجلسات واستدعاء الأدوات واستهلاك الرموز والتكاليف عبر بيئات تشغيل متعددة في لوحة تحكم واحدة. يربط التطبيق نوايا الروبوتات والقياس عن بعد وقواعد المشغلين.",
+          "benefits": "يتيح تتبع التسلسل الزمني للجلسات وإعادة تشغيل الأدوات وتحليل التكاليف لكل بيئة تشغيل. يدعم بيئات تشغيل مجانية بالإضافة إلى خطط مدفوعة متقدمة.",
+          "install": "قم بتنزيل حزمة التثبيت الرسمية من صفحة الإصدارات في مستودع GitHub المتحقق منه. شغل ملف الإعداد على جهازك المحلي لإكمال التثبيت.",
+          "limitations": "تختلف كمية البيانات المتاحة حسب بيئة التشغيل، ولا تعني المراقبة القدرة على حظر الإجراءات تلقائياً. تتضمن العمليات الافتراضية فحوصات إصدار مجهولة المصدر ما لم يتم إلغاؤها."
+        }
+      }
     },
     {
       "id": "Ceceliaee/patina",
@@ -1406,7 +1466,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/noodle-rest/noodle/main/assets/logo.png",
+      "copy": {
+        "en": {
+          "title": "noodle Download & Desktop Guide | NEXDO",
+          "meta_description": "Download noodle, an open-source terminal REST client for Windows x64. Review installation instructions, workspace setup, and known limitations.",
+          "keyword": "noodle desktop client",
+          "summary": "noodle is an open-source terminal REST client designed so that the repository serves as the workspace. Developers can write, send, inspect, and automate HTTP requests directly from readable files inside the terminal while keeping collections versioned beside code. The application supports TUI, CLI, scripts, and coding agents for managing API testing and workflows.",
+          "benefits": "Keep requests in YAML, organize them into folders, and version them directly with Git alongside source code. Switch between environments, reuse variables, and store secrets safely in the OS vault.",
+          "install": "Windows x64 binaries are in beta and can be installed by running the official PowerShell installer script from the publisher source. This installer verifies the release checksum, places noodle.exe in %LOCALAPPDATA%\\Programs\\Noodle\\, and updates your user PATH.",
+          "limitations": "Windows executables are unsigned, which may trigger browser trust prompts or security warnings upon download. Ordinary-account and interactive terminal testing remains pending, and Windows support is designated as beta."
+        },
+        "fr": {
+          "title": "Télécharger noodle - Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez noodle, un client REST en terminal open-source pour Windows x64. Consultez les instructions d'installation et les limites.",
+          "keyword": "noodle client terminal",
+          "summary": "noodle est un client REST en terminal open-source où le dépôt fait office d'espace de travail. Il permet d'écrire, d'envoyer, d'inspecter et d'automatiser des requêtes HTTP à partir de fichiers lisibles sans quitter le terminal. Les collections restent versionnées à côté du code pour une utilisation via TUI, CLI, scripts ou agents de codage.",
+          "benefits": "Conservez les requêtes au format YAML, organisez-les dans des dossiers et versionnez-les avec Git. Basculez entre différents environnements, réutilisez des variables et stockez des secrets dans le coffre-fort du système d'exploitation.",
+          "install": "Les binaires Windows x64 sont en version bêta et s'installent via le script PowerShell officiel provenant de la source de l'éditeur. L'installateur vérifie la somme de contrôle, place noodle.exe dans %LOCALAPPDATA%\\Programs\\Noodle\\ et met à jour le PATH utilisateur.",
+          "limitations": "Les exécutables Windows ne sont pas signés, ce qui peut déclencher des avertissements de confiance du navigateur lors du téléchargement. Les tests de compte ordinaire et de terminal interactif restent en suspens, le support Windows étant en version bêta."
+        },
+        "ar": {
+          "title": "تحميل برنامج noodle ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل noodle، عميل REST طرفي مفتوح المصدر لنظام التشغيل Windows x64. راجع تعليمات التثبيت والقيود المعروفة.",
+          "keyword": "عميل noodle الطرفي",
+          "summary": "برنامج noodle هو عميل REST طرفي مفتوح المصدر حيث تكون المستودعات بمثابة مساحة العمل. يمكن للمطورين كتابة وإرسال وفحص وأتمتة طلبات HTTP من ملفات قابلة للقراءة دون مغادرة الطرفية، مع الاحتفاظ بجميع المجموعات بجانب الكود المصدري. يدعم التطبيق الواجهة الطرفية والسك్రిプトات ووكلاء التشفير لإدارة اختبارات واجهات برمجة التطبيقات.",
+          "benefits": "احتفظ بالطلبات في ملفات YAML ونظمها في مجلدات وقم بإصدارها باستخدام Git. التبديل بين بيئات العمل المختلفة وإعادة استخدام المتغيرات وتخزين الأسرار في خزينة نظام التشغيل.",
+          "install": "تتوفر ثنائيات نظام Windows x64 في مرحلة التجربة ويمكن تثبيتها عبر تشغيل سكريبت PowerShell الرسمي من مصدر الناشر. يقوم المثبت التحقق من المجموع الاختبارائي للإصدار ويضع ملف noodle.exe في المسار المحلي المحدد.",
+          "limitations": "ملفات تشغيل Windows غير موقعة، مما قد يتسبب في ظهور تحذيرات الأمان في المتصفح عند التنزيل. لا يزال الاختبار التفاعلي والحسابي قيد الانتظار نظراً لأن دعم Windows في مرحلة تجريبية."
+        }
+      }
     },
     {
       "id": "akon47/ScreenRecorder",
@@ -1485,7 +1575,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/justhil/pi-app/main/resources/icon.svg",
+      "copy": {
+        "en": {
+          "title": "pi-app Download & Desktop Guide | NEXDO",
+          "meta_description": "Download pi-app for Windows, macOS, and Linux. Read the official desktop guide, MIT license details, and system features for the pi coding agent.",
+          "keyword": "pi-app desktop",
+          "summary": "pi-app is a desktop client for the pi coding agent that runs the pi SDK in a background worker and reads existing terminal sessions from the local environment. It provides a native interface featuring a streaming timeline, Git review with hunk staging, a session tree, and support for pi extensions. The software is available for Windows, macOS, and Linux under an MIT license.",
+          "benefits": "It shares the local ~/.pi/agent state with your terminal to sync sessions and model logins automatically. Users can review Git diffs, stage individual hunks, and manage parallel sessions in separate workers.",
+          "install": "Download the appropriate installer package for your operating system from the official GitHub releases repository. Run the downloaded setup file or package to complete the application installation on your desktop.",
+          "limitations": "Specific hardware requirements and dependency configurations are not detailed in the publisher evidence. Performance depends on the underlying pi coding agent and local environment setup."
+        },
+        "fr": {
+          "title": "Télécharger pi-app et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez pi-app pour Windows, macOS et Linux. Consultez le guide officiel, la licence MIT et les fonctionnalités de bureau pour l'agent de codage pi.",
+          "keyword": "pi-app bureau",
+          "summary": "pi-app est une application de bureau pour l'agent de codage pi qui exécute le SDK pi en arrière-plan et lit les sessions de terminal locales existantes. Elle offre une interface native comprenant une chronologie de diffusion, une révision Git avec mise en lots de segments, un arbre de sessions et la prise en charge des extensions pi. Le logiciel est compatible avec Windows, macOS et Linux sous licence MIT.",
+          "benefits": "Il partage l'état local ~/.pi/agent avec votre terminal pour synchroniser automatiquement les sessions et les identifiants de modèle. Les utilisateurs peuvent examiner les différences Git, préparer des segments individuels et gérer des sessions parallèles.",
+          "install": "Téléchargez le paquet d'installation approprié pour votre système d'exploitation depuis le dépôt officiel des versions sur GitHub. Exécutez le fichier d'installation téléchargé pour finaliser la mise en place sur votre bureau.",
+          "limitations": "Les exigences matérielles spécifiques et les configurations de dépendances ne sont pas détaillées dans les sources de l'éditeur. Les performances dépendent de l'agent de codage pi sous-jacent et de l'environnement local."
+        },
+        "ar": {
+          "title": "تحميل تطبيق pi-app ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل pi-app لنظام التشغيل Windows و macOS و Linux. اقرأ الدليل الرسمي وتفاصيل ترخيص MIT وميزات سطح المكتب لوكيل البرمجة pi.",
+          "keyword": "pi-app سطح المكتب",
+          "summary": "تطبيق pi-app هو برنامج سطح مكتب لوكيل البرمجة pi يقوم بتشغيل حزمة تطوير البرمجيات pi في خلفية النظام ويقرا جلسات الطرفية المحلية الموجودة. يوفر واجهة أصلية تتميز بخط زمني للبث، ومراجعة Git مع تجميع الأجزاء، وشجرة جلسات، ودعم لإضافات pi. يتوفر البرنامج لنظم التشغيل Windows و macOS و Linux تحت ترخيص MIT.",
+          "benefits": "يشارك حالة ~/.pi/agent المحلية مع الطرفية الخاصة بك لمزامنة الجلسات وتسجيلات دخول النموذج تلقائياً. يمكن للمستخدمين مراجعة اختلافات Git وتجهيز الأجزاء الفردية وإدارة جلسات متوازية في عمال منفصلين.",
+          "install": "قم بتنزيل حزمة التثبيت المناسبة لنظام تشغيلك من مستودع الإصدارات الرسمي على GitHub. قم بتشغيل ملف الإعداد أو الحزمة التي تم تنزيلها لإكمال تثبيت التطبيق على سطح المكتب لديك.",
+          "limitations": "متطلبات الأجهزة المحددة وتكوينات التبعيات غير مفصلة في مستندات الناشر. يعتمد الأداء على وكيل البرمجة pi الأساسي وإعدادات البيئة المحلية."
+        }
+      }
     },
     {
       "id": "mattenarle10/markamd",
@@ -1526,7 +1646,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/mattenarle10/markamd/main/assets/readme-icon.png",
+      "copy": {
+        "en": {
+          "title": "markamd Download & Desktop Guide | NEXDO",
+          "meta_description": "Download markamd, a local-first markdown editor for desktop. Read installation steps, supported operating systems, and core features.",
+          "keyword": "markamd desktop editor",
+          "summary": "markamd is a local-first markdown editor designed for notes and AI workflows on macOS, Windows, and Linux. It features a live preview, tabbed navigation, reading mode, diagrams, and a context tray to bundle files. Data remains local on your machine until explicitly copied for external tools.",
+          "benefits": "Supports live preview, code highlighting, mermaid diagrams, and organized tab management. Includes a context stage sidebar to bundle files and token counts for AI sharing.",
+          "install": "Download the appropriate installer package from the official GitHub releases page. Follow standard operating system installation steps for your platform.",
+          "limitations": "Ensure compatibility with your operating system version before installing. External file changes and local storage constraints apply depending on your workspace setup."
+        },
+        "fr": {
+          "title": "markamd : Guide de Téléchargement et Bureau | NEXDO",
+          "meta_description": "Téléchargez markamd, un éditeur markdown local pour poste de travail. Consultez les instructions d'installation et les fonctionnalités.",
+          "keyword": "éditeur markamd bureau",
+          "summary": "markamd est un éditeur markdown local conçu pour les notes et les flux de travail IA sur macOS, Windows et Linux. Il propose un aperçu en direct, une navigation par onglets, un mode lecture et un bac à contexte pour regrouper les fichiers. Les données restent stockées localement sur votre machine.",
+          "benefits": "Offre un aperçu en direct, la coloration syntaxique, des diagrammes et la gestion des onglets. Permet de regrouper des fichiers dans une barre latérale pour faciliter le partage.",
+          "install": "Téléchargez le paquet d'installation approprié depuis la page officielle des versions sur GitHub. Suivez ensuite les étapes d'installation standard de votre système d'exploitation.",
+          "limitations": "Vérifiez la compatibilité avec la version de votre système d'exploitation avant l'installation. Les modifications de fichiers externes dépendent de la configuration de votre espace de travail."
+        },
+        "ar": {
+          "title": "markamd Download & Desktop Guide | NEXDO",
+          "meta_description": "قم بتنزيل markamd، محرر ماركداون محلي لسطح المكتب. اطلع على خطوات التثبيت وأنظمة التشغيل المدعومة.",
+          "keyword": "تطبيق markamd لسطح المكتب",
+          "summary": "markamd هو محرر ماركداون محلي الصنع مخصص للملاحظات وتدفقات العمل مع الذكاء الاصطناعي على أنظمة macOS وWindows وLinux. يتميز بمعاينة مباشرة، وتصفح علامات التبويب، وضع القراءة، والرسوم البيانية، وصينية سياق تجميع الملفات. تبقى البيانات محلية على جهازك بالكامل حتى تقوم بنسخها صراحةً.",
+          "benefits": "يدعم المعاينة الحية، وتمييز التعليمات البرمجية، ورسوم ميرميد البيانية، وإدارة علامات التبويب المنظمة. يتضمن شريطاً جانبياً لمرحلة السياق لتجميع الملفات وعداد الرموز للمشاركة.",
+          "install": "قم بتنزيل حزمة المثبت المناسبة من صفحة الإصدارات الرسمية على GitHub. اتبع خطوات التثبيت القياسية لنظام التشغيل الخاص بك.",
+          "limitations": "تأكد من توافق إصدار نظام التشغيل لديك قبل التثبيت. تخضع التغييرات الخارجية للملفات للقيود المحلية لمساحة العمل الخاصة بك."
+        }
+      }
     },
     {
       "id": "eval-exec/neomacs",
@@ -1612,7 +1762,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/SakuraByteCore/codexmate/main/site/.vitepress/public/images/logo.png",
+      "copy": {
+        "en": {
+          "title": "codexmate Download & Desktop Guide | NEXDO",
+          "meta_description": "Download codexmate to browse, filter, and export local AI coding tool sessions. Read system requirements, desktop installation steps, and constraints.",
+          "keyword": "codexmate desktop download",
+          "summary": "codexmate is a local-first CLI and web dashboard designed to help users find, browse, filter, and export existing AI coding tool conversations from sources like Codex and Claude Code. It reads local session records on your machine without requiring a cloud account or telemetry. The software also offers provider switching, skills, and task management capabilities without replacing your existing coding assistants.",
+          "benefits": "Consolidates scattered conversations from multiple AI coding tools into a single local web dashboard for easier searching. Enables exporting session content to Markdown format for project notes and handoffs.",
+          "install": "Visit the official GitHub releases page to download the Windows .exe, macOS .dmg, or Linux .AppImage package for your platform and launch it directly. Alternatively, install via npm globally using npm install -g codexmate or via Homebrew.",
+          "limitations": "Model requests still go to your configured provider, meaning running locally does not run models offline. Exports are for reading and archiving rather than restoring complete agent states in another tool, and search support varies by source."
+        },
+        "fr": {
+          "title": "codexmate Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez codexmate pour parcourir, filtrer et exporter les sessions locales d'outils de codage IA. Consultez les instructions et les limites.",
+          "keyword": "codexmate télécharger bureau",
+          "summary": "codexmate est un outil local combinant une interface CLI et un tableau de bord Web pour rechercher, filtrer et exporter des conversations d'outils de codage IA comme Codex et Claude Code. Il lit les enregistrements de session locaux sur votre machine sans nécessiter de compte cloud ni de télémétrie. Le logiciel gère également les fournisseurs, les compétences et les tâches sans remplacer vos assistants de codage habituels.",
+          "benefits": "Rassemble les historiques de codage dispersés de plusieurs assistants IA en un seul endroit pour une consultation simplifiée. Permet l'exportation du contenu des sessions au format Markdown pour des notes de projet ou des transferts.",
+          "install": "Accédez à la page officielle des versions sur GitHub pour télécharger le fichier .exe Windows, .dmg macOS ou .AppImage Linux correspondant à votre plateforme et lancer l'application. Vous pouvez également l'installer via npm avec la commande globale appropriée.",
+          "limitations": "Les requêtes de modèles sont envoyées à votre fournisseur configuré, ce qui signifie qu'un fonctionnement local n'exécute pas les modèles hors ligne. Les exportations servent à la lecture et à l'archivage, et non à la restauration complète de l'état d'un agent."
+        },
+        "ar": {
+          "title": "codexmate تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل codexmate لتصفح وتصفية وتصدير محادثات أدوات البرمجة الذكية المحلية. تعرف على متطلبات التثبيت والقيود.",
+          "keyword": "تنزيل تطبيق codexmate",
+          "summary": "تطبيق codexmate هو أداة تعتمد على الجهاز محلياً وتتضمن واجهة سطر أوامر لوحة تحكم ويب تتيح للمستخدمين البحث عن محادثات أدوات البرمجة الذكية وتصفيتها وتصديرها. يقرأ السجلات المحلية على جهازك دون الحاجة إلى حساب سحبي أو جمع بيانات تلصصية. كما يوفر إمكانية تبديل المزودين وإدارة المهام دون الاستغناء عن مساعدي البرمجة الحاليين لديك.",
+          "benefits": "يجمع المحادثات المتناثرة عبر أدوات البرمجة الذكية المتعددة في لوحة تحكم محلية واحدة لتسهيل الاستعراض. يتيح تصدير محتوى الجلسات بصيغة ماركداون لاستخدامها في ملاحظات المشاريع والمهام.",
+          "install": "قم بزيارة صفحة الإصدارات الرسمية على جيثب لتنزيل حزمة ويندوز أو ماك أو لينكس المناسبة لمنصتك وتشغيل التطبيق مباشرة. بدلاً من ذلك، يمكنك التثبيت عبر مدير الحزم npm باستخدام الأمر العالمي المخصص.",
+          "limitations": "تظل طلبات النماذج مرسلة إلى المزود الذي قمت بإعداده، مما يعني أن التشغيل المحلي لا يعني بالضرورة عمل النماذج بدون اتصال بالإنترنت. عمليات التصدير مخصصة للقراءة والارشفة وليست لاستعادة الحالة الكاملة للوكيل في أداة أخرى."
+        }
+      }
     },
     {
       "id": "Auto-Explore/GitComet",
@@ -1650,7 +1830,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub",
-      "default_branch": "dev"
+      "default_branch": "dev",
+      "logo_url": "https://raw.githubusercontent.com/Auto-Explore/GitComet/dev/crates/gitcomet-extension-example/assets/brand/app-icon.png",
+      "copy": {
+        "en": {
+          "title": "GitComet Download & Desktop Guide | NEXDO",
+          "meta_description": "Download GitComet open source Git GUI for desktop workflows. Review AGPL-3.0 licensing, local-first system requirements, and verified installation steps.",
+          "keyword": "GitComet download",
+          "summary": "GitComet is an open source desktop graphical user interface designed for managing Git version control workflows with local-first privacy. It targets teams requiring fast repository interactions on Linux, Windows, and macOS across x86-64 and ARM64 architectures. The software operates under the AGPL-3.0 license and requires a local installation of Git version 2.53 or newer to function fully.",
+          "benefits": "Provides a dedicated graphical interface for repository management supporting multiple operating system platforms and architectures. Ensures local-first data privacy while integrating with standard developer workflows.",
+          "install": "Download the official release binaries or installers directly from the GitHub releases page or the project website. Alternatively, use package managers like Homebrew, APT, or RPM depending on your specific operating system distribution.",
+          "limitations": "Requires local Git version 2.53 or newer; older versions will trigger a notification and disable specific features such as repository maintenance. Runtime compatibility on macOS 13 and 14 remains unverified by automated tests, and RHEL 9 distributions are incompatible due to glibc version constraints."
+        },
+        "fr": {
+          "title": "GitComet Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez l'interface graphique Git open source GitComet. Consultez les exigences système, la licence AGPL-3.0 et les étapes d'installation vérifiées.",
+          "keyword": "télécharger GitComet",
+          "summary": "GitComet est une interface graphique de bureau open source conçue pour gérer les flux de travail de contrôle de version Git avec une confidentialité locale. Elle s'adresse aux équipes recherchant des interactions rapides de dépôt sur Linux, Windows et macOS pour les architectures x86-64 et ARM64. Le logiciel fonctionne sous licence AGPL-3.0 et nécessite une installation locale de Git version 2.53 ou ultérieure.",
+          "benefits": "Fournit une interface graphique dédiée à la gestion des dépôts sur plusieurs systèmes d'exploitation et architectures. Garantit la confidentialité locale des données tout en s'intégrant aux flux de développement standard.",
+          "install": "Téléchargez les binaires ou installateurs officiels directement depuis la page des versions GitHub ou le site Web du projet. Vous pouvez également utiliser des gestionnaires de paquets tels que Homebrew, APT ou RPM selon votre distribution.",
+          "limitations": "Nécessite Git version 2.53 ou plus récent, les versions antérieures désactivant certaines fonctionnalités comme la maintenance des dépôts. La compatibilité sur macOS 13 et 14 n'est pas vérifiée, et les distributions RHEL 9 sont incompatibles en raison des contraintes de version glibc."
+        },
+        "ar": {
+          "title": "تحميل GitComet ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل واجهة Git الرسومية مفتوحة المصدر GitComet. مراجعة ترخيص AGPL-3.0، متطلبات النظام، وخطوات التثبيت الرسمية.",
+          "keyword": "تحميل GitComet",
+          "summary": "برنامج GitComet هو واجهة مستخدم رسومية لسطح المكتب مفتوحة المصدر مصممة لإدارة سير عمل التحكم في الإصدارات Git مع خصوصية محلية أولاً. يستهدف الفرق التي تحتاج إلى تفاعلات سريعة مع المستودعات على أنظمة Linux وWindows وmacOS عبر بنيات x86-64 وARM64. يعمل البرنامج تحت ترخيص AGPL-3.0 ويتطلب تثبيتاً محلياً لبرنامج Git الإصدار 2.53 أو أحدث.",
+          "benefits": "يوفر واجهة رسومية مخصصة لإدارة المستودعات تدعم منصات متعددة لأنظمة التشغيل وبنيات الأجهزة. يضمن خصوصية البيانات محلياً مع التكامل في سير عمل المطورين القياسي.",
+          "install": "قم بتنزيل الملفات الثنائية أو مثبتات الإصدار الرسمي مباشرة من صفحة إصدارات GitHub أو موقع المشروع. بدلاً من ذلك، استخدم مدير الحزم مثل Homebrew أو APT أو RPM بناءً على توزيعة نظام التشغيل لديك.",
+          "limitations": "يتطلب تثبيت Git محلياً بالإصدار 2.53 أو أحدث، حيث تؤدي الإصدارات الأقدم إلى تعطيل ميزات معينة مثل صيانة المستودعات. التوافق التشغيلي على macOS 13 و14 غير مؤكد، وتوزيعات RHEL 9 غير متوافقة بسبب قيود إصدار glibc."
+        }
+      }
     },
     {
       "id": "rclone/rclone",
@@ -1739,7 +1949,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/sharkdp/fd/master/doc/logo.png",
+      "copy": {
+        "en": {
+          "title": "fd Download & Desktop Guide | NEXDO",
+          "meta_description": "Download fd, a simple and fast alternative to find. Read installation steps, supported use cases, and limitations for this developer utility.",
+          "keyword": "fd file search tool",
+          "summary": "fd is a command-line program designed to find entries in your filesystem as a simpler and user-friendly alternative to the standard find utility. It provides opinionated defaults such as parallelized directory traversal, smart-case searching, and automatic exclusion of hidden files and gitignore patterns. The software supports regular expression and glob-based patterns, colored output, and command execution.",
+          "benefits": "It offers an intuitive syntax with sensible defaults that automatically ignore hidden directories and gitignore rules. Users benefit from parallelized directory traversal which speeds up filesystem searches compared to traditional tools.",
+          "install": "Obtain the appropriate package, such as fd_10.5.2_amd64.deb, from the official GitHub repository releases page. Install the downloaded package using a compatible package manager on your system.",
+          "limitations": "It does not aim to support all advanced functionalities available in the traditional find utility. By default, hidden files and directories specified in gitignore are omitted unless specific flags are applied."
+        },
+        "fr": {
+          "title": "fd Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez fd, une alternative simple et rapide à find. Découvrez les étapes d'installation, les cas d'usage et les limites de cet outil.",
+          "keyword": "outil de recherche de fichiers fd",
+          "summary": "fd est un programme en ligne de commande conçu pour localiser des éléments dans le système de fichiers comme alternative simple à l'utilitaire find. Il applique des configurations par défaut telles que le parcours de répertoires parallélisé, la recherche insensible à la casse intelligente et l'ignorance automatique des fichiers cachés. Le logiciel prend en charge les expressions régulières, les motifs glob et l'affichage coloré.",
+          "benefits": "Il propose une syntaxe intuitive avec des options par défaut qui ignorent les fichiers ignorés par git et les dossiers cachés. L'outil effectue un parcours de répertoires parallélisé pour accélérer les recherches sur le disque.",
+          "install": "Récupérez le paquet requis, tel que fd_10.5.2_amd64.deb, depuis la page officielle des versions sur le dépôt GitHub. Installez le fichier téléchargé à l'aide de votre gestionnaire de paquets pris en charge.",
+          "limitations": "Il ne vise pas à intégrer l'ensemble des fonctionnalités complexes de l'utilitaire find traditionnel. Les fichiers cachés et les motifs ignorés sont exclus par défaut sauf si des paramètres spécifiques sont activés."
+        },
+        "ar": {
+          "title": "تحميل برنامج fd ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل fd، وهو بديل بسيط وسريع لأداة find. اقرأ خطوات التثبيت، وحالات الاستخدام، والقيود الخاصة بهذه الأداة.",
+          "keyword": "أداة البحث عن الملفات fd",
+          "summary": "برنامج fd هو برنامج سطر أوامر مصمم للعثور على عناصر في نظام الملفات كبديل أبسط وأسهل استخداماً لأداة find القياسية. يوفر البرنامج إعدادات افتراضية معقولة مثل اجتياز الدلائل المتوازية، والبحث الذكي عن حالة الأحرف، والاستبعاد التلقائي للملفات المخفية. يدعم البرنامج التعبيرات العادية وأنماط البحث المعتمدة على المطابقة.",
+          "benefits": "يقدم بناء جملة بديهياً مع خيارات افتراضية تتجاهل تلقائياً الدلائل المخفية وقواعد التجاهل. يستفيد المستخدمون من اجتياز الدلائل المتوازية لتسريع عملية البحث في الملفات.",
+          "install": "احصل على الحزمة المناسبة، مثل fd_10.5.2_amd64.deb، من صفحة الإصدارات الرسمية على مستودع جيثب. قم بتثبيت الحزمة التي تم تنزيلها باستخدام مدير الحزم المتوافق على نظامك.",
+          "limitations": "لا يهدف البرنامج إلى دعم كافة الوظائف المتقدمة المتوفرة في أداة find التقليدية. يتم استبعاد الملفات والدلائل المخفية افتراضياً ما لم يتم استخدام علامات تفعيل محددة."
+        }
+      }
     },
     {
       "id": "thelastoutpostworkshop/ESPConnect",
@@ -1818,7 +2058,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/yuan278501381/Tools3000/main/docs/images/brand-mark-squircle-512.png",
+      "copy": {
+        "en": {
+          "title": "Tools3000 Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Tools3000, a native C++20 and Rust productivity suite for Windows featuring file search, window management, and offline OCR.",
+          "keyword": "Tools3000 Windows productivity suite",
+          "summary": "Tools3000 is a native C++20 and Rust productivity suite for Windows designed to combine multiple utilities into a single application. It includes instant file and content search, window management features like SnapZones and Workspaces, a persistent clipboard, and offline OCR. The application runs locally with a low memory footprint.",
+          "benefits": "Provides instant NTFS file and document content search alongside an offline 8-language OCR and translation system. Integrates window management utilities, persistent clipboard history, and a screen recorder into a single native binary.",
+          "install": "Obtain Tools3000-v1.6.7-Setup.exe from the official GitHub repository releases page. Alternatively, use the designated Scoop command line instructions provided in the publisher documentation.",
+          "limitations": "Requires a compatible Windows environment and relies on manual retrieval of setup assets or command-line package managers."
+        },
+        "fr": {
+          "title": "Télécharger Tools3000 : Guide de Bureau",
+          "meta_description": "Téléchargez Tools3000, une suite de productivité native C++20 et Rust pour Windows comprenant la recherche de fichiers et l'OCR hors ligne.",
+          "keyword": "Tools3000 suite de productivité Windows",
+          "summary": "Tools3000 est une suite de productivité native en C++20 et Rust pour Windows qui regroupe plusieurs utilitaires en une seule application. Elle offre une recherche instantanée de fichiers et de contenu, des outils de gestion de fenêtres, un presse-papiers persistant et une reconnaissance optique de caractères hors ligne. L'ensemble fonctionne localement avec une faible consommation de ressources.",
+          "benefits": "Offre une recherche instantanée de fichiers NTFS et de contenu textuel ainsi qu'un système d'OCR hors ligne en huit langues. Intègre des fonctions de gestion de fenêtres, un historique de presse-papiers persistant et un enregistreur d'écran dans un seul exécutable natif.",
+          "install": "Récupérez Tools3000-v1.6.7-Setup.exe depuis la page des versions du dépôt GitHub officiel. Vous pouvez également utiliser les instructions de ligne de commande Scoop fournies dans la documentation.",
+          "limitations": "Nécessite un environnement Windows compatible et dépend de l'obtention manuelle des fichiers d'installation ou de gestionnaires de paquets."
+        },
+        "ar": {
+          "title": "تحميل برنامج Tools3000 دليل سطح المكتب",
+          "meta_description": "قم بتنزيل Tools3000، حزمة إنتاجية أصلية لـ Windows تعتمد على C++20 وRust وتتضمن بحث الملفات وأدوات إدارة النوافذ.",
+          "keyword": "Tools3000 حزمة الإنتاجية ويندوز",
+          "summary": "برنامج Tools3000 هو حزمة إنتاجية أصلية مصممة لنظام ويندوز باستخدام C++20 وRust لدمج أدوات متعددة في تطبيق واحد. تتضمن الحزمة بحثاً فورياً عن الملفات والمحتوى، وميزات لإدارة النوافذ مثل SnapZones وWorkspaces، وحافظة مستمرة، وقراءة نصوص ضوئية بدون إنترنت. يعمل التطبيق محلياً باستهلاك منخفض للموارد.",
+          "benefits": "يوفر بحثاً فورياً في ملفات NTFS ومحتوى المستندات إلى جانب نظام للتعرف الضوئي على الحروف والترجمة دون اتصال بالإنترنت. يدمج أدوات إدارة النوافذ وسجل الحافظة المستمر ومسجل الشاشة في ملف تنفيذي أصلي واحد.",
+          "install": "احصل على ملف Tools3000-v1.6.7-Setup.exe من صفحة الإصدارات في مستودع GitHub الرسمي. بدلاً من ذلك، استخدِم تعليمات سطر الأوامر الخاصة بـ Scoop المذكورة في وثائق الناشر.",
+          "limitations": "يتطلب بيئة ويندوز متوافقة ويعتمد على الاستحواذ اليدوي على ملفات الإعداد أو استخدام مدير الحزم."
+        }
+      }
     },
     {
       "id": "clawwork-ai/ClawWork",
@@ -1897,7 +2167,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/qeude/Defi/main/docs/assets/defi-icon-light.png",
+      "copy": {
+        "en": {
+          "title": "Defi Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Defi for macOS to arrange native windows in scrolling columns. Read desktop requirements, MIT license details, and manual install steps.",
+          "keyword": "Defi macOS window manager",
+          "summary": "Defi is a native scrollable-tiling window manager for macOS inspired by Niri, laying out windows as columns on a horizontal strip. Each new window adds a column, automatically tiling and shifting into view when focused. It features independent workspaces per display, smooth motion overlays, custom keyboard shortcuts, and a live TOML configuration.",
+          "benefits": "Enables efficient window organization through automatic column tiling and dedicated display workspaces. Supports customized layouts, keyboard shortcuts, and scriptable configurations via a live TOML file.",
+          "install": "Install Defi via Homebrew by running brew install --cask qeude/tap/defi followed by open /Applications/Defi.app. Alternatively, download the DMG from the official GitHub repository and manually permit it in System Settings.",
+          "limitations": "The software is currently in alpha status, meaning behavior and configuration options may change. It is self-signed and not notarized, requiring manual security clearance on first launch."
+        },
+        "fr": {
+          "title": "Télécharger Defi et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Defi pour macOS afin d'organiser les fenêtres en colonnes défilantes. Consultez les prérequis et les étapes d'installation.",
+          "keyword": "gestionnaire de fenêtres Defi macOS",
+          "summary": "Defi est un gestionnaire de fenêtres natif en mosaïque défilante pour macOS, inspiré de Niri, qui dispose les fenêtres en colonnes sur une bande horizontale. Chaque nouvelle fenêtre ajoute une colonne, s'ajustant automatiquement et venant s'afficher lors de sa mise au point. Il propose des espaces de travail indépendants par écran, des mouvements fluides et des raccourcis clavier personnalisés.",
+          "benefits": "Permet une organisation efficace des fenêtres grâce à la disposition en colonnes et aux espaces de travail dédiés. Offre une configuration en direct via TOML et des raccourcis clavier personnalisables.",
+          "install": "Installez Defi via Homebrew en exécutant brew install --cask qeude/tap/defi puis open /Applications/Defi.app. Vous pouvez également télécharger le fichier DMG depuis le dépôt GitHub officiel et l'autoriser manuellement dans les Réglages Système.",
+          "limitations": "Le logiciel est actuellement en phase alpha, ce qui implique que son comportement et sa configuration peuvent encore évoluer. Il est auto-signé et non notarié, nécessitant une validation de sécurité manuelle au premier lancement."
+        },
+        "ar": {
+          "title": "تحميل برنامج Defi ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Defi لنظام ماك أو إس لتنظيم النوافذ في أعمدة قابلة للتمرير. تعرف على متطلبات التشغيل وخطوات التثبيت اليدوية.",
+          "keyword": "مدير نوافذ Defi ماك",
+          "summary": "برنامج Defi هو مدير نوافذ أصلي بنظام التلصيق القابل للتمرير لنظام ماك أو إس، مستوحى من Niri، حيث يضع النوافذ كأعمدة على شريط أفقي. تضيف كل نافذة جديدة عموداً جديداً يتم تنظيمه تلقائياً وإحضاره إلى الرؤية عند التركيز عليه. يتميز بمساحات عمل مستقلة لكل شاشة، وحركات سلسة، واختصارات لوحة مفاتيح مخصصة.",
+          "benefits": "يتيح تنظيم النوافذ بكفاءة عبر التجانب التلقائي للأعمدة ومساحات العمل المخصصة لكل شاشة. يدعم التكوينات القابلة للبرمجة عبر ملف TOML حي واختصارات لوحة المفاتيح.",
+          "install": "قم بتثبيت Defi عبر هوم برو بتنفيذ الأمر brew install --cask qeude/tap/defi ثم open /Applications/Defi.app. بدلاً من ذلك، قم بتنزيل ملف DMG من مستودع جيثب الرسمي والسماح به يدوياً في إعدادات النظام.",
+          "limitations": "البرنامج حالياً في مرحلة ألفا، مما يعني أن السلوك وخيارات التكوين قد تتغير. البرنامج موقع ذاتياً وغير معتمد من آبل، مما يتطلب تجاوز إذن الأمان يدوياً عند التشغيل الأول."
+        }
+      }
     },
     {
       "id": "unxsist/jet-pilot",
@@ -5882,14 +6182,39 @@
     "telepresence",
     "liveagent",
     "bloop",
-    "locally-uncensored"
+    "locally-uncensored",
+    "subtitle-translator",
+    "clawmetry",
+    "noodle",
+    "pi-app",
+    "markamd",
+    "codexmate",
+    "gitcomet",
+    "fd",
+    "tools3000",
+    "defi"
   ],
   "failures": {
     "simplenote-electron": "No verified app logo in publisher README or repository",
     "vnote": "No verified app logo in publisher README or repository",
     "kitty": "No verified app logo in publisher README or repository",
     "terminal": "No verified app logo in publisher README or repository",
-    "otel-desktop-viewer": "No verified app logo in publisher README or repository"
+    "otel-desktop-viewer": "No verified app logo in publisher README or repository",
+    "phosphene": "No verified app logo in publisher README or repository",
+    "activitywatch": "No verified app logo in publisher README or repository",
+    "yapa-2": "No verified app logo in publisher README or repository",
+    "patina": "No verified app logo in publisher README or repository",
+    "gup": "No verified app logo in publisher README or repository",
+    "nomo": "No verified app logo in publisher README or repository",
+    "virtnbdbackup": "No verified app logo in publisher README or repository",
+    "kiri": "No verified app logo in publisher README or repository",
+    "epiq": "No verified app logo in publisher README or repository",
+    "adrafinil": "No verified app logo in publisher README or repository",
+    "compartment": "No verified app logo in publisher README or repository",
+    "screenrecorder": "No verified app logo in publisher README or repository",
+    "neomacs": "No verified app logo in publisher README or repository",
+    "rclone": "No verified app logo in publisher README or repository",
+    "espconnect": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "concat": 2,
@@ -5904,9 +6229,34 @@
     "telepresence": 1,
     "liveagent": 1,
     "bloop": 1,
-    "terminal": 1,
-    "otel-desktop-viewer": 1,
-    "locally-uncensored": 1
+    "terminal": 2,
+    "otel-desktop-viewer": 2,
+    "locally-uncensored": 1,
+    "phosphene": 2,
+    "subtitle-translator": 1,
+    "activitywatch": 2,
+    "yapa-2": 3,
+    "clawmetry": 1,
+    "patina": 2,
+    "gup": 2,
+    "nomo": 2,
+    "virtnbdbackup": 2,
+    "kiri": 2,
+    "epiq": 3,
+    "adrafinil": 2,
+    "compartment": 2,
+    "noodle": 1,
+    "screenrecorder": 2,
+    "pi-app": 1,
+    "markamd": 1,
+    "neomacs": 2,
+    "codexmate": 1,
+    "gitcomet": 1,
+    "rclone": 2,
+    "fd": 1,
+    "espconnect": 2,
+    "tools3000": 1,
+    "defi": 1
   },
   "target_per_category": 10,
   "available_by_category": {
