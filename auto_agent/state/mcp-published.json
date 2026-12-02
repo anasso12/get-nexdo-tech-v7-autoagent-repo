@@ -2268,5 +2268,465 @@
     },
     "owner_avatar": "https://avatars.githubusercontent.com/u/208695296?v=4",
     "metadata_checked": true
+  },
+  {
+    "id": "github-1129940957",
+    "slug": "headroomlabs-ai-headroom-1129940957",
+    "name": "headroom",
+    "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+    "publisher": "headroomlabs-ai",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/headroomlabs-ai/headroom",
+    "url": "https://github.com/headroomlabs-ai/headroom",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=docs.headroomlabs.ai&sz=256",
+    "homepage": "https://docs.headroomlabs.ai/docs",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-02",
+    "kind": "mcp",
+    "stars": 81288,
+    "score": 4.910031780987505,
+    "copy": {
+      "en": {
+        "title": "headroom",
+        "meta_description": "An MCP server and library designed to compress logs, files, and RAG chunks to reduce token usage for LLM interactions.",
+        "summary": "headroom is an MCP server and library that compresses data outputs, logs, and RAG chunks. It aims to reduce token consumption for coding agents and JSON processing.",
+        "why": "It provides a mechanism to potentially lower LLM costs by reducing token counts for structured data. The tool functions as a proxy or library to integrate with existing LLM workflows.",
+        "caution": "Implementation requires technical setup as an MCP server; verify compatibility with your specific LLM environment and monitor output accuracy after compression."
+      },
+      "fr": {
+        "title": "headroom",
+        "meta_description": "Un serveur MCP et une bibliothèque pour compresser les logs et fichiers afin de réduire la consommation de jetons des LLM.",
+        "summary": "headroom est un serveur MCP et une bibliothèque conçus pour compresser les sorties de données, les logs et les segments RAG. L'outil cherche à diminuer le nombre de jetons utilisés par les agents de codage et le traitement JSON.",
+        "why": "Il offre une méthode pour réduire potentiellement les coûts liés aux LLM en optimisant la taille des données transmises. Le logiciel agit comme un proxy ou une bibliothèque pour s'intégrer aux flux de travail existants.",
+        "caution": "L'installation nécessite une configuration technique en tant que serveur MCP ; vérifiez la compatibilité avec votre environnement LLM et contrôlez la précision des résultats après compression."
+      },
+      "ar": {
+        "title": "headroom",
+        "meta_description": "خادم MCP ومكتبة لضغط السجلات والملفات لتقليل استهلاك الرموز (tokens) في نماذج اللغة الكبيرة.",
+        "summary": "يعد headroom خادم MCP ومكتبة برمجية مصممة لضغط مخرجات البيانات والسجلات وقطع RAG. يهدف الأداة إلى تقليل عدد الرموز المستخدمة بواسطة وكلاء البرمجة ومعالجة ملفات JSON.",
+        "why": "يوفر آلية لتقليل تكاليف نماذج اللغة الكبيرة من خلال تحسين حجم البيانات المرسلة. يعمل البرنامج كخادم وسيط أو مكتبة برمجية للتكامل مع سير عمل نماذج اللغة الحالي.",
+        "caution": "يتطلب الإعداد مهارات تقنية لتهيئة خادم MCP؛ تأكد من توافق الأداة مع بيئة عملك وراقب دقة المخرجات بعد عملية الضغط."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/294291659?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-812044182",
+    "slug": "googleapis-mcp-toolbox-812044182",
+    "name": "mcp-toolbox",
+    "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
+    "publisher": "googleapis",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/googleapis/mcp-toolbox",
+    "url": "https://github.com/googleapis/mcp-toolbox",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=mcp-toolbox.dev&sz=256",
+    "homepage": "https://mcp-toolbox.dev/documentation/introduction/",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-02",
+    "kind": "mcp",
+    "stars": 17030,
+    "score": 4.2312401489450755,
+    "copy": {
+      "en": {
+        "title": "mcp-toolbox",
+        "meta_description": "Explore mcp-toolbox by googleapis, an open source MCP server designed for database management and integration tasks.",
+        "summary": "mcp-toolbox is an open source MCP server created by googleapis for interacting with databases. It is hosted on GitHub and distributed under its provided open source licensing terms.",
+        "why": "This project offers an open source Model Context Protocol server specifically structured for database operations. It serves as a technical utility for developers looking to integrate database functionality within supported MCP environments.",
+        "caution": "Platform compatibility and specific runtime dependencies are not fully detailed in the available evidence, so you must verify setup requirements on GitHub before deployment."
+      },
+      "fr": {
+        "title": "mcp-toolbox",
+        "meta_description": "Découvrez mcp-toolbox par googleapis, un serveur MCP open source conçu pour la gestion et l'intégration de bases de données.",
+        "summary": "mcp-toolbox est un serveur MCP open source développé par googleapis pour interagir avec des bases de données. Il est hébergé sur GitHub et distribué selon ses conditions de licence open source.",
+        "why": "Ce projet propose un serveur Model Context Protocol open source spécifiquement structuré pour les opérations de bases de données. Il sert d'utilitaire technique pour les développeurs souhaitant intégrer des fonctionnalités de bases de données.",
+        "caution": "La compatibilité de la plateforme et les dépendances d'exécution spécifiques ne sont pas entièrement détaillées dans les données disponibles, veuillez donc vérifier les exigences sur GitHub."
+      },
+      "ar": {
+        "title": "mcp-toolbox",
+        "meta_description": "استكشف mcp-toolbox من googleapis، وهو خادم MCP مفتوح المصدر مصمم لإدارة قواعد البيانات وعمليات التكامل.",
+        "summary": "مجلد mcp-toolbox هو خادم MCP مفتوح المصدر تم إنشاؤه بواسطة googleapis للتفاعل مع قواعد البيانات. يتم استضافته على GitHub وتوزيعه بموجب شروط الترخيص مفتوح المصدر الخاص به.",
+        "why": "يقدم هذا المشروع خادم بروتوكول سياق النموذج مفتوح المصدر منظماً خصيصاً لعمليات قواعد البيانات. وهو بمثابة أداة تقنية للمطورين الذين يتطلعون إلى دمج وظائف قواعد البيانات ضمن البيئات المدعومة.",
+        "caution": "توافق منصة التشغيل تبعيات وقت التشغيل المحددة غير مفصلة بالكامل في الأدلة المتاحة، لذا يجب التحقق من متطلبات الإعداد على GitHub قبل نشر التطبيق."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/16785467?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-982517950",
+    "slug": "cursortouch-windows-mcp-982517950",
+    "name": "Windows-MCP",
+    "description": "MCP Server for Computer Use in Windows",
+    "publisher": "CursorTouch",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/CursorTouch/Windows-MCP",
+    "url": "https://github.com/CursorTouch/Windows-MCP",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/201312842?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-02",
+    "kind": "mcp",
+    "stars": 12402,
+    "score": 4.093526743699675,
+    "copy": {
+      "en": {
+        "title": "Windows-MCP",
+        "meta_description": "Explore the Windows-MCP server project for Model Context Protocol integration on Windows systems. Access technical documentation on GitHub.",
+        "summary": "Windows-MCP is a server implementation designed to facilitate Model Context Protocol (MCP) functionality within Windows environments. It is hosted as an open-source project on GitHub for developers and power users.",
+        "why": "This tool provides a bridge for integrating MCP-compliant AI agents with local Windows system operations. It serves as a technical utility for users looking to experiment with computer-use automation protocols.",
+        "caution": "As this is a technical GitHub project, users must manually configure the server and manage system permissions; ensure you review the source code for security implications before execution."
+      },
+      "fr": {
+        "title": "Windows-MCP",
+        "meta_description": "Découvrez le projet Windows-MCP pour l'intégration du protocole MCP sur Windows. Accédez à la documentation technique sur GitHub.",
+        "summary": "Windows-MCP est une implémentation de serveur conçue pour faciliter la fonctionnalité du protocole MCP (Model Context Protocol) dans les environnements Windows. Ce projet est disponible en open-source sur GitHub pour les développeurs.",
+        "why": "Cet outil permet d'établir une passerelle entre les agents IA compatibles MCP et les opérations système locales sous Windows. Il constitue une ressource technique pour ceux qui souhaitent tester les protocoles d'automatisation.",
+        "caution": "S'agissant d'un projet technique hébergé sur GitHub, une configuration manuelle est requise ; vérifiez le code source et les autorisations système avant toute exécution."
+      },
+      "ar": {
+        "title": "Windows-MCP",
+        "meta_description": "اكتشف مشروع Windows-MCP لدمج بروتوكول سياق النموذج (MCP) على أنظمة ويندوز. اطلع على التوثيق الفني عبر منصة GitHub.",
+        "summary": "يعد Windows-MCP خادماً مصمماً لتسهيل وظائف بروتوكول سياق النموذج (MCP) داخل بيئات نظام ويندوز. يتوفر هذا المشروع كمصدر مفتوح على منصة GitHub للمطورين والمستخدمين المتقدمين.",
+        "why": "يوفر هذا الأداة جسراً لربط وكلاء الذكاء الاصطناعي المتوافقين مع MCP بعمليات نظام ويندوز المحلية. إنه بمثابة أداة تقنية للمستخدمين المهتمين بتجربة بروتوكولات أتمتة استخدام الحاسوب.",
+        "caution": "بما أن هذا المشروع تقني ومستضاف على GitHub، يجب على المستخدمين إعداد الخادم يدوياً وإدارة أذونات النظام؛ تأكد من مراجعة الكود المصدري وفهم المخاطر الأمنية قبل التشغيل."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/201312842?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-927890076",
+    "slug": "modelcontextprotocol-registry-927890076",
+    "name": "registry",
+    "description": "A community driven registry service for Model Context Protocol (MCP) servers.",
+    "publisher": "modelcontextprotocol",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/modelcontextprotocol/registry",
+    "url": "https://github.com/modelcontextprotocol/registry",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/182288589?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-02",
+    "kind": "mcp",
+    "stars": 7520,
+    "score": 3.876275588677879,
+    "copy": {
+      "en": {
+        "title": "registry by modelcontextprotocol",
+        "meta_description": "Explore the community-driven registry for Model Context Protocol (MCP) servers. Access documentation and server listings via the official GitHub repository.",
+        "summary": "The registry is a community-managed index designed to catalog available Model Context Protocol (MCP) servers. It serves as a central reference point for developers looking to integrate various MCP-compliant services.",
+        "why": "It provides a structured directory to help developers discover and implement existing MCP server configurations. The project is maintained directly by the modelcontextprotocol organization on GitHub.",
+        "caution": "This is a technical developer resource hosted on GitHub; it is not a mobile app and requires manual configuration of MCP-compatible software to function."
+      },
+      "fr": {
+        "title": "registry par modelcontextprotocol",
+        "meta_description": "Découvrez le registre communautaire pour les serveurs Model Context Protocol (MCP). Accédez aux listes de serveurs via le dépôt GitHub officiel.",
+        "summary": "Le registre est un index géré par la communauté conçu pour répertorier les serveurs Model Context Protocol (MCP) disponibles. Il sert de point de référence central pour les développeurs souhaitant intégrer divers services compatibles MCP.",
+        "why": "Il fournit un répertoire structuré pour aider les développeurs à découvrir et à mettre en œuvre des configurations de serveurs MCP existantes. Le projet est maintenu directement par l'organisation modelcontextprotocol sur GitHub.",
+        "caution": "Il s'agit d'une ressource technique pour développeurs hébergée sur GitHub ; ce n'est pas une application mobile et nécessite une configuration manuelle de logiciels compatibles MCP."
+      },
+      "ar": {
+        "title": "registry من modelcontextprotocol",
+        "meta_description": "استكشف السجل المجتمعي لخوادم بروتوكول سياق النموذج (MCP). يمكنك الوصول إلى قوائم الخوادم عبر مستودع GitHub الرسمي.",
+        "summary": "يعد السجل فهرساً مداراً من قبل المجتمع مصمماً لتصنيف خوادم بروتوكول سياق النموذج (MCP) المتاحة. يعمل هذا السجل كنقطة مرجعية مركزية للمطورين الذين يتطلعون إلى دمج خدمات متنوعة متوافقة مع بروتوكول MCP.",
+        "why": "يوفر دليلاً منظماً لمساعدة المطورين في اكتشاف وتنفيذ تكوينات خادم MCP الحالية. يتم صيانة المشروع مباشرة من قبل منظمة modelcontextprotocol على منصة GitHub.",
+        "caution": "هذا المورد مخصص للمطورين ومستضاف على GitHub؛ إنه ليس تطبيقاً للهواتف المحمولة ويتطلب إعداداً يدوياً للبرامج المتوافقة مع بروتوكول MCP ليعمل."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/182288589?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-1047320420",
+    "slug": "bethington-ghidra-mcp-1047320420",
+    "name": "ghidra-mcp",
+    "description": "Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.",
+    "publisher": "bethington",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/bethington/ghidra-mcp",
+    "url": "https://github.com/bethington/ghidra-mcp",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/5455441?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-02",
+    "kind": "mcp",
+    "stars": 6412,
+    "score": 3.807061239917239,
+    "copy": {
+      "en": {
+        "title": "ghidra-mcp",
+        "meta_description": "Explore ghidra-mcp, a server providing tools for AI-assisted reverse engineering workflows within the Ghidra environment.",
+        "summary": "ghidra-mcp is a server-side project designed to integrate Ghidra reverse engineering tools with Model Context Protocol (MCP) interfaces. It supports both GUI-based plugins and headless server operations for automated analysis tasks.",
+        "why": "It enables AI agents to interact with Ghidra functions through standardized MCP protocols. The project includes features for batch operations and Docker-based deployment to streamline reverse engineering environments.",
+        "caution": "This is a technical utility requiring manual configuration and knowledge of the Ghidra framework; ensure you review the repository documentation for specific system dependencies and security implications before deployment."
+      },
+      "fr": {
+        "title": "ghidra-mcp",
+        "meta_description": "Découvrez ghidra-mcp, un serveur offrant des outils pour les flux de travail de rétro-ingénierie assistés par IA dans Ghidra.",
+        "summary": "ghidra-mcp est un projet serveur conçu pour intégrer les outils de rétro-ingénierie Ghidra avec les interfaces du protocole MCP (Model Context Protocol). Il prend en charge les plugins GUI ainsi que les opérations en mode headless pour les tâches d'analyse automatisées.",
+        "why": "Il permet aux agents IA d'interagir avec les fonctions de Ghidra via des protocoles MCP standardisés. Le projet inclut des fonctionnalités pour les opérations par lots et le déploiement via Docker afin de rationaliser les environnements de rétro-ingénierie.",
+        "caution": "Il s'agit d'un utilitaire technique nécessitant une configuration manuelle et une connaissance du framework Ghidra ; veuillez consulter la documentation du dépôt pour les dépendances système et les implications de sécurité avant toute installation."
+      },
+      "ar": {
+        "title": "ghidra-mcp",
+        "meta_description": "استكشف ghidra-mcp، وهو خادم يوفر أدوات لسير عمل الهندسة العكسية المدعومة بالذكاء الاصطناعي داخل بيئة Ghidra.",
+        "summary": "يعد ghidra-mcp مشروع خادم مصمم لدمج أدوات الهندسة العكسية الخاصة بـ Ghidra مع واجهات بروتوكول سياق النموذج (MCP). يدعم المشروع كلاً من الإضافات الرسومية والعمليات التي تتم بدون واجهة رسومية لمهام التحليل المؤتمتة.",
+        "why": "يتيح هذا المشروع لوكلاء الذكاء الاصطناعي التفاعل مع وظائف Ghidra من خلال بروتوكولات MCP الموحدة. كما يتضمن ميزات للعمليات المجمعة والنشر عبر Docker لتبسيط بيئات الهندسة العكسية.",
+        "caution": "هذه أداة تقنية تتطلب تكويناً يدوياً ومعرفة بإطار عمل Ghidra؛ تأكد من مراجعة وثائق المستودع لمعرفة التبعيات الخاصة بالنظام والآثار الأمنية قبل البدء في النشر."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/5455441?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-1283907968",
+    "slug": "oomol-lab-open-connector-1283907968",
+    "name": "open-connector",
+    "description": "Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.",
+    "publisher": "oomol-lab",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/oomol-lab/open-connector",
+    "url": "https://github.com/oomol-lab/open-connector",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=oomol.com&sz=256",
+    "homepage": "https://oomol.com",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-02",
+    "kind": "mcp",
+    "stars": 6327,
+    "score": 3.80126647048962,
+    "copy": {
+      "en": {
+        "title": "open-connector",
+        "meta_description": "An open-source authentication gateway by oomol-lab designed to link SaaS providers with AI agents via MCP, SDK, and CLI tools.",
+        "summary": "open-connector is an open-source gateway that facilitates authentication between various SaaS platforms and AI agents. It provides multiple integration methods including MCP, CLI, and OpenAPI support.",
+        "why": "It enables developers to streamline the connection process for over 1700 SaaS providers. The project offers flexible implementation options for integrating external data sources into AI workflows.",
+        "caution": "This is a technical developer tool requiring manual configuration; ensure you review the repository documentation for security implications regarding API credentials and local environment permissions."
+      },
+      "fr": {
+        "title": "open-connector",
+        "meta_description": "Une passerelle d'authentification open-source par oomol-lab pour connecter des services SaaS à des agents IA via MCP, SDK et CLI.",
+        "summary": "open-connector est une passerelle open-source conçue pour gérer l'authentification entre divers services SaaS et des agents d'intelligence artificielle. Elle propose plusieurs méthodes d'intégration, notamment via MCP, CLI et OpenAPI.",
+        "why": "Cet outil permet aux développeurs de simplifier la connexion à plus de 1700 fournisseurs SaaS. Il offre une flexibilité technique pour intégrer des sources de données externes dans des flux de travail IA.",
+        "caution": "Il s'agit d'un outil technique nécessitant une configuration manuelle ; veuillez consulter la documentation du dépôt concernant la sécurité des identifiants API et les autorisations d'accès au système."
+      },
+      "ar": {
+        "title": "open-connector",
+        "meta_description": "بوابة مصادقة مفتوحة المصدر من oomol-lab لربط خدمات SaaS بوكلاء الذكاء الاصطناعي عبر MCP وSDK وCLI.",
+        "summary": "يعد open-connector بوابة مفتوحة المصدر مصممة لإدارة المصادقة بين منصات SaaS المختلفة ووكلاء الذكاء الاصطناعي. يوفر المشروع طرق تكامل متعددة تشمل دعم MCP وCLI وOpenAPI.",
+        "why": "يساعد المطورين على تبسيط عملية الربط مع أكثر من 1700 مزود خدمة SaaS. يوفر المشروع خيارات تقنية مرنة لدمج مصادر البيانات الخارجية في سير عمل الذكاء الاصطناعي.",
+        "caution": "هذه أداة تقنية تتطلب إعداداً يدوياً؛ يرجى مراجعة وثائق المستودع بعناية لفهم الآثار الأمنية المتعلقة ببيانات اعتماد واجهة برمجة التطبيقات وأذونات النظام."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/146153906?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-1156137396",
+    "slug": "netease-youdao-lobsterai-1156137396",
+    "name": "LobsterAI",
+    "description": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.",
+    "publisher": "netease-youdao",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/netease-youdao/LobsterAI",
+    "url": "https://github.com/netease-youdao/LobsterAI",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=lobsterai.youdao.com&sz=256",
+    "homepage": "https://lobsterai.youdao.com",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-02",
+    "kind": "mcp",
+    "stars": 6232,
+    "score": 3.7946971268919985,
+    "copy": {
+      "en": {
+        "title": "LobsterAI",
+        "meta_description": "Explore LobsterAI, an open-source desktop AI agent supporting MCP, local-first processing, and integration with various messaging platforms.",
+        "summary": "LobsterAI is an open-source, local-first desktop AI agent designed to facilitate computer use and automated tasks. It supports the Model Context Protocol (MCP) and integrates with multiple communication platforms.",
+        "why": "The software enables users to manage local Office document editing and browser-based tasks through an agentic framework. It provides flexibility by allowing control via messaging services like Telegram, Discord, and enterprise communication tools.",
+        "caution": "As a local-first desktop tool, users must manage their own hardware resources and security configurations; verify all third-party plugin permissions and integration access before deployment."
+      },
+      "fr": {
+        "title": "LobsterAI",
+        "meta_description": "Découvrez LobsterAI, un agent IA de bureau open-source compatible MCP, axé sur le traitement local et l'intégration de messageries.",
+        "summary": "LobsterAI est un agent IA de bureau open-source conçu pour l'automatisation des tâches et l'utilisation informatique locale. Il prend en charge le protocole MCP et s'intègre à diverses plateformes de communication.",
+        "why": "Cet outil permet de gérer l'édition de documents Office et les interactions avec le navigateur via un cadre agentique. Il offre une polyvalence accrue grâce à sa compatibilité avec des services comme Telegram, Discord et divers outils de messagerie professionnelle.",
+        "caution": "En tant qu'outil de bureau local, vous devez gérer vous-même les ressources matérielles et la configuration de sécurité ; vérifiez les permissions des plugins tiers avant toute installation."
+      },
+      "ar": {
+        "title": "LobsterAI",
+        "meta_description": "استكشف LobsterAI، وكيل ذكاء اصطناعي مكتبي مفتوح المصدر يدعم بروتوكول MCP والعمل محلياً والتكامل مع منصات المراسلة.",
+        "summary": "LobsterAI هو وكيل ذكاء اصطناعي مكتبي مفتوح المصدر مصمم لأتمتة المهام والتحكم في الحاسوب محلياً. يدعم البرنامج بروتوكول سياق النموذج (MCP) ويوفر تكاملاً مع منصات مراسلة متعددة.",
+        "why": "يتيح البرنامج للمستخدمين إدارة تحرير مستندات Office ومهام المتصفح من خلال إطار عمل وكيل ذكي. كما يوفر مرونة في التحكم عبر خدمات المراسلة مثل Telegram وDiscord وأدوات التواصل المؤسسي.",
+        "caution": "بما أنه أداة مكتبية تعمل محلياً، يجب على المستخدمين إدارة موارد الجهاز وإعدادات الأمان بأنفسهم؛ تأكد من مراجعة أذونات الإضافات الخارجية قبل تفعيلها."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/3909232?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-1208642537",
+    "slug": "knockoutez-wigolo-1208642537",
+    "name": "wigolo",
+    "description": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.",
+    "publisher": "KnockOutEZ",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/KnockOutEZ/wigolo",
+    "url": "https://github.com/KnockOutEZ/wigolo",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=wigolo.app&sz=256",
+    "homepage": "https://wigolo.app",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-02",
+    "kind": "mcp",
+    "stars": 5571,
+    "score": 3.746011107751926,
+    "copy": {
+      "en": {
+        "title": "wigolo",
+        "meta_description": "Explore wigolo, an open-source tool for AI coding agents utilizing the Model Context Protocol (MCP) for local-first research and data fetching.",
+        "summary": "Wigolo is an open-source project designed to facilitate local-first search and data retrieval for AI coding agents. It operates via the Model Context Protocol (MCP) to assist with research tasks without requiring external API keys.",
+        "why": "It enables developers to perform data fetching and crawling tasks locally, reducing reliance on cloud-based services. The tool is currently available as a public beta on GitHub for those looking to integrate MCP-based research capabilities.",
+        "caution": "As a technical project hosted on GitHub, users must manually configure the environment and verify compatibility with their specific AI agent setup; be aware that local-first tools may require significant system permissions."
+      },
+      "fr": {
+        "title": "wigolo",
+        "meta_description": "Découvrez wigolo, un outil open-source pour agents de codage IA utilisant le protocole MCP pour la recherche et la récupération de données en local.",
+        "summary": "Wigolo est un projet open-source conçu pour faciliter la recherche et l'extraction de données en local pour les agents de codage IA. Il utilise le protocole MCP pour permettre des recherches sans nécessiter de clés API externes.",
+        "why": "Il permet aux développeurs d'effectuer des tâches de récupération de données localement, limitant ainsi la dépendance aux services cloud. L'outil est actuellement disponible en version bêta publique sur GitHub pour les intégrations MCP.",
+        "caution": "En tant que projet technique hébergé sur GitHub, les utilisateurs doivent configurer manuellement l'environnement et vérifier la compatibilité avec leur agent IA ; les outils locaux peuvent nécessiter des autorisations système étendues."
+      },
+      "ar": {
+        "title": "wigolo",
+        "meta_description": "اكتشف wigolo، أداة مفتوحة المصدر لوكلاء البرمجة بالذكاء الاصطناعي تستخدم بروتوكول MCP للبحث وجلب البيانات محلياً.",
+        "summary": "مشروع wigolo هو أداة مفتوحة المصدر مصممة لتسهيل عمليات البحث وجلب البيانات محلياً لوكلاء البرمجة المعتمدين على الذكاء الاصطناعي. يعتمد المشروع على بروتوكول سياق النموذج (MCP) لإجراء المهام دون الحاجة إلى مفاتيح واجهة برمجة تطبيقات خارجية.",
+        "why": "يسمح للمطورين بتنفيذ مهام جلب البيانات والزحف محلياً، مما يقلل الاعتماد على الخدمات السحابية. الأداة متاحة حالياً كنسخة تجريبية عامة على منصة GitHub للمهتمين بدمج قدرات البحث عبر بروتوكول MCP.",
+        "caution": "بما أن المشروع تقني ومستضاف على GitHub، يجب على المستخدمين إعداد البيئة يدوياً والتحقق من التوافق مع وكيل الذكاء الاصطناعي الخاص بهم؛ قد تتطلب الأدوات التي تعمل محلياً أذونات نظام واسعة النطاق."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/70368615?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-739667828",
+    "slug": "nanbingxyz-5ire-739667828",
+    "name": "5ire",
+    "description": "5ire is a cross-platform desktop AI assistant, MCP client. It compatible with major service providers,  supports local knowledge base and  tools via model context protocol servers .",
+    "publisher": "nanbingxyz",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/nanbingxyz/5ire",
+    "url": "https://github.com/nanbingxyz/5ire",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=5ire.app&sz=256",
+    "homepage": "https://5ire.app",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-02",
+    "kind": "mcp",
+    "stars": 5376,
+    "score": 3.730540036477119,
+    "copy": {
+      "en": {
+        "title": "5ire",
+        "meta_description": "Explore 5ire, a desktop AI assistant and MCP client designed to integrate with various service providers and local knowledge bases.",
+        "summary": "5ire is a cross-platform desktop application that functions as a Model Context Protocol (MCP) client. It is designed to facilitate interaction with various AI service providers and local knowledge bases.",
+        "why": "The software enables users to connect with multiple AI service providers through a unified interface. It supports the use of local knowledge bases and external tools via the Model Context Protocol.",
+        "caution": "As an open-source desktop project, users should verify system compatibility and review the source code for security before execution, as it may require manual configuration of API keys and local environment settings."
+      },
+      "fr": {
+        "title": "5ire",
+        "meta_description": "Découvrez 5ire, un assistant IA de bureau et client MCP conçu pour s'intégrer avec divers fournisseurs de services et bases de connaissances locales.",
+        "summary": "5ire est une application de bureau multiplateforme qui agit comme un client pour le protocole de contexte de modèle (MCP). Elle permet d'interagir avec différents fournisseurs de services IA et des bases de connaissances locales.",
+        "why": "Ce logiciel offre une interface centralisée pour se connecter à plusieurs services d'IA. Il permet également l'utilisation d'outils externes et de données locales via le protocole MCP.",
+        "caution": "En tant que projet open source, il est conseillé de vérifier la compatibilité système et d'examiner le code source avant toute installation, car la configuration manuelle de clés API et d'environnements locaux est nécessaire."
+      },
+      "ar": {
+        "title": "5ire",
+        "meta_description": "اكتشف 5ire، مساعد ذكاء اصطناعي مكتبي وعميل MCP مصمم للتكامل مع مزودي الخدمات وقواعد المعرفة المحلية.",
+        "summary": "تطبيق 5ire هو برنامج مكتبي متعدد المنصات يعمل كعميل لبروتوكول سياق النموذج (MCP). يهدف التطبيق إلى تسهيل التفاعل مع مختلف مزودي خدمات الذكاء الاصطناعي وقواعد المعرفة المحلية.",
+        "why": "يوفر البرنامج واجهة موحدة للمستخدمين للاتصال بمزودي خدمات ذكاء اصطناعي متعددين. كما يدعم استخدام الأدوات الخارجية وقواعد المعرفة المحلية من خلال بروتوكول MCP.",
+        "caution": "باعتباره مشروعاً مفتوح المصدر، يجب على المستخدمين التحقق من توافق النظام ومراجعة الكود المصدري قبل التشغيل، حيث يتطلب التطبيق إعداداً يدوياً لمفاتيح واجهة برمجة التطبيقات وبيئات العمل المحلية."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/11755645?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-1034736943",
+    "slug": "atilaahmettaner-tradingmcp-1034736943",
+    "name": "tradingmcp",
+    "description": "MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools. Self-host free, or use the hosted version, TradingMCP.",
+    "publisher": "atilaahmettaner",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/atilaahmettaner/tradingmcp",
+    "url": "https://github.com/atilaahmettaner/tradingmcp",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=tradingmcp.ai&sz=256",
+    "homepage": "https://tradingmcp.ai",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-02",
+    "kind": "mcp",
+    "stars": 5361,
+    "score": 3.7293268096468606,
+    "copy": {
+      "en": {
+        "title": "TradingMCP",
+        "meta_description": "Explore TradingMCP, an open-source Model Context Protocol server for market analysis, including stock, crypto, and FX data tools.",
+        "summary": "TradingMCP is an open-source Model Context Protocol server designed to integrate market analysis tools into AI assistants. It provides access to financial data, including quotes, options, and sentiment analysis for various asset classes.",
+        "why": "The server includes 13 distinct tools for tasks such as walk-forward backtesting and smart-money analysis. Users can choose to self-host the code or utilize the hosted version provided by the developer.",
+        "caution": "This is a technical MCP server requiring specific setup; ensure you understand the data privacy implications of connecting your AI assistant to external financial APIs and potential in-app costs for premium data feeds."
+      },
+      "fr": {
+        "title": "TradingMCP",
+        "meta_description": "Découvrez TradingMCP, un serveur MCP open-source pour l'analyse de marché, incluant des outils pour les actions, la crypto et le Forex.",
+        "summary": "TradingMCP est un serveur de protocole de contexte de modèle (MCP) open-source conçu pour intégrer des outils d'analyse financière dans les assistants IA. Il permet d'accéder à des données de marché, des options et des analyses de sentiment pour divers actifs.",
+        "why": "Le projet propose 13 outils spécialisés pour le backtesting et l'analyse de flux financiers. Les utilisateurs peuvent héberger le serveur eux-mêmes ou utiliser la version hébergée par le développeur.",
+        "caution": "Il s'agit d'un serveur technique nécessitant une configuration spécifique ; vérifiez la confidentialité des données lors de la connexion à des API financières et soyez conscient des coûts potentiels liés aux flux de données."
+      },
+      "ar": {
+        "title": "TradingMCP",
+        "meta_description": "اكتشف TradingMCP، خادم بروتوكول سياق النموذج (MCP) لتحليل الأسواق المالية والعملات الرقمية والأسهم.",
+        "summary": "TradingMCP هو خادم مفتوح المصدر لبروتوكول سياق النموذج (MCP) مصمم لدمج أدوات تحليل السوق في مساعدي الذكاء الاصطناعي. يوفر الوصول إلى بيانات الأسهم والعملات الرقمية والعملات الأجنبية وتحليل المشاعر.",
+        "why": "يحتوي الخادم على 13 أداة متخصصة لمهام مثل الاختبار العكسي وتحليل الأموال الذكية. يمكن للمستخدمين استضافة الكود ذاتياً أو استخدام النسخة المستضافة التي يوفرها المطور.",
+        "caution": "هذا خادم تقني يتطلب إعداداً خاصاً؛ تأكد من فهم سياسات خصوصية البيانات عند ربط مساعد الذكاء الاصطناعي بواجهات برمجة تطبيقات مالية خارجية، وانتبه للتكاليف المحتملة لخدمات البيانات."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/67838093?v=4",
+    "metadata_checked": true
   }
 ]
