@@ -7616,7 +7616,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/KNG7-P/Se7en-Pro/master/Se7enPro/Assets/app-icon.png",
+      "copy": {
+        "en": {
+          "title": "Se7en-Pro Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Se7en-Pro for Windows. Open-source multi-engine anti-censorship suite and VPN orchestrator built with WPF and .NET 8. Review specs and install guide.",
+          "keyword": "Se7en-Pro Windows client",
+          "summary": "Se7en-Pro is an open-source anti-censorship orchestrator and multi-protocol suite for Windows built on a single-process native WPF and .NET 8 architecture. It unifies network protocols and tools including WireGuard Warp, Aether, Foxy, Psiphon, Tor, and Xray/Sing-box into a desktop client. The software uses Wintun TUN routing and Wintun multi-core components to manage traffic.",
+          "benefits": "Integrates multi-hop chained tunnels such as Psiphon over WARP and Tor over V2Ray. Provides an intuitive desktop interface with Material Design 3 and a responsive system tray control.",
+          "install": "Visit the official GitHub repository releases page to download the setup executable matching your Windows architecture. Run the downloaded installer file to complete the setup on your desktop system.",
+          "limitations": "Requires a compatible 64-bit or 32-bit Windows environment. The software does not include pre-configured private server credentials or sponsor keys in the source code."
+        },
+        "fr": {
+          "title": "Télécharger Se7en-Pro - Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Se7en-Pro pour Windows. Suite anti-censure multi-moteur open source et VPN sous WPF et .NET 8. Consultez les spécifications et le guide d'installation.",
+          "keyword": "Se7en-Pro client Windows",
+          "summary": "Se7en-Pro est un orchestrateur anti-censure open source et une suite VPN multi-protocoles pour Windows reposant sur une architecture WPF native et .NET 8. Il regroupe divers protocoles et moteurs de contournement tels que WireGuard Warp, Aether, Foxy, Psiphon, Tor et Xray/Sing-box dans une interface de bureau unique. L'application utilise la technologie Wintun TUN pour le routage et la gestion du trafic.",
+          "benefits": "Prend en charge des tunnels chaînés multi-sauts comme Psiphon sur WARP et Tor sur V2Ray. Offre une interface utilisateur de bureau moderne conçue avec Material Design 3 et une zone de notification réactive.",
+          "install": "Accédez à la page officielle des versions sur le dépôt GitHub pour télécharger le fichier d'installation adapté à votre architecture Windows. Exécutez le fichier téléchargé pour finaliser l'installation sur votre système.",
+          "limitations": "Nécessite un environnement Windows compatible en 64 bits ou 32 bits. Le code source ne contient aucun identifiant de serveur privé ni clé de parrainage préconfigurés."
+        },
+        "ar": {
+          "title": "تحميل Se7en-Pro ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Se7en-Pro لنظام ويندوز. حزمة برامج مفتوحة المصدر لمواجهة الرقابة وشبكات VPN مبنية على WPF و .NET 8. اطلع على المواصفات ودليل التثبيت.",
+          "keyword": "عميل Se7en-Pro ويندوز",
+          "summary": "برنامج Se7en-Pro هو أداة مفتوحة المصدر لتنسيق أدوات مقاومة الرقابة وحزمة شبكات افتراضية خاصة متعددة البروتوكولات لنظام ويندوز، مبنية على بنية WPF الأصلية ونظام .NET 8. يجمع البرنامج بروتوكولات ومحركات اتصال متعددة تشمل WireGuard Warp وAether وFoxy وPsiphon وTor وXray/Sing-box ضمن عميل سطح مكتب موحد. يعتمد البرنامج على تقنية Wintun TUN للتوجيه وإدارة حركة البيانات.",
+          "benefits": "يدعم أنفاقاً متسلسلة متعددة القفزات مثل Psiphon عبر WARP وTor عبر V2Ray. يوفر واجهة سطح مكتب تفاعلية بتصميم Material Design 3 مع دعم شريط المهام.",
+          "install": "قم بزيارة صفحة الإصدارات الرسمية على مستودع GitHub لتحميل ملف التثبيت المناسب لمعمارية نظام ويندوز لديك. شغّل ملف الإعداد الذي تم تنزيله لإكمال التثبيت على جهازك.",
+          "limitations": "يتطلب بيئة تشغيل ويندوز متوافقة بدقة 64 بت أو 32 بت. لا يتضمن الكود المصدر أي بيانات اعتماد خوادم خاصة أو مفاتيح مسبقة التكوين."
+        }
+      }
     },
     {
       "id": "theguysudo/ENZO",
@@ -7732,7 +7762,8 @@
     "dootask",
     "catime",
     "kiorg",
-    "fontgoggles"
+    "fontgoggles",
+    "se7en-pro"
   ],
   "failures": {
     "simplenote-electron": "No verified app logo in publisher README or repository",
@@ -7850,7 +7881,8 @@
     "pmg": 2,
     "tirith": 2,
     "kiorg": 1,
-    "fontgoggles": 1
+    "fontgoggles": 1,
+    "se7en-pro": 1
   },
   "target_per_category": 10,
   "available_by_category": {
