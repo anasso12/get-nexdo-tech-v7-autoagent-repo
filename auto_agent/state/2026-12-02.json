@@ -7467,7 +7467,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/justvanrossum/fontgoggles/master/docs/images/icon.png",
+      "copy": {
+        "en": {
+          "title": "fontgoggles Download & Desktop Guide | NEXDO",
+          "meta_description": "Download fontgoggles for macOS to visually preview and compare OpenType layout features, source formats, and complex scripts using HarfBuzz integration.",
+          "keyword": "fontgoggles desktop app",
+          "summary": "FontGoggles is a desktop application designed for macOS to visually preview and compare font files, including otf, ttf, woff, ufo, and designspace formats. It integrates HarfBuzz for line layout to support complex scripts and partially compiles source formats on the fly. The application automatically reloads font files whenever changes are detected on disk.",
+          "benefits": "Enables realistic previewing of variation behavior and line layout for multiple font formats. Automatically updates the view when a font file changes on disk.",
+          "install": "Download the FontGoggles.dmg asset from the official GitHub releases page. Alternatively, build the application from source using Python 3.10 or newer and the provided setup commands.",
+          "limitations": "Device compatibility is limited to macOS based on the provided installation assets. Building from source requires setting up a Python virtual environment and compiling a C library."
+        },
+        "fr": {
+          "title": "fontgoggles Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez fontgoggles pour macOS afin de prévisualiser et comparer les polices OpenType, les formats source et les scripts complexes via HarfBuzz.",
+          "keyword": "fontgoggles application bureau",
+          "summary": "FontGoggles est une application de bureau pour macOS qui permet de visualiser et de comparer des fichiers de polices tels que otf, ttf, woff, ufo et designspace. Elle utilise HarfBuzz pour la mise en page des lignes afin de prendre en charge les écritures complexes. L'application recharge automatiquement les fichiers de polices dès qu'une modification est détectée sur le disque.",
+          "benefits": "Permet un aperçu réaliste du comportement des variations et de la mise en page pour divers formats de polices. Met automatiquement à jour l'affichage lors d'une modification du fichier sur le disque.",
+          "install": "Téléchargez l'élément FontGoggles.dmg depuis la page officielle des versions sur GitHub. Vous pouvez également compiler l'application à partir du code source en utilisant Python 3.10 ou supérieur.",
+          "limitations": "La compatibilité des appareils se limite à macOS selon les ressources fournies. La compilation manuelle nécessite la configuration d'un environnement virtuel Python."
+        },
+        "ar": {
+          "title": "fontgoggles تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل fontgoggles لنظام ماك معاينة ومقارنة خطوط OpenType والتنسيقات المصدرية والنصوص المعقدة باستخدام مكتبة HarfBuzz.",
+          "keyword": "تطبيق سطح المكتب fontgoggles",
+          "summary": "تطبيق FontGoggles هو برنامج مكتبي لنظام ماك مخصص لمعاينة ومقارنة ملفات الخطوط، بما في ذلك تنسيقات otf و ttf و woff و ufo و designspace. يستخدم التطبيق HarfBuzz لتخطيط السطور لدعم النصوص المعقدة، ويقوم بإعادة تحميل ملفات الخطوط تلقائياً عند اكتشاف أي تغيرات على القرص.",
+          "benefits": "يتيح معاينة واقعية لسلوك التغيرات وتخطيط السطور لمختلف تنسيقات الخطوط. يقوم بتحديث العرض تلقائياً عند تعديل ملف الخط على القرص.",
+          "install": "قم بتنزيل ملف FontGoggles.dmg من صفحة الإصدارات الرسمية على GitHub. بدلاً من ذلك، يمكنك بناء التطبيق من المصدر باستخدام Python 3.10 أو أحدث وأوامر الإعداد المتوفرة.",
+          "limitations": "توافق الأجهزة يقتصر على نظام ماك بناءً على أصول التثبيت المقدمة. يتطلب البناء اليدوي إعداد بيئة افتراضية لـ Python وتجميع مكتبة C."
+        }
+      }
     }
   ],
   "published": [
@@ -7507,7 +7537,8 @@
     "lrcget",
     "dootask",
     "catime",
-    "kiorg"
+    "kiorg",
+    "fontgoggles"
   ],
   "failures": {
     "simplenote-electron": "No verified app logo in publisher README or repository",
@@ -7624,7 +7655,8 @@
     "webman-mod": 2,
     "pmg": 2,
     "tirith": 2,
-    "kiorg": 1
+    "kiorg": 1,
+    "fontgoggles": 1
   },
   "target_per_category": 10,
   "available_by_category": {
