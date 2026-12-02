@@ -172,10 +172,12 @@ def main():
         if any(e["status"] in ("sending", "unknown", "blocked") for e in entries):
             print(f"{n}: paused for operator reconciliation")
             continue
-        if sum(e["status"] == "sent" and e.get("date") == today for e in entries) >= cap:
+        remaining = cap - sum(e["status"] == "sent" and e.get("date") == today for e in entries)
+        if remaining <= 0:
             continue
         if any(e.get("retry_at", 0) > now for e in entries):
             continue
+        sent_this_run = 0
         for url, entry in sorted(queue.items(), key=lambda kv: (kv[1]["discovered"], kv[0])):
             channel = entry["channels"][n]
             if channel["status"] != "pending" or url not in live:
@@ -195,7 +197,12 @@ def main():
             channel.update(status=status, receipt=receipt, retry_at=int(time.time()) + wait if wait else 0)
             save(state)
             print(n, status, url)
-            break  # One app per network per run; respect destination pacing.
+            if status != "sent":
+                break
+            sent_this_run += 1
+            if sent_this_run >= min(2, remaining):
+                break
+            time.sleep(30)  # Pace accepted posts; never bypass a platform restriction.
     print(f"New live pages: {len(new)}; tracked pages: {len(queue)}")
 
 if __name__ == "__main__":
