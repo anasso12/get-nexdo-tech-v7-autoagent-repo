@@ -9,7 +9,7 @@ on:
       - '.github/workflows/canonical-redirect-repair.yml'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write # write only the separate image-rights-register history after deployment
 concurrency:
   group: get-nexdo-auto-publish
   cancel-in-progress: false
@@ -46,7 +46,7 @@ jobs:
           test "$ENABLE_WORKER_DEPLOY" = true
           test -n "$CLOUDFLARE_ACCOUNT_ID"
           test -n "$CLOUDFLARE_API_TOKEN"
-          npx --yes wrangler@4 deploy --config wrangler.jsonc
+          python3 auto_agent/image_rights_registry.py --deploy
       - name: Verify production canonical routes, 404 and sitemap
         run: python auto_agent/verify_public_urls.py
       - name: Verify all 72 exported URLs

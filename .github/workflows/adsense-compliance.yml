@@ -61,7 +61,7 @@ jobs:
         if: env.ENABLE_WORKER_DEPLOY == 'true'
         run: |
           python auto_agent/public_urls.py
-          npx --yes wrangler@4 deploy --config wrangler.jsonc
+          python3 auto_agent/image_rights_registry.py --deploy
       - name: Check public endpoints
         if: env.ENABLE_WORKER_DEPLOY == 'true'
         run: |

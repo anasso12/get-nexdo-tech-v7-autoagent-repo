@@ -31,7 +31,7 @@ concurrency:
   group: get-nexdo-auto-publish
   cancel-in-progress: false
 permissions:
-  contents: read
+  contents: write # write only the separate image-rights-register history after deployment
 jobs:
   design-deploy:
     runs-on: ubuntu-latest
@@ -127,7 +127,7 @@ jobs:
       - name: Verify localized blog magazine
         run: NODE_PATH=/tmp/nexdo-browser/node_modules node tests/verify-blog-magazine.cjs
       - name: Deploy existing nexdo Worker assets
-        run: python3 auto_agent/public_urls.py && npx --yes wrangler@4 deploy --config wrangler.jsonc && python3 auto_agent/verify_public_urls.py
+        run: python3 auto_agent/public_urls.py && python3 auto_agent/image_rights_registry.py --deploy && python3 auto_agent/verify_public_urls.py
       - name: Verify live design and theme resources
         shell: bash
         run: |

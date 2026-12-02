@@ -1,0 +1,27 @@
+name: NEXDO — Initialize image rights register
+on:
+  push:
+    paths:
+      - '.github/workflows/image-rights-register.yml'
+      - 'auto_agent/image_rights_registry.py'
+      - 'auto_agent/image_rights_sources.py'
+      - 'tests/test_image_rights_registry.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'beautifulsoup4>=4.12,<5'
+      - name: Test image collection, evidence and history preservation
+        run: python tests/test_image_rights_registry.py
+      - name: Initialize audit-only branch without deploying or changing images
+        run: python auto_agent/image_rights_registry.py --bootstrap

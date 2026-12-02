@@ -207,7 +207,7 @@ jobs:
           test -n "$CLOUDFLARE_ACCOUNT_ID"
           test -n "$CLOUDFLARE_API_TOKEN"
       - name: Deploy app pages and detail CSS
-        run: python3 auto_agent/public_urls.py && npx --yes wrangler@4 deploy --config wrangler.jsonc && python3 auto_agent/verify_public_urls.py
+        run: python3 auto_agent/public_urls.py && python3 auto_agent/image_rights_registry.py --deploy && python3 auto_agent/verify_public_urls.py
       - name: Verify live Canva, WhatsApp and consistent platform colors with CDN retries
         shell: bash
         run: |

@@ -54,7 +54,7 @@ jobs:
           python auto_agent/verify_worker_config.py
           node tests/verify-canonical-redirects.mjs
           python auto_agent/public_urls.py
-          npx --yes wrangler@4 deploy --config wrangler.jsonc
+          python3 auto_agent/image_rights_registry.py --deploy
       - name: Verify live article links
         if: env.ENABLE_WORKER_DEPLOY == 'true'
         run: |

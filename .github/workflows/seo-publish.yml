@@ -153,7 +153,7 @@ jobs:
         run: python3 auto_agent/public_urls.py
       - name: Publish SEO changes
         if: steps.commit.outputs.changed == 'true' || github.event_name == 'push' || github.event_name == 'workflow_dispatch'
-        run: npx --yes wrangler@4 deploy --config wrangler.jsonc
+        run: python3 auto_agent/image_rights_registry.py --deploy
       - name: Verify live redirects, sitemap and mobile header
         run: python3 auto_agent/verify_public_urls.py
       - name: Verify updated live page SEO and AdSense ownership
