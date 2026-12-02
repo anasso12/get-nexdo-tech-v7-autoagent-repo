@@ -2452,7 +2452,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/namannn04/veronica/main/branding/veronica-logo.png",
+      "copy": {
+        "en": {
+          "title": "Veronica Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Veronica for Ubuntu to manage system utilities, media, clipboard, and GNOME integration. Review installation steps and system constraints.",
+          "keyword": "Veronica Ubuntu control center",
+          "summary": "Veronica is a native desktop control center designed for Ubuntu systems. It combines system utilities, media controls, clipboard history, emoji pickers, and GNOME integration through a modular library of extensions. Users can choose between Simple or Developer starter sets on first launch without requiring an account or paid tier.",
+          "benefits": "Provides local token accounting, system monitoring, SSH host management, and database tools within an extensible workspace. Operates entirely without telemetry or paid subscriptions.",
+          "install": "Run the official installation script using curl and bash to fetch, verify, and install the Debian package. Alternatively, download the AppImage or configure the signed APT repository for updates.",
+          "limitations": "Requires Ubuntu 24.04 or later on x86_64 architecture with GNOME Shell versions 46 to 50. The AppImage version provides the desktop app only, excluding the vr command and shell extension."
+        },
+        "fr": {
+          "title": "Guide de Téléchargement Veronica | NEXDO",
+          "meta_description": "Téléchargez Veronica pour Ubuntu pour gérer les utilitaires système, les médias et GNOME. Consultez les étapes d'installation et les contraintes.",
+          "keyword": "Veronica centre de controle Ubuntu",
+          "summary": "Veronica est un centre de contrôle de bureau natif conçu pour les systèmes Ubuntu. Il combine des utilitaires système, des contrôles multimédias, un historique du presse-papiers et une intégration GNOME via une bibliothèque modulaire d'extensions. Les utilisateurs peuvent choisir des ensembles de départ Simple ou Développeur au premier lancement sans compte ni abonnement payant.",
+          "benefits": "Offre une comptabilité de jetons locale, la surveillance du système, la gestion d'hôtes SSH et des outils de base de données dans un espace extensible. Fonctionne entièrement sans télémétrie.",
+          "install": "Exécutez le script d'installation officiel via curl et bash pour récupérer, vérifier et installer le paquet Debian. Vous pouvez également télécharger l'AppImage ou configurer le dépôt APT signé pour les mises à jour.",
+          "limitations": "Nécessite Ubuntu 24.04 ou version ultérieure sur architecture x86_64 avec GNOME Shell 46 à 50. La version AppImage fournit uniquement l'application de bureau sans la commande vr."
+        },
+        "ar": {
+          "title": "تنزيل تطبيق Veronica ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Veronica لنظام أوبونتو لإدارة أدوات النظام، الوسائط، الحافظة، وتكامل GNOME. راجع خطوات التثبيت والقيود.",
+          "keyword": "Veronica مركز تحكم أوبونتو",
+          "summary": "فيرونيكا هو مركز تحكم أصلي لسطح المكتب مصمم لأنظمة أوبونتو، ويجمع بين أدوات النظام، والوسائط، وسجل الحافظة، وتكامل GNOME من خلال مكتبة إضافات وحدات. يمكن للمستخدمين اختيار مجموعات بدء التشغيل البسيطة أو للمطورين عند التشغيل الأول دون الحاجة إلى حساب أو رسوم.",
+          "benefits": "يوفر تتبع الرموز المحلية، ومراقبة النظام، وإدارة مضيفات SSH، وأدوات قواعد البيانات ضمن مساحة عمل قابلة للتوسيع. يعمل بالكامل بدون قياس عن بعد أو اشتراكات مدفوعة.",
+          "install": "قم بتنفيذ نص التثبيت الرسمي باستخدام curl و bash لجلب حزمة ديبيان والتحقق منها وتثبيتها. بدلاً من ذلك، قم بتنزيل ملف AppImage أو تكوين مستودع APT المُوقع للتحديثات.",
+          "limitations": "يتطلب أوبونتو 24.04 أو أحدث على بنية x86_64 مع إصدارات GNOME Shell من 46 إلى 50. يوفر إصدار AppImage تطبيق سطح المكتب فقط بدون أمر vr."
+        }
+      }
     },
     {
       "id": "jkroepke/openvpn-auth-oauth2",
@@ -2489,7 +2519,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/jkroepke/openvpn-auth-oauth2/main/docs/img/logo.svg",
+      "copy": {
+        "en": {
+          "title": "openvpn-auth-oauth2 Download & Desktop Guide | NEXDO",
+          "meta_description": "Download openvpn-auth-oauth2 to handle OIDC-based single sign-on authentication flows for OpenVPN server. View installation steps and requirements.",
+          "keyword": "openvpn-auth-oauth2 download",
+          "summary": "openvpn-auth-oauth2 is a plugin and management interface client for OpenVPN servers designed to handle OIDC-based single sign-on authentication flows. It integrates OpenVPN with various OIDC providers such as Microsoft Entra ID, Google Workspace, Okta, and Keycloak. The project is distributed under the MIT license.",
+          "benefits": "Integrates OpenVPN infrastructure with popular OIDC single sign-on identity providers. Simplifies authentication management through structured plugin or management interface options.",
+          "install": "Retrieve the appropriate package asset such as DEB or RPM for Linux AMD64 or ARM64 from the official GitHub repository. Consult the official installation wiki for complete package deployment and source-build instructions.",
+          "limitations": "Requires specific OpenVPN server versions and proper configuration of external OIDC identity providers to function correctly."
+        },
+        "fr": {
+          "title": "openvpn-auth-oauth2 Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez openvpn-auth-oauth2 pour gérer les flux d'authentification SSO basés sur OIDC pour le serveur OpenVPN. Consultez les étapes d'installation.",
+          "keyword": "openvpn-auth-oauth2 télécharger",
+          "summary": "openvpn-auth-oauth2 est un client de plugin et d'interface de gestion pour serveur OpenVPN conçu pour gérer les flux d'authentification unique basés sur OIDC. Il permet d'intégrer OpenVPN avec divers fournisseurs d'identité OIDC tels que Microsoft Entra ID, Google Workspace, Okta et Keycloak. Ce projet est distribué sous licence MIT.",
+          "benefits": "Intègre l'infrastructure OpenVPN avec les fournisseurs d'identité SSO OIDC courants. Simplifie la gestion des authentifications grâce à des options de plugins ou d'interface de gestion structurées.",
+          "install": "Récupérez le paquet approprié, tel que DEB ou RPM pour Linux AMD64 ou ARM64, depuis le dépôt officiel GitHub. Consultez le wiki d'installation officiel pour les instructions complètes de déploiement.",
+          "limitations": "Nécessite des versions spécifiques du serveur OpenVPN ainsi qu'une configuration adéquate des fournisseurs d'identité OIDC externes."
+        },
+        "ar": {
+          "title": "openvpn-auth-oauth2 تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل openvpn-auth-oauth2 لإدارة تدفقات مصادقة تسجيل الدخول الأحادي القائمة على OIDC لخادم OpenVPN. اطلع على خطوات التثبيت والمتطلبات.",
+          "keyword": "openvpn-auth-oauth2 تنزيل",
+          "summary": "تطبيق openvpn-auth-oauth2 هو عميل واجهة إدارة وملحق لخادم OpenVPN مصمم للتعامل مع تدفقات مصادقة تسجيل الدخول الأحادي القائمة على بروتوكول OIDC. يتيح دمج OpenVPN مع موفري الهوية المختلفين مثل Microsoft Entra ID وGoogle Workspace وOkta وKeycloak. المشروع مرخص بموجب رخصة MIT.",
+          "benefits": "يدمج بنية OpenVPN التحتية مع موفري هوية تسجيل الدخول الأحادي الشائعين عبر OIDC. يبسط إدارة المصادقة من خلال خيارات الإضافات أو واجهة الإدارة المنظمة.",
+          "install": "قم بتنزيل حزمة التثبيت المناسبة مثل DEB أو RPM لأنظمة Linux AMD64 أو ARM64 من مستودع GitHub الرسمي. راجع ويكي التثبيت الرسمي للحصول على إرشادات نشر الحزم وبناء المصدر الكاملة.",
+          "limitations": "يتطلب إصدارات خادم OpenVPN محددة وإعداداً صحيحاً لموفري هوية OIDC الخارجيين لكي يعمل بشكل صحيح."
+        }
+      }
     },
     {
       "id": "chapar-rest/chapar",
@@ -2812,7 +2872,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/romenkova/doska/main/.github/assets/logo-light.png",
+      "copy": {
+        "en": {
+          "title": "Doska Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Doska desktop app for local-first Kanban and Markdown management. Review features, installation steps, and system constraints.",
+          "keyword": "Doska desktop",
+          "summary": "Doska is a local-first Kanban application featuring an integrated Markdown editor and flexible synchronization options to a local folder or a remote server. Data is stored locally in IndexedDB for performance, with optional server sync supporting multi-user collaboration, SSO, and live updates. The software includes built-in card templates, deadlines, color-coded tags, and a quick note window.",
+          "benefits": "Provides offline-first project management with support for Markdown syntax highlighting and task counters. Enables flexible data organization through local folder synchronization where cards translate directly into Markdown files.",
+          "install": "Download the appropriate desktop package from the official GitHub releases page. Alternatively, macOS users can install the application via the Homebrew command line utility.",
+          "limitations": "Windows and Linux desktop builds are currently marked as beta, and the Windows installer is unsigned. The software is in active development, which may introduce unforeseen bugs or behavioral changes."
+        },
+        "fr": {
+          "title": "Guide de téléchargement Doska pour bureau",
+          "meta_description": "Téléchargez l'application de bureau Doska pour la gestion Kanban et Markdown locale. Consultez les fonctionnalités et l'installation.",
+          "keyword": "Doska bureau",
+          "summary": "Doska est une application Kanban locale dotée d'un éditeur Markdown intégré et d'options de synchronisation facultatives vers un dossier local ou un serveur distant. Les données sont enregistrées dans IndexedDB pour assurer la rapidité, tandis que la synchronisation gère la collaboration multi-utilisateurs et les mises à jour en direct. L'outil propose également des modèles de cartes, des échéances et des étiquettes colorées.",
+          "benefits": "Permet une gestion de projet axée sur le mode hors-ligne avec prise en charge de la coloration syntaxique Markdown. Offre une organisation structurée grâce à la synchronisation de dossiers locaux où chaque carte devient un fichier Markdown.",
+          "install": "Téléchargez le paquet de bureau adapté depuis la page officielle des versions sur GitHub. Les utilisateurs de macOS peuvent également installer l'application via l'utilitaire en ligne de commande Homebrew.",
+          "limitations": "Les versions de bureau pour Windows et Linux sont actuellement en phase bêta et le programme d'installation Windows n'est pas signé. Le logiciel fait l'objet d'un développement actif."
+        },
+        "ar": {
+          "title": "دليل تنزيل وتثبيت سطح المكتب Doska",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب Doska لإدارة المهام وMarkdown محلياً. تعرف على الميزات وخطوات التثبيت والقيود.",
+          "keyword": "Doska لسطح المكتب",
+          "summary": "تطبيق Doska هو أداة كانبان محلية تحتوي على محرر Markdown مدمج وخيارات مزامنة اختيارية مع مجلد محلي أو خادم. يتم تخزين البيانات محلياً في IndexedDB لضمان السرعة، مع دعم المزامنة المتعددة المستخدمين والتحديثات المباشرة. يشتمل البرنامج على قوالب البطاقات والمواعيد النهائية والوسوم الملونة.",
+          "benefits": "يوفر إدارة مشاريع تعتمد على العمل دون اتصال بالإنترنت مع دعم تمييز بناء جملة Markdown. يتيح تنظيم البيانات بمرونة من خلال مزامنة المجلدات المحلية حيث تحول البطاقات إلى ملفات Markdown.",
+          "install": "قم بتنزيل حزمة سطح المكتب المناسبة من صفحة الإصدارات الرسمية على GitHub. بدلاً من ذلك، يمكن لمستخدمي نظام macOS تثبيت التطبيق عبر أداة سطر الأوامر Homebrew.",
+          "limitations": "تعتبر إصدارات سطح المكتب لنظامي Windows وLinux في مرحلة التجربة حالياً، كما أن المثبت لنظام Windows غير موقع. البرمجية قيد التطوير النشط."
+        }
+      }
     },
     {
       "id": "kaanozhan/Frame",
@@ -2934,7 +3024,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/dota2modmanager/dota2-mod-manager/main/build/icon.png",
+      "copy": {
+        "en": {
+          "title": "dota2-mod-manager Download & Desktop Guide | NEXDO",
+          "meta_description": "Download dota2-mod-manager for Windows and Linux to manage Dota 2 mods, items, and workshops. Features an item builder with 3D preview and GPL-3.0 license.",
+          "keyword": "dota2-mod-manager desktop app",
+          "summary": "dota2-mod-manager is a utility and modding toolkit designed for Dota 2. It lets users handle over 1,600 mods from the D2PFX catalog, utilize an item builder with a live 3D preview, and access a workshop for effects, HUD elements, colors, and maps. The desktop application operates without requiring an account or telemetry collection.",
+          "benefits": "Provides access to a large catalog of mods with single-click installation capabilities. Includes an item builder equipped with a live 3D preview feature.",
+          "install": "Download the appropriate installation package such as Dota-2-Mod-Manager-Setup.exe or Dota-2-Mod-Manager-Portable.exe from the official GitHub releases page. Run the downloaded file on your Windows or Linux system following standard setup prompts.",
+          "limitations": "Requires a compatible operating system environment and functions specifically with Dota 2 game files."
+        },
+        "fr": {
+          "title": "Guide de téléchargement dota2-mod-manager | NEXDO",
+          "meta_description": "Téléchargez dota2-mod-manager pour Windows et Linux afin de gérer les mods Dota 2, les objets et les ateliers. Inclut un constructeur d'objets.",
+          "keyword": "dota2-mod-manager application de bureau",
+          "summary": "dota2-mod-manager est un utilitaire et une boîte à outils de modding conçus pour Dota 2. Il permet aux utilisateurs de gérer plus de 1600 mods du catalogue D2PFX, d'utiliser un créateur d'objets avec aperçu 3D en direct et d'accéder à un atelier pour les effets, l'interface et les cartes. L'application fonctionne sans compte ni télémétrie.",
+          "benefits": "Offre un accès à un vaste catalogue de mods installables en un clic. Intègre un créateur d'objets doté d'une fonction d'aperçu 3D en direct.",
+          "install": "Téléchargez le fichier d'installation ou la version portable depuis la page officielle des versions GitHub du projet. Exécutez le fichier téléchargé sur votre système d'exploitation pris en charge pour terminer la configuration.",
+          "limitations": "Nécessite un environnement système compatible et s'applique exclusivement aux fichiers du jeu Dota 2."
+        },
+        "ar": {
+          "title": "تحميل برنامج dota2-mod-manager للسطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل dota2-mod-manager لنظامي التشغيل ويندوز ولينكس لإدارة تعديلات لعبة دوتا 2. يتضمن أداة إنشاء عناصر مع معاينة ثلاثية الأبعاد.",
+          "keyword": "تطبيق dota2-mod-manager",
+          "summary": "تطبيق dota2-mod-manager هو أداة مساعدة لتعديل لعبة دوتا 2 تتيح للستخدمين إدارة أكثر من 1600 تعديل من كتالوج D2PFX بنقرة واحدة. يتضمن البرنامج أداة لبناء العناصر مع معاينة ثلاثية الأبعاد مباشرة بالإضافة إلى ورشة عمل للتأثيرات وعناصر واجهة المستخدم. يعمل البرنامج دون الحاجة لإنشاء حساب أو جمع أي بيانات قياس عن بُعد.",
+          "benefits": "يوفر إمكانية الوصول إلى كتالوج واسع من التعديلات مع خيارات تثبيت سهلة. يتيح للمستخدمين الاستفادة من منشئ عناصر مدعوم بمعاينة ثلاثية الأبعاد حية.",
+          "install": "قم بتنزيل حزمة التثبيت المناسبة مثل ملف الإعداد أو النسخة المحمولة من صفحة الإصدارات الرسمية على جيثب. ثم قم بتشغيل الملف المُنزّل على جهازك لتثبيت التطبيق.",
+          "limitations": "يتطلب بيئة تشغيل متوافقة ويعمل حصرياً مع ملفات لعبة دوتا 2."
+        }
+      }
     },
     {
       "id": "fosrl/newt",
@@ -3278,7 +3398,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "Homebrew Casks",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/chidiwilliams/buzz/main/buzz/assets/buzz.png",
+      "copy": {
+        "en": {
+          "title": "Buzz Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Buzz desktop software to transcribe and translate audio and video files offline using OpenAI Whisper. Read system setup and limitations.",
+          "keyword": "Buzz desktop software",
+          "summary": "Buzz is an offline desktop tool that transcribes and translates audio and video files locally on your computer using OpenAI's Whisper model. It supports live microphone transcription, speech separation, speaker identification, and exports to TXT, SRT, and VTT formats. The application also provides hardware acceleration options including CUDA and Apple Silicon support.",
+          "benefits": "Enables local offline processing of audio files to maintain user privacy without relying on cloud services. Provides export capabilities to standard subtitle formats like SRT and VTT for media workflows.",
+          "install": "Obtain the installation assets directly from the official Sourceforge repository or supported package managers. Follow platform-specific instructions for macOS, Windows, or Linux, noting that Windows installations may trigger an unsigned app warning.",
+          "limitations": "The application is unsigned on Windows, which requires bypassing system security warnings during installation. Furthermore, Intel Macs are no longer supported in versions after 1.4.5."
+        },
+        "fr": {
+          "title": "Télécharger Buzz pour Bureau | NEXDO",
+          "meta_description": "Téléchargez le logiciel de bureau Buzz pour transcrire et traduire des fichiers audio hors ligne avec OpenAI Whisper. Guide d'installation et limites.",
+          "keyword": "logiciel de bureau Buzz",
+          "summary": "Buzz est un outil de bureau hors ligne qui retranscrit et traduit des fichiers audio et vidéo localement sur votre ordinateur grâce au modèle Whisper d'OpenAI. Il prend en charge la transcription en direct via un microphone, la séparation de la parole, l'identification des locuteurs et l'exportation vers les formats TXT, SRT et VTT. L'application propose également des options d'accélération matérielle, notamment pour CUDA et Apple Silicon.",
+          "benefits": "Permet le traitement local et hors ligne des fichiers audio pour préserver la confidentialité des données sans dépendre de services cloud. Offre des fonctionnalités d'exportation vers des formats de sous-titres standard tels que SRT et VTT.",
+          "install": "Téléchargez les fichiers d'installation directement depuis le dépôt officiel Sourceforge ou les gestionnaires de paquets pris en charge. Suivez les instructions spécifiques à votre plateforme pour macOS, Windows ou Linux, tout en sachant que Windows peut afficher un avertissement pour application non signée.",
+          "limitations": "L'application n'est pas signée sur Windows, ce qui nécessite de contourner les avertissements de sécurité du système lors de l'installation. De plus, les Mac à processeur Intel ne sont plus pris en charge au-delà de la version 1.4.5."
+        },
+        "ar": {
+          "title": "Buzz Download & Desktop Guide | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب Buzz لتنسخ وتترجم الملفات الصوتية دون connection بالإنترنت باستخدام نموذج Whisper. اطلع على خطوات التثبيت والقيود.",
+          "keyword": "برنامج سطح المكتب Buzz",
+          "summary": "Buzz هو أداة سطح مكتب تعمل دون اتصال بالإنترنت لنسخ وترجمة الملفات الصوتية والمرئية محلياً على حاسوبك باستخدام نموذج Whisper من OpenAI. يدعم التطبيق النسخ الصوتي المباشر من الميكروفون، وفصل الكلام، وتحديد المتحدث، والتصدير إلى صيغ TXT وSRT وVTT. كما توفر التطبيق خيارات التسريع العتادي بما في ذلك دعم CUDA وApple Silicon.",
+          "benefits": "يتيح معالجة الملفات الصوتية محلياً للحفاظ على خصوصية المستخدم دون الاعتماد على الخدمات السحابية. يوفر إمكانية تصدير النصوص إلى صيغ الترجمة القياسية مثل SRT وVTT.",
+          "install": "احصل على ملفات التثبيت مباشرة من مستودع Sourceforge الرسمي أو عبر مدير الحزم المدعوم. اتبع الإرشادات الخاصة بنظام التشغيل لديك على macOS أو Windows أو Linux، مع الأخذ في الاعتبار أن تثبيت ويندوز قد يظهر تحذيراً بشأن التطبيق غير الموقع.",
+          "limitations": "التطبيق غير مُوقع على نظام ويندوز، مما يتطلب تجاوز تحذيرات الأمان أثناء التثبيت. علاوة على ذلك، توقفت حواسيب ماك التي تعمل بمعالجات إنتل عن تلقي الدعم في الإصدارات اللاحقة للإصدار 1.4.5."
+        }
+      }
     },
     {
       "id": "OlaProeis/Ferrite",
@@ -3320,7 +3470,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/OlaProeis/Ferrite/master/assets/icons/icon_16.png",
+      "copy": {
+        "en": {
+          "title": "Ferrite Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Ferrite, a fast lightweight text editor built with Rust for Markdown, JSON, YAML, and TOML files. Check installation steps and constraints.",
+          "keyword": "Ferrite text editor",
+          "summary": "Ferrite is a fast and lightweight text editor designed specifically for editing Markdown, JSON, YAML, and TOML files. Built using Rust and egui, it provides a native and responsive user interface experience on supported desktop systems. The application manages local files that you explicitly open without accessing passwords or browser data.",
+          "benefits": "Built with Rust and egui for a native and responsive text editing experience. Offers focused support for developer and data file formats including JSON, YAML, TOML, and Markdown.",
+          "install": "Download the official software packages directly from the GitHub releases page. Follow standard operating system installation procedures for your specific desktop environment.",
+          "limitations": "macOS support is currently experimental and may require manual Gatekeeper workarounds or Homebrew installation. Older unsigned builds can occasionally trigger false positive antivirus warnings."
+        },
+        "fr": {
+          "title": "Télécharger Ferrite : Guide du Logiciel | NEXDO",
+          "meta_description": "Téléchargez Ferrite, un éditeur de texte rapide en Rust pour Markdown, JSON, YAML et TOML. Consultez les étapes d'installation et les limites.",
+          "keyword": "éditeur de texte Ferrite",
+          "summary": "Ferrite est un éditeur de texte rapide et léger conçu pour la gestion de fichiers Markdown, JSON, YAML et TOML. Développé avec Rust et egui, il offre une expérience utilisateur native et réactive sur les systèmes de bureau pris en charge. L'application manipule uniquement les fichiers que vous ouvrez explicitement sans accéder aux mots de passe.",
+          "benefits": "Conçu avec Rust et egui pour une réactivité native lors de l'édition de texte. Prend en charge nativement les formats de fichiers de configuration courants comme JSON, TOML, YAML et Markdown.",
+          "install": "Téléchargez les paquets officiels directement depuis la page des versions sur le dépôt GitHub. Suivez ensuite la procédure d'installation standard adaptée à votre système d'exploitation.",
+          "limitations": "La prise en charge de macOS reste expérimentale et peut nécessiter des manipulations de contournement pour Gatekeeper. Les versions non signées plus anciennes peuvent déclencher de fausses alertes antivirus."
+        },
+        "ar": {
+          "title": "تحميل برنامج Ferrite ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج Ferrite محرر النصوص السريع لملفات Markdown وJSON وYAML وTOML. تعرف على خطوات التثبيت والقيود التقنية.",
+          "keyword": "محرر النصوص Ferrite",
+          "summary": "برنامج Ferrite هو محرر نصي سريع وخفيف الوزن مصمم للتعامل مع ملفات Markdown وJSON وYAML وTOML. تم بناؤه باستخدام لغة Rust ومكتبة egui لتقديم تجربة مستخدم أصلية ومستجيبة على أجهزة سطح المكتب المدعومة. يتعامل التطبيق فقط مع الملفات التي تفتحها بوضوح دون الوصول إلى كلمات المرور أو بيانات المتصفح.",
+          "benefits": "مبني باستخدام لغة Rust ومكتبة egui لتوفير تجربة تحرير نصية سريعة ومستجيبة. يوفر دعماً مخصصاً لملفات المطورين والتنسيقات المهيكلة مثل JSON وTOML وYAML وMarkdown.",
+          "install": "قم بتنزيل الحزم الرسمية مباشرة من صفحة الإصدارات في المستودع الرسمي على GitHub. اتبع خطوات التثبيت القياسية الخاصة بنظام التشغيل لديك.",
+          "limitations": "دعم نظام macOS يعتبر تجريبياً حالياً وقد يتطلب خطوات يدوية لتجاوز قيود الأمان Gatekeeper. قد تسبب النسخ القديمة غير الموقعّة إنذارات كاذبة في بعض برامج مكافحة الفيروسات."
+        }
+      }
     },
     {
       "id": "1661169091kiwi/Knote",
@@ -3361,7 +3541,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/1661169091kiwi/Knote/main/build/icon.png",
+      "copy": {
+        "en": {
+          "title": "Knote Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Knote, a local-first WYSIWYG Markdown editor with a built-in reviewable AI agent for Windows. Explore setup steps, features, and constraints.",
+          "keyword": "Knote desktop guide",
+          "summary": "Knote is a local-first WYSIWYG Markdown editor featuring a modern block-style editing experience and a built-in AI agent. The application allows users to write, organize workspaces, and review AI-suggested text modifications through an interactive diff interface before applying changes. It supports cross-platform usage with recommended desktop application builds.",
+          "benefits": "Provides a local-first environment with tabbed folder workspaces, Mermaid charts, KaTeX formulas, and flexible export formats including PDF and Word. The integrated AI agent processes workspace files, parses local PDFs, and previews document alterations via a clear red-and-green diff tracker.",
+          "install": "Go to the official GitHub releases page to download the Knote-Setup-1.1.105.exe file for Windows. Double-click the downloaded setup file to run the installation process.",
+          "limitations": "Web application usage comes with certain functional restrictions compared to the desktop app. AI functionality requires users to supply their own network API keys and compatible model configurations."
+        },
+        "fr": {
+          "title": "Guide de bureau et téléchargement de Knote | NEXDO",
+          "meta_description": "Téléchargez Knote, un éditeur Markdown WYSIWYG local avec agent IA intégré pour Windows. Consultez les étapes d'installation et les fonctionnalités.",
+          "keyword": "guide bureau Knote",
+          "summary": "Knote est un éditeur Markdown WYSIWYG axé sur le stockage local, offrant une interface de type bloc moderne et un agent IA intégré. Il permet de rédiger des documents, de gérer des espaces de travail et de valider les modifications textuelles suggérées par l'IA via un affichage diff interactif. Les versions de bureau constituent le mode d'exécution recommandé par l'éditeur.",
+          "benefits": "Offre un espace de travail à onglets avec prise en charge des graphiques Mermaid, des formules KaTeX et de l'exportation vers divers formats comme le PDF et Word. L'agent IA intégré aide à la révision des fichiers et à la lecture de documents PDF locaux tout en préservant le contrôle de l'utilisateur.",
+          "install": "Rendez-vous sur la page officielle des versions GitHub pour télécharger le fichier Knote-Setup-1.1.105.exe pour Windows. Double-cliquez ensuite sur le programme d'installation pour lancer la configuration.",
+          "limitations": "L'application Web présente des limitations fonctionnelles par rapport à l'application de bureau. L'utilisation des capacités d'intelligence artificielle nécessite la configuration de clés API personnelles."
+        },
+        "ar": {
+          "title": "دليل سطح المكتب وتحميل Knote | NEXDO",
+          "meta_description": "قم بتنزيل Knote، محرر ماركداون محلي مع مساعد ذكاء اصطناعي مدمج لنظام ويندوز. تعرف على خطوات التثبيت والميزات والقيود التقنية.",
+          "keyword": "تحميل برنامج Knote",
+          "summary": "تطبيق Knote هو محرر ماركداون محلي يوفر واجهة تحرير حديثة مع مساعد ذكاء اصطناعي مدمج قابل للمراجعة. يتيح البرنامج للمستخدمين إدارة مساحات العمل والمستندات مع مراجعة تعديلات النصوص المقترحة من الذكاء الاصطناعي عبر واجهة مقارنة تفصيلية قبل اعتمادها. يوصى باستخدام إصدار سطح المكتب للحصول على التجربة الكاملة.",
+          "benefits": "يوفر بيئة عمل محلية تدعم الجداول والرسوم البيانية وصيغ التصدير المختلفة مثل PDF و Word. يتيح المساعد المدمج معالجة ملفات مساحة العمل وقراءة مستندات PDF محلياً مع توفير تحكم كامل للمستخدم في قبول أو رفض التعديلات.",
+          "install": "انتقل إلى صفحة الإصدارات الرسمية على جيت هب لتنزيل ملف التثبيت Knote-Setup-1.1.105.exe المخصص لنظام ويندوز. انقر نقراً مزدوجاً فوق الملف الذي تم تنزيله لبدء عملية التثبيت.",
+          "limitations": "تخضع إصدارات الويب لبعض القيود الوظيفية مقارنة بتطبيق سطح المكتب. تتطلب ميزات الذكاء الاصطناعي إدخال مفاتيح واجهة برمجة تطبيقات خاصة بك لتفعيل النماذج."
+        }
+      }
     },
     {
       "id": "Matteo842/SaveState",
@@ -3402,7 +3612,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Matteo842/SaveState/main/icon.png",
+      "copy": {
+        "en": {
+          "title": "SaveState Download & Desktop Guide | NEXDO",
+          "meta_description": "Download SaveState for Windows and Linux. Manage game saves, local backups, and optional cloud sync for Steam, Epic, GOG, and numerous emulators.",
+          "keyword": "SaveState desktop game save backup manager",
+          "summary": "SaveState is a free, open-source desktop application designed to back up and restore video game save files on Windows and Linux systems. It features automated detection for major digital storefronts like Steam, Epic, and GOG, alongside deep support for dozens of emulators including RetroArch and Dolphin. Users can add games via drag-and-drop shortcuts to generate compressed zip backups and configure optional cloud synchronization.",
+          "benefits": "Enables quick one-click backups with automatic zip rotation and profile management without requiring administrator privileges. Automatically locates save directories using smart detection heuristics across multiple launchers and emulators.",
+          "install": "Download the official Windows archive or Linux AppImage from the repository releases page. Extract the package, apply executable permissions on Linux if necessary, and run the application directly.",
+          "limitations": "Code pull requests are not accepted by the project maintainers. Cloud synchronization and specific emulator integrations require manual configuration within settings."
+        },
+        "fr": {
+          "title": "Télécharger SaveState | Guide de Bureau NEXDO",
+          "meta_description": "Téléchargez SaveState pour Windows et Linux. Gérez vos sauvegardes de jeux locaux et synchronisez-les facilement avec des plateformes tierces.",
+          "keyword": "SaveState gestionnaire de sauvegarde de jeux",
+          "summary": "SaveState est une application de bureau gratuite et open-source pour Windows et Linux permettant de sauvegarder et de restaurer des fichiers de progression de jeux vidéo. Elle détecte automatiquement les emplacements de sauvegarde pour Steam, Epic, GOG ainsi que pour de nombreux émulateurs. L'ajout d'un jeu s'effectue simplement en glissant son raccourci pour créer des archives compressées avec rotation automatique.",
+          "benefits": "Offre des sauvegardes en un clic et une rotation automatique des archives zip sans nécessiter de privilèges administrateur. Prend en charge la synchronisation cloud optionnelle via divers protocoles et fournisseurs.",
+          "install": "Téléchargez l'archive Windows ou l'AppImage Linux officielle depuis la page des versions du dépôt. Extrayez le fichier et exécutez l'application pour commencer.",
+          "limitations": "Les demandes de fusion de code ne sont pas acceptées par les mainteneurs. Certaines fonctionnalités de synchronisation nécessitent des réglages manuels."
+        },
+        "ar": {
+          "title": "تحميل برنامج SaveState | دليل سطح المكتب NEXDO",
+          "meta_description": "قم بتنزيل SaveState لنظامي التشغيل Windows و Linux. إدارة نسخ احتياطية لحفظ الألعاب ومزامنتها بكل سهولة.",
+          "keyword": "SaveState إدارة نسخ احتياطي لألعاب الكمبيوتر",
+          "summary": "تطبيق SaveState هو برنامج مجاني مفتوح المصدر لسطح المكتب يعمل على نظامي التشغيل Windows و Linux لنسخ واستعادة ملفات حفظ ألعاب الفيديو. يتيح البرنامج اكتشافاً تلقائياً لبيانات الحفظ للمتاجر الشهيرة مثل Steam و Epic و GOG إلى جانب العديد من المحاكيات. يتم إعداد الألعاب عبر سحب وإفلات اختصارات المشغلات لإنشاء نسخ احتياطية مضغوطة وإدارة التخزين المؤقت.",
+          "benefits": "يوفر إمكانية إنشاء نسخ احتياطية بضغطة زر واحدة مع تدوير تلقائي للملفات المضغوطة دون الحاجة لصلاحيات المسؤول. يحدد مجلدات الحفظ تلقائياً عبر استراتيجيات بحث متطورة للمنصات والمحاكيات.",
+          "install": "قم بتنزيل الحزمة الرسمية لنظام ويندوز أو ملف AppImage لنظام لينكس من صفحة الإصدارات الرسمية للمشروع. قم بفك الضغط وشغل التطبيق مباشرة دون الحاجة لملفات تثبيت معقدة.",
+          "limitations": "لا تقبل الجهة المبرمجة للمشروع مساهمات الشيفرة البرمجية الخارجية. تتطلب ميزات المزامنة السحابية إعداداً يدوياً داخل إعدادات التطبيق."
+        }
+      }
     },
     {
       "id": "ouijit/ouijit",
@@ -3445,7 +3685,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/ouijit/ouijit/main/src/assets/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "ouijit Download & Desktop Guide | NEXDO",
+          "meta_description": "Download ouijit for desktop. Manage git worktrees, tasks, and parallel coding agents with integrated terminals. AGPL-3.0 open source.",
+          "keyword": "ouijit desktop task manager",
+          "summary": "Ouijit is a desktop task and terminal manager built for running parallel coding agents like Claude Code, Codex, Pi, and OpenCode. It pairs every Kanban task with an isolated git worktree and integrated terminal, allowing agents to manipulate tasks and open side panels. All data is stored locally in SQLite with no account or telemetry required.",
+          "benefits": "Enables parallel execution of multiple AI coding agents across isolated git worktrees with a local kanban interface. Integrates developer terminals, web previews, and markdown plans directly beside active agent sessions.",
+          "install": "Download the appropriate installation asset directly from the official GitHub repository releases page. Ensure you select the correct package for your operating system architecture.",
+          "limitations": "Requires familiarity with git worktrees and command-line AI coding harnesses. Limited to the operating systems provided in the official release assets."
+        },
+        "fr": {
+          "title": "ouijit Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez ouijit pour bureau. Gérez des worktrees git, des tâches et des agents de code parallèles. Open source sous AGPL-3.0.",
+          "keyword": "ouijit gestionnaire de tâches git",
+          "summary": "Ouijit est un gestionnaire de tâches et de terminaux de bureau conçu pour exécuter des agents de codage en parallèle tels que Claude Code, Codex, Pi et OpenCode. Chaque tâche est associée à un worktree git isolé et à un terminal intégré, permettant aux agents de modifier les tâches et d'ouvrir des panneaux latéraux. Toutes les données sont stockées localement dans SQLite sans compte ni télémétrie.",
+          "benefits": "Permet l'exécution parallèle de plusieurs agents de codage IA sur des worktrees git isolés via une interface kanban locale. Intègre des terminaux de développement, des aperçus web et des plans markdown directement à côté des sessions d'agents.",
+          "install": "Téléchargez le fichier d'installation approprié directement depuis la page des versions du dépôt GitHub officiel. Veillez à sélectionner le paquet adapté à l'architecture de votre système d'exploitation.",
+          "limitations": "Nécessite une familiarité avec les worktrees git et les assistants de codage en ligne de commande. Limité aux systèmes d'exploitation fournis dans les composants de la version officielle."
+        },
+        "ar": {
+          "title": "ouijit تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل ouijit لسطح المكتب. إدارة أشجار عمل جيت، والمهام، ووكلاء البرمجة المتوازيين. مفتوح الصدر تحت رخصة AGPL-3.0.",
+          "keyword": "ouijit مدير مهام جيت",
+          "summary": "Ouijit هو مدير مهام وواجهات طرفية لسطح المكتب مصمم لتشغيل وكلاء برمجة متوازيين مثل Claude Code وCodex وPi وOpenCode. يربط كل مهمة بشجرة عمل جيت معزولة وواجهة طرفية مدمجة، مما يسمح للوكلاء بمعالجة المهام وفتح لوحات جانبية. يتم تخزين جميع البيانات محلياً في قاعدة بيانات SQLite دون الحاجة لحساب أو تفعيل القياس عن بعد.",
+          "benefits": "يمكن من التشغيل المتوازي لوكلاء البرمجة بالذكاء الاصطناعي عبر أشجار عمل جيت معزولة باستخدام واجهة لوحة كانبان محلية. يدمج المحطات الطرفية للمطورين ومعاينات الويب وملفات ماركداون مباشرة بجانب جلسات الوكلاء النشطة.",
+          "install": "قم بتنزيل ملف التثبيت المناسب مباشرة من صفحة الإصدارات في مستودع GitHub الرسمي. تأكد من اختيار الحزمة الصحيحة لتوافق بنية نظام تشغيلك.",
+          "limitations": "يتطلب الإلمام بأشجار عمل جيت وأدوات البرمجة المساعدة عبر سطر الأوامر. يقتصر الاستخدام على أنظمة التشغيل المتوفرة في ملفات الإصدار الرسمي."
+        }
+      }
     },
     {
       "id": "docker/docker-credential-helpers",
@@ -3541,7 +3811,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/packetThrower/zorite/main/resources/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "Zorite Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Zorite, a local-first, Logseq-style daily journal desktop application written in Rust. Review system constraints and setup steps.",
+          "keyword": "Zorite desktop journal",
+          "summary": "Zorite is a local-first daily journal and note-taking application designed for the desktop, functioning similarly to Logseq but edited like a standard document. It stores data in a local SQLite database using Markdown and features clickable wiki-links, PDF viewing, and custom whiteboards. Operating without cloud accounts, all records remain exclusively on the user machine.",
+          "benefits": "Provides integrated PDF viewing with form filling capabilities and a local-first architecture for data privacy. Features block anchors, live embedding, and namespace trees to help structure complex daily logs and notes.",
+          "install": "Download the appropriate installation asset for your operating system from the official GitHub releases page. Ensure your system meets requirements, including a Vulkan-capable GPU with current Mesa drivers for Linux builds.",
+          "limitations": "Linux environments require a Vulkan-capable GPU with up-to-date Mesa drivers to run properly. Specific license details and exact minimum OS versions beyond general platform support are unspecified in the source."
+        },
+        "fr": {
+          "title": "Télécharger Zorite et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez Zorite, un journal quotidien local de style Logseq écrit en Rust. Consultez les contraintes système et les étapes d'installation.",
+          "keyword": "Zorite application de bureau",
+          "summary": "Zorite est une application de journal quotidien et de notes locale pour le bureau, organisée de manière similaire à Logseq mais éditée comme un document ordinaire. Elle gère les notes en Markdown dans une base de données SQLite locale avec des liens wiki cliquables, un lecteur PDF et des tableaux blancs. Fonctionnant sans cloud ni compte utilisateur, l'ensemble des données est stocké sur la machine.",
+          "benefits": "Intègre un lecteur PDF avec remplissage de formulaires et une architecture locale pour la confidentialité des données. Permet d'utiliser des ancres de blocs, des incorporations en direct et des espaces de noms hiérarchiques.",
+          "install": "Téléchargez le fichier d'installation correspondant à votre système d'exploitation depuis la page officielle des versions GitHub. Vérifiez que votre configuration répond aux prérequis, notamment l'utilisation d'un GPU compatible Vulkan sous Linux.",
+          "limitations": "Les environnements Linux nécessitent impérativement un GPU compatible Vulkan avec des pilotes Mesa récents. Les versions minimales exactes des systèmes d'exploitation ne sont pas précisées dans les données fournies."
+        },
+        "ar": {
+          "title": "تحميل برنامج Zorite ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Zorite، وهو تطبيق دفتر يوميات محلي مصمم على غرار Logseq بلغة Rust. مراجعة متطلبات النظام وخطوات التثبيت.",
+          "keyword": "تطبيق Zorite لسطح المكتب",
+          "summary": "Zorite هو تطبيق لتدوين اليوميات والملاحظات يركز على التخزين المحلي لسطح المكتب، ومنظم بشكل مشابه لبرنامج Logseq ولكنه يُتحرر كمستند عادي. يحفظ الملاحظات بصيغة Markdown في قاعدة بيانات SQLite محلية مع دعم الروابط الداخلية وعرض ملفات PDF. يعمل التطبيق بدون سحابة أو حسابات مستخدم، مما يحافظ على جميع البيانات على جهازك.",
+          "benefits": "يوفر قارئ ملفات PDF مدمج مع قدرات تعبئة النماذج وهئية محلية الخصوصية للبيانات. يتيح استخدام الروابط المرجعية والتضمين الحي لمساعدة المستخدم في تنظيم الملاحظات اليومية.",
+          "install": "قم بتنزيل ملف التثبيت المناسب لنظام تشغيلك من صفحة الإصدارات الرسمية على GitHub. تأكد من استيفاء المتطلبات التقنية، بما في ذلك وجود معالج رسومات يدعم Vulkan لنظام Linux.",
+          "limitations": "يتطلب تشغيل النسخة على نظام Linux وجود معالج رسومات يدعم Vulkan مع برامج تشغيل Mesa محدثة. الحد الأدنى لإصدارات أنظمة التشغيل غير محدد بوضوح في المصدر."
+        }
+      }
     },
     {
       "id": "rusq/slackdump",
@@ -6520,7 +6820,17 @@
     "gitcomet",
     "fd",
     "tools3000",
-    "defi"
+    "defi",
+    "veronica",
+    "openvpn-auth-oauth2",
+    "doska",
+    "dota2-mod-manager",
+    "buzz",
+    "ferrite",
+    "knote",
+    "savestate",
+    "ouijit",
+    "zorite"
   ],
   "failures": {
     "simplenote-electron": "No verified app logo in publisher README or repository",
@@ -6542,7 +6852,18 @@
     "screenrecorder": "No verified app logo in publisher README or repository",
     "neomacs": "No verified app logo in publisher README or repository",
     "rclone": "No verified app logo in publisher README or repository",
-    "espconnect": "No verified app logo in publisher README or repository"
+    "espconnect": "No verified app logo in publisher README or repository",
+    "core": "No verified app logo in publisher README or repository",
+    "pluton": "No verified app logo in publisher README or repository",
+    "mnemo": "No verified app logo in publisher README or repository",
+    "trilium-translation": "No verified app logo in publisher README or repository",
+    "newt": "No verified app logo in publisher README or repository",
+    "vykar": "No verified app logo in publisher README or repository",
+    "tinta": "No verified app logo in publisher README or repository",
+    "meetingbar": "No verified app logo in publisher README or repository",
+    "moonlight-qt": "No verified app logo in publisher README or repository",
+    "docker-credential-helpers": "No verified app logo in publisher README or repository",
+    "tuxmanager": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "concat": 2,
@@ -6584,7 +6905,28 @@
     "fd": 1,
     "espconnect": 2,
     "tools3000": 1,
-    "defi": 1
+    "defi": 1,
+    "core": 3,
+    "veronica": 1,
+    "openvpn-auth-oauth2": 1,
+    "pluton": 2,
+    "mnemo": 3,
+    "trilium-translation": 3,
+    "doska": 1,
+    "dota2-mod-manager": 1,
+    "newt": 2,
+    "vykar": 2,
+    "tinta": 2,
+    "meetingbar": 3,
+    "moonlight-qt": 2,
+    "buzz": 1,
+    "ferrite": 1,
+    "knote": 1,
+    "savestate": 1,
+    "ouijit": 1,
+    "docker-credential-helpers": 1,
+    "tuxmanager": 1,
+    "zorite": 1
   },
   "target_per_category": 10,
   "available_by_category": {
