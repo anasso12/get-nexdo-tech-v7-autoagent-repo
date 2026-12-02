@@ -6,6 +6,15 @@
   "assets": {
     "directory": "./site",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
-  }
+    "not_found_handling": "404-page",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/developer-tools.html",
+      "/ar/developer-tools.html",
+      "/ar/security-tools.html",
+      "/disclosure.html",
+      "/security-tools.html"
+    ]
+  },
+  "main": "worker/canonical-redirects.mjs"
 }

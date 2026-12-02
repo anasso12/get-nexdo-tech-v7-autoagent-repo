@@ -1,0 +1,61 @@
+name: NEXDO — Canonical Worker redirect repair
+on:
+  push:
+    paths:
+      - 'worker/canonical-redirects.mjs'
+      - 'worker/canonical-aliases.mjs'
+      - 'wrangler.jsonc'
+      - 'tests/verify-canonical-redirects.mjs'
+      - '.github/workflows/canonical-redirect-repair.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: get-nexdo-auto-publish
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      ENABLE_WORKER_DEPLOY: ${{ (vars.ENABLE_WORKER_DEPLOY == 'true' || secrets.ENABLE_WORKER_DEPLOY == 'true') && 'true' || 'false' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: git pull --ff-only origin "$GITHUB_REF_NAME"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install 'beautifulsoup4>=4.12,<5'
+      - name: Test precise aliases before touching production
+        run: |
+          node tests/verify-canonical-redirects.mjs
+          python -m py_compile auto_agent/public_urls.py auto_agent/canonical_aliases.py auto_agent/search_console_technical.py
+      - name: Stage latest canonical catalog without replacing images
+        run: python auto_agent/public_urls.py
+      - name: Validate Cloudflare configuration and bundle
+        run: npx --yes wrangler@4 deploy --dry-run --config wrangler.jsonc --outdir /tmp/nexdo-worker-check
+      - name: Deploy to the existing Worker
+        run: |
+          test "$ENABLE_WORKER_DEPLOY" = true
+          test -n "$CLOUDFLARE_ACCOUNT_ID"
+          test -n "$CLOUDFLARE_API_TOKEN"
+          npx --yes wrangler@4 deploy --config wrangler.jsonc
+      - name: Verify production canonical routes, 404 and sitemap
+        run: python auto_agent/verify_public_urls.py
+      - name: Verify all 72 exported URLs
+        run: python auto_agent/search_console_technical.py
+      - name: Verify production SEO and AdSense ownership
+        run: bash auto_agent/verify_live_seo.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: canonical-worker-coverage
+          path: /tmp/nexdo-technical-coverage/
+          if-no-files-found: ignore

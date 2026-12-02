@@ -61,7 +61,8 @@ def main():
     status,_,body=fetch(BASE+'/sitemap.xml')
     if status!=200:raise RuntimeError('Sitemap unavailable: '+str(status))
     sitemap={x.text.strip() for x in ET.fromstring(body).iter(NS+'loc') if x.text}
-    mapping=public_map()
+    staged=ROOT/'public-url-live-check.json'
+    mapping=json.loads(staged.read_text()) if staged.is_file() else public_map()
     jobs=[(k,u) for k,urls in issues.items() for u in urls]
     with ThreadPoolExecutor(max_workers=4) as pool:
         rows=list(pool.map(lambda j:audit(*j,sitemap,mapping),jobs))
