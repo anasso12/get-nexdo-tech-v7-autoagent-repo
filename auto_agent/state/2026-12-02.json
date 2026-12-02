@@ -3963,7 +3963,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/t4t5/rencal/main/website/public/app-icon.png",
+      "copy": {
+        "en": {
+          "title": "rencal Download & Desktop Guide | NEXDO",
+          "meta_description": "Download rencal, a modern open-source desktop calendar built for Omarchy. View local plaintext .ics events, Vim navigation, and sync via Caldir.",
+          "keyword": "rencal desktop calendar",
+          "summary": "rencal is a modern desktop calendar application built for Omarchy that stores local events as plaintext .ics files. It supports natural-language event input, keyboard-driven navigation using Vim motions, and customizable themes. Users can connect external accounts including Google, iCloud, Outlook, and CalDAV using Caldir.",
+          "benefits": "Events remain human-readable and agent-friendly through plaintext storage. You can navigate quickly across schedules entirely from your keyboard.",
+          "install": "Download the appropriate package installer or AppImage directly from the official rencal release page or website. Alternatively, macOS users can install it via Homebrew using brew install --cask rencal.",
+          "limitations": "The application relies on external provider binaries downloaded during the first run for account synchronization. System compatibility and package availability depend on the specific Linux distribution or operating system used."
+        },
+        "fr": {
+          "title": "Télécharger rencal - Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez rencal, un calendrier de bureau moderne conçu pour Omarchy. Gérez vos événements en fichiers .ics locaux avec une navigation de style Vim.",
+          "keyword": "rencal calendrier de bureau",
+          "summary": "rencal est une application de calendrier de bureau moderne conçue pour Omarchy qui stocke les événements locaux sous forme de fichiers .ics en texte brut. Elle prend en charge la saisie d'événements en langage naturel, la navigation au clavier via les mouvements Vim et des thèmes personnalisables. Il est possible de synchroniser des comptes externes tels que Google, iCloud, Outlook et CalDAV grâce à Caldir.",
+          "benefits": "Le stockage en texte brut garantit des fichiers lisibles par l'homme et exploitables. La navigation clavier permet de gérer son planning sans utiliser la souris.",
+          "install": "Téléchargez le programme d'installation ou l'AppImage correspondant directement depuis la page officielle du projet. Sur macOS, vous pouvez également utiliser la commande Homebrew brew install --cask rencal.",
+          "limitations": "La première exécution télécharge des binaires de fournisseurs externes nécessaires à la synchronisation des comptes. Les fonctionnalités dépendent des composants pris en charge par votre système d'exploitation."
+        },
+        "ar": {
+          "title": "تحميل برنامج rencal للデスクトップ | NEXDO",
+          "meta_description": "قم بتنزيل rencal، تطبيق تقويم سطح مكتب حديث مصمم لـ Omarchy. إدارة الأحداث كنصوص .ics محلية مع التنقل عبر لوحة المفاتيح.",
+          "keyword": "rencal تقويم سطح المكتب",
+          "summary": "تطبيق rencal هو تقويم حديث لسطح المكتب مصمم لـ Omarchy يقوم بتخزين الأحداث المحلية كملفات نصية بصيغة .ics قابلة للقراءة. يدعم التطبيق إدخال الأحداث باللغة الطبيعية، والتنقل السريع لوحة المفاتيح باستخدام اختصارات Vim، وتخصيص المظهر. يتيح النظام مزامنة حسابات خارجية مثل Google وiCloud وOutlook وCalDAV باستخدام Caldir.",
+          "benefits": "تبقى الملفات مخزنة بصيغة نصية واضحة ومناسبة للاستخدام المباشر. يتيح التنقل المعتمد على لوحة المفاتيح إدارة الجدول الزمني بكفاءة عالية.",
+          "install": "قم بتنزيل حزمة التثبيت المناسبة أو ملف AppImage مباشرة من صفحة الإصدارات الرسمية لبرنامج rencal. بالنسبة لنظام macOS، يمكنك التثبيت عبر محطة الأوامر باستخدام Homebrew بكتب أمر brew install --cask rencal.",
+          "limitations": "يتطلب التشغيل الأول تنزيل برامج مزود مزامنة خارجية خاصة بالمنصة. قد تختلف متطلبات التثبيت والتوافق بناءً على التوزيعة أو نظام التشغيل المستخدم."
+        }
+      }
     },
     {
       "id": "nomacs/nomacs",
@@ -4030,7 +4060,38 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/MarkEdit-app/MarkEdit/main/Icon.png",
+      "copy": {
+        "en": {
+          "title": "MarkEdit Download & Desktop Guide | NEXDO",
+          "meta_description": "Download MarkEdit for macOS, a lightweight open-source Markdown editor. Review features, MIT license details, and installation steps.",
+          "keyword": "MarkEdit download",
+          "summary": "MarkEdit is a free and open-source Markdown text editor for macOS designed to provide a lightweight experience similar to TextEdit. Distributed under the MIT license, the application features a compact installer size and relies on CodeMirror for handling text editing performance. It follows the GitHub Flavored Markdown specification without adding proprietary syntax.",
+          "benefits": "It offers native macOS integration including Shortcuts and AppleScript support alongside a privacy-focused design that does not collect user data. Users can extend functionality through a built-in extension manager supporting CSS, JavaScript, and curated add-ons.",
+          "install": "Download the MarkEdit.dmg file from the official GitHub releases page, open the disk image, and drag the application to the Applications folder. Alternatively, you can install the software via Homebrew using the command brew install --cask markedit.",
+          "limitations": "The software is intentionally minimal and feature-poor with strict adherence to standard Markdown specs, meaning complex non-standard formats are not natively built-in without extensions."
+        },
+        "fr": {
+          "title": "Télécharger MarkEdit et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez MarkEdit pour macOS, un éditeur Markdown open-source léger. Consultez les fonctionnalités, la licence MIT et l'installation.",
+          "keyword": "télécharger MarkEdit",
+          "summary": "MarkEdit est un éditeur de texte Markdown gratuit et open-source pour macOS, conçu pour offrir une expérience similaire à TextEdit avec un encombrement minimal. Distribué sous licence MIT, il gère efficacement les fichiers volumineux et s'appuie sur la spécification GitHub Flavored Markdown. Son architecture met l'accent sur la rapidité d'exécution et l'intégration native avec le système d'exploitation.",
+          "benefits": "Il prend en charge les scripts AppleScript et les Raccourcis macOS tout en respectant la confidentialité des utilisateurs sans collecte de données. Un gestionnaire d'extensions intégré permet d'ajouter des fonctionnalités personnalisées basées sur CSS et JavaScript.",
+          "install": "Téléchargez le fichier MarkEdit.dmg depuis la page officielle des versions sur GitHub, ouvrez-le et glissez l'application dans le dossier Applications. Vous pouvez également l'installer via Homebrew en exécutant la commande brew install --cask markedit.",
+          "limitations": "L'application est volontairement minimaliste avec un ensemble de fonctionnalités restreint et ne propose pas de syntaxe propriétaire par conception."
+        },
+        "ar": {
+          "title": "تحميل برنامج MarkEdit ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل MarkEdit لنظام ماك، محرر ماركداون خفيف ومفتوح المصدر. اطلع على الميزات، رخصة MIT، وخطوات التثبيت.",
+          "keyword": "تحميل MarkEdit",
+          "summary": "برنامج MarkEdit هو محرر نصوص ماركداون مجاني ومفتوح المصدر لنظام ماك أو إس، مصمم ليقدم تجربة مشابهة لبرنامج TextEdit ولكن مخصصة لماركداون. يتم توزيع التطبيق تحت رخصة MIT، ويتميز بحجم تثبيت صغير مع قدرة على معالجة الملفات الكبيرة بسرعة. يلتزم المحرر بمواصفات جيت هاب القياسية لماركداون دون إضافة صيغ احتكارية.",
+          "collect": "لا ينطبق",
+          "benefits": "يوفر تكاملاً أصلياً مع نظام ماك بما في ذلك دعم اختصارات النظام وAppleScript مع تصميم يركز على الخصوصية ولا يجمع بيانات المستخدمين. يمكن للمستخدمين توسيع وظائف البرنامج عبر مدير إضافات مدمج يدعم لغات CSS وJavaScript.",
+          "install": "قم بتنزيل ملف MarkEdit.dmg من صفحة الإصدارات الرسمية على جيت هاب، ثم افتحه واسحب تطبيق MarkEdit إلى مجلد التطبيقات. بدلاً من ذلك، يمكنك تثبيت البرنامج عبر مدير الحزم Homebrew باستخدام الأمر brew install --cask markedit.",
+          "limitations": "البرنامج محدود الميزات بطبيعته ومتعمد في الحد الأدنى من الوظائف، مما قد يتطلب اعتماداً على الإضافات لبعض الاستخدامات المتقدمة."
+        }
+      }
     },
     {
       "id": "bitgapp/eqMac",
@@ -4068,7 +4129,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "Homebrew Casks",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://github.com/bitgapp/eqMac/raw/master/assets/logos/promo-dark.png",
+      "copy": {
+        "en": {
+          "title": "eqMac Download & Desktop Guide | NEXDO",
+          "meta_description": "Download eqMac for macOS to manage system-wide audio equalization and volume mixing. Review open-source code details and official installation steps.",
+          "keyword": "eqMac macOS audio equalizer",
+          "summary": "eqMac is a system-wide audio equalizer and volume mixer designed for macOS devices. The application provides free features like a volume booster, HDMI volume and balance support, basic equalizer controls, and a fixed 10-band advanced equalizer. Users can process system audio streams securely using a user-space audio server driver plug-in.",
+          "benefits": "Provides free system audio processing, volume boosting, and basic bass, mids, and treble frequency controls. Includes an open-source repository foundation utilizing a native Swift audio loopback driver.",
+          "install": "Visit the official GitHub repository at https://github.com/bitgapp/eqMac to locate the release assets. Download the eqMac.dmg file from the official release page to set up the software.",
+          "limitations": "The current repository code corresponds to version 1.3.2 without Pro features, as newer releases are developed on a private fork. Free parts of the application require community support or GitHub issue tracking for assistance."
+        },
+        "fr": {
+          "title": "eqMac Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez eqMac pour macOS pour gérer l'égalisation audio et le mixage du volume à l'échelle du système. Consultez les détails et les étapes d'installation.",
+          "keyword": "eqMac macOS égaliseur audio",
+          "summary": "eqMac est un égaliseur audio et un mixeur de volume à l'échelle du système conçu pour les appareils macOS. L'application propose des fonctionnalités gratuites telles qu'un amplificateur de volume, la gestion du volume HDMI et un égaliseur avancé fixe à 10 bandes. Elle utilise un pilote de pilote audio en espace utilisateur pour capturer et traiter les flux audio du système de manière sécurisée.",
+          "benefits": "Offre un traitement audio système gratuit, un amplificateur de volume et des commandes de base pour les basses, médiums et aigus. Intègre un pilote de bouclage audio natif écrit en Swift.",
+          "install": "Visitez le dépôt GitHub officiel sur https://github.com/bitgapp/eqMac pour trouver les composants de la version. Téléchargez le fichier eqMac.dmg depuis la page des versions officielles pour procéder à l'installation.",
+          "limitations": "Le code actuel du dépôt correspond à la version 1.3.2 sans les fonctionnalités Pro, les versions récentes étant développées sur une version dérivée privée. L'assistance utilisateur gratuite repose principalement sur la communauté et le suivi des problèmes sur GitHub."
+        },
+        "ar": {
+          "title": "تحميل برنامج eqMac ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج eqMac لنظام ماك أو إس لإدارة معادلة الصوت ومزج مستوى الصوت على مستوى النظام. راجع تفاصيل الكود المفتوح وخطوات التثبيت الرسمية.",
+          "keyword": "eqMac ماك معادل الصوت",
+          "summary": "برنامج eqMac هو معادل صوت ومزج لمستوى الصوت على مستوى النظام مصمم لأجهزة ماك أو إس. يوفر التطبيق ميزات مجانية مثل معزز الصوت، ودعم مستوى صوت ومنفذ HDMI، ومعادل صوت أساسي، ومعادل متقدم ثابت بـ 10 نطاقات. يعتمد النظام على برنامج تشغيل صوتي يعمل في مساحة المستخدم لالتقاط تدفقات الصوت ومعالجتها بأمان.",
+          "benefits": "يوفر معالجة صوتية مجانية للنظام، وتعزيز مستوى الصوت، وأدوات تحكم أساسية في ترددات الباس والوسط والتربل. يشتمل على أساس مستودع مفتوح المصدر يستخدم برنامج تشغيل حلقات صوتية بلغة سويفت.",
+          "install": "تفضل بزيارة مستودع جيت هاب الرسمي على الرابط https://github.com/bitgapp/eqMac للعثور على ملفات الإصدار. قم بتنزيل ملف eqMac.dmg من صفحة الإصدارات الرسمية لإعداد البرنامج.",
+          "limitations": "يتوافق كود المستودع الحالي مع الإصدار 1.3.2 بدون ميزات برو، حيث يتم تطوير الإصدارات الأحدث على فرع خاص. تعتمد المساعدة المجانية على دعم المجتمع وتتبع المشكلات عبر منصة جيت هاب."
+        }
+      }
     },
     {
       "id": "tranxuanthang/lrcget",
@@ -4109,7 +4200,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/tranxuanthang/lrcget/main/app-icon.png",
+      "copy": {
+        "en": {
+          "title": "lrcget Download & Desktop Guide | NEXDO",
+          "meta_description": "Download lrcget to mass-download LRC synced lyrics for your offline music library. Read installation steps and platform constraints.",
+          "keyword": "lrcget download",
+          "summary": "lrcget is a desktop utility designed to mass-download synchronized LRC lyrics for offline music libraries. The application scans a user-selected directory for music files and attempts to download corresponding lyrics matching the audio file names. It functions as an official client for the lrclib.net service.",
+          "benefits": "Automates the process of fetching synced lyrics across an entire local music collection. Saves matching LRC files directly into the same directory as the source audio files.",
+          "install": "Visit the official GitHub releases repository to choose the appropriate installer package for your operating system. Download the recommended setup file, such as the Windows EXE installer or Linux Flatpak build, and follow the standard installation prompts.",
+          "limitations": "On Windows 10/11 systems with removed webview components, the application may fail to open unless Microsoft Edge or WebView2 is present. Linux users may need to adjust GTK application styles or audio packages like pipewire-alsa to resolve display or playback issues."
+        },
+        "fr": {
+          "title": "lrcget Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez lrcget pour récupérer en masse des paroles synchronisées LRC pour votre bibliothèque musicale hors ligne. Consultez les instructions.",
+          "keyword": "lrcget télécharger",
+          "summary": "lrcget est un utilitaire de bureau conçu pour télécharger en masse des paroles synchronisées au format LRC pour les bibliothèques musicales hors ligne. L'application analyse un dossier choisi pour y trouver des fichiers musicaux et tente de télécharger les paroles correspondantes avec le même nom. Elle sert de client officiel pour le service lrclib.net.",
+          "benefits": "Automatise la récupération de paroles synchronisées pour l'ensemble d'une collection musicale locale. Enregistre les fichiers LRC correspondants directement dans le même répertoire que l'audio.",
+          "install": "Accédez au dépôt officiel des versions sur GitHub pour choisir le paquet d'installation adapté à votre système d'exploitation. Téléchargez le fichier d'installation recommandé, tel que l'exécutable Windows ou le paquet Flatpak pour Linux, puis suivez les instructions.",
+          "limitations": "Sur Windows 10/11 sans composants webview, l'application peut refuser de s'ouvrir sans Microsoft Edge. Les utilisateurs de Linux peuvent avoir besoin de modifier le style d'application GTK ou d'installer pipewire-alsa pour corriger des problèmes d'affichage ou audio."
+        },
+        "ar": {
+          "title": "lrcget تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل lrcget لتحميل كلمات الأغاني المتزامنة بصيغة LRC دفعة واحدة لمكتبة الموسيقى غير المتصلة. اقرأ خطوات التثبيت والقيود.",
+          "keyword": "تنزيل lrcget",
+          "summary": "أداة lrcget لسطح المكتب مخصصة للتنزيل بالجملة لكلمات الأغاني المتزامنة بصيغة LRC مكتبات الموسيقى غير المتصلة بالإنترنت. يقوم التطبيق بفحص دليل يختاره المستخدم بحثاً عن ملفات الموسيقى ومحاولة تنزيل الكلمات المقابلة لها في نفس المجلد. تعمل الأداة كعميل رسمي لخدمة lrclib.net.",
+          "benefits": "تؤتمت عملية جلب كلمات الأغاني المتزامنة عبر مجموعة الموسيقى المحلية بأكملها. تحافظ على حفظ ملفات LRC المطابقة مباشرة في نفس دليل ملفات الصوت المصدرية.",
+          "install": "تفضل بزيارة مستودع الإصدارات الرسمي على جيت هب لاختيار حزمة التثبيت المناسبة لنظام تشغيلك. قم بتنزيل ملف الإعداد الموصى به مثل المثبت المخصص لنظام ويندوز أو حزمة فلاتباك لنظام لينكس واتبع الخطوات.",
+          "limitations": "على أنظمة ويندوز التي تمت إزالة مكونات ويب فيو منها، قد يفشل التطبيق في الفتح ما لم يتم توفير مايكروسوفت إيدج. قد يحتاج مستخدمو لينكس إلى ضبط أنماط تطبيقات جيه تي كي أو حزم الصوت لحل مشكلات العرض أو تشغيل الصوت."
+        }
+      }
     },
     {
       "id": "watchexec/watchexec",
@@ -4182,7 +4303,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "pro"
+      "default_branch": "pro",
+      "logo_url": "https://raw.githubusercontent.com/kuaifan/dootask/pro/public/images/logo.png",
+      "copy": {
+        "en": {
+          "title": "dootask Download & Desktop Guide | NEXDO",
+          "meta_description": "Download dootask, an open-source online project task management tool featuring document collaboration, mind maps, and instant messaging.",
+          "keyword": "dootask desktop download",
+          "summary": "DooTask is an open-source online project task management tool that provides document collaboration utilities, online mind maps, flowcharts, task distribution, and file management. It includes an instant messaging feature utilizing asymmetric encryption for communication security under the AGPL-3.0 license. Desktop application assets are available for macOS and Windows architectures.",
+          "benefits": "Supports team coordination through built-in document collaboration, workflow mapping, and task management. Secures communication messages via asymmetric encryption technology.",
+          "install": "Download the appropriate installer package for your operating system from the official GitHub release page. Verify system requirements and follow the repository documentation to complete desktop setup.",
+          "limitations": "Requires Docker v20.10+ and Docker Compose v2.0+ for server-side components. Windows environments may need WSL2 configured depending on the deployment workflow."
+        },
+        "fr": {
+          "title": "Télécharger dootask - Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez dootask, un outil de gestion de tâches de projet en ligne open-source avec collaboration documentaire et messagerie instantanée.",
+          "keyword": "dootask telecharger bureau",
+          "summary": "DooTask est un outil de gestion de tâches de projet en ligne open-source offrant des outils de collaboration documentaire, des cartes mentales en ligne, des organigrammes et une messagerie instantanée. La fonction de messagerie utilise un chiffrement asymétrique pour sécuriser les communications sous licence AGPL-3.0. Des fichiers binaires pour bureau sont fournis pour les environnements macOS et Windows.",
+          "benefits": "Facilite la gestion des tâches et la distribution des projets en équipe. Intègre des outils de collaboration documentaire et de cartographie mentale.",
+          "install": "Téléchargez le programme d'installation correspondant à votre système depuis la page officielle des versions GitHub. Respectez les prérequis techniques indiqués dans le dépôt officiel pour finaliser l'installation.",
+          "limitations": "Nécessite Docker v20.10 et Docker Compose v2.0 pour les composants serveur associés. Les utilisateurs Windows peuvent nécessiter WSL2 selon la méthode de déploiement."
+        },
+        "ar": {
+          "title": "تنزيل dootask ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل dootask، أداة إدارة مهام المشاريع عبر الإنترنت مفتوحة المصدر التي تتضمن تعاون المستندات والمراسلة الفورية.",
+          "keyword": "تنزيل dootask سطح المكتب",
+          "summary": "DooTask هي أداة لإدارة مهام المشاريع عبر الإنترنت مفتوحة المصدر توفر أدوات تعاون المستندات، والخرائط الذهنية عبر الإنترنت، وتوزيع المهام، وإدارة الملفات. تستخدم ميزة الرسائل تقنية التشفير غير المتماثل لتأمين الاتصال تحت ترخيص AGPL-3.0. تتوفّر حزم تطبيقات سطح المكتب لأنظمة التشغيل macOS وWindows.",
+          "benefits": "تدعم تنظيم وتوزيع المهام الجماعية عبر أدوات تعاون المستندات والخرائط الذهنية. توفر اتصالات آمنة باستخدام تقنية التشفير غير المتماثل للرسائل.",
+          "install": "قم بتنزيل حزمة التثبيت المناسبة لنظام التشغيل الخاص بك من صفحة الإصدارات الرسمية على GitHub. راجع المتطلبات التقنية واتبع توثيق المستودع لإتمام الإعداد.",
+          "limitations": "تتطلب الإصدارات الخوادم متطلبات مثل Docker v20.10 وDocker Compose v2.0. قد تحتاج بيئات Windows إلى إعداد WSL2 اعتماداً على مسار النشر."
+        }
+      }
     },
     {
       "id": "vladelaina/Catime",
@@ -4213,7 +4364,37 @@
       "trends": [],
       "selected_date": "2026-12-02",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/vladelaina/Catime/main/Images/catime.png",
+      "copy": {
+        "en": {
+          "title": "Catime Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Catime, a tiny pure C timer and Pomodoro tool for Windows. Read the desktop guide for features, use cases, and installation instructions.",
+          "keyword": "Catime download",
+          "summary": "Catime is an ultra-lightweight timer utility written in pure C for Windows systems, taking up only 995KB of space. It provides clock, countdown, stopwatch, and Pomodoro functionalities with a transparent interface. Additionally, users can utilize customizable tray animations such as GIFs, system metrics, and plugins.",
+          "benefits": "Operates with negligible memory and resource consumption. Features extensive shortcut support alongside animated system tray integration.",
+          "install": "Retrieve the catime_1.6.2.exe asset directly from the official GitHub release repository. Run the executable file on a compatible Windows environment to start using the tool.",
+          "limitations": "Plugin integration requires writing output data manually to a local text file. Exact hardware compatibility constraints beyond general Windows use are unspecified."
+        },
+        "fr": {
+          "title": "Catime Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Catime, un mini minuteur en C pur pour Windows. Consultez le guide pour découvrir ses fonctions, cas d'usage et installation.",
+          "keyword": "télécharger Catime",
+          "summary": "Catime est un outil de minuterie et Pomodoro ultra-léger développé en C pur pour Windows, occupant seulement 995 Ko. Il prend en charge l'horloge, le compte à rebours, le chronomètre et des animations de barre d'état personnalisable. L'application intègre également des affichages d'état système et un support de plugins.",
+          "benefits": "Fonctionne avec une consommation de mémoire et de ressources quasi nulle. Offre une interface transparente et des raccourcis puissants.",
+          "install": "Téléchargez le fichier exécutable catime_1.6.2.exe depuis le dépôt officiel GitHub. Lancez le programme sur votre système Windows compatible pour l'exécuter.",
+          "limitations": "L'utilisation des plugins implique d'écrire la sortie dans un fichier texte local. Les spécifications exactes de compatibilité matérielle ne sont pas détaillées."
+        },
+        "ar": {
+          "title": "Catime تحميل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Catime، أداة مؤقت وبومودورو خفيفة لنظام ويندوز بلغة سي النقية. اقرأ الدليل لمعرفة الميزات وطريقة التثبيت.",
+          "keyword": "تحميل Catime",
+          "summary": "تطبيق Catime هو أداة مؤقت فائقة الخفة مكتوبة بلغة سي النقية لنظام ويندوز بحجم لا يتجاوز 995 كيلوبايت. يوفر وظائف الساعة، والعد التنازلي، وساعة الإيقاف، وبومودورو مع واجهة شفافة وتخصيص كامل للأيقونات. كما يدعم عرض حالة النظام والرسوم المتحركة وملفات الإضافات.",
+          "benefits": "يعمل باستهلاك ضئيل للغاية للذاكرة والموارد. يوفر اختصارات قوية وتكاملًا مرنًا مع علبة النظام.",
+          "install": "قم بتنزيل الملف catime_1.6.2.exe مباشرة من مستودع الإصدارات الرسمي على جيثب. شغل الملف التنفيذي على جهاز ويندوز المتوافق لبدء الاستخدام.",
+          "limitations": "يتطلب استخدام الإضافات كتابة المخرجات يدوياً في ملف نصي محلي. لم يتم توفير قيود توافق الأجهزة بالتفصيل."
+        }
+      }
     },
     {
       "id": "ThisIs-Developer/Markdown-Viewer",
@@ -7016,7 +7197,13 @@
     "knote",
     "savestate",
     "ouijit",
-    "zorite"
+    "zorite",
+    "rencal",
+    "markedit",
+    "eqmac",
+    "lrcget",
+    "dootask",
+    "catime"
   ],
   "failures": {
     "simplenote-electron": "No verified app logo in publisher README or repository",
@@ -7049,7 +7236,14 @@
     "meetingbar": "No verified app logo in publisher README or repository",
     "moonlight-qt": "No verified app logo in publisher README or repository",
     "docker-credential-helpers": "No verified app logo in publisher README or repository",
-    "tuxmanager": "No verified app logo in publisher README or repository"
+    "tuxmanager": "No verified app logo in publisher README or repository",
+    "slackdump": "No verified app logo in publisher README or repository",
+    "nomacs": "No verified app logo in publisher README or repository",
+    "cli": "No verified app logo in publisher README or repository",
+    "i2pd": "No verified app logo in publisher README or repository",
+    "webman-mod": "No verified app logo in publisher README or repository",
+    "pmg": "No verified app logo in publisher README or repository",
+    "tirith": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "concat": 2,
@@ -7110,9 +7304,22 @@
     "knote": 1,
     "savestate": 1,
     "ouijit": 1,
-    "docker-credential-helpers": 1,
-    "tuxmanager": 1,
-    "zorite": 1
+    "docker-credential-helpers": 2,
+    "tuxmanager": 3,
+    "zorite": 1,
+    "slackdump": 2,
+    "rencal": 1,
+    "nomacs": 2,
+    "markedit": 1,
+    "eqmac": 1,
+    "lrcget": 1,
+    "dootask": 1,
+    "catime": 1,
+    "cli": 2,
+    "i2pd": 2,
+    "webman-mod": 2,
+    "pmg": 2,
+    "tirith": 2
   },
   "target_per_category": 10,
   "available_by_category": {
