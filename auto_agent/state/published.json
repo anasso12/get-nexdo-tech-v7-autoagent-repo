@@ -25427,5 +25427,288 @@
         "limitations": "يتطلب عتاد حاسوب ملائم لتشغيل نماذج الذكاء الاصطناعي محلياً، وقد تحتاج الأجهزة القديمة إلى استخدام مزودي خدمة سحابية مدفوعة. قد تتطلب مشاركة المقاطع الخارجية إعدادات اتصال يدوية."
       }
     }
+  },
+  {
+    "id": "BradGroux/veritas-kanban",
+    "slug": "veritas-kanban",
+    "name": "veritas-kanban",
+    "description": "Lightweight orchestration harness built for your AI agents. The unfiltered truth about where your project stands. ",
+    "stars": 852,
+    "last_release": "2026-10-25T21:26:43Z",
+    "last_push": "2026-11-30T23:13:48Z",
+    "license": "MIT",
+    "assets": [
+      "Veritas-Kanban-6.3.0-mac-arm64.dmg"
+    ],
+    "repo_url": "https://github.com/BradGroux/veritas-kanban",
+    "release_url": "https://github.com/BradGroux/veritas-kanban/releases/tag/v6.3.0",
+    "topics": [
+      "agents",
+      "ai-agents",
+      "codex",
+      "design-thinking",
+      "developer-tools",
+      "devops",
+      "devops-tools",
+      "hermes",
+      "kanban",
+      "local-first",
+      "openclaw",
+      "pino",
+      "project-management",
+      "react",
+      "scrum",
+      "scrum-board",
+      "task-management",
+      "task-manager",
+      "typescript",
+      "vite"
+    ],
+    "category": "Creative",
+    "score": 36.965,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/BradGroux/veritas-kanban/main/desktop/resources/icon.png",
+    "copy": {
+      "en": {
+        "title": "veritas-kanban Download & Desktop Guide | NEXDO",
+        "meta_description": "Download veritas-kanban for macOS. Local-first task management board with optional AI agent orchestration, CLI, and MCP tools.",
+        "keyword": "veritas-kanban download",
+        "summary": "Veritas-kanban is a local-first task management board featuring optional orchestration layers for AI agents. Users can start with a standard visual Kanban board and selectively integrate CLI tools, MCP, OpenClaw, or Squad Chat webhooks later. The software auto-seeds with example tasks on first run for immediate exploration.",
+        "benefits": "Provides a local-first visual board for task management without requiring external cloud accounts. Supports optional incremental additions like webhooks, workflows, and agent integration layers as project needs grow.",
+        "install": "Download the software using Homebrew by running brew tap BradGroux/tap followed by brew install --cask veritas-kanban in your terminal. Alternatively, clone the source repository from GitHub and run local development commands per the documentation.",
+        "limitations": "Live OrcaRouter compatibility remains unverified and requires explicit configuration. Optional layers such as OpenClaw and MCP write access should not be configured on day one unless explicitly needed."
+      },
+      "fr": {
+        "title": "veritas-kanban : Guide de Téléchargement et Bureau | NEXDO",
+        "meta_description": "Téléchargez veritas-kanban pour macOS. Tableau de gestion des tâches local avec orchestration optionnelle d'agents IA.",
+        "keyword": "veritas-kanban mac",
+        "summary": "Veritas-kanban est un tableau de gestion des tâches axé sur le stockage local, doté d'une orchestration optionnelle pour agents IA. Les utilisateurs peuvent débuter avec un tableau Kanban visuel standard et intégrer par la suite des outils CLI, MCP, OpenClaw ou des webhooks. Le programme intègre des tâches d'exemple au premier lancement pour faciliter la découverte.",
+        "benefits": "Offre un tableau visuel local pour le suivi des tâches sans dépendre de comptes cloud tiers. Permet d'activer progressivement des couches optionnelles telles que des flux de travail ou des intégrations d'agents.",
+        "install": "Téléchargez l'application via Homebrew en exécutant les commandes brew tap BradGroux/tap puis brew install --cask veritas-kanban dans le terminal. Il est également possible de cloner le dépôt source depuis GitHub pour un usage de développement local.",
+        "limitations": "La compatibilité en direct avec OrcaRouter n'est pas vérifiée et demande une configuration explicite. Les modules optionnels comme l'accès en écriture MCP ne doivent pas être configurés le premier jour sans besoin précis."
+      },
+      "ar": {
+        "title": "تحميل veritas-kanban ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل veritas-kanban لنظام ماك. لوحة إدارة مهام محلية أولاً مع تنسيق اختياري لوكلاء الذكاء الاصطناعي وأدوات إضافية.",
+        "keyword": "تحميل veritas-kanban",
+        "summary": "تطبيق veritas-kanban هو لوحة لإدارة المهام تعتمد على التخزين المحلي أولاً وتتضمن طبقات تنسيق اختيارية لوكلاء الذكاء الاصطناعي. يمكن للمستخدمين البدء بلوحة كانبان بصرية ودمج واجهة سطر الأوامر أو بروتوكول MCP أو تنبيهات الويب لاحقاً. يتم تحميل اللوحة بمهام تجريبية تلقائياً عند التشغيل الأول للاستكشاف الفوري.",
+        "benefits": "يوفر لوحة بصرية محلية لإدارة المهام دون الحاجة لحسابات سحابية خارجية. يدعم إضافة طبقات اختيارية تدريجياً مثل سير العمل وتكامل الوكلاء حسب نمو متطلبات المشروع.",
+        "install": "قم بتنزيل الحزمة المخصصة لأجهزة ماك عبر مدير الحزم Homebrew بتنفيذ الأمر brew tap BradGroux/tap ثم brew install --cask veritas-kanban في جهازك. بدلاً من ذلك، يمكن استنساخ المستودع المصدري من جيت هب واتباع خطوات التشغيل المحلي الواردة في المستندات.",
+        "limitations": "توافق OrcaRouter المباشر غير مؤكد ويتطلب إعداداً صريحاً. لا ينبغي ضبط الطبقات الاختيارية مثل بوابات OpenClaw في اليوم الأول إلا عند الحاجة الفعلية إليها."
+      }
+    }
+  },
+  {
+    "id": "xinggaoya/sing-box-windows",
+    "slug": "sing-box-windows",
+    "name": "sing-box-windows",
+    "description": "🚀 现代化 sing-box 跨平台桌面客户端｜订阅导入・代理模式切换・运行态监控・托盘自动启动｜基于 Tauri 2 + Vue 3 + Rust｜🪟 Windows / 🐧 Linux / 🍎 macOS。A modern cross-platform sing-box GUI client built with Tauri 2 + Vue 3 + Rust, with TUN/system proxy modes and multi-language UI.",
+    "stars": 918,
+    "last_release": "2026-10-31T05:51:06Z",
+    "last_push": "2026-12-03T07:43:18Z",
+    "license": "MIT",
+    "assets": [
+      "sing-box-windows-2.4.0-1.x86_64.rpm",
+      "sing-box-windows_2.4.0_aarch64-macos-arm64.dmg",
+      "sing-box-windows_2.4.0_amd64.AppImage",
+      "sing-box-windows_2.4.0_amd64.deb",
+      "sing-box-windows_2.4.0_arm64-setup.exe",
+      "sing-box-windows_2.4.0_arm64_en-US.msi",
+      "sing-box-windows_2.4.0_x64-macos-intel.dmg",
+      "sing-box-windows_2.4.0_x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/xinggaoya/sing-box-windows",
+    "release_url": "https://github.com/xinggaoya/sing-box-windows/releases/tag/v2.4.0",
+    "topics": [
+      "cross-platform",
+      "desktop-app",
+      "proxy",
+      "rust",
+      "sing-box",
+      "sing-box-client",
+      "sing-box-ui",
+      "subscription",
+      "tauri",
+      "vue"
+    ],
+    "category": "Utilities",
+    "score": 36.104,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/xinggaoya/sing-box-windows/master/src/assets/icon.png",
+    "copy": {
+      "en": {
+        "title": "sing-box-windows Download & Desktop Guide | NEXDO",
+        "meta_description": "Download sing-box-windows desktop client for Windows, Linux, and macOS. Review features, subscription formats, installation steps, and local constraints.",
+        "keyword": "sing-box-windows desktop client",
+        "summary": "sing-box-windows is a cross-platform desktop client built with Tauri 2, Vue 3, and Rust that provides a graphical interface for the sing-box core. It enables users to import subscriptions, switch between proxy modes, and monitor runtime states. The application supports multiple operating systems including Windows, Linux, and macOS.",
+        "benefits": "Users can import various subscription types such as sing-box JSON, Clash/Mihomo YAML, and URI lists. The interface provides real-time visibility into traffic, active connections, and application logs.",
+        "install": "Download the latest package release directly from the official GitHub releases page. Open the installer or executable package to set up the client on the local desktop environment.",
+        "limitations": "Data is constrained to local storage on the machine, and configuration depends on compatible upstream subscription formats or proxy nodes."
+      },
+      "fr": {
+        "title": "sing-box-windows Guide de Téléchargement et Bureau | NEXDO",
+        "meta_description": "Téléchargez le client de bureau sing-box-windows pour Windows, Linux et macOS. Découvrez les fonctionnalités, les abonnements et l'installation.",
+        "keyword": "client bureau sing-box-windows",
+        "summary": "sing-box-windows est un client de bureau multiplateforme conçu avec Tauri 2, Vue 3 et Rust qui offre une interface graphique pour le noyau sing-box. Il permet aux utilisateurs d'importer des abonnements, de basculer entre les modes de proxy et de surveiller l'état d'exécution. L'application prend en charge plusieurs systèmes d'exploitation, notamment Windows, Linux et macOS.",
+        "benefits": "Les utilisateurs peuvent importer différents types d'abonnements tels que JSON sing-box, YAML Clash/Mihomo et des listes d'URI. L'interface offre une visibilité en temps réel sur le trafic, les connexions actives et les journaux.",
+        "install": "Téléchargez le dernier package de version directement depuis la page officielle des versions GitHub. Ouvrez le programme d'installation ou le package exécutable pour configurer le client sur le bureau.",
+        "limitations": "Les données sont limitées au stockage local sur la machine et la configuration dépend de formats d'abonnement ou de nœuds de proxy compatibles."
+      },
+      "ar": {
+        "title": "sing-box-windows دليل التحميل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل عميل سطح المكتب sing-box-windows لنظام التشغيل Windows و Linux و macOS. مراجعة الميزات والابتعاد عن التخمينات وتثبيت التطبيق.",
+        "keyword": "sing-box-windows عميل سطح المكتب",
+        "summary": "تطبيق sing-box-windows هو عميل سطح مكتب متعدد المنصات تم إنشاؤه باستخدام Tauri 2 و Vue 3 و Rust ويوفر واجهة رسومية لنواة sing-box. يتيح للمستخدمين استيراد الاشتراكات والتبدل بين أوضاع الوكيل ومراقبة حالات التشغيل. يدعم التطبيق أنظمة تشغيل متعددة بما في ذلك Windows و Linux و macOS.",
+        "benefits": "يمكن للمستخدمين استيراد أنواع اشتراكات مختلفة مثل sing-box JSON و Clash/Mihomo YAML وقوائم URI. توفر واجهة المستخدم رؤية في الوقت الفعلي لحركة المرور والاتصالات النشطة والسجلات.",
+        "install": "قم بتنزيل أحدث حزمة إصدار مباشرة من صفحة إصدارات GitHub الرسمية. افتح المثبت أو حزمة القابلة للتنفيذ لإعداد العميل على بيئة سطح المكتب المحلية.",
+        "limitations": "تقتصر البيانات على التخزين المحلي على الجهاز، ويقترن التكوين بتنسيقات الاشتراك المتوافقة أو عقد الوكيل المرتبطة."
+      }
+    }
+  },
+  {
+    "id": "mapleafgo/singcast",
+    "slug": "singcast",
+    "name": "singcast",
+    "description": "Multi-platform proxy client powered by sing-box, with full Clash, sing-box & v2ray subscription support",
+    "stars": 1036,
+    "last_release": "2026-12-03T08:43:17Z",
+    "last_push": "2026-12-03T09:58:09Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "singcast-1.3.2-linux-amd64.AppImage",
+      "singcast-1.3.2-linux-amd64.deb",
+      "singcast-1.3.2-linux-amd64.rpm",
+      "singcast-1.3.2-linux-arm64.AppImage",
+      "singcast-1.3.2-linux-arm64.deb",
+      "singcast-1.3.2-linux-arm64.rpm",
+      "singcast-1.3.2-macos-amd64.dmg",
+      "singcast-1.3.2-macos-arm64.dmg"
+    ],
+    "repo_url": "https://github.com/mapleafgo/singcast",
+    "release_url": "https://github.com/mapleafgo/singcast/releases/tag/v1.3.2",
+    "topics": [
+      "clash",
+      "flutter",
+      "proxy",
+      "sing-box",
+      "v2ray",
+      "vpn"
+    ],
+    "category": "Security",
+    "score": 72.484,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub",
+    "default_branch": "singcast",
+    "logo_url": "https://raw.githubusercontent.com/mapleafgo/singcast/singcast/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png",
+    "copy": {
+      "en": {
+        "title": "singcast Download & Desktop Guide | NEXDO",
+        "meta_description": "Download singcast open-source proxy client for desktop. Get installation steps, system requirements, and supported subscription formats.",
+        "keyword": "singcast desktop download",
+        "summary": "singcast is an open-source multi-platform proxy client powered by a sing-box core and built with Flutter. It supports Clash, sing-box, and v2ray subscriptions, automatically unifying imported configuration files into sing-box format. Desktop versions run the core as an independent privileged process communicating via JSON-RPC.",
+        "benefits": "Includes support for transparent proxying via TUN mode, system proxy routing, node latency testing, and real-time traffic monitoring. Features a desktop system tray integration and a built-in log viewer with export capabilities.",
+        "install": "Download the appropriate installation package for your Linux architecture from the official GitHub releases page. Linux users must ensure libayatana-appindicator3 is installed via their package manager before running the application.",
+        "limitations": "iOS is not supported by this software. Subscription fetching failures may occur if providers restrict certain User-Agent strings, which requires updating the User-Agent setting."
+      },
+      "fr": {
+        "title": "singcast Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez le client proxy open-source singcast pour bureau. Obtenez les étapes d'installation, les formats de souscription et les limites.",
+        "keyword": "telecharger singcast bureau",
+        "summary": "singcast est un client proxy multiplateforme open-source propulsé par un noyau sing-box et développé avec Flutter. Il prend en charge les abonnements Clash, sing-box et v2ray en unifiant les fichiers de configuration importés. Sur le bureau, le noyau s'exécute comme un processus privilégié indépendant via JSON-RPC.",
+        "benefits": "Il offre un mode TUN pour le proxy transparent, la sélection de nœuds avec test de latence et des statistiques de trafic en temps réel. Il intègre également une zone de notification système et un journal d'événements exportable.",
+        "install": "Téléchargez le paquet d'installation adapté à votre architecture Linux depuis la page officielle des versions GitHub. Les utilisateurs Linux doivent installer la dépendance libayatana-appindicator3 avant utilisation.",
+        "limitations": "iOS n'est pas pris en charge par ce client. Des erreurs de mise à jour des abonnements peuvent survenir en raison du User-Agent, nécessitant un ajustement dans les paramètres."
+      },
+      "ar": {
+        "title": "singcast تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل عميل الوكيل مفتوح المصدر singcast لسطح المكتب. تعرف على خطوات التثبيت والمتطلبات والاشتراكات المدعومة.",
+        "keyword": "تنزيل برنامج singcast لسطح المكتب",
+        "summary": "برنامج singcast هو عميل وكيل متعدد المنصات مفتوح المصدر مدعوم بنواة sing-box ومبنى بإطار عمل Flutter. يدعم اشتراكات Clash و sing-box و v2ray مع توحيد ملفات التكوينات المستوردة. يعمل الأساس على سطح المكتب كعملية مستقلة تتواصل عبر JSON-RPC للحفاظ على استقرار واجهة المستخدم.",
+        "benefits": "يتضمن دعم الوكيل الشفاف عبر وضع TUN وإدارة التوجيه التلقائي واختبار زمن انتقال العقد وإحصاءات حركة المرور في الوقت الفعلي. يتميز أيضاً بتكامل صينية النظام وعارض سجلات قابل للتصدير.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة لنظام لينكس من صفحة الإصدارات الرسمية على جيت هب. يجب على مستخدمي لينكس التأكد من تثبيت مكتبة libayatana-appindicator3 قبل تشغيل التطبيق.",
+        "limitations": "نظام iOS غير مدعوم من قبل هذا البرنامج. قد فشل جلب الاشتراكات إذا قام المزود بتقييد سلاسل معينة، مما يتطلب تغيير وكيل المستخدم في الإعدادات."
+      }
+    }
+  },
+  {
+    "id": "karem505/whatRust",
+    "slug": "whatrust",
+    "name": "whatRust",
+    "description": "whatRust — a lightweight, open-source WhatsApp Web desktop client built with Rust + Tauri. A low-RAM alternative to the official WhatsApp Desktop for Linux, Windows, and macOS.",
+    "stars": 437,
+    "last_release": "2026-11-26T21:52:42Z",
+    "last_push": "2026-12-03T09:47:48Z",
+    "license": "MIT",
+    "assets": [
+      "whatRust-0.7.1-1.aarch64.rpm",
+      "whatRust-0.7.1-1.x86_64.rpm",
+      "whatRust_0.7.1_aarch64.AppImage",
+      "whatRust_0.7.1_aarch64.dmg",
+      "whatRust_0.7.1_amd64.AppImage",
+      "whatRust_0.7.1_amd64.deb",
+      "whatRust_0.7.1_arm64-setup.exe",
+      "whatRust_0.7.1_arm64.deb"
+    ],
+    "repo_url": "https://github.com/karem505/whatRust",
+    "release_url": "https://github.com/karem505/whatRust/releases/tag/v0.7.1",
+    "topics": [
+      "cross-platform",
+      "desktop-app",
+      "electron-alternative",
+      "lightweight",
+      "linux",
+      "rust",
+      "system-tray",
+      "tauri",
+      "tauri-v2",
+      "webview",
+      "whatsapp",
+      "whatsapp-client",
+      "whatsapp-desktop",
+      "whatsapp-web"
+    ],
+    "category": "Utilities",
+    "score": 61.186,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/karem505/whatRust/master/src-tauri/icons/128x128.png",
+    "copy": {
+      "en": {
+        "title": "whatRust Download & Desktop Guide | NEXDO",
+        "meta_description": "Download whatRust, an open-source WhatsApp Web desktop client built with Rust and Tauri. Run multiple accounts with lower RAM usage on Linux, Windows, and macOS.",
+        "keyword": "whatRust desktop client",
+        "summary": "whatRust is an open-source WhatsApp Web desktop client built using Rust and Tauri v2. It functions as a lightweight, native wrapper that loads web.whatsapp.com for Linux, Windows, and macOS. The application provides isolated multi-account windows, system tray integration, and native notifications.",
+        "benefits": "It uses the operating system's native webview to reduce resource overhead compared to standard Electron applications. Users can run multiple WhatsApp accounts simultaneously with isolated logins.",
+        "install": "Visit the official GitHub releases page to download the appropriate installer asset for your operating system, such as .deb, .rpm, .AppImage, .dmg, or .exe. Follow the standard installation prompts for your specific platform to complete setup.",
+        "limitations": "This is an unofficial, independent client not affiliated with or endorsed by WhatsApp or Meta. It requires an active internet connection and depends on the stability of the official web service."
+      },
+      "fr": {
+        "title": "whatRust Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez whatRust, un client de bureau open-source pour WhatsApp Web propulsé par Rust et Tauri. Gérez plusieurs comptes sous Linux, Windows et macOS.",
+        "keyword": "client de bureau whatRust",
+        "summary": "whatRust est un client de bureau open-source pour WhatsApp Web développé avec Rust et Tauri v2. Il s'agit d'une alternative native et légère qui intègre l'interface web de WhatsApp pour Linux, Windows et macOS. L'application permet de faire fonctionner plusieurs comptes de manière isolée avec des fonctionnalités de bureau dédiées.",
+        "benefits": "L'utilisation du composant web natif du système d'exploitation permet de diminuer l'utilisation de la mémoire vive par rapport aux logiciels basés sur Electron. Il prend en charge l'exécution de plusieurs sessions de comptes de manière indépendante.",
+        "install": "Rendez-vous sur la page officielle des versions GitHub pour récupérer le fichier d'installation adapté à votre système, comme les formats .deb, .rpm, .AppImage, .dmg ou .exe. Exécutez ensuite le fichier téléchargé en suivant les étapes d'installation de votre plateforme.",
+        "limitations": "Il s'agit d'un projet tiers non affilié et non approuvé par WhatsApp ou Meta. Le bon fonctionnement du client dépend directement de la disponibilité du service web officiel."
+      },
+      "ar": {
+        "title": "whatRust Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل whatRust، عميل سطح مكتب مفتوح المصدر لـ WhatsApp Web مبني باستخدام Rust و Tauri. شغل عدة حسابات على أنظمة Linux و Windows و macOS.",
+        "keyword": "whatRust عميل سطح المكتب",
+        "summary": "تطبيق whatRust هو عميل سطح مكتب مفتوح المصدر لخدمة WhatsApp Web تم تطويره باستخدام لغة Rust وإطار عمل Tauri الإصدار الثاني. يعمل كبديل خفيف الوزن يعتمد على متصفح النظام الأساسي لعرض واجهة واتساب على أنظمة Linux و Windows و macOS. يوفر التطبيق نوافذ مستقلة لتشغيل حسابات متعددة مع تكامل مع لوحة النظام.",
+        "benefits": "يستخدم محتوى الويب المدمج في نظام التشغيل لتقليل استهلاك الذاكرة مقارنة بالتطبيقات المبنية على تقنية Electron. يتيح للمستخدمين تشغيل عدة حسابات واتساب في نفس الوقت ببيانات تسجيل دخول معزولة.",
+        "install": "توجه إلى صفحة الإصدارات الرسمية على منصة GitHub لتنزيل ملف التثبيت المناسب لنظام تشغيلك مثل صيغ .deb أو .rpm أو .AppImage أو .dmg أو .exe. ثم اتبع إرشادات التثبيت الخاصة بنظامك لإكمال الإعداد.",
+        "limitations": "هذا العميل غير رسمي وغير تابع أو مدعوم من قبل شركتي WhatsApp أو Meta. يعتمد البرنامج على استقرار واجهة الويب الرسمية للخدمة."
+      }
+    }
   }
 ]
