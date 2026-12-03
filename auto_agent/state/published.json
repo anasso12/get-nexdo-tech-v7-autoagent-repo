@@ -23313,5 +23313,714 @@
         "limitations": "يتطلب بيئة تشغيل ويندوز متوافقة بدقة 64 بت أو 32 بت. لا يتضمن الكود المصدر أي بيانات اعتماد خوادم خاصة أو مفاتيح مسبقة التكوين."
       }
     }
+  },
+  {
+    "id": "1jehuang/jcode",
+    "slug": "jcode",
+    "name": "jcode",
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "stars": 22261,
+    "last_release": "2026-12-02T12:24:21Z",
+    "last_push": "2026-12-03T06:31:45Z",
+    "license": "MIT",
+    "assets": [
+      "jcode-windows-aarch64.exe",
+      "jcode-windows-x86_64.exe"
+    ],
+    "repo_url": "https://github.com/1jehuang/jcode",
+    "release_url": "https://github.com/1jehuang/jcode/releases/tag/v1.4.0",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "ai-coding-agent",
+      "claude",
+      "cli",
+      "coding-agent",
+      "llm",
+      "mcp",
+      "openai",
+      "rust",
+      "terminal",
+      "tui"
+    ],
+    "category": "Developer",
+    "score": 90.671,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/1jehuang/jcode/master/assets/brand/jcode-mark.png",
+    "copy": {
+      "en": {
+        "title": "jcode Download & Desktop Guide | NEXDO",
+        "meta_description": "Download jcode, a high-performance coding agent harness written in Rust for multi-agent development workflows. Check requirements and installation steps.",
+        "keyword": "jcode download",
+        "summary": "jcode is a high-performance coding agent harness written in Rust, built specifically to handle heavy multi-agent development workflows. It allows developers to run dozens of coding agents in parallel with low RAM usage and minimal lag. The software includes native collaboration tools for managing multiple agents within the same repository.",
+        "benefits": "Runs multiple parallel coding agents with low baseline RAM consumption per additional session. Features native server-managed collaboration to coordinate file changes across active agents.",
+        "install": "Download the appropriate Windows executable binary file such as jcode-windows-x86_64.exe directly from the official GitHub releases page. Ensure your system meets the required environment specifications before executing the binary.",
+        "limitations": "Specific hardware requirements and comprehensive operating system constraints beyond Windows aarch64 and x86_64 architectures are unspecified in the provided documentation."
+      },
+      "fr": {
+        "title": "jcode Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez jcode, un outil de gestion d'agents de codage haute performance écrit en Rust. Consultez les étapes d'installation et les formats disponibles.",
+        "keyword": "jcode télécharger",
+        "summary": "jcode est un outil de gestion d'agents de codage haute performance écrit en Rust, conçu pour les flux de travail de développement multi-agents lourds. Il permet d'exécuter des dizaines d'agents en parallèle avec une faible utilisation de la mémoire vive et un décalage minimal. Le logiciel gère la collaboration native entre agents dans le même dépôt.",
+        "benefits": "Permet d'exécuter plusieurs agents de codage en parallèle avec une consommation de mémoire par session supplémentaire réduite. Intègre une gestion de serveur native pour coordonner les modifications de fichiers.",
+        "install": "Téléchargez le fichier binaire exécutable Windows approprié, tel que jcode-windows-x86_64.exe, depuis la page officielle des versions sur GitHub. Vérifiez que votre système est compatible avant de lancer l'exécutable.",
+        "limitations": "Les exigences matérielles spécifiques et les contraintes détaillées du système d'exploitation au-delà des architectures Windows mentionnées ne sont pas spécifiées."
+      },
+      "ar": {
+        "title": "تحميل برنامج jcode ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل jcode، وهو نظام وكيل ترميز عالي الأداء مكتوب بلغة Rust لسير عمل التطوير متعدد الوكلاء. تعرف على خطوات التثبيت والملفات الرسمية.",
+        "keyword": "تحميل jcode",
+        "summary": "برنامج jcode هو نظام وكيل ترميز عالي الأداء مكتوب بلغة Rust، ومصمم خصيصاً يتعامل مع سير عمل التطوير الثقيل لعدة وكلاء. يتيح تشغيل العشرات من وكلاء البرمجة بالتوازي مع استهلاك منخفض للذاكرة العشوائية ودون تأخير يذكر. يتضمن البرنامج أدوات تعاون أصلية لإدارة الوكلاء داخل نفس مستودع التعليمات البرمجية.",
+        "benefits": "يتيح تشغيل وكلاء برمجة متعددين بالتوازي مع الحد الأدنى من استهلاك الذاكرة الإضافية لكل جلسة. يتميز بإدارة تعاونية أصلية لتنسيق التغييرات في الملفات بين الوكلاء النشطين.",
+        "install": "قم بتنزيل ملف تشغيل ويندوز التنفيذي المناسب مثل jcode-windows-x86_64.exe مباشرة من صفحة الإصدارات الرسمية على GitHub. تأكد من توافق نظامك قبل تشغيل الملف الثنائي.",
+        "limitations": "متطلبات الأجهزة المحددة وقيود نظام التشبخل المفصلة بخلاف بنيات ويندوز المدعومة غير مذكورة في الوثائق المقدمة."
+      }
+    }
+  },
+  {
+    "id": "Wox-launcher/Wox",
+    "slug": "wox",
+    "name": "Wox",
+    "description": "A cross-platform launcher that simply works",
+    "stars": 27735,
+    "last_release": "2026-12-03T06:35:43Z",
+    "last_push": "2026-12-03T06:45:04Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "wox-linux-amd64.AppImage",
+      "wox-linux-amd64.deb",
+      "wox-linux-amd64.rpm",
+      "wox-mac-amd64.dmg",
+      "wox-mac-arm64.dmg",
+      "wox-windows-amd64.exe"
+    ],
+    "repo_url": "https://github.com/Wox-launcher/Wox",
+    "release_url": "https://github.com/Wox-launcher/Wox/releases/tag/v2.5.1",
+    "topics": [
+      "alfred",
+      "app-launcher",
+      "launcher",
+      "launchpad",
+      "launchy",
+      "productivity",
+      "productivity-tools",
+      "raycast",
+      "spotlight",
+      "wox",
+      "wox-launcher"
+    ],
+    "category": "Productivity",
+    "score": 89.566,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/Wox-launcher/Wox/master/www/docs/public/logo.png",
+    "copy": {
+      "en": {
+        "title": "Wox Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Wox, a native cross-platform application launcher with GPU rendering. Read installation steps, requirements, and system resource details.",
+        "keyword": "Wox launcher download",
+        "summary": "Wox is a fully native, open-source application launcher designed for Windows, macOS, and Linux with GPU rendering on every supported platform. It is built to maintain an idle memory usage of approximately 150 megabytes, allowing it to remain resident in the background for local file searches and keyboard-first actions. The software includes an extensible plugin system supporting Node.js, Python, and script plugins.",
+        "benefits": "Provides a keyboard-first interface to open applications, locate files, and execute actions from a single input field. Features an extensible architecture that lets users add functionality via built-ins or plugins from the store.",
+        "install": "Manual assets and package manager commands are available for installation. To install via Windows PowerShell, run the official installation script from the GitHub repository.",
+        "limitations": "Requires review of local logs, diagnostic summaries, and crash archives as outlined in the privacy documentation. Users should consult the installation guide for specific system requirements."
+      },
+      "fr": {
+        "title": "Wox Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez Wox, un lanceur d'applications natif multiplateforme avec rendu GPU. Consultez les étapes d'installation et les détails de ressources.",
+        "keyword": "télécharger Wox launcher",
+        "summary": "Wox est un lanceur d'applications open source entièrement natif conçu pour Windows, macOS et Linux, doté d'un rendu GPU sur chaque plateforme prise en charge. Il est conçu pour maintenir une utilisation de mémoire au repos d'environ 150 mégaoctets, lui permettant de rester actif en arrière-plan pour les recherches locales. Le logiciel intègre un système de modules extensibles prenant en charge Node.js, Python et divers scripts.",
+        "benefits": "Fournit une interface axée sur le clavier pour lancer des applications, trouver des fichiers et exécuter des actions depuis un champ unique. Intègre un système d'extensions permettant d'ajouter des fonctionnalités supplémentaires depuis la boutique officielle.",
+        "install": "Des binaires manuels et des commandes de gestionnaires de paquets sont proposés pour l'installation. Pour installer sous Windows via PowerShell, exécutez le script officiel fourni sur le dépôt GitHub.",
+        "limitations": "Nécessite de consulter la documentation relative à la confidentialité concernant les journaux locaux et les archives de plantage. Veuillez vérifier le guide d'installation pour connaître toutes les conditions requises."
+      },
+      "ar": {
+        "title": "Wox تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Wox، مشغل تطبيقات أصلي متعدد المنصات مع عرض وحدة معالجة الرسومات. اقرأ خطوات التثبيت ومتطلبات النظام.",
+        "keyword": "تحميل Wox launcher",
+        "summary": "تطبيق Wox هو مشغل تطبيقات مفتوح المصدر ومصمم خصيصاً لأنظمة ويندوز وماك ولينكس مع دعم العرض عبر وحدة معالجة الرسومات على كل منصة. تم بناء البرنامج ليستهلك حوالي 150 ميجابايت من الذاكرة العشوائية أثناء الخمول، مما يجعله يعمل في الخلفية للبحث المحلي دون إبطاء الجهاز. يحتوي البرنامج على نظام إضافات قابل للتوسعة يدعم لغات برمجة متعددة ومكونات إضافية.",
+        "benefits": "يوفر واجهة تعتمد على لوحة المفاتيح لفتح التطبيقات والعثور على الملفات وتنفيذ الإجراءات من مدخل واحد. يتميز بنظام إضافي قابل للتوسعة يتيح للمستخدمين إضافة وظائف جديدة من المتجر الرسمي.",
+        "install": "تتوفر حزم تثبيت يدوي وأوامر لمديري الحزم لمختلف المنصات. للتثبيت على نظام ويندوز باستخدام بوورشيل، قم بتشغيل سكريبت التثبيت الرسمي من مستودع جيت هاب.",
+        "limitations": "يتطلب مراجعة وثائق الخصوصية لمعرفة البيانات التي يتم تسجيلها محلياً في السجلات وملفات الأخطاء. يجب على المستخدمين الاطلاع على دليل التثبيت لمعرفة المتطلبات الدقيقة للنظام."
+      }
+    }
+  },
+  {
+    "id": "Pinvou/pinvou-agent",
+    "slug": "pinvou-agent",
+    "name": "pinvou-agent",
+    "description": "Open-source desktop AI agent for tools, files, knowledge, workflows, and real deliverables.",
+    "stars": 3048,
+    "last_release": "2026-12-01T06:59:37Z",
+    "last_push": "2026-12-03T07:08:20Z",
+    "license": "MIT",
+    "assets": [
+      "pinvou-agent_1.0.4-linux-arm64.deb",
+      "pinvou-agent_1.0.4-linux-loong64.deb",
+      "pinvou-agent_1.0.4-linux-x64.deb",
+      "pinvou-agent_1.0.4-macos-universal.dmg",
+      "pinvou-agent_1.0.4-windows-x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/Pinvou/pinvou-agent",
+    "release_url": "https://github.com/Pinvou/pinvou-agent/releases/tag/v1.0.4",
+    "topics": [
+      "agent-client-protocol",
+      "agent-skills",
+      "agentic-ai",
+      "ai",
+      "ai-agent",
+      "ai-agents",
+      "ai-assistant",
+      "coding-agent",
+      "desktop-app",
+      "knowledge-base",
+      "llm",
+      "local-first",
+      "local-llm",
+      "mcp",
+      "mcp-client",
+      "ollama",
+      "rag",
+      "rust",
+      "tauri",
+      "workflow-automation"
+    ],
+    "category": "Developer",
+    "score": 77.908,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/Pinvou/pinvou-agent/main/pinvou3-app/src-tauri/icons/icon.png",
+    "copy": {
+      "en": {
+        "title": "pinvou-agent Download & Desktop Guide | NEXDO",
+        "meta_description": "Download pinvou-agent v1.0.4 for Windows, macOS, and Linux. Open-source desktop AI agent workspace for workflows, files, and coding.",
+        "keyword": "pinvou-agent desktop client",
+        "summary": "pinvou-agent is an open-source desktop AI agent workspace designed for work, visual design, and software development tasks. It enables users to execute file operations, utilize local or OpenAI-compatible models, and manage personal knowledge bases. The application supports modular extensions including MCP servers, CLI connectors, and specialized workflows.",
+        "benefits": "Combines multi-session chat, artifact generation, and editable visual workspaces into a single interface. Integrates local knowledge retrieval, long-term memory management, and specialized persona cards for structured task execution.",
+        "install": "Download the official v1.0.4 release package matching your operating system from the GitHub repository. Execute the installer or package directly from the official releases page to set up the desktop application.",
+        "limitations": "Availability of specific connector integrations depends on supported OAuth or SSO authorization methods. Performance relies on the selected local model or connected API endpoint capabilities."
+      },
+      "fr": {
+        "title": "Télécharger pinvou-agent - Guide de bureau | NEXDO",
+        "meta_description": "Téléchargez pinvou-agent v1.0.4 pour Windows, macOS et Linux. Espace de travail IA open-source pour les flux de travail et le codage.",
+        "keyword": "client de bureau pinvou-agent",
+        "summary": "pinvou-agent est un espace de travail d'agent IA de bureau open-source conçu pour le travail, le design visuel et le développement logiciel. Il permet d'exécuter des tâches sur des fichiers, de se connecter à des modèles locaux ou compatibles OpenAI et de gérer des bases de connaissances. L'application intègre des serveurs MCP, des connecteurs CLI et des flux de travail personnalisables.",
+        "benefits": "Regroupe la gestion multi-session, la création d'artefacts modifiables et des outils de conception visuelle dans une seule interface. Prend en charge la recherche documentaire locale et la gestion de la mémoire à long terme pour structurer les projets.",
+        "install": "Téléchargez le paquet de la version officielle 1.0.4 correspondant à votre système d'exploitation depuis le dépôt GitHub. Exécutez le programme d'installation ou le paquet récupéré depuis la page officielle des versions.",
+        "limitations": "La disponibilité de certaines intégrations de connecteurs dépend des méthodes d'autorisation OAuth ou SSO prises en charge. Les performances varient selon le modèle local ou l'API configurée."
+      },
+      "ar": {
+        "title": "تنزيل pinvou-agent ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل pinvou-agent الإصدار 1.0.4 لنظام التشغيل Windows وmacOS وLinux. مساحة عمل ذكاء اصطناعي مفتوحة المصدر.",
+        "keyword": "تطبيق سطح المكتب pinvou-agent",
+        "summary": "برنامج pinvou-agent هو مساحة عمل لعميل ذكاء اصطناعي مكتبي مفتوح المصدر مخصص لمهام العمل والتصميم المرئي وتطوير البرمجيات. يتيح للمستخدمين تنفيذ العمليات على الملفات، واستخدام النماذج المحلية المتوافقة مع OpenAI، وإدارة قواعد المعرفة الشخصية. يدعم التطبيق خوادم بروتوكول السياق وموصلات واجهة سطر الأوامر لتوسيع قدرات الوكيل.",
+        "benefits": "يجمع بين الدردشة متعددة الجلسات وإنشاء الملفات القابلة للتحرير ومسارات العمل في واجهة مكتبية واحدة. يدعم الاسترجاع المحلي للمعرفة، وإدارة الذاكرة طويلة الأجل، وملفات تعريف الشخصيات المتخصصة.",
+        "install": "قم بتنزيل حزمة الإصدار الرسمي 1.0.4 المطابقة لنظام التشغيل الخاص بك من مستودع GitHub. افتح برنامج التثبيت أو الحزمة مباشرة من صفحة الإصدارات الرسمية لإعداد التطبيق.",
+        "limitations": "يعتمد توفر تكاملات الموصلات المحددة على طرق المصادقة المدعومة. قد تختلف المتطلبات والأداء بناءً على النموذج المحلي المحدد أو نقطة نهاية واجهة برمجة التطبيقات."
+      }
+    }
+  },
+  {
+    "id": "microsoft/intelligent-terminal",
+    "slug": "intelligent-terminal",
+    "name": "intelligent-terminal",
+    "description": "A fork of Windows Terminal with native agent integration, right in your command line.",
+    "stars": 2296,
+    "last_release": "2026-12-01T05:00:16Z",
+    "last_push": "2026-12-03T06:44:18Z",
+    "license": "MIT",
+    "assets": [
+      "Microsoft.IntelligentTerminal_0.3.3301.0_8wekyb3d8bbwe.msixbundle"
+    ],
+    "repo_url": "https://github.com/microsoft/intelligent-terminal",
+    "release_url": "https://github.com/microsoft/intelligent-terminal/releases/tag/v0.3.3301",
+    "topics": [
+      "acp",
+      "agent",
+      "agent-client-protocol",
+      "agentic-ai",
+      "ai",
+      "cli",
+      "command-line",
+      "console",
+      "copilot",
+      "terminal",
+      "windows",
+      "windows-terminal"
+    ],
+    "category": "Developer",
+    "score": 76.432,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/microsoft/intelligent-terminal/main/images/intelligent-terminal-logo.png",
+    "copy": {
+      "en": {
+        "title": "intelligent-terminal Download & Desktop Guide | NEXDO",
+        "meta_description": "Download intelligent-terminal, an experimental Windows Terminal fork with native agent integration. Review requirements, installation steps, and constraints.",
+        "keyword": "intelligent-terminal download",
+        "summary": "intelligent-terminal is an experimental fork of Windows Terminal that features native agent integration directly in your command line. It supports various agent CLIs including GitHub Copilot, Claude, and local models through compatible agents. The software retains standard Windows Terminal capabilities such as tabs, profiles, themes, and custom keyboard shortcuts.",
+        "benefits": "Integrates an agent pane with context on your shell output without requiring copy-pasting. Allows you to review and explicitly approve, copy, or dismiss agent-suggested commands before execution.",
+        "install": "Install via the Microsoft Store for automatic updates or run winget install --id Microsoft.IntelligentTerminal -e in PowerShell. The application requires Windows 10 version 2004 (build 19041) or later and a supported agent CLI.",
+        "limitations": "Requires a supported agent CLI, and account, subscription, or API-key requirements depend on your chosen agent and model provider. PowerShell execution policy restrictions may block shell initialization unless configured."
+      },
+      "fr": {
+        "title": "intelligent-terminal Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez intelligent-terminal, un fork expérimental de Windows Terminal avec intégration d'agents natifs. Consultez les prérequis et l'installation.",
+        "keyword": "intelligent-terminal télécharger",
+        "summary": "intelligent-terminal est un fork expérimental de Windows Terminal intégrant nativement des agents directement dans la ligne de commande. Il prend en charge plusieurs CLI d'agents et conserve les fonctionnalités classiques telles que les onglets, les profils et les thèmes. L'outil fournit un panneau d'agent contextuel pour interagir avec le terminal.",
+        "benefits": "Fournit un panneau d'agent doté du contexte de la sortie de votre coque sans copier-coller manuel. Permet d'approuver explicitement, de copier ou de rejeter les commandes suggérées par l'agent.",
+        "install": "Installez l'application via le Microsoft Store ou exécutez winget install --id Microsoft.IntelligentTerminal -e dans PowerShell. L'application nécessite Windows 10 2004 (19041) ou version ultérieure ainsi qu'une CLI d'agent compatible.",
+        "limitations": "Nécessite une CLI d'agent prise en charge, avec des abonnements ou clés API selon le fournisseur. Des restrictions de politique d'exécution PowerShell peuvent nécessiter un ajustement."
+      },
+      "ar": {
+        "title": "intelligent-terminal تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل intelligent-terminal، وهو إصدار معدل من Windows Terminal مع تكامل الوكيل الأصلي. تعرف على المتطلبات والخطوات والقيود.",
+        "keyword": "تنزيل intelligent-terminal",
+        "summary": "intelligent-terminal هو إصدار تجريبي معدل من Windows Terminal يشتمل على تكامل الوكيل الأصلي مباشرة في سطر الأوامر الخاص بك. يدعم البرنامج واجهات سطر أوامر الوكلاء المختلفة مع الاحتفاظ بالميزات الأساسية مثل علامات التبويب والملفات الشخصية والسمات. يعرض البرنامج لوحة وكيل لتوفير المساعدة السياقية لمدخلات ومخرجات الصدفة.",
+        "benefits": "يوفر لوحة وكيل قادرة على قراءة سياق مخرجات الصدفة دون الحاجة لنسخ ولصق النصوص. يتيح لك مراجعة واعتماد أو نسخ أو رفض الأوامر المقترحة من قبل الوكيل صراحةً قبل تشغيلها.",
+        "install": "قم بالتثبيت عبر متجر Microsoft للحصول على التحديثات التلقائية أو استخدم أمر winget install --id Microsoft.IntelligentTerminal -e في PowerShell. يتطلب التطبيق نظام Windows 10 2004 (19041) أو أحدث بالإضافة إلى واجهة سطر أوامر وكيل مدعومة.",
+        "limitations": "يتطلب واجهة سطر أوامر وكيل مدعومة، وتعتمد متطلبات الحساب أو الاشتراك أو مفتاح API على المزود الخاص بك. قد تتعارض سياسات تنفيذ PowerShell مع تهيئة الصدفة ما لم يتم تعديلها."
+      }
+    }
+  },
+  {
+    "id": "unkn0wn-root/resterm",
+    "slug": "resterm",
+    "name": "resterm",
+    "description": "Terminal API client for HTTP, GraphQL, gRPC, WebSocket and SSE. Plain .http files you can diff and version, with scripted tests, workflows, mocks, recorder, and a CLI runner.",
+    "stars": 2016,
+    "last_release": "2026-12-02T12:11:38Z",
+    "last_push": "2026-12-02T11:49:01Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "resterm_Windows_arm64.exe",
+      "resterm_Windows_x86_64.exe"
+    ],
+    "repo_url": "https://github.com/unkn0wn-root/resterm",
+    "release_url": "https://github.com/unkn0wn-root/resterm/releases/tag/v1.18.3",
+    "topics": [
+      "api-client",
+      "api-testing",
+      "api-testing-tool",
+      "api-testing-tools",
+      "cli",
+      "go",
+      "graphql",
+      "grpc",
+      "http-client",
+      "kubernetes",
+      "mock-server",
+      "openapi",
+      "rest",
+      "rest-api",
+      "rest-client",
+      "sse",
+      "ssh-tunnel",
+      "terminal",
+      "tui",
+      "websocket"
+    ],
+    "category": "Developer",
+    "score": 75.654,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/unkn0wn-root/resterm/main/_media/resterm_logo.png",
+    "copy": {
+      "en": {
+        "title": "resterm Download & Desktop Guide | NEXDO",
+        "meta_description": "Download resterm for Windows. Terminal API client for HTTP, GraphQL, gRPC, WebSocket and SSE using plain text files.",
+        "keyword": "resterm desktop client",
+        "summary": "resterm is a terminal API client designed for HTTP, GraphQL, gRPC, WebSocket, and Server-Sent Events. It treats plain text .http files as the interface, enabling version control, diffing, scripted tests, and local mocking. The application operates without requiring an account or transmitting telemetry.",
+        "benefits": "Supports multiple protocols including gRPC with reflection and streaming, alongside built-in SSH tunneling and Kubernetes port-forwarding. Integrates request capture, assertion tools, and workflow chaining directly inside a terminal user interface with Vim motions.",
+        "install": "Download the appropriate prebuilt binary for Windows x86_64 or arm64 from the official GitHub releases page. Alternatively, use PowerShell to execute the installation script via irm https://resterm.app/install.ps1 iex.",
+        "limitations": "The software lacks built-in AI features and an MCP server. Windows compatibility is restricted to available architecture binaries."
+      },
+      "fr": {
+        "title": "resterm Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez resterm pour Windows. Client API en terminal pour HTTP, GraphQL, gRPC, WebSocket et SSE via des fichiers texte.",
+        "keyword": "client API terminal resterm",
+        "summary": "resterm est un client API en terminal pour HTTP, GraphQL, gRPC, WebSocket et SSE utilisant des fichiers texte .http. Il permet le suivi de version, les tests scriptés, les environnements et la création de mocks locaux. L'outil fonctionne sans compte utilisateur ni télémétrie.",
+        "benefits": "Prend en charge divers protocoles avec des capacités de traçage temporel, de profilage et de chaînage de requêtes par flux de travail. Permet d'ouvrir des tunnels SSH et des transferts de ports Kubernetes directement depuis l'interface.",
+        "install": "Téléchargez le binaire précompilé pour Windows x86_64 ou arm64 depuis la page officielle des versions GitHub. Vous pouvez également exécuter le script d'installation PowerShell fourni sur le site officiel.",
+        "limitations": "Ne comprend pas de serveur MCP ni de fonctionnalités d'intelligence artificielle intégrées."
+      },
+      "ar": {
+        "title": "تحميل برنامج resterm ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل resterm لنظام ويندوز. عميل واجهة برمجة تطبيقات عبر الطرفية يدعم بروتوكولات HTTP و GraphQL و gRPC و WebSocket.",
+        "keyword": "برنامج resterm للطرفية",
+        "summary": "برنامج resterm هو عميل واجهة برمجة تطبيقات عبر الطرفية يتعامل مع بروتوكولات HTTP و GraphQL و gRPC و WebSocket و SSE. يعتمد على ملفات نصية بسيطة بصيغة .http لدعم التحكم في الإصدارات وإجراء الاختبارات وإنشاء الخوادم الوهمية المحلية. يعمل التطبيق بدون الحاجة إلى حساب أو إرسال بيانات القياس عن بعد.",
+        "benefits": "يدعم البروتوكولات المتعددة مع إمكانيات تتبع المسار الشخصي، التوصيل عبر أنفاق SSH، وإعادة توجيه منافذ كوربريتس. يوفر واجهة مستخدم تعتمد على الطرفية مع دعم لاختصارات محرر النصوص Vim.",
+        "install": "قم بتنزيل الملف الثنائي المخصص لأنظمة ويندوز من صفحة الإصدارات الرسمية على جيثب. بدلاً من ذلك، استخدم أمر باورشل الرسمي لتشغيل سكريبت التثبيت.",
+        "limitations": "يفتقر التطبيق إلى خادم MCP مدمج وميزات الذكاء الاصطناعي."
+      }
+    }
+  },
+  {
+    "id": "limecloud/lime",
+    "slug": "lime",
+    "name": "lime",
+    "description": "Full-stack AI agent for coding, files, terminals, tools, research, content, multimodal work, and multi-agent workflows.",
+    "stars": 1498,
+    "last_release": "2026-12-03T04:35:19Z",
+    "last_push": "2026-12-03T03:00:20Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "Lime-1.180.1.Setup.exe",
+      "macos-arm64-Lime-1.180.1.dmg",
+      "macos-x64-Lime-1.180.1.dmg"
+    ],
+    "repo_url": "https://github.com/limecloud/lime",
+    "release_url": "https://github.com/limecloud/lime/releases/tag/v1.180.1",
+    "topics": [
+      "agent",
+      "agent-collaboration",
+      "agent-harness",
+      "agentic-ai",
+      "ai",
+      "codex",
+      "codex-cli",
+      "content-creation",
+      "creators",
+      "deepseek",
+      "desktop-app",
+      "knowledge-base",
+      "mcp",
+      "personal-agent",
+      "research-tool",
+      "skills",
+      "workflow"
+    ],
+    "category": "Developer",
+    "score": 74.956,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/limecloud/lime/main/docs/images/brand/lime-agent-hero.webp",
+    "copy": {
+      "en": {
+        "title": "lime Download & Desktop Guide | NEXDO",
+        "meta_description": "Download lime, an open-source full-stack AI agent for coding, files, terminals, and research. Review desktop installation steps, license, and constraints.",
+        "keyword": "lime desktop download",
+        "summary": "Lime is an open-source full-stack AI agent designed for desktop and CLI environments to assist with coding, file management, terminal commands, and research. Users can assign goals, configure boundaries, and inspect tool outputs or file modifications directly. Model and media capabilities depend on the chosen third-party provider and tools.",
+        "benefits": "Enables automated assistance for coding, research, and file organization with inspectable results. Keeps project files, history, and configuration local by default.",
+        "install": "Download the macOS or Windows installer directly from the official GitHub releases page or the lime download portal. Follow the on-screen prompts to complete the desktop application setup.",
+        "limitations": "Lime does not supply AI models, so you must configure your own provider, model, and credentials. Content needed for remote models or external tools is sent to your selected service."
+      },
+      "fr": {
+        "title": "lime Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez lime, un agent IA open-source complet pour le code, les fichiers et la recherche. Consultez les étapes d'installation et les contraintes.",
+        "keyword": "lime telecharger bureau",
+        "summary": "Lime est un agent IA open-source complet pour bureau et CLI, conçu pour aider dans le codage, la gestion de fichiers, les commandes de terminal et la recherche. Les utilisateurs peuvent attribuer des objectifs, définir des limites et inspecter directement les résultats des outils ou les modifications de fichiers. Les capacités des modèles dépendent du fournisseur tiers configuré.",
+        "benefits": "Offre une assistance automatisée pour le code, la recherche et l'organisation des fichiers avec des résultats inspectables. Conserve les fichiers de projet, l'historique et la configuration locaux par défaut.",
+        "install": "Téléchargez le programme d'installation pour macOS ou Windows depuis la page officielle des versions GitHub ou le portail de téléchargement. Suivez les instructions à l'écran pour finaliser la configuration sur le bureau.",
+        "limitations": "Lime ne fournit pas de modèles d'IA, vous devez donc configurer votre propre fournisseur et vos identifiants. Le contenu nécessaire pour les modèles distants est envoyé au service sélectionné."
+      },
+      "ar": {
+        "title": "تحميل برنامج lime ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل lime، وهو وكيل ذكاء اصطناعي مفتوح المصدر للترميز والملفات والأبحاث. مراجعة خطوات التثبيت على سطح المكتب والترخيص والقيود.",
+        "keyword": "تنزيل برنامج lime سطح المكتب",
+        "summary": "برنامج Lime هو وكيل ذكاء اصطناعي مفتوح المصدر متكامل لسطح المكتب وواجهة سطر الأوامر لمساعدتك في البرمجة وإدارة الملفات وأوامر الطرفية والأبحاث. يمكن للمستخدمين تعيين الأهداف والحدود وفحص نتائج الأدوات أو تعديلات الملفات مباشرة. تعتمد إمكانيات النماذج والوسائط على مزود الخدمة الخارجي والأدوات التي تكوّنها.",
+        "benefits": "يوفر مساعدة تلقائية للبرمجة والأبحاث وتنظيم الملفات مع نتائج قابلة للفحص. يحفظ ملفات المشروع والسجل والإعدادات محلياً بشكل افتراضي.",
+        "install": "قم بتنزيل مثبت نظام macOS أو Windows مباشرة من صفحة إصدارات GitHub الرسمية أو بوابة التنزيل. اتبع الإرشادات الظاهرة على الشاشة لإكمال تثبيت تطبيق سطح المكتب.",
+        "limitations": "لا يوفر برنامج Lime نماذج الذكاء الاصطناعي بنفسه، لذا يجب عليك تكوين المزود والنموذج وبيانات الاعتماد الخاصة بك. يتم إرسال المحتوى اللازم للنماذج البعيدة إلى الخدمة التي تختارها."
+      }
+    }
+  },
+  {
+    "id": "spr-networks/super",
+    "slug": "super",
+    "name": "super",
+    "description": "One wifi password per device. Ad Blocking & Privacy Blocklists. Policy Based Network Access",
+    "stars": 912,
+    "last_release": "2026-12-02T20:18:40Z",
+    "last_push": "2026-12-02T20:38:44Z",
+    "license": "BSD-3-Clause",
+    "assets": [
+      "spr-krun-runtime_1.19.7+crun1.30.1+spr3_arm64.deb"
+    ],
+    "repo_url": "https://github.com/spr-networks/super",
+    "release_url": "https://github.com/spr-networks/super/releases/tag/v1.3.6",
+    "topics": [
+      "adblock",
+      "agent-isolation",
+      "alerting",
+      "coredns",
+      "golang",
+      "homelab",
+      "internet-filtering",
+      "kvm-server",
+      "nftables",
+      "parental-control",
+      "router",
+      "security",
+      "security-tools",
+      "self-hosted",
+      "vpn",
+      "wifi",
+      "wifi-security",
+      "wireguard"
+    ],
+    "category": "Security",
+    "score": 73.12,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/spr-networks/super/main/frontend/ios/spr/Images.xcassets/AppIcon.appiconset/logo.png",
+    "copy": {
+      "en": {
+        "title": "super Download & Desktop Guide | NEXDO",
+        "meta_description": "Download super for network security management. Access micro-segmented networking, per-device passwords, ad blocking, and policy routing from the official repo.",
+        "keyword": "super network security",
+        "summary": "super is a secure programmable router software designed to create micro-segmented networks with isolated /30 subnets per device. It provides policy-based network access, per-device WiFi passphrases, and custom DNS ad-blocking capabilities. The platform includes a React user interface and an API plugin system for extended functionality.",
+        "benefits": "Enforces strict device isolation and zero-trust network access with unique passphrases per device. Offers advanced networking controls including WireGuard VPN, multi-WAN load balancing, and per-device DNS rules.",
+        "install": "Retrieve the official release assets directly from the repository releases page on GitHub. Review the documentation for building from source and deploying via Docker containers.",
+        "limitations": "Some features require a paid subscription known as SPR PLUS. Hardware compatibility and exact system prerequisites depend on the target Linux environment and container setup."
+      },
+      "fr": {
+        "title": "super Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez super pour la gestion de la sécurité réseau. Accédez au routage par politique, aux mots de passe par appareil et au blocage publicitaire officiel.",
+        "keyword": "super sécurité réseau",
+        "summary": "super est un logiciel de routeur programmable sécurisé conçu pour créer des réseaux micro-segmentés avec des sous-réseaux isolés par appareil. Il prend en charge l'accès réseau basé sur des politiques, des mots de passe WiFi individuels et des listes de blocage publicitaire DNS. La plateforme intègre une interface utilisateur React et un système de plugins via API.",
+        "benefits": "Assure une isolation stricte des appareils et un accès réseau de type zéro confiance avec des mots de passe uniques. Propose des contrôles réseau avancés incluant un VPN WireGuard, l'équilibrage de charge multi-WAN et des règles DNS dédiées.",
+        "install": "Téléchargez les fichiers de la version officielle directement depuis la page des versions du dépôt GitHub. Consultez la documentation pour compiler le code source et lancer les conteneurs Docker.",
+        "limitations": "Certaines fonctionnalités font partie d'un abonnement payant nommé SPR PLUS. La compatibilité matérielle exacte dépend de l'environnement Linux cible et de la configuration des conteneurs."
+      },
+      "ar": {
+        "title": "super تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل super لإدارة أمان الشبكة. احصل على شبكات مجزأة، وكلمات مرور لكل جهاز، وحجب الإعلانات، وتوجيه السياسات من المستودع الرسمي.",
+        "keyword": "super أمان الشبكة",
+        "summary": "برنامج super هو موجه شبكة آمن وقابل للبرمجة مصمم لإنشاء شبكات مجزأة بدقة مع شبكات فرعية معزولة لكل جهاز. يوفر وصولاً للشبكة قائمًا على السياسات، وكلمات مرور WiFi لكل جهاز على حدة، وإمكانيات حجب الإعلانات عبر DNS. تتضمن المنصة واجهة مستخدم تعتمد على React ونظام الملحقات عبر واجهة برمجة التطبيقات.",
+        "benefits": "يفرض عزلاً صارماً للأجهزة ووصولاً للشبكة بمعايير الثقة المعدومة باستخدام عبارات مرور فريدة لكل جهاز. يتيح تحكمًا متقدمًا في الشبكات بما في ذلك شبكة افتراضية خاصّة WireGuard وتوزيع الأحمال متعدد WAN.",
+        "install": "قم بتنزيل أصول الإصدار الرسمي مباشرة من صفحة الإصدارات في مستودع GitHub. راجع وثائق المستودع لبناء البرنامج من الصفر والتشغيل عبر حاويات Docker.",
+        "limitations": "بعض الميزات جزء من اشتراك مدفوع يُعرف باسم SPR PLUS. تختلف متطلبات الأجهزة والتوافق الدقيق وفقًا لبيئة لينكس المستهدفة."
+      }
+    }
+  },
+  {
+    "id": "nowledge-co/con-terminal",
+    "slug": "con-terminal",
+    "name": "con-terminal",
+    "description": "The Native Terminal Emulator with a builtin AI Harness",
+    "stars": 651,
+    "last_release": "2026-12-03T02:53:51Z",
+    "last_push": "2026-12-03T02:53:55Z",
+    "license": "MIT",
+    "assets": [
+      "con-Beta-0.1.0-beta.195-macos-arm64.dmg",
+      "con-Beta-0.1.0-beta.195-macos-x86_64.dmg"
+    ],
+    "repo_url": "https://github.com/nowledge-co/con-terminal",
+    "release_url": "https://github.com/nowledge-co/con-terminal/releases/tag/v0.1.0-beta.195",
+    "topics": [
+      "agent",
+      "libghostty",
+      "rust",
+      "skills",
+      "terminal",
+      "workflow"
+    ],
+    "category": "Developer",
+    "score": 72.263,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/nowledge-co/con-terminal/main/assets/app-icons/con-raccoon-tail-A6.png",
+    "copy": {
+      "en": {
+        "title": "con-terminal Download & Desktop Guide | NEXDO",
+        "meta_description": "Download con-terminal, an open-source, GPU-accelerated terminal emulator with a built-in AI harness for macOS. View installation steps and requirements.",
+        "keyword": "con-terminal",
+        "summary": "con-terminal is a native, open-source, and GPU-accelerated terminal emulator designed specifically for terminal-first users, SSH, tmux, and agent-native workflows. It integrates a built-in AI harness to provide selective assistance without disrupting traditional workflows. Distributed under the MIT license, it is developed for macOS with early previews tracked for other operating systems.",
+        "benefits": "Provides a GPU-accelerated, terminal-first environment optimized for SSH and tmux users. Integrates an optional built-in AI harness for agent-native workflows.",
+        "install": "Download the appropriate disk image asset such as con-Beta-0.1.0-beta.195-macos-arm64.dmg or con-Beta-0.1.0-beta.195-macos-x86_64.dmg directly from the official GitHub releases repository. Mount the downloaded DMG file on your macOS system to complete the installation.",
+        "limitations": "macOS versions are currently in beta, while Windows and Linux builds remain in early tracking or preview stages."
+      },
+      "fr": {
+        "title": "con-terminal Télécharger et Guide | NEXDO",
+        "meta_description": "Téléchargez con-terminal, un émulateur de terminal open-source accéléré par GPU avec une IA intégrée pour macOS. Consultez les étapes d'installation.",
+        "keyword": "con-terminal",
+        "summary": "con-terminal est un émulateur de terminal natif, open-source et accéléré par GPU, conçu pour les utilisateurs privilégiant le terminal, SSH, tmux et les flux de travail agent-natifs. Il intègre un module d'intelligence artificielle pour offrir une assistance ciblée. Distribué sous licence MIT, il cible macOS tandis que d'autres OS sont en phase de suivi.",
+        "benefits": "Offre un environnement accéléré par GPU optimisé pour SSH et tmux. Intègre une assistance IA optionnelle pour les flux de travail orientés agents.",
+        "install": "Téléchargez l'image disque correspondante, telle que con-Beta-0.1.0-beta.195-macos-arm64.dmg ou con-Beta-0.1.0-beta.195-macos-x86_64.dmg, depuis le dépôt officiel des versions GitHub. Montez ensuite le fichier DMG téléchargé sur votre système macOS pour procéder à l'installation.",
+        "limitations": "Les versions pour macOS sont actuellement en phase bêta, et les déclinaisons pour Windows et Linux sont au stade de prévisualisation."
+      },
+      "ar": {
+        "title": "تنزيل con-terminal ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل con-terminal، وهو محاكي طرفي مفتوح المصدر معزز لوحدات معالجة الرسومات ويضم ذكاءً اصطناعياً لنظام macOS. تعرف على خطوات التثبيت.",
+        "keyword": "con-terminal",
+        "summary": "con-terminal هو محاكي طرفي أصلي ومفتوح المصدر معزز بوحدة معالجة الرسومات، مصمم للمستخدمين الذين يفضلون واجهة الأوامر الطرفية، وSSH، وtmux، وسير العمل المعتمد على الوكلاء. يدمج تسخير الذكاء الاصطناعي المدمج لتقديم مساعدة انتقائية دون تعطيل المهام التقليدية. يتم توزيعه تحت رخصة MIT ويستهدف نظام macOS مع وجود تتبع لإصدارات أنظمة أخرى.",
+        "benefits": "يوفر بيئة طرفية معززة لوحدات معالجة الرسومات ومמוثلة خصيصاً لمستخدمي SSH وtmux. يدمج أداة ذكاء اصطناعي اختيارية لسير العمل الموجه للوكلاء.",
+        "install": "قم بتنزيل ملف صورة القرص المناسب مثل con-Beta-0.1.0-beta.195-macos-arm64.dmg أو con-Beta-0.1.0-beta.195-macos-x86_64.dmg مباشرة من مستودع الإصدارات الرسمية على GitHub. ثم قم بتثبيت ملف DMG الذي تم تنزيله على نظام macOS الخاص بك لإتمام العملية.",
+        "limitations": "إصدارات نظام macOS لا تزال في مرحلة التجربة، بينما لا تزال إصدارات Windows وLinux في مراحل المعاينة المبكرة."
+      }
+    }
+  },
+  {
+    "id": "xichan96/dinotty",
+    "slug": "dinotty",
+    "name": "dinotty",
+    "description": "Multi-device terminal server for AI coding agents. Server-side VTE, session persistence, file browser, web preview, plugin system. Self-hosted.",
+    "stars": 741,
+    "last_release": "2026-12-03T05:24:34Z",
+    "last_push": "2026-12-03T05:44:41Z",
+    "license": "MIT",
+    "assets": [
+      "dinotty-server_0.32.3-1_amd64.deb",
+      "dinotty-server_0.32.3-1_arm64.deb",
+      "Dinotty_0.32.3_aarch64.AppImage",
+      "Dinotty_0.32.3_aarch64.dmg",
+      "Dinotty_0.32.3_amd64.AppImage",
+      "Dinotty_0.32.3_amd64.deb",
+      "Dinotty_0.32.3_arm64.deb",
+      "Dinotty_0.32.3_x64-portable.exe"
+    ],
+    "repo_url": "https://github.com/xichan96/dinotty",
+    "release_url": "https://github.com/xichan96/dinotty/releases/tag/v0.32.3",
+    "topics": [
+      "ai-coding",
+      "axum",
+      "claude-code",
+      "codex",
+      "coding-agent",
+      "mobile-coding",
+      "pty",
+      "remote-terminal",
+      "rust",
+      "session-persistence",
+      "terminal",
+      "tmux-alternative",
+      "vue3",
+      "web-terminal",
+      "xterm"
+    ],
+    "category": "Developer",
+    "score": 71.688,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub",
+    "default_branch": "dev",
+    "logo_url": "https://raw.githubusercontent.com/xichan96/dinotty/dev/docs/public/images/logo.png",
+    "copy": {
+      "en": {
+        "title": "dinotty Download & Desktop Guide | NEXDO",
+        "meta_description": "Download dinotty, a self-hosted multi-device terminal server for AI coding agents featuring session persistence, file browsing, and web previews.",
+        "keyword": "dinotty download",
+        "summary": "Dinotty is a self-hosted multi-device terminal server designed specifically for running AI coding agents such as Claude Code, opencode, Codex, and OpenClaw. It provides server-side VTE, persistent sessions that survive disconnects, a built-in file browser, web previews, and a modular pane-based workspace. Users can manage tasks across multiple devices, maintaining continuous terminal sessions from desktop to mobile.",
+        "benefits": "Supports session persistence so your workflow survives disconnections and refreshes across devices. Features a unified pane layout system combining terminals, files, SSH clients, and web previews.",
+        "install": "Obtain the official installer binaries or packages directly from the GitHub releases repository. Choose the correct platform-specific asset such as the AppImage, DEB package, or portable executable for your system.",
+        "limitations": "Requires self-hosting setup and configuration. Hardware and system compatibility details beyond the provided asset list are unknown."
+      },
+      "fr": {
+        "title": "dinotty Télécharger et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez dinotty, un serveur de terminal multiplateforme auto-hébergé pour agents de codage IA avec persistance de session et explorateur de fichiers.",
+        "keyword": "télécharger dinotty",
+        "summary": "Dinotty est un serveur de terminal auto-hébergé conçu pour exécuter des agents de codage IA comme Claude Code, opencode, Codex et OpenClaw. Il offre une émulation VTE côté serveur, la persistance des sessions en cas de déconnexion, un explorateur de fichiers intégré et des aperçus web. L'interface utilise un système de panneaux modulaires permettant de personnaliser l'espace de travail sur différents appareils.",
+        "benefits": "Assure la persistance des sessions pour reprendre le travail après des déconnexions sur n'importe quel appareil. Intègre un gestionnaire de fichiers, un client SSH et un système de disposition unifié en panneaux.",
+        "install": "Récupérez les binaires ou paquets d'installation officiels depuis le dépôt des versions sur GitHub. Sélectionnez l'actif compatible avec votre système d'exploitation, tel que l'exécutable portable, le paquet DEB ou l'AppImage.",
+        "limitations": "Nécessite une configuration d'auto-hébergement. Les exigences matérielles exactes et la compatibilité détaillée non listées sont inconnues."
+      },
+      "ar": {
+        "title": "dinotty تحميل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل dinotty، خادم محطة طرفية متعدد الأجهزة ذاتي الاستضافة لوكلاء البرمجة الذكاء الاصطناعي مع استمرارية الجلسات واستعراض الملفات.",
+        "keyword": "تحميل dinotty",
+        "summary": "ديسوتي هو خادم محطة طرفية ذاتي الاستضافة مصمم خصيصاً لتشغيل وكلاء البرمجة بالذكاء الاصطناعي مثل Claude Code وopencode وCodex وOpenClaw. يوفر محاكاة طرفية من جهة الخادم، واستمرارية للجلسات تتجاوز حالات قطع الاتصال، ومتصفح ملفات مدمج، ومعاينات عبر الويب. يتيح نظام اللوحات الموحد للمستخدمين سحب وترتيب النوافذ لإنشاء مساحة عمل مخصصة عبر الأجهزة.",
+        "benefits": "يدعم استمرارية الجلسات لضمان عدم فقدان العمل عند انقطاع الاتصال وتحديث الصفحات. يجمع بين النوافذ الطرفية ومتصفح الملفات ومعاينات الويب في واجهة مرنة وقابلة للتخصيص.",
+        "install": "احصل على الحزم أو الملفات الثنائية الرسمية مباشرة من مستودع الإصدارات على منصة جيت هب. اختر الأصول المناسبة لنظام تشغيلك مثل حزمة DEB أو ملف AppImage أو التنفيذي المحمول.",
+        "limitations": "يتطلب إعدادات استضافة ذاتية للتشغيل. متطلبات الأجهزة والتوافق بخلاف المذكور في القائمة غير معروفة."
+      }
+    }
+  },
+  {
+    "id": "0xErwin1/dbflux",
+    "slug": "dbflux",
+    "name": "dbflux",
+    "description": "A fast, keyboard-first database client built with Rust and GPUI.",
+    "stars": 616,
+    "last_release": "2026-12-02T23:31:35Z",
+    "last_push": "2026-12-03T03:08:52Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "dbflux-0.12.0-1.aarch64.rpm",
+      "dbflux-0.12.0-1.x86_64.rpm",
+      "dbflux-aarch64.AppImage",
+      "dbflux-linux-amd64.deb",
+      "dbflux-linux-amd64.rpm",
+      "dbflux-linux-arm64.deb",
+      "dbflux-linux-arm64.rpm",
+      "dbflux-macos-amd64.dmg"
+    ],
+    "repo_url": "https://github.com/0xErwin1/dbflux",
+    "release_url": "https://github.com/0xErwin1/dbflux/releases/tag/v0.12.0",
+    "topics": [
+      "aws",
+      "beekeeper-alternative",
+      "cross-platform",
+      "database",
+      "database-client",
+      "db",
+      "dbeaver-alternative",
+      "developer-tools",
+      "dynamodb",
+      "gpui",
+      "mongodb",
+      "mssql",
+      "mysql",
+      "nosql",
+      "postgresql",
+      "redis",
+      "redis-client",
+      "rust",
+      "s3",
+      "sql"
+    ],
+    "category": "Developer",
+    "score": 70.525,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/0xErwin1/dbflux/main/resources/icon.png",
+    "copy": {
+      "en": {
+        "title": "dbflux Download & Desktop Guide | NEXDO",
+        "meta_description": "Download dbflux, an open-source, keyboard-first desktop database client built with Rust and GPUI supporting relational and non-relational databases.",
+        "keyword": "dbflux desktop client",
+        "summary": "dbflux is an extensible, keyboard-first database client built with Rust and GPUI, designed for relational and non-relational databases. It provides built-in drivers and external driver integration over RPC to manage data platforms efficiently. Users can execute queries, inspect metrics, and navigate workspaces primarily through keyboard workflows.",
+        "benefits": "Provides built-in drivers for multiple relational and non-relational databases like PostgreSQL, MySQL, SQLite, and MongoDB. Features an extensible architecture supporting external drivers over RPC and an embedded Lua runtime for hooks.",
+        "install": "Download the appropriate package or installer from the official GitHub releases page or use Homebrew on macOS and Linux with brew install --cask 0xErwin1/dbflux/dbflux. Linux users can also use the install script via curl and bash.",
+        "limitations": "Operating system Gatekeeper or SmartScreen warnings may appear when installing unsigned builds on macOS and Windows. Specific setup is required for advanced features like SSH tunnels, proxies, and AWS SSO connections."
+      },
+      "fr": {
+        "title": "Télécharger dbflux & Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez dbflux, un client de base de données de bureau open-source axé sur le clavier développé en Rust et GPUI pour diverses bases de données.",
+        "keyword": "client de base de données dbflux",
+        "summary": "dbflux est un client de base de données de bureau extensible et orienté clavier, conçu avec Rust et GPUI pour gérer des systèmes relationnels et non relationnels. Il intègre des pilotes natifs et permet l'intégration de pilotes externes via RPC. L'application se concentre sur les performances et des flux de travail optimisés pour le clavier.",
+        "benefits": "Prend en charge divers moteurs de bases de données incluant PostgreSQL, MySQL, SQLite, MongoDB et Redis. Intègre un environnement d'exécution Lua pour les scripts et des outils d'audit.",
+        "install": "Téléchargez le paquet depuis la page officielle des versions sur GitHub ou utilisez Homebrew sur macOS et Linux via la commande brew install --cask 0xErwin1/dbflux/dbflux. Les utilisateurs Linux peuvent également exécuter le script d'installation via curl et bash.",
+        "limitations": "Des avertissements de sécurité du système d'exploitation peuvent s'afficher lors de l'installation de versions non signées sur macOS et Windows. Des configurations supplémentaires sont nécessaires pour les tunnels SSH ou l'authentification AWS SSO."
+      },
+      "ar": {
+        "title": "تنزيل dbflux ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل dbflux، عميل قواعد بيانات مكتبي مفتوح المصدر يعتمد على لوحة المفاتيح ومبني بلغة Rust و GPUI لإدارة قواعد البيانات المختلفة.",
+        "keyword": "عميل قواعد البيانات dbflux",
+        "summary": "برنامج dbflux هو عميل قواعد بيانات مكتبي قابل-للتوسع ويعتمد على لوحة المفاتيح بشكل أساسي، تم بناؤه باستخدام Rust و GPUI لدعم قواعد البيانات العلائقية وغير العلائقية. يوفر برامج تشغيل مدمجة ويدعم ربط برامج تشغيل خارجية عبر بروتوكول RPC. يركز العميل على الأداء العالي وواجهة مستخدم نظيفة وسير عمل مخصص للوحة المفاتيح.",
+        "benefits": "يدعم محركات قواعد بيانات متعددة مثل PostgreSQL و MySQL و SQLite و MongoDB و Redis. يتضمن بيئة تشغيل Lua مضمنة للخطافات ويدعم تصفح المجموعات وإنشاء الاستعلامات.",
+        "install": "قم بتنزيل الحزمة المناسبة من صفحة الإصدارات الرسمية على GitHub أو استخدم مدير الحزم Homebrew على نظامي macOS و لينكس عبر أمر brew install --cask 0xErwin1/dbflux/dbflux. يمكن لمستخدمي لينكس أيضاً استخدام نص التثبيت المتاح عبر curl و bash.",
+        "limitations": "قد تظهر تحذيرات نظام التشغيل عند تثبيت الإصدارات غير الموقعة على نظامي macOS و ويندوز. يتطلب الإعداد المتقدم استخدام أنفاق SSH والخوادم الوسيطة ومصادقة AWS SSO بشكل صحيح."
+      }
+    }
   }
 ]
