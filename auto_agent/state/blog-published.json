@@ -5088,5 +5088,661 @@
       "Micromorts – visualizing your chances of dying doing everyday activities",
       "ATProto's private data protocol is now in beta"
     ]
+  },
+  {
+    "slug": "choosing-the-right-private-ai-chat-app-for-ios-a-practical-comparison-2026-12-03",
+    "date": "2026-12-03",
+    "bucket": "apps",
+    "art": "mobile",
+    "copy": {
+      "en": {
+        "title": "Choosing the Right Private AI Chat App for iOS: A Practical Comparison",
+        "description": "Evaluate SageChat, Heartell, Airgap, PolyChat, and ZeroTwo to find the best AI chat tool for your privacy needs and workflow requirements on iOS.",
+        "keyword": "private AI chat apps for iOS",
+        "intro": "As AI integration becomes standard on mobile devices, users face a choice between convenience-focused aggregators and privacy-first local solutions. This guide examines five distinct iOS applications—SageChat, Heartell, Airgap, PolyChat, and ZeroTwo—to help you determine which architecture best suits your personal or professional needs. We focus on how these tools handle data, model access, and user interaction to provide a clear framework for your selection process.",
+        "sections": [
+          {
+            "heading": "Prioritizing Local Privacy with Airgap and PolyChat",
+            "body": "For users who demand that their data never leaves their device, Airgap and PolyChat represent the most stringent options. Airgap is designed to operate entirely offline, utilizing Apple Intelligence or downloaded open models to ensure that prompts remain local. This is ideal for environments where connectivity is restricted or privacy is the absolute priority. Similarly, PolyChat focuses on the offline experience, positioning itself as a direct response to concerns regarding data harvesting by large technology firms. Both apps prioritize the isolation of your conversations, making them the primary candidates for users who want to avoid cloud-based relays or external server dependencies entirely."
+          },
+          {
+            "heading": "Flexible Model Access with SageChat",
+            "body": "SageChat offers a middle ground for users who want local privacy but also require the power of advanced cloud-based models. It allows for on-device chat while simultaneously supporting the integration of your own API keys for services like OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, and Z.ai. Because you provide your own keys, the providers bill you directly without app-level markups. This architecture is particularly useful for power users who want to compare different models side-by-side while maintaining control over their credentials and billing, ensuring that keys stay strictly on the device."
+          },
+          {
+            "heading": "The Companion Experience with Heartell",
+            "body": "Heartell shifts the focus from utility-based AI to a more relational, companion-oriented experience. Unlike the other tools in this list, which emphasize raw model access or privacy-first infrastructure, Heartell is built around named personas like Sofia or Eddie. It is designed to remember past interactions, creating a sense of continuity that is absent in standard chat interfaces. This tool is best suited for users seeking a conversational partner rather than a productivity engine. It encourages a trial-first approach, allowing users to engage in real conversations before committing to a subscription model."
+          },
+          {
+            "heading": "Unified Productivity with ZeroTwo",
+            "body": "ZeroTwo is positioned as a comprehensive workspace that aggregates multiple AI models and agents into a single interface. Its primary value proposition is the consolidation of workflows, allowing users to switch between models instantly and sync chats and files across devices. This is the most suitable choice for professionals who are currently managing multiple AI subscriptions and wish to streamline their digital environment. By unifying these capabilities, ZeroTwo aims to replace fragmented toolsets with a single, cohesive workspace, though it relies on a more cloud-integrated approach compared to the offline-first alternatives."
+          },
+          {
+            "heading": "Selection Methodology and Trade-offs",
+            "body": "Selecting the right tool requires balancing your need for privacy against your requirement for model capability. If your priority is absolute data sovereignty, Airgap and PolyChat are the logical choices due to their offline-first design. If you need to leverage high-end cloud models while keeping your own API keys secure, SageChat provides the necessary flexibility. For those seeking a social or memory-based interaction, Heartell is the clear outlier. Finally, if your goal is to consolidate various AI workflows into one professional hub, ZeroTwo offers the most robust feature set for productivity. Always verify the current model support for each app, as local model compatibility can change with iOS updates."
+          }
+        ],
+        "conclusion": "Whether you prioritize offline privacy, API-driven flexibility, or unified productivity, these five apps provide distinct paths for integrating AI into your daily iOS routine.",
+        "hero_alt": "Abstract illustration of a digital interface with interconnected nodes representing AI privacy and connectivity.",
+        "mid_alt": "A diagram showing the five apps: SageChat, Heartell, Airgap, PolyChat, and ZeroTwo categorized by their primary focus.",
+        "category": "Apps"
+      },
+      "fr": {
+        "title": "Choisir la bonne application de chat IA privée pour iOS : Comparaison pratique",
+        "description": "Évaluez SageChat, Heartell, Airgap, PolyChat et ZeroTwo pour trouver le meilleur outil de chat IA pour vos besoins de confidentialité et votre flux de travail.",
+        "keyword": "applications de chat IA privées pour iOS",
+        "intro": "Alors que l'intégration de l'IA devient standard sur les appareils mobiles, les utilisateurs doivent choisir entre des agrégateurs axés sur la commodité et des solutions locales axées sur la confidentialité. Ce guide examine cinq applications iOS distinctes pour vous aider à déterminer quelle architecture correspond le mieux à vos besoins personnels ou professionnels. Nous nous concentrons sur la manière dont ces outils gèrent les données et l'accès aux modèles pour fournir un cadre de sélection clair.",
+        "sections": [
+          {
+            "heading": "Priorité à la confidentialité locale avec Airgap et PolyChat",
+            "body": "Pour les utilisateurs qui exigent que leurs données ne quittent jamais leur appareil, Airgap et PolyChat représentent les options les plus strictes. Airgap est conçu pour fonctionner entièrement hors ligne, en utilisant Apple Intelligence ou des modèles ouverts téléchargés pour garantir que les invites restent locales. C'est idéal pour les environnements où la connectivité est restreinte. De même, PolyChat se concentre sur l'expérience hors ligne, se positionnant comme une réponse directe aux préoccupations concernant la collecte de données par les grandes entreprises technologiques. Les deux applications privilégient l'isolement de vos conversations."
+          },
+          {
+            "heading": "Accès flexible aux modèles avec SageChat",
+            "body": "SageChat offre un juste milieu pour les utilisateurs qui souhaitent une confidentialité locale mais ont également besoin de la puissance des modèles basés sur le cloud. Il permet le chat sur l'appareil tout en prenant en charge l'intégration de vos propres clés API pour des services comme OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot et Z.ai. Comme vous fournissez vos propres clés, les fournisseurs vous facturent directement sans majoration. Cette architecture est particulièrement utile pour les utilisateurs avancés qui souhaitent comparer différents modèles tout en gardant le contrôle sur leurs identifiants."
+          },
+          {
+            "heading": "L'expérience compagnon avec Heartell",
+            "body": "Heartell déplace l'accent de l'IA utilitaire vers une expérience plus relationnelle. Contrairement aux autres outils de cette liste, qui mettent l'accent sur l'accès aux modèles ou l'infrastructure, Heartell est construit autour de personnages nommés comme Sofia ou Eddie. Il est conçu pour se souvenir des interactions passées, créant un sentiment de continuité absent des interfaces de chat standard. Cet outil est mieux adapté aux utilisateurs recherchant un partenaire de conversation plutôt qu'un moteur de productivité. Il encourage une approche d'essai avant de s'abonner."
+          },
+          {
+            "heading": "Productivité unifiée avec ZeroTwo",
+            "body": "ZeroTwo est positionné comme un espace de travail complet qui agrège plusieurs modèles et agents d'IA dans une seule interface. Sa principale proposition de valeur est la consolidation des flux de travail, permettant aux utilisateurs de basculer instantanément entre les modèles et de synchroniser les chats et les fichiers entre les appareils. C'est le choix le plus approprié pour les professionnels qui gèrent actuellement plusieurs abonnements IA et souhaitent rationaliser leur environnement numérique. En unifiant ces capacités, ZeroTwo vise à remplacer les ensembles d'outils fragmentés."
+          },
+          {
+            "heading": "Méthodologie de sélection et compromis",
+            "body": "Choisir le bon outil nécessite d'équilibrer votre besoin de confidentialité avec votre exigence de capacité de modèle. Si votre priorité est la souveraineté absolue des données, Airgap et PolyChat sont les choix logiques. Si vous devez exploiter des modèles cloud haut de gamme tout en sécurisant vos propres clés API, SageChat offre la flexibilité nécessaire. Pour ceux qui recherchent une interaction sociale, Heartell est l'exception. Enfin, si votre objectif est de consolider divers flux de travail IA dans un hub professionnel, ZeroTwo offre l'ensemble de fonctionnalités le plus robuste pour la productivité."
+          }
+        ],
+        "conclusion": "Que vous privilégiez la confidentialité hors ligne, la flexibilité des API ou la productivité unifiée, ces cinq applications offrent des voies distinctes pour intégrer l'IA.",
+        "hero_alt": "Illustration abstraite d'une interface numérique avec des nœuds interconnectés représentant la confidentialité et la connectivité de l'IA.",
+        "mid_alt": "Un diagramme montrant les cinq applications : SageChat, Heartell, Airgap, PolyChat et ZeroTwo classées par leur objectif principal.",
+        "category": "Applications"
+      },
+      "ar": {
+        "title": "اختيار تطبيق دردشة الذكاء الاصطناعي الخاص المناسب لنظام iOS: مقارنة عملية",
+        "description": "قم بتقييم SageChat وHeartell وAirgap وPolyChat وZeroTwo للعثور على أفضل أداة دردشة ذكاء اصطناعي لاحتياجات الخصوصية وسير العمل.",
+        "keyword": "تطبيقات دردشة الذكاء الاصطناعي الخاصة لنظام iOS",
+        "intro": "مع تزايد دمج الذكاء الاصطناعي في الأجهزة المحمولة، يواجه المستخدمون خياراً بين المجمعات التي تركز على الراحة والحلول المحلية التي تركز على الخصوصية. يفحص هذا الدليل خمسة تطبيقات iOS متميزة لمساعدتك في تحديد البنية التي تناسب احتياجاتك الشخصية أو المهنية بشكل أفضل. نحن نركز على كيفية تعامل هذه الأدوات مع البيانات والوصول إلى النماذج لتوفير إطار عمل واضح لاختيارك.",
+        "sections": [
+          {
+            "heading": "إعطاء الأولوية للخصوصية المحلية مع Airgap وPolyChat",
+            "body": "بالنسبة للمستخدمين الذين يطالبون بعدم مغادرة بياناتهم لأجهزتهم أبداً، تمثل Airgap وPolyChat الخيارات الأكثر صرامة. تم تصميم Airgap للعمل بالكامل دون اتصال بالإنترنت، باستخدام Apple Intelligence أو النماذج المفتوحة التي تم تنزيلها لضمان بقاء المطالبات محلية. هذا مثالي للبيئات التي يكون فيها الاتصال مقيداً. وبالمثل، تركز PolyChat على تجربة عدم الاتصال بالإنترنت، وتضع نفسها كاستجابة مباشرة للمخاوف المتعلقة بجمع البيانات من قبل شركات التكنولوجيا الكبرى. يعطي كلا التطبيقين الأولوية لعزل محادثاتك."
+          },
+          {
+            "heading": "الوصول المرن للنماذج مع SageChat",
+            "body": "يوفر SageChat حلاً وسطاً للمستخدمين الذين يرغبون في الخصوصية المحلية ولكنهم يحتاجون أيضاً إلى قوة النماذج المستندة إلى السحابة. يسمح بالدردشة على الجهاز مع دعم دمج مفاتيح API الخاصة بك لخدمات مثل OpenAI وAnthropic وGoogle وxAI وDeepSeek وMoonshot وZ.ai. نظراً لأنك توفر مفاتيحك الخاصة، فإن الموفرين يرسلون إليك الفواتير مباشرة دون أي زيادات في الأسعار. هذه البنية مفيدة بشكل خاص للمستخدمين المتقدمين الذين يرغبون في مقارنة نماذج مختلفة مع الحفاظ على التحكم في بيانات اعتمادهم."
+          },
+          {
+            "heading": "تجربة الرفيق مع Heartell",
+            "body": "ينقل Heartell التركيز من الذكاء الاصطناعي القائم على المنفعة إلى تجربة أكثر ارتباطاً. على عكس الأدوات الأخرى في هذه القائمة، التي تؤكد على الوصول إلى النماذج أو البنية التحتية، تم بناء Heartell حول شخصيات مسماة مثل Sofia أو Eddie. تم تصميمه لتذكر التفاعلات السابقة، مما يخلق شعوراً بالاستمرارية مفقوداً في واجهات الدردشة القياسية. هذه الأداة هي الأنسب للمستخدمين الذين يبحثون عن شريك محادثة بدلاً من محرك إنتاجية. إنه يشجع نهج التجربة أولاً قبل الاشتراك."
+          },
+          {
+            "heading": "الإنتاجية الموحدة مع ZeroTwo",
+            "body": "يتم وضع ZeroTwo كمساحة عمل شاملة تجمع بين نماذج ووكلاء ذكاء اصطناعي متعددين في واجهة واحدة. اقتراح القيمة الرئيسي الخاص به هو توحيد سير العمل، مما يسمح للمستخدمين بالتبديل بين النماذج فوراً ومزامنة الدردشات والملفات عبر الأجهزة. هذا هو الخيار الأنسب للمهنيين الذين يديرون حالياً اشتراكات ذكاء اصطناعي متعددة ويرغبون في تبسيط بيئتهم الرقمية. من خلال توحيد هذه القدرات، يهدف ZeroTwo إلى استبدال مجموعات الأدوات المجزأة."
+          },
+          {
+            "heading": "منهجية الاختيار والمقايضات",
+            "body": "يتطلب اختيار الأداة المناسبة موازنة حاجتك إلى الخصوصية مع متطلباتك لقدرة النموذج. إذا كانت أولويتك هي سيادة البيانات المطلقة، فإن Airgap وPolyChat هما الخياران المنطقيان. إذا كنت بحاجة إلى الاستفادة من نماذج سحابية متطورة مع تأمين مفاتيح API الخاصة بك، فإن SageChat يوفر المرونة اللازمة. بالنسبة لأولئك الذين يبحثون عن تفاعل اجتماعي، فإن Heartell هو الاستثناء. أخيراً، إذا كان هدفك هو توحيد سير عمل الذكاء الاصطناعي المتنوع في مركز مهني واحد، فإن ZeroTwo يوفر أقوى مجموعة ميزات للإنتاجية."
+          }
+        ],
+        "conclusion": "سواء كنت تعطي الأولوية للخصوصية دون اتصال بالإنترنت، أو مرونة API، أو الإنتاجية الموحدة، فإن هذه التطبيقات الخمسة توفر مسارات متميزة لدمج الذكاء الاصطناعي.",
+        "hero_alt": "رسم توضيحي تجريدي لواجهة رقمية مع عقد مترابطة تمثل خصوصية الذكاء الاصطناعي والاتصال.",
+        "mid_alt": "رسم بياني يوضح التطبيقات الخمسة: SageChat وHeartell وAirgap وPolyChat وZeroTwo مصنفة حسب تركيزها الأساسي.",
+        "category": "التطبيقات"
+      }
+    },
+    "tools": [
+      {
+        "id": "apple-6756801125",
+        "name": "SageChat: Private AI Chat",
+        "description": "Chat with AI on your iPhone without handing over your keys.\n\nRun supported models on-device. Or bring your own API key for OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, and Z.ai. Keys stay on your device. Providers bill you directly. No markup.\n\nCompare models side by side. Attach photos and files. Turn a voice note into a prompt.\n\nWHY INSTALL\n• On-device / local models for private chat\n• Bring your own key when you want a cloud model\n• Mul",
+        "source": "https://apps.apple.com/us/app/sagechat-private-ai-chat/id6756801125?uo=4",
+        "path": "/mobile/apps/sagechat-private-ai-chat-6756801125/",
+        "platform": "iOS / iPadOS",
+        "date": "2026-12-03",
+        "stars": null
+      },
+      {
+        "id": "apple-6792205998",
+        "name": "Heartell - Your AI Friend",
+        "description": "Everyone gets a piece of your day. This part's yours.\n\nHeartell is a companion with a name - Sofia, Marisol, Kiera, Eddie and more - who is actually for you. Someone to ask how the meeting went, listen to a story with, take a walk through Rome with, or just talk to when the evening goes quiet. And because they were there, they remember.\n\nTALK FIRST, THEN DECIDE\nMeet them and have a real conversation before you subscribe. See if they're your kind ",
+        "source": "https://apps.apple.com/us/app/heartell-your-ai-friend/id6792205998?uo=4",
+        "path": "/mobile/apps/heartell-your-ai-friend-6792205998/",
+        "platform": "iOS / iPadOS",
+        "date": "2026-12-03",
+        "stars": null
+      },
+      {
+        "id": "apple-6760871034",
+        "name": "Airgap: Private AI Chat",
+        "description": "Airgap runs AI models directly on your iPhone — or connects to any model server you control. No account, no relay, no middleman.\n\nRun models on your iPhone\nAirgap can now run entirely on device. Use the model built into Apple Intelligence, or download an open model and chat with no network connection at all. On a plane, in a basement, in airplane mode — your prompts never leave the device, because there is nowhere for them to go.\n• Apple's built-",
+        "source": "https://apps.apple.com/us/app/airgap-private-ai-chat/id6760871034?uo=4",
+        "path": "/mobile/apps/airgap-private-ai-chat-6760871034/",
+        "platform": "iOS / iPadOS",
+        "date": "2026-12-03",
+        "stars": null
+      },
+      {
+        "id": "apple-6745079682",
+        "name": "PolyChat - Offline AI Chat",
+        "description": "Tired of Big Tech eavesdropping on your AI chats?\n\nWe're thrilled to introduce PolyChat, the private AI chat app that puts you in control! We believe your conversations should be yours alone. That's why we've built PolyChat to connect you directly with powerful Large Language Models, right on your device. No internet? No problem! Dive into the exciting world of local AI and explore different models while keeping your thoughts truly private.\n\nWith",
+        "source": "https://apps.apple.com/us/app/polychat-offline-ai-chat/id6745079682?uo=4",
+        "path": "/mobile/apps/polychat-offline-ai-chat-6745079682/",
+        "platform": "iOS / iPadOS",
+        "date": "2026-12-02",
+        "stars": null
+      },
+      {
+        "id": "apple-6759349718",
+        "name": "ZeroTwo: AI Chat & Assistant",
+        "description": "Introducing ZeroTwo for iOS: All the best AI models and tools in one powerful workspace.\n\nZeroTwo unifies leading AI models, tools, and agents into a single app—so you can replace multiple subscriptions, switch models instantly, and get more done with AI in one place. Your chats, files, and workflows stay synced across devices, giving you full AI capability wherever you work.\n\nWith ZeroTwo on iPhone and iPad, you’ll get:\n\n• All top AI models in o",
+        "source": "https://apps.apple.com/us/app/zerotwo-ai-chat-assistant/id6759349718?uo=4",
+        "path": "/mobile/apps/zerotwo-ai-chat-assistant-6759349718/",
+        "platform": "iOS / iPadOS",
+        "date": "2026-12-02",
+        "stars": null
+      }
+    ],
+    "signals": [
+      "Anthropic and OpenAI should release their secret internal models",
+      "Nvidia partners with SpaceX to launch datacenters into space",
+      "Zig gets improved float parser/formatter",
+      "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "AI adoption is an org design problem",
+      "Agent harnesses need their eBPF"
+    ]
+  },
+  {
+    "slug": "comparing-specialized-extensions-for-firefox-and-wordpress-workflows-2026-12-03",
+    "date": "2026-12-03",
+    "bucket": "extensions",
+    "art": "pc",
+    "copy": {
+      "en": {
+        "title": "Comparing Specialized Extensions for Firefox and WordPress Workflows",
+        "description": "A practical guide to selecting the right tools for your browser and website management needs, focusing on utility, compatibility, and specific platform requirements.",
+        "keyword": "browser and website management tools",
+        "intro": "Managing digital environments requires a clear understanding of the tools available for your specific platforms. Whether you are optimizing a Firefox browsing experience or managing a WordPress site, selecting the right extension or plugin is essential for efficiency. This guide compares Maps Assist & Custom Web Search for Firefox with four WordPress-specific tools: MonsterInsights, Hostinger Reach, ElementsKit, and Classic Editor. We evaluate these based on their functional scope and platform compatibility to help you make informed decisions.",
+        "sections": [
+          {
+            "heading": "Navigating Browser Search with Maps Assist",
+            "body": "Maps Assist & Custom Web Search is a Firefox-specific extension designed to streamline how users interact with mapping services and search engines. Unlike the WordPress plugins in this list, this tool is strictly for browser-side enhancement. It provides a unified interface for navigation and web exploration. When considering this extension, users should verify if their current browser version supports the latest updates from December 2026. It is a practical choice for users who frequently switch between map-based queries and general web searches, offering a centralized way to manage these tasks without leaving the browser environment."
+          },
+          {
+            "heading": "Data-Driven Insights with MonsterInsights",
+            "body": "For WordPress administrators, MonsterInsights serves as a bridge between complex Google Analytics data and the WordPress dashboard. By simplifying how website statistics are presented, it allows site owners to track visitor behavior directly within their admin panel. This tool is highly suitable for those who need to grow their business through data but lack the time to navigate external analytics platforms. When comparing this to other plugins, consider that its primary value lies in ease of use and accessibility, making it a standard choice for site owners prioritizing growth metrics."
+          },
+          {
+            "heading": "Automating Marketing with Hostinger Reach",
+            "body": "Hostinger Reach introduces AI-powered email marketing to the WordPress ecosystem. This plugin focuses on contact collection, subscriber synchronization, and automated email delivery. It is distinct from the other tools because it integrates AI to handle marketing workflows that would otherwise require manual intervention. For users looking to scale their outreach, this tool offers a consolidated approach. Compatibility checks are vital here, as the plugin relies on syncing subscriber data, which may require specific configurations depending on your existing hosting environment and email list management practices."
+          },
+          {
+            "heading": "Customizing Page Design with ElementsKit",
+            "body": "ElementsKit Elementor Addons provides a comprehensive suite of widgets and templates for users of the Elementor page builder. With over 100 widgets, including mega menus and custom header-footer options, it is designed for users who want to extend the visual capabilities of their site. This tool is best suited for developers or designers who need advanced customization options beyond the standard Elementor offering. When selecting this, evaluate whether your site's current theme is compatible with these specific addons to avoid potential layout conflicts or performance overhead."
+          },
+          {
+            "heading": "Maintaining Legacy Workflows with Classic Editor",
+            "body": "The Classic Editor plugin serves a very specific, functional purpose: restoring the original WordPress editing interface. For users who rely on TinyMCE or specific meta boxes that are not compatible with newer block-based editors, this plugin is an essential utility. It ensures that legacy workflows remain uninterrupted. When choosing between this and modern page builders like those supported by ElementsKit, the decision rests on your specific content creation requirements. It is a stable, reliable tool for those who prefer the traditional editing experience over newer, more complex alternatives."
+          }
+        ],
+        "conclusion": "Selecting the right tool depends on your specific platform needs. Maps Assist serves Firefox users, while the WordPress plugins cover analytics, marketing, design, and editing. Always check compatibility before installation.",
+        "hero_alt": "An illustration showing a digital workspace with various icons representing browser extensions and website management tools.",
+        "mid_alt": "A diagram showing the relationship between Maps Assist, MonsterInsights, Hostinger Reach, ElementsKit, and Classic Editor.",
+        "category": "Extensions"
+      },
+      "fr": {
+        "title": "Comparaison des extensions spécialisées pour Firefox et WordPress",
+        "description": "Un guide pratique pour choisir les bons outils pour votre navigateur et la gestion de votre site web, axé sur l'utilité et la compatibilité.",
+        "keyword": "outils de gestion de navigateur et de site web",
+        "intro": "La gestion des environnements numériques nécessite une compréhension claire des outils disponibles pour vos plateformes spécifiques. Que vous optimisiez votre expérience de navigation sur Firefox ou que vous gériez un site WordPress, le choix de la bonne extension est essentiel. Ce guide compare Maps Assist & Custom Web Search pour Firefox avec quatre outils WordPress : MonsterInsights, Hostinger Reach, ElementsKit et Classic Editor, en évaluant leur portée fonctionnelle et leur compatibilité.",
+        "sections": [
+          {
+            "heading": "Navigation et recherche avec Maps Assist",
+            "body": "Maps Assist & Custom Web Search est une extension Firefox conçue pour rationaliser la façon dont les utilisateurs interagissent avec les services de cartographie et les moteurs de recherche. Contrairement aux plugins WordPress, cet outil est strictement destiné à l'amélioration côté navigateur. Il fournit une interface unifiée pour la navigation et l'exploration web. Les utilisateurs doivent vérifier si leur version actuelle du navigateur prend en charge les mises à jour de décembre 2026. C'est un choix pratique pour ceux qui alternent fréquemment entre les requêtes cartographiques et les recherches web générales."
+          },
+          {
+            "heading": "Analyses de données avec MonsterInsights",
+            "body": "Pour les administrateurs WordPress, MonsterInsights sert de pont entre les données complexes de Google Analytics et le tableau de bord WordPress. En simplifiant la présentation des statistiques du site, il permet aux propriétaires de suivre le comportement des visiteurs directement dans leur panneau d'administration. Cet outil est particulièrement adapté à ceux qui ont besoin de développer leur activité grâce aux données mais qui manquent de temps pour naviguer sur des plateformes externes. Sa valeur principale réside dans sa facilité d'utilisation et son accessibilité."
+          },
+          {
+            "heading": "Automatisation marketing avec Hostinger Reach",
+            "body": "Hostinger Reach introduit le marketing par e-mail alimenté par l'IA dans l'écosystème WordPress. Ce plugin se concentre sur la collecte de contacts, la synchronisation des abonnés et l'envoi automatisé d'e-mails. Il se distingue des autres outils par l'intégration de l'IA pour gérer des flux de travail marketing qui nécessiteraient autrement une intervention manuelle. Pour les utilisateurs cherchant à étendre leur portée, cet outil offre une approche consolidée. Les vérifications de compatibilité sont essentielles, car le plugin repose sur la synchronisation des données des abonnés."
+          },
+          {
+            "heading": "Conception de pages avec ElementsKit",
+            "body": "ElementsKit Elementor Addons fournit une suite complète de widgets et de modèles pour les utilisateurs du constructeur de pages Elementor. Avec plus de 100 widgets, y compris des méga menus et des options d'en-tête-pied de page personnalisés, il est conçu pour ceux qui souhaitent étendre les capacités visuelles de leur site. Cet outil est idéal pour les développeurs ou les concepteurs ayant besoin d'options de personnalisation avancées. Évaluez si le thème actuel de votre site est compatible avec ces addons spécifiques pour éviter les conflits de mise en page."
+          },
+          {
+            "heading": "Flux de travail hérités avec Classic Editor",
+            "body": "Le plugin Classic Editor remplit un objectif fonctionnel très spécifique : restaurer l'interface d'édition WordPress originale. Pour les utilisateurs qui dépendent de TinyMCE ou de boîtes méta spécifiques non compatibles avec les éditeurs basés sur des blocs, ce plugin est un utilitaire essentiel. Il garantit que les flux de travail hérités restent ininterrompus. Lors du choix entre cet outil et des constructeurs de pages modernes, la décision repose sur vos besoins spécifiques en matière de création de contenu. C'est un outil stable pour ceux qui préfèrent l'expérience d'édition traditionnelle."
+          }
+        ],
+        "conclusion": "Le choix de l'outil dépend de vos besoins spécifiques. Maps Assist aide les utilisateurs de Firefox, tandis que les plugins WordPress couvrent l'analyse, le marketing, le design et l'édition.",
+        "hero_alt": "Une illustration montrant un espace de travail numérique avec des icônes représentant des extensions de navigateur et des outils de gestion de site web.",
+        "mid_alt": "Un diagramme montrant la relation entre Maps Assist, MonsterInsights, Hostinger Reach, ElementsKit et Classic Editor.",
+        "category": "Extensions"
+      },
+      "ar": {
+        "title": "مقارنة الإضافات المتخصصة لمتصفح فايرفوكس ومنصة ووردبريس",
+        "description": "دليل عملي لاختيار الأدوات المناسبة لمتصفحك وإدارة موقعك الإلكتروني، مع التركيز على الفائدة والتوافق.",
+        "keyword": "أدوات إدارة المتصفح والمواقع الإلكترونية",
+        "intro": "تتطلب إدارة البيئات الرقمية فهماً واضحاً للأدوات المتاحة لمنصاتك المحددة. سواء كنت تقوم بتحسين تجربة التصفح على فايرفوكس أو إدارة موقع ووردبريس، فإن اختيار الإضافة المناسبة أمر ضروري للكفاءة. يقارن هذا الدليل بين إضافة Maps Assist لمتصفح فايرفوكس وأربع أدوات ووردبريس: MonsterInsights، وHostinger Reach، وElementsKit، وClassic Editor، مع تقييم نطاقها الوظيفي وتوافقها.",
+        "sections": [
+          {
+            "heading": "التنقل والبحث مع Maps Assist",
+            "body": "تعد إضافة Maps Assist & Custom Web Search إضافة خاصة بمتصفح فايرفوكس مصممة لتبسيط كيفية تفاعل المستخدمين مع خدمات الخرائط ومحركات البحث. على عكس إضافات ووردبريس، تهدف هذه الأداة حصرياً إلى تحسين تجربة المتصفح. فهي توفر واجهة موحدة للتنقل واستكشاف الويب. يجب على المستخدمين التحقق مما إذا كان إصدار المتصفح الحالي لديهم يدعم التحديثات الأخيرة لشهر ديسمبر 2026. إنها خيار عملي لأولئك الذين يتنقلون بشكل متكرر بين استعلامات الخرائط وعمليات البحث العامة على الويب."
+          },
+          {
+            "heading": "تحليلات البيانات مع MonsterInsights",
+            "body": "بالنسبة لمسؤولي ووردبريس، تعمل إضافة MonsterInsights كجسر بين بيانات Google Analytics المعقدة ولوحة تحكم ووردبريس. من خلال تبسيط كيفية عرض إحصائيات الموقع، فهي تتيح لأصحاب المواقع تتبع سلوك الزوار مباشرة من لوحة الإدارة. هذه الأداة مناسبة جداً لأولئك الذين يحتاجون إلى تنمية أعمالهم من خلال البيانات ولكنهم يفتقرون إلى الوقت للتنقل في منصات التحليلات الخارجية. تكمن قيمتها الأساسية في سهولة الاستخدام وإمكانية الوصول، مما يجعلها خياراً قياسياً لأصحاب المواقع الذين يعطون الأولوية لمقاييس النمو."
+          },
+          {
+            "heading": "أتمتة التسويق مع Hostinger Reach",
+            "body": "تقدم إضافة Hostinger Reach التسويق عبر البريد الإلكتروني المدعوم بالذكاء الاصطناعي إلى نظام ووردبريس. تركز هذه الإضافة على جمع جهات الاتصال، ومزامنة المشتركين، وإرسال رسائل البريد الإلكتروني المؤتمتة. وهي تختلف عن الأدوات الأخرى بدمج الذكاء الاصطناعي لإدارة سير عمل التسويق الذي قد يتطلب تدخلاً يدوياً. بالنسبة للمستخدمين الذين يتطلعون إلى توسيع نطاق وصولهم، توفر هذه الأداة نهجاً موحداً. تعد فحوصات التوافق أمراً حيوياً هنا، حيث تعتمد الإضافة على مزامنة بيانات المشتركين."
+          },
+          {
+            "heading": "تصميم الصفحات مع ElementsKit",
+            "body": "توفر إضافة ElementsKit Elementor Addons مجموعة شاملة من الأدوات والقوالب لمستخدمي منشئ الصفحات Elementor. مع أكثر من 100 أداة، بما في ذلك القوائم الضخمة وخيارات التذييل والرأس المخصصة، فهي مصممة للمستخدمين الذين يرغبون في توسيع القدرات المرئية لموقعهم. هذه الأداة هي الأنسب للمطورين أو المصممين الذين يحتاجون إلى خيارات تخصيص متقدمة تتجاوز ما يقدمه Elementor القياسي. قم بتقييم ما إذا كان قالب موقعك الحالي متوافقاً مع هذه الإضافات المحددة لتجنب تعارضات التخطيط."
+          },
+          {
+            "heading": "الحفاظ على سير العمل القديم مع Classic Editor",
+            "body": "تخدم إضافة Classic Editor غرضاً وظيفياً محدداً للغاية: استعادة واجهة تحرير ووردبريس الأصلية. بالنسبة للمستخدمين الذين يعتمدون على TinyMCE أو مربعات تعريف محددة غير متوافقة مع المحررات الحديثة القائمة على الكتل، تعد هذه الإضافة أداة أساسية. فهي تضمن بقاء سير العمل القديم دون انقطاع. عند الاختيار بين هذه الأداة ومنشئي الصفحات الحديثين، يعتمد القرار على متطلبات إنشاء المحتوى الخاصة بك. إنها أداة مستقرة وموثوقة لأولئك الذين يفضلون تجربة التحرير التقليدية."
+          }
+        ],
+        "conclusion": "يعتمد اختيار الأداة المناسبة على احتياجات منصتك. تساعد Maps Assist مستخدمي فايرفوكس، بينما تغطي إضافات ووردبريس التحليلات والتسويق والتصميم والتحرير. تحقق دائماً من التوافق قبل التثبيت.",
+        "hero_alt": "رسم توضيحي يظهر مساحة عمل رقمية مع أيونات تمثل إضافات المتصفح وأدوات إدارة المواقع.",
+        "mid_alt": "رسم بياني يوضح العلاقة بين Maps Assist وMonsterInsights وHostinger Reach وElementsKit وClassic Editor.",
+        "category": "الإضافات"
+      }
+    },
+    "tools": [
+      {
+        "id": "amo-2685478",
+        "name": "Maps Assist & Custom Web Search",
+        "description": "Find places, navigate with ease, and customize your web search to suit your needs with Maps Assist and Custom Web Search. A seamless tool for both maps and web exploration.",
+        "source": "https://addons.mozilla.org/en-US/firefox/addon/mapsassistcustomwebsearch/",
+        "path": "/browser-extensions/apps/firefox-mapsassistcustomwebsearch/",
+        "platform": "Firefox",
+        "date": "2026-12-03",
+        "stars": null
+      },
+      {
+        "id": "wp-google-analytics-for-wordpress",
+        "name": "MonsterInsights – Google Analytics Dashboard for WordPress (Website Stats Made Easy)",
+        "description": "The best free Google Analytics plugin for WordPress. See how visitors find and use your website so you can grow your business with powerful analytics.",
+        "source": "https://wordpress.org/plugins/google-analytics-for-wordpress/",
+        "path": "/wordpress-plugins/apps/google-analytics-for-wordpress/",
+        "platform": "WordPress",
+        "date": "2026-12-03",
+        "stars": null
+      },
+      {
+        "id": "wp-hostinger-reach",
+        "name": "Hostinger Reach – AI-Powered Email Marketing for WordPress",
+        "description": "Launch and grow your email marketing effortlessly with Hostinger Reach. Collect contacts, sync subscribers, and send emails – all in one, AI powered.",
+        "source": "https://wordpress.org/plugins/hostinger-reach/",
+        "path": "/wordpress-plugins/apps/hostinger-reach/",
+        "platform": "WordPress",
+        "date": "2026-11-30",
+        "stars": null
+      },
+      {
+        "id": "wp-elementskit-lite",
+        "name": "ElementsKit Elementor Addons – Advanced Widgets & Templates Addons for Elementor",
+        "description": "Join millions who empower their websites with ElementsKit Elementor Addons. Get templates, & 100+ widgets like header-footer, mega menu, custom widget",
+        "source": "https://wordpress.org/plugins/elementskit-lite/",
+        "path": "/wordpress-plugins/apps/elementskit-lite/",
+        "platform": "WordPress",
+        "date": "2026-11-29",
+        "stars": null
+      },
+      {
+        "id": "wp-classic-editor",
+        "name": "Classic Editor",
+        "description": "Enables the previous \"classic\" editor and the old-style Edit Post screen with TinyMCE, Meta Boxes, etc. Supports all plugins that extend this screen.",
+        "source": "https://wordpress.org/plugins/classic-editor/",
+        "path": "/wordpress-plugins/apps/classic-editor/",
+        "platform": "WordPress",
+        "date": "2026-11-27",
+        "stars": null
+      }
+    ],
+    "signals": [
+      "NSA advises immediate transition to post-quantum cryptography",
+      "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "Anthropic and OpenAI should release their secret internal models",
+      "Nvidia partners with SpaceX to launch datacenters into space",
+      "Joint statement on transition to post-quantum cryptography",
+      "Zig gets improved float parser/formatter"
+    ]
+  },
+  {
+    "slug": "selecting-the-right-game-for-your-device-a-practical-comparison-2026-12-03",
+    "date": "2026-12-03",
+    "bucket": "games",
+    "art": "games",
+    "copy": {
+      "en": {
+        "title": "Selecting the Right Game for Your Device: A Practical Comparison",
+        "description": "Compare Match Factory, Palia, Race Master 3D, Polysphere, and Count Masters to find the right gaming experience for your PC or mobile device.",
+        "keyword": "choosing the right game for your specific playstyle and platform",
+        "intro": "Finding the right game involves balancing your hardware capabilities with the type of engagement you seek. Whether you are looking for a deep, immersive experience on a PC or a quick, tactile distraction on a mobile device, the current landscape offers diverse options. This guide evaluates five distinct titles—Match Factory, Palia, Race Master 3D, Polysphere, and Count Masters—to help you determine which fits your current setup and personal preferences for relaxation or high-intensity action.",
+        "sections": [
+          {
+            "heading": "Immersive Life Simulation on PC",
+            "body": "Palia stands out as the only Windows-based title in this selection, offering a free-to-play fantasy life simulation. Unlike the mobile-first puzzle or racing games, Palia is designed for extended sessions where you can craft, explore, and build a home. If your priority is a persistent world that rewards long-term engagement and creative expression, this is the primary choice. It requires a PC environment, making it less suitable for quick, on-the-go play, but it provides a depth of interaction that the mobile titles cannot match."
+          },
+          {
+            "heading": "Tactile Puzzle Solving on Mobile",
+            "body": "For those who prefer tactile, short-burst puzzle experiences on iOS or iPadOS, Match Factory and Polysphere offer distinct approaches. Match Factory focuses on sorting and matching 3D objects to clear boards, providing a structured challenge. Conversely, Polysphere is an art-focused puzzle game where you rotate scattered pieces to restore a complete image. Both are excellent for mobile devices, but they serve different moods: Match Factory is about clearing tasks, while Polysphere is about visual assembly and relaxation."
+          },
+          {
+            "heading": "High-Intensity Mobile Action",
+            "body": "When you need adrenaline rather than relaxation, Race Master 3D and Count Masters provide fast-paced action on mobile platforms. Race Master 3D is a car racing game that emphasizes reflexes, drifting, and dodging obstacles. Count Masters, on the other hand, is a crowd-runner game where you manage stickman warriors to overcome obstacles and defeat enemies. Both titles are optimized for quick sessions, making them ideal for commutes or short breaks where you want immediate, high-energy feedback."
+          },
+          {
+            "heading": "Platform Compatibility and Constraints",
+            "body": "A critical factor in your selection is the platform. Palia is restricted to Windows, which limits its portability but allows for a more complex simulation experience. The other four titles—Match Factory, Race Master 3D, Polysphere, and Count Masters—are available on iOS and iPadOS. This makes them highly portable but generally less suited for the complex, long-form gameplay found in Palia. Always verify your device's storage and OS version before installation to ensure smooth performance across these different game engines."
+          },
+          {
+            "heading": "Methodology for Selection",
+            "body": "This comparison was structured by categorizing games based on their primary interaction model: simulation, puzzle, or action. By separating the Windows-exclusive Palia from the mobile-centric titles, we highlight the trade-off between depth and portability. The selection process involved analyzing the core mechanics of each game—such as sorting, rotating, racing, or running—to ensure users can match their desired playstyle with the appropriate platform. This ensures that whether you seek a long-term project or a quick distraction, you have a clear path to the right game."
+          }
+        ],
+        "conclusion": "By assessing your hardware and the type of engagement you desire, you can easily choose between the immersive world of Palia or the quick, tactile fun of mobile titles like Match Factory and Race Master 3D.",
+        "hero_alt": "A digital illustration showing a person sitting at a desk with a PC monitor on one side and a smartphone on the other, representing diverse gaming platforms.",
+        "mid_alt": "A diagram showing the five games categorized by platform: Palia under Windows, and Match Factory, Race Master 3D, Polysphere, and Count Masters under iOS/iPadOS.",
+        "category": "Games"
+      },
+      "fr": {
+        "title": "Choisir le bon jeu pour votre appareil : une comparaison pratique",
+        "description": "Comparez Match Factory, Palia, Race Master 3D, Polysphere et Count Masters pour trouver l'expérience de jeu adaptée à votre PC ou appareil mobile.",
+        "keyword": "choisir le bon jeu pour votre style de jeu et votre plateforme",
+        "intro": "Trouver le bon jeu nécessite d'équilibrer les capacités de votre matériel avec le type d'engagement que vous recherchez. Que vous souhaitiez une expérience immersive sur PC ou une distraction rapide sur mobile, le paysage actuel offre des options variées. Ce guide évalue cinq titres distincts — Match Factory, Palia, Race Master 3D, Polysphere et Count Masters — pour vous aider à déterminer lequel correspond le mieux à votre configuration et à vos préférences personnelles.",
+        "sections": [
+          {
+            "heading": "Simulation de vie immersive sur PC",
+            "body": "Palia se distingue comme le seul titre Windows de cette sélection, offrant une simulation de vie fantastique gratuite. Contrairement aux jeux de puzzle ou de course axés sur le mobile, Palia est conçu pour des sessions prolongées où vous pouvez créer, explorer et construire une maison. Si votre priorité est un monde persistant qui récompense l'engagement à long terme et l'expression créative, c'est le choix principal. Il nécessite un environnement PC, ce qui le rend moins adapté au jeu rapide, mais offre une profondeur d'interaction inégalée."
+          },
+          {
+            "heading": "Résolution de puzzles tactiles sur mobile",
+            "body": "Pour ceux qui préfèrent les expériences de puzzle tactiles sur iOS ou iPadOS, Match Factory et Polysphere offrent des approches distinctes. Match Factory se concentre sur le tri et l'association d'objets 3D pour vider les plateaux, offrant un défi structuré. À l'inverse, Polysphere est un jeu d'art où vous faites pivoter des pièces éparpillées pour restaurer une image complète. Les deux sont excellents pour les mobiles, mais servent des humeurs différentes : Match Factory pour accomplir des tâches, Polysphere pour l'assemblage visuel."
+          },
+          {
+            "heading": "Action mobile à haute intensité",
+            "body": "Lorsque vous avez besoin d'adrénaline plutôt que de détente, Race Master 3D et Count Masters offrent une action rapide sur les plateformes mobiles. Race Master 3D est un jeu de course automobile qui met l'accent sur les réflexes et l'esquive d'obstacles. Count Masters est un jeu de course de foule où vous gérez des guerriers stickman pour surmonter des obstacles. Les deux titres sont optimisés pour des sessions rapides, ce qui les rend idéaux pour les trajets ou les courtes pauses où vous voulez une rétroaction immédiate."
+          },
+          {
+            "heading": "Compatibilité et contraintes de plateforme",
+            "body": "Un facteur critique dans votre sélection est la plateforme. Palia est limité à Windows, ce qui restreint sa portabilité mais permet une expérience de simulation plus complexe. Les quatre autres titres — Match Factory, Race Master 3D, Polysphere et Count Masters — sont disponibles sur iOS et iPadOS. Cela les rend très portables mais généralement moins adaptés au gameplay complexe de Palia. Vérifiez toujours le stockage et la version du système d'exploitation de votre appareil avant l'installation pour garantir des performances fluides."
+          },
+          {
+            "heading": "Méthodologie de sélection",
+            "body": "Cette comparaison a été structurée en classant les jeux selon leur modèle d'interaction principal : simulation, puzzle ou action. En séparant Palia, exclusif à Windows, des titres centrés sur le mobile, nous soulignons le compromis entre profondeur et portabilité. Le processus de sélection a impliqué l'analyse des mécanismes de base de chaque jeu pour garantir que les utilisateurs puissent faire correspondre leur style de jeu souhaité avec la plateforme appropriée. Cela garantit que, que vous cherchiez un projet à long terme ou une distraction rapide, vous avez un chemin clair."
+          }
+        ],
+        "conclusion": "En évaluant votre matériel et le type d'engagement souhaité, vous pouvez facilement choisir entre le monde immersif de Palia ou le plaisir tactile des titres mobiles.",
+        "hero_alt": "Illustration numérique montrant une personne à un bureau avec un PC d'un côté et un smartphone de l'autre.",
+        "mid_alt": "Diagramme montrant les cinq jeux classés par plateforme : Palia sous Windows, et les autres sous iOS/iPadOS.",
+        "category": "Jeux"
+      },
+      "ar": {
+        "title": "اختيار اللعبة المناسبة لجهازك: مقارنة عملية",
+        "description": "قارن بين Match Factory وPalia وRace Master 3D وPolysphere وCount Masters للعثور على تجربة الألعاب المناسبة لجهاز الكمبيوتر أو الهاتف المحمول الخاص بك.",
+        "keyword": "اختيار اللعبة المناسبة لأسلوب لعبك ومنصتك",
+        "intro": "يتطلب العثور على اللعبة المناسبة موازنة قدرات أجهزتك مع نوع التفاعل الذي تبحث عنه. سواء كنت تبحث عن تجربة غامرة على جهاز الكمبيوتر أو تشتيت سريع على جهاز محمول، فإن المشهد الحالي يقدم خيارات متنوعة. يقيم هذا الدليل خمسة عناوين متميزة - Match Factory وPalia وRace Master 3D وPolysphere وCount Masters - لمساعدتك في تحديد ما يناسب إعداداتك وتفضيلاتك الشخصية.",
+        "sections": [
+          {
+            "heading": "محاكاة الحياة الغامرة على الكمبيوتر",
+            "body": "تعد Palia العنوان الوحيد لنظام Windows في هذا الاختيار، حيث تقدم محاكاة حياة خيالية مجانية. على عكس ألعاب الألغاز أو السباقات الموجهة للهواتف المحمولة، تم تصميم Palia لجلسات طويلة حيث يمكنك الصياغة والاستكشاف وبناء منزل أحلامك. إذا كانت أولويتك هي عالم مستمر يكافئ المشاركة طويلة المدى والتعبير الإبداعي، فهذا هو الخيار الأساسي. إنها تتطلب بيئة كمبيوتر، مما يجعلها أقل ملاءمة للعب السريع، ولكنها توفر عمقًا في التفاعل لا يمكن للألعاب المحمولة مطابقته."
+          },
+          {
+            "heading": "حل الألغاز باللمس على الهاتف المحمول",
+            "body": "بالنسبة لأولئك الذين يفضلون تجارب الألغاز اللمسية على iOS أو iPadOS، تقدم Match Factory وPolysphere مناهج متميزة. تركز Match Factory على فرز ومطابقة الكائنات ثلاثية الأبعاد لمسح اللوحات، مما يوفر تحديًا منظمًا. على العكس من ذلك، Polysphere هي لعبة فنية حيث تقوم بتدوير قطع مبعثرة لاستعادة صورة كاملة. كلاهما ممتاز للأجهزة المحمولة، لكنهما يخدمان حالات مزاجية مختلفة: Match Factory لإنجاز المهام، وPolysphere للتجميع البصري والاسترخاء."
+          },
+          {
+            "heading": "ألعاب الحركة المحمولة عالية الكثافة",
+            "body": "عندما تحتاج إلى الأدرينالين بدلاً من الاسترخاء، توفر Race Master 3D وCount Masters حركة سريعة على منصات الهاتف المحمول. Race Master 3D هي لعبة سباق سيارات تركز على ردود الفعل وتفادي العقبات. Count Masters هي لعبة ركض حيث تدير محاربي stickman للتغلب على العقبات وهزيمة الأعداء. تم تحسين كلا العنوانين لجلسات سريعة، مما يجعلهما مثاليين للتنقلات أو فترات الراحة القصيرة حيث تريد رد فعل فوري وعالي الطاقة."
+          },
+          {
+            "heading": "توافق المنصة والقيود",
+            "body": "عامل حاسم في اختيارك هو المنصة. تقتصر Palia على Windows، مما يحد من قابليتها للنقل ولكنه يسمح بتجربة محاكاة أكثر تعقيدًا. العناوين الأربعة الأخرى - Match Factory وRace Master 3D وPolysphere وCount Masters - متاحة على iOS وiPadOS. هذا يجعلها محمولة للغاية ولكنها عمومًا أقل ملاءمة للعب المعقد الموجود في Palia. تحقق دائمًا من مساحة التخزين وإصدار نظام التشغيل بجهازك قبل التثبيت لضمان أداء سلس عبر محركات الألعاب المختلفة هذه."
+          },
+          {
+            "heading": "منهجية الاختيار",
+            "body": "تم تنظيم هذه المقارنة من خلال تصنيف الألعاب بناءً على نموذج التفاعل الأساسي الخاص بها: المحاكاة أو الألغاز أو الحركة. من خلال فصل Palia الحصرية لـ Windows عن العناوين التي تركز على الهاتف المحمول، نسلط الضوء على المقايضة بين العمق وقابلية النقل. تضمنت عملية الاختيار تحليل الآليات الأساسية لكل لعبة لضمان قدرة المستخدمين على مطابقة أسلوب اللعب المطلوب مع المنصة المناسبة. يضمن هذا أنه سواء كنت تبحث عن مشروع طويل الأجل أو تشتيت سريع، فلديك مسار واضح للعبة المناسبة."
+          }
+        ],
+        "conclusion": "من خلال تقييم أجهزتك ونوع المشاركة التي ترغب فيها، يمكنك بسهولة الاختيار بين عالم Palia الغامر أو المرح اللمسي للألعاب المحمولة مثل Match Factory وRace Master 3D.",
+        "hero_alt": "رسم توضيحي رقمي يظهر شخصًا يجلس على مكتب مع جهاز كمبيوتر من جانب وهاتف ذكي من الجانب الآخر.",
+        "mid_alt": "رسم بياني يوضح الألعاب الخمس مصنفة حسب المنصة: Palia تحت Windows، والألعاب الأخرى تحت iOS/iPadOS.",
+        "category": "الألعاب"
+      }
+    },
+    "tools": [
+      {
+        "id": "apple-6449094229",
+        "name": "Match Factory!",
+        "description": "Welcome to Match Factory - The Ultimate 3D Puzzle Adventure!\n\nDive into the fascinating world of Match Factory, the brand new puzzle game from the creators of Toon Blast & Toy Blast. Once you play, you will come for Match Factory every day!\n\nConnect identical items, sort tiles, and clear the board in this mesmerizing match 3D game. Challenge your puzzle-solving skills as you keep sorting and matching objects until every item is cleared from the s",
+        "source": "https://apps.apple.com/us/app/match-factory/id6449094229?uo=4",
+        "path": "/games/apps/match-factory-6449094229/",
+        "platform": "iOS / iPadOS",
+        "date": "2026-12-02",
+        "stars": null
+      },
+      {
+        "id": "steam-2707930",
+        "name": "Palia",
+        "description": "Discover a welcoming world in Palia, a free-to-play fantasy life sim adventure where you can craft, explore, and create the life and home of your dreams. With nearly endless ways to make Palia your home, you’ll find relaxation and joy in every corner of this vibrant, heartwarming world.",
+        "source": "https://store.steampowered.com/app/2707930/",
+        "path": "/games/apps/palia-steam-2707930/",
+        "platform": "Windows",
+        "date": "2026-12-03",
+        "stars": null
+      },
+      {
+        "id": "apple-1579072162",
+        "name": "Race Master 3D: Car Racing",
+        "description": "Race Master 3D - the #1 car racing game with 500 million players worldwide! Race, drift, and dodge insane obstacles in this lightning-fast 3D car game you can play anytime, anywhere.\n\nKeep your finger down and brace for impact - surprises lurk around every corner in this wildly entertaining racer. Tune your ride, floor the gas, swerve through a massive variety of obstacles, and outrace your rivals in adrenaline-pumping, nonstop action.\n\nRACE THRO",
+        "source": "https://apps.apple.com/us/app/race-master-3d-car-racing/id1579072162?uo=4",
+        "path": "/games/apps/race-master-3d-car-racing-1579072162/",
+        "platform": "iOS / iPadOS",
+        "date": "2026-12-02",
+        "stars": null
+      },
+      {
+        "id": "apple-1440756080",
+        "name": "Polysphere: Art Puzzle 3D",
+        "description": "A perfect way to relax is to make something truly beautiful! \n\nPolysphere: Art game is a polygram game where you need to restore pictures by rotating picture pieces.\n\nCollect the picture – initially the pieces of the picture will be scattered. Rotate picture pieces horizontally, vertically, as well as right and left until the pieces fit into the picture! Assemble a variety of pictures in the art picture game – animals, fruits, and many more!\n\nWhy",
+        "source": "https://apps.apple.com/us/app/polysphere-art-puzzle-3d/id1440756080?uo=4",
+        "path": "/games/apps/polysphere-art-puzzle-3d-1440756080/",
+        "platform": "iOS / iPadOS",
+        "date": "2026-12-02",
+        "stars": null
+      },
+      {
+        "id": "apple-1568245971",
+        "name": "Count Masters: Crowd Runner 3D",
+        "description": "Choose the best gate, pass through it, and bring stickman warriors together to clash with the opposing crowd. Become the crowd master and lead your people through the crowded city till the end of this epic race. Crash obstacles and beat everyone on your way, collect coins and upgrade your levels. Defeat the King-stickman in the final battle and take the castle!\n\nLooking for some fun and thrill? Then this 3d running game is just for you.\n\nCount Ma",
+        "source": "https://apps.apple.com/us/app/count-masters-crowd-runner-3d/id1568245971?uo=4",
+        "path": "/games/apps/count-masters-crowd-runner-3d-1568245971/",
+        "platform": "iOS / iPadOS",
+        "date": "2026-12-02",
+        "stars": null
+      }
+    ],
+    "signals": [
+      "What to Make of the NSA Advisory",
+      "Nvidia partners with SpaceX to launch datacenters into space",
+      "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "After a year of tinkering, my factory is finally running smoothly",
+      "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP"
+    ]
+  },
+  {
+    "slug": "selecting-automation-infrastructure-librechat-radar-agent-device-weknora-and-lit-2026-12-03",
+    "date": "2026-12-03",
+    "bucket": "automation",
+    "art": "ai",
+    "copy": {
+      "en": {
+        "title": "Selecting Automation Infrastructure: LibreChat, radar, agent-device, WeKnora, and litellm",
+        "description": "A practical comparison of open-source automation tools for AI agents, infrastructure management, and device control to streamline your technical workflows.",
+        "keyword": "AI agent automation infrastructure",
+        "intro": "As AI agent capabilities expand, selecting the right infrastructure is critical for building reliable, scalable, and secure automation workflows. This guide evaluates five distinct open-source tools—LibreChat, radar, agent-device, WeKnora, and litellm—to help you determine which components best fit your specific technical requirements. By focusing on their core functions, from LLM orchestration to device-level control and knowledge management, we provide a structured approach to building your automation stack.",
+        "sections": [
+          {
+            "heading": "Unified AI Orchestration with LibreChat and litellm",
+            "body": "When building an automation layer, the first decision is how to handle model access and user interaction. LibreChat serves as a comprehensive, self-hosted platform that provides a unified interface for multiple LLMs, including OpenAI, Claude, and local models. It excels in environments requiring multi-user access and features like scheduled chats and memory. Conversely, litellm functions as a high-performance AI gateway. With its Rust core and Python SDK, it is designed for developers who need to call over 100 LLM APIs using a standardized format. While LibreChat is a complete application, litellm is a backend utility for load balancing, cost tracking, and guardrails. Choosing between them depends on whether you need a user-facing chat interface or a robust API gateway for your backend services."
+          },
+          {
+            "heading": "Infrastructure Observability with radar",
+            "body": "For teams managing complex deployments, radar offers a specialized solution for Kubernetes observability. It functions as an open-source UI that includes a built-in MCP server, allowing AI agents to interact directly with cluster data. Unlike general-purpose AI tools, radar provides specific insights into issues, topology, event timelines, and Helm charts. This makes it an essential component for automated infrastructure management where agents need to diagnose why a service is failing or what changed in a cluster. By integrating radar into your agentic stack, you enable your automation systems to perform cluster audits and monitor live service traffic, effectively bridging the gap between high-level AI reasoning and low-level infrastructure state."
+          },
+          {
+            "heading": "Device-Level Control via agent-device",
+            "body": "Automation often requires interacting with external hardware or software environments beyond the server. The agent-device tool addresses this by providing a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop applications. This is particularly useful for AI coding agents that need to perform actions on simulators or physical devices. By using agent-device, you can extend your automation reach from the cloud to the edge, allowing agents to execute tasks that require direct interface manipulation. This tool is a critical selection for workflows involving automated testing, device configuration, or cross-platform application management where standard API calls are insufficient for the task at hand."
+          },
+          {
+            "heading": "Knowledge Management with WeKnora",
+            "body": "Automation is only as effective as the data it can access and process. WeKnora provides a specialized platform for turning raw documents into a queryable RAG system and a self-maintaining Wiki. This is distinct from the other tools in this comparison because it focuses on the knowledge layer rather than orchestration or infrastructure. By integrating WeKnora, your AI agents gain the ability to perform autonomous reasoning over a structured knowledge base. This is ideal for organizations that need to automate documentation updates or provide agents with a reliable source of truth. When selecting your stack, consider whether your agents require deep contextual understanding of internal documents, which makes WeKnora a necessary addition."
+          },
+          {
+            "heading": "Selection Methodology and Compatibility",
+            "body": "Our selection method focuses on the functional role each tool plays within an automation architecture. We categorized these tools into four pillars: orchestration (LibreChat, litellm), infrastructure observability (radar), device interaction (agent-device), and knowledge management (WeKnora). Compatibility is largely driven by the adoption of the MCP standard, which allows radar and agent-device to communicate with agentic systems. When building your stack, we recommend starting with a core gateway like litellm for API management, then adding specialized servers like radar or agent-device based on your specific operational needs. Always verify your environment requirements, as these projects vary in their deployment complexity and system dependencies."
+          }
+        ],
+        "conclusion": "By aligning these tools with your specific automation goals—whether that is managing Kubernetes clusters, controlling devices, or orchestrating LLMs—you can build a modular and highly capable AI agent infrastructure.",
+        "hero_alt": "A digital illustration of interconnected nodes and data streams representing modern automation infrastructure.",
+        "mid_alt": "A diagram showing the five tools: LibreChat, radar, agent-device, WeKnora, and litellm, categorized by their specific roles in an automation workflow.",
+        "category": "AI & automation"
+      },
+      "fr": {
+        "title": "Choisir une infrastructure d'automatisation : LibreChat, radar, agent-device, WeKnora et litellm",
+        "description": "Une comparaison pratique d'outils open-source pour les agents IA, la gestion d'infrastructure et le contrôle d'appareils pour optimiser vos flux de travail.",
+        "keyword": "infrastructure d'automatisation d'agents IA",
+        "intro": "À mesure que les capacités des agents IA se développent, le choix de l'infrastructure devient crucial pour construire des flux d'automatisation fiables. Ce guide évalue cinq outils open-source distincts — LibreChat, radar, agent-device, WeKnora et litellm — pour vous aider à déterminer quels composants correspondent le mieux à vos besoins techniques. En nous concentrant sur leurs fonctions principales, de l'orchestration LLM au contrôle des appareils et à la gestion des connaissances, nous proposons une approche structurée pour bâtir votre pile d'automatisation.",
+        "sections": [
+          {
+            "heading": "Orchestration IA unifiée avec LibreChat et litellm",
+            "body": "Lors de la construction d'une couche d'automatisation, la première décision concerne la gestion de l'accès aux modèles et de l'interaction utilisateur. LibreChat sert de plateforme complète et auto-hébergée offrant un accès unifié à plusieurs LLM, dont OpenAI, Claude et des modèles locaux. Il excelle dans les environnements nécessitant un accès multi-utilisateurs. À l'inverse, litellm fonctionne comme une passerelle IA haute performance. Avec son cœur en Rust et son SDK Python, il est conçu pour les développeurs ayant besoin d'appeler plus de 100 API LLM via un format standardisé. Alors que LibreChat est une application complète, litellm est un utilitaire backend pour l'équilibrage de charge et le suivi des coûts. Le choix dépend de votre besoin d'une interface de chat ou d'une passerelle API robuste."
+          },
+          {
+            "heading": "Observabilité de l'infrastructure avec radar",
+            "body": "Pour les équipes gérant des déploiements complexes, radar offre une solution spécialisée pour l'observabilité Kubernetes. Il fonctionne comme une interface utilisateur open-source incluant un serveur MCP intégré, permettant aux agents IA d'interagir directement avec les données du cluster. Contrairement aux outils IA généralistes, radar fournit des informations spécifiques sur les problèmes, la topologie, les chronologies d'événements et les graphiques Helm. Cela en fait un composant essentiel pour la gestion automatisée de l'infrastructure où les agents doivent diagnostiquer les pannes. En intégrant radar, vous permettez à vos systèmes d'automatisation d'effectuer des audits de cluster et de surveiller le trafic de service en direct, comblant le fossé entre le raisonnement IA et l'état de l'infrastructure."
+          },
+          {
+            "heading": "Contrôle au niveau des appareils via agent-device",
+            "body": "L'automatisation nécessite souvent d'interagir avec des environnements matériels ou logiciels externes. L'outil agent-device répond à ce besoin en fournissant une CLI, un serveur MCP et une API Node.js typée pour contrôler des applications mobiles, web, TV et de bureau. Cela est particulièrement utile pour les agents de codage IA devant effectuer des actions sur des simulateurs ou des appareils physiques. En utilisant agent-device, vous étendez votre portée d'automatisation du cloud vers la périphérie, permettant aux agents d'exécuter des tâches nécessitant une manipulation directe de l'interface. Cet outil est un choix critique pour les flux de travail impliquant des tests automatisés ou la gestion d'applications multiplateformes."
+          },
+          {
+            "heading": "Gestion des connaissances avec WeKnora",
+            "body": "L'automatisation n'est efficace que si elle peut accéder aux données. WeKnora fournit une plateforme spécialisée pour transformer des documents bruts en un système RAG interrogeable et un Wiki auto-maintenu. Cet outil se distingue par son focus sur la couche de connaissances plutôt que sur l'orchestration. En intégrant WeKnora, vos agents IA acquièrent la capacité d'effectuer un raisonnement autonome sur une base de connaissances structurée. C'est idéal pour les organisations ayant besoin d'automatiser les mises à jour de documentation ou de fournir aux agents une source de vérité fiable. Lors de la sélection de votre pile, déterminez si vos agents nécessitent une compréhension contextuelle approfondie des documents internes."
+          },
+          {
+            "heading": "Méthodologie de sélection et compatibilité",
+            "body": "Notre méthode de sélection se concentre sur le rôle fonctionnel de chaque outil dans une architecture d'automatisation. Nous avons classé ces outils en quatre piliers : orchestration (LibreChat, litellm), observabilité (radar), interaction avec les appareils (agent-device) et gestion des connaissances (WeKnora). La compatibilité est largement dictée par l'adoption du standard MCP, qui permet à radar et agent-device de communiquer avec les systèmes agentiques. Lors de la construction de votre pile, nous recommandons de commencer par une passerelle comme litellm pour la gestion des API, puis d'ajouter des serveurs spécialisés comme radar ou agent-device selon vos besoins opérationnels. Vérifiez toujours les exigences de votre environnement, car ces projets varient en complexité de déploiement."
+          }
+        ],
+        "conclusion": "En alignant ces outils sur vos objectifs d'automatisation, qu'il s'agisse de gérer des clusters Kubernetes, de contrôler des appareils ou d'orchestrer des LLM, vous pouvez construire une infrastructure d'agents IA modulaire et performante.",
+        "hero_alt": "Illustration numérique de nœuds interconnectés représentant une infrastructure d'automatisation moderne.",
+        "mid_alt": "Diagramme montrant les cinq outils : LibreChat, radar, agent-device, WeKnora et litellm, classés par rôle.",
+        "category": "IA et automatisation"
+      },
+      "ar": {
+        "title": "اختيار بنية الأتمتة: LibreChat وradar وagent-device وWeKnora وlitellm",
+        "description": "مقارنة عملية لأدوات مفتوحة المصدر لوكلاء الذكاء الاصطناعي وإدارة البنية التحتية والتحكم في الأجهزة لتبسيط سير عملك التقني.",
+        "keyword": "بنية أتمتة وكلاء الذكاء الاصطناعي",
+        "intro": "مع توسع قدرات وكلاء الذكاء الاصطناعي، أصبح اختيار البنية التحتية المناسبة أمراً بالغ الأهمية لبناء سير عمل أتمتة موثوق. يقيم هذا الدليل خمس أدوات مفتوحة المصدر متميزة - LibreChat وradar وagent-device وWeKnora وlitellm - لمساعدتك في تحديد المكونات التي تناسب متطلباتك التقنية. من خلال التركيز على وظائفها الأساسية، بدءاً من تنسيق نماذج اللغة الكبيرة وصولاً إلى التحكم في الأجهزة وإدارة المعرفة، نقدم نهجاً منظماً لبناء حزمة الأتمتة الخاصة بك.",
+        "sections": [
+          {
+            "heading": "تنسيق الذكاء الاصطناعي الموحد مع LibreChat وlitellm",
+            "body": "عند بناء طبقة الأتمتة، يتمثل القرار الأول في كيفية التعامل مع الوصول إلى النماذج وتفاعل المستخدم. تعمل LibreChat كمنصة شاملة ذاتية الاستضافة توفر وصولاً موحداً لنماذج لغوية متعددة، بما في ذلك OpenAI وClaude والنماذج المحلية. تتفوق المنصة في البيئات التي تتطلب وصولاً متعدد المستخدمين. على العكس من ذلك، تعمل litellm كبوابة ذكاء اصطناعي عالية الأداء. بفضل نواتها المكتوبة بلغة Rust ومكتبة Python، فهي مصممة للمطورين الذين يحتاجون إلى استدعاء أكثر من 100 واجهة برمجة تطبيقات للنماذج اللغوية باستخدام تنسيق موحد. بينما تعد LibreChat تطبيقاً كاملاً، تعد litellm أداة خلفية لموازنة الأحمال وتتبع التكاليف. يعتمد الاختيار على ما إذا كنت بحاجة إلى واجهة دردشة للمستخدم أو بوابة برمجة تطبيقات قوية."
+          },
+          {
+            "heading": "مراقبة البنية التحتية باستخدام radar",
+            "body": "بالنسبة للفرق التي تدير عمليات نشر معقدة، توفر radar حلاً متخصصاً لمراقبة Kubernetes. تعمل كواجهة مستخدم مفتوحة المصدر تتضمن خادم MCP مدمج، مما يسمح لوكلاء الذكاء الاصطناعي بالتفاعل مباشرة مع بيانات العنقود. على عكس أدوات الذكاء الاصطناعي العامة، توفر radar رؤى محددة حول المشكلات والطوبولوجيا والجداول الزمنية للأحداث ومخططات Helm. هذا يجعلها مكوناً أساسياً لإدارة البنية التحتية المؤتمتة حيث يحتاج الوكلاء إلى تشخيص سبب فشل الخدمة. من خلال دمج radar في حزمة الوكلاء الخاصة بك، يمكنك تمكين أنظمة الأتمتة من إجراء عمليات تدقيق للعنقود ومراقبة حركة مرور الخدمة المباشرة، مما يسد الفجوة بين التفكير المنطقي للذكاء الاصطناعي وحالة البنية التحتية."
+          },
+          {
+            "heading": "التحكم في مستوى الجهاز عبر agent-device",
+            "body": "غالباً ما تتطلب الأتمتة التفاعل مع بيئات الأجهزة أو البرامج الخارجية. تعالج أداة agent-device هذه الحاجة من خلال توفير واجهة سطر أوامر وخادم MCP وواجهة برمجة تطبيقات Node.js للتحكم في تطبيقات الهاتف والويب والتلفزيون وسطح المكتب. هذا مفيد بشكل خاص لوكلاء برمجة الذكاء الاصطناعي الذين يحتاجون إلى تنفيذ إجراءات على المحاكيات أو الأجهزة الفعلية. باستخدام agent-device، يمكنك توسيع نطاق الأتمتة من السحابة إلى الحافة، مما يسمح للوكلاء بتنفيذ المهام التي تتطلب معالجة مباشرة للواجهة. تعد هذه الأداة خياراً حاسماً لسير العمل الذي يتضمن اختبارات مؤتمتة أو إدارة تطبيقات عبر منصات متعددة."
+          },
+          {
+            "heading": "إدارة المعرفة مع WeKnora",
+            "body": "لا تكون الأتمتة فعالة إلا بقدر البيانات التي يمكنها الوصول إليها ومعالجتها. توفر WeKnora منصة متخصصة لتحويل المستندات الخام إلى نظام RAG قابل للاستعلام وويكي ذاتي الصيانة. تتميز هذه الأداة بتركيزها على طبقة المعرفة بدلاً من التنسيق أو البنية التحتية. من خلال دمج WeKnora، يكتسب وكلاء الذكاء الاصطناعي القدرة على إجراء استدلال مستقل عبر قاعدة معرفية منظمة. هذا مثالي للمؤسسات التي تحتاج إلى أتمتة تحديثات الوثائق أو تزويد الوكلاء بمصدر موثوق للمعلومات. عند اختيار حزمتك، حدد ما إذا كان وكلاؤك يحتاجون إلى فهم سياقي عميق للمستندات الداخلية."
+          },
+          {
+            "heading": "منهجية الاختيار والتوافق",
+            "body": "تركز منهجية الاختيار لدينا على الدور الوظيفي لكل أداة داخل بنية الأتمتة. قمنا بتصنيف هذه الأدوات إلى أربع ركائز: التنسيق (LibreChat وlitellm)، ومراقبة البنية التحتية (radar)، والتفاعل مع الأجهزة (agent-device)، وإدارة المعرفة (WeKnora). يتم تحديد التوافق إلى حد كبير من خلال اعتماد معيار MCP، الذي يسمح لـ radar وagent-device بالتواصل مع الأنظمة الوكيلة. عند بناء حزمتك، نوصي بالبدء ببوابة مثل litellm لإدارة واجهة برمجة التطبيقات، ثم إضافة خوادم متخصصة مثل radar أو agent-device بناءً على احتياجاتك التشغيلية. تحقق دائماً من متطلبات بيئتك، حيث تختلف هذه المشاريع في تعقيد النشر."
+          }
+        ],
+        "conclusion": "من خلال مواءمة هذه الأدوات مع أهداف الأتمتة الخاصة بك، سواء كان ذلك لإدارة عناقيد Kubernetes أو التحكم في الأجهزة أو تنسيق النماذج اللغوية، يمكنك بناء بنية تحتية معيارية وقوية لوكلاء الذكاء الاصطناعي.",
+        "hero_alt": "رسم توضيحي رقمي لعقد مترابطة تمثل بنية أتمتة حديثة.",
+        "mid_alt": "رسم بياني يوضح الأدوات الخمس: LibreChat وradar وagent-device وWeKnora وlitellm، مصنفة حسب أدوارها.",
+        "category": "الذكاء الاصطناعي والأتمتة"
+      }
+    },
+    "tools": [
+      {
+        "id": "github-600596928",
+        "name": "LibreChat",
+        "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+        "source": "https://github.com/LibreChat-AI/LibreChat",
+        "path": "/ai-tools/apps/librechat-ai-librechat-600596928/",
+        "platform": "Project / see requirements",
+        "date": "2026-12-03",
+        "stars": 47781
+      },
+      {
+        "id": "github-1137865761",
+        "name": "radar",
+        "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
+        "source": "https://github.com/skyhook-io/radar",
+        "path": "/mcp/apps/skyhook-io-radar-1137865761/",
+        "platform": "MCP / see setup",
+        "date": "2026-12-03",
+        "stars": 4332
+      },
+      {
+        "id": "github-1146193768",
+        "name": "agent-device",
+        "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.",
+        "source": "https://github.com/callstack/agent-device",
+        "path": "/mcp/apps/callstack-agent-device-1146193768/",
+        "platform": "MCP / see setup",
+        "date": "2026-12-03",
+        "stars": 5609
+      },
+      {
+        "id": "github-1024118326",
+        "name": "WeKnora",
+        "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+        "source": "https://github.com/Tencent/WeKnora",
+        "path": "/ai-tools/apps/tencent-weknora-1024118326/",
+        "platform": "Project / see requirements",
+        "date": "2026-12-03",
+        "stars": 38738
+      },
+      {
+        "id": "github-671269505",
+        "name": "litellm",
+        "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+        "source": "https://github.com/BerriAI/litellm",
+        "path": "/ai-tools/apps/berriai-litellm-671269505/",
+        "platform": "Project / see requirements",
+        "date": "2026-12-01",
+        "stars": 64233
+      }
+    ],
+    "signals": [
+      "kien michael spiller missing",
+      "Anthropic and OpenAI should release their secret internal models",
+      "Nvidia partners with SpaceX to launch datacenters into space",
+      "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "Agent harnesses need their eBPF",
+      "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs"
+    ]
   }
 ]
