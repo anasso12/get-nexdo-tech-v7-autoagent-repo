@@ -24022,5 +24022,701 @@
         "limitations": "قد تظهر تحذيرات نظام التشغيل عند تثبيت الإصدارات غير الموقعة على نظامي macOS و ويندوز. يتطلب الإعداد المتقدم استخدام أنفاق SSH والخوادم الوسيطة ومصادقة AWS SSO بشكل صحيح."
       }
     }
+  },
+  {
+    "id": "snchimata/tokenfold",
+    "slug": "tokenfold",
+    "name": "tokenfold",
+    "description": "Private, provider-neutral context compression for LLMs. Reversibly compress schemas and logs inside your perimeter with zero third-party calls.",
+    "stars": 636,
+    "last_release": "2026-12-03T06:38:23Z",
+    "last_push": "2026-12-03T06:23:55Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "tokenfold-0.6.1-anylinux-aarch64.AppImage",
+      "tokenfold-0.6.1-anylinux-x86_64.AppImage",
+      "tokenfold-x86_64-pc-windows-msvc.exe"
+    ],
+    "repo_url": "https://github.com/snchimata/tokenfold",
+    "release_url": "https://github.com/snchimata/tokenfold/releases/tag/v0.6.1",
+    "topics": [
+      "cli",
+      "compression",
+      "context-window",
+      "cost-reduction",
+      "developer-tools",
+      "json",
+      "llm",
+      "lossless-compression",
+      "mcp",
+      "openai",
+      "prompt-engineering",
+      "proxy",
+      "python",
+      "rust",
+      "token-optimization",
+      "tokenizer",
+      "tokens",
+      "typescript"
+    ],
+    "category": "Developer",
+    "score": 69.891,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/snchimata/tokenfold/main/docs/assets/tokenfold-logo.png",
+    "copy": {
+      "en": {
+        "title": "tokenfold Download & Desktop Guide | NEXDO",
+        "meta_description": "Download tokenfold for private, provider-neutral LLM context compression. Manage JSON, logs, and schemas offline with this Apache-2.0 developer tool.",
+        "keyword": "tokenfold, LLM context compression, developer tool, offline data fitting",
+        "summary": "tokenfold is a developer-focused utility designed for private, provider-neutral context compression of LLM inputs. It allows users to fit text, JSON, and grouped context into specific token budgets locally without third-party calls.",
+        "benefits": "It provides structural efficiency for LLM requests by enabling reversible compression of schemas and logs within your own perimeter. The tool supports a model-free core workflow while offering optional, explicit integration for relevance-based selection.",
+        "install": "Download the appropriate AppImage or Windows executable from the official GitHub release page at https://github.com/snchimata/tokenfold/releases/tag/v0.6.1. Alternatively, Python developers can install the SDK directly via pip using the command: python -m pip install \"tokenfold==0.6.1\".",
+        "limitations": "The tool requires explicit configuration for advanced features like relevance ranking, and users must manage model file acquisition separately if using the Select component. Exact token counts provided by the tool may differ from final provider-side billing or framing counts."
+      },
+      "fr": {
+        "title": "Guide de téléchargement et bureau tokenfold | NEXDO",
+        "meta_description": "Téléchargez tokenfold pour la compression de contexte LLM privée et neutre. Gérez vos données hors ligne avec cet outil sous licence Apache-2.0.",
+        "keyword": "tokenfold, compression de contexte LLM, outil développeur, traitement de données local",
+        "summary": "tokenfold est un utilitaire destiné aux développeurs permettant la compression privée et neutre de contextes pour les LLM. Il permet d'ajuster des textes, des fichiers JSON et des contextes groupés dans des limites de jetons définies, le tout sans appels tiers.",
+        "benefits": "Il assure une efficacité structurelle pour les requêtes LLM en permettant la compression réversible de schémas et de journaux au sein de votre propre périmètre. L'outil propose un flux de travail central sans modèle, tout en offrant une intégration explicite pour la sélection basée sur la pertinence.",
+        "install": "Téléchargez l'AppImage ou l'exécutable Windows correspondant depuis la page de publication officielle sur https://github.com/snchimata/tokenfold/releases/tag/v0.6.1. Les développeurs Python peuvent également installer le SDK via la commande : python -m pip install \"tokenfold==0.6.1\".",
+        "limitations": "L'utilisation de fonctionnalités avancées comme le classement de pertinence nécessite une configuration explicite et l'acquisition séparée des fichiers de modèle. Les décomptes de jetons indiqués peuvent varier par rapport aux méthodes de facturation réelles des fournisseurs de modèles."
+      },
+      "ar": {
+        "title": "دليل تحميل واستخدام tokenfold | NEXDO",
+        "meta_description": "قم بتحميل tokenfold لضغط سياق نماذج اللغة (LLM) بشكل خاص ومحايد. أداة مطورين مفتوحة المصدر لإدارة البيانات محلياً.",
+        "keyword": "tokenfold, ضغط سياق LLM, أدوات المطورين, معالجة البيانات محلياً",
+        "summary": "تعد tokenfold أداة موجهة للمطورين تهدف إلى ضغط سياق نماذج اللغة (LLM) بشكل خاص ومحايد. تتيح الأداة للمستخدمين ملاءمة النصوص وملفات JSON والسياقات المجمعة ضمن حدود محددة من الرموز (tokens) محلياً دون الحاجة لاتصالات خارجية.",
+        "benefits": "توفر الأداة كفاءة هيكلية لطلبات نماذج اللغة من خلال ضغط المخططات والسجلات بشكل عكسي داخل بيئتك الخاصة. كما تدعم سير عمل أساسي لا يعتمد على نماذج خارجية، مع توفير خيارات دمج صريحة لاختيار المحتوى بناءً على الأهمية.",
+        "install": "قم بتحميل ملف AppImage أو ملف التشغيل الخاص بنظام ويندوز من صفحة الإصدارات الرسمية على الرابط https://github.com/snchimata/tokenfold/releases/tag/v0.6.1. يمكن لمطوري بايثون تثبيت حزمة SDK مباشرة باستخدام الأمر: python -m pip install \"tokenfold==0.6.1\".",
+        "limitations": "تتطلب الميزات المتقدمة مثل تصنيف الأهمية تكويناً صريحاً، ويجب على المستخدمين الحصول على ملفات النماذج بشكل منفصل. قد تختلف أعداد الرموز التي توفرها الأداة عن طرق الحساب أو التقطيع الفعلية لدى مزودي خدمات النماذج."
+      }
+    }
+  },
+  {
+    "id": "WilliamSchack/Echolite",
+    "slug": "echolite",
+    "name": "Echolite",
+    "description": "Echolite is a multi platform music downloader that downloads songs with their metadata through an easy to use GUI. Currently supports Spotify & YouTube",
+    "stars": 534,
+    "last_release": "2026-12-03T03:13:32Z",
+    "last_push": "2026-12-03T03:13:32Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "Echolite-Linux-aarch64.AppImage",
+      "Echolite-Linux-x86_64.AppImage",
+      "Echolite-MacOS-arm64.dmg",
+      "Echolite-MacOS-x86_64.dmg",
+      "Echolite-Windows-x64-Installer.exe"
+    ],
+    "repo_url": "https://github.com/WilliamSchack/Echolite",
+    "release_url": "https://github.com/WilliamSchack/Echolite/releases/tag/v2.1.2",
+    "topics": [
+      "album-downloader",
+      "cpp",
+      "desktop-app",
+      "downloader",
+      "ffmpeg",
+      "gui",
+      "linux",
+      "macos",
+      "music",
+      "music-downloader",
+      "playlist-downloader",
+      "qml",
+      "qt",
+      "song-downloader",
+      "spotify",
+      "taglib",
+      "windows",
+      "youtube",
+      "youtube-music"
+    ],
+    "category": "Creative",
+    "score": 69.43,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/WilliamSchack/Echolite/main/resources/icons/Icon.png",
+    "copy": {
+      "en": {
+        "title": "Echolite Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Echolite for Windows, macOS, and Linux to download songs with metadata from Spotify and YouTube using a graphical user interface.",
+        "keyword": "Echolite music downloader",
+        "summary": "Echolite is a multi-platform desktop application designed to download songs along with their metadata from supported sources like Spotify and YouTube. It provides a graphical user interface featuring customizable output settings to manage your audio file downloads. The software operates under the GPL-3.0 license and is distributed via official GitHub releases.",
+        "benefits": "Provides a centralized graphical user interface to manage song downloads from multiple platforms with adjustable output configurations. Automatically detects system-installed dependencies on Linux and macOS builds.",
+        "install": "Navigate to the official GitHub repository and download the appropriate installer for your operating system, such as the Windows x64 installer executable. Run the downloaded file and follow any platform-specific prompts to complete setup.",
+        "limitations": "Users are solely responsible for any legal consequences regarding downloaded content and copyrighted material. macOS builds require manual quarantine attribute removal via terminal due to an unsigned developer certificate."
+      },
+      "fr": {
+        "title": "Télécharger Echolite | Guide Bureau NEXDO",
+        "meta_description": "Téléchargez Echolite pour Windows, macOS et Linux afin de récupérer des chansons avec leurs métadonnées depuis Spotify et YouTube via une interface graphique.",
+        "keyword": "télécharger Echolite",
+        "summary": "Echolite est une application de bureau multiplateforme permettant de télécharger des chansons et leurs métadonnées à partir de sources prises en charge telles que Spotify et YouTube. Elle offre une interface graphique dotée de paramètres de configuration pour personnaliser les fichiers de sortie. Le logiciel est publié sous licence GPL-3.0 sur le dépôt officiel du développeur.",
+        "benefits": "Permet de centraliser le téléchargement de pistes audio depuis plusieurs plateformes via une interface utilisateur graphique. Intègre des options pour ajuster les paramètres de sortie selon vos préférences.",
+        "install": "Accédez au dépôt officiel GitHub du projet et téléchargez le fichier d'installation correspondant à votre système d'exploitation. Exécutez le fichier téléchargé pour procéder à l'installation sur votre machine.",
+        "limitations": "Les utilisateurs assument l'entière responsabilité légale du téléchargement de matériel protégé par des droits d'auteur. Sur macOS, une commande de terminal est requise pour contourner l'avertissement de signature de développeur non vérifié."
+      },
+      "ar": {
+        "title": "تحميل برنامج Echolite | دليل سطح المكتب NEXDO",
+        "meta_description": "قم بتنزيل برنامج Echolite لأنظمة ويندوز، ماك، وليكسوس لتنزيل الأغاني مع البيانات الوصفية من يوتيوب وسبوتيفاي عبر واجهة رسومية.",
+        "keyword": "برنامج Echolite",
+        "summary": "إيكولايت هو تطبيق سطح مكتب متعدد المنصات مصمم لتنزيل الأغاني مع بياناتها الوصفية من منصات مدعومة مثل سبوتيفاي ويوتيوب. يوفر التطبيق واجهة مستخدم رسومية تتضمن إعدادات مختلفة لتخصيص ملفات الإخراج حسب رغبتك. يتم توزيع البرنامج بموجب رخصة جنو العمومية الإصدار 3.0 عبر مستودع جيت هاب الرسمي.",
+        "benefits": "يوفر واجهة مستخدم رسومية سهلة الاستخدام للتعامل مع ملفات الصوت وتنزيلها من منصات متعددة. يتضمن خيارات لإدارة وتنظيم إعدادات الإخراج للملفات الصوتية.",
+        "install": "انتقل إلى مستودع جيت هاب الرسمي الخاص بالمشروع وقم بتنزيل حزمة التثبيت المناسبة لنظام التشغيل لديك. افتح الملف المُنزّل واتبع الخطوات لإتمام عملية التثبيت على جهازك.",
+        "limitations": "يتحمل المستخدمون وحدهم المسؤولية القانونية المحتملة المتعلقة بتنزيل المواد المحمية بحقوق النشر. يتطلب تشغيل التطبيق على نظام ماك إزالة علامة الحظر يدويًا نظرًا لعدم توقيع التطبيق بشهادة مطور معتمدة."
+      }
+    }
+  },
+  {
+    "id": "xpf0000/FlyEnv",
+    "slug": "flyenv",
+    "name": "FlyEnv",
+    "description": "Native local development environment for Windows, macOS & Linux. A modern alternative to XAMPP, MAMP, Laragon and Laravel Herd, with runtimes, databases, web servers, local sites, HTTPS, AI coding tools and MCP.",
+    "stars": 3401,
+    "last_release": "2026-11-22T14:10:50Z",
+    "last_push": "2026-12-03T06:26:45Z",
+    "license": "BSD-3-Clause",
+    "assets": [
+      "FlyEnv-4.21.1-arm64.deb",
+      "FlyEnv-4.21.1-arm64.dmg",
+      "FlyEnv-4.21.1-arm64.rpm",
+      "FlyEnv-4.21.1-x64.deb",
+      "FlyEnv-4.21.1-x64.rpm",
+      "FlyEnv-4.21.1.dmg",
+      "FlyEnv-Portable-4.21.1.exe",
+      "FlyEnv-Setup-4.21.1.exe"
+    ],
+    "repo_url": "https://github.com/xpf0000/FlyEnv",
+    "release_url": "https://github.com/xpf0000/FlyEnv/releases/tag/v4.21.1",
+    "topics": [
+      "dev-environment",
+      "developer-tools",
+      "development-environment",
+      "docker-alternative",
+      "docker-alternatives",
+      "laragon-alternative",
+      "laravel-herd-alternative",
+      "linux",
+      "local-development",
+      "mamp-alternative",
+      "mcp",
+      "mcp-server",
+      "mysql",
+      "nginx",
+      "nodejs",
+      "php",
+      "postgresql",
+      "python",
+      "redis",
+      "xampp-alternative"
+    ],
+    "category": "Developer",
+    "score": 68.629,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/xpf0000/FlyEnv/master/build/256x256.png",
+    "copy": {
+      "en": {
+        "title": "FlyEnv Download & Desktop Guide | NEXDO",
+        "meta_description": "Download FlyEnv for Windows, macOS, and Linux. Manage local runtimes, databases, web servers, and AI coding integrations in one native workspace.",
+        "keyword": "FlyEnv local development environment",
+        "summary": "FlyEnv is an open-source, native local development environment designed for Windows, macOS, and Linux desktop systems. It allows developers to run runtimes like PHP, Node.js, Python, Java, and Go alongside databases and web servers from a single application interface. The software includes support for local HTTPS, project-specific runtime versions, startup groups, and AI coding tools via an integrated MCP server.",
+        "benefits": "Enables multi-language runtime management and local domain configuration without mandatory container setups. Provides extensible capabilities through a built-in plugin market and startup group automation.",
+        "install": "Obtain the official installer or package matching your operating system directly from the GitHub releases repository or the official site. Run the downloaded setup file or package following standard installation procedures for your platform.",
+        "limitations": "Installing and updating plugins through the market requires an active license, and some plugins may have specific operating system or runtime requirements."
+      },
+      "fr": {
+        "title": "Télécharger FlyEnv et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez FlyEnv pour Windows, macOS et Linux. Gérez des environnements de développement locaux, des bases de données et des outils d'IA.",
+        "keyword": "environnement de développement local FlyEnv",
+        "summary": "FlyEnv est un environnement de développement local natif et open-source destiné aux systèmes Windows, macOS et Linux. Il regroupe l'exécution de langages tels que PHP, Node.js, Python, Java et Go, ainsi que des bases de données et des serveurs Web au sein d'une seule interface de bureau. L'application gère également les connexions HTTPS locales, les versions par projet et les outils de codage par IA via un serveur MCP intégré.",
+        "benefits": "Permet la gestion de runtimes multilingues et de domaines locaux sans configuration obligatoire de conteneurs. Offre des fonctionnalités extensibles grâce à un marché de plugins intégré et des groupes de démarrage.",
+        "install": "Récupérez l'installeur officiel ou le paquet correspondant à votre système d'exploitation directement depuis le dépôt des versions GitHub ou le site officiel. Exécutez le fichier de configuration téléchargé en respectant les procédures d'installation standard de votre plateforme.",
+        "limitations": "L'installation et la mise à jour des plugins via le marché nécessitent une licence active, et certains plugins peuvent imposer des prérequis système."
+      },
+      "ar": {
+        "title": "تحميل برنامج FlyEnv ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتحميل FlyEnv لأنظمة ويندوز وماك ولينكس. قم بإدارة بيئات التطوير المحلية وقواعد البيانات وأدوات الذكاء الاصطناعي من مكان واحد.",
+        "keyword": "بيئة تطوير محلية FlyEnv",
+        "summary": "برنامج FlyEnv هو بيئة تطوير محلية أصلية ومفتوحة المصدر لأنظمة ويندوز وماك ولينكس. يتيح تشغيل بيئات التشغيل مثل PHP وNode.js وPython وJava وGo إلى جانب قواعد البيانات وخوادم الويب من تطبيق سطح مكتب واحد. يتضمن البرنامج دعمًا لبروتوكول HTTPS المحلي وإصدارات بيئة التشغيل الخاصة بالمشاريع وأدوات الذكاء الاصطناعي عبر خادم MCP مدمج.",
+        "benefits": "يسهل إدارة لغات البرمجة المتعددة وإعداد النطاقات المحلية دون الحاجة لإعداد حاويات افتراضية إلزامية. يوفر قدرات قابلة للتوسيع من خلال سوق إضافات مدمج ومجموعات بدء التشغيل.",
+        "install": "احصل على المثبت الرسمي أو الحزمة المرفقة المناسبة لنظام التشغيل الخاص بك مباشرة من مستودع إصدارات جيت هب أو الموقع الرسمي. قم بتشغيل ملف الإعداد أو الحزمة باتباع خطوات التثبيت القياسية لمنصتك.",
+        "limitations": "يتطلب تثبيت وتحديث الإضافات عبر السوق وجود ترخيص نشط، وقد تحتوي بعض الإضافات على متطلبات تشغيل خاصة بالنظام أو بيئة العمل."
+      }
+    }
+  },
+  {
+    "id": "h3pdesign/Neon-Vision-Editor",
+    "slug": "neon-vision-editor",
+    "name": "Neon-Vision-Editor",
+    "description": "A native Swift editor for Code and Markdown across macOS, iPadOS, iOS, and visionOS.",
+    "stars": 471,
+    "last_release": "2026-12-03T05:17:05Z",
+    "last_push": "2026-12-03T05:51:32Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "Neon.Vision.Editor.app.dmg"
+    ],
+    "repo_url": "https://github.com/h3pdesign/Neon-Vision-Editor",
+    "release_url": "https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.3.0",
+    "topics": [
+      "appkit",
+      "code-editor",
+      "developer-tools",
+      "ios",
+      "ipados",
+      "macos",
+      "markdown",
+      "swift",
+      "swiftui",
+      "syntax-highlighting",
+      "uikit",
+      "visionos"
+    ],
+    "category": "Creative",
+    "score": 68.076,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/h3pdesign/Neon-Vision-Editor/main/docs/images/NeonVisionEditorIcon.png?v=20260310",
+    "copy": {
+      "en": {
+        "title": "Neon-Vision-Editor Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Neon-Vision-Editor, a native Swift editor for code and Markdown on macOS, with version 2.3.0 release assets and direct GitHub instructions.",
+        "keyword": "Neon-Vision-Editor macOS download",
+        "summary": "Neon-Vision-Editor is a native Swift application designed for editing code and Markdown files across Apple platforms. The software offers minimal interface design with quick file access, avoiding heavy IDE bloat for streamlined editing. Version 2.3.0 introduces a Transform menu, toolbar sidebar toggles, and specialized formatting utilities.",
+        "benefits": "The application features built-in text transformation tools for changing cases and encoding data like Base64 or URLs. On macOS, it supports clickable color swatches for HEX values inside JSON, JSONC, and JSON5 files.",
+        "install": "Obtain the Neon.Vision.Editor.app.dmg file directly from the official GitHub Releases repository. Ensure your desktop environment runs Apple Silicon hardware, as Intel Macs are unsupported.",
+        "limitations": "Intel-based Mac computers are not supported since version 1.8.3, requiring Apple Silicon hardware for desktop use."
+      },
+      "fr": {
+        "title": "Neon-Vision-Editor Download & Desktop Guide | NEXDO",
+        "meta_description": "Téléchargez Neon-Vision-Editor, un éditeur Swift natif pour le code et Markdown sous macOS, avec les instructions de la version 2.3.0.",
+        "keyword": "Neon-Vision-Editor macOS télécharger",
+        "summary": "Neon-Vision-Editor est une application Swift native conçue pour l'édition de code et de fichiers Markdown sur les plateformes Apple. Le logiciel propose une interface épurée avec un accès rapide aux fichiers, évitant l'alourdissement des EDI traditionnels. La version 2.3.0 intègre un menu de transformation ainsi que des utilitaires de formatage spécialisés.",
+        "benefits": "L'application intègre des outils de transformation de texte pour modifier la casse et encoder des données telles que Base64 ou les URL. Sur macOS, elle affiche des échantillons de couleurs cliquables pour les valeurs HEX dans les fichiers JSON, JSONC et JSON5.",
+        "install": "Téléchargez le fichier Neon.Vision.Editor.app.dmg directement depuis le dépôt officiel GitHub Releases. Vérifiez que votre poste utilise une puce Apple Silicon, les Mac Intel n'étant pas pris en charge.",
+        "limitations": "Les ordinateurs Mac équipés de processeurs Intel ne sont pas pris en charge depuis la version 1.8.3."
+      },
+      "ar": {
+        "title": "Neon-Vision-Editor Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل Neon-Vision-Editor، وهو محرر Swift أصي للرموز وMarkdown على نظام macOS، مع تفاصيل الإصدار 2.3.0 وروابط GitHub.",
+        "keyword": "تحميل Neon-Vision-Editor لنظام macOS",
+        "summary": "تطبيق Neon-Vision-Editor هو برنامج Swift أصلي مخصص لتحرير التعليمات البرمجية وملفات Markdown عبر منصات Apple المختلفة. يوفر البرنامج تصميماً مبسطاً بواجهة خالية من الانتفاخ البرمجية المعتادة لضمان الوصول السريع إلى الملفات. يتضمن الإصدار 2.3.0 قائمة تحويل نصية جديدة وأدوات تنسيق مخصصة.",
+        "benefits": "يحتوي التطبيق على أدوات مدمجة لتحويل النصوص وتغيير حالتها بالإضافة إلى ترميز وفك ترميز بيانات Base64 وURLs. على نظام macOS، تظهر عينات ألوان قابلة للنقر لقيم HEX داخل ملفات JSON وJSONC وJSON5.",
+        "install": "احصل على ملف Neon.Vision.Editor.app.dmg مباشرة من مستفودع الإصدارات الرسمي على GitHub Releases. تأكد من تشغيل البيئة على أجهزة Apple Silicon نظراً لعدم دعم أجهزة Mac القائمة على Intel.",
+        "limitations": "أجهزة Mac التي تعمل بمعالجات Intel غير مدعومة منذ الإصدار 1.8.3."
+      }
+    }
+  },
+  {
+    "id": "saltmd/salt.md",
+    "slug": "salt-md",
+    "name": "salt.md",
+    "description": "The open-source workspace for people and AI agents. Docs, databases and realtime collaboration with an MCP server in the same binary, so agents work in the same workspace on the same permissions. One Go binary, one SQLite file, self-hosted.",
+    "stars": 190,
+    "last_release": "2026-12-02T09:09:10Z",
+    "last_push": "2026-12-02T09:07:01Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "salt-windows-amd64.exe"
+    ],
+    "repo_url": "https://github.com/saltmd/salt.md",
+    "release_url": "https://github.com/saltmd/salt.md/releases/tag/v1.1.9",
+    "topics": [
+      "ai-agents",
+      "collaboration",
+      "golang",
+      "knowledge-base",
+      "mcp",
+      "mcp-server",
+      "note-taking",
+      "notion-alternative",
+      "open-source",
+      "self-hosted",
+      "sqlite",
+      "wiki"
+    ],
+    "category": "Productivity",
+    "score": 64.495,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/saltmd/salt.md/main/web/public/logo.svg",
+    "copy": {
+      "en": {
+        "title": "salt.md Download & Desktop Guide | NEXDO",
+        "meta_description": "Explore salt.md, an open-source workspace for users and AI agents featuring docs, databases, and realtime collaboration in a single binary file.",
+        "keyword": "salt.md desktop workspace",
+        "summary": "salt.md is an open-source workspace designed for both human users and AI agents to manage documents, databases, and realtime collaboration. Packaged as a single Go binary with an integrated SQLite file, it runs locally or on self-hosted infrastructure without external database requirements. The platform integrates an MCP server, allowing connected AI clients to interact directly with workspace pages and permissions.",
+        "benefits": "Supports structured databases, block editing, and realtime multi-user editing. Restricts AI agent permissions to prevent administrative changes or user management.",
+        "install": "Download the official Windows binary asset salt-windows-amd64.exe directly from the GitHub repository releases page. Alternatively, use the documented quickstart script or Docker container method provided by the publisher.",
+        "limitations": "AI agents cannot modify workspace settings, issue tokens, manage user accounts, or handle backups. Self-hosting requires managing your own reverse proxy, TLS certificates, and backup strategy."
+      },
+      "fr": {
+        "title": "Télécharger salt.md et Guide du Bureau | NEXDO",
+        "meta_description": "Découvrez salt.md, un espace de travail open source pour utilisateurs et agents IA avec documents et bases de données dans un seul binaire.",
+        "keyword": "espace de travail salt.md",
+        "summary": "salt.md est un espace de travail open source conçu pour les utilisateurs et les agents IA, regroupant documents, bases de données et collaboration en temps réel. Distribué sous forme de binaire Go unique avec un fichier SQLite, il fonctionne en auto-hébergement sans serveur de base de données externe. Il intègre un serveur MCP pour permettre aux clients IA connectés d'accéder aux pages selon des rôles stricts.",
+        "benefits": "Offre un éditeur de blocs complet ainsi que des bases de données dotées de colonnes typées et de multiples affichages. Isole les actions des agents pour qu'ils ne puissent pas modifier les paramètres administratifs.",
+        "install": "Téléchargez l'exécutable Windows officiel salt-windows-amd64.exe depuis la page des versions du dépôt GitHub. Vous pouvez également utiliser le script d'installation rapide ou conteneur Docker fourni par l'éditeur.",
+        "limitations": "Les agents IA n'ont aucun droit de gestion des comptes, de modification des paramètres d'instance ou de gestion des sauvegardes. L'auto-hébergement exige la configuration manuelle du proxy inverse et du protocole TLS."
+      },
+      "ar": {
+        "title": "تنزيل salt.md ودليل سطح المكتب | NEXDO",
+        "meta_description": "استكشف salt.md، مساحة عمل مفتوحة المصدر للمستخدمين ووكلاء الذكاء الاصطناعي تتضمن المستندات وقواعد البيانات في ملف ثنائي واحد.",
+        "keyword": "مساحة عمل salt.md",
+        "summary": "يعتبر salt.md مساحة عمل مفتوحة المصدر مخصصة للأشخاص ووكلاء الذكاء الاصطناعي لإدارة المستندات وقواعد البيانات والتحرير الفوري. يأتي البرنامج في ملف ثنائي واحد مع قاعدة بيانات SQLite، ويعمل ذاتياً دون الحاجة لخادم قواعد بيانات خارجي. يتيح خادم MCP المدمج للوكلاء المتصلين التفاعل مع صفحات مساحة العمل وفق أذونات محددة.",
+        "benefits": "يوفر محرراً للمستندات وقواعد بيانات مرنة متعددة طرق العرض مع أدوات البحث والتعليقات. يمنع وكلاء الذكاء الاصطناعي تماماً من تنفيذ عمليات إدارية حساسة مثل إدارة الحسابات أو النسخ الاحتياطي.",
+        "install": "قم بتنزيل ملف التشغيل الرسمي لنظام ويندوز salt-windows-amd64.exe مباشرة من صفحة الإصدارات في مستودع قيت هب. بدلاً من ذلك، يمكن استخدام سكريبت التثبيت السريع أو حاوية دوكر الرسمية التي يوفرها الناشر.",
+        "limitations": "لا يملك وكلاء الذكاء الاصطناعي الصلاحية لإنشاء حسابات أو تعديل إعدادات الخادم أو استعادة النسخ الاحتياطية. يتطلب التشغيل الذاتي إدارة شهادات الأمان والخوادم العكسية يدوياً."
+      }
+    }
+  },
+  {
+    "id": "will-be-done/will-be-done",
+    "slug": "will-be-done",
+    "name": "will-be-done",
+    "description": "Local-first task manager with a visual weekly timeline. Works offline, syncs across devices, and self-hosts with one Docker command. Uses SQLite by default, so no external database is needed.",
+    "stars": 224,
+    "last_release": "2026-12-02T13:53:55Z",
+    "last_push": "2026-12-02T21:17:42Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "will-be-done-0.16.0-setup.exe",
+      "will-be-done-0.16.0.AppImage",
+      "will-be-done-0.16.0.dmg",
+      "will-be-done-0.16.0.x86_64.rpm",
+      "will-be-done_0.16.0_amd64.deb"
+    ],
+    "repo_url": "https://github.com/will-be-done/will-be-done",
+    "release_url": "https://github.com/will-be-done/will-be-done/releases/tag/v0.16.0",
+    "topics": [
+      "bun",
+      "kanban",
+      "local-first",
+      "offline-first",
+      "personal-task-manager",
+      "productivity",
+      "pwa",
+      "react",
+      "self-hosted",
+      "sqlite",
+      "task-manager",
+      "todo-app",
+      "typescript",
+      "vim-keybindings",
+      "weekly-planner"
+    ],
+    "category": "Productivity",
+    "score": 64.903,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/will-be-done/will-be-done/main/apps/web/public/logo.svg",
+    "copy": {
+      "en": {
+        "title": "will-be-done Download & Desktop Guide | NEXDO",
+        "meta_description": "Download will-be-done for desktop to manage tasks offline with a visual weekly timeline. Read requirements, open-source license info, and setup steps.",
+        "keyword": "will-be-done desktop app",
+        "summary": "will-be-done is an offline-first task manager featuring a visual weekly timeline and a stash system for active focus items. It supports local data persistence using SQLite by default and can be self-hosted via a Docker command. The application is designed to open immediately without initial loading spinners and supports cross-device synchronization.",
+        "benefits": "Provides an offline-first workflow where changes apply locally without network round trips. Enables visual weekly planning by displaying each day as a column for easy task dragging and rebalancing.",
+        "install": "Go to the official GitHub releases page to find the installer assets for your operating system. Download the appropriate setup file or package for Windows, macOS, or Linux and follow the standard installation prompts.",
+        "limitations": "Self-hosting and synchronization requirements depend on managing your own Docker instance. Advanced cloud features may require external configuration."
+      },
+      "fr": {
+        "title": "Télécharger will-be-done et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez l'application will-be-done pour gérer vos tâches hors ligne avec une chronologie hebdomadaire visuelle. Consultez les étapes d'installation.",
+        "keyword": "application de bureau will-be-done",
+        "summary": "will-be-done est un gestionnaire de tâches local doté d'un calendrier hebdomadaire visuel et d'un espace de focalisation. Il fonctionne hors ligne et permet l'auto-hébergement via Docker avec un stockage SQLite par défaut. L'outil s'ouvre directement sur vos tâches pour assurer un démarrage rapide sans chargement bloquant.",
+        "benefits": "Permet de planifier visuellement la semaine en glissant les tâches d'un jour à l'autre. Conserve toutes les données localement pour une consultation et une modification immédiates hors ligne.",
+        "install": "Accédez à la page officielle des versions sur GitHub pour obtenir les fichiers d'installation. Téléchargez le programme adapté à votre système d'exploitation puis exécutez le fichier de configuration.",
+        "limitations": "L'auto-hébergement nécessite la configuration d'un conteneur Docker. Certaines fonctionnalités distantes dépendent de l'infrastructure choisie."
+      },
+      "ar": {
+        "title": "تحميل will-be-done ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج will-be-done لإدارة المهام بدون إنترنت مع خط زمني أسبوعي مرئي. تعرف على متطلبات التثبيت والمصدر الرسمي.",
+        "keyword": "تطبيق سطح المكتب will-be-done",
+        "summary": "برنامج will-be-done هو مدير مهام يعتمد على التخزين المحلي ويعمل دون اتصال بالإنترنت، ويضم جدولاً زمنياً أسبوعياً مرئياً. يعتمد افتراضياً على قاعدة بيانات SQLite ويسمح بالإضافة إلى ذلك بالإضافة إلى الاستضافة الذاتية باستخدام أمر Docker واحد. صُمم التطبيق ليفتح مباشرة دون شاشات تحميل مزعجة مع دعم مزامنة البيانات عبر الأجهزة.",
+        "benefits": "يتيح التخطيط الأسبوعي البصري من خلال توزيع المهام في أعمدة يومية وإعادة جدولتها بالسحب والإفلات. يحافظ على إمكانية القراءة والكتابة للمهام بالكامل دون الحاجة للاتصال بالشبكة.",
+        "install": "انتقل إلى صفحة الإصدارات الرسمية على منصة GitHub للحصول على حزم التثبيت المناسبة لجهازك. قم بتنزيل الملف الملائم لنظام التشغيل الخاص بك ثم اتبع خطوات التثبيت القياسية.",
+        "limitations": "تتطلب الاستضافة الذاتية إعداد وتشغيل خادم Docker الخاص بك. بعض خيارات المزامنة السحابية قد تستلزم إعدادات إضافية."
+      }
+    }
+  },
+  {
+    "id": "WizenPainter/shuffle",
+    "slug": "shuffle",
+    "name": "shuffle",
+    "description": "Fast, open-source, GPU-rendered file manager for macOS. A Finder alternative built in Rust with GPUI.",
+    "stars": 209,
+    "last_release": "2026-12-03T01:15:28Z",
+    "last_push": "2026-12-03T01:01:37Z",
+    "license": "MIT",
+    "assets": [
+      "Shuffle-0.5.5.dmg",
+      "Shuffle.dmg"
+    ],
+    "repo_url": "https://github.com/WizenPainter/shuffle",
+    "release_url": "https://github.com/WizenPainter/shuffle/releases/tag/v0.5.5",
+    "topics": [
+      "apple-silicon",
+      "file-manager",
+      "finder-alternative",
+      "gpui",
+      "macos",
+      "metal",
+      "productivity",
+      "rust"
+    ],
+    "category": "Productivity",
+    "score": 64.392,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/WizenPainter/shuffle/master/logo2%20Background%20Removed.png",
+    "copy": {
+      "en": {
+        "title": "shuffle Download & Desktop Guide | NEXDO",
+        "meta_description": "Download shuffle for macOS. Fast open-source GPU-rendered file manager built in Rust with GPUI. View installation steps, features, and constraints.",
+        "keyword": "shuffle file manager macOS",
+        "summary": "Shuffle is an open-source, GPU-rendered file manager for macOS built in Rust using GPUI as an alternative to Finder. It features dual panes, tabbed browsing, a command palette with fuzzy search, an in-place filter, and native drag-and-drop support. The application supports cloud providers like iCloud and Google Drive alongside mounted volumes, and includes customizable themes.",
+        "benefits": "Provides high performance for large directories through Metal GPU rendering and virtualized lists. Includes power-user workflows such as a terminal mode, split canvas, and QuickLook file previews.",
+        "install": "Download Shuffle.dmg from the official GitHub releases page and drag Shuffle into the Applications folder. Alternatively, use Homebrew via the community-maintained tap command.",
+        "limitations": "Intel builds require compiling from source. Certain optional features like the terminal and preview panels are disabled by default and must be enabled manually in settings."
+      },
+      "fr": {
+        "title": "shuffle Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez shuffle pour macOS. Gestionnaire de fichiers open-source rendu par GPU en Rust. Consultez l'installation, les fonctionnalités et limites.",
+        "keyword": "shuffle gestionnaire fichiers macOS",
+        "summary": "Shuffle est un gestionnaire de fichiers open-source pour macOS rendu par GPU, développé en Rust avec GPUI comme alternative à Finder. Il propose des volets doubles, des onglets, une palette de commandes avec recherche approximative et des thèmes personnalisables. L'application intègre également la prise en charge des services cloud et des volumes montés.",
+        "benefits": "Offre des performances fluides pour les répertoires volumineux grâce au rendu GPU Metal et aux listes virtualisées. Intègre des outils avancés comme un mode terminal et un aperçu rapide des fichiers.",
+        "install": "Téléchargez Shuffle.dmg depuis la page officielle des versions GitHub et faites glisser l'application vers le dossier Applications. Vous pouvez aussi utiliser Homebrew via le dépôt communautaire.",
+        "limitations": "Les versions pour processeurs Intel nécessitent une compilation manuelle à partir du code source. Les fonctionnalités optionnelles sont désactivées par défaut."
+      },
+      "ar": {
+        "title": "shuffle تحميل وتطبيق ديسك톱 | NEXDO",
+        "meta_description": "قم بتنزيل shuffle لنظام ماك. مدير ملفات مفتوح المصدر ومصور بوحدة المعالجة الرسمية مكتوب بلغة Rust. اطلع على خطوت التثبيت والميزات.",
+        "keyword": "shuffle مدير الملفات ماك",
+        "summary": "تطبيق shuffle هو مدير ملفات مفتوح المصدر لنظام macOS مبني بلغة Rust باستخدام إطار عمل GPUI كبديل لـ Finder. يتميز بلوحات مزدوجة وتصفح علامات التبويب لوحة أوامر بحث ضبابي وفلاتر فورية. يدعم التطبيق التخزين السحابي ووحدات التخزين المثبتة مع دعم السمات المخصصة.",
+        "benefits": "يوفر أداءً عالي السرعة للمجلدات الكبيرة بفضل العرض القائم على وحدة معالجة الرسومات Metal. يتضمن أدوات متقدمة مثل وضع الطرفية والمعاينة السريع للملفات.",
+        "install": "قم بتنزيل ملف Shuffle.dmg من صفحة الإصدارات الرسمية على GitHub واسحب التطبيق إلى مجلد التطبيقات. أو استخدم أداة Homebrew عبر الأمر المخصص في المستودع.",
+        "limitations": "تتطلب إصدارات إنتل البناء اليدوي من المصدر. بعض الميزات الاختيارية تكون معطلة افتراضياً وتحتاج إلى تفعيلها من الإعدادات."
+      }
+    }
+  },
+  {
+    "id": "hainguyents13/mechvibes",
+    "slug": "mechvibes",
+    "name": "mechvibes",
+    "description": "The official Mechvibes app: mechanical keyboard and mouse sounds for every keystroke and click, on Windows, macOS and Linux. Built with Rust and Dioxus.",
+    "stars": 461,
+    "last_release": "2026-11-24T04:01:28Z",
+    "last_push": "2026-12-03T00:04:10Z",
+    "license": "MIT",
+    "assets": [
+      "mechvibes-3.5.11-macos-arm64.dmg",
+      "mechvibes-3.5.11-macos-x86_64.dmg",
+      "Mechvibes-3.5.11-Setup-x64.exe",
+      "mechvibes-3.5.11-x86_64.AppImage",
+      "mechvibes_3.5.11_amd64.deb"
+    ],
+    "repo_url": "https://github.com/hainguyents13/mechvibes",
+    "release_url": "https://github.com/hainguyents13/mechvibes/releases/tag/v3.5.11",
+    "topics": [
+      "keycaps",
+      "mechanical-keyboard",
+      "productivity",
+      "rust",
+      "sound",
+      "switch"
+    ],
+    "category": "Productivity",
+    "score": 57.864,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/hainguyents13/mechvibes/main/assets/icon.png",
+    "copy": {
+      "en": {
+        "title": "mechvibes Download & Desktop Guide | NEXDO",
+        "meta_description": "Download mechvibes for Windows, macOS, and Linux. Play mechanical keyboard and mouse sounds, ambient audio, and customize themes with this Rust app.",
+        "keyword": "mechvibes desktop app",
+        "summary": "mechvibes is an official desktop application built with Rust and Dioxus that plays mechanical keyboard and mouse sounds for every keystroke and click. It supports Windows, macOS, and Linux operating systems with a low-latency audio engine. Users can configure keyboard and mouse sound packs, ambient audio, output devices, and custom themes.",
+        "benefits": "It operates in the background while processing up to 32 overlapping polyphonic sounds without clipping. Users can switch audio output devices and mute all sounds instantly using a keyboard shortcut.",
+        "install": "Download the appropriate platform installer or package from the official GitHub releases page. Follow standard installation steps for your operating system such as running the Windows setup executable or executing the Linux AppImage.",
+        "limitations": "macOS builds are experimental and not notarized, requiring an extra step during the first launch. Certain distributions or setups may require additional input group configurations on Linux."
+      },
+      "fr": {
+        "title": "mechvibes Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez mechvibes pour Windows, macOS et Linux. Jouez des sons de clavier mécanique et de souris, des sons d'ambiance et personnalisez les thèmes.",
+        "keyword": "mechvibes application bureau",
+        "summary": "mechvibes est une application de bureau officielle conçue avec Rust et Dioxus qui émet des sons de clavier mécanique et de souris à chaque frappe et clic. Elle prend en charge les systèmes Windows, macOS et Linux via un moteur audio à faible latence. Les utilisateurs peuvent configurer des packs de sons, des ambiances sonores, des périphériques de sortie et des thèmes personnalisés.",
+        "benefits": "L'application fonctionne en arrière-plan en gérant jusqu'à 32 sons polyphoniques superposés sans saturation. Les utilisateurs peuvent commuter le périphérique de sortie audio et couper tous les sons instantanément grâce à un raccourci clavier.",
+        "install": "Téléchargez le programme d'installation ou le paquet adapté à votre plateforme depuis la page officielle des versions GitHub. Suivez les étapes d'installation habituelles pour votre système d'exploitation, telles que l'exécution du fichier exécutable de configuration Windows ou l'utilisation du paquet Linux.",
+        "limitations": "Les versions pour macOS sont expérimentales et non notariées, ce qui nécessite une étape supplémentaire lors du premier lancement. Certaines configurations Linux nécessitent des ajustements du groupe d'entrées."
+      },
+      "ar": {
+        "title": "mechvibes تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل تطبيق mechvibes لنظام التشغيل Windows و macOS و Linux. تشغيل أصوات لوحة المفاتيح الميكانيكية والفأرة وتخصيص السمات.",
+        "keyword": "تطبيق سطح المكتب mechvibes",
+        "summary": "تطبيق mechvibes هو تطبيق رسمي لسطح المكتب مبني باستخدام Rust و Dioxus لتشغيل أصوات لوحة المفاتيح الميكانيكية والفأرة مع كل ضغطة مفتاح ونقرة. يدعم أنظمة تشغيل Windows و macOS و Linux مع محرك صوتي منخفض الكمون. يتيح للمستخدمين تكوين حزم أصوات لوحة المفاتيح والفأرة والأصوات المحيطية وأجهزة الإخراج والسمات المخصصة.",
+        "benefits": "يعمل التطبيق في الخلفية مع معالجة ما يصل إلى 32 صوتاً متعدد الألحان متداخلاً دون تقطيع. يمكن للمستخدمين تبديل جهاز إخراج الصوت كتم جميع الأصوات فوراً باستخدام اختصار لوحة المفاتيح.",
+        "install": "قم بتنزيل مثبت أو حزمة النظام الأساسي المناسبة من صفحة اصدارات GitHub الرسمية. اتبع خطوات التثبيت القياسية لنظام التشغيل الخاص بك مثل تشغيل ملف الإعداد لنظام Windows أو استخدام الحزم الخاصة بأنظمة Linux.",
+        "limitations": "إصدارات macOS تجريبية وغير موثقة، مما يتطلب خطوة إضافية أثناء التشغيل الأول. قد تتطلب بعض توزيعات Linux إعدادات إضافية لمجموعة الإدخال."
+      }
+    }
+  },
+  {
+    "id": "tmoroney/auto-subs",
+    "slug": "auto-subs",
+    "name": "auto-subs",
+    "description": "On-device subtitle generation that connects directly to DaVinci Resolve, Premiere, and After Effects.",
+    "stars": 4650,
+    "last_release": "2026-09-29T19:07:26Z",
+    "last_push": "2026-12-02T23:18:33Z",
+    "license": "MIT",
+    "assets": [
+      "AutoSubs-linux-x86_64.deb",
+      "AutoSubs-linux-x86_64.rpm",
+      "AutoSubs-Mac-ARM.pkg",
+      "AutoSubs-Mac-Intel.pkg",
+      "AutoSubs-windows-x86_64.exe"
+    ],
+    "repo_url": "https://github.com/tmoroney/auto-subs",
+    "release_url": "https://github.com/tmoroney/auto-subs/releases/tag/v3.11.0",
+    "topics": [
+      "ai",
+      "cross-platform",
+      "davinci",
+      "davinci-resolve",
+      "premiere",
+      "resolve",
+      "rust",
+      "speech-to-text",
+      "subtitles",
+      "transcribe",
+      "transcription",
+      "video-editing"
+    ],
+    "category": "Creative",
+    "score": 46.509,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "Homebrew Casks",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/tmoroney/auto-subs/main/AutoSubs-App/app-icon.png",
+    "copy": {
+      "en": {
+        "title": "auto-subs Download & Desktop Guide | NEXDO",
+        "meta_description": "Download auto-subs for offline speech-to-text generation and integration with DaVinci Resolve, Premiere, and After Effects. Read the installation guide.",
+        "keyword": "auto-subs desktop app",
+        "summary": "auto-subs is a local-first desktop application that performs on-device speech-to-text generation and speaker labeling across over 1,000 languages. It operates entirely offline without cloud dependency and connects directly to editing suites including DaVinci Resolve, Adobe Premiere Pro, and After Effects.",
+        "benefits": "Supports more than 1,000 languages for transcription and translation with selectable AI models. Includes speaker detection to automatically label different voices.",
+        "install": "Download the appropriate installer package from the official GitHub repository releases page matching your operating system architecture. Follow standard setup procedures for Windows, macOS, or Linux distributions.",
+        "limitations": "The Mac App Store version of DaVinci Resolve is not supported. Models must be downloaded on demand through the in-app Model Manager."
+      },
+      "fr": {
+        "title": "Guide de téléchargement auto-subs | NEXDO",
+        "meta_description": "Téléchargez auto-subs pour générer des sous-titres locaux hors ligne et les intégrer à DaVinci Resolve, Premiere et After Effects. Guide d'installation.",
+        "keyword": "auto-subs application bureau",
+        "summary": "auto-subs est une application de bureau locale qui effectue la génération de sous-titres et la détection des locuteurs directement sur l'appareil pour plus de 1 000 langues. Elle fonctionne entièrement hors ligne sans services cloud et s'intègre directement aux logiciels DaVinci Resolve, Adobe Premiere Pro et After Effects.",
+        "benefits": "Prend en charge plus de 1 000 langues pour la transcription et la traduction avec divers modèles d'intelligence artificielle. Détecte automatiquement les différents locuteurs pour attribuer des styles personnalisés.",
+        "install": "Téléchargez le programme d'installation correspondant à votre système d'exploitation depuis le dépôt officiel GitHub des versions. Exécutez le fichier d'installation ou utilisez le gestionnaire de paquets adapté pour Windows, macOS ou Linux.",
+        "limitations": "La version Mac App Store de DaVinci Resolve n'est pas prise en charge. Les modèles de transcription doivent être téléchargés à la demande via le gestionnaire intégré."
+      },
+      "ar": {
+        "title": "دليل تنزيل وتثبيت تطبيق auto-subs | NEXDO",
+        "meta_description": "قم بتنزيل تطبيق auto-subs لتوليد التترات محلياً وبدون إنترنت، مع التكامل المباشر مع برامج DaVinci Resolve وPremiere وAfter Effects. اقرأ دليل التثبيت.",
+        "keyword": "تطبيق auto-subs للكمبيوتر",
+        "summary": "تطبيق auto-subs هو برنامج مكتبي يركز على التشغيل المحلي لتوليد النصوص والترجمات الصوتية والتعرف على المتحدثين لأكثر من 1000 لغة مباشرة على جهازك. يعمل بالكامل دون اتصال بالإنترنت ودون الحاجة للسحاب، ويتصل مباشرة ببرامج التحرير مثل DaVinci Resolve وAdobe Premiere Pro وAfter Effects.",
+        "benefits": "يدعم أكثر من 1000 لغة للنسخ والترجمة باستخدام نماذج ذكاء اصطناعي متعددة. يتعرف تلقائياً على المتحدثين لتطبيق أنماط مختلفة لكل شخص.",
+        "install": "قم بتنزيل حزمة التثبيت الرسمية المناسبة لنظام تشغيلك من صفحة الإصدارات في مستودع GitHub. اتبع خطوات التثبيت المعتادة لنظام ويندوز أو ماك أو توزيعات لينكس المختلفة.",
+        "limitations": "نسخة متجر تطبيقات ماك لبرنامج DaVinci Resolve غير مدعومة. تتطلب النماذج تنزيلها عند الطلب من خلال إدارة النماذج داخل التطبيق."
+      }
+    }
+  },
+  {
+    "id": "psmux/psmux",
+    "slug": "psmux",
+    "name": "psmux",
+    "description": "Tmux on Windows Powershell - tmux for PowerShell, Windows Terminal, cmd.exe. Includes psmux, pmux, and tmux commands. This is native High-Performance Tmux designed for Windows in Rust 🦀",
+    "stars": 3927,
+    "last_release": "2026-10-13T09:38:51Z",
+    "last_push": "2026-12-03T02:13:35Z",
+    "license": "MIT",
+    "assets": [
+      "psmux-v3.4.0-arm64-setup.exe",
+      "psmux-v3.4.0-x64-setup.exe",
+      "psmux-v3.4.0-x86-setup.exe"
+    ],
+    "repo_url": "https://github.com/psmux/psmux",
+    "release_url": "https://github.com/psmux/psmux/releases/tag/v3.4.0",
+    "topics": [
+      "cli",
+      "powershell",
+      "psmux",
+      "rust",
+      "terminal",
+      "terminal-multiplexer",
+      "tmux",
+      "tmux-alternative",
+      "tmux-on-windows",
+      "tmux-powershell",
+      "tmux-win",
+      "tmux-windows",
+      "win-tmux",
+      "windows",
+      "windows-terminal",
+      "windows-tmux"
+    ],
+    "category": "Creative",
+    "score": 45.279,
+    "trends": [],
+    "selected_date": "2026-12-03",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/psmux/psmux/master/icon.svg",
+    "copy": {
+      "en": {
+        "title": "psmux Download & Desktop Guide | NEXDO",
+        "meta_description": "Download psmux for Windows to run native terminal multiplexing in PowerShell, Windows Terminal, and cmd.exe using ConPTY and Rust.",
+        "keyword": "psmux download",
+        "summary": "psmux is a native Windows terminal multiplexer written in Rust that interacts directly with Windows ConPTY without requiring WSL, Cygwin, or MSYS2. It provides tmux-compatible commands, themes, and configuration file parsing for Windows PowerShell, Windows Terminal, and cmd.exe. The application includes psmux, pmux, and tmux binaries and supports full mouse interactions, split panes, and session management.",
+        "benefits": "Enables the use of standard tmux commands and configuration files natively on Windows systems. Integrates directly with Windows ConPTY for high-performance terminal multiplexing across multiple shells.",
+        "install": "Download the official release setup executable or archive directly from the GitHub repository releases page. Alternatively, use package managers like WinGet, Scoop, Chocolatey, or Cargo to install the binaries.",
+        "limitations": "Requires Windows 10 or Windows 11 with PowerShell 7+ or cmd.exe. Specific configuration compatibility depends on supported tmux features."
+      },
+      "fr": {
+        "title": "psmux Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez psmux pour Windows afin d'exécuter un multiplexeur de terminal natif dans PowerShell, Windows Terminal et cmd.exe.",
+        "keyword": "psmux télécharger",
+        "summary": "psmux est un multiplexeur de terminal Windows natif développé en Rust qui utilise directement Windows ConPTY sans nécessiter WSL, Cygwin ou MSYS2. Il prend en charge les commandes compatibles tmux, les thèmes et l'analyse des fichiers de configuration pour PowerShell, Windows Terminal et cmd.exe. L'outil fournit les binaires psmux, pmux et tmux avec une prise en charge complète de la souris et de la gestion de sessions.",
+        "benefits": "Permet d'utiliser les commandes et configurations tmux habituelles de manière native sous Windows. Offre une gestion fluide des fenêtres et des volets divisés sans surcouche Linux.",
+        "install": "Téléchargez le programme d'installation ou l'archive officielle depuis la page des versions du dépôt GitHub. Il est également possible d'utiliser les gestionnaires de paquets pris en charge comme WinGet, Scoop, Chocolatey ou Cargo.",
+        "limitations": "Nécessite Windows 10 ou Windows 11 avec PowerShell 7+ ou cmd.exe. Certaines fonctionnalités avancées de tmux peuvent présenter des limites de compatibilité."
+      },
+      "ar": {
+        "title": "تحميل برنامج psmux ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل psmux لنظام التشغيل ويندوز لتشغيل مفسر طرفي أصلي في PowerShell و Windows Terminal و cmd.exe باستخدام Rust.",
+        "keyword": "تحميل psmux",
+        "summary": "برنامج psmux هو مُضاعِف طرفي أصلي لنظام ويندوز مكتوب بلغة Rust ويتفاعل مباشرة مع Windows ConPTY دون الحاجة إلى WSL أو Cygwin أو MSYS2. يدعم أووامر وصيغ إعدادات tmux المتوافقة مع PowerShell و Windows Terminal و cmd.exe. تتضمن الحزمة ملفات التشغيل الثنائية psmux و pmux و tmux مع دعم كامل للفأرة وتقسيم النوافذ.",
+        "benefits": "يتيح استخدام الأوامر وملفات التكوين الخاصة بـ tmux بشكل أصلي على أنظمة ويندوز. يوفر أداءً عالياً لتنظيم النوافذ الطرفية والجلسات دون الاعتماد على طبقات محاكاة.",
+        "install": "قم بتنزيل حزمة الإعداد الرسمية أو الملف المضغوط مباشرة من صفحة الإصدارات في مستودع GitHub. بدلاً من ذلك، يمكن استخدام مدير الحزم WinGet أو Scoop أو Chocolatey أو Cargo لإتمام التثبيت.",
+        "limitations": "يتطلب النظام تشغيل Windows 10 أو Windows 11 مع PowerShell 7+ أو cmd.exe. قد تختلف درجة توافق ميزات tmux المتقدمة حسب الدعم الحالي."
+      }
+    }
   }
 ]
