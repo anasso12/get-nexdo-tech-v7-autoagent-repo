@@ -911,3 +911,10 @@ html body .hero.nexdo-motion-hero [data-hero-title] .nexdo-hero-caret::after{con
 
 /* Homepage only: no secondary filter/sort toolbar or reserved blank space. */
 html body main .toolbar[data-nexdo-home-toolbar],html body main .v-toolbox[data-nexdo-home-toolbar]{display:none!important;margin:0!important;padding:0!important;min-height:0!important}
+
+/* NEXDO: single-column editorial and legal sections, all locales and themes. */
+html body main:is(.nexdo-policy,.legal){display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:clamp(20px,3vw,36px)!important}
+html body main:is(.nexdo-policy,.legal)>*{box-sizing:border-box;min-width:0!important;width:100%!important;max-width:100%!important;grid-column:1/-1!important;align-self:stretch!important}
+html body main:is(.nexdo-policy,.legal) :is(.nexdo-policy-content,.nexdo-policy-links,.nexdo-policy-section,.nexdo-policy-actions){width:100%!important;max-width:100%!important;min-width:0!important;background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding-inline:0!important;overflow-wrap:anywhere}
+html body main:is(.nexdo-policy,.legal) .nexdo-policy-links{display:flex!important;flex-direction:column!important;align-items:stretch!important}
+html body main:is(.nexdo-policy,.legal) .nexdo-policy-intro{border:0!important}
