@@ -5397,7 +5397,37 @@
       "trends": [],
       "selected_date": "2026-12-04",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/VioletGiraffe/file-commander/master/qt-app/resources/file_commander.png",
+      "copy": {
+        "en": {
+          "title": "file-commander Download & Desktop Guide | NEXDO",
+          "meta_description": "Download file-commander for Windows, macOS, and Linux. Read features, Apache-2.0 licensing, and installation steps from the official repository.",
+          "keyword": "file-commander desktop manager",
+          "summary": "File Commander is a cross-platform orthodox dual-panel file manager supporting Windows, macOS, and Linux with plugin extensibility. It features tabbed browsing, conflict handling during file operations, batch renaming, regex file search, integrated viewers, and a built-in command line. The software also bundles a terminal user interface called fcterm for local or SSH usage.",
+          "benefits": "Dual panels allow independent tab sorting, column layouts, and name filters alongside robust folder comparison and batch operations. Built-in viewers and editors support multiple file formats, syntax highlighting, and quick preview modes.",
+          "install": "Obtain the official installer or package from the GitHub releases page matching your operating system. Execute the downloaded setup file or application package according to standard platform procedures.",
+          "limitations": "macOS builds require Apple silicon and macOS 14.4 or later, while Linux ARM64 and x64 rely on AppImage distributions."
+        },
+        "fr": {
+          "title": "Télécharger file-commander et guide de bureau | NEXDO",
+          "meta_description": "Téléchargez file-commander pour Windows, macOS et Linux. Consultez les fonctionnalités, la licence Apache-2.0 et les étapes d'installation officielles.",
+          "keyword": "gestionnaire de fichiers file-commander",
+          "summary": "File Commander est un gestionnaire de fichiers orthodoxe multiplateforme à double panneau prenant en charge Windows, macOS et Linux avec une architecture de plugins. Il offre une navigation par onglets, une gestion des conflits, un renommage par lots, une recherche par expressions régulières et des visionneuses intégrées. L'application inclut également une interface en terminal nommée fcterm utilisable localement ou via SSH.",
+          "benefits": "Les deux panneaux indépendants permettent un tri personnalisé par onglet, des filtres de nom et des outils de comparaison de dossiers avancés. Des visionneuses et un éditeur de texte avec coloration syntaxique sont inclus pour divers formats de fichiers.",
+          "install": "Récupérez le paquet ou l'installateur officiel depuis la page des versions GitHub en fonction de votre système d'exploitation. Exécutez le fichier téléchargé en suivant les procédures standards de votre plateforme.",
+          "limitations": "Les versions macOS nécessitent une puce Apple Silicon et macOS 14.4 ou version ultérieure, tandis que Linux utilise des formats AppImage."
+        },
+        "ar": {
+          "title": "تحميل برنامج file-commander ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتحميل file-commander لأنظمة ويندوز، ماك، وليناكس. تعرف على الميزات، ترخيص Apache-2.0، خطوات التثبيت الرسمية من المصدر.",
+          "keyword": "مدير الملفات file-commander",
+          "summary": "فاي كوماندر هو مدير ملفات ثنائي اللوحة عبر منصات التشغيل يدعم أنظمة ويندوز وماك وليناكس مع إمكانية دعم الإضافات. يوفر تصفحاً بألسنة، ومعالجة التعارضات عند نسخ الملفات أو نقلها، وإعادة التسمية المجمعة، والبحث المتقدم، وعارضات مدمجة. يتضمن البرنامج أيضاً واجهة طرفية باسم fcterm للاستخدام المحلي أو عبر بروتوكول SSH.",
+          "benefits": "تتيح اللوحات المزدوجة فرز الألسنة بشكل مستقل، مع فلاتر الأسماء، وأدوات مقارنة المجلدات وعمليات الدفعات. تتضمن الأدوات عارضات ومحررات نصوص تدعم تمييز بناء الجملة لمختلف الصيغ.",
+          "install": "احصل على المثبت الرسمي أو الحزمة المخصصة لنظام تشغيلك من صفحة الإصدارات في جيت هب. قم بتشغيل ملف التثبيت الذي تم تنزيله وفقاً للإجراءات القياسية المعتبعة في نظامك.",
+          "limitations": "تتطلب إصدارات ماك معالجات أبل سيليكون ونظام macOS 14.4 أو أحدث، بينما تعتمد حزم ليناكس على صيغة AppImage."
+        }
+      }
     },
     {
       "id": "Agent-Field/CodeAF",
@@ -5510,7 +5540,8 @@
     "proxybridge",
     "terax-ai",
     "file-converter-pro",
-    "nomi"
+    "nomi",
+    "file-commander"
   ],
   "failures": {
     "codex": "No verified app logo in publisher README or repository",
@@ -5636,7 +5667,8 @@
     "terax-ai": 1,
     "syncthing-macos": 2,
     "file-converter-pro": 1,
-    "nomi": 1
+    "nomi": 1,
+    "file-commander": 1
   },
   "target_per_category": 10,
   "available_by_category": {
