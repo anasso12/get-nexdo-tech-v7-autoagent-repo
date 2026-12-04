@@ -27775,5 +27775,293 @@
         "limitations": "يستلزم تحديد الإصدار الملائم لنظام التشغيل يدويفاً من صفحة الإصدارات في المستودع. يعتمد التعامل مع المحتوى الخاص تماماً على صلاحية بيانات اعتماد الحساب الشخصي للمستخدم."
       }
     }
+  },
+  {
+    "id": "InterceptSuite/ProxyBridge",
+    "slug": "proxybridge",
+    "name": "ProxyBridge",
+    "description": "Proxy Client to force proxy to any Windows, MacOS, Linux, Android & iOS Application TCP and UDP traffic",
+    "stars": 7567,
+    "last_release": "2026-12-04T17:40:25Z",
+    "last_push": "2026-12-04T19:29:40Z",
+    "license": "MIT",
+    "assets": [
+      "ProxyBridge-v4.2.0-Universal-Installer.pkg"
+    ],
+    "repo_url": "https://github.com/InterceptSuite/ProxyBridge",
+    "release_url": "https://github.com/InterceptSuite/ProxyBridge/releases/tag/v4.2.0_Macos",
+    "topics": [
+      "android",
+      "android-proxy",
+      "c",
+      "cybersecurity",
+      "http3",
+      "httpproxy",
+      "ios",
+      "ios-proxy",
+      "linux",
+      "linux-proxy",
+      "macos",
+      "macos-app",
+      "macos-proxy",
+      "proxifier",
+      "proxy-client",
+      "proxyclient",
+      "tcp",
+      "thick-client",
+      "udp",
+      "windows"
+    ],
+    "category": "Security",
+    "score": 83.197,
+    "trends": [],
+    "selected_date": "2026-12-04",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/InterceptSuite/ProxyBridge/master/img/logo.png",
+    "copy": {
+      "en": {
+        "title": "ProxyBridge Download & Desktop Guide | NEXDO",
+        "meta_description": "Download ProxyBridge for Windows, macOS, and Linux to force TCP and UDP application traffic through a proxy. Open source MIT license utility guide.",
+        "keyword": "ProxyBridge desktop client",
+        "summary": "ProxyBridge is a proxy client designed to force TCP and UDP traffic through a SOCKS5 or HTTP proxy for Windows, macOS, Linux, Android, and iOS applications. It routes traffic for selected programs even if they lack native proxy settings or ignore them entirely. The software operates under an MIT license.",
+        "benefits": "It forces applications without native proxy controls to utilize designated network proxies without requiring application modifications. It supports handling both TCP and UDP traffic streams across multiple desktop and mobile operating systems.",
+        "install": "Obtain the installation files from the official repository release page or download portal. Complete the setup process by executing the downloaded universal installer package for your operating system.",
+        "limitations": "Android availability requires joining the closed testing Google Groups program prior to installation. The iOS application is currently restricted to testing phases with no public release yet available."
+      },
+      "fr": {
+        "title": "ProxyBridge : Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez ProxyBridge pour Windows, macOS et Linux afin de router le trafic TCP et UDP via un proxy. Guide du logiciel open source sous licence MIT.",
+        "keyword": "client proxy ProxyBridge",
+        "summary": "ProxyBridge est un client proxy conçu pour forcer le trafic TCP et UDP des applications Windows, macOS, Linux, Android et iOS à passer par un proxy SOCKS5 ou HTTP. Il achemine le trafic des programmes sélectionnés même s'ils ne possèdent pas de paramètres proxy natifs ou les ignorent. Le logiciel est distribué sous licence MIT.",
+        "benefits": "Il force les applications sans configuration proxy native à utiliser des proxys réseau désignés sans nécessiter de modification logicielle. Il prend en charge le traitement des flux de trafic TCP et UDP sur plusieurs systèmes d'exploitation de bureau et mobiles.",
+        "install": "Récupérez les fichiers d'installation depuis la page des versions du dépôt officiel ou le portail de téléchargement. Exécutez le package d'installation universel téléchargé pour votre système d'exploitation afin de finaliser la mise en place.",
+        "limitations": "La version Android nécessite une inscription préalable au groupe de test fermé via Google Groups avant l'installation. L'application iOS est actuellement en phase de test et ne dispose d'aucune version publique disponible."
+      },
+      "ar": {
+        "title": "تنزيل ProxyBridge ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل ProxyBridge لأنظمة ويندوز، ماك، وليناكس لتوجيه حركة مرور TCP و UDP عبر خادم وكيل. دليل برنامج مفتوح المصدر برخصة MIT.",
+        "keyword": "عميل الوكيل ProxyBridge",
+        "summary": "برنامج ProxyBridge هو عميل وكيل مصمم لإجبار تطبيقات ويندوز، وماك، وليناكس، وأندرويد، وفيسبوك على توجيه حركة مرور TCP وUDP عبر وكيل SOCKS5 أو HTTP. يقوم بتوجيه حركة المرور للبرامج المحددة حتى لو كانت تفتقر إلى إعدادات الوكيل الأصلية أو تتجاهلها. يعمل البرنامج تحت ترخيص MIT المفتوح المصدر.",
+        "benefits": "يجبر التطبيقات التي تفتقر إلى عناصر التحكم في الوكيل على استخدام الوكلاء المحددين دون الحاجة لتعديل التطبيق. يدعم معالجة تدفقات حركة مرور TCP وUDP عبر أنظمة تشغيل متعددة لسطح المكتب والأجهزة المحمولة.",
+        "install": "احصل على ملفات التثبيت من صفحة الإصدارات الرسمية للمستودع أو بوابة التنزيل. أكمل عملية الإعداد عن طريق تشغيل حزمة المثبت العام التي تم تنزيلها لنظام التشغيل الخاص بك.",
+        "limitations": "يتطلب توفر إصدار أندرويد الانضمام إلى مجموعة اختبار مغلقة عبر جوجل قبل التثبيت. تطبيق آي أو إس مقتصر حالياً على مراحل الاختبار ولا يتوفر له إصدار عام بعد."
+      }
+    }
+  },
+  {
+    "id": "crynta/terax-ai",
+    "slug": "terax-ai",
+    "name": "terax-ai",
+    "description": "Lightweight (7MB) terminal-first AI-native development environment",
+    "stars": 9507,
+    "last_release": "2026-10-16T11:55:46Z",
+    "last_push": "2026-12-04T17:16:49Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "Terax-0.9.0-1.x86_64.rpm",
+      "Terax_0.9.0_aarch64.dmg",
+      "Terax_0.9.0_amd64.AppImage",
+      "Terax_0.9.0_amd64.deb",
+      "Terax_0.9.0_x64-setup.exe",
+      "Terax_0.9.0_x64.dmg",
+      "Terax_0.9.0_x64_en-US.msi"
+    ],
+    "repo_url": "https://github.com/crynta/terax-ai",
+    "release_url": "https://github.com/crynta/terax-ai/releases/tag/v0.9.0",
+    "topics": [
+      "agents",
+      "ai",
+      "code-editor",
+      "libghostty",
+      "linux",
+      "macos",
+      "reactjs",
+      "rust",
+      "tauri",
+      "terminal",
+      "webgpu",
+      "windows"
+    ],
+    "category": "Creative",
+    "score": 50.237,
+    "trends": [],
+    "selected_date": "2026-12-04",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/crynta/terax-ai/main/public/logo.png",
+    "copy": {
+      "en": {
+        "title": "terax-ai Download & Desktop Guide | NEXDO",
+        "meta_description": "Download terax-ai version 0.9.0, a lightweight terminal-first AI development environment for desktop. Read installation steps and system requirements.",
+        "keyword": "terax-ai desktop download",
+        "summary": "terax-ai is an open-source, terminal-first AI-native development environment built using Tauri, Rust, and React. It packs a native PTY backend, WebGL terminal renderer, agentic AI side-panel, and a built-in code editor into a compact application footprint of approximately 7MB. The software operates without telemetry or required user accounts.",
+        "benefits": "Includes an agentic AI side-panel capable of connecting to custom keys or fully local models. Features a GPU-accelerated block-based terminal, source control with a git graph, and an integrated web preview pane.",
+        "install": "Navigate to the official GitHub releases page at https://github.com/crynta/terax-ai/releases/tag/v0.9.0. Download the appropriate package asset for your operating system, such as the .exe installer for Windows, .dmg for macOS, or .AppImage/.deb/.rpm for Linux.",
+        "limitations": "The application is subject to ongoing architectural changes and updates. Users must configure their own API keys or local models for AI functionality."
+      },
+      "fr": {
+        "title": "Guide de Téléchargement terax-ai | NEXDO",
+        "meta_description": "Téléchargez terax-ai version 0.9.0, un environnement de développement IA orienté terminal pour ordinateur. Consultez les étapes d'installation.",
+        "keyword": "terax-ai bureau télécharger",
+        "summary": "terax-ai est un environnement de développement open-source axé sur le terminal et propulsé par l'IA, conçu avec Tauri, Rust et React. Il intègre un backend PTY natif, un rendu de terminal WebGL, un panneau latéral d'IA agentique et un éditeur de code dans un format d'environ 7 Mo. Le logiciel fonctionne sans télémétrie ni compte utilisateur requis.",
+        "benefits": "Il intègre un panneau latéral d'IA compatible avec vos propres clés ou des modèles entièrement locaux. Il dispose également d'un terminal accéléré par GPU, d'un contrôle de source avec graphique git et d'un volet de prévisualisation web.",
+        "install": "Accédez à la page officielle des versions sur GitHub à l'adresse https://github.com/crynta/terax-ai/releases/tag/v0.9.0. Téléchargez le fichier d'installation correspondant à votre système d'exploitation, comme le programme d'installation .exe pour Windows, .dmg pour macOS ou les formats .AppImage, .deb et .rpm pour Linux.",
+        "limitations": "L'application fait l'objet de modifications architecturales régulières. Les utilisateurs doivent fournir leurs propres clés d'API ou configurer des modèles locaux pour utiliser les fonctionnalités d'intelligence artificielle."
+      },
+      "ar": {
+        "title": "تنزيل terax-ai ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل terax-ai الإصدار 0.9.0، بيئة تطوير ذكاء اصطناعي خفيفة تعتمد على الطرفية لسطح المكتب. اقرأ خطوات التثبيت.",
+        "keyword": "تنزيل terax-ai لسطح المكتب",
+        "summary": "برنامج terax-ai هو بيئة تطوير مفتوحة المصدر مخصصة للذكاء الاصطناعي وتعتمد على واجهة الطرفية، مبنية باستخدام Tauri وRust وReact. يضم البرنامج خلفية PTY اصلية، وعارض طرفية بتقنية WebGL، لوحة جانبية للذكاء الاصطناعي، ومحرر أكواد ضمن حجم صغير لا يتجاوز 7 ميغابايت تقريباً. يعمل النظام بدون جمع بيانات تتبع الاستخدام أو الحاجة لإنشاء حساب.",
+        "benefits": "يتضمن لوحة جانبية للذكاء الاصطناعي تعمل مع مفاتيحك الخاصة أو النماذج المحلية بالكامل. يتميز أيضاً بطرفية معتمدة على وحدة المعالجة الرسومية، وإدارة للتحكم في الإصدارات مع رسوم بيانية لـ Git، ولوحة معاينة ويب مدمجة.",
+        "install": "انتقل إلى صفحة الإصدارات الرسمية على GitHub عبر الرابط https://github.com/crynta/terax-ai/releases/tag/v0.9.0. قم بتنزيل ملف التثبيت المناسب لنظام التشغيل الخاص بك، مثل ملف .exe لنظام ويندوز أو .dmg لنظام ماك أو صيغ .AppImage و.deb و.rpm لنظام لينكس.",
+        "limitations": "يخضع التطبيق لتغييرات هيكلية مستمرة مع التحديثات. يجب على المستخدمين إعداد مفاتيح واجهة برمجة التطبيقات الخاصة بهم أو النماذج المحلية لتفعيل وظائف الذكاء الاصطناعي."
+      }
+    }
+  },
+  {
+    "id": "Hyacinthe-primus/File-Converter-Pro",
+    "slug": "file-converter-pro",
+    "name": "File-Converter-Pro",
+    "description": "Free offline all-in-one file converter for Windows. Converts documents, images, audio and video locally. No uploads, no internet, no dependencies. Built with Python & PySide6. Features dark/light theme, stats dashboard, achievements, and multi-engine fallback.",
+    "stars": 616,
+    "last_release": "2026-11-09T04:40:13Z",
+    "last_push": "2026-12-04T17:52:49Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "FileConverterPro_Setup_v1.0.8.exe"
+    ],
+    "repo_url": "https://github.com/Hyacinthe-primus/File-Converter-Pro",
+    "release_url": "https://github.com/Hyacinthe-primus/File-Converter-Pro/releases/tag/v1.0.8",
+    "topics": [
+      "conversion",
+      "convert",
+      "converter",
+      "desktop-app",
+      "document-conversion",
+      "file-conversion",
+      "file-converter",
+      "file-converter-pro",
+      "offline",
+      "open-source",
+      "pdf-converter",
+      "pyside6",
+      "python",
+      "windows"
+    ],
+    "category": "Creative",
+    "score": 39.575,
+    "trends": [],
+    "selected_date": "2026-12-04",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/Hyacinthe-primus/File-Converter-Pro/main/src/Assets/icon.png",
+    "copy": {
+      "en": {
+        "title": "File-Converter-Pro Download & Desktop Guide | NEXDO",
+        "meta_description": "Download File-Converter-Pro for Windows to convert documents, images, audio, and video locally. Read use cases and official setup steps.",
+        "keyword": "File-Converter-Pro",
+        "summary": "File-Converter-Pro is a free, offline Windows desktop application designed to convert documents, images, audio, and video locally. Built using Python and PySide6, it includes a statistics dashboard, achievements, and multi-engine fallback support. The software operates entirely offline without requiring file uploads or external dependencies.",
+        "benefits": "Performs local file conversions without uploading data to the internet. Features batch processing, automated watch folders, and a Windows context menu integration.",
+        "install": "Acquire the software securely by downloading the FileConverterPro_Setup_v1.0.8.exe installer from the official GitHub repository releases page. Alternatively, use the Microsoft Store or download the portable package directly from the official source.",
+        "limitations": "The Microsoft Store version does not include the Explorer right-click entry, and watch folders function only while the application remains open."
+      },
+      "fr": {
+        "title": "Télécharger File-Converter-Pro et Guide de Bureau",
+        "meta_description": "Téléchargez File-Converter-Pro pour Windows afin de convertir localement des documents, images, audio et vidéos hors ligne.",
+        "keyword": "File-Converter-Pro",
+        "summary": "File-Converter-Pro est une application de bureau Windows gratuite et entièrement hors ligne qui convertit des documents, des images, de l'audio et de la vidéo. Conçu avec Python et PySide6, l'outil intègre un tableau de bord statistique, des accomplissements et une prise en charge des thèmes clair et sombre. Il fonctionne localement sans nécessiter de connexion Internet ni de téléversement de fichiers.",
+        "benefits": "Permet la conversion de fichiers en mode local et privé sur Windows. Offre une prise en charge du traitement par lots et des dossiers surveillés.",
+        "install": "Obtenez le logiciel en téléchargeant l'installateur FileConverterPro_Setup_v1.0.8.exe depuis la page officielle des versions sur GitHub. Vous pouvez également l'installer via le Microsoft Store ou utiliser l'archive portable officielle.",
+        "limitations": "La version du Microsoft Store ne contient pas l'entrée du menu contextuel de l'explorateur Windows, et les dossiers surveillés ne fonctionnent que lorsque l'application est active."
+      },
+      "ar": {
+        "title": "تحميل برنامج File-Converter-Pro ودليل سطح المكتب",
+        "meta_description": "قم بتنزيل برنامج File-Converter-Pro لنظام ويندوز لتحويل المستندات والصور والصوت والفيديو محلياً وبدون إنترنت.",
+        "keyword": "File-Converter-Pro",
+        "summary": "برنامج File-Converter-Pro هو تطبيق سطح مكتب مجاني لنظام ويندوز يعمل دون اتصال بالإنترنت لتحويل المستندات والصور والصوت والفيديو محلياً. بُني التطبيق باستخدام لغة بايثون و PySide6، ويتضمن لوحة بيانات للإحصائيات ونظام إنجازات. يعمل التطبيق بشكل كامل دون الحاجة إلى رفع الملفات أو الاتصال بالشبكة.",
+        "benefits": "يُنفذ عمليات تحويل الملفات محلياً مع الحفاظ على الخصوصية ودعم الدفعات المتعددة. يوفر واجهة مستخدم تتضمن وضع العرض الداكن والفاتح وقائمة سياق لنظام ويندوز.",
+        "install": "احصل على البرنامج بأمان عن طريق تنزيل ملف المثبت FileConverterPro_Setup_v1.0.8.exe من صفحة الإصدارات الرسمية على مستودع جيثب. كما يمكن التثبيت عبر متجر مايكروسوفت أو استخدام النسخة المحمولة من المصدر الرسمي.",
+        "limitations": "لا تتضمن نسخة متجر مايكروسوفت اختصار النقر بزر الماوس الأيمن في المستكشف، كما تعمل مجلدات المراقبة فقط أثناء فتح التطبيق."
+      }
+    }
+  },
+  {
+    "id": "aqm857886159/Nomi",
+    "slug": "nomi",
+    "name": "Nomi",
+    "description": "Open-source AI video workbench. Bring any model or your local ComfyUI, and let Claude Code / Codex / Cursor direct it over MCP — storyboard, references, generation, editable first cut on a real timeline. Local-first: projects, prompts, and keys stay on your machine. No account, no telemetry.",
+    "stars": 680,
+    "last_release": "2026-11-06T19:07:19Z",
+    "last_push": "2026-12-04T19:37:41Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "Nomi-mac-arm64.dmg",
+      "Nomi-mac-intel.dmg",
+      "Nomi-mac-x64.dmg",
+      "Nomi-win-x64.exe",
+      "Nomi-windows-setup.exe"
+    ],
+    "repo_url": "https://github.com/aqm857886159/Nomi",
+    "release_url": "https://github.com/aqm857886159/Nomi/releases/tag/v0.24.1",
+    "topics": [
+      "ai-agent",
+      "ai-filmmaking",
+      "ai-video",
+      "ai-video-generator",
+      "bring-your-own-key",
+      "claude-code",
+      "comfyui",
+      "creative-tools",
+      "desktop-app",
+      "image-generation",
+      "local-first",
+      "mcp",
+      "offline",
+      "seedance",
+      "storyboard",
+      "text-to-image",
+      "text-to-video",
+      "timeline-editor",
+      "video-editing",
+      "video-generation"
+    ],
+    "category": "Creative",
+    "score": 37.34,
+    "trends": [],
+    "selected_date": "2026-12-04",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/aqm857886159/Nomi/main/docs/media/sponsors/runninghub-logo-light.png",
+    "copy": {
+      "en": {
+        "title": "Nomi Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Nomi, an open-source local-first AI video studio for macOS and Windows. Connect your own models or local ComfyUI on a timeline.",
+        "keyword": "Nomi AI video workbench",
+        "summary": "Nomi is an open-source, local-first desktop application designed for AI video creation. It acts as a workbench where you can connect your own models, local ComfyUI, or external APIs to storyboard, generate references, and edit video clips on a real timeline. The software operates entirely locally without requiring a Nomi account or adding telemetry.",
+        "benefits": "Projects, prompts, and provider keys remain stored locally on your machine for privacy. You can connect external coding agents via a built-in MCP server to direct your video generation workflows.",
+        "install": "Visit the official GitHub repository releases page to download the correct installer asset for your macOS or Windows system. Run the downloaded setup file following standard desktop installation prompts.",
+        "limitations": "You must supply your own provider API keys or local instances, and you are responsible for paying any associated model usage charges directly to those providers."
+      },
+      "fr": {
+        "title": "Télécharger Nomi et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez Nomi, un studio vidéo IA open source et local pour macOS et Windows. Connectez vos propres modèles ou ComfyUI sur une timeline.",
+        "keyword": "Nomi studio video IA",
+        "summary": "Nomi est un logiciel de bureau open source axé sur le stockage local, conçu pour la création de vidéos par intelligence artificielle. Il permet de connecter vos propres modèles ou une instance locale ComfyUI afin de storyboarder, générer et éditer des séquences sur une véritable timeline. L'application fonctionne sans compte obligatoire et n'intègre pas de télémétrie.",
+        "benefits": "Les projets, les invites et les clés d'API restent stockés localement sur votre ordinateur. Un serveur MCP intégré permet à des assistants de codage externes de piloter le processus de génération de vidéo.",
+        "install": "Rendez-vous sur la page officielle des versions du dépôt GitHub pour télécharger le fichier d'installation correspondant à votre système macOS ou Windows. Exécutez le programme d'installation téléchargé en suivant les instructions à l'écran.",
+        "limitations": "L'utilisation nécessite vos propres clés d'API ou un accès à des fournisseurs tiers, dont les coûts d'utilisation des modèles restent à votre charge."
+      },
+      "ar": {
+        "title": "تحميل برنامج Nomi ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Nomi، وهو استوديو فيديو ذكاء اصطناعي مفتوح المصدر ومحلي لأنظمة macOS و Windows. اربط نماذجك الخاصة أو ComfyUI على خط زمني.",
+        "keyword": "Nomi استوديو فيديو ذكاء اصطناعي",
+        "summary": "نومي هو تطبيق سطح مكتب مفتوح المصدر ذو توجه محلي مصمم لإنشاء الفيديو باستخدام الذكاء الاصطناعي. يتيح لك ربط نماذجك الخاصة أو محلياً عبر ComfyUI لإنشاء لوحات القصص، وتوليد المقاطع، وتحريرها على خط زمني حقيقي. يعمل البرنامج محلياً بالكامل دون الحاجة إلى إنشاء حساب أو جمع بيانات القياس عن بُعد.",
+        "benefits": "تبقى المشاريع والأوامر ومفاتيح مزودي الخدمة مخزنة محلياً على جهازك لضمان الخصوصية. يمكنك ربط وكلاء الذكاء الاصطناعي الخارجيين عبر خادم MCP مدمج لتوجيه مهام إنتاج الفيديو الخاصة بك.",
+        "install": "تفضل بزيارة صفحة الإصدارات الرسمية في مستودع GitHub لتحميل ملف التثبيت المناسب لنظام تشغيل macOS أو Windows الخاص بك. قم بتشغيل ملف التثبيت الذي تم تنزيله واتباع الخطوات القياسية المعتادة.",
+        "limitations": "يجب عليك توفير مفاتيح واجهة برمجة التطبيقات الخاصة بك أو الاتصال بالنماذج المحلية، وستكون مسؤولاً عن دفع رسوم الاستخدام مباشرة لمزودي الخدمات."
+      }
+    }
   }
 ]
