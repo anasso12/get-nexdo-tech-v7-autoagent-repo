@@ -428,7 +428,37 @@
       "trends": [],
       "selected_date": "2026-12-04",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/RockxyApp/Rockxy/main/docs/logo/logo.png",
+      "copy": {
+        "en": {
+          "title": "Rockxy Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Rockxy, an open-source native macOS HTTP debugging proxy. Intercept HTTPS, inspect APIs, mock responses, and debug WebSockets.",
+          "keyword": "Rockxy macOS download",
+          "summary": "Rockxy is an open-source native macOS HTTP debugging proxy designed to intercept HTTPS, inspect APIs, mock responses, and debug WebSocket and GraphQL traffic. Built as a community-driven alternative for developers, it provides local-first traffic analysis capabilities under the AGPL-3.0 license. The software runs on macOS and utilizes a native Swift architecture for API and mobile debugging workflows.",
+          "benefits": "Enables local-first interception of HTTP, HTTPS, WebSocket, and GraphQL traffic on macOS. Facilitates direct API inspection and response mocking for developer workflows.",
+          "install": "Obtain the Rockxy disk image asset Rockxy-0.42.1-64.dmg directly from the official GitHub repository releases. Mount the downloaded DMG file and complete any necessary system application placements to run the utility.",
+          "limitations": "This public repository contains the community source edition under AGPL-3.0, and builds made solely from it differ from official signed downstream distributions. Official signed builds may run in free Community mode or unlock separate Pro capabilities under different licensing terms."
+        },
+        "fr": {
+          "title": "Télécharger Rockxy et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Rockxy, un proxy de débogage HTTP natif macOS open-source pour intercepter HTTPS, inspecter les API et simuler des réponses.",
+          "keyword": "Rockxy macOS télécharger",
+          "summary": "Rockxy est un proxy de débogage HTTP open-source natif pour macOS, conçu pour intercepter le trafic HTTPS, inspecter les API, simuler des réponses et déboguer les flux WebSocket et GraphQL. Développé comme une alternative communautaire pour les développeurs, il offre des capacités d'analyse de trafic local sous licence AGPL-3.0. L'application s'exécute sur macOS grâce à une architecture native en Swift.",
+          "benefits": "Permet l'interception locale du trafic HTTP, HTTPS, WebSocket et GraphQL sur macOS. Facilite l'inspection directe des API et la simulation de réponses pour les développeurs.",
+          "install": "Récupérez le fichier image disque Rockxy-0.42.1-64.dmg directement depuis les versions officielles de la page GitHub. Montez le fichier DMG téléchargé et effectuez l'installation requise sur votre système pour lancer l'application.",
+          "limitations": "Ce dépôt public contient l'édition communautaire sous licence AGPL-3.0, et les builds compilés à partir de celui-ci peuvent différer des distributions officielles signées. Les versions officielles signées peuvent fonctionner en mode communautaire gratuit ou nécessiter des fonctions Pro distinctes."
+        },
+        "ar": {
+          "title": "تحميل برنامج Rockxy ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Rockxy، وهو وكيل تصحيح أخطاء HTTP مفتوح المصدر لنظام ماك للاعتراض الفائق وفحص واجهات برمجة التطبيقات.",
+          "keyword": "تحميل Rockxy لنظام ماك",
+          "summary": "برنامج Rockxy هو وكيل تصحيح أخطاء HTTP مفتوح المصدر لنظام التشغيل macOS، مصمم للاعتراض على حركة مرور HTTPS، وفحص واجهات برمجة التطبيقات، ومحاكاة الردود، وتصحيح أخطاء WebSocket وGraphQL. تم تطويره كبديل مدفوع بالمجتمع للمطورين، ويوفر قدرات تحليل حركة المرور المحلية بموجب ترخيص AGPL-3.0. يعمل البرنامج على نظام macOS باستخدام بنية Swift الأصلية.",
+          "benefits": "يتيح الاعتراض المحلي لحركة مرور HTTP وHTTPS وWebSocket وGraphQL على نظام macOS. يسهل الفحص المباشر لواجهات برمجة التطبيقات ومحاكاة الاستجابات لسير عمل المطورين.",
+          "install": "احصل على ملف صورة القرص Rockxy-0.42.1-64.dmg مباشرة من إصدارات مستودع GitHub الرسمي. قم بتحميل ملف DMG وتثبيته على النظام حسب الحاجة لتشغيل الأداة.",
+          "limitations": "يحتوي هذا المستودع العام على إصدار المجتمع بموجب ترخيص AGPL-3.0، وقد تختلف الإصدارات المبنية منه فقط عن التوزيعات الرسمية الموقعة. قد تعمل الإصدارات الرسمية الموقعة في وضع المجتمع المجاني أو تفتح ميزات احترافية منفصلة بموجب شروط ترخيص مختلفة."
+        }
+      }
     },
     {
       "id": "johannesjo/parallel-code",
@@ -463,7 +493,37 @@
       "trends": [],
       "selected_date": "2026-12-04",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/johannesjo/parallel-code/main/build/icon.png",
+      "copy": {
+        "en": {
+          "title": "parallel-code Download & Desktop Guide | NEXDO",
+          "meta_description": "Download parallel-code for macOS and Linux to run multiple coding agent CLIs in isolated Git worktrees. Review diffs and merge changes locally.",
+          "keyword": "parallel-code desktop app",
+          "summary": "Parallel Code is an MIT-licensed desktop application designed to run multiple coding agent CLIs like Claude Code, Codex, and Copilot in parallel Git worktrees. It provides a central board to track agent tasks, sort them by status, and review diffs before merging branches. The software operates locally without a dedicated server, utilizing your existing vendor logins.",
+          "benefits": "Isolates each coding task into its own Git worktree and branch to prevent file conflicts. Includes built-in diff viewers, inline commenting for agents, and keyboard-first navigation shortcuts.",
+          "install": "Download the appropriate installer package from the official GitHub releases page for your operating system. Complete the setup locally to begin orchestrating your terminal agents.",
+          "limitations": "Requires existing CLI setups and accounts for the specific coding agents you plan to run. Compatibility is limited to macOS and Linux desktop environments."
+        },
+        "fr": {
+          "title": "parallel-code Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez parallel-code pour macOS et Linux afin d'exécuter plusieurs CLI d'agents de code dans des worktrees Git isolés. Révisez les diffs localement.",
+          "keyword": "application bureau parallel-code",
+          "summary": "Parallel Code est une application de bureau sous licence MIT conçue pour exécuter plusieurs CLI d'agents de codage, tels que Claude Code, Codex et Copilot, dans des worktrees Git parallèles. Elle offre un tableau central pour suivre les tâches des agents, les trier par statut et examiner les différences avant de fusionner les branches. Le logiciel fonctionne localement sans serveur dédié, en utilisant vos identifiants de fournisseurs existants.",
+          "benefits": "Isole chaque tâche de codage dans son propre worktree Git et sa propre branche pour éviter les conflits de fichiers. Intègre des visionneurs de différences, des commentaires en ligne et des raccourcis clavier.",
+          "install": "Téléchargez le package d'installation approprié depuis la page officielle des versions sur GitHub pour votre système d'exploitation. Terminez l'installation localement pour commencer à gérer vos agents de terminal.",
+          "limitations": "Nécessite des configurations CLI et des comptes existants pour les agents de codage spécifiques que vous prévoyez d'utiliser. La compatibilité se limite aux environnements de bureau macOS et Linux."
+        },
+        "ar": {
+          "title": "تنزيل parallel-code ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل parallel-code لنظامي التشغيل macOS وLinux لتشغيل وكلاء البرمجة في شجرة عمل Git معزولة. استعرض التغييرات وقم بدمجها محلياً.",
+          "keyword": "تطبيق سطح المكتب parallel-code",
+          "summary": "تطبيق Parallel Code هو برنامج سطح مكتب مرخص بموجب رخصة MIT مصمم لتشغيل العديد من أدوات واجهة سطر الأوامر الخاصة بوكلاء البرمجة مثل Claude Code وCodex وCopilot في مساحات عمل Git متوازية. يوفر لوحة مركزية لتتبع مهام الوكلاء، وفرزها حسب الحالة، ومراجعة التغييرات قبل دمج الفروع. يعمل البرنامج محلياً بدون خادم مخصص، مع الاعتماد على حساباتك الحالية لدى الموردين.",
+          "benefits": "يعزل كل مهمة برمجة في شجرة عمل Git وفروع خاصة بها لمنع تضارب الملفات. يتضمن عارضاً مدمجاً للفروق والتعليقات المباشرة واختصارات التنقل المعتمدة على لوحة المفاتيح.",
+          "install": "قم بتنزيل حزمة التثبيت المناسبة من صفحة الإصدارات الرسمية على GitHub لنظام التشغيل الخاص بك. أكمل الإعداد محلياً للبدء في تنظيم وكلاء الطرفية لديك.",
+          "limitations": "يتطلب إعدادات واجهة سطر أوامر وحسابات موجودة مسبقاً لوكلاء البرمجة المحددين الذين تخطط لتشغيلهم. يقتصر التوافق على بيئات سطح المكتب macOS وLinux."
+        }
+      }
     },
     {
       "id": "Dodaios/Dodaios",
@@ -505,7 +565,37 @@
       "trends": [],
       "selected_date": "2026-12-04",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Dodaios/Dodaios/main/assets/brand/dodaios-logo.png",
+      "copy": {
+        "en": {
+          "title": "Dodaios Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Dodaios, an open-source desktop workspace for AI coding agents and voice features. Run Claude Code, Codex, and others side by side on your computer.",
+          "keyword": "Dodaios desktop client",
+          "summary": "Dodaios is a locally installed, open-source desktop application and workspace that unifies multiple AI coding agents, voice tools, and documentation into a single interface. Formerly known as Personal Jarvis, it lets you run up to four threads side by side using your own API keys or local models. The platform connects nine coding agents, including Claude Code and Codex, inside isolated Git worktrees or via SSH.",
+          "benefits": "Enables parallel execution of multiple AI coding agents alongside voice dictation and wake-word features that can run locally. Operates directly on your personal computer utilizing your own subscription plans, API keys, or free local models.",
+          "install": "Visit the official GitHub repository releases page to locate the appropriate installation asset for your operating system. Download the designated installer file, such as the Windows .exe, macOS .dmg, or Linux AppImage/deb package, and run it locally.",
+          "limitations": "Requires your own configuration of model provider plans and API keys for full functionality unless utilizing local models. Performance and capabilities depend heavily on the specific coding agents and third-party models linked to your workspace."
+        },
+        "fr": {
+          "title": "Télécharger Dodaios Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Dodaios, un espace de travail open source pour agents de codage IA. Exécutez Claude Code, Codex et d'autres assistants en local sur votre poste.",
+          "keyword": "client bureau Dodaios",
+          "summary": "Dodaios est une application de bureau open source installée localement qui regroupe plusieurs agents de codage IA, des outils vocaux et des documents au sein d'un même espace. Anciennement nommé Personal Jarvis, cet assistant permet d'exécuter des flux de travail parallèles et de gérer des agents tels que Claude Code ou Codex. Il fonctionne directement sur votre ordinateur en utilisant vos propres clés d'API, abonnements ou modèles locaux.",
+          "benefits": "Permet de piloter plusieurs agents de codage en parallèle et d'utiliser des fonctionnalités vocales de dictée sans dépendre d'un hébergement tiers. S'exécute entièrement sur votre machine en s'appuyant sur vos clés et plans d'utilisation personnels.",
+          "install": "Rendez-vous sur la page officielle des versions du dépôt GitHub pour identifier le fichier d'installation correspondant à votre système d'exploitation. Téléchargez le programme d'installation approprié, tel que le fichier .exe pour Windows, .dmg pour macOS ou le paquet Linux, puis procédez à l'installation locale.",
+          "limitations": "Nécessite la configuration préalable de vos propres clés d'API et abonnements de fournisseurs pour exploiter pleinement les modèles distants. Les performances dépendent des agents de codage connectés à votre espace de travail."
+        },
+        "ar": {
+          "title": "تحميل برنامج Dodaios دليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Dodaios، مساحة عمل مفتوحة المصدر لعملاء البرمجة المعتمدين على الذكاء الاصطناعي. شغّل Claude Code وCodex ووكلاء آخرين جنباً إلى جنب محلياً.",
+          "keyword": "تطبيق سطح المكتب Dodaios",
+          "summary": "تطبيق Dodaios هو مساحة عمل وبرنامج مكتبي مفتوح المصدر يتم تثبيته محلياً لجمع وكلاء البرمجة الذكية وأدوات التحدث والمستندات في واجهة واحدة. كان يُعرف سابقاً باسم Personal Jarvis، وهو يتيح تشغيل عدة مسارات لعمل الوكلاء جنباً إلى جنب باستخدام مفاتيح واجهة برمجة التطبيقات الخاصة بك أو النماذج المحلية. يربط التطبيق تسعة وكلاء برمجة مثل Claude Code وCodex داخل بيئة عمل معزولة.",
+          "benefits": "يتيح التشغيل المتوازي لعدة وكلاء برمجة ذكية إلى جانب ميزات الإملاء الصوتي التي يمكن تشغيلها محلياً. يعمل مباشرة على جهازك الشخصي باستخدام خططك ومفاتيحك الخاصة أو النماذج المحلية المجانية.",
+          "install": "انتقل إلى صفحة الإصدارات الرسمية في مستودع GitHub للعثور على حزمة التثبيت المناسبة لنظام التشغيل الخاص بك. قم بتنزيل ملف التثبيت المخصص، مثل ملف .exe لنظام ويندوز أو .dmg لنظام ماك أو حزم لينكس، ثم قم بتشغيله محلياً.",
+          "limitations": "يتطلب إعداد خطط مزودي النماذج ومفاتيح API الخاصة بك للعمل بشكل كامل ما لم تستخدم نماذج محلية. يعتمد الأداء على قدرات وكلاء البرمجة والنماذج المرتبطة بمساحة عملك."
+        }
+      }
     },
     {
       "id": "plutonhq/pluton",
@@ -605,7 +695,37 @@
       "trends": [],
       "selected_date": "2026-12-04",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/onllm-dev/onWatch/main/extensions/vscode/media/icon.png",
+      "copy": {
+        "en": {
+          "title": "onWatch Download & Desktop Guide | NEXDO",
+          "meta_description": "Download onWatch to track AI API quotas across multiple providers in real-time. View local SQLite storage, Material Design 3 dashboard, and zero telemetry.",
+          "keyword": "onWatch AI API quota monitor",
+          "summary": "onWatch is a free, open-source desktop software designed to track AI API quotas across Synthetic, Z.ai, Anthropic, Codex, GitHub Copilot, MiniMax, and Antigravity in real time. It operates as a lightweight background daemon consuming under 50MB of RAM, utilizing local SQLite storage for historical data and a Material Design 3 web dashboard. The application runs locally with zero telemetry, ensuring all user data and API keys remain on the local machine.",
+          "benefits": "Tracks multi-provider API usage history to help prevent unexpected throttling and budget overruns. Features a local web dashboard with dark and light mode support alongside a system tray integration.",
+          "install": "Download the official Windows binaries (amd64 or arm64) from the GitHub releases page. Alternatively, use the automated PowerShell installer script provided in the publisher repository.",
+          "limitations": "The software is currently in active beta development, meaning features and APIs may change. Requires manual configuration of API keys for each supported service."
+        },
+        "fr": {
+          "title": "onWatch Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez onWatch pour suivre les quotas d'API IA en temps réel. Stockage SQLite local, tableau de bord Material Design 3 et zéro télémétrie.",
+          "keyword": "onWatch moniteur quota API IA",
+          "summary": "onWatch est un logiciel de bureau gratuit et open-source conçu pour suivre les quotas d'API IA sur divers services en temps réel. Il fonctionne comme un démon d'arrière-plan léger utilisant moins de 50 Mo de RAM, stockant l'historique dans une base de données SQLite locale avec un tableau de bord Web Material Design 3. L'application fonctionne entièrement en local sans télémétrie, gardant toutes les données sur votre machine.",
+          "benefits": "Permet de surveiller l'historique d'utilisation des API de multiples fournisseurs pour éviter le bridage et les dépassements de budget. Fournit un tableau de bord Web local doté d'un mode sombre et clair.",
+          "install": "Téléchargez les binaires Windows officiels (amd64 ou arm64) depuis la page des versions GitHub. Vous pouvez également exécuter le script d'installation PowerShell officiel fourni dans le dépôt.",
+          "limitations": "Le logiciel est actuellement en phase de développement bêta actif, ce qui signifie que les fonctionnalités peuvent évoluer. Nécessite la configuration manuelle des clés API pour chaque service."
+        },
+        "ar": {
+          "title": "onWatch تنزيل وتطبيق سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل onWatch لتتبع حصص واجهة برمجة تطبيقات الذكاء الاصطناعي في الوقت الفعلي. تخزين محلي SQLite، لوحة تحكم Material Design 3، وبدون قياس عن بُعد.",
+          "keyword": "onWatch مراقب حصص واجهة برمجة التطبيقات",
+          "summary": "تطبيق onWatch هو برنامج مجاني ومفتوح المصدر لسطح المكتب مصمم لتتبع حصص واجهة برمجة تطبيقات الذكاء الاصطناعي عبر مختلف المزودين في الوقت الفعلي. يعمل كخلفية خفيفة الوزن تستهلك أقل من 50 ميجابايت من ذاكرة الوصول العشوائي، ويستخدم تخزين SQLite محلياً لبيانات السجل مع لوحة تحكم ويب بتصميم Material Design 3. يعمل التطبيق محلياً بالكامل بدون أي قياس عن بُعد لضمان بقاء بيانات المستخدم على جهازه.",
+          "benefits": "يتابع سجل استخدام واجهات برمجة التطبيقات للمساعدة في تجنب اختناقات السرعة وتجاوز الميزانية. يتضمن لوحة تحكم ويب محلية تدعم الوضعين الداكن والفاتح.",
+          "install": "قم بتنزيل ملفات ثنائية Windows الرسمية (amd64 أو arm64) من صفحة إصدارات GitHub. أو بدلاً من ذلك، استخدم نص تثبيت PowerShell المتاح في المستودع الرسمي.",
+          "limitations": "البرنامج حالياً في مرحلة التطوير التجريبي النشط، مما يعني أن الميزات قد تتغير. يتطلب إعداداً يدويناً لمفاتيح واجهة برمجة التطبيقات لكل خدمة مدعومة."
+        }
+      }
     },
     {
       "id": "Windshiftapp/windshift",
@@ -736,7 +856,37 @@
       "trends": [],
       "selected_date": "2026-12-04",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/wuxiran/cc-pane/main/src-tauri/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "cc-pane Download & Desktop Guide | NEXDO",
+          "meta_description": "Download cc-pane desktop command center to run parallel AI coding CLI agents side by side, orchestrate master/worker sessions, and manage tasks locally.",
+          "keyword": "cc-pane desktop command center",
+          "summary": "cc-pane is a desktop command center designed for parallel AI coding, allowing users to run Claude Code, Codex, Gemini, and other CLI agents side by side in split panes. It supports master and worker session orchestration via the bundled ccpanes MCP, persistent daemon PTYs, and cross-device access from browsers or mobile clients. The software stores local data under the user home directory and operates under the MIT license.",
+          "benefits": "Enables multi-agent workflows with shared configuration launch profiles and structured task orchestration views. Persists real terminal sessions across window reloads through a background daemon.",
+          "install": "Obtain the official installer assets from the GitHub releases repository matching your operating system architecture. Execute the downloaded package setup file to complete installation.",
+          "limitations": "Agent output in certain demonstration captures may be simulated. Requires appropriate CLI agent credentials and configurations to function."
+        },
+        "fr": {
+          "title": "cc-pane Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez cc-pane, un centre de commande de bureau pour exécuter des agents de codage IA en parallèle, orchestrer des sessions et gérer des tâches.",
+          "keyword": "centre de commande cc-pane",
+          "summary": "cc-pane est un centre de commande de bureau pour le codage IA en parallèle, permettant d'exécuter Claude Code, Codex, Gemini et d'autres agents CLI côte à côte. Il orchestre des sessions maître et travailleur grâce au protocole MCP inclus, gère des PTY persistants et offre un accès web ou mobile. L'application est open source sous licence MIT et conserve les données localement.",
+          "benefits": "Permet de structurer des flux de travail multi-agents complexes avec des profils de lancement partagés. Les sessions de terminal persistent en arrière-plan malgré les rechargements de fenêtres.",
+          "install": "Téléchargez l'installateur officiel adapté à votre architecture système depuis la page des versions GitHub. Exécutez le fichier d'installation récupéré pour finaliser la mise en place.",
+          "limitations": "Certaines démonstrations visuelles peuvent présenter des sorties d'agents simulées. Nécessite des identifiants CLI valides pour exploiter pleinement les agents."
+        },
+        "ar": {
+          "title": "cc-pane Download & Desktop Guide | NEXDO",
+          "meta_description": "قم بتنزيل برنامج cc-pane لإدارة وتشغيل وكلاء الذكاء الاصطناعي البرمجي بالتوازي، وتنسيق جلسات العمل الرئيسية والعاملة محلياً.",
+          "keyword": "cc-pane مركز قيادة سطح المكتب",
+          "summary": "برنامج cc-pane هو مركز قيادة لسطح المكتب مخصص لتشغيل وكلاء البرمجة للذكاء الاصطناعي بالتوازي، مما يتيح تشغيل Claude Code وCodex وGemini جنباً إلى جنب في نوافذ مقسمة. يوفر البرنامج إمكانية تنسيق الجلسات الرئيسية والعاملة عبر بروتوكول MCP، مع الحفاظ على جلسات الطرفية عبر خادم خلفي وتوفير إمكانية المتابعة من متصفح الويب أو الأجهزة المحمولة برخصة MIT.",
+          "benefits": "يسهل إدارة مهام الذكاء الاصطناعي المتعددة باستخدام ملفات تعريف إطلاق مشتركة وعروض مهام منظمة. تدعم جلسات الطرفية الاستمرار حتى بعد إعادة تحميل النافذة بفضل العملية الخفية.",
+          "install": "قم بتحميل حزمة التثبيت الرسمية المتوافقة مع نظام التشغيل الخاص بك من صفحة الإصدارات في مستودع GitHub. افتح الملف المُنزّل واتبع خطوات التثبيت لإتمام الإعداد على جهازك.",
+          "limitations": "قد تكون مخرجات الوكلاء في بعض العروض التوضيحية محاكاة وليست حقيقية. يتطلب توفر بيانات الاعتماد الخاصة بوكلاء سطر الأوامر للعمل بشكل صحيح."
+        }
+      }
     },
     {
       "id": "gglucass/headroom-desktop",
@@ -780,7 +930,37 @@
       "trends": [],
       "selected_date": "2026-12-04",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/gglucass/headroom-desktop/main/src-tauri/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "headroom-desktop Download & Desktop Guide | NEXDO",
+          "meta_description": "Download headroom-desktop, a menu bar app for macOS, Windows, and Linux designed to cut Claude Code and ChatGPT Codex token costs.",
+          "keyword": "headroom-desktop download",
+          "summary": "Headroom Desktop is a menu bar and system tray application for macOS, Windows, and Linux built to reduce Claude Code, ChatGPT Codex, OpenCode, and Grok Build token costs by roughly 50 percent. It operates a local-first optimization pipeline that reversibly compresses tool output, logs, and boilerplate text before it reaches the AI model. The software requires a paid subscription account with an active plan, featuring a 7-day free trial that does not require a credit card.",
+          "benefits": "It routes coding clients through a local proxy pipeline to stretch existing AI plans further without losing necessary context. The desktop shell uses an MIT-licensed open-source structure while integrating a managed Python runtime.",
+          "install": "To install manually, navigate to the official GitHub releases page and download the appropriate installer asset for your operating system. Alternatively, macOS users can install the application via Homebrew using the cask command provided in the publisher repository.",
+          "limitations": "The application is a paid subscription product and requires a Headroom account to function. Linux support remains in preview status and requires a running secret-service keyring provider alongside specific system dependencies."
+        },
+        "fr": {
+          "title": "headroom-desktop Guide de Téléchargement | NEXDO",
+          "meta_description": "Téléchargez headroom-desktop, une application de barre de menu pour macOS, Windows et Linux visant à réduire les coûts de jetons.",
+          "keyword": "headroom-desktop télécharger",
+          "summary": "Headroom Desktop est une application de barre d' menus et de barre des tâches pour macOS, Windows et Linux conçue pour réduire d'environ 50 pour cent les coûts en jetons de Claude Code et ChatGPT Codex. Elle exécute un pipeline d'optimisation local qui compresse de manière réversible les sorties d'outils et les journaux superflus. Le logiciel est un produit payant nécessitant un compte et un abonnement actif, bien qu'un essai gratuit de sept jours soit disponible.",
+          "benefits": "L'outil achemine les clients de codage via un pipeline proxy local pour optimiser l'utilisation des plans d'IA existants. Il intègre un environnement Python géré de manière autonome sans polluer la configuration système.",
+          "install": "Pour installer l'application manuellement, rendez-vous sur la page officielle des versions GitHub pour récupérer le fichier d'installation correspondant à votre système d'exploitation. Les utilisateurs de macOS peuvent également utiliser la commande Homebrew pour installer le paquet de manière automatisée.",
+          "limitations": "L'application requiert un abonnement payant et un compte Headroom pour fonctionner correctement. La version Linux est actuellement en phase d'aperçu et dépend d'un fournisseur de trousseau de clés actif."
+        },
+        "ar": {
+          "title": "headroom-desktop تحميل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل headroom-desktop، تطبيق شريط القوائم لأنظمة macOS وWindows وLinux لتقليل تكاليف الرموز.",
+          "keyword": "تنزيل headroom-desktop",
+          "summary": "تطبيق Headroom Desktop هو أداة لشريط القوائم ونظام التشغيل لنظام التشغيل macOS وWindows وLinux تهدف إلى خفض تكاليف رموز Claude Code وChatGPT Codex بنحو 50 بالمائة. يدير التطبيق خط پایب تحسين محلي يقوم بضغط مخرجات الأدوات والسجلات بشكل قابل للاسترجاع قبل وصولها إلى نموذج الذكاء الاصطناعي. يتطلب البرنامج اشتراكاً مدفوعاً، مع توفر تجربة مجانية لمدة سبعة أيام دون الحاجة بطاقة ائتمان.",
+          "benefits": "يوجه العملاء البرمجيين عبر خط پراكسي محلي لزيادة كفاءة استخدام خطط الذكاء الاصطناعي الحالية. يتضمن بيئة Python مُدارة داخلياً ومستقلة تماماً عن إعدادات نظام التشغيل الأساسي.",
+          "install": "للتثبيت اليدوي، انتقل إلى صفحة الإصدارات الرسمية على GitHub وتنزيل ملف التثبيت المناسب لنظام التشغيل الخاص بك. بدلاً من ذلك، يمكن لمستخدمي macOS استخدام مدير الحزم Homebrew للتثبيت عبر سطر الأوامر.",
+          "limitations": "البرنامج مدفوع ويتطلب حساباً نشطاً في Headroom لكي يعمل. لا يزال دعم نظام Linux في مرحلة المعاينة ويتطلب مزود مفاتيح تشفير نظام نشطاً."
+        }
+      }
     },
     {
       "id": "Ceceliaee/patina",
@@ -844,7 +1024,37 @@
       "trends": [],
       "selected_date": "2026-12-04",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/ZMGID/kivio/main/public/icon.png",
+      "copy": {
+        "en": {
+          "title": "kivio Download & Desktop Guide | NEXDO",
+          "meta_description": "Download kivio desktop workspace for coding CLIs, featuring a Rust agent engine, screen Q&A, and translation tools. Open-source under GPL-3.0.",
+          "keyword": "kivio desktop workspace",
+          "summary": "Kivio is an open-source desktop workspace designed to orchestrate local coding command-line interfaces such as Claude Code, Codex, and OpenCode from a single native application. It includes a built-in pure Rust agent engine, cross-CLI dispatch capabilities, and a system tray providing translation, screenshot OCR, and visual Q&A tools. User chats and configurations remain stored locally on the machine without requiring account registration.",
+          "benefits": "Enables side-by-side management and cross-agent delegation across multiple local coding CLIs without modifying native configuration files. Provides a lightweight system tray toolkit for screen translation, OCR, and visual annotations.",
+          "install": "Download the appropriate setup asset for your system architecture directly from the official GitHub releases repository. Run the installer or disk image following standard desktop application procedures.",
+          "limitations": "Relies on pre-installed and logged-in local coding CLIs or valid API keys/subscriptions to function fully with external language models."
+        },
+        "fr": {
+          "title": "kivio Téléchargement et Guide du Bureau | NEXDO",
+          "meta_description": "Téléchargez l'espace de travail de bureau kivio pour les CLI de code, incluant un moteur d'agent Rust, Q&A d'écran et traduction. Open-source GPL-3.0.",
+          "keyword": "kivio espace de travail",
+          "summary": "Kivio est un espace de travail de bureau open-source conçu pour orchestrer les interfaces de ligne de commande de code locales telles que Claude Code, Codex et OpenCode depuis une application native unique. Il intègre un moteur d'agent en Rust pur, des capacités de répartition inter-CLI et une barre d'état système offrant des outils de traduction, d'OCR sur capture d'écran et de questions-réponses visuelles. Les discussions et configurations des utilisateurs restent stockées localement sur la machine sans nécessiter d'inscription de compte.",
+          "benefits": "Permet la gestion côte à côte et la délégation inter-agents sur plusieurs CLI de code locales sans modifier les fichiers de configuration natifs. Fournit une boîte à outils légère dans la barre d'état système pour la traduction d'écran, l'OCR et les annotations visuelles.",
+          "install": "Téléchargez l'installeur correspondant à l'architecture de votre système directement depuis le dépôt officiel des versions GitHub. Exécutez le fichier d'installation ou l'image disque en suivant les procédures standard des applications de bureau.",
+          "limitations": "Nécessite des CLI de code locales préinstallées et connectées ou des clés API valides pour fonctionner pleinement avec les modèles de langage externes."
+        },
+        "ar": {
+          "title": "kivio تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل مساحة عمل سطح المكتب kivio لواجهات سطر الأوامر البرمجية، وتضمين محرك وكيل Rust وأدوات الترجمة. مفتوح المصدر برخصة GPL-3.0.",
+          "keyword": "kivio مساحة عمل",
+          "summary": "كيبيو هو مساحة عمل مفتوحة المصدر لسطح المكتب مصممة لتنسيق واجهات سطر الأوامر البرمجية المحلية مثل Claude Code وCodex وOpenCode من تطبيق أصلي واحد. يتضمن محرك وكيل مكتوب بلغة Rust الصرفة، وقدرات توجيه عبر واجهات سطر الأوامر، وشريط مهام نظام توفر أدوات الترجمة والتعرف الضوئي على الحروف والأسئلة المرئية. تبقى محادثات المستخدم والإعدادات مخزنة محلياً على الجهاز دون الحاجة إلى تسجيل حساب.",
+          "benefits": "يتيح الإدارة جنبًا إلى جنب والتفويض بين الوكلاء عبر متعددة واجهات سطر الأوامر البرمجية المحلية دون تعديل ملفات التكوين الأصلية. يوفر أدوات خفيفة الوزن في شريط النظام لترجمة الشاشة والتعرف البصري والتعليقات التوضيحية.",
+          "install": "قم بتنزيل ملف الإعداد المناسب لبنية نظامك مباشرة من مستودع الإصدارات الرسمي على جيت هب. قم بتشغيل مثبت التطبيق أو صورة القرص باتباع إجراءات تثبيت تطبيقات سطح المكتب القياسية.",
+          "limitations": "يعتمد على واجهات سطر الأوامر البرمجية المثبتة مسبقًا أو مفاتيح واجهة برمجة التطبيقات الصالحة لكي يعمل بشكل كامل مع نماذج اللغة الخارجية."
+        }
+      }
     },
     {
       "id": "ActivityWatch/activitywatch",
@@ -929,7 +1139,37 @@
       "trends": [],
       "selected_date": "2026-12-04",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/localixai/localix-code/main/assets/logo.svg",
+      "copy": {
+        "en": {
+          "title": "localix-code Download & Desktop Guide | NEXDO",
+          "meta_description": "Download localix-code for macOS and Linux to manage multiple coding agents simultaneously. Native workspace with sessions, terminals, and editor support.",
+          "keyword": "localix-code",
+          "summary": "Localix Code is a native workspace designed to handle multiple coding agents concurrently across separate work sessions. It organizes terminals, files, and chats for each task, allowing you to manage agents like Claude Code or Codex side by side. Sessions persist across restarts, and you can navigate between them using keyboard shortcuts.",
+          "benefits": "Supports running multiple independent coding agent tasks simultaneously in isolated sessions. Features a native Rust architecture utilizing the system WebView instead of Electron.",
+          "install": "On macOS 13 or later on Apple Silicon, download the Localix-Code-macos.dmg file from the official repository and drag the application to the Applications folder. Alternatively, use the terminal installation script provided in the repository documentation for macOS and Linux systems.",
+          "limitations": "Linux environments require WebKitGTK 4.1 and GTK 3, such as Ubuntu 22.04 or later. The software requires you to bring your own external coding agents and accounts, as it does not include built-in AI models."
+        },
+        "fr": {
+          "title": "localix-code Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez localix-code pour macOS et Linux afin de gérer plusieurs agents de codage simultanément. Espace de travail natif avec sessions et terminaux.",
+          "keyword": "localix-code",
+          "summary": "Localix Code est un espace de travail natif conçu pour exécuter plusieurs tâches de codage par agent en même temps. Il isole chaque tâche dans une session dédiée avec son propre chat, ses terminaux et ses fichiers ouverts. L'application restaure l'état des sessions après un redémarrage et prend en charge des agents tels que Claude Code ou Codex.",
+          "benefits": "Permet de basculer rapidement entre différentes sessions de travail à l'aide de raccourcis clavier. Construit comme un programme Rust natif utilisant le WebView du système sans recourir à Electron.",
+          "install": "Sous macOS 13 ou version ultérieure sur Apple Silicon, téléchargez l'image DMG officielle depuis le dépôt et glissez l'application dans le dossier Applications. Sur macOS et Linux, vous pouvez également utiliser le script d'installation par ligne de commande documenté.",
+          "limitations": "Linux requiert WebKitGTK 4.1 et GTK 3, notamment sur Ubuntu 22.04 ou version ultérieure. L'application ne fournit aucun modèle d'intelligence artificielle interne et nécessite l'utilisation d'agents externes."
+        },
+        "ar": {
+          "title": "localix-code تحميل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل localix-code لنظامي التشغيل macOS وLinux لإدارة عدة وكلاء برمجة في نفس الوقت. مساحة عمل أصلية تدعم الجلسات والأجهزة الطرفية.",
+          "keyword": "localix-code",
+          "summary": "لوكاليكس كود هو مساحة عمل أصلية تتيح تشغيل مهام متعددة لوكلاء البرمجة في جلسات عمل منفصلة. ينظم التطبيق المحادثات، والأجهزة الطرفية، والملفات لكل مهمة على حدة، مما يتيح لك إدارة وكلاء مثل Claude Code أو Codex جنباً إلى جنب. تعود الجلسات إلى حالتها السابقة حتى بعد إعادة تشغيل النظام.",
+          "benefits": "يتيح التعامل مع مهام وكلاء البرمجة المتعددة بشكل متزامن ضمن جلسات عمل معزولة. يعتمد على بنية برمجية أصلية بلغة Rust باستخدام محدد عرض النظام WebView بدلاً من إلكترون.",
+          "install": "لنظام macOS 13 أو الأحدث على أجهزة Apple Silicon، قم بتنزيل ملف DMG من المستودع الرسمي واسحب التطبيق إلى مجلد التطبيقات. بدلاً من ذلك، يمكن استخدام نص البرمجة الخاص بالتثبيت عبر الطرفية لنظامي macOS وLinux.",
+          "limitations": "يتطلب تشغيل النظام على بيئات Linux وجود مكتبات WebKitGTK 4.1 وGTK 3 مثل إصدارات Ubuntu 22.04 أو الأحدث. لا يتضمن التطبيق نماذج ذكاء اصطناعي مدمجة، بل يتطلب استخدام وكلاء خارجيين."
+        }
+      }
     },
     {
       "id": "yuxino/Kiri",
@@ -1018,7 +1258,37 @@
       "trends": [],
       "selected_date": "2026-12-04",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/vicoa-ai/vicoa/main/apps/web/public/images/vicoa-logo-small.webp",
+      "copy": {
+        "en": {
+          "title": "Vicoa Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Vicoa, the open-source agentic IDE and orchestrator. Manage coding agents across desktop and remote servers. Read system prerequisites and installation steps.",
+          "keyword": "Vicoa desktop download",
+          "summary": "Vicoa is an open-source agentic IDE and AI orchestrator designed to run multiple coding agents simultaneously across desktop, mobile, and VPS environments. It features parallel git worktrees, centralized session management, and support for over 40 coding agents including built-in integrations and ACP compatibility. Users can monitor tasks, review inline diffs, and steer their coding fleet from a unified command center.",
+          "benefits": "Run multiple agents concurrently on separate git worktrees within a single workspace without interference. Centralize session oversight and connect remote servers or local machines to manage projects seamlessly.",
+          "install": "Download the official software package for macOS, Windows, or Linux directly from the release repository. Ensure that at least one supported coding agent is installed on the host machine prior to running the application.",
+          "limitations": "The host machine running the agents requires at least one supported coding agent installed as a prerequisite. Remote connectivity and specific third-party model integrations depend on external subscriptions or valid API keys."
+        },
+        "fr": {
+          "title": "Télécharger Vicoa et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez Vicoa, l'IDE agentique open-source. Gérez des agents de codage sur le bureau et à distance. Consultez les prérequis et les étapes d'installation.",
+          "keyword": "télécharger Vicoa bureau",
+          "summary": "Vicoa est un orchestrateur d'IA open-source et un IDE agentique permettant d'exécuter une équipe d'agents de codage depuis un bureau, un mobile ou un VPS. Il prend en charge plus de 40 agents avec des worktrees git parallèles et un centre de commande unifié pour suivre les sessions. L'outil intègre la gestion des tâches, la révision des différences en ligne et des capacités de synchronisation à distance.",
+          "benefits": "Exécutez plusieurs agents en parallèle sur des branches git distinctes sans interférer les uns avec les autres. Pilotez l'ensemble de vos sessions de codage depuis un espace de travail centralisé et synchronisé.",
+          "install": "Téléchargez le package officiel compatible pour macOS, Windows ou Linux depuis le dépôt de l'éditeur. Assurez-vous qu'au moins un agent de codage pris en charge est installé sur la machine hôte.",
+          "limitations": "La machine exécutant les agents doit obligatoirement posséder au moins un agent de codage pris en charge. L'utilisation de modèles tiers ou de clés API dépend de abonnements externes existants."
+        },
+        "ar": {
+          "title": "تحميل برنامج Vicoa ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتحميل Vicoa، بيئة التطوير الوكيلة مفتوحة المصدر لإدارة وكلاء البرمجة عبر سطح المكتب والخوادم. تعرف على متطلبات التشغيل وخطوات التثبيت الرسمية.",
+          "keyword": "تحميل Vicoa لسطح المكتب",
+          "summary": "فيكوا (Vicoa) هو محرك ذكاء اصطناعي وبيئة تطوير وكيلة مفتوحة المصدر لتشغيل فريق من وكلاء البرمجة من سطح المكتب أو الأجهزة المحمولة أو الخوادم الافتراضية الخاصة. يدعم البرنامج أكثر من 40 وكيل برمجة مع مساحات عمل git متوازية ومركز قيادة موحد للمتابعة. يمكن للمستخدمين إدارة المهام، ومراجعة التغييرات البرمجية، وتوجيه الجلسات من مكان واحد.",
+          "benefits": "تشغيل عدة وكلاء برمجة بشكل متزامن على فروع git منفصلة داخل مساحة عمل واحدة دون تداخل. إدارة وتوجيه الأسطول البرمجي بالكامل وربط الأجهزة المحلية والخوادم البعيدة من لوحة تحكم مركزية واحدة.",
+          "install": "قم بتحميل حزمة التثبيت الرسمية المخصصة لأنظمة macOS أو Windows أو Linux مباشرة من المستودع المعتمد. تأكد من توفر وكيل برمجة مدعوم واحد على الأقل على الجهاز المُشغل قبل بدء التطبيق.",
+          "limitations": "يفتقر النظام إلى العمل دون وجود وكيل برمجة مدعوم مثبت مسبقاً على الجهاز المضيف كمتطلبات أساسية. تعتمد الاستفادة من النماذج الخارجية على الاشتراكات الحالية أو مفاتيح واجهة برمجة التطبيقات الخاصة بالمستخدم."
+        }
+      }
     },
     {
       "id": "C5H12O5/TextGO",
@@ -1053,7 +1323,37 @@
       "trends": [],
       "selected_date": "2026-12-04",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/C5H12O5/TextGO/main/TextGO.png",
+      "copy": {
+        "en": {
+          "title": "TextGO Download & Desktop Guide | NEXDO",
+          "meta_description": "Download TextGO, a customizable cross-platform text selection popup tool. Learn installation steps, system requirements, and macOS permission setups.",
+          "keyword": "TextGO download",
+          "summary": "TextGO is a cross-platform text processing tool featuring a customizable text selection popup. It recognizes various text types and executes user-defined actions through triggers like hotkeys, double-clicks, or drag-selecting text. Users can extend functionality using regex, machine learning models, scripts, or local and cloud AI providers.",
+          "benefits": "It provides flexible execution modes including instant processing and interactive toolbars with customizable light and dark themes. The application includes a rich set of built-in text types and actions that require minimal configuration to get started.",
+          "install": "Download the appropriate platform installer from the official GitHub releases page. Follow the standard setup instructions provided for your operating system.",
+          "limitations": "On macOS, unsigned binaries require manual Accessibility permission configuration and may trigger security prompts that necessitate using Terminal commands or System Settings to bypass."
+        },
+        "fr": {
+          "title": "Télécharger TextGO et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez TextGO, un outil personnalisable de sélection de texte contextuel. Suivez les étapes d'installation et la configuration des permissions.",
+          "keyword": "télécharger TextGO",
+          "summary": "TextGO est un outil de traitement de texte multiplateforme doté d'une fenêtre contextuelle de sélection de texte personnalisable. Il identifie les types de texte et exécute des actions spécifiques déclenchées par des raccourcis clavier, des doubles clics ou la sélection par glissement. L'extensibilité est assurée par des expressions régulières, des scripts, des modèles d'apprentissage automatique ou des services d'intelligence artificielle.",
+          "benefits": "Il propose des modes d'exécution flexibles entre traitement instantané et barre d'outils interactive, ainsi qu'une apparence personnalisable avec des thèmes clairs et sombres distincts. De nombreux types de texte et actions intégrés permettent une utilisation rapide avec une configuration minimale.",
+          "install": "Téléchargez l'installateur correspondant à votre plateforme depuis la page officielle des versions sur GitHub. Suivez ensuite les instructions d'installation affichées.",
+          "limitations": "Sous macOS, l'application non signée nécessite d'accorder manuellement des permissions d'accessibilité et peut afficher des avertissements de sécurité nécessitant une manipulation système."
+        },
+        "ar": {
+          "title": "تحميل برنامج TextGO ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل TextGO، أداة تحديد النص المخصصة عبر منصات متعددة. تعرف على خطوات التثبيت وإعدادات الأذونات على نظام macOS.",
+          "keyword": "تحميل TextGO",
+          "summary": "TextGO هي أداة معالجة نصوص عبر منصات مختلفة تتميز بنافذة منبثقة لتحديد النصوص المخصصة. تقوم الأداة التعرف على أنواع النصوص وتنفيذ إجراءات مخصصة عبر مشغلات مثل مفاتيح الاختصار أو النقر المزدوج أو السحب والتحديد. يمكن للمستخدمين توسيع وظائف التطبيق باستخدام تعبيرات البحث النمطية أو نماذج التعلم الآلي أو البرامج النصية أو الذكاء الاصطناعي.",
+          "benefits": "يوفر أوضاع تنفيذ مرنة تشمل التنفيذ الفوري أو شريط الأدوات التفاعلي مع دعم تخصيص المظهر الفاتح والداكن بشكل منفصل. يتضمن التطبيق مجموعة غنية من أنواع النصوص والإجراءات الجاهزة للاستخدام بأقل قدر من التكوين.",
+          "install": "قم بتنزيل مثبت التطبيق المناسب لنظامك من صفحة الإصدارات الرسمية على GitHub. ثم اتبع إرشادات التثبيت الخاصة بمنصتك.",
+          "limitations": "على نظام macOS، يتطلب التطبيق غير الموقع إعدادات إذن إمكانية الوصول يدويًا وقد يتطلب تجاوز تنبيهات الأمان عبر إعدادات النظام أو سطر الأوامر."
+        }
+      }
     },
     {
       "id": "ljtn/epiq",
@@ -3281,9 +3581,66 @@
       "default_branch": "2_0_master"
     }
   ],
-  "published": [],
-  "failures": {},
-  "attempts": {},
+  "published": [
+    "rockxy",
+    "parallel-code",
+    "dodaios",
+    "onwatch",
+    "cc-pane",
+    "headroom-desktop",
+    "kivio",
+    "localix-code",
+    "vicoa",
+    "textgo"
+  ],
+  "failures": {
+    "codex": "No verified app logo in publisher README or repository",
+    "rtk": "No verified app logo in publisher README or repository",
+    "vnote": "No verified app logo in publisher README or repository",
+    "app-store-connect-cli": "No verified app logo in publisher README or repository",
+    "simplenote-electron": "No verified app logo in publisher README or repository",
+    "kitty": "No verified app logo in publisher README or repository",
+    "rocket-chat-electron": "No verified app logo in publisher README or repository",
+    "kache": "No verified app logo in publisher README or repository",
+    "gortex": "No verified app logo in publisher README or repository",
+    "sleek": "No verified app logo in publisher README or repository",
+    "pluton": "No verified app logo in publisher README or repository",
+    "otel-desktop-viewer": "No verified app logo in publisher README or repository",
+    "windshift": "No verified app logo in publisher README or repository",
+    "phosphene": "No verified app logo in publisher README or repository",
+    "patina": "No verified app logo in publisher README or repository",
+    "activitywatch": "No verified app logo in publisher README or repository",
+    "kiri": "No verified app logo in publisher README or repository"
+  },
+  "attempts": {
+    "codex": 2,
+    "rtk": 2,
+    "vnote": 3,
+    "app-store-connect-cli": 2,
+    "simplenote-electron": 2,
+    "kitty": 2,
+    "rocket-chat-electron": 3,
+    "kache": 2,
+    "gortex": 2,
+    "sleek": 3,
+    "rockxy": 1,
+    "parallel-code": 1,
+    "dodaios": 1,
+    "pluton": 2,
+    "otel-desktop-viewer": 2,
+    "onwatch": 1,
+    "windshift": 3,
+    "phosphene": 2,
+    "cc-pane": 1,
+    "headroom-desktop": 1,
+    "patina": 2,
+    "kivio": 1,
+    "activitywatch": 2,
+    "localix-code": 1,
+    "kiri": 2,
+    "vicoa": 1,
+    "textgo": 1
+  },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 5,
