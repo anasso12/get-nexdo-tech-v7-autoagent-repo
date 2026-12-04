@@ -5546,7 +5546,37 @@
       "trends": [],
       "selected_date": "2026-12-04",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/Capsize-Games/airunner/master/images/logo.png",
+      "copy": {
+        "en": {
+          "title": "airunner Download & Desktop Guide | NEXDO",
+          "meta_description": "Explore airunner, an offline inference engine providing model workers, runtime orchestration, and HTTP/WebSocket APIs for art, voice, and LLMs.",
+          "keyword": "airunner download",
+          "summary": "airunner is an offline inference engine designed to handle model workers, runtime orchestration, persistence, and HTTP/WebSocket APIs for various applications. It provides headless service functionality supporting art generation, real-time voice conversations, and LLM-powered chatbots. The Qt desktop application and paid desktop storefront are retired, meaning this distribution supplies backend services.",
+          "benefits": "Enables local offline execution for art generation, LLM chatbots, and automated workflows. Exposes HTTP and WebSocket APIs for runtime orchestration and integration.",
+          "install": "Download the airunner_6.1.20-1_amd64.deb package directly from the official GitHub release page. Ensure your system meets the Python 3.13.3 or newer requirement and handles specific profile dependencies.",
+          "limitations": "The Qt desktop application and paid storefront are retired. Certain service extras like TTS depend on unreleased packages and cannot be resolved from public indexes."
+        },
+        "fr": {
+          "title": "Télécharger airunner : Guide et Bureau | NEXDO",
+          "meta_description": "Découvrez airunner, un moteur d'inférence hors ligne offrant des processus de modèles, une orchestration d'exécution et des API HTTP/WebSocket.",
+          "keyword": "airunner télécharger",
+          "summary": "airunner est un moteur d'inférence hors ligne conçu pour gérer des processus de modèles, l'orchestration du temps d'exécution, la persistance et des API HTTP/WebSocket. Il propose un service sans tête prenant en charge la génération d'art, les conversations vocales en temps réel et les robots conversationnels propulsés par des LLM. L'application de bureau Qt et la vitrine payante étant abandonnées, cette distribution fournit des services d'arrière-plan.",
+          "benefits": "Permet l'exécution locale et hors ligne pour la génération graphique, les chatbots LLM et les flux de travail automatisés. Expose des API HTTP et WebSocket pour l'orchestration des tâches.",
+          "install": "Téléchargez le paquet airunner_6.1.20-1_amd64.deb directement depuis la page officielle des versions GitHub. Assurez-vous que votre système satisfait aux exigences de Python 3.13.3 ou supérieur.",
+          "limitations": "L'application de bureau Qt et la vitrine payante sont retirées. Certains modules additionnels dépendent de paquets non publiés et ne peuvent pas être résolus depuis les index publics."
+        },
+        "ar": {
+          "title": "تحميل برنامج airunner ودليل سطح المكتب | NEXDO",
+          "meta_description": "تعرف على airunner، محرك استدلال بدون إنترنت يوفر عمال النماذج وتنسيق وقت التشغيل واجهات برمجة التطبيقات للذكاء الاصطناعي والمحادثات.",
+          "keyword": "تحميل airunner",
+          "summary": "برنامج airunner هو محرك استدلال بدون إنترنت مصمم للتعامل مع عمال النماذج وتنسيق وقت التشغيل والاستمرارية واجهات برمجة التطبيقات HTTP/WebSocket لم various التطبيقات. يوفر وظائف خدمة بدون واجهة رسومية تدعم توليد الفن والمحادثات الصوتية في الوقت الفعلي وروبوتات الدردشة المدعومة بنماذج اللغة الكبيرة. تم إيقاف تطبيق سطح المكتب Qt واسترشاد المتجر المدفوع، لذا يوفر هذا التوزيع خدمات خلفية.",
+          "benefits": "يسهل التنفيذ المحلي بدون إنترنت لتوليد الفن وروبوتات الدردشة وسير العمل الآلي. يوفر واجهات برمجة التطبيقات HTTP و WebSocket لتنسيق التشغيل والتكامل.",
+          "install": "قم بتنزيل حزمة airunner_6.1.20-1_amd64.deb مباشرة من صفحة الإصدارات الرسمية على جيت هب. تأكد من أن نظامك يلبي متطلبات Python 3.13.3 أو أحدث.",
+          "limitations": "تم إيقاف تطبيق سطح المكتب Qt ومتجر سطح المكتب المدفوع. تعتمد بعض الإضافات على حزم غير منشورة ولا يمكن حلها من الفهارس العامة المعتادة."
+        }
+      }
     }
   ],
   "published": [
@@ -5584,7 +5614,8 @@
     "terax-ai",
     "file-converter-pro",
     "nomi",
-    "file-commander"
+    "file-commander",
+    "airunner"
   ],
   "failures": {
     "codex": "No verified app logo in publisher README or repository",
@@ -5711,7 +5742,8 @@
     "syncthing-macos": 2,
     "file-converter-pro": 1,
     "nomi": 1,
-    "file-commander": 1
+    "file-commander": 1,
+    "airunner": 1
   },
   "target_per_category": 10,
   "available_by_category": {
