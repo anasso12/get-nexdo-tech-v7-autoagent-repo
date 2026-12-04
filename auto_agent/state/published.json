@@ -26417,5 +26417,689 @@
         "limitations": "على نظام macOS، يتطلب التطبيق غير الموقع إعدادات إذن إمكانية الوصول يدويًا وقد يتطلب تجاوز تنبيهات الأمان عبر إعدادات النظام أو سطر الأوامر."
       }
     }
+  },
+  {
+    "id": "openwong2kim/wmux",
+    "slug": "wmux",
+    "name": "wmux",
+    "description": "The ADE for AI agents. Automate everything else. Do your true work.",
+    "stars": 472,
+    "last_release": "2026-11-30T16:49:10Z",
+    "last_push": "2026-12-04T16:40:32Z",
+    "license": "MIT",
+    "assets": [
+      "wmux-4.18.0-1.x86_64.rpm",
+      "wmux-4.18.0-arm64.dmg",
+      "wmux-4.18.0-x64.AppImage",
+      "wmux-4.18.0.Setup.exe",
+      "wmux_4.18.0_amd64.deb"
+    ],
+    "repo_url": "https://github.com/openwong2kim/wmux",
+    "release_url": "https://github.com/openwong2kim/wmux/releases/tag/v4.18.0",
+    "topics": [
+      "ade",
+      "agent-development-environment",
+      "agentic-ai",
+      "ai-agents",
+      "automation",
+      "browser-automation",
+      "claude-code",
+      "codex",
+      "coding-agent",
+      "developer-tools",
+      "gemini-cli",
+      "git-worktree",
+      "macos",
+      "mcp-server",
+      "multi-agent",
+      "terminal-multiplexer",
+      "tmux",
+      "windows",
+      "workspace-multiplexer"
+    ],
+    "category": "Developer",
+    "score": 64.637,
+    "trends": [],
+    "selected_date": "2026-12-04",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/openwong2kim/wmux/main/assets/icon.png",
+    "copy": {
+      "en": {
+        "title": "wmux Download & Desktop Guide | NEXDO",
+        "meta_description": "Download wmux to run and manage AI agents side by side in native desktop panes. Review diff hunks, check installation steps, and view system limits.",
+        "keyword": "wmux desktop app",
+        "summary": "wmux is a desktop application designed to run multiple AI agents side by side in individual panes, supported by a background daemon. Users can interact with CLI agents like Claude Code, Codex, and Gemini using plain text instructions while maintaining manual control over code integration. The software features git worktree integration, allowing isolated task execution and selective hunk adoption before committing changes.",
+        "benefits": "Enables parallel execution of AI agents in separate panes with dedicated worktrees. Provides selective hunk review to apply only approved code changes to your working tree.",
+        "install": "On Windows, install via PowerShell using winget or choco, or download the setup file from the official GitHub releases page. On macOS, download the Apple Silicon disk image from the release page and drag the app to your Applications folder.",
+        "limitations": "Windows installations signed with a test certificate may trigger SmartScreen unknown publisher warnings. Linux builds are currently experimental."
+      },
+      "fr": {
+        "title": "Télécharger wmux et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez wmux pour exécuter et gérer des agents IA côte à côte sur le bureau. Révisez les modifications et consultez les instructions d'installation.",
+        "keyword": "application de bureau wmux",
+        "summary": "wmux est une application de bureau qui permet d'exécuter plusieurs agents IA en parallèle dans des volets séparés, gérés par un démon en arrière-plan. Les utilisateurs peuvent déléguer des tâches à des agents CLI en langage naturel tout en conservant le contrôle total sur l'intégration du code. L'outil gère les arbres de travail git isolés et offre une sélection granulaire des modifications avant la validation.",
+        "benefits": "Permet d'exécuter des tâches d'IA en parallèle dans des environnements de travail git isolés. Offre une révision détaillée des morceaux de code pour valider uniquement les modifications souhaitées.",
+        "install": "Sur Windows, installez le logiciel via PowerShell avec winget ou choco, ou téléchargez le programme depuis la page officielle des versions GitHub. Sur macOS, téléchargez l'image disque pour puces Apple Silicon depuis les versions et glissez l'application dans le dossier Applications.",
+        "limitations": "Les versions Windows signées avec un certificat de test peuvent afficher un avertissement SmartScreen. Les versions Linux sont fournies à titre expérimental."
+      },
+      "ar": {
+        "title": "تنزيل wmux ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل wmux لإدارة وتشغيل وكلاء الذكاء الاصطناعي جنباً إلى جنب على سطح المكتب. راجع التغييرات واطلع على خطوات التثبيت القيود.",
+        "keyword": "تطبيق سطح المكتب wmux",
+        "summary": "تطبيق wmux هو برنامج لسطح المكتب يتيح تشغيل وكلاء الذكاء الاصطناعي جنباً إلى جنب في نوافذ منفصلة مدعومة بعملية خلفية. يمكن للمستخدمين تفويض المهام لوكلاء واجهة سطر الأوامر بلغة بسيطة مع الاحتفاظ بالتحكم اليدوي الكامل في دمج التعليمات البرمجية. يدعم التطبيق مساحات عمل git المعزولة ويسمح باختيار أجزاء التغييرات بدقة قبل اعتمادها.",
+        "benefits": "يمكن من تشغيل مهام متعددة للذكاء الاصطناعي بالتوازي ضمن مساحات عمل مستقلة. يوفر مراجعة انتقائية لأجزاء الأكواد البرمجية لتطبيق التغييرات المعتمدة فقط.",
+        "install": "على نظام ويندوز، استخدم مدير الحزم في بوورشيل عبر winget أو choco، أو قم بتنزيل ملف الإعداد من صفحة الإصدارات الرسمية في جيت هاب. على نظام ماك، قم بتنزيل قرص التثبيت المخصص لمعالجات أبل سيليكون من صفحة الإصدارات واسحب التطبيق إلى مجلد التطبيقات.",
+        "limitations": "قد تُظهر تثبيتات ويندوز الموقعة بشهادة اختبار تحذيرات الناشر غير المعروف من SmartScreen. تعد إصدارات لينكس تجريبية حالياً."
+      }
+    }
+  },
+  {
+    "id": "anywherelan/awl",
+    "slug": "awl",
+    "name": "awl",
+    "description": "Securely connect your devices into a private network. Mesh VPN, socks5 proxy server/client",
+    "stars": 820,
+    "last_release": "2026-11-21T15:02:33Z",
+    "last_push": "2026-12-04T13:44:56Z",
+    "license": "MPL-2.0",
+    "assets": [
+      "awl-tray-macos-amd64-v0.21.0.dmg",
+      "awl-tray-macos-arm64-v0.21.0.dmg"
+    ],
+    "repo_url": "https://github.com/anywherelan/awl",
+    "release_url": "https://github.com/anywherelan/awl/releases/tag/v0.21.0",
+    "topics": [
+      "cross-platform",
+      "decentralized",
+      "golang",
+      "hacktoberfest",
+      "libp2p",
+      "mesh-networks",
+      "network",
+      "p2p",
+      "proxy",
+      "proxy-server",
+      "self-hosted",
+      "socks5",
+      "socks5-proxy",
+      "virtual-network",
+      "vpn",
+      "vpn-client",
+      "vpn-server",
+      "vpn-service"
+    ],
+    "category": "Security",
+    "score": 57.516,
+    "trends": [],
+    "selected_date": "2026-12-04",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/anywherelan/awl/master/cmd/awl-tray/macos/AppIcon-1024.png",
+    "copy": {
+      "en": {
+        "title": "awl Download & Desktop Guide | NEXDO",
+        "meta_description": "Download awl for macOS. Connect your devices into a private mesh VPN and SOCKS5 proxy network securely. Read installation steps and limitations.",
+        "keyword": "awl desktop download",
+        "summary": "awl is a peer-to-peer mesh VPN and SOCKS5 proxy tool designed to connect your personal devices into a private network at the IP level. It operates in a decentralized manner without requiring a coordination server, accounts, or external subscriptions. Users can access home servers, route traffic through remote exit nodes, or run SSH sessions remotely.",
+        "benefits": "Enables direct peer-to-peer connections with automatic NAT traversal and community relay fallback. Supports TLS 1.3 encryption and built-in DNS for reaching devices via stable .awl addresses.",
+        "install": "Download the official macOS disk image (.dmg) for your architecture (AMD64 or ARM64) from the verified GitHub repository releases page. Mount the downloaded file to complete the installation on your desktop system.",
+        "limitations": "Lacks centralized policy management features such as access control lists, device tags, and single sign-on. Features a smaller toolset compared to commercial alternatives and is intended primarily for personal use."
+      },
+      "fr": {
+        "title": "Télécharger awl et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez awl pour macOS. Connectez vos appareils dans un réseau VPN maillé privé et proxy SOCKS5 en toute sécurité. Consultez l'installation.",
+        "keyword": "télécharger awl bureau",
+        "summary": "awl est un VPN maillé pair à pair et un serveur ou client proxy SOCKS5 conçu pour connecter vos appareils personnels en un réseau privé au niveau IP. Il fonctionne de manière décentralisée sans serveur de coordination, compte ou abonnement payant. Il permet d'accéder à des services auto-hébergés ou d'utiliser des nœuds de sortie à distance.",
+        "benefits": "Offre une connectivité décentralisée avec traversée NAT automatique et un chiffrement TLS 1.3. Intègre un DNS natif pour joindre les appareils via des adresses .awl stables.",
+        "install": "Téléchargez l'image disque macOS officielle (.dmg) adaptée à votre architecture (AMD64 ou ARM64) depuis la page des versions du dépôt GitHub vérifié. Montez ensuite le fichier pour finaliser l'installation sur votre machine.",
+        "limitations": "Absence de gestion centralisée des politiques, de listes de contrôle d'accès ou d'authentification unique. Conçu principalement pour des flottes d'appareils personnels restreintes."
+      },
+      "ar": {
+        "title": "تنزيل awl ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل awl لنظام ماك أو إس. اربط أجهزتك بشبكة VPN شبكية خاصة وخادم وكيل SOCKS5 بأمان. تعرف على خطوات التثبيت والقيود.",
+        "keyword": "تنزيل برنامج awl",
+        "summary": "أداة awl هي شبكة افتراضية خاصة شبكية من نظير إلى نظير وخادم وكيل SOCKS5 تتيح ربط الأجهزة الشخصية بشبكة خاصة على مستوى بروتوكول الإنترنت. يعمل النظام بشكل لامركزي بالكامل دون الحاجة إلى خادم تنسيق أو حسابات أو اشتراكات مدفوعة. تتيح الأداة الوصول إلى الخوادم المنزلية وإدارة الجلسات عن بُعد.",
+        "benefits": "يوفر اتصالات مباشرة من نظير إلى نظير مع اجتياز تلقائي لـ NAT وتشفير TLS 1.3 المدمج. يدعم نظام أسماء نطاقات داخلي للوصول إلى الأجهزة باستخدام عناوين .awl ثابتة.",
+        "install": "قم بتنزيل صورة قرص ماك أو إس الرسمية (.dmg) المناسبة لبنيتك من صفحة الإصدارات في مستودع GitHub التحقق منه. افتز ملف التثبيت المكتبي لإكمال إعداد التطبيق على نظامك.",
+        "limitations": "يفتقر إلى إدارة السياسات المركزية مثل قوائم التحكم في الوصول وعلامات الأجهزة والمصادقة الموحدة. المجموعة الميزات أصغر مقارنة بالبدائل التجارية وموجه للاستخدام الشخصي."
+      }
+    }
+  },
+  {
+    "id": "leafOfTree/WindowTabs",
+    "slug": "windowtabs",
+    "name": "WindowTabs",
+    "description": "Browser-style tabs for your desktop windows.",
+    "stars": 1051,
+    "last_release": "2026-11-20T11:39:25Z",
+    "last_push": "2026-12-04T10:22:33Z",
+    "license": "MIT",
+    "assets": [
+      "WindowTabs.exe"
+    ],
+    "repo_url": "https://github.com/leafOfTree/WindowTabs",
+    "release_url": "https://github.com/leafOfTree/WindowTabs/releases/tag/v2026.11.20",
+    "topics": [
+      "fsharp",
+      "productivity",
+      "tabs",
+      "window-manager",
+      "windows"
+    ],
+    "category": "Productivity",
+    "score": 55.909,
+    "trends": [],
+    "selected_date": "2026-12-04",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/leafOfTree/WindowTabs/main/assets/site/logo.svg",
+    "copy": {
+      "en": {
+        "title": "WindowTabs Download & Desktop Guide | NEXDO",
+        "meta_description": "Download WindowTabs to add browser-style tabs to desktop windows, group apps, use split views, and manage workspaces via MIT licensed open source software.",
+        "keyword": "WindowTabs",
+        "summary": "WindowTabs brings browser-style tabs to desktop windows, allowing you to group windows from any application and switch between them using clicks, shortcuts, or a command palette. The application supports flexible grouping rules, split views, workspaces to restore layouts, and an MIT license. It runs in the system tray and features customizable tab placements and appearances.",
+        "benefits": "Organize cluttered desktops by grouping related application windows into tabbed interfaces. Save specific window arrangements and layouts into workspaces for quick restoration.",
+        "install": "Download WindowTabs.exe from the official GitHub releases page. Run the executable to launch the program in your system tray.",
+        "limitations": "Tabs are hidden on maximized windows by default, requiring you to point at the tab edge to view them."
+      },
+      "fr": {
+        "title": "WindowTabs Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez WindowTabs pour ajouter des onglets de type navigateur aux fenêtres de bureau, regrouper des applications et gérer vos espaces de travail.",
+        "keyword": "WindowTabs",
+        "summary": "WindowTabs ajoute des onglets de type navigateur à vos fenêtres de bureau, vous permettant de regrouper des applications et de basculer entre elles via des clics ou des raccourcis. L'outil propose des vues partagées, une palette de commandes, des espaces de travail et une licence MIT. Il s'exécute dans la barre des tâches avec des options de disposition personnalisables.",
+        "benefits": "Regroupez des fenêtres d'applications associées pour réduire l'encombrement du bureau. Enregistrez des dispositions de fenêtres pour les restaurer ultérieurement.",
+        "install": "Téléchargez WindowTabs.exe depuis la page officielle des versions sur GitHub. Exécutez le fichier pour lancer le programme dans la barre des tâches.",
+        "limitations": "Les onglets se masquent automatiquement sur les fenêtres maximisées par défaut."
+      },
+      "ar": {
+        "title": "WindowTabs تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل WindowTabs لإضافة علامات تبويب بنمط المتصفح إلى نوافذ سطح المكتب، وتجميع التطبيقات، وإدارة مساحات العمل برخصة MIT مفتوحة المصدر.",
+        "keyword": "WindowTabs",
+        "summary": "يضيف WindowTabs علامات تبويب بنمط المتصفح إلى نوافذ سطح المكتب، مما يتيح لك تجميع النوافذ من أي تطبيق والتبديل بينها بنقرة واحدة أو اختصارات. يدعم البرنامج قواعد التجميع المرنة، طرق العرض المقسمة، ومساحات العمل لحفظ التخطيطات واستعادتها. يعمل التطبيق في علبة النظام ويوفر واجهة قابلة للتخصيص برخصة MIT.",
+        "benefits": "تنظيم أسطح المكتب المزدحمة عن طريق تجميع النوافذ المرتبطة في واجهات علامات تبويب. حفظ وترتيب مواضع النوافذ لاستعادتها بسرعة.",
+        "install": "قم بتنزيل ملف WindowTabs.exe من صفحة الإصدارات الرسمية على GitHub. قم بتشغيل الملف لتشغيل البرنامج في علبة النظام.",
+        "limitations": "تختفي علامات التبويب على النوافذ المكبرة افتراضياً، مما يتطلب الإشارة إلى حافة علامة التبويب لعرضها."
+      }
+    }
+  },
+  {
+    "id": "thaw-app/Thaw",
+    "slug": "thaw",
+    "name": "Thaw",
+    "description": "The open source menu bar manager. Home of Thaw and Punkto",
+    "stars": 13031,
+    "last_release": "2026-10-14T23:26:11Z",
+    "last_push": "2026-12-04T15:48:36Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "Thaw.dmg"
+    ],
+    "repo_url": "https://github.com/thaw-app/Thaw",
+    "release_url": "https://github.com/thaw-app/Thaw/releases/tag/2.1.0",
+    "topics": [
+      "macos",
+      "macos-app",
+      "menu-bar",
+      "menu-bar-manager",
+      "menubar-app",
+      "swift",
+      "swiftui",
+      "utility"
+    ],
+    "category": "Utilities",
+    "score": 51.58,
+    "trends": [],
+    "selected_date": "2026-12-04",
+    "discovery_source": "GitHub",
+    "default_branch": "development",
+    "logo_url": "https://raw.githubusercontent.com/thaw-app/Thaw/development/Thaw/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+    "copy": {
+      "en": {
+        "title": "Thaw Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Thaw for macOS, an open source menu bar manager. Learn about its GPL-3.0 license, features, and official repository steps.",
+        "keyword": "Thaw macOS menu bar manager",
+        "summary": "Thaw is an open source menu bar manager designed for macOS systems. It allows users to hide unnecessary menu bar items, bring them back on demand, and locate them using keystrokes. Additionally, the software features profile switching, layout customization, organization groups, and Zen Mode.",
+        "benefits": "Users can organize menu items into distinct groups and switch between multiple configured profiles. Every application action supports thaw:// links for integration with external shell scripts, Raycast, or Shortcuts.",
+        "install": "Retrieve the official Thaw.dmg asset directly from the verified GitHub repository releases page. Execute the downloaded package to complete your local desktop application setup.",
+        "limitations": "Device compatibility is strictly limited to macOS environments according to the official documentation. No guarantees or trial details are provided for other operating systems."
+      },
+      "fr": {
+        "title": "Thaw Download & Desktop Guide | NEXDO",
+        "meta_description": "Téléchargez Thaw pour macOS, un gestionnaire de barre des menus open source. Consultez les informations de licence GPL-3.0 et d'installation.",
+        "keyword": "Thaw gestionnaire barre des menus macOS",
+        "summary": "Thaw est un gestionnaire de barre des menus open source conçu pour macOS. Il permet de masquer les éléments superflus de la barre des menus, de les réafficher à la demande et de les rechercher via des raccourcis clavier. Le programme propose également des profils, une organisation par groupes et un mode Zen.",
+        "benefits": "L'application permet de regrouper les éléments et de basculer facilement entre différents profils de disposition. Chaque action prend en charge les liens thaw:// pour s'intégrer avec des scripts shell, Raycast ou Shortcuts.",
+        "install": "Récupérez le fichier d'installation Thaw.dmg directement depuis la page officielle des versions sur le dépôt GitHub. Exécutez le fichier téléchargé pour finaliser la mise en place sur votre bureau.",
+        "limitations": "L'utilisation est restreinte aux systèmes macOS pris en charge par l'éditeur. Aucune spécification technique n'est fournie pour d'autres environnements informatiques."
+      },
+      "ar": {
+        "title": "Thaw Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل Thaw لنظام ماك، وهو مدير شريط قوائم مفتوح المصدر. تعرف على ترخيص GPL-3.0 وخطوات التثبيت الرسمية.",
+        "keyword": "Thaw مدير شريط القوائم ماك",
+        "summary": "برنامج Thaw هو مدير شريط قوائم مفتوح المصدر مصمم لأنظمة ماك. يتيح للمستخدمين إخفاء العناصر غير الضرورية من شريط القوائم وإظهارها عند الطلب والبحث عنها باختصار لوحة مفاتيح. كما يتضمن التطبيق تنظيم العناصر في مجموعات وتبديل الملفات الشخصية ووضع عدم الإزعاج.",
+        "benefits": "يتيح التطبيق للمستخدمين تنظيم عناصر الشريط ضمن مجموعات مخصصة والتبديل بين ملفات تعريف مختلفة. تدعم كل إجراءات البرنامج روابط thaw:// للتكامل مع البرامج النصية أو الاختصارات.",
+        "install": "قم بتحميل ملف Thaw.dmg الرسمي مباشرة من صفحة الإصدارات في مستودع GitHub الموثق. افتح الحزمة التي تم تنزيلها لإكمال إعداد التطبيق على سطح المكتب.",
+        "limitations": "التوافق يقتصر حصرياً على بيئات نظام ماك وفقاً للمستندات الرسمية. لا توجد تفاصيل أو ضمانات تشغيل لأنظمة تشغيل أخرى."
+      }
+    }
+  },
+  {
+    "id": "wansui976/CoursePilot",
+    "slug": "coursepilot",
+    "name": "CoursePilot",
+    "description": "开源、本地优先的 AI 网课学习工作台：字幕、笔记、脑图、课件 OCR、带出处问答与间隔复习 | Local-first AI study workbench for video courses",
+    "stars": 101,
+    "last_release": "2026-11-25T12:27:45Z",
+    "last_push": "2026-12-04T12:47:18Z",
+    "license": "MIT",
+    "assets": [
+      "course-ai_0.4.3_aarch64.dmg",
+      "course-ai_0.4.3_x64.dmg",
+      "CoursePilot_0.4.3_windows_x64-setup.exe",
+      "CoursePilot_0.4.3_windows_x64.msi"
+    ],
+    "repo_url": "https://github.com/wansui976/CoursePilot",
+    "release_url": "https://github.com/wansui976/CoursePilot/releases/tag/v0.4.3",
+    "topics": [
+      "ai",
+      "bilibili",
+      "fsrs",
+      "llm",
+      "local-first",
+      "note-taking",
+      "ocr",
+      "react",
+      "rust",
+      "spaced-repetition",
+      "study-tool",
+      "tauri",
+      "video-learning",
+      "whisper",
+      "youtube"
+    ],
+    "category": "Productivity",
+    "score": 49.452,
+    "trends": [],
+    "selected_date": "2026-12-04",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/wansui976/CoursePilot/main/course-ai/src-tauri/icons/icon.png",
+    "copy": {
+      "en": {
+        "title": "CoursePilot Download & Desktop Guide | NEXDO",
+        "meta_description": "Download CoursePilot for desktop to manage video courses with local AI tools, automated transcripts, notes, mind maps, and spaced repetition features.",
+        "keyword": "CoursePilot desktop",
+        "summary": "CoursePilot is an open-source, local-first AI study workbench that processes video courses to generate transcripts, notes, mind maps, and practice exercises. It features built-in spaced repetition and timestamped Q&A to help users retain and review course material.",
+        "benefits": "Automatically extracts course content including slide OCR and summaries for structured study. Organizes courses into customizable multi-level folders with local data storage for privacy.",
+        "install": "Download the appropriate setup package from the official GitHub repository releases page. Run the installer on your Windows, macOS, or Linux desktop to complete setup.",
+        "limitations": "Requires your own API keys for AI features and can be resource-intensive when running local transcription and OCR tasks."
+      },
+      "fr": {
+        "title": "Télécharger CoursePilot et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez CoursePilot pour gérer vos cours vidéo avec une IA locale, des transcriptions automatiques, des notes, des cartes mentales et des révisions.",
+        "keyword": "CoursePilot application bureau",
+        "summary": "CoursePilot est un atelier d'étude open-source axé sur la confidentialité locale qui traite les cours vidéo pour générer des transcriptions, des notes, des cartes mentales et des exercices. Il intègre des outils de révision espacée et des questions-réponses horodatées.",
+        "benefits": "Extrait automatiquement le contenu des cours, y compris la reconnaissance optique de caractères (OCR) des diapositives. Permet d'organiser les cours dans des dossiers multiniveaux personnalisables avec un stockage local.",
+        "install": "Téléchargez le programme d'installation depuis la page officielle des versions sur GitHub. Exécutez le fichier sur votre système d'exploitation de bureau compatible pour terminer l'installation.",
+        "limitations": "Nécessite vos propres clés API pour les fonctionnalités d'intelligence artificielle et peut consommer des ressources système lors de la transcription locale."
+      },
+      "ar": {
+        "title": "تحميل برنامج CoursePilot ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل CoursePilot لإدارة الدورات التدريبية بالفيديو باستخدام الذكاء الاصطناعي المحلي والنصوص التلقائية والخرائط الذهنية وأدوات المراجعة.",
+        "keyword": "تطبيق CoursePilot سطح المكتب",
+        "summary": "CoursePilot هو مساحة عمل تعليمية مفتوحة المصدر تركز على الخصوصية المحلية وتتعامل مع دورات الفيديو لإنشاء نصوص والملاحظات والخرائط الذهنية وتمارين الممارسة. يتضمن النظام ميزات التكرار المتباعد والأسئلة والأجوبة المرتبطة بطوابع زمنية للمراجعة.",
+        "benefits": "يستخرج محتوى الدورة التدريبية تلقائياً بما في ذلك التعرف البصري على الحروف للشرائح والملخصات. ينظم الدورات في مجلدات متعددة المستويات مع تخزين البيانات محلياً على جهازك.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة من صفحة الإصدارات الرسمية على مستودع GitHub. شغل ملف التثبيت على جهاز سطح المكتب لديك لإكمال الإعداد.",
+        "limitations": "يتطلب استخدام مفاتيح واجهة برمجة التطبيقات الخاصة بك لميزات الذكاء الاصطناعي وقد يستهلك موارد النظام عند تشغيل مهام النسخ المحلي."
+      }
+    }
+  },
+  {
+    "id": "theguysudo/ENZO",
+    "slug": "enzo",
+    "name": "ENZO",
+    "description": "Self-hosted AI workspace with agents, skills, and tools (Gmail, Calendar) that runs entirely on your own provider API keys (BYOK). Bring your own keys — Groq, OpenRouter, NVIDIA, Hugging Face, Google AI.",
+    "stars": 127,
+    "last_release": "2026-11-19T20:20:14Z",
+    "last_push": "2026-12-04T08:50:53Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "ENZO-1.7.0-full-theme-setup.exe",
+      "ENZO-1.7.0-less-theme-setup.exe",
+      "ENZO-1.7.0-macOS-arm64.dmg"
+    ],
+    "repo_url": "https://github.com/theguysudo/ENZO",
+    "release_url": "https://github.com/theguysudo/ENZO/releases/tag/v1.7.0",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "ai-workspace",
+      "byok",
+      "chatbot",
+      "chatgpt-alternative",
+      "docker",
+      "groq",
+      "homelab",
+      "llm",
+      "llm-agents",
+      "llm-chatbot",
+      "mcp",
+      "open-source",
+      "openrouter",
+      "productivity",
+      "self-hosted",
+      "self-hosted-ai",
+      "selfhosted",
+      "vibe-coding"
+    ],
+    "category": "Productivity",
+    "score": 44.696,
+    "trends": [],
+    "selected_date": "2026-12-04",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/theguysudo/ENZO/main/synthetic-nature/public/logo.png",
+    "copy": {
+      "en": {
+        "title": "ENZO Download & Desktop Guide | NEXDO",
+        "meta_description": "Download ENZO desktop workspace for self-hosted AI integration. Manage agents, tools, and custom provider API keys securely on your machine.",
+        "keyword": "ENZO desktop workspace",
+        "summary": "ENZO is a self-hosted AI workspace featuring built-in agents, skills, and integrations for services like Gmail and Calendar. It operates using a bring-your-own-keys (BYOK) model, connecting directly to provider API keys such as Groq, OpenRouter, NVIDIA, Hugging Face, and Google AI. The application enables users to draft agent manuals and run automated tasks locally.",
+        "benefits": "Supports direct integration with multiple external AI provider keys for custom workspace control. Provides built-in task agents and calendar or email tools to streamline localized productivity workflows.",
+        "install": "Obtain the official installer assets directly from the verified GitHub releases repository. Run the appropriate setup executable or package corresponding to your operating system environment.",
+        "limitations": "Requires valid third-party provider API keys to function as intended since no default keys are bundled. Relies entirely on self-hosted management without native cloud-managed user accounts."
+      },
+      "fr": {
+        "title": "ENZO Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez l'espace de travail de bureau ENZO pour l'IA auto-hébergée. Gérez vos agents et clés API personnalisées en toute sécurité.",
+        "keyword": "espace de travail ENZO",
+        "summary": "ENZO est un espace de travail IA auto-hébergé comprenant des agents, des compétences et des outils intégrés pour des services tels que Gmail et Calendar. Il fonctionne selon un modèle de clés personnelles (BYOK), se connectant directement aux clés API de fournisseurs comme Groq, OpenRouter, NVIDIA, Hugging Face et Google AI. L'application permet aux utilisateurs de rédiger des manuels d'agents et d'exécuter des tâches automatisées localement.",
+        "benefits": "Prend en charge l'intégration directe de plusieurs clés de fournisseurs d'IA externes pour un contrôle personnalisé. Offre des agents de tâches intégrés et des outils de productivité pour rationaliser les flux de travail.",
+        "install": "Téléchargez les fichiers d'installation officiels directement depuis le dépôt GitHub vérifié des versions. Exécutez le programme d'installation ou le paquet correspondant à votre système d'exploitation.",
+        "limitations": "Nécessite des clés API valides de fournisseurs tiers pour fonctionner, car aucune clé par défaut n'est fournie. Dépend entièrement d'une gestion auto-hébergée sans comptes cloud natifs."
+      },
+      "ar": {
+        "title": "ENZO تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل مساحة عمل سطح المكتب ENZO للذكاء الاصطناعي ذاتية الاستضافة. إدارة الوكلاء ومفاتيح API بأمان على جهازك.",
+        "keyword": "مساحة عمل ENZO",
+        "summary": "ENZO هي مساحة عمل للذكاء الاصطناعي ذاتية الاستضافة تضم وكلاء ومهارات وأدوات مدمجة لخدمات مثل Gmail وCalendar. تعمل باستخدام نموذج جلب المفاتيح الخاصة بك (BYOK)، حيث تتصل مباشرة بمفاتيح واجهة برمجة التطبيقات للجهات الخارجية مثل Groq وOpenRouter وNVIDIA وHugging Face وGoogle AI. يتيح التطبيق للمستخدمين صياغة أدلة تشغيل الوكلاء وتشغيل المهام الآلية محلياً.",
+        "benefits": "يدعم التكامل المباشر مع مفاتيح مزودي الذكاء الاصطناعي الخارجيين المتعددين للتحكم المخصص في مساحة العمل. يوفر وكلاء مهام مدمجين وأدوات تقويم وبريد إلكتروني لتبسيط سير عمل الإنتاجية.",
+        "install": "احصل على ملفات التثبيت الرسمية مباشرة من مستودع الإصدارات التحقق منه على GitHub. قم بتشغيل ملف الإعداد أو الحزمة المناسبة لنظام تشغيل جهازك.",
+        "limitations": "يتطلب مفاتيح API صالحة من مزودين خارجيين لكي يعمل بالشكل المطلوب نظراً لعدم وجود مفاتيح افتراضية مدمجة. يعتمد بالكامل على الإدارة ذاتية الاستضافة بدون حسابات سحابية مُدارة مسبقاً."
+      }
+    }
+  },
+  {
+    "id": "tllovesxs/wandao",
+    "slug": "wandao",
+    "name": "wandao",
+    "description": "万能导:多平台知识库 Markdown 全项目一键导入导出工具(导入导出效果最好),用自动化代替手动复制粘贴(有道云,飞书,语雀,阿里云知识库,知识星球,印象笔记,ima,onenote,为知笔记,csdn,知乎,微信公众号导出导入).(可保留目录结构,图片,项目格式) 关键词:微信公众号导出,语雀导出导入,飞书导出导入,ima导出导入.阿里云文档导出,印象笔记导出导入,有道云导出,知识星球导出,为知笔记导出,onenote导出,钉钉文档,息流导出,Obsidian 导出,wps导出,知乎导出",
+    "stars": 1209,
+    "last_release": "2026-10-14T16:13:24Z",
+    "last_push": "2026-11-30T06:36:59Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "Wandao-1.5.3-win-x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/tllovesxs/wandao",
+    "release_url": "https://github.com/tllovesxs/wandao/releases/tag/v1.5.3",
+    "topics": [
+      "backup",
+      "data-portability",
+      "electron",
+      "evernote",
+      "feishu",
+      "knowledge-base",
+      "markdown",
+      "migration-tool",
+      "note-taking",
+      "obsidian",
+      "onenote",
+      "python",
+      "wps",
+      "wx",
+      "yuque",
+      "yvque",
+      "zsxq"
+    ],
+    "category": "Productivity",
+    "score": 38.189,
+    "trends": [],
+    "selected_date": "2026-12-04",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/tllovesxs/wandao/main/docs/images/wandao-logo.png",
+    "copy": {
+      "en": {
+        "title": "Wandao Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Wandao to export and import knowledge bases and Markdown files across platforms like Feishu, Yuque, and Notion while retaining directory structures.",
+        "keyword": "Wandao Markdown export tool",
+        "summary": "Wandao is a desktop utility designed to import and export knowledge bases and Markdown files across multiple platforms such as Feishu, Yuque, Alibaba Cloud, and Notion. It automates documentation transfer while aiming to preserve directory structures, body formats, images, and attachments. Users can back up accessible project materials or migrate structured notes without manual copy-pasting.",
+        "benefits": "It streamlines cross-platform documentation transfers and automated Markdown file backups. It helps preserve original folder structures, images, and attachments during migration.",
+        "install": "Download the official setup files directly from the verified GitHub releases repository. Run the installer matching your operating system architecture to complete setup.",
+        "limitations": "Some platform contents may not export fully depending on source API restrictions and permissions. Unhandled edge cases or missing platforms require manual issue reporting on the repository."
+      },
+      "fr": {
+        "title": "Télécharger Wandao et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez Wandao pour exporter et importer des bases de connaissances et des fichiers Markdown entre plateformes en conservant la structure des dossiers.",
+        "keyword": "Wandao outil d'export Markdown",
+        "summary": "Wandao est un utilitaire de bureau conçu pour importer et exporter des bases de connaissances et des fichiers Markdown entre diverses plateformes telles que Feishu, Yuque et Notion. Il automatise le transfert de documents tout en préservant les structures de répertoires, les formats de texte, les images et les pièces jointes. Les utilisateurs peuvent ainsi sauvegarder des documents de projets accessibles ou migrer des notes structurées.",
+        "benefits": "Il simplifie les transferts de documents inter-plateformes et les sauvegardes automatisées de fichiers Markdown. Il aide à conserver les structures de dossiers d'origine, les images et les pièces jointes lors de la migration.",
+        "install": "Téléchargez les fichiers d'installation officiels directement depuis le dépôt de versions GitHub vérifié. Exécutez le programme d'installation correspondant à l'architecture de votre système d'exploitation.",
+        "limitations": "Certains contenus de plateformes peuvent ne pas s'exporter complètement en raison des restrictions d'API et des autorisations source. Les cas particuliers non gérés nécessitent un signalement manuel sur le dépôt."
+      },
+      "ar": {
+        "title": "تحميل برنامج Wandao ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتحميل برنامج Wandao لتصدير واستيراد قواعد المعرفة وملفات ماركداون بين مختلف المنصات مع الحفاظ على هيكل الدلائل.",
+        "keyword": "أداة تصدير ماركداون Wandao",
+        "summary": "برنامج Wandao هو أداة لسطح المكتب مخصصة لاستيراد وتصدير قواعد المعرفة وملفات ماركداون عبر منصات متعددة مثل فيشو ويوقي ونوشن. يعمل البرنامج على أتمتة نقل المستندات مع الحفاظ قدر الإمكان على هياكل الدلائل وتنسيق النصوص والصور والمرفقات. يتيح للمستخدمين نسخ مواد المشاريع الاحتياطية أو ترحيل الملاحظات المنظمة دون الحاجة للنسخ اليدوي.",
+        "benefits": "يسهل عمليات نقل المستندات عبر المنصات المختلفة والنسخ الاحتياطي التلقائي لملفات ماركداون. يساعد في الحفاظ على هياكل المجلدات الأصلية والصور والمرفقات أثناء عملية الترحيل.",
+        "install": "قم بتنزيل ملفات الإعداد الرسمية مباشرة من مستودع الإصدارات الموثق على جيثب. شغل برنامج التثبيت المطابق لبنية نظام التشغيل لديك لإتمام الإعداد.",
+        "limitations": "قد لا يتم تصدير بعض محتويات المنصات بشكل كامل اعتماداً على قيود واجهات برمجة التطبيقات والصلاحيات. تتطلب حالات الحافة غير المدعومة الإبلاغ عنها يدوياً في المستودع."
+      }
+    }
+  },
+  {
+    "id": "elio-fm/elio",
+    "slug": "elio",
+    "name": "elio",
+    "description": "Snappy, batteries-included terminal file manager.",
+    "stars": 932,
+    "last_release": "2026-11-02T10:09:21Z",
+    "last_push": "2026-12-01T20:54:04Z",
+    "license": "MIT",
+    "assets": [
+      "elio_amd64.deb",
+      "elio_arm64.deb"
+    ],
+    "repo_url": "https://github.com/elio-fm/elio",
+    "release_url": "https://github.com/elio-fm/elio/releases/tag/v1.15.0",
+    "topics": [
+      "cli",
+      "cross-platform",
+      "file-browser",
+      "file-manager",
+      "file-preview",
+      "filesystem",
+      "freebsd",
+      "fuzzy-finder",
+      "image-preview",
+      "kitty-graphics",
+      "linux",
+      "macos",
+      "ratatui",
+      "rust",
+      "sixel",
+      "terminal",
+      "tui",
+      "windows"
+    ],
+    "category": "Creative",
+    "score": 36.233,
+    "trends": [],
+    "selected_date": "2026-12-04",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/elio-fm/elio/main/assets/logo.png",
+    "copy": {
+      "en": {
+        "title": "elio Download & Desktop Guide | NEXDO",
+        "meta_description": "Download elio, a terminal file manager featuring a three-pane layout, inline image previews, and duplicate finder. View desktop installation steps.",
+        "keyword": "elio terminal file manager",
+        "summary": "elio is a terminal file manager featuring a three-pane layout for places, files, and previews alongside grid and list views. It supports keyboard and mouse navigation, quick actions, trash management, archive handling, and a duplicate finder. Users can also utilize fuzzy finding, zoxide jumps, shell integration, and custom themes.",
+        "benefits": "Provides inline image rendering in supported terminals alongside rich previews for text, code, documents, and media. Includes flexible installation paths across multiple package managers and operating systems.",
+        "install": "Download the official .deb package from the GitHub releases page for manual setup on Debian or Ubuntu-based Linux. Alternatively, use supported package managers like Homebrew, cargo, or the AUR depending on your operating system.",
+        "limitations": "Alacritty is not officially supported for inline image previews. Certain rich previews require installing optional external tools such as poppler, ffmpeg, resvg, or 7-Zip."
+      },
+      "fr": {
+        "title": "Télécharger elio - Guide et Logiciel | NEXDO",
+        "meta_description": "Téléchargez elio, un gestionnaire de fichiers pour terminal doté d'une disposition à trois volets et d'aperçus d'images. Consultez les étapes d'installation.",
+        "keyword": "elio gestionnaire de fichiers terminal",
+        "summary": "elio est un gestionnaire de fichiers en mode terminal offrant une interface à trois volets pour les emplacements, les fichiers et les aperçus. Il intègre une navigation au clavier et à la souris, la gestion de la corbeille, un outil de recherche de doublons et la prise en charge des archives. Les utilisateurs bénéficient également de recherches floues, d'intégrations de shell et de thèmes personnalisables.",
+        "benefits": "Affiche des aperçus riches pour divers types de fichiers, y compris du texte, du code et des documents, avec des images en ligne dans les terminaux compatibles. Permet une navigation rapide dans les répertoires grâce à l'historique zoxide.",
+        "install": "Téléchargez le paquet .deb officiel depuis la page des versions GitHub pour une installation manuelle sur Debian ou Ubuntu. Vous pouvez également utiliser des gestionnaires de colis pris en charge tels que Homebrew, cargo ou l'AUR.",
+        "limitations": "Le terminal Alacritty n'est pas pris en charge pour les aperçus d'images intégrés. Des outils externes facultatifs comme ffmpeg ou poppler sont nécessaires pour débloquer des aperçus approfondis."
+      },
+      "ar": {
+        "title": "تحميل برنامج elio الدليل الشامل | NEXDO",
+        "meta_description": "قم بتحميل elio، مدير ملفات للطرفية يتميز بتصميم ثلاثي الأجزاء ومعاينات صور مدمجة. اطلع على خطوات التثبيت الرسمية.",
+        "keyword": "elio مدير ملفات الطرفية",
+        "summary": "برنامج elio هو مدير ملفات للطرفية يضم تخطيطاً من ثلاثة أجزاء للأماكن والملفات والمعاينة جنباً إلى جنب مع طرق عرض شبكية وقائمة. يدعم التنقل لوحة المفاتيح والفأرة، وإجراءات سريعة، وإدارة سلة المهملات، والبحث عن الملفات المكررة. كما يوفر البحث الضبابي، وتكامل صدفة الأوامر، ودعم القوالب المخصصة.",
+        "benefits": "يقدم عروض معاينة غنية للملفات النصية والبرمجية والمستندات والوسائط مع صور مدمجة في الطرفيات المدعومة. يتيح التنقل المريح بين المجلدات المتكررة استناداً إلى سجل zoxide.",
+        "install": "قم بتنزيل حزمة .deb الرسمية من صفحة إصدارات GitHub للإعداد اليدوي على أنظمة دبيان أو أوبونتو. بدلاً من ذلك، استخدِم مدير الحزم المدعوم مثل Homebrew أو cargo أو AUR بناءً على نظام التشغيل لديك.",
+        "limitations": "طرفية Alacritty غير مدعومة لعرض الصور المدمجة. تتطلب بعض معاينات الملفات المتقدمة تثبيت أدوات خارجية إضافية مثل poppler أو ffmpeg أو resvg أو 7-Zip."
+      }
+    }
+  },
+  {
+    "id": "fuyuxiang/echo-agent",
+    "slug": "echo-agent",
+    "name": "echo-agent",
+    "description": "面向长期运行与桌面协作的开源 AI Agent，提供常驻 Runtime、桌面 Agent、长期记忆与持续学习能力，可用于个人助理、自动化任务与本地工作流。",
+    "stars": 1037,
+    "last_release": "2026-10-08T02:09:50Z",
+    "last_push": "2026-12-04T15:36:17Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "EchoAgent_0.3.11_mac_arm64.dmg",
+      "EchoAgent_0.3.11_mac_x64.dmg",
+      "EchoAgent_0.3.11_x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/fuyuxiang/echo-agent",
+    "release_url": "https://github.com/fuyuxiang/echo-agent/releases/tag/v0.3.11",
+    "topics": [
+      "agent",
+      "agent-memory",
+      "desktop-app",
+      "memory",
+      "self-improving-agent"
+    ],
+    "category": "Utilities",
+    "score": 36.189,
+    "trends": [],
+    "selected_date": "2026-12-04",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/fuyuxiang/echo-agent/master/client/app-icon.png",
+    "copy": {
+      "en": {
+        "title": "echo-agent Download & Desktop Guide | NEXDO",
+        "meta_description": "Download echo-agent for desktop collaboration, long-term memory, and local workflows. Review installation steps, open-source AGPL-3.0 license details.",
+        "keyword": "echo-agent desktop",
+        "summary": "echo-agent is an open-source AI agent designed for long-term running and desktop collaboration, featuring a resident runtime, desktop agent, long-term memory, and continuous learning capabilities. It can be used for personal assistance, automated tasks, and local workflows, handling documents, code, and web pages.",
+        "benefits": "New sessions can retrieve relevant session summaries, project background, and user preferences for ongoing context. The desktop application can generate and preview Word, Excel, PowerPoint, and PDF files while managing authorized directories and browser actions.",
+        "install": "Obtain the installation assets from the official GitHub release page. Download the appropriate package such as EchoAgent_0.3.11_mac_arm64.dmg, EchoAgent_0.3.11_mac_x64.dmg, or EchoAgent_0.3.11_x64-setup.exe to run the client.",
+        "limitations": "The skill evolution feature is disabled by default and requires manual review and rollbacks when enabled. The agent runtime does not currently provide an outbound Model-to-Model (A2A) delegation entry."
+      },
+      "fr": {
+        "title": "Télécharger echo-agent et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez echo-agent pour la collaboration de bureau et les flux de travail locaux sous licence AGPL-3.0. Consultez les instructions d'installation.",
+        "keyword": "echo-agent bureau",
+        "summary": "echo-agent est un agent IA open source conçu pour l'exécution à long terme et la collaboration sur bureau, offrant un runtime résident, un agent de bureau, une mémoire à long terme et des capacités d'apprentissage continu. Il est utilisable pour l'assistance personnelle, les tâches automatisées et les flux de travail locaux.",
+        "benefits": "Les nouvelles sessions peuvent récupérer des résumés pertinents, le contexte du projet et les préférences utilisateur. L'application de bureau permet de générer et prévisualiser des documents Word, Excel, PowerPoint et PDF.",
+        "install": "Récupérez les fichiers d'installation depuis la page officielle des versions GitHub. Téléchargez le programme d'installation approprié, tel que EchoAgent_0.3.11_mac_arm64.dmg, EchoAgent_0.3.11_mac_x64.dmg ou EchoAgent_0.3.11_x64-setup.exe.",
+        "limitations": "La fonction d'évolution des compétences est désactivée par défaut et nécessite une révision manuelle lorsqu'elle est activée. L'exécution actuelle ne fournit pas de point d'entrée pour la délégation A2A sortante."
+      },
+      "ar": {
+        "title": "تحميل برنامج echo-agent ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل echo-agent للتعاون المكتبي وسير العمل المحلي برخصة مفتوحة المصدر AGPL-3.0. مراجعة خطوات التثبيت والقيود التقنية.",
+        "keyword": "echo-agent سطح المكتب",
+        "summary": "برنامج echo-agent هو وكيل ذكاء اصطناعي مفتوح المصدر مصمم للتشغيل طويل الأجل والتعاون عبر سطح المكتب، ويقدم بيئة تشغيل مقيمة وذاكرة طويلة الأجل وقدرات التعلم المستمر. يمكن استخدامه للمساعد الشخصي والمهام الآلية وسير العمل المحلي.",
+        "benefits": "تستطيع الجلسات الجديدة استرجاع ملخصات الجلسات ذات الصلة وخلفية المشروع وتفضيلات المستخدم. يمكن لتطبيق سطح المكتب إنشاء ومعاينة ملفات وورد وإكسل وبوربوينت وملفات PDF أثناء إدارة المجلدات المصرح بها.",
+        "install": "احصل على حزم التثبيت من صفحة الإصدارات الرسمية على GitHub. قم بتنزيل الحزمة الملائمة مثل EchoAgent_0.3.11_mac_arm64.dmg أو EchoAgent_0.3.11_mac_x64.dmg أو EchoAgent_0.3.11_x64-setup.exe.",
+        "limitations": "ميزة تطور المهارات معطلة افتراضياً وتتطلب مراجعة يدوية عند تفعيلها. لا توفر بيئة تشغيل الوكيل الحالية مدخل تفويض صادر من وكيل إلى وكيل."
+      }
+    }
+  },
+  {
+    "id": "criptogus/HermesOffice",
+    "slug": "hermesoffice",
+    "name": "HermesOffice",
+    "description": "Free, open-source AI Office suite (Word, Excel, PowerPoint, PDF, Markdown) — macOS build, one-click install",
+    "stars": 643,
+    "last_release": "2026-10-25T02:15:15Z",
+    "last_push": "2026-11-11T08:38:04Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "HermesOffice-0.9.0-arm64.dmg",
+      "HermesOffice-arm64.dmg"
+    ],
+    "repo_url": "https://github.com/criptogus/HermesOffice",
+    "release_url": "https://github.com/criptogus/HermesOffice/releases/tag/ho-v0.9.0",
+    "topics": [
+      "agent",
+      "ai-native",
+      "docx",
+      "electron",
+      "hermes",
+      "local-first",
+      "mcp",
+      "office-suite",
+      "open-source",
+      "pdf",
+      "pptx",
+      "react",
+      "typescript",
+      "univer",
+      "xlsx"
+    ],
+    "category": "Productivity",
+    "score": 35.049,
+    "trends": [],
+    "selected_date": "2026-12-04",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/criptogus/HermesOffice/main/apps/docs/src/renderer/assets/app-icon.png",
+    "copy": {
+      "en": {
+        "title": "HermesOffice Download & Desktop Guide | NEXDO",
+        "meta_description": "Download HermesOffice for macOS. Open-source AI office suite featuring byte-preserving Word, Excel, PowerPoint, and PDF editing capabilities.",
+        "keyword": "HermesOffice macOS download",
+        "summary": "HermesOffice is a free, open-source AI office suite integrating a word processor, spreadsheet editor, presentation tool, PDF editor, and Markdown editor into a single application. It enables byte-preserving edits for real .docx, .xlsx, and .pptx files alongside built-in AI editing features. Users can supply their own API keys or use a keyless sign-in option.",
+        "benefits": "Supports direct editing of native Microsoft Office and PDF files with local conversion tools. Integrates document-aware AI agents for block-level edits, web search, and image generation.",
+        "install": "Download the ARM64 disk image from the official GitHub release page. Open the downloaded file and follow the standard macOS installation steps, noting that manual ad-hoc signed builds may require a right-click open confirmation.",
+        "limitations": "macOS builds are ad-hoc signed rather than notarized with an Apple Developer ID, requiring a manual confirmation on first launch. Compatibility and requirement specifics vary for Windows and Linux platforms."
+      },
+      "fr": {
+        "title": "Télécharger HermesOffice | Guide Bureau NEXDO",
+        "meta_description": "Téléchargez HermesOffice pour macOS. Suite bureautique IA open source avec édition de fichiers Word, Excel, PowerPoint et PDF.",
+        "keyword": "HermesOffice macOS",
+        "summary": "HermesOffice est une suite bureautique IA gratuite et open source regroupant un traitement de texte, un tableur, un éditeur de présentation, un éditeur PDF et un éditeur Markdown. Elle permet l'édition de fichiers .docx, .xlsx et .pptx tout en préservant leur intégrité et intègre des outils d'intelligence artificielle. Les utilisateurs peuvent configurer leurs propres clés API ou utiliser une connexion sans clé.",
+        "benefits": "Permet la modification directe et locale de documents bureautiques et de PDF avec conversion intégrée. Offre des agents IA capables d'effectuer des modifications au niveau des blocs et des recherches.",
+        "install": "Téléchargez l'image disque ARM64 depuis le dépôt officiel GitHub. Montez le fichier DMG sur votre système macOS et suivez les instructions d'installation affichées à l'écran.",
+        "limitations": "Les versions macOS disposent d'une signature ad-hoc et non notariée par Apple, nécessitant une confirmation manuelle lors du premier lancement. Des restrictions spécifiques s'appliquent aux autres systèmes d'exploitation."
+      },
+      "ar": {
+        "title": "تحميل برنامج HermesOffice ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل HermesOffice لنظام ماك. حزمة مكتبية مفتوحة المصدر مدعومة بالذكاء الاصطناعي لتعديل ملفات وورد، إكسل، وبوربوينت.",
+        "keyword": "تحميل HermesOffice ماك",
+        "summary": "برنامج HermesOffice هو حزمة مكتبية مجانية ومفتوحة المصدر مدعومة بالذكاء الاصطناعي تضم معالج نص، جدول بيانات، محرر عروض تقديمية، ومحرر ملفات PDF في تطبيق واحد. يتيح البرنامج تحرير ملفات وورد وإكسل وبوربوينت الحقيقية مع أدوات ذكاء اصطناعي مدمجة للمساعدة في التعديل. يمكن للمستخدمين إدخال مفاتيح واجهة برمجة التطبيقات الخاصة بهم أو استخدام خيار تسجيل الدخول بدون مفتاح.",
+        "benefits": "يدعم التعديل المباشر على ملفات المكاتب والملفات النصية مع تحويل محلي للـ PDF. يدمج وكلاء ذكاء اصطناعي واعيين بالمستندات لإجراء تعديلات على مستوى الكتل.",
+        "install": "قم بتنزيل ملف DMG الخاص بمعالجات أبل سيليكون من صفحة الإصدارات الرسمية على جيت هاب. افتح الملف المُنزّل واتبع خطوات التثبيت الاعتيادية مع الانتباه لمتطلبات التأكيد اليدوي للإصدارات الموقعّة محلياً.",
+        "limitations": "نسخ ماك حاصلة على توقيع مؤقت وليست موثقة بمعرف مطور أبل، مما يتطلب تأكيداً يدوياً عند التشغيل الأول. يرجى مراجعة تفاصيل التوافق الخاصة بأنظمة التشغيل الأخرى مثل ويندوز وليكس."
+      }
+    }
   }
 ]
