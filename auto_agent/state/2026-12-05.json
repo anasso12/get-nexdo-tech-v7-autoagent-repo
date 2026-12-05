@@ -2911,7 +2911,37 @@
       "trends": [],
       "selected_date": "2026-12-05",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/tamnguyenvan/screenarc/main/docs/assets/appicon.svg",
+      "copy": {
+        "en": {
+          "title": "ScreenArc Download & Desktop Guide | NEXDO",
+          "meta_description": "Download ScreenArc for desktop. Cross-platform screen recorder with automatic cinematic zooms and mouse tracking. GPL-3.0 open-source software guide.",
+          "keyword": "ScreenArc desktop download",
+          "summary": "ScreenArc is a cross-platform screen recording and editing software designed to create cinematic videos with automatic pan-and-zoom effects. It tracks mouse movements and clicks to keep viewers focused without manual keyframing. The application provides a visual timeline editor, webcam overlays, preset systems, and instant aspect ratio switching for tutorials and presentations.",
+          "benefits": "Automates smooth cinematic mouse tracking and zooms to highlight important actions on screen. Includes a built-in visual editor supporting trim functions, frame customization, background adjustments, and multi-format exports up to 2K resolution.",
+          "install": "Obtain the installation files directly from the official GitHub releases page. Follow the specific setup steps for your operating system, keeping in mind platform requirements and security prompt authorizations.",
+          "limitations": "Linux usage requires an X11 display server because Wayland is currently unsupported. Operating systems may display security warnings during installation due to the lack of a code signing certificate."
+        },
+        "fr": {
+          "title": "Télécharger ScreenArc - Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez ScreenArc pour bureau. Enregistreur d'écran multiplateforme avec zooms cinématiques automatiques et suivi de la souris. Logiciel libre GPL-3.0.",
+          "keyword": "télécharger ScreenArc bureau",
+          "summary": "ScreenArc est un logiciel d'enregistrement et d'édition d'écran multiplateforme conçu pour créer des vidéos cinématiques dotées d'effets de panoramique et de zoom automatiques. Il suit les mouvements de la souris et les clics pour maintenir l'attention des spectateurs sans nécessiter de création manuelle d'images clés. L'application propose un éditeur chronologique visuel, des superpositions de webcam, des systèmes de préréglages et un changement instantané de format d'image pour les tutoriels.",
+          "benefits": "Automatise le suivi fluide de la souris et les zooms cinématiques pour mettre en valeur les actions importantes. Intègre un éditeur visuel prenant en charge la découpe, la personnalisation des cadres, les ajustements d'arrière-plan et des exportations jusqu'à une résolution de 2K.",
+          "install": "Récupérez les fichiers d'installation directement depuis la page officielle des versions sur GitHub. Suivez les étapes de configuration adaptées à votre système d'exploitation en tenant compte des prérequis de la plateforme et des autorisations de sécurité.",
+          "limitations": "L'utilisation sous Linux nécessite un serveur d'affichage X11 car Wayland n'est actuellement pas pris en charge. Le système d'exploitation peut afficher des avertissements de sécurité lors de l'installation en raison de l'absence de certificat de signature de code."
+        },
+        "ar": {
+          "title": "تنزيل برنامج ScreenArc ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل ScreenArc لسطح المكتب. مسجل شاشة متعدد المنصات مع تكبيرات سينematيك وتتبع للماوس. برنامج مفتوح المصدر مرخص برخصة GPL-3.0.",
+          "keyword": "تنزيل ScreenArc لسطح المكتب",
+          "summary": "برنامج ScreenArc هو أداة لتسجيل وتحرير الشاشة عبر مختلف المنصات مصممة لإنشاء مقاطع فيديو سينمائية ذات تأثيرات تحريك وتكبير تلقائية. يقوم بتتبع حركات الفأرة والننقرات لإبقاء المشاهدين مركزين بدون الحاجة إلى إطار رئيسي يدوي. يوفر التطبيق محرراً زمنياً مرئياً، وتراكبات كاميرا الويب، ونظام إعدادات مسبقة، وتبديل الأبعاد الفوري لإنشاء الدروس التوضيحية.",
+          "benefits": "يؤتمت تتبع الفأرة والسفاسف السينمائية بسلاسة لتسليط الضوء على الإجراءات المهمة على الشاشة. يتضمن محرراً مرئياً مدمجاً يدعم قص المقاطع، وتخصيص الإطارات، وتعديلات الخلفية، وتصدير مقاطع الفيديو بدقة تصل إلى 2K.",
+          "install": "احصل على ملفات التثبيت مباشرة من صفحة الإصدارات الرسمية على GitHub. اتبع خطوات الإعداد الخاصة بنظام تشغيلك مع الأخذ في الاعتبار متطلبات المنصة وتراخيص الأمان المطلوبة.",
+          "limitations": "يتطلب استخدام نظام لينكس وجود خادم عرض X11 نظراً لعدم دعم بروتوكول Wayland حالياً. قد تعرض أنظمة التشغيل تحذيرات أمنية أثناء التثبيت لعدم توفر شهادة توقيع برمجية."
+        }
+      }
     },
     {
       "id": "buggregator/server",
@@ -3037,7 +3067,37 @@
       "trends": [],
       "selected_date": "2026-12-05",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/flint-md/flint/main/public/flint-logo.png",
+      "copy": {
+        "en": {
+          "title": "flint Download & Desktop Guide | NEXDO",
+          "meta_description": "Download flint desktop client, a local-first knowledge base featuring markdown notes, visual graph navigation, and optional local AI integration.",
+          "keyword": "flint desktop client",
+          "summary": "Flint is a local-first knowledge base designed for organizing markdown notes, visual graph navigation, and infinite canvas workflows directly on your computer. It stores vault data locally without requiring a cloud account, offering optional AI assistance through local services like Ollama. The application includes features such as wiki links, daily notes, auto-save, and interactive node graphs.",
+          "benefits": "Keeps all vault data and notes securely stored locally on your device without a cloud account dependency. Provides an infinite canvas, visual graph navigation, and optional local AI agent integration for workspace management.",
+          "install": "Run the official installation script via curl for Linux and macOS or PowerShell irm for Windows to fetch prebuilt desktop binaries. Alternatively, use the repository assets including Flint-2.1.0.AppImage, Flint.Setup.2.1.0.exe, or flint_2.1.0_amd64.deb.",
+          "limitations": "The project is under active development, and optional AI features currently work exclusively with Ollama. Building from source requires Node.js 18 or newer, while the optional local AI agent requires Python 3."
+        },
+        "fr": {
+          "title": "flint Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau flint, une base de connaissances locale avec notes markdown, graphe visuel et intelligence artificielle optionnelle.",
+          "keyword": "flint application de bureau",
+          "summary": "Flint est une base de connaissances locale conçue pour organiser des notes au format markdown, naviguer dans des graphes visuels et exploiter un tableau blanc infini sur votre ordinateur. Les données du coffre-fort sont stockées localement sans compte cloud requis, avec une assistance IA optionnelle via des services locaux. L'application intègre des liens wiki, des notes quotidiennes et un éditeur fractionné.",
+          "benefits": "Conserve toutes les données du coffre-fort et les notes localement sur votre appareil sans dépendance à un compte cloud. Intègre un canevas infini, une navigation par graphe visuel et une assistance IA locale optionnelle.",
+          "install": "Exécutez le script d'installation officiel via curl pour Linux et macOS ou PowerShell irm pour Windows pour obtenir les binaires précompilés. Vous pouvez également récupérer les paquets Flint-2.1.0.AppImage, Flint.Setup.2.1.0.exe ou flint_2.1.0_amd64.deb depuis le dépôt.",
+          "limitations": "Le projet est en cours de développement actif et l'agent IA optionnel fonctionne actuellement uniquement avec Ollama. Une version Node.js 18 ou supérieure est nécessaire pour compiler depuis le code source."
+        },
+        "ar": {
+          "title": "تنزيل تطبيق flint ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب flint، قاعدة معرفة محلية تتضمن ملاحظات ماركداون، ورسومات بيانية مرئية، وتكامل اختcاري للذكاء الاصطناعي.",
+          "keyword": "تطبيق سطح المكتب flint",
+          "summary": "فلينت هي قاعدة معرفية محلية مصممة لتنظيم ملاحظات ماركداون، والتنقل عبر الرسوم البيانية المرئية، ولوحة كانفاس غير محدودة مباشرة على جهاز الكمبيوتر الخاص بك. يتم تخزين بيانات خزنة الملاحظات محلياً دون الحاجة إلى حساب سحابي، مع توفير دعم اختياري للذكاء الاصطناعي عبر خدمات محلية. يتضمن التطبيق ميزات مثل روابط ويكي، الملاحظات اليومية، والحفظ التلقائي.",
+          "benefits": "يحفظ جميع بيانات الخزنة والملاحظات محلياً على جهازك دون الاعتماد على حساب سحابي. يوفر لوحة غير محدودة، وتنقلاً بيانياً مرئياً، وتكامل وكيل ذكاء اصطناعي محلي اختياري.",
+          "install": "قم بتشغيل نص التثبيت الرسمي عبر كيرل لنظامي لينكس وماك أو باورشيل لنظام ويندوز لجلب الملفات الثنائية الجاهزة. بدلاً من ذلك، استخدم أصول المستودع بما في ذلك Flint-2.1.0.AppImage أو Flint.Setup.2.1.0.exe أو flint_2.1.0_amd64.deb.",
+          "limitations": "المشروع قيد التطوير النشط، وتعمل ميزات الذكاء الاصطناعي الاختيارية حالياً حصرياً مع أولاما. يتطلب البناء من المصدر وجود Node.js 18 أو أحدث."
+        }
+      }
     },
     {
       "id": "pranshuparmar/witr",
@@ -3120,7 +3180,37 @@
       "trends": [],
       "selected_date": "2026-12-05",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/jotalac/git-writer/master/shared/src/commonMain/composeResources/drawable/app_logo.svg",
+      "copy": {
+        "en": {
+          "title": "git-writer Download & Desktop Guide | NEXDO",
+          "meta_description": "Download git-writer version 1.2.3, a minimalistic Git-backed markdown note-taking app for desktop and mobile. Read install steps and system requirements.",
+          "keyword": "git-writer desktop download",
+          "summary": "git-writer is a minimalistic cross-platform note-taking application designed for writing in Markdown format. It integrates with Git repositories to handle version control and synchronize notes across multiple devices. The software supports Linux, macOS, Windows, Android, and iOS environments.",
+          "benefits": "Keeps your notes version-controlled using underlying Git repositories for easy tracking. Synchronizes your markdown files across various desktop and mobile operating systems.",
+          "install": "Download the appropriate binary package for your operating system from the official GitHub releases page. Follow platform-specific installation instructions provided in the publisher documentation.",
+          "limitations": "The macOS application binary is unsigned and may require running a terminal command to bypass system quarantine. The iOS release is also unsigned and requires sideloading tools with an Apple ID."
+        },
+        "fr": {
+          "title": "Télécharger git-writer - Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez git-writer version 1.2.3, une application de notes Markdown minimaliste avec support Git pour le bureau et mobile. Consultez le guide d'installation.",
+          "keyword": "télécharger git-writer",
+          "summary": "git-writer est une application de prise de notes minimaliste et multiplateforme conçue pour rédiger en format Markdown. Elle s'intègre aux dépôts Git pour assurer le contrôle de version et la synchronisation des notes sur différents appareils. Le logiciel prend en charge les environnements Linux, macOS, Windows, Android et iOS.",
+          "benefits": "Assure le contrôle de version de vos notes grâce à l'intégration de dépôts Git. Permet de synchroniser vos fichiers texte à travers plusieurs systèmes d'exploitation.",
+          "install": "Téléchargez le paquet binaire adapté à votre système d'exploitation depuis la page officielle des versions GitHub. Suivez les instructions d'installation indiquées dans la documentation de l'éditeur.",
+          "limitations": "Le paquet macOS n'est pas signé et peut nécessiter une commande terminal pour contourner la mise en quarantaine. La version iOS n'est pas signée et demande l'utilisation d'outils de chargement latéral."
+        },
+        "ar": {
+          "title": "تحميل git-writer ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل git-writer الإصدار 1.2.3، وهو تطبيق ملاحظات ماركداون بسيط مدعوم من Git لسطح المكتب والأجهزة المحمولة. اطلع على خطوات التثبيت.",
+          "keyword": "تحميل git-writer لسطح المكتب",
+          "summary": "تطبيق git-writer هو برنامج تدوين ملاحظات بسيط ومتعدد المنصات مخصص للكتابة بتنسيق ماركداون. يتكامل البرنامج مع مستودعات Git للحفاظ على التحكم في الإصدارات ومزامنة الملاحظات عبر الأجهزة المختلفة. يدعم التطبيق أنظمة التشغيل لينكس، ماك أو إس، ويندوز، أندرويد، و آي أو إس.",
+          "benefits": "يحافظ على التحكم في إصدارات ملاحظاتك باستخدام مستودعات Git الأساسية لسهولة التتبع. يتيح مزامنة ملفات الماركداون الخاصة بك عبر مختلف أنظمة التشغيل للDesktop والموبايل.",
+          "install": "قم بتنزيل حزمة الملفات الثنائية المناسبة لنظام تشغيلك من صفحة الإصدارات الرسمية على جيت هب. اتبع خطوات التثبيت الخاصة بمنصتك كما وردت في وثائق الناشر.",
+          "limitations": "حزمة تطبيق ماك أو إس غير موقعة وقد تتطلب تنفيذ أمر طرفية لتجاوز الحجر الصحي للنظام. إصدار آي أو إس غير موقع أيضاً ويتطلب أدوات التحميل الجانبي."
+        }
+      }
     },
     {
       "id": "RivoLink/leaf",
@@ -3266,7 +3356,37 @@
       "trends": [],
       "selected_date": "2026-12-05",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Kruszoneq/macUSB/main/docs/readme-assets/app-screens/DownloaderCatalogOverview.png",
+      "copy": {
+        "en": {
+          "title": "macUSB Download & Desktop Guide | NEXDO",
+          "meta_description": "Download macUSB for macOS to create bootable USB media. Read about features, system permissions, and installation steps using official sources.",
+          "keyword": "macUSB bootable USB creator",
+          "summary": "macUSB is a guided macOS application designed to create bootable USB media on both Apple Silicon and Intel Macs. It features an integrated downloader to fetch macOS installers from Apple servers, supports local disk images, and handles Linux and Windows ISO files. The software requires specific system permissions like Full Disk Access and Background App Activity to perform write and formatting operations.",
+          "benefits": "Includes an integrated downloader for macOS installers alongside checksum calculation for verification. Automatically handles compatibility for older macOS installers on Apple Silicon hardware.",
+          "install": "Download macUSB.2.6.dmg from the official GitHub releases page or install via Homebrew using the cask command. Grant Full Disk Access and Background App Activity in System Settings before running workflows.",
+          "limitations": "Creating bootable media will erase all existing data on the selected drive, SD card, or volume. Certain operations require manual system permission configurations to function correctly."
+        },
+        "fr": {
+          "title": "macUSB Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez macUSB sur macOS pour créer des supports USB amorçables. Consultez les fonctionnalités, les autorisations et les étapes d'installation.",
+          "keyword": "macUSB createur USB bootable",
+          "summary": "macUSB est une application macOS guidée conçue pour créer des clés USB amorçables sur les Mac à processeur Intel et Apple Silicon. Elle intègre un outil de téléchargement pour récupérer les installateurs macOS directement depuis les serveurs d'Apple et prend en charge les fichiers ISO Windows et Linux. Le logiciel nécessite des autorisations système spécifiques, telles que l'accès complet au disque et l'activité en arrière-plan, pour exécuter ses tâches.",
+          "benefits": "Propose un téléchargeur intégré pour les installateurs macOS ainsi qu'un calcul de somme de contrôle SHA-256. Gère automatiquement la compatibilité des anciens installateurs macOS sur Apple Silicon.",
+          "install": "Téléchargez macUSB.2.6.dmg depuis la page officielle des versions GitHub ou installez-le via Homebrew avec la commande cask. Activez l'accès complet au disque et l'activité en arrière-plan dans les réglages système.",
+          "limitations": "La création de supports amorçables efface l'intégralité des données présentes sur le lecteur, la carte SD ou le volume sélectionné. Des configurations de permissions manuelles sont indispensables pour le bon fonctionnement."
+        },
+        "ar": {
+          "title": "تحميل برنامج macUSB ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل macUSB لنظام macOS لإنشاء وسائط USB قابلة للتمويل. تعرف على الميزات، وأذونات النظام، وخطوات التثبيت من المصادر الرسمية.",
+          "keyword": "macUSB برنامج حرق الفلاشة للماك",
+          "summary": "تطبيق macUSB هو أداة موجهة لنظام macOS تتيح إنشاء وسائط USB قابلة للتمويل على أجهزة Mac التي تعمل بمعالجات Intel و Apple Silicon. يتضمن التطبيق أداة تنزيل مدمجة لجلب مثبتات نظام macOS من خوادم Apple، ويدعم ملفات الصور المحلية وملفات ISO لنظامي Linux و Windows. يتطلب البرنامج أذونات نظام محددة مثل الوصول الكامل إلى القرص ونشاط التطبيقات في الخلفية لإكمال عمليات الكتابة والتنسيق.",
+          "benefits": "يتضمن أداة تنزيل مدمجة لمثبتات macOS مع حساب مجموع التحقق للصور المدعومة. يتعامل تلقائياً مع توافق مثبتات macOS القديمة على أجهزة Apple Silicon.",
+          "install": "قم بتنزيل ملف macUSB.2.6.dmg من صفحة الإصدارات الرسمية على GitHub أو تثبيته عبر Homebrew باستخدام أمر cask. قم بمنح إذن الوصول الكامل إلى القرص ونشاط التطبيقات في الخلفية من إعدادات النظام.",
+          "limitations": "تؤدي عملية إنشاء الوسائط القابلة للتمويل إلى مسح كافة البيانات الموجودة على محرك الأقراص أو بطاقة الذاكرة المحددة. تتطلب بعض العمليات تكوين أذونات النظام اليدوية لضمان التشغيل الصحيح."
+        }
+      }
     }
   ],
   "published": [
@@ -3280,7 +3400,11 @@
     "chapar",
     "yazi",
     "frame",
-    "sone"
+    "sone",
+    "screenarc",
+    "flint",
+    "git-writer",
+    "macusb"
   ],
   "failures": {
     "codex": "No verified app logo in publisher README or repository",
@@ -3327,7 +3451,8 @@
     "remindian": "No verified app logo in publisher README or repository",
     "wnr": "No verified app logo in publisher README or repository",
     "mindolph": "No verified app logo in publisher README or repository",
-    "borg-calendar": "No verified app logo in publisher README or repository"
+    "borg-calendar": "No verified app logo in publisher README or repository",
+    "i2pd": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "codex": 2,
@@ -3385,7 +3510,12 @@
     "wnr": 3,
     "sone": 2,
     "mindolph": 3,
-    "borg-calendar": 3
+    "borg-calendar": 3,
+    "screenarc": 1,
+    "flint": 1,
+    "git-writer": 1,
+    "i2pd": 2,
+    "macusb": 1
   },
   "target_per_category": 10,
   "available_by_category": {
