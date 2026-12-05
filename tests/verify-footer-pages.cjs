@@ -63,6 +63,8 @@ const BASE = process.env.FOOTER_TEST_BASE || 'http://127.0.0.1:8765';
                 width: el.getBoundingClientRect().width,
               }));
               const content = main.querySelector('.nexdo-policy-content');
+              const cta = main.querySelector('.nexdo-sponsored-cta');
+              const ctaStyle = cta ? getComputedStyle(cta) : null;
               const links = main.querySelector('.nexdo-policy-links');
               const mainRect = main.getBoundingClientRect();
               const csMain = getComputedStyle(main);
@@ -88,11 +90,15 @@ const BASE = process.env.FOOTER_TEST_BASE || 'http://127.0.0.1:8765';
                 linksBg: csLinks.backgroundColor,
                 linksBorderTop: parseFloat(csLinks.borderTopWidth),
                 sidebarsCount: sidebars.length,
+                ctaSameColor: Boolean(ctaStyle && ctaStyle.color === ctaStyle.backgroundColor),
+                ctaLowContrastBlue: Boolean(ctaStyle && ctaStyle.color === 'rgb(23, 101, 237)' && ctaStyle.backgroundColor === 'rgb(21, 89, 197)'),
                 rects,
               };
             });
 
             assert.equal(metrics.legalAttr, slug, `Missing data-legal-page on ${url}`);
+            assert.equal(metrics.ctaSameColor, false, `CTA text matches background on ${url}`);
+            assert.equal(metrics.ctaLowContrastBlue, false, `CTA text overridden to blue on blue on ${url}`);
             assert.equal(metrics.theme, theme, `Wrong theme on ${url}`);
             assert.equal(metrics.dir, loc === 'ar/' ? 'rtl' : 'ltr', `Wrong dir on ${url}`);
             assert.equal(metrics.lang, loc === 'ar/' ? 'ar' : loc === 'fr/' ? 'fr' : 'en', `Wrong lang on ${url}`);
@@ -127,7 +133,10 @@ const BASE = process.env.FOOTER_TEST_BASE || 'http://127.0.0.1:8765';
     const ctxHome = await browser.newContext({ viewport: { width: 1366, height: 900 }, reducedMotion: 'reduce' });
     const home = await ctxHome.newPage();
     await home.addInitScript(() => localStorage.setItem('nexdo-cookie-consent-v1', 'reject'));
-    await home.route('**/*', r => (new URL(r.request().url()).hostname === '127.0.0.1' ? r.continue() : r.abort()));
+    await home.route('**/*', r => {
+      const host = new URL(r.request().url()).hostname;
+      return host === '127.0.0.1' || host === 'nexdo.tech' ? r.continue() : r.abort();
+    });
     await home.goto(`${BASE}/`, { waitUntil: 'domcontentloaded' });
     await home.locator('.nexdo-featured-rails').waitFor();
     const homeCheck = await home.evaluate(() => ({

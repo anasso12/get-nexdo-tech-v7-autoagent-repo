@@ -1076,12 +1076,17 @@ html body main:is(.nexdo-policy,.legal) .nexdo-policy-links{
  margin-top:0.5rem!important;
 }
 
-html[data-legal-page] main a,
-html body main:is(.nexdo-policy,.legal) a{
+html[data-legal-page] main :is(.nexdo-policy-intro,.nexdo-policy-content,.nexdo-policy-section,.nexdo-policy-actions,.nexdo-policy-links) a:not(.nexdo-sponsored-cta):not(.btn-primary),
+html body main:is(.nexdo-policy,.legal) :is(.nexdo-policy-intro,.nexdo-policy-content,.nexdo-policy-section,.nexdo-policy-actions,.nexdo-policy-links) a:not(.nexdo-sponsored-cta):not(.btn-primary){
  color:var(--legal-link)!important;
  text-decoration:underline;
  text-underline-offset:0.18em;
  overflow-wrap:anywhere;
+}
+html[data-legal-page] main .nexdo-sponsored .nexdo-sponsored-cta,
+html body main:is(.nexdo-policy,.legal) .nexdo-sponsored .nexdo-sponsored-cta{
+ color:var(--deal-btn,#fff)!important;
+ text-decoration:none;
 }
 
 html[data-legal-page] .nexdo-policy-links a,
