@@ -28944,5 +28944,75 @@
         "limitations": "تتطلب الأداة إصدار Claude Code 2.1.x أو أحدث لتحميل ملف الإعدادات .claude/rules/frame.md بشكل صحيح. يجب تحديث Frame قبل فتح المستودعات التي تم ترحيلها إلى هيكلية .frame لتجنب ظهور المشاريع كفارغة."
       }
     }
+  },
+  {
+    "id": "lullabyX/sone",
+    "slug": "sone",
+    "name": "sone",
+    "description": "Native TIDAL desktop client for Linux. Modern UI, custom themes, and bit-perfect lossless audio up to 24-bit/192kHz via exclusive ALSA.",
+    "stars": 563,
+    "last_release": "2026-11-02T11:43:51Z",
+    "last_push": "2026-12-04T23:47:38Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "SONE-0.23.0-1-openSUSE.x86_64.rpm",
+      "SONE-0.23.0-1.x86_64.rpm",
+      "SONE_0.23.0_amd64.deb"
+    ],
+    "repo_url": "https://github.com/lullabyX/sone",
+    "release_url": "https://github.com/lullabyX/sone/releases/tag/v0.23.0",
+    "topics": [
+      "192khz",
+      "alsa",
+      "audio-player",
+      "audiophile",
+      "desktop-app",
+      "flac",
+      "hi-res-audio",
+      "hifi",
+      "linux",
+      "lossless",
+      "lossless-audio",
+      "music-player",
+      "music-streaming",
+      "rust",
+      "tidal"
+    ],
+    "category": "Creative",
+    "score": 35.506,
+    "trends": [],
+    "selected_date": "2026-12-05",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/lullabyX/sone/master/public/sone-icon.png",
+    "copy": {
+      "en": {
+        "title": "sone Download & Desktop Guide | NEXDO",
+        "meta_description": "Download sone, a native TIDAL desktop client for Linux featuring bit-perfect ALSA lossless streaming up to 24-bit/192kHz, custom themes, and a modern UI.",
+        "keyword": "sone linux tidal client",
+        "summary": "sone is a native TIDAL desktop client designed specifically for Linux environments. It provides lossless FLAC and MQA streaming capabilities up to 24-bit/192kHz alongside custom themes and a modern user interface. The application features bit-perfect ALSA output and direct hardware access.",
+        "benefits": "Enables direct-to-DAC bit-perfect audio streaming without system resampling. Includes custom theme options and integrated music video playback.",
+        "install": "Retrieve the appropriate package installer such as the .deb, .rpm, or openSUSE files from the official GitHub releases page. Alternatively, install the application via Flathub or the Snap Store.",
+        "limitations": "Requires an active TIDAL subscription to function. Not affiliated with TIDAL."
+      },
+      "fr": {
+        "title": "sone Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez sone, un client de bureau TIDAL natif pour Linux avec streaming sans perte ALSA bit-perfect jusqu'à 24-bit/192kHz, thèmes et interface moderne.",
+        "keyword": "sone linux client tidal",
+        "summary": "sone est un client de bureau TIDAL natif conçu pour les systèmes Linux. Il offre une lecture audio sans perte FLAC et MQA jusqu'à 24-bit/192kHz avec des thèmes personnalisés et une interface moderne. L'application prend en charge la sortie ALSA bit-perfect pour un accès direct au matériel.",
+        "benefits": "Permet une lecture audio bit-perfect directe vers le DAC sans ré échantillonnage système. Offre des thèmes personnalisés et une prise en charge des clips vidéo.",
+        "install": "Téléchargez le programme d'installation approprié tel que les fichiers .deb, .rpm ou openSUSE depuis la page officielle des versions GitHub. Vous pouvez également l'installer via Flathub ou le Snap Store.",
+        "limitations": "Nécessite un abonnement TIDAL actif pour fonctionner. Non affilié à TIDAL."
+      },
+      "ar": {
+        "title": "sone تحميل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل sone، عميل سطح مكتب TIDAL أصلي لنظام Linux يتميز ببث صوتي بدون فقدان عبر ALSA بدقة تصل إلى 24-bit/192kHz وتصميم حديث.",
+        "keyword": "sone عميل tidal لنظام لينكس",
+        "summary": "تطبيق sone هو عميل مكتب TIDAL أصلي مصمم خصيصاً لأنظمة لينكس. يوفر إمكانية بث صوتي بدون فقدان FLAC و MQA بدقة تصل إلى 24-bit/192kHz بجانب ثيمات مخصصة واجهة مستخدم حديثة. يتميز البرنامج بدعم مخرج ALSA المباشر للعتاد.",
+        "benefits": "يتيح بثاً صوتياً متطابقاً بتجربة بت مثالية مباشرة إلى محول الأرقام التناظري دون إعادة أخذ العينات من النظام. يضم أيضاً سمات مخصصة وتشغيل مقاطع الفيديو الموسيقية.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة مثل ملفات .deb أو .rpm أو openSUSE من صفحة الإصدارات الرسمية على GitHub. بدلاً من ذلك، يمكن تثبيت التطبيق عبر Flathub أو متجر Snap.",
+        "limitations": "يتطلب اشتراكاً نشطاً في TIDAL لكي يعمل. التطبيق غير مرتبط بشركة TIDAL."
+      }
+    }
   }
 ]
