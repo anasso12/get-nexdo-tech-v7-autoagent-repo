@@ -39,7 +39,30 @@
       "discovered_at": "2026-12-05",
       "kind": "mcp",
       "stars": 92541,
-      "score": 4.966338881154562
+      "score": 4.966338881154562,
+      "copy": {
+        "en": {
+          "title": "Model Context Protocol Reference Servers",
+          "meta_description": "Explore the official Model Context Protocol reference servers. Access technical implementations for integrating data sources with MCP-compatible clients.",
+          "summary": "The Model Context Protocol (MCP) reference servers provide a collection of technical implementations for developers. These resources are designed to facilitate the connection between various data sources and MCP-compliant applications.",
+          "why": "These reference implementations serve as a foundational guide for understanding how to build and deploy custom MCP servers. Developers can use these examples to test integration patterns and ensure compatibility with the protocol standards.",
+          "caution": "This is a technical developer resource hosted on GitHub; it requires manual configuration and environment setup. Users should review the repository documentation for specific system requirements and potential security implications of local data access."
+        },
+        "fr": {
+          "title": "Model Context Protocol Reference Servers",
+          "meta_description": "Découvrez les serveurs de référence officiels du Model Context Protocol. Accédez aux implémentations techniques pour intégrer vos sources de données.",
+          "summary": "Les serveurs de référence du Model Context Protocol (MCP) proposent une collection d'implémentations techniques destinées aux développeurs. Ces ressources visent à faciliter la connexion entre diverses sources de données et les applications compatibles MCP.",
+          "why": "Ces implémentations servent de guide fondamental pour comprendre comment concevoir et déployer des serveurs MCP personnalisés. Les développeurs peuvent utiliser ces exemples pour tester des modèles d'intégration et assurer la conformité aux normes du protocole.",
+          "caution": "Il s'agit d'une ressource technique hébergée sur GitHub nécessitant une configuration manuelle. Veuillez consulter la documentation du dépôt pour les prérequis système et les implications de sécurité liées à l'accès aux données locales."
+        },
+        "ar": {
+          "title": "Model Context Protocol Reference Servers",
+          "meta_description": "اكتشف خوادم المرجع الرسمية لبروتوكول سياق النموذج (MCP). احصل على الأدوات التقنية لربط مصادر البيانات بالتطبيقات المتوافقة.",
+          "summary": "توفر خوادم المرجع الخاصة ببروتوكول سياق النموذج (MCP) مجموعة من التنفيذات التقنية الموجهة للمطورين. تهدف هذه الموارد إلى تسهيل عملية الربط بين مصادر البيانات المختلفة والتطبيقات المتوافقة مع بروتوكول MCP.",
+          "why": "تعمل هذه التنفيذات كدليل أساسي لفهم كيفية بناء ونشر خوادم MCP مخصصة. يمكن للمطورين الاستفادة من هذه الأمثلة لاختبار أنماط التكامل وضمان التوافق مع معايير البروتوكول.",
+          "caution": "هذا المورد تقني مخصص للمطورين ومستضاف على GitHub، ويتطلب إعداداً يدوياً للبيئة. يرجى مراجعة وثائق المستودع لمعرفة متطلبات النظام المحددة والآثار الأمنية المحتملة المتعلقة بالوصول إلى البيانات المحلية."
+        }
+      }
     },
     {
       "id": "github-1135847870",
@@ -60,7 +83,30 @@
       "discovered_at": "2026-12-05",
       "kind": "mcp",
       "stars": 16489,
-      "score": 4.217220655644518
+      "score": 4.217220655644518,
+      "copy": {
+        "en": {
+          "title": "stitch-skills",
+          "meta_description": "A library of Agent Skills for the Stitch MCP server, designed for compatibility with coding agents like Gemini CLI and Claude Code.",
+          "summary": "stitch-skills is a collection of Agent Skills developed for the Stitch Model Context Protocol (MCP) server. It provides standardized tools intended for integration with various coding agents.",
+          "why": "The library adheres to the Agent Skills open standard to facilitate interoperability. It is specifically designed to support workflows within environments like Cursor, Claude Code, and Gemini CLI.",
+          "caution": "This is a technical developer library requiring manual integration; users should review the repository documentation for specific platform dependencies and configuration requirements."
+        },
+        "fr": {
+          "title": "stitch-skills",
+          "meta_description": "Une bibliothèque de compétences d'agent pour le serveur MCP Stitch, conçue pour les agents de codage comme Gemini CLI et Claude Code.",
+          "summary": "stitch-skills est une collection de compétences d'agent développées pour le serveur MCP (Model Context Protocol) Stitch. Elle propose des outils standardisés destinés à l'intégration avec divers agents de programmation.",
+          "why": "La bibliothèque respecte le standard ouvert Agent Skills pour favoriser l'interopérabilité. Elle est conçue pour prendre en charge les flux de travail dans des environnements tels que Cursor, Claude Code et Gemini CLI.",
+          "caution": "Il s'agit d'une bibliothèque technique destinée aux développeurs nécessitant une intégration manuelle ; veuillez consulter la documentation du dépôt pour les dépendances et la configuration."
+        },
+        "ar": {
+          "title": "stitch-skills",
+          "meta_description": "مكتبة مهارات الوكيل لخادم Stitch MCP، مصممة للتوافق مع وكلاء البرمجة مثل Gemini CLI وClaude Code.",
+          "summary": "تعد stitch-skills مجموعة من مهارات الوكيل المطورة لخادم بروتوكول سياق النموذج (MCP) Stitch. توفر المكتبة أدوات موحدة مخصصة للتكامل مع وكلاء البرمجة المختلفين.",
+          "why": "تلتزم المكتبة بمعيار مهارات الوكيل المفتوح لتعزيز التوافقية. وهي مصممة لدعم سير العمل في بيئات مثل Cursor وClaude Code وGemini CLI.",
+          "caution": "هذه مكتبة تقنية للمطورين تتطلب تكاملاً يدوياً؛ يجب على المستخدمين مراجعة وثائق المستودع لمعرفة التبعيات التقنية ومتطلبات الإعداد المحددة."
+        }
+      }
     },
     {
       "id": "github-1017550802",
@@ -123,7 +169,30 @@
       "discovered_at": "2026-12-05",
       "kind": "mcp",
       "stars": 5437,
-      "score": 3.7354392032514814
+      "score": 3.7354392032514814,
+      "copy": {
+        "en": {
+          "title": "go-sdk by modelcontextprotocol",
+          "meta_description": "Explore the official Go SDK for Model Context Protocol, designed for building MCP servers and clients with Google collaboration.",
+          "summary": "The go-sdk is an official library designed to facilitate the development of Model Context Protocol servers and clients. It is maintained through a collaborative effort involving Google.",
+          "why": "This SDK provides the necessary tools for developers to integrate MCP functionality into Go-based applications. It serves as a foundational resource for those building interoperable AI context systems.",
+          "caution": "This is a developer-focused library requiring Go environment setup; ensure you review the repository documentation for specific dependency requirements and security implications before integration."
+        },
+        "fr": {
+          "title": "go-sdk par modelcontextprotocol",
+          "meta_description": "Découvrez le SDK Go officiel pour le protocole MCP, conçu pour créer des serveurs et clients MCP en collaboration avec Google.",
+          "summary": "Le go-sdk est une bibliothèque officielle destinée à faciliter le développement de serveurs et de clients pour le Model Context Protocol. Il est maintenu dans le cadre d'une collaboration avec Google.",
+          "why": "Ce SDK fournit les outils nécessaires aux développeurs pour intégrer les fonctionnalités MCP dans des applications Go. Il constitue une ressource fondamentale pour la création de systèmes de contexte IA interopérables.",
+          "caution": "Il s'agit d'une bibliothèque destinée aux développeurs nécessitant une configuration Go ; veuillez consulter la documentation du dépôt pour les dépendances et les implications de sécurité avant toute intégration."
+        },
+        "ar": {
+          "title": "go-sdk من modelcontextprotocol",
+          "meta_description": "استكشف حزمة تطوير البرمجيات الرسمية بلغة Go لبروتوكول MCP، المصممة لبناء خوادم وعملاء MCP بالتعاون مع جوجل.",
+          "summary": "تعد go-sdk مكتبة رسمية مصممة لتسهيل تطوير خوادم وعملاء بروتوكول سياق النموذج (MCP). يتم صيانة هذه المكتبة من خلال تعاون مشترك مع شركة جوجل.",
+          "why": "توفر هذه الحزمة الأدوات اللازمة للمطورين لدمج وظائف MCP في التطبيقات المعتمدة على لغة Go. وهي بمثابة مورد أساسي لأولئك الذين يبنون أنظمة سياق ذكاء اصطناعي قابلة للتشغيل البيني.",
+          "caution": "هذه مكتبة موجهة للمطورين تتطلب إعداد بيئة Go؛ تأكد من مراجعة وثائق المستودع لمعرفة متطلبات التبعية والآثار الأمنية قبل البدء في الدمج."
+        }
+      }
     },
     {
       "id": "github-905450127",
@@ -144,7 +213,30 @@
       "discovered_at": "2026-12-05",
       "kind": "mcp",
       "stars": 3008,
-      "score": 3.4784221877400805
+      "score": 3.4784221877400805,
+      "copy": {
+        "en": {
+          "title": "markdownify-mcp",
+          "meta_description": "A Model Context Protocol server designed to convert various web content and document formats into Markdown for LLM integration.",
+          "summary": "markdownify-mcp is a server implementation for the Model Context Protocol that facilitates the conversion of diverse content types into Markdown. It is designed to assist users in preparing data for consumption by large language models.",
+          "why": "This tool provides a structured way to ingest web content into an LLM-compatible format. It serves as a technical utility for developers looking to bridge external data sources with MCP-compliant interfaces.",
+          "caution": "This is a technical server project requiring manual configuration and environment setup; users should review the repository for specific system dependencies and security implications before deployment."
+        },
+        "fr": {
+          "title": "markdownify-mcp",
+          "meta_description": "Un serveur Model Context Protocol conçu pour convertir divers contenus web et formats de documents en Markdown pour les LLM.",
+          "summary": "markdownify-mcp est une implémentation de serveur pour le protocole MCP qui facilite la conversion de divers types de contenus en Markdown. Il est conçu pour aider les utilisateurs à préparer des données pour les modèles de langage.",
+          "why": "Cet outil offre une méthode structurée pour intégrer du contenu web dans un format compatible avec les LLM. Il constitue un utilitaire technique pour les développeurs souhaitant connecter des sources de données externes aux interfaces MCP.",
+          "caution": "Il s'agit d'un projet technique nécessitant une configuration manuelle ; veuillez consulter le dépôt pour connaître les dépendances système et les implications de sécurité avant toute installation."
+        },
+        "ar": {
+          "title": "markdownify-mcp",
+          "meta_description": "خادم بروتوكول سياق النموذج (MCP) مصمم لتحويل محتوى الويب والمستندات إلى تنسيق Markdown لاستخدامه مع نماذج اللغة.",
+          "summary": "يعد markdownify-mcp خادماً لبروتوكول سياق النموذج (MCP) يسهل تحويل أنواع مختلفة من المحتوى إلى تنسيق Markdown. تم تصميم هذه الأداة لمساعدة المستخدمين في إعداد البيانات لتتم معالجتها بواسطة نماذج اللغة الكبيرة.",
+          "why": "توفر هذه الأداة طريقة منظمة لاستيعاب محتوى الويب بتنسيق متوافق مع نماذج اللغة. وهي بمثابة أداة تقنية للمطورين الذين يتطلعون إلى ربط مصادر البيانات الخارجية بواجهات متوافقة مع بروتوكول MCP.",
+          "caution": "هذا المشروع عبارة عن خادم تقني يتطلب إعداداً يدوياً؛ يجب على المستخدمين مراجعة المستودع لمعرفة المتطلبات التقنية والآثار الأمنية قبل البدء في عملية التثبيت."
+        }
+      }
     },
     {
       "id": "github-1153178500",
@@ -165,7 +257,30 @@
       "discovered_at": "2026-12-05",
       "kind": "mcp",
       "stars": 2896,
-      "score": 3.461948495203762
+      "score": 3.461948495203762,
+      "copy": {
+        "en": {
+          "title": "jcodemunch-mcp",
+          "meta_description": "A local MCP server for symbol-level code retrieval, designed to reduce token usage for AI agents by fetching specific functions instead of full files.",
+          "summary": "jcodemunch-mcp is a Model Context Protocol server that enables AI agents to retrieve specific code symbols rather than entire files. It is designed to operate locally to assist with code-based tasks.",
+          "why": "It aims to optimize token efficiency by targeting precise function definitions during retrieval. The tool is compatible with standard MCP clients such as Claude Code and Cursor.",
+          "caution": "This software is free for non-commercial use only, with a paid license required for commercial deployment; ensure you review the repository documentation for local setup requirements."
+        },
+        "fr": {
+          "title": "jcodemunch-mcp",
+          "meta_description": "Un serveur MCP local pour la récupération de code au niveau des symboles, visant à réduire la consommation de jetons pour les agents IA.",
+          "summary": "jcodemunch-mcp est un serveur conforme au protocole MCP permettant aux agents IA d'extraire des fonctions spécifiques au lieu de fichiers entiers. Il fonctionne localement pour faciliter l'interaction avec les bases de code.",
+          "why": "Il permet d'optimiser l'utilisation des jetons en ciblant précisément les définitions de fonctions nécessaires. L'outil est conçu pour s'intégrer avec des clients MCP comme Claude Code ou Cursor.",
+          "caution": "Ce logiciel est gratuit pour un usage non commercial uniquement, une licence étant requise pour un usage commercial ; veuillez consulter la documentation du dépôt pour les prérequis d'installation."
+        },
+        "ar": {
+          "title": "jcodemunch-mcp",
+          "meta_description": "خادم MCP محلي لاسترجاع الكود على مستوى الرموز، مصمم لتقليل استهلاك الرموز المميزة (tokens) لوكلاء الذكاء الاصطناعي.",
+          "summary": "يعد jcodemunch-mcp خادماً متوافقاً مع بروتوكول MCP يتيح لوكلاء الذكاء الاصطناعي جلب وظائف برمجية محددة بدلاً من قراءة ملفات كاملة. يعمل هذا البرنامج محلياً لدعم عمليات استرجاع الكود.",
+          "why": "يهدف إلى تحسين كفاءة استهلاك الرموز من خلال استهداف تعريفات الوظائف بدقة. يتوافق الأداة مع عملاء MCP القياسيين مثل Claude Code وCursor.",
+          "caution": "هذا البرنامج مجاني للاستخدام غير التجاري فقط، ويتطلب ترخيصاً للاستخدام التجاري؛ يرجى مراجعة وثائق المستودع لمعرفة متطلبات الإعداد والتشغيل المحلي."
+        }
+      }
     },
     {
       "id": "github-1202875287",
@@ -186,7 +301,30 @@
       "discovered_at": "2026-12-05",
       "kind": "mcp",
       "stars": 2805,
-      "score": 3.448087666692341
+      "score": 3.448087666692341,
+      "copy": {
+        "en": {
+          "title": "gortex",
+          "meta_description": "Explore gortex, a local code-intelligence engine for AI agents and IDEs, designed to optimize token usage via graph-based repository analysis.",
+          "summary": "gortex is a code-intelligence engine designed to assist AI agents and IDEs by processing multi-repository data. It utilizes a graph-based structure to provide information access through a CLI, API, or MCP server.",
+          "why": "The tool aims to reduce token consumption by exposing only relevant code information to AI agents. It operates locally, which may assist users concerned with data privacy during development workflows.",
+          "caution": "As an MCP-based tool, gortex requires technical configuration and environment setup; ensure your local system meets the specific dependency requirements before installation."
+        },
+        "fr": {
+          "title": "gortex",
+          "meta_description": "Découvrez gortex, un moteur d'intelligence de code local pour agents IA et IDE, optimisant l'usage des jetons via une analyse basée sur les graphes.",
+          "summary": "gortex est un moteur d'intelligence de code conçu pour assister les agents IA et les IDE en traitant des données multi-dépôts. Il utilise une structure basée sur des graphes pour permettre l'accès aux informations via une interface CLI, une API ou un serveur MCP.",
+          "why": "L'outil vise à réduire la consommation de jetons en ne transmettant aux agents IA que les informations de code pertinentes. Son fonctionnement entièrement local peut convenir aux utilisateurs soucieux de la confidentialité de leurs données.",
+          "caution": "En tant qu'outil basé sur MCP, gortex nécessite une configuration technique et une installation manuelle ; vérifiez que votre système répond aux dépendances requises avant toute utilisation."
+        },
+        "ar": {
+          "title": "gortex",
+          "meta_description": "تعرف على gortex، محرك ذكاء برمجي محلي لوكلاء الذكاء الاصطناعي وبيئات التطوير، مصمم لتحسين استهلاك الرموز عبر تحليل المستودعات.",
+          "summary": "gortex هو محرك ذكاء برمجي مصمم لمساعدة وكلاء الذكاء الاصطناعي وبيئات التطوير من خلال معالجة بيانات المستودعات المتعددة. يستخدم المحرك بنية قائمة على الرسوم البيانية لتوفير الوصول إلى المعلومات عبر واجهة سطر الأوامر أو واجهة برمجة التطبيقات أو خادم MCP.",
+          "why": "يهدف الأداة إلى تقليل استهلاك الرموز (tokens) من خلال كشف المعلومات البرمجية ذات الصلة فقط لوكلاء الذكاء الاصطناعي. يعمل المحرك محلياً بالكامل، مما قد يكون مفيداً للمستخدمين الذين يهتمون بخصوصية بياناتهم أثناء سير عمل التطوير.",
+          "caution": "باعتباره أداة تعتمد على بروتوكول MCP، يتطلب gortex إعداداً تقنياً وتثبيتاً يدوياً؛ تأكد من توافق نظامك مع المتطلبات البرمجية المحددة قبل البدء في الاستخدام."
+        }
+      }
     },
     {
       "id": "github-904281964",
@@ -207,7 +345,30 @@
       "discovered_at": "2026-12-05",
       "kind": "mcp",
       "stars": 1496,
-      "score": 3.1752218003430523
+      "score": 3.1752218003430523,
+      "copy": {
+        "en": {
+          "title": "kotlin-sdk by modelcontextprotocol",
+          "meta_description": "Access the official Kotlin SDK for Model Context Protocol. A developer-focused library for building MCP servers and clients in Kotlin.",
+          "summary": "The kotlin-sdk provides a structured framework for developers to integrate Model Context Protocol capabilities into Kotlin applications. It is maintained through a collaboration with JetBrains to ensure alignment with the protocol standards.",
+          "why": "This SDK simplifies the implementation of MCP servers and clients within the Kotlin ecosystem. It serves as an official resource for developers looking to standardize their protocol interactions.",
+          "caution": "This is a developer-focused library requiring integration into a codebase; ensure your project environment supports the necessary dependencies and verify all permissions before implementation."
+        },
+        "fr": {
+          "title": "kotlin-sdk par modelcontextprotocol",
+          "meta_description": "Accédez au SDK Kotlin officiel pour le protocole MCP. Une bibliothèque pour concevoir des serveurs et clients MCP en langage Kotlin.",
+          "summary": "Le kotlin-sdk offre un cadre structuré permettant aux développeurs d'intégrer les fonctionnalités du Model Context Protocol dans leurs applications Kotlin. Il est maintenu en collaboration avec JetBrains pour garantir la conformité aux normes du protocole.",
+          "why": "Ce SDK facilite l'implémentation de serveurs et de clients MCP au sein de l'écosystème Kotlin. Il constitue une ressource officielle pour les développeurs souhaitant standardiser leurs interactions avec le protocole.",
+          "caution": "Il s'agit d'une bibliothèque destinée aux développeurs nécessitant une intégration dans le code source ; vérifiez la compatibilité de votre environnement et les autorisations nécessaires avant toute utilisation."
+        },
+        "ar": {
+          "title": "kotlin-sdk من modelcontextprotocol",
+          "meta_description": "احصل على حزمة تطوير البرمجيات Kotlin الرسمية لبروتوكول سياق النموذج (MCP). مكتبة مخصصة للمطورين لبناء خوادم وعملاء MCP.",
+          "summary": "توفر حزمة kotlin-sdk إطار عمل منظم للمطورين لدمج قدرات بروتوكول سياق النموذج في تطبيقات Kotlin. يتم الحفاظ على هذه الحزمة بالتعاون مع JetBrains لضمان التوافق مع معايير البروتوكول.",
+          "why": "تعمل هذه الحزمة على تبسيط تنفيذ خوادم وعملاء MCP داخل بيئة Kotlin. وهي بمثابة مورد رسمي للمطورين الذين يتطلعون إلى توحيد تفاعلات البروتوكول الخاصة بهم.",
+          "caution": "هذه مكتبة موجهة للمطورين تتطلب دمجاً في قاعدة التعليمات البرمجية؛ تأكد من توافق بيئة مشروعك مع التبعيات المطلوبة وتحقق من جميع الأذونات قبل البدء في التنفيذ."
+        }
+      }
     },
     {
       "id": "github-960225366",
@@ -228,7 +389,30 @@
       "discovered_at": "2026-12-05",
       "kind": "mcp",
       "stars": 1225,
-      "score": 3.0884904701823963
+      "score": 3.0884904701823963,
+      "copy": {
+        "en": {
+          "title": "awesome-mcp-servers",
+          "meta_description": "Explore a curated directory of Model Context Protocol (MCP) servers hosted on GitHub to assist with local integration and development tasks.",
+          "summary": "awesome-mcp-servers is a community-driven repository that aggregates various Model Context Protocol (MCP) server implementations. It serves as a reference point for developers looking to integrate specific data sources or tools into MCP-compatible environments.",
+          "why": "The directory provides a centralized list of available MCP servers, making it easier to discover existing integrations. It is a useful resource for developers who need to understand how different MCP servers are structured and implemented.",
+          "caution": "This is a technical repository requiring manual setup and configuration; ensure you review the code for security implications and compatibility before deployment."
+        },
+        "fr": {
+          "title": "awesome-mcp-servers",
+          "meta_description": "Découvrez un répertoire de serveurs Model Context Protocol (MCP) hébergé sur GitHub pour faciliter vos intégrations et développements techniques.",
+          "summary": "awesome-mcp-servers est un répertoire communautaire regroupant diverses implémentations de serveurs pour le protocole MCP (Model Context Protocol). Il sert de point de référence pour les développeurs souhaitant intégrer des sources de données ou des outils spécifiques.",
+          "why": "Ce répertoire centralise une liste de serveurs MCP disponibles, simplifiant ainsi la découverte d'intégrations existantes. C'est une ressource pertinente pour comprendre la structure et le fonctionnement des serveurs MCP.",
+          "caution": "Il s'agit d'un dépôt technique nécessitant une configuration manuelle ; examinez attentivement le code pour vérifier la sécurité et la compatibilité avant toute utilisation."
+        },
+        "ar": {
+          "title": "awesome-mcp-servers",
+          "meta_description": "استكشف دليلاً شاملاً لخوادم بروتوكول سياق النموذج (MCP) المستضافة على GitHub لدعم مهام التطوير والتكامل التقني.",
+          "summary": "يعد awesome-mcp-servers مستودعاً مجتمعياً يجمع العديد من تطبيقات خوادم بروتوكول سياق النموذج (MCP). يعمل هذا الدليل كنقطة مرجعية للمطورين الذين يسعون لدمج مصادر بيانات أو أدوات محددة في بيئات متوافقة مع MCP.",
+          "why": "يوفر الدليل قائمة مركزية بخوادم MCP المتاحة، مما يسهل عملية اكتشاف التكاملات الحالية. كما يعد مورداً مفيداً للمطورين الذين يحتاجون إلى فهم كيفية هيكلة وتنفيذ خوادم MCP المختلفة.",
+          "caution": "هذا المستودع تقني ويتطلب إعداداً وتكويناً يدوياً؛ تأكد من مراجعة الكود البرمجي للتحقق من الجوانب الأمنية والتوافق قبل البدء في الاستخدام."
+        }
+      }
     },
     {
       "id": "github-443987542",
@@ -249,7 +433,30 @@
       "discovered_at": "2026-12-05",
       "kind": "mcp",
       "stars": 1144,
-      "score": 3.0588054866759067
+      "score": 3.0588054866759067,
+      "copy": {
+        "en": {
+          "title": "stackql",
+          "meta_description": "Use stackql to query and manage cloud, SaaS, and MCP resources using a unified SQL-based framework for human users and AI agents.",
+          "summary": "stackql provides a SQL-based interface to interact with various cloud services, SaaS platforms, and Model Context Protocol resources. It is designed to facilitate infrastructure operations for both human operators and automated AI agents.",
+          "why": "It allows users to leverage familiar SQL syntax to provision and manage complex cloud environments. The framework is specifically built to integrate with the Model Context Protocol for broader interoperability.",
+          "caution": "This is a technical framework requiring command-line configuration; ensure you review the documentation for system compatibility and security requirements before implementation."
+        },
+        "fr": {
+          "title": "stackql",
+          "meta_description": "Utilisez stackql pour interroger et gérer des ressources cloud, SaaS et MCP via un framework SQL unifié pour les humains et les agents IA.",
+          "summary": "stackql propose une interface basée sur SQL pour interagir avec divers services cloud, plateformes SaaS et ressources du protocole MCP. Il est conçu pour faciliter les opérations d'infrastructure pour les opérateurs humains et les agents IA automatisés.",
+          "why": "Il permet aux utilisateurs d'exploiter une syntaxe SQL familière pour provisionner et gérer des environnements cloud complexes. Le framework est spécifiquement conçu pour s'intégrer au protocole MCP afin d'améliorer l'interopérabilité.",
+          "caution": "Il s'agit d'un framework technique nécessitant une configuration en ligne de commande ; veuillez consulter la documentation pour vérifier la compatibilité système et les exigences de sécurité avant toute installation."
+        },
+        "ar": {
+          "title": "stackql",
+          "meta_description": "استخدم stackql للاستعلام عن موارد السحابة وSaaS وMCP وإدارتها عبر إطار عمل SQL موحد للمستخدمين ووكلاء الذكاء الاصطناعي.",
+          "summary": "يوفر stackql واجهة تعتمد على لغة SQL للتفاعل مع خدمات السحابة ومنصات SaaS وموارد بروتوكول سياق النموذج (MCP). تم تصميم الأداة لتسهيل عمليات البنية التحتية للمشغلين البشريين ووكلاء الذكاء الاصطناعي.",
+          "why": "يسمح للمستخدمين بالاستفادة من صيغة SQL المألوفة لتوفير وإدارة بيئات السحابة المعقدة. تم بناء إطار العمل خصيصاً ليتكامل مع بروتوكول MCP لتعزيز قابلية التشغيل البيني.",
+          "caution": "هذا إطار عمل تقني يتطلب تكويناً عبر سطر الأوامر؛ تأكد من مراجعة الوثائق التقنية للتحقق من توافق النظام ومتطلبات الأمان قبل البدء في الاستخدام."
+        }
+      }
     },
     {
       "id": "github-1271800796",
@@ -270,7 +477,30 @@
       "discovered_at": "2026-12-05",
       "kind": "mcp",
       "stars": 1001,
-      "score": 3.000867721531227
+      "score": 3.000867721531227,
+      "copy": {
+        "en": {
+          "title": "opentakeoff",
+          "meta_description": "Explore opentakeoff, an open-source construction estimation tool designed for MCP integration and local AI model processing.",
+          "summary": "opentakeoff is an open-source software utility designed for construction takeoff, estimating, and bidding tasks. It is built to run locally on your computer and supports integration with AI models via the Model Context Protocol.",
+          "why": "The software allows users to process construction drawings using local AI models or custom AI agents. It provides a technical framework for connecting estimation workflows to MCP-compatible systems.",
+          "caution": "As an open-source project, users must manage their own local environment setup and dependencies. Ensure you review the repository documentation for system requirements and data privacy implications before processing sensitive project files."
+        },
+        "fr": {
+          "title": "opentakeoff",
+          "meta_description": "Découvrez opentakeoff, un outil open-source d'estimation de construction conçu pour l'intégration MCP et le traitement local.",
+          "summary": "opentakeoff est un logiciel open-source destiné aux tâches de métré, d'estimation et d'appel d'offres dans le secteur de la construction. Il est conçu pour fonctionner localement et prend en charge l'intégration de modèles d'IA via le protocole MCP.",
+          "why": "Ce logiciel permet aux utilisateurs d'analyser des plans de construction à l'aide de modèles d'IA locaux ou d'agents personnalisés. Il offre une architecture technique pour connecter les flux de travail d'estimation aux systèmes compatibles MCP.",
+          "caution": "En tant que projet open-source, les utilisateurs doivent gérer eux-mêmes la configuration de leur environnement local et les dépendances. Consultez la documentation du dépôt pour les prérequis système et la confidentialité des données avant de traiter des fichiers sensibles."
+        },
+        "ar": {
+          "title": "opentakeoff",
+          "meta_description": "اكتشف opentakeoff، أداة مفتوحة المصدر لتقدير تكاليف البناء مصممة للتكامل مع بروتوكول MCP والمعالجة المحلية.",
+          "summary": "يعد opentakeoff برنامجاً مفتوح المصدر مخصصاً لمهام حصر الكميات وتقدير التكاليف والمناقصات في مجال البناء. تم تصميم البرنامج ليعمل محلياً على جهاز الكمبيوتر الخاص بك مع دعم دمج نماذج الذكاء الاصطناعي عبر بروتوكول سياق النموذج (MCP).",
+          "why": "يتيح البرنامج للمستخدمين معالجة مخططات البناء باستخدام نماذج ذكاء اصطناعي محلية أو وكلاء ذكاء اصطناعي مخصصين. يوفر الأداة إطاراً تقنياً لربط عمليات تقدير التكاليف بالأنظمة المتوافقة مع MCP.",
+          "caution": "باعتباره مشروعاً مفتوح المصدر، يجب على المستخدمين إدارة إعدادات بيئتهم المحلية والاعتمادات البرمجية بأنفسهم. يرجى مراجعة وثائق المستودع لمعرفة متطلبات النظام وآثار خصوصية البيانات قبل معالجة ملفات المشاريع الحساسة."
+        }
+      }
     },
     {
       "id": "github-1414867785",
@@ -840,7 +1070,22 @@
       "score": 2.164352855784437
     }
   ],
-  "published": [],
-  "failures": {},
+  "published": [
+    "github-1135847870",
+    "github-1153178500",
+    "github-1202875287",
+    "github-1271800796",
+    "github-443987542",
+    "github-890668799",
+    "github-904281964",
+    "github-905450127",
+    "github-960225366",
+    "github-971300888"
+  ],
+  "failures": {
+    "mcp-registry-com.globaldatabase/mcp": "Thin or incorrect localized copy en",
+    "github-1017550802": "Thin or incorrect localized copy en",
+    "github-953089294": "Thin or incorrect localized copy en"
+  },
   "source_note": "Multiple public catalogs; canonical publisher verification required; see SOURCE logs"
 }
