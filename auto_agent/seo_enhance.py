@@ -202,21 +202,32 @@ def enhance(file):
         return True
     return False
 
-def run():
-    from migrate_domain import migrate
-    migrate()
-    from site_policies import prepare,finish
+def run(only_policies=False):
+    import argparse
+    from site_policies import prepare,finish,policy_files
+    if not only_policies:
+        from migrate_domain import migrate
+        migrate()
     prepare()
+    targets=policy_files() if only_policies else sorted(SITE.rglob('*.html'))
     changed=0;total=0
-    for file in sorted(SITE.rglob('*.html')):
+    for idx,file in enumerate(targets,1):
         if file.name=='locker.html':continue # private optional offer pages are not search landing pages
         total+=1
         changed+=enhance(file)
+        if idx % 500 == 0 or idx == len(targets):
+            print(f'SEO ENHANCE PROGRESS: {idx}/{len(targets)}',flush=True)
     from page_quality import run as improve_pages
-    improve_pages()
-    finish()
-    from adsense_compliance import run as compliance_preflight
-    compliance_preflight()
-    print(f'SEO ENHANCED: {changed}/{total} indexable HTML pages; unique category intent, social metadata, real counts and image alts')
+    improve_pages(paths=targets if only_policies else None, skip_catalog=only_policies)
+    finish(paths=targets if only_policies else None)
+    if not only_policies:
+        from adsense_compliance import run as compliance_preflight
+        compliance_preflight()
+    print(f'SEO ENHANCED: {changed}/{total} indexable HTML pages; unique category intent, social metadata, real counts and image alts',flush=True)
 
-if __name__=='__main__':run()
+if __name__=='__main__':
+    import argparse
+    ap=argparse.ArgumentParser()
+    ap.add_argument('--only-policies',action='store_true',help='Regenerate and enhance only the 30 localized Footer/policy pages')
+    args=ap.parse_args()
+    run(only_policies=args.only_policies)

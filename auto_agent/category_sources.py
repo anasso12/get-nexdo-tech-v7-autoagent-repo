@@ -74,32 +74,62 @@ def apple_tv_apps(existing):
             except Exception as ex:print('WARN Apple TV apps',term,str(ex)[:140])
     return out
 def flathub_pc(existing):
-    """Independent Linux application catalog; use verified AppStream metadata."""
+    """Independent Linux application catalog; use verified AppStream v2 metadata."""
     import agent as a
-    out=[];seen=set(existing)
-    try:
-        rows=get('https://flathub.org/api/v2/apps')
-        if isinstance(rows,dict):rows=rows.get('apps',[])
-        for r in rows:
-            ident=r.get('flatpakAppId') or r.get('app_id') or r.get('id') or ''
-            if not re.fullmatch(r'[\w-]+(?:\.[\w-]+){2,}',ident):continue
-            slug=a.slugify(r.get('name') or ident.split('.')[-1])
+    import urllib.request
+    out=[];seen=set(existing);app_ids=[]
+    seen_ids=set()
+    # Prioritize Security and Utilities searches first to cover deficits.
+    queries=('password manager','encryption','firewall','privacy','vpn','backup','file manager','disk','system monitor','archive','note','video editor','code editor')
+    for query in queries:
+        try:
+            req=urllib.request.Request(
+                'https://flathub.org/api/v2/search',
+                data=json.dumps({'query':query,'filters':[]}).encode('utf-8'),
+                headers={'User-Agent':'NEXDO-Catalog/1.0','Content-Type':'application/json','Accept':'application/json'},
+            )
+            with urllib.request.urlopen(req,timeout=15) as r:
+                hits=json.load(r).get('hits',[])
+            for h in hits[:15]:
+                ident=h.get('app_id') or h.get('id') or ''
+                if ident and ident not in seen_ids:
+                    seen_ids.add(ident);app_ids.append(ident)
+        except Exception as ex:print('WARN Flathub search',query,str(ex)[:140])
+    for cat_name in ('System','Utility','Office','Graphics','Development'):
+        try:
+            data=get(f'https://flathub.org/api/v2/collection/category/{cat_name}?page=1&per_page=30')
+            for h in data.get('hits',[]):
+                ident=h.get('app_id') or h.get('id') or ''
+                if ident and ident not in seen_ids:
+                    seen_ids.add(ident);app_ids.append(ident)
+        except Exception as ex:print('WARN Flathub category',cat_name,str(ex)[:140])
+    for ident in app_ids:
+        if not re.fullmatch(r'[\w-]+(?:\.[\w-]+){2,}',ident):continue
+        try:
+            r=get('https://flathub.org/api/v2/appstream/'+ident)
+            if r.get('is_eol'):continue
+            name=clean(r.get('name'))
+            slug=a.slugify(name or ident.split('.')[-1])
             if not slug or slug in seen:continue
-            name=clean(r.get('name'));desc=clean(r.get('summary') or r.get('description'));icon=r.get('icon') or r.get('iconUrl') or ''
-            license_=r.get('projectLicense') or r.get('license') or ''
+            summary=clean(r.get('summary'))
+            detail=clean(r.get('description'))
+            full_readme=(summary+' '+detail).strip()
+            icon=r.get('icon') or ''
+            if not icon and isinstance(r.get('icons'),list):
+                icon=next((i.get('url','') for i in r['icons'] if isinstance(i,dict) and https(i.get('url'))),'')
+            license_=r.get('project_license') or ''
             if not isinstance(license_,str) or not license_ or license_ in ('NOASSERTION','NONE','OTHER','LicenseRef-proprietary'):continue
-            if len(desc)<35 or not name or a.BLOCK_RE.search(name+' '+desc):continue
+            if len(summary)<25 or len(full_readme)<200 or not name or a.BLOCK_RE.search(name+' '+summary):continue
             if not https(icon) or urlparse(icon).hostname not in ('dl.flathub.org','flathub.org'):continue
             cats=r.get('categories') or []
             if not isinstance(cats,list):cats=[]
             if 'Game' in cats:continue
             url='https://flathub.org/apps/'+ident
-            page=BeautifulSoup(fetch(url),'html.parser')
-            detail=clean(' '.join(x.get_text(' ',strip=True) for x in page.select('main p')))
-            if len(detail)<350:continue
-            seen.add(slug);out.append(dict(id=ident,slug=slug,name=name[:90],description=desc[:400],stars=0,last_release='',last_push='',license=license_,assets=['Flatpak application'],repo_url=url,release_url=url,topics=[str(x) for x in cats],category=a.category({'description':desc,'topics':[str(x) for x in cats]}),score=50,trends=[],selected_date=a.DATE,source_type='flathub',logo_url=icon,source_readme=detail[:4200]))
+            cat=a.category({'description':summary+' '+detail[:400],'topics':[str(x) for x in cats]})
+            score=68 if cat in ('Security','Utilities') else 54
+            seen.add(slug);out.append(dict(id=ident,slug=slug,name=name[:90],description=summary[:400],stars=0,last_release='',last_push='',license=license_,assets=['Flatpak application'],repo_url=url,release_url=url,topics=[str(x) for x in cats],category=cat,score=score,trends=[],selected_date=a.DATE,source_type='flathub',discovery_source='Flathub',logo_url=icon,source_readme=full_readme[:4200]))
             if len(out)>=100:break
-    except Exception as ex:print('WARN Flathub catalog',str(ex)[:180])
+        except Exception as ex:print('WARN Flathub appstream',ident,str(ex)[:140])
     return out
 
 

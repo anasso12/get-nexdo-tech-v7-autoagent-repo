@@ -2,10 +2,19 @@ name: NEXDO — Canonical Worker redirect repair
 on:
   push:
     paths:
+      - 'worker/redirects.mjs'
+      - 'worker/redirect-map.json'
       - 'worker/canonical-redirects.mjs'
       - 'worker/canonical-aliases.mjs'
       - 'wrangler.jsonc'
+      - 'auto_agent/public_urls.py'
+      - 'auto_agent/verify_worker_config.py'
+      - 'auto_agent/site_policies.py'
+      - 'site/assets/legal-page-init.js'
+      - 'site/assets/page-quality.css'
       - 'tests/verify-canonical-redirects.mjs'
+      - 'tests/verify_worker_config.py'
+      - 'tests/test_public_urls.py'
       - '.github/workflows/canonical-redirect-repair.yml'
   workflow_dispatch:
 permissions:
@@ -33,8 +42,10 @@ jobs:
         with:
           node-version: '22'
       - run: pip install 'beautifulsoup4>=4.12,<5'
-      - name: Test precise aliases before touching production
+      - name: Test scalable redirects and Worker config before touching production
         run: |
+          python auto_agent/verify_worker_config.py
+          python -m unittest discover -s tests
           node tests/verify-canonical-redirects.mjs
           python -m py_compile auto_agent/public_urls.py auto_agent/canonical_aliases.py auto_agent/search_console_technical.py
       - name: Stage latest canonical catalog without replacing images
@@ -47,8 +58,10 @@ jobs:
           test -n "$CLOUDFLARE_ACCOUNT_ID"
           test -n "$CLOUDFLARE_API_TOKEN"
           python3 auto_agent/image_rights_registry.py --deploy
-      - name: Verify production canonical routes, 404 and sitemap
-        run: python auto_agent/verify_public_urls.py
+      - name: Verify production canonical routes, redirects, 404 and sitemap
+        run: |
+          python auto_agent/verify_public_urls.py
+          python scripts/verify_redirects.py --map worker/redirect-map.json --sample 50
       - name: Verify all 72 exported URLs
         run: python auto_agent/search_console_technical.py
       - name: Verify production SEO and AdSense ownership

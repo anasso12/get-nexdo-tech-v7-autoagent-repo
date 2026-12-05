@@ -8,7 +8,7 @@ Gemini only writes conservative localized summaries from source evidence.
 """
 import argparse
 from datetime import datetime, timezone, timedelta
-from zoneinfo import ZoneInfo
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 import html
 import json
 import math
@@ -28,7 +28,11 @@ ROOT=Path(__file__).resolve().parents[1]
 SITE=ROOT/'site'
 STATE=ROOT/'auto_agent'/'state'
 BASE='https://nexdo.tech'
-DATE=datetime.now(ZoneInfo('Africa/Casablanca')).date().isoformat()
+try:
+    _TZ=ZoneInfo('Africa/Casablanca')
+except ZoneInfoNotFoundError:
+    _TZ=timezone(timedelta(hours=1))
+DATE=datetime.now(_TZ).date().isoformat()
 LOCALES=('en','fr','ar')
 EXTRA_KINDS=('wordpress-plugins','ai-tools','mcp','browser-extensions','tv-apps')
 KINDS=('mobile','games',*EXTRA_KINDS)

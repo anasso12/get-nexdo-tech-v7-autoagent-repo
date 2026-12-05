@@ -16,5 +16,8 @@
       "/security-tools.html"
     ]
   },
-  "main": "worker/canonical-redirects.mjs"
+  "main": "worker/redirects.mjs",
+  "observability": {
+    "enabled": true
+  }
 }

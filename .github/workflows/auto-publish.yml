@@ -127,7 +127,7 @@ jobs:
                 git add site/ auto_agent/state/
                 successful=$((successful+1))
               else
-                echo "::warning::App generation failed at attempt ${i}; preserving earlier verified apps."
+                echo "::warning::App generation failed at attempt ${i}; preserving earlier verified apps and continuing."
                 # Reset files changed by the failed app to the staged snapshot.
                 # Preserve the failed candidate and its actual reason for later retries.
                 git restore --worktree -- site/
@@ -135,7 +135,7 @@ jobs:
                 git add "$QUEUE"
                 git clean -fd -- site/apps/ site/fr/apps/ site/ar/apps/
                 echo "::endgroup::"
-                break
+                continue
               fi
               echo "::endgroup::"
             done
@@ -179,6 +179,7 @@ jobs:
         shell: bash
         run: |
           python auto_agent/verify_worker_config.py
+          python auto_agent/cf_capacity_audit.py --enforce
           python tests/verify_worker_config.py
           node tests/verify-canonical-redirects.mjs
       - name: Stop before live deploy until owner enables it

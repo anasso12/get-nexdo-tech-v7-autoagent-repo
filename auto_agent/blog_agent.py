@@ -1,11 +1,15 @@
 """Editorial blog: source-grounded daily publishing, localized static pages."""
 import argparse, copy, datetime as dt, html, json, math, re, urllib.request, urllib.parse, xml.etree.ElementTree as ET
 from pathlib import Path
-from zoneinfo import ZoneInfo
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 from bs4 import BeautifulSoup
 from agent import gemini
 ROOT=Path(__file__).resolve().parents[1]; SITE=ROOT/'site'; STATE=ROOT/'auto_agent/state/blog-published.json'
-BASE='https://nexdo.tech'; DAY=dt.datetime.now(ZoneInfo('Africa/Casablanca')).date().isoformat()
+try:
+    _TZ=ZoneInfo('Africa/Casablanca')
+except ZoneInfoNotFoundError:
+    _TZ=dt.timezone(dt.timedelta(hours=1))
+BASE='https://nexdo.tech'; DAY=dt.datetime.now(_TZ).date().isoformat()
 LANGS={'en':'','fr':'/fr','ar':'/ar'}
 BUCKETS={'apps':('mobile','published'), 'extensions':('browser-extensions','wordpress-plugins'), 'mcp':('mcp',), 'games':('games',), 'automation':('ai-tools','mcp')}
 ART={'apps':'mobile','extensions':'pc','mcp':'ai','games':'games','automation':'ai'}

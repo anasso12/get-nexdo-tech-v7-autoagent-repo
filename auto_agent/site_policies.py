@@ -208,7 +208,7 @@ def prepare():
             extra_heading,extra_body=POLICY_EXTRA[slug][i]
             google_link='<p><a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">Google — partner-site data</a></p>' if slug=='privacy-policy' else ''
             email_link=f'<p class="nexdo-policy-email"><a href="{CONTACT}">contact@nexdo.tech</a></p>'
-            page=f'<!doctype html><html lang="{lang}" dir="{"rtl" if lang=="ar" else "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | NEXDO</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{BASE+path(lang,slug)}">{alternatives}<link rel="stylesheet" href="/assets/site.css"><link rel="icon" href="/assets/favicon.svg"></head><body><header class="header"><nav class="wrap nav"><a class="brand" href="{prefix}/"><span class="brand-word"><span class="brand-hot">NEXDO</span><small>.TECH</small></span></a><div class="navlinks"></div><div class="lang-switch">{langs}</div></nav></header><main class="wrap legal nexdo-policy" id="main"><div class="nexdo-policy-intro"><h1>{esc(title)}</h1><p>{esc(desc)}</p></div><article class="nexdo-policy-content"><h2>{esc(heading)}</h2><p>{esc(body)}</p><section class="nexdo-policy-section"><h2>{esc(extra_heading)}</h2><p>{esc(extra_body)}</p>{google_link}</section><div class="nexdo-policy-actions">{email_link}<p>{links if slug!="contact" else ""}</p></div></article>{policy_navigation(lang,slug)}</main><footer class="footer"></footer><script defer src="/assets/mobile-nav.js"></script><script defer src="/assets/download-gate.js"></script></body></html>'
+            page=f'<!doctype html><html lang="{lang}" dir="{"rtl" if lang=="ar" else "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>{esc(title)} | NEXDO</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{BASE+path(lang,slug)}">{alternatives}<script src="/assets/legal-page-init.js"></script><link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/page-quality.css"><link rel="icon" href="/assets/favicon.svg"></head><body><header class="header"><nav class="wrap nav"><a class="brand" href="{prefix}/"><span class="brand-word"><span class="brand-hot">NEXDO</span><small>.TECH</small></span></a><div class="navlinks"></div><div class="lang-switch">{langs}</div></nav></header><main class="wrap legal nexdo-policy" id="main"><div class="nexdo-policy-intro"><h1>{esc(title)}</h1><p>{esc(desc)}</p></div><article class="nexdo-policy-content"><h2>{esc(heading)}</h2><p>{esc(body)}</p><section class="nexdo-policy-section"><h2>{esc(extra_heading)}</h2><p>{esc(extra_body)}</p>{google_link}</section><div class="nexdo-policy-actions">{email_link}<p>{links if slug!="contact" else ""}</p></div></article>{policy_navigation(lang,slug)}</main><footer class="footer"></footer><script defer src="/assets/mobile-nav.js"></script><script defer src="/assets/download-gate.js"></script></body></html>'
             p=SITE/path(lang,slug).strip('/');p.parent.mkdir(exist_ok=True,parents=True);p.write_text(page,encoding='utf-8')
 HOME_FAQ_EXTRA = [
   [
@@ -408,10 +408,14 @@ def install_meta_pixel(soup):
     pixel.string=META_PIXEL_JS
     soup.head.append(pixel)
 
-def finish():
+def policy_files():
+    return [SITE/path(lang,slug).strip('/') for slug in PAGES for lang in LOCALES]
+
+def finish(paths=None):
     from normalize_site import inject_gtm
     faq_templates=public_faq_templates()
-    for p in SITE.rglob('*.html'):
+    targets=list(paths) if paths is not None else sorted(SITE.rglob('*.html'))
+    for idx,p in enumerate(targets,1):
         soup=BeautifulSoup(inject_gtm(p.read_text(encoding='utf-8')),'html.parser')
         lang=soup.html.get('lang','en') if soup.html else 'en';lang=lang if lang in LOCALES else 'en';i=LOCALES.index(lang);prefix='' if lang=='en' else '/'+lang
         for word in soup.select('header .brand-word'):
@@ -479,6 +483,8 @@ def finish():
             if u.scheme in ('http','https') and u.hostname in ('nexdo.tech','get.nexdo.tech'):
                 a.attrs.pop('target',None)
         p.write_text(str(soup),encoding='utf-8')
+        if idx % 500 == 0 or idx == len(targets):
+            print(f'SITE POLICIES FINISH: {idx}/{len(targets)}',flush=True)
     ns='http://www.sitemaps.org/schemas/sitemap/0.9';xhtml='http://www.w3.org/1999/xhtml';ET.register_namespace('',ns);ET.register_namespace('xhtml',xhtml)
     sp=SITE/'sitemap.xml';tree=ET.parse(sp);root=tree.getroot();q=lambda n:'{'+ns+'}'+n
     existing={e.findtext(q('loc')):e for e in root.findall(q('url'))}

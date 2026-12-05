@@ -46,24 +46,86 @@ def aur():
                 if repo:yield repo
         except Exception as exc:print('SOURCE FAILED AUR',term,str(exc)[:140],flush=True)
 
+SCOOP_PRIORITY_RX = re.compile(
+    r'keepass|bitwarden|veracrypt|crypt|pass|vault|privacy|firewall|vpn|wireguard|'
+    r'rclone|restic|kopia|syncthing|bleachbit|windirstat|wiztree|everything|7zip|'
+    r'peazip|monitor|backup|files|clipboard|sharex|greenshot|powertoys|rufus|etcher|'
+    r'gpg|tor|tailscale|nextcloud|proton|clam|sandbox|auth|ssh|disk|clean|hash',
+    re.I,
+)
+
+
 def scoop():
     import agent as a
-    data=a.getjson('https://api.github.com/repos/ScoopInstaller/Extras/git/trees/master?recursive=1')
-    files=[row['path'] for row in data.get('tree',[]) if re.fullmatch(r'bucket/[\w.-]+\.json',row.get('path',''))]
-    # Rotate the bounded manifest sample each day so the full catalog is eventually explored.
-    if not files:return
-    start=sum(ord(c)*i for i,c in enumerate(a.DATE,1))%len(files)
-    for path in (files[start:]+files[:start])[:45]:
+    for bucket_repo in ('ScoopInstaller/Extras', 'ScoopInstaller/Main'):
         try:
-            row=read_json('https://raw.githubusercontent.com/ScoopInstaller/Extras/master/'+path)
-            if not any(t in str(row.get('description','')).lower() for t in PC_TERMS):continue
-            repo=github_repo(row.get('homepage'))
-            if repo:yield repo
-        except Exception as exc:print('SOURCE FAILED Scoop',path,str(exc)[:100],flush=True)
+            data=a.getjson(f'https://api.github.com/repos/{bucket_repo}/git/trees/master?recursive=1')
+            files=[row['path'] for row in data.get('tree',[]) if re.fullmatch(r'bucket/[\w.-]+\.json',row.get('path',''))]
+            if not files:continue
+            priority=[p for p in files if SCOOP_PRIORITY_RX.search(p)]
+            others=[p for p in files if not SCOOP_PRIORITY_RX.search(p)]
+            start=sum(ord(c)*i for i,c in enumerate(a.DATE,1))%max(len(others),1)
+            rotated=(others[start:]+others[:start])[:35] if others else []
+            for path in (priority[:45] + rotated):
+                try:
+                    row=read_json(f'https://raw.githubusercontent.com/{bucket_repo}/master/{path}')
+                    if not any(t in str(row.get('description','')).lower() for t in PC_TERMS):continue
+                    repo=github_repo(row.get('homepage')) or github_repo(row.get('url'))
+                    if not repo and isinstance(row.get('checkver'), dict):
+                        repo=github_repo(row['checkver'].get('github')) or github_repo(row['checkver'].get('url'))
+                    if repo:yield repo
+                except Exception as exc:print('SOURCE FAILED Scoop',bucket_repo,path,str(exc)[:100],flush=True)
+        except Exception as exc:print('SOURCE FAILED Scoop bucket',bucket_repo,str(exc)[:140],flush=True)
+
+
+def winget_repositories():
+    terms=('password manager','encryption','firewall','vpn','backup','disk utility','file manager','system monitor','archive')
+    for term in terms:
+        try:
+            data=read_json('https://api.winget.run/v2/packages?'+urlencode({'query':term,'take':20}))
+            for pkg in data.get('Packages',[]):
+                latest=pkg.get('Latest') or {}
+                repo=github_repo(latest.get('Homepage'))
+                if repo:yield repo
+        except Exception as exc:print('SOURCE FAILED WinGet repo',term,str(exc)[:140],flush=True)
+
+
+def _fetch_xml(url):
+    with urlopen(Request(url,headers={'User-Agent':'NEXDO-Catalog/1.0'}),timeout=15) as r:
+        return r.read()
+
+
+def chocolatey_repositories():
+    import xml.etree.ElementTree as ET
+    ns_atom='{http://www.w3.org/2005/Atom}'
+    ns_meta='{http://schemas.microsoft.com/ado/2007/08/dataservices/metadata}'
+    for tag in ('security','password','encryption','backup','utilities','file-manager'):
+        try:
+            url='https://community.chocolatey.org/api/v2/Search()?'+urlencode({
+                'searchTerm':f"'{tag}'",
+                'targetFramework':"''",
+                'includePrerelease':'false',
+                '$top':'25',
+            })
+            root=ET.fromstring(_fetch_xml(url))
+            for entry in root.findall(ns_atom+'entry'):
+                props=entry.find(ns_meta+'properties')
+                if props is None:continue
+                vals={c.tag.split('}')[-1]:(c.text or '').strip() for c in props}
+                repo=github_repo(vals.get('ProjectSourceUrl')) or github_repo(vals.get('ProjectUrl'))
+                if repo:yield repo
+        except Exception as exc:print('SOURCE FAILED Chocolatey repo',tag,str(exc)[:140],flush=True)
+
 
 def pc_repositories():
     seen=set()
-    for name,fn in [('Homebrew Casks',homebrew),('Arch AUR',aur),('Scoop Extras',scoop)]:
+    for name,fn in [
+        ('WinGet',winget_repositories),
+        ('Scoop',scoop),
+        ('Chocolatey',chocolatey_repositories),
+        ('Homebrew Casks',homebrew),
+        ('Arch AUR',aur),
+    ]:
         count=0
         for repo in run(name,fn):
             if repo.lower() in seen:continue
@@ -241,3 +303,271 @@ def wordpress_seeds():
                         yield provider,slug
             except Exception as exc:print('SOURCE FAILED WordPress',provider,term,str(exc)[:140],flush=True)
         print('SOURCE WordPress',provider,'explicit directory identities',len(seen),flush=True)
+
+
+def _verify_image_url(url):
+    p=urlparse(str(url or ''))
+    if p.scheme!='https' or not p.hostname:return False
+    for method in ('HEAD','GET'):
+        try:
+            headers={'User-Agent':'NEXDO-Catalog/1.0'}
+            if method=='GET':headers['Range']='bytes=0-63'
+            with urlopen(Request(url,headers=headers,method=method),timeout=10) as r:
+                ctype=r.headers.get('Content-Type','').lower()
+                if ctype.startswith('image/'):return True
+                if method=='HEAD':continue
+        except Exception:
+            if method=='HEAD':continue
+            return False
+    return False
+
+
+def _clean_text(raw):
+    return BeautifulSoup(str(raw or ''),'html.parser').get_text(' ',strip=True)
+
+
+def chocolatey_pc(existing):
+    """Independent Windows package catalog (Chocolatey OData v2)."""
+    import agent as a
+    import xml.etree.ElementTree as ET
+    ns_atom='{http://www.w3.org/2005/Atom}'
+    ns_meta='{http://schemas.microsoft.com/ado/2007/08/dataservices/metadata}'
+    out=[];seen=set(existing)
+    tags=('security','password','encryption','privacy','backup','utilities','system','file-manager','antivirus')
+    for tag in tags:
+        try:
+            url='https://community.chocolatey.org/api/v2/Search()?'+urlencode({
+                'searchTerm':f"'{tag}'",
+                'targetFramework':"''",
+                'includePrerelease':'false',
+                '$top':'25',
+            })
+            root=ET.fromstring(_fetch_xml(url))
+            for entry in root.findall(ns_atom+'entry'):
+                props=entry.find(ns_meta+'properties')
+                if props is None:continue
+                vals={c.tag.split('}')[-1]:(c.text or '').strip() for c in props}
+                ident=vals.get('Id') or (entry.findtext(ns_atom+'title') or '').strip()
+                name=vals.get('Title') or ident
+                slug=a.slugify(name or ident)
+                if not ident or not slug or slug in seen or 'choco:'+ident in seen:continue
+                desc=_clean_text(vals.get('Description'))
+                summary=_clean_text(vals.get('Summary')) or desc[:300]
+                if len(desc)<200 or len(summary)<30 or a.BLOCK_RE.search(name+' '+summary):continue
+                icon=vals.get('IconUrl','')
+                project=vals.get('ProjectUrl','')
+                pkg_url='https://community.chocolatey.org/packages/'+ident
+                if not project.startswith('https://') or not _verify_image_url(icon):continue
+                cat=a.category({'description':summary+' '+desc[:400],'topics':[tag]})
+                seen.update((slug,'choco:'+ident))
+                out.append(dict(
+                    id='choco:'+ident,slug=slug,name=name[:90],description=summary[:400],
+                    stars=0,last_release=(vals.get('Published') or '')[:10],last_push='',
+                    license=vals.get('LicenseUrl') or 'Publisher license',
+                    assets=['Chocolatey Windows package'],
+                    repo_url=project,release_url=pkg_url,topics=[tag],category=cat,
+                    score=66 if cat in ('Security','Utilities') else 52,
+                    trends=[],selected_date=a.DATE,source_type='chocolatey',
+                    discovery_source='Chocolatey',logo_url=icon,source_readme=desc[:4200],
+                ))
+                if len(out)>=45:return out
+        except Exception as exc:print('SOURCE FAILED Chocolatey',tag,str(exc)[:140],flush=True)
+    return out
+
+
+def winget_pc(existing):
+    """Independent Windows Package Manager catalog (WinGet)."""
+    import agent as a
+    out=[];seen=set(existing)
+    terms=('password manager','encryption','firewall','vpn','antivirus','backup','disk utility','file manager','system monitor')
+    for term in terms:
+        try:
+            data=read_json('https://api.winget.run/v2/packages?'+urlencode({'query':term,'take':20}))
+            for pkg in data.get('Packages',[]):
+                ident=str(pkg.get('Id') or '')
+                latest=pkg.get('Latest') or {}
+                name=str(latest.get('Name') or ident).strip()
+                slug=a.slugify(name or ident)
+                if not ident or not slug or slug in seen or 'winget:'+ident in seen:continue
+                desc=_clean_text(latest.get('Description'))
+                homepage=str(latest.get('Homepage') or '')
+                icon=str(pkg.get('IconUrl') or pkg.get('Logo') or '')
+                lic=str(latest.get('License') or '')
+                if not homepage.startswith('https://') or not lic or len(desc)<180 or a.BLOCK_RE.search(name+' '+desc):continue
+                if not _verify_image_url(icon):continue
+                tags=[str(t) for t in (latest.get('Tags') or []) if isinstance(t,str)]
+                cat=a.category({'description':desc,'topics':tags+[term]})
+                pkg_url='https://winget.run/pkg/'+ident.replace('.','/',1)
+                seen.update((slug,'winget:'+ident))
+                out.append(dict(
+                    id='winget:'+ident,slug=slug,name=name[:90],description=desc[:400],
+                    stars=0,last_release=str(pkg.get('UpdatedAt') or '')[:10],last_push='',
+                    license=lic[:80],assets=['WinGet Windows package'],
+                    repo_url=homepage,release_url=pkg_url,topics=tags[:12],category=cat,
+                    score=65 if cat in ('Security','Utilities') else 51,
+                    trends=[],selected_date=a.DATE,source_type='winget',
+                    discovery_source='WinGet',logo_url=icon,source_readme=desc[:4200],
+                ))
+                if len(out)>=40:return out
+        except Exception as exc:print('SOURCE FAILED WinGet',term,str(exc)[:140],flush=True)
+    return out
+
+
+def kde_pc(existing):
+    """Independent KDE desktop application catalog (apps.kde.org)."""
+    import agent as a
+    out=[];seen=set(existing)
+    for cat_path in ('utilities','system'):
+        try:
+            soup=BeautifulSoup(fetch(f'https://apps.kde.org/categories/{cat_path}/'),'html.parser')
+            links=[]
+            for link in soup.find_all('a',href=True):
+                href=link['href']
+                if href.startswith('/') and href.endswith('/') and href.count('/')==2 and not href.startswith(('/categories','/platforms')):
+                    if href not in links:links.append(href)
+            for href in links[:35]:
+                app_slug=href.strip('/')
+                slug=a.slugify(app_slug)
+                if not slug or slug in seen or 'kde:'+app_slug in seen:continue
+                try:
+                    page_url='https://apps.kde.org'+href
+                    page=BeautifulSoup(fetch(page_url),'html.parser')
+                    h1=page.find('h1')
+                    name=_clean_text(h1.get_text()) if h1 else app_slug
+                    paras=[_clean_text(p.get_text()) for p in page.select('main p') if len(_clean_text(p.get_text()))>=40]
+                    detail=' '.join(paras)
+                    if len(detail)<200 or a.BLOCK_RE.search(name+' '+detail):continue
+                    icon=''
+                    for img in page.select('img[src]'):
+                        src=img.get('src','')
+                        if src.startswith('/'):src='https://apps.kde.org'+src
+                        if ('app-icons' in src or 'icon' in src or app_slug in src) and _verify_image_url(src):
+                            icon=src;break
+                    if not icon:
+                        og=page.select_one('meta[property="og:image"]')
+                        if og and _verify_image_url(og.get('content','')):icon=og['content']
+                    if not icon:continue
+                    cat=a.category({'description':detail[:500],'topics':[cat_path,'kde']})
+                    seen.update((slug,'kde:'+app_slug))
+                    out.append(dict(
+                        id='kde:'+app_slug,slug=slug,name=name[:90],description=paras[0][:400],
+                        stars=0,last_release='',last_push='',license='GPL-2.0-or-later',
+                        assets=['KDE desktop application'],repo_url=page_url,release_url=page_url,
+                        topics=['kde',cat_path],category=cat,score=64 if cat in ('Security','Utilities') else 50,
+                        trends=[],selected_date=a.DATE,source_type='kde',
+                        discovery_source='KDE Apps',logo_url=icon,source_readme=detail[:4200],
+                    ))
+                    if len(out)>=30:return out
+                except Exception as exc:print('WARN KDE app',app_slug,str(exc)[:120],flush=True)
+        except Exception as exc:print('SOURCE FAILED KDE',cat_path,str(exc)[:140],flush=True)
+    return out
+
+
+def gnome_pc(existing):
+    """Independent GNOME desktop application catalog (apps.gnome.org + gitlab.gnome.org)."""
+    import agent as a
+    out=[];seen=set(existing)
+    for term in ('password','encrypt','backup','disk','clean','secrets','authenticator','monitor','utility'):
+        try:
+            rows=read_json('https://gitlab.gnome.org/api/v4/groups/GNOME/projects?'+urlencode({'include_subgroups':'true','search':term,'order_by':'star_count','per_page':20}))
+            for r in rows:
+                name=_clean_text(r.get('name'))
+                slug=a.slugify(name)
+                gid=str(r.get('id') or '')
+                if not slug or not gid or slug in seen or 'gnome:'+gid in seen:continue
+                desc=_clean_text(r.get('description'))
+                web=str(r.get('web_url') or '')
+                icon=str(r.get('avatar_url') or '')
+                if len(desc)<40 or not web.startswith('https://gitlab.gnome.org/') or a.BLOCK_RE.search(name+' '+desc):continue
+                if not _verify_image_url(icon):continue
+                readme=''
+                try:
+                    branch=r.get('default_branch') or 'main'
+                    for fname in ('README.md','README','README.rst'):
+                        try:
+                            raw=fetch(f'{web}/-/raw/{branch}/{fname}')
+                            readme=_clean_text(raw.decode('utf-8','replace'))
+                            if len(readme)>=200:break
+                        except Exception:continue
+                except Exception:pass
+                full_readme=(desc+' '+readme).strip()
+                if len(full_readme)<200:continue
+                cat=a.category({'description':desc+' '+full_readme[:400],'topics':['gnome',term]})
+                seen.update((slug,'gnome:'+gid))
+                out.append(dict(
+                    id='gnome:'+gid,slug=slug,name=name[:90],description=desc[:400],
+                    stars=int(r.get('star_count') or 0),last_release='',last_push='',
+                    license='GPL-3.0-or-later',assets=['GNOME desktop application'],
+                    repo_url=web,release_url=web,topics=['gnome',term],category=cat,
+                    score=63 if cat in ('Security','Utilities') else 49,
+                    trends=[],selected_date=a.DATE,source_type='gnome',
+                    discovery_source='GNOME',logo_url=icon,source_readme=full_readme[:4200],
+                ))
+                if len(out)>=25:return out
+        except Exception as exc:print('SOURCE FAILED GNOME',term,str(exc)[:140],flush=True)
+    return out
+
+
+def fosshub_pc(existing):
+    """Independent FossHub PC software catalog (Security & Utilities)."""
+    import agent as a
+    out=[];seen=set(existing)
+    for page_name in ('Security.html','System-Utilities.html','File-Management.html','Backup-and-Recovery.html'):
+        try:
+            soup=BeautifulSoup(fetch('https://www.fosshub.com/'+page_name),'html.parser')
+            links=[]
+            for link in soup.find_all('a',href=True):
+                href=link['href']
+                if href.endswith('.html') and '/' not in href.strip('/') and href.strip('/') not in ('categories.html','about.html','contact.html','index.html',page_name):
+                    if href not in links:links.append(href)
+            for href in links[:20]:
+                app_slug=href.strip('/').removesuffix('.html')
+                slug=a.slugify(app_slug)
+                if not slug or slug in seen or 'fosshub:'+app_slug in seen:continue
+                try:
+                    url='https://www.fosshub.com/'+href.lstrip('/')
+                    detail_soup=BeautifulSoup(fetch(url),'html.parser')
+                    h1=detail_soup.find('h1')
+                    name=_clean_text(h1.get_text()) if h1 else app_slug.replace('-',' ')
+                    paras=[_clean_text(p.get_text()) for p in detail_soup.select('main p, .software-description p, article p') if len(_clean_text(p.get_text()))>=40]
+                    detail=' '.join(paras)
+                    if len(detail)<200 or a.BLOCK_RE.search(name+' '+detail):continue
+                    og=detail_soup.select_one('meta[property="og:image"]')
+                    icon=og.get('content','') if og else ''
+                    if not _verify_image_url(icon):continue
+                    cat='Security' if page_name=='Security.html' else 'Utilities'
+                    seen.update((slug,'fosshub:'+app_slug))
+                    out.append(dict(
+                        id='fosshub:'+app_slug,slug=slug,name=name[:90],description=paras[0][:400],
+                        stars=0,last_release='',last_push='',license='Freeware / Open Source',
+                        assets=['Windows / Desktop installer'],repo_url=url,release_url=url,
+                        topics=[page_name.removesuffix('.html').lower()],category=cat,
+                        score=64,trends=[],selected_date=a.DATE,source_type='fosshub',
+                        discovery_source='FossHub',logo_url=icon,source_readme=detail[:4200],
+                    ))
+                    if len(out)>=25:return out
+                except Exception as exc:print('WARN FossHub item',app_slug,str(exc)[:120],flush=True)
+        except Exception as exc:print('SOURCE FAILED FossHub',page_name,str(exc)[:140],flush=True)
+    return out
+
+
+def independent_pc_catalogs(existing):
+    """Run independent verified PC catalogs with automatic provider failover."""
+    from category_sources import flathub_pc,snapcraft_pc
+    out=[];seen=set(existing)
+    providers=[
+        ('Flathub',flathub_pc),
+        ('Snapcraft',snapcraft_pc),
+        ('Chocolatey',chocolatey_pc),
+        ('WinGet',winget_pc),
+        ('KDE Apps',kde_pc),
+        ('GNOME',gnome_pc),
+        ('FossHub',fosshub_pc),
+    ]
+    for name,fn in providers:
+        rows=run(name,lambda:fn(seen))
+        for r in rows:
+            if r['slug'] in seen:continue
+            seen.add(r['slug'])
+            out.append(r)
+    return out

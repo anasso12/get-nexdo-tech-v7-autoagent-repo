@@ -15,7 +15,7 @@ html.nexdo-ui-pending :is(#toolsGrid,#v-grid,.nexdo-category-shell,.metrics){vis
 html.nexdo-ui-pending body.nexdo-home-sliders main .hero ~ :not(.nexdo-platform-marquee){visibility:hidden!important}
 html.nexdo-ui-pending .nexdo-detail-layout .detail-aside{visibility:hidden!important}
 @media(prefers-reduced-motion:reduce){html.nexdo-ui-pending *{animation-play-state:paused!important}}"""
-def run():
+def run(paths=None):
     search=(ASSETS/'catalog-search.js').read_text(encoding='utf-8')
     if 'export function mountCatalogSearch(' not in search:raise RuntimeError('Catalog search export changed')
     search=search.replace('export function mountCatalogSearch(','function mountCatalogSearch(',1)
@@ -31,7 +31,8 @@ def run():
         if stale.name!=name:stale.unlink()
     (ASSETS/name).write_text(bundle,encoding='utf-8')
     changed=total=0
-    for path in sorted(SITE.rglob('*.html')):
+    targets=sorted(paths) if paths is not None else sorted(SITE.rglob('*.html'))
+    for idx,path in enumerate(targets,1):
         old=path.read_text(encoding='utf-8')
         soup=BeautifulSoup(old,'html.parser')
         if not soup.head or not soup.select_one('.header :is(.nav,.v-head)'):continue
@@ -57,9 +58,14 @@ def run():
         # Install the visibility rule and theme before any external stylesheet or script.
         # No late stylesheet may reveal legacy navigation while the bundle is pending.
         theme.extract()
+        legal_init=soup.head.select_one('script[src="/assets/legal-page-init.js"]')
+        if legal_init:
+            legal_init.extract()
         soup.head.insert(0,style)
         soup.head.insert(1,theme)
         soup.head.insert(2,boot)
+        if legal_init:
+            soup.head.insert(3,legal_init)
         # Filters must initialize on the original cards before the UI transforms
         # them; deferred scripts execute in document order, but fetch in parallel.
         for script in list(soup.select('script[src]')):
@@ -72,6 +78,17 @@ def run():
         soup.head.append(script)
         new=str(soup)
         if old!=new:path.write_text(new,encoding='utf-8');changed+=1
-    print(f'FIRST PAINT: {changed}/{total} pages; {name}; {len(bundle.encode())} bytes; ordered deferred UI')
+        if idx % 500 == 0 or idx == len(targets):
+            print(f'FIRST PAINT PROGRESS: {idx}/{len(targets)}',flush=True)
+    print(f'FIRST PAINT: {changed}/{total} pages; {name}; {len(bundle.encode())} bytes; ordered deferred UI',flush=True)
     assert total>0
-if __name__=='__main__':run()
+if __name__=='__main__':
+    import argparse
+    ap=argparse.ArgumentParser()
+    ap.add_argument('--only-policies',action='store_true')
+    args=ap.parse_args()
+    if args.only_policies:
+        from site_policies import policy_files
+        run(paths=policy_files())
+    else:
+        run()

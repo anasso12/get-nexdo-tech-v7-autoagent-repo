@@ -3,26 +3,41 @@
 import json
 from pathlib import Path
 from canonical_aliases import HTML_ALIASES
+from public_urls import RedirectBuildResult, validate as validate_redirect_map
 
 ROOT = Path(__file__).resolve().parents[1]
+
 
 def validate(cfg, root=ROOT):
     assert cfg.get('name') == 'nexdo', 'Refusing to deploy to another Worker'
     assert cfg.get('workers_dev') is False, 'Public routing is managed in dashboard'
-    assert not any(key in cfg for key in ('route','routes','env')), 'Unexpected route or environment override'
-    assert cfg.get('main') == 'worker/canonical-redirects.mjs', 'Only the approved canonical redirect handler may run'
+    assert not any(key in cfg for key in ('route', 'routes', 'env')), 'Unexpected route or environment override'
+    assert cfg.get('main') == 'worker/redirects.mjs', 'Only the approved scalable redirect handler may run'
     assets = cfg.get('assets', {})
     assert assets.get('directory') == './site', 'Unexpected asset directory'
     assert assets.get('binding') == 'ASSETS', 'Missing approved asset binding'
     assert assets.get('html_handling') == 'auto-trailing-slash', 'Unexpected HTML routing'
     assert assets.get('not_found_handling') == '404-page', 'Missing genuine 404 handling'
     assert assets.get('run_worker_first') == HTML_ALIASES, 'Worker execution must remain restricted to approved aliases'
-    for path in ('worker/canonical-redirects.mjs','worker/canonical-aliases.mjs','site/index.html','site/sitemap.xml'):
-        assert (root/path).is_file(), 'Missing required file: '+path
+    for path in ('worker/redirects.mjs', 'worker/redirect-map.json', 'site/index.html', 'site/sitemap.xml'):
+        assert (root / path).is_file(), 'Missing required file: ' + path
     for alias in HTML_ALIASES:
-        assert (root/'site'/alias.lstrip('/')).is_file(), 'Missing HTML alias: '+alias
+        assert (root / 'site' / alias.lstrip('/')).is_file(), 'Missing HTML alias: ' + alias
+    raw_map = json.loads((root / 'worker/redirect-map.json').read_text(encoding='utf-8'))
+    assert isinstance(raw_map, dict) and len(raw_map) > 0, 'Redirect map must be a non-empty JSON object'
+    problems = validate_redirect_map(
+        RedirectBuildResult(
+            mapping=raw_map,
+            source_rules=len(raw_map),
+            collapsed_loops=0,
+            dropped_self=0,
+            dropped_slash_variants=0,
+        )
+    )
+    assert not problems, 'Invalid redirect map: ' + '; '.join(problems[:5])
     return True
 
+
 if __name__ == '__main__':
-    validate(json.loads((ROOT/'wrangler.jsonc').read_text()))
-    print('Worker preflight PASS: nexdo, approved handler, exactly five aliases, asset fallback, no route overrides.')
+    validate(json.loads((ROOT / 'wrangler.jsonc').read_text(encoding='utf-8')))
+    print('Worker preflight PASS: nexdo, worker/redirects.mjs, scalable redirect-map.json, five aliases, asset fallback, no route overrides.')

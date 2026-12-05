@@ -8,7 +8,7 @@ Verified listings are curated in five categories, up to ten per category per cal
 import argparse
 import base64
 from datetime import datetime, timedelta, timezone
-from zoneinfo import ZoneInfo
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 import html
 import json
 import math
@@ -28,7 +28,10 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / 'site'
 STATE = ROOT / 'auto_agent' / 'state'
 BASE = 'https://nexdo.tech'
-TIMEZONE = ZoneInfo('Africa/Casablanca')
+try:
+    TIMEZONE = ZoneInfo('Africa/Casablanca')
+except ZoneInfoNotFoundError:
+    TIMEZONE = timezone(timedelta(hours=1))
 DATE = datetime.now(TIMEZONE).date().isoformat()
 MODEL = os.environ.get('GEMINI_MODEL', 'gemini-3.1-flash-lite')
 USER_AGENT = 'GET-NEXDO-Discovery/1.0 (site catalog research; public API client)'
@@ -95,11 +98,11 @@ def known_slugs():
 
 def category(repo):
     s=(repo.get('description','')+' '+' '.join(repo.get('topics',[]))).lower()
-    if re.search('security|privacy|encrypt|vpn|password|firewall',s):return 'Security'
+    if re.search(r'\b(security|privacy|encrypt\w*|vpn|password|firewall|antivirus|2fa|totp|gpg|pgp|keepass|keypass|yubikey|sandbox|hardening|audit|intrusion|malware|adblock)\b',s):return 'Security'
     if re.search(r'\b(note[- ]taking|notes app|todo|to-do|task management|task manager|pomodoro|time tracking|calendar|personal knowledge|mind map|office suite)\b',s):return 'Productivity'
-    if re.search('editor|drawing|animation|video|audio|music|photo|design|graphics|screen recorder',s):return 'Creative'
-    if re.search('ide|developer|terminal|coding|code editor|programming|git client|api client|database client',s):return 'Developer'
-    if re.search('organize|notes|knowledge|task|workspace|productiv|calendar|markdown',s):return 'Productivity'
+    if re.search(r'editor|drawing|animation|video|audio|music|photo|design|graphics|screen recorder',s):return 'Creative'
+    if re.search(r'ide|developer|terminal|coding|code editor|programming|git client|api client|database client',s):return 'Developer'
+    if re.search(r'organize|notes|knowledge|task|workspace|productiv|calendar|markdown',s):return 'Productivity'
     return 'Utilities'
 
 def match_trends(name,trends):
@@ -188,13 +191,11 @@ def discover():
                 'score':round(score,3),'trends':hits, 'selected_date':DATE,'discovery_source':provider,'default_branch':r.get('default_branch','main')})
             if all(sum(x['category']==cat for x in candidates)>=DAILY_PER_CATEGORY*4 for cat in CATS):break
         if all(sum(x['category']==cat for x in candidates)>=DAILY_PER_CATEGORY*4 for cat in CATS):break
-    from category_sources import flathub_pc,snapcraft_pc
+    from source_discovery import independent_pc_catalogs
     if any(sum(x['category']==cat for x in candidates)<DAILY_PER_CATEGORY*4 for cat in CATS):
-        candidates.extend(flathub_pc(existing|{x['slug'] for x in candidates}))
-    if any(sum(x['category']==cat for x in candidates)<DAILY_PER_CATEGORY*4 for cat in CATS):
-        candidates.extend(snapcraft_pc(existing|{x['slug'] for x in candidates}))
-    candidates.sort(key=lambda x:-x['score'])
-    return candidates, {'rss_items':len(trends),'checked_on':DATE,'source':'Google Trends RSS / GitHub / Homebrew / AUR / Flathub / Snap Store'}
+        candidates.extend(independent_pc_catalogs(existing|{x['slug'] for x in candidates}))
+    candidates.sort(key=lambda x:(-(1 if x.get('category') in ('Security','Utilities') else 0),-x['score']))
+    return candidates, {'rss_items':len(trends),'checked_on':DATE,'source':'Google Trends RSS / GitHub / WinGet / Scoop / Chocolatey / Homebrew / AUR / Flathub / Snap Store / KDE / GNOME / FossHub'}
 
 def gemini(prompt,max_tokens=7000):
     key=os.environ.get('GEMINI_API_KEY')
@@ -275,6 +276,21 @@ def fetch_readme(c):
     except Exception as e:
         print('WARN no README for '+c['id']+': '+str(e)[:100]);return ''
 
+def _probe_image(url):
+    for method in ('HEAD','GET'):
+        try:
+            headers={'User-Agent':USER_AGENT}
+            if method=='GET':headers['Range']='bytes=0-63'
+            req=urllib.request.Request(url,headers=headers,method=method)
+            with urllib.request.urlopen(req,timeout=12) as response:
+                if response.headers.get('Content-Type','').lower().startswith('image/'):
+                    return True
+        except Exception as e:
+            if method=='GET':
+                print('WARN brand asset',url,str(e)[:100],file=sys.stderr)
+    return False
+
+
 def official_readme_brand_art(c):
     """Select an actual app logo from the verified publisher's own README.
 
@@ -307,16 +323,10 @@ def official_readme_brand_art(c):
             if not (host in ('raw.githubusercontent.com','github.com','user-images.githubusercontent.com')
                     or host.endswith('.githubusercontent.com')):
                 continue
-            if not re.search(r'\.(png|jpe?g|webp)(?:\?|$)',url,re.I):
+            if not re.search(r'\.(png|jpe?g|webp|svg)(?:\?|$)',url,re.I):
                 continue
-            try:
-                req=urllib.request.Request(url,headers={'User-Agent':USER_AGENT},method='HEAD')
-                with urllib.request.urlopen(req,timeout=12) as response:
-                    if not response.headers.get('Content-Type','').lower().startswith('image/'):
-                        continue
+            if _probe_image(url):
                 return url
-            except Exception as e:
-                print('WARN brand asset',c['id'],str(e)[:100],file=sys.stderr)
     except Exception as e:
         print('WARN brand artwork lookup',c['id'],str(e)[:120],file=sys.stderr)
     return None
@@ -335,16 +345,14 @@ def repository_brand_art(c):
             if item.get('type')!='blob':continue
             stem=re.sub(r'[^a-z0-9]','',name.rsplit('.',1)[0])
             standard=re.fullmatch(r'(?:app[-_]?icon|icon|logo|app[-_]?logo|application[-_]?icon)(?:[-_](?:16|32|48|64|128|256|512|1024|light|dark))?\.(?:png|jpe?g|webp|svg)',name)
-            named=bool(brand and len(brand)>=4 and stem in (brand,brand+'logo',brand+'icon','logo'+brand,'icon'+brand) and re.fullmatch(r'.+\.(?:png|jpe?g|webp|svg)',name) and re.search(r'(?:^|/)(?:assets?|resources?|icons?|images?|branding|public)(?:/|$)',p,re.I))
+            named=bool(brand and len(brand)>=4 and stem in (brand,brand+'logo',brand+'icon','logo'+brand,'icon'+brand) and re.fullmatch(r'.+\.(?:png|jpe?g|webp|svg)',name) and re.search(r'(?:^|/)(?:assets?|resources?|icons?|images?|branding|public|build|src-tauri/icons|data/icons|share/icons|packaging|desktop|res|img|static|artwork)(?:/|$)',p,re.I))
             if not (standard or named):continue
             if re.search(r'(?:^|/)(?:node_modules|vendor|test[s]?|examples?|third.party|docs/examples|dependencies)(?:/|$)',p,re.I):continue
             options.append(p)
         for p in sorted(options,key=lambda p:(not bool(re.search(r'app[-_]?icon|app[-_]?logo',p,re.I)),len(p)))[:5]:
             url='https://raw.githubusercontent.com/'+c['id']+'/'+urllib.parse.quote(branch,safe='')+'/'+urllib.parse.quote(p,safe='/')
-            try:
-                with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':USER_AGENT},method='HEAD'),timeout=12) as r:
-                    if r.headers.get('Content-Type','').lower().startswith('image/'):return url
-            except Exception as e:print('WARN repository logo',c['id'],str(e)[:100],file=sys.stderr)
+            if _probe_image(url):
+                return url
     except Exception as e:print('WARN repository logo search',c['id'],str(e)[:120],file=sys.stderr)
     return None
 
@@ -547,11 +555,26 @@ def quality_gate(c):
             raise RuntimeError(f'QA: Missing sitemap detail URL {loc}')
     return True
 
+CATALOG_HOSTS={
+    'flathub':('flathub.org',),
+    'snapcraft':('snapcraft.io',),
+    'chocolatey':('community.chocolatey.org',),
+    'winget':('winget.run',),
+    'kde':('apps.kde.org',),
+    'gnome':('apps.gnome.org','gitlab.gnome.org'),
+    'fosshub':('www.fosshub.com','fosshub.com'),
+}
+
+
 def publish(c):
-    if c.get('source_type') in ('flathub','snapcraft'):
-        expected={'flathub':'flathub.org','snapcraft':'snapcraft.io'}[c['source_type']]
-        if urllib.parse.urlparse(c['release_url']).hostname!=expected or not c.get('source_readme'):raise RuntimeError('Official store provenance missing')
+    st=c.get('source_type')
+    if st in CATALOG_HOSTS:
+        host=urllib.parse.urlparse(c['release_url']).hostname
+        if host not in CATALOG_HOSTS[st] or not c.get('source_readme'):
+            raise RuntimeError('Official store provenance missing')
         logo=c.get('logo_url')
+        if logo and not _probe_image(logo):
+            logo=None
     else:
         if not guard_url(c['release_url']):raise RuntimeError('Publisher release URL not verified')
         logo=official_readme_brand_art(c) or repository_brand_art(c)
@@ -572,10 +595,49 @@ def publish(c):
     quality_gate(c)
     return c
 
+def _merge_discovery(state, date_str):
+    candidates, signals = discover()
+    print('Discovery candidate count:', len(candidates), 'Trends RSS items:', signals['rss_items'], flush=True)
+    if not candidates:
+        raise RuntimeError('No qualifying desktop apps. Publishing zero rather than fabricating trends.')
+    chosen = rank_with_gemini(candidates)
+    prior = json.loads(state.read_text(encoding='utf-8')) if state.exists() else {}
+    merged = {x['slug']: x for x in prior.get('queue', [])}
+    published = set(prior.get('published', []))
+    merged.update({x['slug']: x for x in chosen if x['slug'] not in published})
+    document = {
+        'date': date_str,
+        'sources': signals,
+        'queue': list(merged.values()),
+        'published': prior.get('published', []),
+        'failures': prior.get('failures', {}),
+        'attempts': prior.get('attempts', {}),
+        'target_per_category': DAILY_PER_CATEGORY,
+        'available_by_category': {cat: sum(x['category'] == cat for x in merged.values()) for cat in CATS},
+    }
+    state.write_text(json.dumps(document, ensure_ascii=False, indent=2), encoding='utf-8')
+    return document, len(chosen)
+
+
+def _eligible(c, already, totals, failed, attempts):
+    slug = c['slug']
+    reason = failed.get(slug, '')
+    if slug in already or totals.get(c['category'], 0) >= DAILY_PER_CATEGORY:
+        return False
+    # Retry historical README-only logo misses with expanded logo/repo matching.
+    retry_logo = reason.startswith('No verified app logo') and attempts.get(slug, 0) < 3
+    if reason and not retry_logo and attempts.get(slug, 0) >= 2:
+        return False
+    if slug in known_slugs():
+        return False
+    return True
+
+
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--mode',choices=('discover','publish','test-fixture'),required=True)
     ap.add_argument('--date',default=DATE)
+    ap.add_argument('--batch',type=int,default=1,help='Max apps to publish in this run')
     args=ap.parse_args();STATE.mkdir(parents=True,exist_ok=True)
     state=STATE/(args.date+'.json')
     if args.mode=='test-fixture':
@@ -594,49 +656,59 @@ def main():
         print('TEST-FIXTURE (NOT LIVE): created sample detail + cards + sitemap + latest pages');return
     if args.mode=='discover':
         # Refill today's queue without resetting previously published items.
-        candidates,signals=discover()
-        print('Discovery candidate count:',len(candidates),'Trends RSS items:',signals['rss_items'])
-        if not candidates:raise RuntimeError('No qualifying desktop apps. Publishing zero rather than fabricating trends.')
-        chosen=rank_with_gemini(candidates)
-        prior=json.loads(state.read_text()) if state.exists() else {}
-        merged={x['slug']:x for x in prior.get('queue',[])}
-        # Preserve the category and identity of already published rows during refill.
-        published=set(prior.get('published',[]))
-        merged.update({x['slug']:x for x in chosen if x['slug'] not in published})
-        document={'date':args.date,'sources':signals,'queue':list(merged.values()),'published':prior.get('published',[]),'failures':prior.get('failures',{}),'attempts':prior.get('attempts',{}),'target_per_category':DAILY_PER_CATEGORY,'available_by_category':{cat:sum(x['category']==cat for x in merged.values()) for cat in CATS}}
-        state.write_text(json.dumps(document,ensure_ascii=False,indent=2),encoding='utf8')
-        print('Queued',len(chosen),'evidence-backed candidate apps')
+        _, queued_count = _merge_discovery(state, args.date)
+        print('Queued',queued_count,'evidence-backed candidate apps')
         return
     if not state.exists():
-        print('No discovery queue yet; safe no-op');return
-    document=json.loads(state.read_text());already=set(document.get('published',[]))
+        print('No discovery queue yet; auto-discovering initial queue for', args.date, flush=True)
+        _merge_discovery(state, args.date)
+    document=json.loads(state.read_text(encoding='utf-8'));already=set(document.get('published',[]))
     failed=document.setdefault('failures',{})
     attempts=document.setdefault('attempts',{})
     totals={cat:sum(x['slug'] in already and x['category']==cat for x in document['queue']) for cat in CATS}
-    for c in document['queue']:
-        slug=c['slug'];reason=failed.get(slug,'')
-        if slug in already or totals.get(c['category'],0)>=DAILY_PER_CATEGORY:continue
-        # Retry old README-only failures after expanded official-logo discovery.
-        retry_logo=reason.startswith('No verified app logo') and c.get('category')=='Productivity' and attempts.get(slug,0)<3
-        if reason and not retry_logo and reason!='No verified app logo in publisher README' and attempts.get(slug,0)>=2:continue
+    # Auto-refill exhausted queues for categories still below daily quota.
+    deficient_cats=[cat for cat in CATS if totals.get(cat,0)<DAILY_PER_CATEGORY]
+    if deficient_cats and not any(_eligible(c, already, totals, failed, attempts) and c['category'] in deficient_cats for c in document['queue']):
+        print('Queue exhausted for', ', '.join(deficient_cats), '— refilling from independent discovery sources', flush=True)
+        try:
+            document, _ = _merge_discovery(state, args.date)
+            already=set(document.get('published',[]))
+            failed=document.setdefault('failures',{})
+            attempts=document.setdefault('attempts',{})
+            totals={cat:sum(x['slug'] in already and x['category']==cat for x in document['queue']) for cat in CATS}
+        except Exception as exc:
+            print('WARN queue refill failed:', str(exc)[:180], file=sys.stderr)
+    published_now=0
+    # Prioritize deficient categories (Security/Utilities first) while keeping score order.
+    ordered_queue=sorted(
+        document['queue'],
+        key=lambda c: (-(1 if totals.get(c['category'],0)<DAILY_PER_CATEGORY and c['category'] in ('Security','Utilities') else 0), -float(c.get('score',0)))
+    )
+    for c in ordered_queue:
+        if published_now >= max(1, args.batch):
+            break
+        slug=c['slug']
+        if not _eligible(c, already, totals, failed, attempts):
+            continue
         attempts[slug]=attempts.get(slug,0)+1
-        if c['slug'] in known_slugs():
-            print('Skipping pre-existing listing:',c['slug']);continue
         try:
             publish(c)
         except Exception as e:
             msg=str(e)[:180]
-            print('ERROR publishing '+c['slug']+': '+msg,file=sys.stderr)
+            print('ERROR publishing '+c['slug']+': '+msg,file=sys.stderr,flush=True)
             failed[c['slug']]=msg
             state.write_text(json.dumps(document,ensure_ascii=False,indent=2),encoding='utf8')
             if any(code in msg for code in ('429','401','403','quota','GEMINI_API_KEY')):
                 raise  # Retriable credential/quota blocker: stop batch safely.
             continue # Skip an ineligible app and keep looking; never fabricate a screenshot.
         document['published'].append(c['slug'])
+        already.add(c['slug'])
+        totals[c['category']]=totals.get(c['category'],0)+1
         failed.pop(c['slug'],None)
-        print('Published:',c['name'],'in en/fr/ar')
-        break
-    else: print('No remaining eligible candidates for today')
+        published_now+=1
+        print('Published:',c['name'],'in en/fr/ar',flush=True)
+    if published_now == 0:
+        print('No remaining eligible candidates for today',flush=True)
     state.write_text(json.dumps(document,ensure_ascii=False,indent=2),encoding='utf8')
 
 if __name__=='__main__':main()

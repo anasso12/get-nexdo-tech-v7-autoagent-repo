@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
 """Account for actual canonical listings, all quotas and recorded blockers."""
 from collections import Counter
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 import json,os,sys
 from pathlib import Path
-from zoneinfo import ZoneInfo
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 ROOT=Path(__file__).resolve().parents[1];STATE=ROOT/'auto_agent/state'
-DAY=os.getenv('REPORT_DAY') or datetime.now(ZoneInfo('Africa/Casablanca')).date().isoformat()
+try:
+    _TZ=ZoneInfo('Africa/Casablanca')
+except ZoneInfoNotFoundError:
+    _TZ=timezone(timedelta(hours=1))
+DAY=os.getenv('REPORT_DAY') or datetime.now(_TZ).date().isoformat()
 CATS=('Security','Productivity','Creative','Utilities','Developer')
 def load(name,default):
     p=STATE/name

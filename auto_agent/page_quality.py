@@ -76,14 +76,15 @@ def enhance(p):
     new=str(s)
     if new!=old:p.write_text(new,encoding='utf-8');return True
     return False
-def run():
-    pages=[p for p in SITE.rglob('*.html') if p.name!='locker.html']
+def run(paths=None, skip_catalog=False):
+    pages=[p for p in (paths if paths is not None else SITE.rglob('*.html')) if p.name!='locker.html']
     changed=sum(enhance(p) for p in pages)
-    from hero_motion import render as render_hero
-    render_hero()
-    from catalog_reviews import run as enrich_catalog
-    enrich_catalog()
-    from catalog_filters import run as build_filters
-    build_filters()
-    print(f'PAGE QUALITY: {changed}/{len(pages)} pages; localized static guides and first-paint CSS')
+    if not skip_catalog:
+        from hero_motion import render as render_hero
+        render_hero()
+        from catalog_reviews import run as enrich_catalog
+        enrich_catalog()
+        from catalog_filters import run as build_filters
+        build_filters()
+    print(f'PAGE QUALITY: {changed}/{len(pages)} pages; localized static guides and first-paint CSS',flush=True)
 if __name__=='__main__':run()

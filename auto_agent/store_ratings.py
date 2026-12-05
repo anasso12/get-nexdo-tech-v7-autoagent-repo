@@ -82,8 +82,8 @@ def refresh_extra(rows,items,now):
         except Exception as exc:
             print('WARN rating source',slot,type(exc).__name__,flush=True)
             return slot,None
-    pending=[slot for slot in slots if not fresh(slot)]
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    pending=[slot for slot in slots if not fresh(slot)][:60]
+    with ThreadPoolExecutor(max_workers=8) as pool:
         for slot,rating in pool.map(fetch,pending):
             if rating:items[slot]=rating
     ratings={key:items[kind+':'+ident] for key,(kind,ident) in identities.items() if kind+':'+ident in items}

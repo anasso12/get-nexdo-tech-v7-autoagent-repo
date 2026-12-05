@@ -866,17 +866,17 @@ html[dir="rtl"] .nexdo-new-badge{letter-spacing:0}
 .nexdo-policy-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px 24px;border-top:1px solid var(--line,#8884);margin-top:36px;padding-top:24px}
 .nexdo-policy-links h2{grid-column:1/-1}.nexdo-policy-links a{color:var(--accent);padding-block:8px;text-decoration:underline;text-underline-offset:4px}
 
-/* V55: readable policy hub, responsive and theme-aware */
-.nexdo-policy{max-width:1120px!important;padding-block:clamp(24px,5vw,60px)!important;display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,280px);gap:24px 36px;align-items:start}
-.nexdo-policy-intro{grid-column:1/-1;border-bottom:1px solid var(--line,#8884);margin:0!important;padding:clamp(24px,5vw,52px) 0!important}
-.nexdo-policy-intro h1{max-width:24ch;line-height:1.15;margin:0 0 12px}
-.nexdo-policy-content{min-width:0;max-width:76ch;padding:clamp(16px,3vw,32px);border:1px solid var(--line,#8884);border-radius:16px;background:var(--surface,var(--bg));line-height:1.85}
+/* V55: readable policy hub, single-column responsive and theme-aware */
+.nexdo-policy{max-width:1120px!important;padding-block:clamp(24px,5vw,60px)!important;display:flex;flex-direction:column;gap:24px;align-items:stretch}
+.nexdo-policy-intro{border-bottom:0;margin:0!important;padding:clamp(18px,4vw,42px) 0 0!important}
+.nexdo-policy-intro h1{max-width:100%;line-height:1.15;margin:0 0 12px}
+.nexdo-policy-content{min-width:0;max-width:100%;padding:0;border:0;border-radius:0;background:transparent;line-height:1.75}
 .nexdo-policy-content h2{margin:0 0 12px}.nexdo-policy-content p{color:var(--ink);margin:0 0 18px;overflow-wrap:anywhere}
-.nexdo-policy-section{border-top:1px solid var(--line,#8884);padding-top:24px;margin-top:24px}
-.nexdo-policy-links{display:flex!important;flex-direction:column;gap:4px!important;margin:0!important;padding:20px!important;border:1px solid var(--line,#8884);border-radius:16px;min-width:0}
+.nexdo-policy-section{border-top:0;padding-top:18px;margin-top:18px}
+.nexdo-policy-links{display:flex!important;flex-direction:column;gap:6px!important;margin:0!important;padding:0!important;border:0;border-radius:0;min-width:0}
 .nexdo-policy-links a,.nexdo-policy-content a{color:var(--accent);overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:4px}
-.nexdo-policy-actions{border-top:1px solid var(--line,#8884);padding-top:20px;margin-top:24px}.nexdo-policy-email a{font-weight:700}
-@media(max-width:760px){.nexdo-policy{grid-template-columns:minmax(0,1fr);gap:18px}.nexdo-policy-intro{padding:20px 0!important}.nexdo-policy-content,.nexdo-policy-links{padding:18px!important}}
+.nexdo-policy-actions{border-top:0;padding-top:16px;margin-top:16px}.nexdo-policy-email a{font-weight:700}
+@media(max-width:760px){.nexdo-policy{gap:18px}.nexdo-policy-intro{padding:16px 0 0!important}}
 
 /* Source-backed review layout */
 .nexdo-editorial-review{padding:clamp(16px,3vw,28px);border:1px solid var(--line,#8884);border-radius:14px;overflow-wrap:anywhere}.nexdo-editorial-review h3{margin-top:18px;color:var(--ink)}.nexdo-editorial-review p:last-child{font-size:.9rem;color:var(--muted)}.nexdo-source-review-link{display:block;margin:10px 0;color:var(--accent);text-decoration:underline;text-underline-offset:3px}.detail-aside [data-nexdo-source-review] .nexdo-app-rating{justify-content:flex-start;text-align:start}
@@ -913,8 +913,206 @@ html body .hero.nexdo-motion-hero [data-hero-title] .nexdo-hero-caret::after{con
 html body main .toolbar[data-nexdo-home-toolbar],html body main .v-toolbox[data-nexdo-home-toolbar]{display:none!important;margin:0!important;padding:0!important;min-height:0!important}
 
 /* NEXDO: single-column editorial and legal sections, all locales and themes. */
-html body main:is(.nexdo-policy,.legal){display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:clamp(20px,3vw,36px)!important}
-html body main:is(.nexdo-policy,.legal)>*{box-sizing:border-box;min-width:0!important;width:100%!important;max-width:100%!important;grid-column:1/-1!important;align-self:stretch!important}
-html body main:is(.nexdo-policy,.legal) :is(.nexdo-policy-content,.nexdo-policy-links,.nexdo-policy-section,.nexdo-policy-actions){width:100%!important;max-width:100%!important;min-width:0!important;background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding-inline:0!important;overflow-wrap:anywhere}
-html body main:is(.nexdo-policy,.legal) .nexdo-policy-links{display:flex!important;flex-direction:column!important;align-items:stretch!important}
-html body main:is(.nexdo-policy,.legal) .nexdo-policy-intro{border:0!important}
+html[data-legal-page] body,
+html body main:is(.nexdo-policy,.legal){overflow-x:clip}
+
+html[data-legal-page]{
+ --legal-fg:var(--ink,#16181d);
+ --legal-muted:var(--muted,#4b5563);
+ --legal-rule:var(--line,#e2e8f0);
+ --legal-link:var(--accent,#1765ed);
+}
+html[data-legal-page][data-theme="dark"]{
+ --legal-fg:var(--ink,#f1f5f9);
+ --legal-muted:var(--muted,#a2a8b4);
+ --legal-rule:var(--line,#2a2e37);
+ --legal-link:var(--accent,#eab94f);
+}
+@media(prefers-color-scheme:dark){
+ html[data-legal-page]:not([data-theme="light"]){
+  --legal-fg:var(--ink,#f1f5f9);
+  --legal-muted:var(--muted,#a2a8b4);
+  --legal-rule:var(--line,#2a2e37);
+  --legal-link:var(--accent,#eab94f);
+ }
+}
+
+html[data-legal-page] main:is(.nexdo-policy,.legal),
+html body main:is(.nexdo-policy,.legal){
+ display:flex!important;
+ flex-direction:column!important;
+ align-items:stretch!important;
+ gap:clamp(20px,3vw,32px)!important;
+ width:min(1120px,calc(100% - 32px))!important;
+ max-width:1120px!important;
+ margin-inline:auto!important;
+ padding-inline:0!important;
+ padding-block:clamp(24px,4vw,52px)!important;
+ border-top:0!important;
+ float:none!important;
+}
+
+html[data-legal-page] main > *,
+html body main:is(.nexdo-policy,.legal) > *{
+ display:block!important;
+ box-sizing:border-box;
+ float:none!important;
+ position:static!important;
+ min-width:0!important;
+ width:100%!important;
+ max-width:100%!important;
+ margin-inline:0!important;
+ grid-column:1/-1!important;
+ align-self:stretch!important;
+}
+
+/* Remove any sidebars or side rails inside legal pages. */
+html[data-legal-page] main :is(aside,[role="complementary"],.sidebar,.sidebar-left,.sidebar-right,.side-rail,.rail,.widget-area,.secondary,.sponsored-rail,.partner-rail,.sticky-sidebar,[class*="sidebar"],[class*="side-rail"],[class*="sponsor-rail"],[class*="partner-rail"],[data-slot="sidebar"],[data-slot="rail"],[data-ad-placement="sidebar"]){
+ display:none!important;
+ visibility:hidden!important;
+ width:0!important;
+ height:0!important;
+ margin:0!important;
+ padding:0!important;
+ border:0!important;
+ overflow:hidden!important;
+}
+
+/* Sponsored block (if shown) stacks vertically at full width, never beside legal text. */
+html[data-legal-page] main .nexdo-sponsored,
+html body main:is(.nexdo-policy,.legal) .nexdo-sponsored{
+ display:flex!important;
+ flex-direction:row!important;
+ float:none!important;
+ position:relative!important;
+ width:100%!important;
+ max-width:100%!important;
+ min-height:150px!important;
+ margin:0!important;
+ clear:both!important;
+ grid-column:1/-1!important;
+}
+
+/* Full-width text content with no unnecessary card backgrounds or borders. */
+html[data-legal-page] :is(.nexdo-policy-intro,.nexdo-policy-content,.nexdo-policy-links,.nexdo-policy-section,.nexdo-policy-actions,.legal-content,.policy,.policy-content,.prose,.entry-content,.page-content,.card,.panel,.box),
+html body main:is(.nexdo-policy,.legal) :is(.nexdo-policy-intro,.nexdo-policy-content,.nexdo-policy-links,.nexdo-policy-section,.nexdo-policy-actions){
+ display:block!important;
+ width:100%!important;
+ max-width:100%!important;
+ min-width:0!important;
+ background:transparent!important;
+ border:0!important;
+ box-shadow:none!important;
+ border-radius:0!important;
+ padding:0!important;
+ margin-inline:0!important;
+ overflow-wrap:anywhere;
+}
+
+html[data-legal-page] .nexdo-policy-intro h1,
+html body main:is(.nexdo-policy,.legal) .nexdo-policy-intro h1{
+ font-size:clamp(1.7rem,3.4vw,2.65rem)!important;
+ line-height:1.18!important;
+ max-width:100%!important;
+ width:100%!important;
+ margin:0 0 0.65rem 0!important;
+ color:var(--legal-fg)!important;
+}
+
+html[data-legal-page] .nexdo-policy-intro p,
+html[data-legal-page] .nexdo-policy-content p,
+html[data-legal-page] .nexdo-policy-content h2,
+html[data-legal-page] .nexdo-policy-content h3,
+html[data-legal-page] .nexdo-policy-links h2,
+html body main:is(.nexdo-policy,.legal) :is(p,h2,h3){
+ max-width:100%!important;
+ width:100%!important;
+ overflow-wrap:anywhere;
+}
+
+html[data-legal-page] .nexdo-policy-intro p,
+html body main:is(.nexdo-policy,.legal) .nexdo-policy-intro p{
+ font-size:clamp(1.02rem,1.2vw,1.18rem)!important;
+ line-height:1.65!important;
+ color:var(--legal-muted)!important;
+ margin:0!important;
+}
+
+html[data-legal-page] .nexdo-policy-content h2,
+html[data-legal-page] .nexdo-policy-links h2,
+html body main:is(.nexdo-policy,.legal) :is(.nexdo-policy-content,.nexdo-policy-links) h2{
+ font-size:clamp(1.2rem,2.1vw,1.55rem)!important;
+ line-height:1.3!important;
+ color:var(--legal-fg)!important;
+ margin:0 0 0.75rem 0!important;
+}
+
+html[data-legal-page] .nexdo-policy-content p,
+html body main:is(.nexdo-policy,.legal) .nexdo-policy-content p{
+ font-size:clamp(0.98rem,0.95rem + 0.15vw,1.06rem)!important;
+ line-height:1.75!important;
+ color:var(--legal-fg)!important;
+ margin:0 0 1.15rem 0!important;
+}
+
+html[data-legal-page] .nexdo-policy-section,
+html body main:is(.nexdo-policy,.legal) .nexdo-policy-section{
+ margin-top:1.5rem!important;
+ padding-top:0!important;
+}
+
+html[data-legal-page] .nexdo-policy-actions,
+html body main:is(.nexdo-policy,.legal) .nexdo-policy-actions{
+ margin-top:1.5rem!important;
+ padding-top:0!important;
+}
+
+html[data-legal-page] .nexdo-policy-links,
+html body main:is(.nexdo-policy,.legal) .nexdo-policy-links{
+ display:flex!important;
+ flex-direction:column!important;
+ align-items:stretch!important;
+ gap:0.45rem!important;
+ margin-top:0.5rem!important;
+}
+
+html[data-legal-page] main a,
+html body main:is(.nexdo-policy,.legal) a{
+ color:var(--legal-link)!important;
+ text-decoration:underline;
+ text-underline-offset:0.18em;
+ overflow-wrap:anywhere;
+}
+
+html[data-legal-page] .nexdo-policy-links a,
+html body main:is(.nexdo-policy,.legal) .nexdo-policy-links a{
+ display:inline-block;
+ padding-block:0.35rem;
+ font-size:0.98rem;
+ line-height:1.5;
+}
+
+/* Arabic RTL */
+html[data-legal-page][dir="rtl"] main:is(.nexdo-policy,.legal),
+html[data-legal-page][dir="rtl"] :is(.nexdo-policy-intro,.nexdo-policy-content,.nexdo-policy-section,.nexdo-policy-actions,.nexdo-policy-links){
+ text-align:right;
+ direction:rtl;
+}
+
+html[data-legal-page][dir="rtl"] ul,
+html[data-legal-page][dir="rtl"] ol{
+ padding-inline-start:1.5em;
+ padding-inline-end:0;
+}
+
+@media(max-width:640px){
+ html[data-legal-page] main:is(.nexdo-policy,.legal),
+ html body main:is(.nexdo-policy,.legal){
+  width:calc(100% - 24px)!important;
+  gap:1.15rem!important;
+ }
+ html[data-legal-page] main .nexdo-sponsored{
+  flex-direction:column!important;
+  padding:1rem!important;
+ }
+}
