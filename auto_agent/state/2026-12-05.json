@@ -374,7 +374,37 @@
       "trends": [],
       "selected_date": "2026-12-05",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/hcavarsan/kftray-blog/main/img/logo.png",
+      "copy": {
+        "en": {
+          "title": "kftray Download & Desktop Guide | NEXDO",
+          "meta_description": "Download kftray for desktop to manage Kubernetes port forwards, reverse tunnels, and TCP or UDP traffic routing with a graphical interface.",
+          "keyword": "kftray desktop download",
+          "summary": "kftray is a developer tool and kubectl port-forward manager designed to expose local services and route traffic through Kubernetes clusters. It features a Rust backend that handles automatic reconnections when pods restart or network drops occur. Users can interact with the software using either the desktop graphical interface or the terminal UI.",
+          "benefits": "Manages multiple port forwards across different Kubernetes contexts without requiring manual kubectl commands. Organizes configurations with tags, filters, and stateful filesystem or Git storage.",
+          "install": "Download the appropriate setup asset or application package from the official GitHub releases page or kftray.app downloads. Follow the installation instructions provided in the official documentation to set up the desktop interface.",
+          "limitations": "Requires existing Kubernetes cluster access and valid configurations to function properly. Performance and connection stability depend on network conditions between the local machine and the cluster."
+        },
+        "fr": {
+          "title": "kftray : Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez kftray pour gérer les transferts de port Kubernetes et les tunnels inversés depuis votre bureau avec une interface graphique.",
+          "keyword": "télécharger kftray bureau",
+          "summary": "kftray est un outil de développement et un gestionnaire de transferts de port kubectl permettant d'exposer des services locaux et de router le trafic via des clusters Kubernetes. Il intègre un moteur en Rust qui rétablit automatiquement les connexions lorsque les pods redémarrent. L'application est disponible sous forme d'interface de bureau ou d'utilitaire en terminal.",
+          "benefits": "Permet de gérer plusieurs transferts de port sur différents contextes Kubernetes sans commandes kubectl manuelles. Organise les configurations à l'aide de balises, de filtres et d'un stockage persistant par fichiers ou Git.",
+          "install": "Téléchargez le fichier d'installation ou le paquet d'application correspondant depuis la page officielle des versions GitHub ou le site kftray.app. Suivez les instructions de mise en route de la documentation officielle pour terminer l'installation.",
+          "limitations": "Nécessite un accès opérationnel à un cluster Kubernetes ainsi que des configurations valides. La stabilité des connexions dépend directement de l'état du réseau vers le cluster distant."
+        },
+        "ar": {
+          "title": "kftray تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج kftray لإدارة عمليات إعادة توجيه منافذ كوبربريتس والانفاق العكسية باستخدام واجهة سطح المكتب.",
+          "keyword": "تنزيل kftray سطح المكتب",
+          "summary": "برنامج kftray هو أداة للمطورين ومدير لإعادة توجيه منافذ kubectl تتيح عرض الخدمات المحلية وتوجيه حركة المرور عبر مجموعات كوبربريتس. يحتوي على خلفية برمجية بلغة رست تعيد الاتصال تلقائياً عند إعادة تشغيل الحاويات أو انقطاع الاتصال. يمكن للمستخدمين تشغيل التطبيق عبر واجهة سطح المكتب الرسومية أو واجهة الطرفية.",
+          "benefits": "يسهل إدارة عمليات إعادة توجيه متعددة عبر سياقات كوبربريتس المختلفة دون الحاجة لأوامر kubectl اليدوية. ينظم الإعدادات باستخدام العلامات والفلاتر والتخزين عبر نظام الملفات أو جيت.",
+          "install": "قم بتنزيل حزمة التثبيت المناسبة من صفحة الإصدارات الرسمية على جيثب أو من موقع kftray.app. اتبع خطوات التثبيت المذكورة في الوثائق الرسمية لإعداد التطبيق على سطح المكتب.",
+          "limitations": "يتطلب وجود اتصال مسبق بمجموعة كوبربريتس وإعدادات صحيحة لكي يعمل بشكل سليم. تعتمد استقرار الاتصالات على حالة الشبكة بين الجهاز المحلي والمجموعة."
+        }
+      }
     },
     {
       "id": "ransome1/sleek",
@@ -749,7 +779,37 @@
       "trends": [],
       "selected_date": "2026-12-05",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/CalebYcj/codex-rehome/main/desktop/app-icon.svg",
+      "copy": {
+        "en": {
+          "title": "codex-rehome Download & Desktop Guide | NEXDO",
+          "meta_description": "Download codex-rehome for offline Codex Desktop migrations between Windows and macOS. Read use cases, storage rules, and cautious installation steps.",
+          "keyword": "codex-rehome desktop",
+          "summary": "codex-rehome is an offline desktop utility designed to migrate Codex Desktop projects, chats, skills, plugins, and generated content between Windows and macOS computers. It generates a .rehome package on the source machine, which is then transferred via local drives or chat tools and imported into a closed target Codex instance. The software runs locally without background services, account requirements, or cloud syncing.",
+          "benefits": "Enables cross-platform and same-machine backups of user projects, conversations, and workspace path mappings without uploading data to the cloud. Operates offline while excluding sensitive items like tokens, cookies, private keys, and environment files by default.",
+          "install": "Download the appropriate ReHome.Desktop installer asset (.dmg for macOS or .exe setup for Windows) from the official GitHub releases page. Run the installer locally, ensuring Codex is closed during import steps.",
+          "limitations": "This utility is not an official cloud sync tool and will not maintain daily automated consistency between computers. Large archives must adhere to parser memory protections, and missing model providers on the target machine can prevent migrated chats from displaying."
+        },
+        "fr": {
+          "title": "codex-rehome : Guide de Téléchargement et Bureau",
+          "meta_description": "Téléchargez codex-rehome pour migrer hors ligne vos données Codex Desktop entre Windows et macOS. Découvrez les usages, contraintes et étapes d'installation.",
+          "keyword": "codex-rehome desktop",
+          "summary": "codex-rehome est un utilitaire de bureau hors ligne permettant de transférer des projets, des conversations, des compétences et des plugins Codex Desktop entre des ordinateurs Windows et macOS. Il produit un fichier .rehome sur la machine source, lequel est ensuite importé sur le poste cible après la fermeture de l'application Codex. L'outil fonctionne en local sans compte en ligne, service d'arrière-plan ou stockage cloud automatique.",
+          "benefits": "Permet la sauvegarde et la migration hors ligne de projets, de historiques de discussion et de correspondances de chemins d'espace de travail entre divers systèmes. Exclut par défaut les éléments sensibles tels que les jetons d'authentification, les clés privées et les fichiers d'environnement.",
+          "install": "Téléchargez l'installateur officiel ReHome.Desktop correspondant à votre système (.dmg universel pour macOS ou fichier x64-setup.exe pour Windows) depuis le dépôt GitHub. Exécutez le programme d'installation tout en veillant à fermer l'application Codex lors des opérations d'importation.",
+          "limitations": "Cet outil ne constitue pas une synchronisation cloud officielle et n'assure pas une mise en miroir quotidienne automatique. Les configurations de fournisseurs de modèles manquantes sur l'ordinateur cible peuvent empêcher l'affichage correct des conversations migrées."
+        },
+        "ar": {
+          "title": "codex-rehome دليل التحميل وتطبيق سطح المكتب",
+          "meta_description": "قم بتحميل codex-rehome لنقل بيانات تطبيق Codex Desktop دون اتصال بين أنظمة ويندوز وماك. تعرف على حالات الاستخدام وخطوات التثبيت والقيود.",
+          "keyword": "codex-rehome desktop",
+          "summary": "تطبيق codex-rehome هو أداة سطح مكتب تعمل دون اتصال لنقل المشاريع، والمحادثات، والمهارات، والإضافات الخاصة بـ Codex Desktop بين أجهزة ويندوز وماك. تقوم الأداة بإنشاء حزمة بيانات بصيغة .rehome على الجهاز المصدر، ليتم نقلها واستيرادها إلى الجهاز المستهدف بعد إغلاق تطبيق Codex تماماً. تعمل الأداة محلياً بالكامل دون الحاجة إلى حسابات خارجية أو خدمات سحابية.",
+          "benefits": "يتيح نقل النسخ الاحتياطية للمشاريع والمحادثات وتعيينات مسارات مساحة العمل بين الأجهزة دون رفع البيانات إلى السحابة. يستثني تلقائياً العناصر الحساسة مثل رموز المصادقة، وملفات تعريف الارتباط، والمفاتيح الخاصة، وملفات البيئة.",
+          "install": "قم بتحميل ملف التثبيت المناسب لجهازك (ملف DMG لنظام ماك أو ملف x64-setup.exe لنظام ويندوز) من صفحة الإصدارات الرسمية على جيت هب. قم بتشغيل مثبت التطبيق محلياً مع التأكد من إغلاق تطبيق Codex بالكامل أثناء عمليات الاستيراد.",
+          "limitations": "هذه الأداة ليست مزامنة سحابية رسمية ولا تحافظ على تطابق يومي تلقائي بين الأجهزة. قد تؤدي اختلافات مزودي النماذج على الجهاز المستهدف إلى عدم ظهور المحادثات المنقولة حتى وإن تم استيراد ملفاتها بنجاح."
+        }
+      }
     },
     {
       "id": "ActivityWatch/activitywatch",
@@ -1290,7 +1350,37 @@
       "trends": [],
       "selected_date": "2026-12-05",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/raphamorim/rio/main/misc/logo.svg",
+      "copy": {
+        "en": {
+          "title": "Rio Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Rio terminal, a hardware-accelerated GPU terminal emulator for desktops and browsers, distributed under the MIT license.",
+          "keyword": "rio terminal download",
+          "summary": "Rio is a hardware-accelerated GPU terminal emulator engineered to run seamlessly across desktop environments and web browsers. Released under an MIT license, the application utilizes GPU rendering to deliver a modern command-line interface. It includes support for split panes, custom visual effects, and multiple operating systems.",
+          "benefits": "Leverages hardware acceleration via the GPU for efficient terminal rendering operations. Provides flexible deployment options with installers and portable packages for major desktop platforms.",
+          "install": "Obtain the appropriate installation package or portable executable directly from the official GitHub repository releases page. Verify your system architecture before executing the installer or portable binary.",
+          "limitations": "Requires a minimum supported Rust version of 1.100.0 if building from source. Hardware acceleration performance depends entirely on your system GPU and graphics driver capabilities."
+        },
+        "fr": {
+          "title": "Télécharger Rio : Guide du Bureau | NEXDO",
+          "meta_description": "Téléchargez le terminal Rio, un émulateur de terminal GPU accéléré matériellement pour les bureaux et navigateurs, sous licence MIT.",
+          "keyword": "telecharger rio terminal",
+          "summary": "Rio est un émulateur de terminal GPU accéléré par matériel, conçu pour fonctionner sur les ordinateurs de bureau et les navigateurs Web. Distribué sous licence MIT, ce logiciel exploite le rendu graphique pour offrir une interface de ligne de commande moderne. Il prend en charge l'affichage fractionné et divers effets visuels sur plusieurs systèmes d'exploitation.",
+          "benefits": "Utilise l'accélération matérielle du GPU pour optimiser les opérations de rendu du terminal. Offre des formats d'installation adaptés à différentes architectures de bureau.",
+          "install": "Récupérez le programme d'installation ou l'exécutable portable correspondant depuis la page officielle des versions sur GitHub. Vérifiez l'architecture de votre système avant de lancer l'installation.",
+          "limitations": "Requiert une version minimale de Rust 1.100.0 en cas de compilation à partir du code source. Les performances d'accélération dépendent des capacités de votre carte graphique."
+        },
+        "ar": {
+          "title": "تنزيل محطة Rio ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل محطة Rio، وهي محاكي محطة طرفية مدعوم بوحدة معالجة الرسوميات لأجهزة سطح المكتب، مرخص برخصة MIT.",
+          "keyword": "تحميل برنامج rio terminal",
+          "summary": "ريو هو محاكي محطة طرفية معزز بوحدة معالجة الرسوميات ومصمم للعمل عبر بيئات سطح المكتب ومتصفحات الويب. يتم توزيع التطبيق بموجب ترخيص MIT، ويستفيد من معالجة الرسوميات لتقديم واجهة أوامر حديثة. يدعم التطبيق النوافذ المقسمة والمؤثرات البصرية المتعددة لأنظمة التشغيل المختلفة.",
+          "benefits": "يستفيد من تسريع العرض عبر وحدة معالجة الرسوميات لتنفيذ مهام المحطة الطرفية بكفاءة عالية. يتيح خيارات نشر مرنة تتضمن برامج تثبيت وملفات محمولة لمنصات سطح المكتب الرئيسية.",
+          "install": "احصل على حزمة التثبيت المناسبة أو الملف القابل للنقْل مباشرةً من صفحة الإصدارات الرسمية على مستودع جيت هب. تحقق من توافق بنية نظام التشغيل لديك قبل تشغيل المثبت.",
+          "limitations": "يتطلب الحد الأدنى من إصدار رست 1.100.0 في حال البناء من الشيفرة المصدرية. تعتمد كفاءة التسريع بشكل كامل على قدرات وحدة معالجة الرسوميات وتعريفاتها في جهازك."
+        }
+      }
     },
     {
       "id": "clawwork-ai/ClawWork",
@@ -1333,7 +1423,37 @@
       "trends": [],
       "selected_date": "2026-12-05",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/clawwork-ai/ClawWork/main/website/public/logo.png",
+      "copy": {
+        "en": {
+          "title": "ClawWork Download & Desktop Guide | NEXDO",
+          "meta_description": "Download ClawWork for desktop. Manage OpenClaw agent tasks with a local-first three-panel workspace using SQLite and Git data storage.",
+          "keyword": "ClawWork desktop client",
+          "summary": "ClawWork is a local-first desktop workspace client designed to connect to OpenClaw. It provides a three-panel interface to manage parallel agent tasks, view real-time progress, and store artifacts locally using SQLite and Git. The software is released under the Apache-2.0 license.",
+          "benefits": "Organizes multiple parallel agent sessions into isolated workspaces instead of single chat threads. Automatically saves generated artifacts and context to a searchable local repository.",
+          "install": "Download the official installer for your operating system from the GitHub releases page. Run the setup package to configure your local workspace client.",
+          "limitations": "Requires an existing OpenClaw connection to function as an agent workspace. Ensure you download exclusively from the verified repository to avoid unverified third-party copies."
+        },
+        "fr": {
+          "title": "ClawWork Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez ClawWork pour bureau. Gérez les tâches d'agents OpenClaw via un espace de travail local à trois panneaux avec stockage SQLite et Git.",
+          "keyword": "client bureau ClawWork",
+          "summary": "ClawWork est un client de bureau local conçu pour se connecter à OpenClaw. Il propose une interface à trois panneaux pour gérer des tâches d'agents en parallèle, suivre la progression en temps réel et stocker les artefacts localement avec SQLite et Git. Le logiciel est publié sous licence Apache-2.0.",
+          "benefits": "Structure plusieurs sessions d'agents en parallèle dans des espaces de travail isolés au lieu de fils de discussion uniques. Enregistre automatiquement les artefacts générés et le contexte dans un dépôt local interrogable.",
+          "install": "Téléchargez le programme d'installation officiel correspondant à votre système d'exploitation depuis la page des versions GitHub. Exécutez le paquet pour configurer votre client de bureau.",
+          "limitations": "Nécessite une connexion OpenClaw existante pour fonctionner comme espace de travail pour agents. Veillez à télécharger exclusivement depuis le dépôt vérifié pour éviter les copies non officielles."
+        },
+        "ar": {
+          "title": "تنزيل تطبيق ClawWork ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل ClawWork لسطح المكتب. إدارة مهام عملاء OpenClaw عبر مساحة عمل محلية ثلاثية اللوحات باستخدام تخزين SQLite و Git.",
+          "keyword": "عميل سطح المكتب ClawWork",
+          "summary": "ClawWork هو عميل مساحة عمل محلي مصمم لسطح المكتب للاتصال بـ OpenClaw. يوفر واجهة من ثلاث لوحات لإدارة مهام الوكلاء المتوازية، ومتابعة التقدم الفعلي، وتخزين النتائج محلياً باستخدام SQLite و Git. يتم ترخيص البرنامج بموجب رخصة Apache-2.0.",
+          "benefits": "ينظم جلسات الوكلاء المتعددة في مساحات عمل معزولة بدلاً من محادثات فردية متداخلة. يحفظ النتائج والملفات المُنشأة تلقائياً في مستودع محلي قابل للبحث.",
+          "install": "قم بتنزيل حث التثبيت الرسمية لنظام التشغيل الخاص بك من صفحة الإصدارات على GitHub. ثم شغّل الحزمة لتكوين عميل مساحة العمل المحلية.",
+          "limitations": "يتطلب اتصالاً موجوداً بـ OpenClaw ليععمل كمساحة عمل للوكلاء. تأكد من التنزيل حصرياً من المستودع الرسمي لتجنب النسخ غير المؤكدة."
+        }
+      }
     },
     {
       "id": "unxsist/jet-pilot",
@@ -1383,7 +1503,37 @@
       "trends": [],
       "selected_date": "2026-12-05",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/unxsist/jet-pilot/main/public/logo.png",
+      "copy": {
+        "en": {
+          "title": "jet-pilot Download & Desktop Guide | NEXDO",
+          "meta_description": "Download jet-pilot, an open-source Kubernetes desktop client and IDE. Manage clusters, cloud accounts, and workloads locally without telemetry.",
+          "keyword": "jet-pilot download",
+          "summary": "jet-pilot is an open-source Kubernetes desktop client built with Rust and Tauri to manage multiple clusters and cloud accounts in one interface. It utilizes your existing kubeconfig files and system keychain without requiring accounts or telemetry. The application combines a keyboard-first workflow with a mouse-friendly UI for cluster management.",
+          "benefits": "Aggregates multiple clusters and cloud accounts into a single dashboard with integrated health diagnostics and GitOps visibility. Provides built-in production guardrails, structured log viewing, and a preconfigured terminal session.",
+          "install": "Obtain the installation package from the official release page matching your operating system architecture. Execute the downloaded setup file or package manager to complete local desktop deployment.",
+          "limitations": "Requires existing valid kubeconfig configurations or supported cloud provider access to function effectively."
+        },
+        "fr": {
+          "title": "jet-pilot Télécharger et Guide | NEXDO",
+          "meta_description": "Téléchargez jet-pilot, un client de bureau Kubernetes open source. Gérez vos clusters et comptes cloud localement sans télémétrie.",
+          "keyword": "jet-pilot télécharger",
+          "summary": "jet-pilot est un client de bureau Kubernetes open source conçu avec Rust et Tauri pour regrouper plusieurs clusters et comptes cloud. Il exploite vos fichiers kubeconfig existants et le trousseau de clés système sans exiger de compte ni de télémétrie. L'outil associe une navigation axée sur le clavier à une interface graphique adaptée.",
+          "benefits": "Centralise plusieurs contextes et espaces de noms avec des outils de diagnostic de santé intégrés et une vue d'ensemble GitOps. Intègre des garde-fous pour la production ainsi qu'un terminal préconfiguré.",
+          "install": "Récupérez le paquet d'installation officiel correspondant à votre système d'exploitation sur la page des versions. Lancez ensuite le fichier exécutable ou le gestionnaire de paquets pour finaliser l'installation.",
+          "limitations": "Nécessite des fichiers kubeconfig valides ou des accès cloud configurés au préalable pour fonctionner."
+        },
+        "ar": {
+          "title": "تحميل برنامج jet-pilot ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل jet-pilot، عميل سطح مكتب كوبرنيتس مفتوح المصدر. إدارة المجموعات والسحب محلياً دون قياس عن بعد.",
+          "keyword": "تحميل jet-pilot",
+          "summary": "برنامج jet-pilot هو عميل سطح مكتب Kubernetes مفتوح المصدر مصمم باستخدام Rust و Tauri لإدارة مجموعات متعددة وحسابات سحابية في واجهة واحدة. يعتمد على ملفات kubeconfig الحالية وتخزين المفاتيح دون الحاجة لإنشاء حساب أو إرسال بيانات القياس عن بعد. يجمع التطبيق بين سير العمل عبر لوحة المفاتيح واجهة مستخدم رسومية.",
+          "benefits": "يجمع عدة مجموعات في لوحة تحكم واحدة مع تشخيصات صحية متكاملة وإدارة لـ GitOps. يتضمن تدابير حماية للإنتاج وعارض سجلات منظم.",
+          "install": "احصل على حزمة التثبيت الرسمية المتوافقة مع نظام التشغيل لديك من صفحة الإصدارات. قم بتشغيل الملف المُنزَّل لإكمال عملية التثبيت على سطح المكتب.",
+          "limitations": "يتطلب وجود ملفات kubeconfig صالحة أو صلاحيات حساب سحابي مدعومة لكي يعمل بشكل صحيح."
+        }
+      }
     },
     {
       "id": "onemnemo/mnemo",
@@ -1469,7 +1619,37 @@
       "trends": [],
       "selected_date": "2026-12-05",
       "discovery_source": "GitHub",
-      "default_branch": "dev"
+      "default_branch": "dev",
+      "logo_url": "https://raw.githubusercontent.com/gnoviawan/troupe/dev/src-tauri/app-icon.svg",
+      "copy": {
+        "en": {
+          "title": "troupe Download & Desktop Guide | NEXDO",
+          "meta_description": "Download troupe for desktop to manage multiple AI coding agents, terminals, and Git worktrees from a single interface. Open-source under the MIT license.",
+          "keyword": "troupe desktop app",
+          "summary": "Troupe is an open-source desktop application designed to run and manage multiple AI coding agents, terminals, and Git workflows from a single interface. It provides workspace management, a split-layout terminal system, and built-in tools for Claude, ChatGPT, and other agents. Projects receive dedicated terminals, saved chats, and worktree integration.",
+          "benefits": "Organize multiple AI coding agents and shell sessions within a customizable split-pane workspace. Manage Git repositories, view diffs, and handle worktrees directly alongside your active agent chats.",
+          "install": "Visit the official GitHub releases page to download the appropriate installer package for your operating system. Run the downloaded setup file or application binary to complete installation.",
+          "limitations": "Computer use features allow AI agents to inspect accessibility trees and operate desktop apps, requiring careful monitoring and per-app approval. Specific hardware and OS compatibility details beyond the provided asset list are unknown."
+        },
+        "fr": {
+          "title": "Télécharger troupe - Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau troupe pour gérer des agents de codage IA, des terminaux et des worktrees Git depuis une interface unique. Licence MIT.",
+          "keyword": "troupe application bureau",
+          "summary": "Troupe est une application de bureau open-source conçue pour exécuter et gérer plusieurs agents de codage IA, terminaux et flux de travail Git depuis une interface unique. Elle offre une gestion des espaces de travail, un système de terminal à disposition fractionnée et des outils intégrés pour divers agents. Chaque projet dispose de terminaux dédiés, de discussions enregistrées et d'une intégration des worktrees.",
+          "benefits": "Organisez plusieurs agents de codage IA et sessions de shell dans un espace de travail à volets partagés personnalisable. Gérez les dépôts Git, affichez les différences et traitez les worktrees directement aux côtés de vos discussions d'agents.",
+          "install": "Visitez la page officielle des versions sur GitHub pour télécharger le paquet d'installation adapté à votre système d'exploitation. Exécutez le fichier d'installation téléchargé ou le binaire de l'application pour terminer l'installation.",
+          "limitations": "Les fonctionnalités d'utilisation de l'ordinateur permettent aux agents IA d'inspecter les arbres d'accessibilité et d'utiliser des applications de bureau, ce qui nécessite une surveillance attentive et une approbation par application. Les détails spécifiques de compatibilité matérielle et système au-delà de la liste fournie sont inconnus."
+        },
+        "ar": {
+          "title": "تنزيل troupe ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب troupe لإدارة وكلاء الترميز بالذكاء الاصطناعي، والمحطات الطرفية، ومستودعات Git من واجهة واحدة برخصة MIT.",
+          "keyword": "تطبيق سطح المكتب troupe",
+          "summary": "Troupe هو تطبيق سطح مكتب مفتوح المصدر مصمم لتشغيل وإدارة العديد من وكلاء الترميز بالذكاء الاصطناعي والمحطات الطرفية ومسارات عمل Git من واجهة واحدة. يوفر إدارة مساحات العمل، ونظام محطة طرفية مقسم، وأدوات مدمجة لمختلف الوكلاء. يحصل كل مشروع على محطات طرفية مخصصة ومحادثات محفوطة وتكامل مع مسارات العمل.",
+          "benefits": "قم بتنظيم وكلاء ترميز متعددين للذكاء الاصطناعي وجلسات الأوامر ضمن مساحة عمل قابلة للتخصيص. إدارة مستودعات Git، وعرض الفروق، والتعامل مع مسارات العمل مباشرة إلى جانب محادثات الوكلاء النشطة.",
+          "install": "قم بزيارة صفحة الإصدارات الرسمية على GitHub لتنزيل حزمة المثبت المناسبة لنظام تشغيلك. قم بتشغيل ملف الإعداد الذي تم تنزيله أو الملف الثنائي للتطبيق لإكمال التثبيت.",
+          "limitations": "تسمح ميزات استخدام الكمبيوتر لوكلاء الذكاء الاصطناعي بفحص أشجار إمكانية الوصول وتشغيل تطبيقات سطح المكتب، مما يتطلب مراقبة دقيقة وموافقة لكل تطبيق. تفاصيل توافق الأجهزة والنظام المحددة بخلاف القائمة المتوفرة غير معروفة."
+        }
+      }
     },
     {
       "id": "Taiizor/Sucrose",
@@ -1514,7 +1694,37 @@
       "trends": [],
       "selected_date": "2026-12-05",
       "discovery_source": "GitHub",
-      "default_branch": "develop"
+      "default_branch": "develop",
+      "logo_url": "https://raw.githubusercontent.com/Taiizor/Sucrose/develop/.images/Logo.png",
+      "copy": {
+        "en": {
+          "title": "Sucrose Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Sucrose, an open-source wallpaper engine for Windows. Learn how to customize your desktop with interactive, media-responsive, and system-aware backgrounds.",
+          "keyword": "Sucrose wallpaper engine, interactive desktop background, open source wallpaper software",
+          "summary": "Sucrose is an open-source wallpaper engine designed to bring interactive and media-responsive backgrounds to the Windows desktop. It supports multi-monitor setups and various screen resolutions, allowing users to integrate system status indicators or web-based content directly into their wallpaper.",
+          "benefits": "The software optimizes resource usage by automatically pausing animations during fullscreen gaming or when running on battery power. Users can access a community-driven store to download custom wallpapers or create their own using provided APIs.",
+          "install": "Navigate to the official GitHub releases page at https://github.com/Taiizor/Sucrose/releases/tag/v26.11.22.0. Download the appropriate installer bundle for your system architecture, such as the x64 or ARM64 .NET Framework 4.8 executable.",
+          "limitations": "The application requires .NET Framework 4.8 to function correctly. Ensure your system meets this dependency before attempting installation."
+        },
+        "fr": {
+          "title": "Télécharger Sucrose et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Sucrose, un moteur de fond d'écran open-source pour Windows. Personnalisez votre bureau avec des arrière-plans interactifs et réactifs.",
+          "keyword": "Sucrose wallpaper engine, fond d'écran animé, logiciel bureau open source",
+          "summary": "Sucrose est un moteur de fond d'écran open-source permettant d'afficher des arrière-plans interactifs et réactifs sur le bureau Windows. Il prend en charge les configurations multi-écrans et permet d'intégrer des indicateurs système ou du contenu web directement dans le fond d'écran.",
+          "benefits": "Le logiciel optimise les performances en suspendant automatiquement les animations lors de l'utilisation d'applications en plein écran ou sur batterie. Les utilisateurs peuvent explorer le magasin communautaire pour télécharger des créations ou concevoir les leurs via les API fournies.",
+          "install": "Rendez-vous sur la page officielle des versions GitHub à l'adresse https://github.com/Taiizor/Sucrose/releases/tag/v26.11.22.0. Téléchargez le fichier exécutable correspondant à votre architecture système, comme la version x64 ou ARM64 pour .NET Framework 4.8.",
+          "limitations": "L'application nécessite l'installation préalable de .NET Framework 4.8 pour fonctionner. Vérifiez la compatibilité de votre système avant l'installation."
+        },
+        "ar": {
+          "title": "تحميل برنامج Sucrose ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتحميل Sucrose، محرك خلفيات مفتوح المصدر لنظام ويندوز. خصص سطح مكتبك بخلفيات تفاعلية ومتجاوبة مع النظام.",
+          "keyword": "Sucrose wallpaper engine, خلفيات متحركة, برنامج سطح مكتب مفتوح المصدر",
+          "summary": "Sucrose هو محرك خلفيات مفتوح المصدر مصمم لإضافة خلفيات تفاعلية ومتجاوبة مع الوسائط إلى سطح مكتب ويندوز. يدعم البرنامج تعدد الشاشات ودقة العرض المختلفة، كما يتيح للمستخدمين دمج مؤشرات حالة النظام أو محتوى الويب مباشرة في الخلفية.",
+          "benefits": "يعمل البرنامج على تحسين استهلاك الموارد عبر إيقاف الخلفيات تلقائياً أثناء تشغيل الألعاب بملء الشاشة أو عند العمل بوضع البطارية. يمكن للمستخدمين الوصول إلى متجر مجتمعي لتحميل الخلفيات أو إنشاء خلفياتهم الخاصة باستخدام واجهات البرمجة المتاحة.",
+          "install": "انتقل إلى صفحة الإصدارات الرسمية على GitHub عبر الرابط https://github.com/Taiizor/Sucrose/releases/tag/v26.11.22.0. قم بتحميل ملف التثبيت المناسب لمعمارية جهازك، مثل نسخة x64 أو ARM64 المتوافقة مع .NET Framework 4.8.",
+          "limitations": "يتطلب البرنامج وجود .NET Framework 4.8 ليعمل بشكل صحيح. تأكد من توفر هذه المتطلبات على جهازك قبل بدء التثبيت."
+        }
+      }
     },
     {
       "id": "repoprompt/repoprompt-ce",
@@ -1588,7 +1798,37 @@
       "trends": [],
       "selected_date": "2026-12-05",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/chapar-rest/chapar/main/build/appicon.png",
+      "copy": {
+        "en": {
+          "title": "Chapar Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Chapar, a native API client for REST, gRPC, WebSocket, and GraphQL. Built with Go and a local-first architecture requiring no account.",
+          "keyword": "Chapar desktop app",
+          "summary": "Chapar is a fast, native API client designed for REST, gRPC, WebSocket, and GraphQL testing. Written in Go and utilizing a GPU-rendered UI toolkit, it operates locally without requiring user accounts or cloud storage. All requests, environments, and cookies are stored as plain files directly on your machine.",
+          "benefits": "It provides comprehensive protocol support including HTTP, gRPC, GraphQL, and WebSockets in a lightweight package. Users can capture and inspect traffic using the built-in proxy without relying on external browser engines.",
+          "install": "Obtain the appropriate macOS DMG package from the official GitHub release repository. Open the downloaded file to complete the standard desktop application installation.",
+          "limitations": "Requires manual file management for data since there is no built-in cloud synchronization. Specific advanced protocol implementations like MQTT are listed as upcoming and may not yet be available."
+        },
+        "fr": {
+          "title": "Chapar Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Chapar, un client API natif pour REST, gRPC, WebSocket et GraphQL. Application locale écrite en Go sans compte requis.",
+          "keyword": "application de bureau Chapar",
+          "summary": "Chapar est un client API natif et rapide conçu pour tester les protocoles REST, gRPC, WebSocket et GraphQL. Développé en Go avec une interface graphique GPU, il fonctionne en local sans nécessiter de compte ni de cloud. Vos requêtes, environnements et cookies sont enregistrés sous forme de fichiers simples sur votre machine.",
+          "benefits": "Il prend en charge plusieurs protocoles majeurs et intègre un proxy pour capturer le trafic de diverses applications. L'architecture locale garantit que les données restent stockées sur votre poste de travail.",
+          "install": "Récupérez le paquet DMG pour macOS depuis le dépôt officiel des versions GitHub. Ouvrez le fichier téléchargé pour installer l'application sur votre système.",
+          "limitations": "L'absence de synchronisation cloud implique de gérer manuellement les fichiers de données. Certaines fonctionnalités annoncées comme MQTT sont en cours de développement."
+        },
+        "ar": {
+          "title": "تنزيل تطبيق Chapar ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Chapar، وهو عميل واجهة برمجة تطبيقات أصلي لـ REST و gRPC و WebSocket و GraphQL. مبني بلغة Go ويعمل محلياً دون الحاجة لحساب.",
+          "keyword": "تطبيق سطح المكتب Chapar",
+          "summary": "Chapar هو عميل API سريع وأصلي مخصص لاختبار بروتوكولات REST و gRPC و WebSocket و GraphQL. مكتوب بلغة Go ويستخدم واجهة رسومية تعتمد على وحدة معالجة الرسومات، وهو يعمل محلياً بالكامل دون اتصال سحابي أو حساب مستخدم. يتم حفظ كافة الطلبات والبيئات وملفات تعريف الارتباط كملفات عادية مباشرة على جهازك.",
+          "benefits": "يوفر دعماً شاملاً لبروتوكولات متعددة مع أداة وسيطة مدمجة لالتقاط حركة المرور. يحافظ التصميم المحلي على سرية وسهولة الوصول إلى ملفات البيانات الخاصة بك.",
+          "install": "قم بتنزيل حزمة DMG المخصصة لنظام macOS من مستصفح الإصدارات الرسمي على GitHub. افتح الملف المُنزّل لتثبيت التطبيق على جهاز الكمبيوتر الخاص بك.",
+          "limitations": "لا توجد مزامنة سحابة تلقائية مما يتطلب إدارة الملفات محلياً يدوياً. بعض الميزات المخطط لها مثل MQTT غير متوفرة في الإصدار الحالي."
+        }
+      }
     },
     {
       "id": "sxyazi/yazi",
@@ -1633,7 +1873,37 @@
       "trends": [],
       "selected_date": "2026-12-05",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/sxyazi/yazi/main/assets/logo.png",
+      "copy": {
+        "en": {
+          "title": "yazi Download & Desktop Guide | NEXDO",
+          "meta_description": "Download yazi, an async terminal file manager written in Rust. Read setup steps, system requirements, and limitations.",
+          "keyword": "yazi terminal file manager",
+          "summary": "Yazi is a terminal file manager written in Rust that relies on non-blocking asynchronous I/O operations. It features built-in image protocol support, code highlighting, multi-tab browsing, and integration with utilities like ripgrep and fzf. The software is released under the MIT license.",
+          "benefits": "Provides asynchronous task scheduling with real-time progress updates and multi-threaded CPU task distribution. Includes a concurrent Lua plugin system and virtual filesystem capabilities for remote file management.",
+          "install": "Obtain the appropriate binary package from the official GitHub repository releases page. Install the downloaded package on a compatible Linux environment using standard package management tools.",
+          "limitations": "The project is currently in public beta with heavy development, meaning users should expect potential breaking changes."
+        },
+        "fr": {
+          "title": "Guide de téléchargement et bureau pour yazi",
+          "meta_description": "Téléchargez yazi, un gestionnaire de fichiers pour terminal asynchrone en Rust. Consultez les étapes d'installation et les limites.",
+          "keyword": "yazi gestionnaire de fichiers terminal",
+          "summary": "Yazi est un gestionnaire de fichiers en mode texte écrit en Rust, basé sur des E/S asynchrones non bloquantes. Il intègre la prise en charge de plusieurs protocoles d'image, la coloration syntaxique et la gestion de plusieurs onglets. Il est distribué sous licence MIT.",
+          "benefits": "Offre une planification des tâches asynchrones avec suivi de progression en temps réel et un système de plugins concurrents en Lua. Prend en charge la gestion de fichiers à distance via un système de fichiers virtuel personnalisable.",
+          "install": "Téléchargez le paquet binaire correspondant à votre architecture depuis la page officielle des versions sur GitHub. Installez le fichier récupéré sur votre système Linux en utilisant les outils de gestion de paquets appropriés.",
+          "limitations": "Le projet est actuellement en phase de bêta publique et fait l'objet d'un développement intensif, ce qui peut entraîner des modifications cassant la compatibilité."
+        },
+        "ar": {
+          "title": "دليل تنزيل وتطبيق yazi",
+          "meta_description": "قم بتنزيل yazi، مدير ملفات للطرفية مكتوب بلغة Rust. اقرأ خطوات التثبيت والقيود التقنية المتوفرة.",
+          "keyword": "yazi مدير ملفات الطرفية",
+          "summary": "يازي هو مدير ملفات للطرفية مكتوب بلغة رست ويعتمد على إدخال وإخراج غير متزامن. يتضمن دعماً مدمجاً لبروتوكولات الصور المتعددة وتلوين الشفرات البرمجية وإدارة علامات التبويب المتعددة. يتم توزيع البرنامج بموجب ترخيص MIT.",
+          "benefits": "يوفر جدولة مهام غير متزامنة مع تحديثات تقدم في الوقت الفعلي وتوزيع مهام المعالج عبر خيوط متعددة. يتضمن نظام إضافات متزامن وميزات نظام ملفات افتراضي لإدارة الملفات عن بعد.",
+          "install": "احصل على حزمة الملف الثنائي المناسبة من صفحة الإصدارات الرسمية على مستودع جيثب. قم بتثبيت الحزمة التي تم تنزيلها على بيئة لينكس المتوافقة باستخدام أدوات إدارة الحزم القياسية.",
+          "limitations": "المشروع في مرحلة التجربة العامة حالياً مع تطوير مكثف، مما قد يتسبب في حدوث تغييرات غير متوافقة مع الإصدارات السابقة."
+        }
+      }
     },
     {
       "id": "jR4dh3y/BoxBox",
@@ -1716,7 +1986,37 @@
       "trends": [],
       "selected_date": "2026-12-05",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/kaanozhan/Frame/main/assets/icon.png",
+      "copy": {
+        "en": {
+          "title": "Frame Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Frame, the spec-driven Agentic Development Environment. Manage AI coding agent context, project architecture, and task tracking with persistent files.",
+          "keyword": "Frame ADE, AI coding agent environment, Claude Code, developer tools",
+          "summary": "Frame is an Agentic Development Environment (ADE) designed to provide persistent, spec-driven context for AI coding agents like Claude Code and Codex. It organizes project architecture, rules, and task tracking into a dedicated .frame directory, ensuring that AI agents maintain continuity across different sessions.",
+          "benefits": "It prevents context loss by storing project memory in git-versioned files that persist across sessions. The tool standardizes AI project structures, allowing for isolated, project-specific environments that prevent data bleed-over.",
+          "install": "Download the latest release for your system from the official GitHub repository at https://github.com/kaanozhan/Frame/releases. Ensure you are using a version of Claude Code compatible with the .claude/rules/ directory structure.",
+          "limitations": "Requires Claude Code 2.1.x or newer to correctly load the .claude/rules/frame.md configuration. Users must update Frame before opening repositories migrated to the .frame structure to avoid empty project reports."
+        },
+        "fr": {
+          "title": "Télécharger Frame : Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez Frame, l'environnement de développement agentique. Gérez le contexte de vos agents de codage IA et vos spécifications de projet de manière persistante.",
+          "keyword": "Frame ADE, environnement de développement IA, Claude Code, outils développeur",
+          "summary": "Frame est un environnement de développement agentique (ADE) conçu pour offrir un contexte persistant et basé sur des spécifications aux agents de codage IA tels que Claude Code et Codex. Il organise l'architecture du projet, les règles et le suivi des tâches dans un répertoire .frame dédié, garantissant la continuité entre les sessions.",
+          "benefits": "Il évite la perte de contexte en stockant la mémoire du projet dans des fichiers versionnés par Git. L'outil standardise la structure des projets IA, permettant des environnements isolés qui évitent le mélange de données entre différents projets.",
+          "install": "Téléchargez la dernière version pour votre système depuis le dépôt GitHub officiel sur https://github.com/kaanozhan/Frame/releases. Assurez-vous d'utiliser une version de Claude Code compatible avec la structure de répertoire .claude/rules/.",
+          "limitations": "Nécessite Claude Code 2.1.x ou une version ultérieure pour charger correctement la configuration .claude/rules/frame.md. Les utilisateurs doivent mettre à jour Frame avant d'ouvrir des dépôts migrés vers la structure .frame pour éviter des erreurs de lecture du projet."
+        },
+        "ar": {
+          "title": "تحميل Frame ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتحميل Frame، بيئة التطوير المعتمدة على الوكلاء. قم بإدارة سياق وكلاء البرمجة بالذكاء الاصطناعي وتتبع المهام وهيكلية المشروع بملفات مستمرة.",
+          "keyword": "Frame ADE, بيئة تطوير الذكاء الاصطناعي, Claude Code, أدوات المطورين",
+          "summary": "تعد Frame بيئة تطوير معتمدة على الوكلاء (ADE) مصممة لتوفير سياق مستمر ومبني على المواصفات لوكلاء البرمجة بالذكاء الاصطناعي مثل Claude Code وCodex. تقوم الأداة بتنظيم هيكلية المشروع والقواعد وتتبع المهام داخل دليل .frame مخصص، مما يضمن احتفاظ وكلاء الذكاء الاصطناعي بالمعلومات عبر جلسات العمل المختلفة.",
+          "benefits": "تمنع الأداة فقدان السياق من خلال تخزين ذاكرة المشروع في ملفات خاضعة لإصدارات Git. كما توفر هيكلاً موحداً لمشاريع الذكاء الاصطناعي، مما يسمح بإنشاء بيئات معزولة تمنع تداخل البيانات بين المشاريع.",
+          "install": "قم بتحميل أحدث إصدار لنظام التشغيل الخاص بك من مستودع GitHub الرسمي عبر الرابط https://github.com/kaanozhan/Frame/releases. تأكد من استخدام إصدار من Claude Code متوافق مع هيكلية المجلد .claude/rules/.",
+          "limitations": "تتطلب الأداة إصدار Claude Code 2.1.x أو أحدث لتحميل ملف الإعدادات .claude/rules/frame.md بشكل صحيح. يجب تحديث Frame قبل فتح المستودعات التي تم ترحيلها إلى هيكلية .frame لتجنب ظهور المشاريع كفارغة."
+        }
+      }
     },
     {
       "id": "borgbase/vykar",
@@ -2338,9 +2638,100 @@
       "default_branch": "2_0_master"
     }
   ],
-  "published": [],
-  "failures": {},
-  "attempts": {},
+  "published": [
+    "kftray",
+    "codex-rehome",
+    "rio",
+    "clawwork",
+    "jet-pilot",
+    "troupe",
+    "sucrose",
+    "chapar",
+    "yazi",
+    "frame"
+  ],
+  "failures": {
+    "codex": "No verified app logo in publisher README or repository",
+    "vnote": "No verified app logo in publisher README or repository",
+    "app-store-connect-cli": "No verified app logo in publisher README or repository",
+    "syncthing-macos": "No verified app logo in publisher README or repository",
+    "simplenote-electron": "No verified app logo in publisher README or repository",
+    "slackdump": "No verified app logo in publisher README or repository",
+    "kitty": "No verified app logo in publisher README or repository",
+    "gortex": "No verified app logo in publisher README or repository",
+    "pdd": "No verified app logo in publisher README or repository",
+    "sleek": "No verified app logo in publisher README or repository",
+    "otel-desktop-viewer": "No verified app logo in publisher README or repository",
+    "newt": "No verified app logo in publisher README or repository",
+    "terminal": "No verified app logo in publisher README or repository",
+    "pluton": "No verified app logo in publisher README or repository",
+    "snx-rs": "No verified app logo in publisher README or repository",
+    "patina": "No verified app logo in publisher README or repository",
+    "windshift": "No verified app logo in publisher README or repository",
+    "phosphene": "No verified app logo in publisher README or repository",
+    "activitywatch": "No verified app logo in publisher README or repository",
+    "kiri": "No verified app logo in publisher README or repository",
+    "yapa-2": "No verified app logo in publisher README or repository",
+    "virtnbdbackup": "No verified app logo in publisher README or repository",
+    "epiq": "No verified app logo in publisher README or repository",
+    "tinta": "No verified app logo in publisher README or repository",
+    "codeaf": "No verified app logo in publisher README or repository",
+    "nomo": "No verified app logo in publisher README or repository",
+    "adrafinil": "No verified app logo in publisher README or repository",
+    "screenrecorder": "No verified app logo in publisher README or repository",
+    "neomacs": "No verified app logo in publisher README or repository",
+    "rclone": "No verified app logo in publisher README or repository",
+    "netwatch": "No verified app logo in publisher README or repository",
+    "mnemo": "No verified app logo in publisher README or repository",
+    "repoprompt-ce": "No verified app logo in publisher README or repository",
+    "boxbox": "No verified app logo in publisher README or repository"
+  },
+  "attempts": {
+    "codex": 2,
+    "vnote": 3,
+    "app-store-connect-cli": 2,
+    "syncthing-macos": 2,
+    "simplenote-electron": 2,
+    "slackdump": 2,
+    "kitty": 2,
+    "gortex": 2,
+    "pdd": 2,
+    "kftray": 1,
+    "sleek": 3,
+    "otel-desktop-viewer": 2,
+    "newt": 2,
+    "terminal": 2,
+    "pluton": 2,
+    "snx-rs": 2,
+    "patina": 2,
+    "windshift": 3,
+    "phosphene": 2,
+    "codex-rehome": 1,
+    "activitywatch": 2,
+    "kiri": 2,
+    "yapa-2": 3,
+    "virtnbdbackup": 2,
+    "epiq": 3,
+    "tinta": 2,
+    "codeaf": 2,
+    "nomo": 2,
+    "adrafinil": 2,
+    "screenrecorder": 2,
+    "neomacs": 2,
+    "rclone": 2,
+    "netwatch": 2,
+    "rio": 1,
+    "clawwork": 1,
+    "jet-pilot": 1,
+    "mnemo": 3,
+    "troupe": 1,
+    "sucrose": 1,
+    "repoprompt-ce": 2,
+    "chapar": 1,
+    "yazi": 1,
+    "boxbox": 1,
+    "frame": 1
+  },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 5,
