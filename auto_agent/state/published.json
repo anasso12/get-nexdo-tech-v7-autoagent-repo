@@ -30426,5 +30426,602 @@
         "limitations": "تم توفير إعدادات لبنيات ويندوز محددة فقط في أصول الإصدار. يتطلب البناء أو التعبئة المحلية بيئة تطوير Node 24 LTS مُكوّنة."
       }
     }
+  },
+  {
+    "id": "liliu-z/stashbase",
+    "slug": "stashbase",
+    "name": "stashbase",
+    "description": "Open-source local AI workspace for recurring work. Keep your instructions, templates, and past work in local files, ready for Claude Code, Codex, and Antigravity.",
+    "stars": 1454,
+    "last_release": "2026-12-04T19:40:35Z",
+    "last_push": "2026-12-05T15:19:54Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "StashBase-2.19.4-linux-amd64.deb",
+      "StashBase-2.19.4-linux-x86_64.AppImage",
+      "StashBase-2.19.4-mac-arm64.dmg",
+      "StashBase-2.19.4-mac-x64.dmg",
+      "StashBase-2.19.4-win-x64.exe"
+    ],
+    "repo_url": "https://github.com/liliu-z/stashbase",
+    "release_url": "https://github.com/liliu-z/stashbase/releases/tag/v2.19.4",
+    "topics": [
+      "ai-agents",
+      "ai-workspace",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "electron",
+      "local-first",
+      "markdown",
+      "mcp",
+      "productivity",
+      "rag",
+      "typescript"
+    ],
+    "category": "Productivity",
+    "score": 74.251,
+    "trends": [],
+    "selected_date": "2026-12-05",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/liliu-z/stashbase/main/build/icon.png",
+    "copy": {
+      "en": {
+        "title": "Stashbase Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Stashbase for Windows, macOS, and Linux. Manage local AI workspace files, reusable instructions, and templates for recurring tasks.",
+        "keyword": "stashbase desktop workspace",
+        "summary": "Stashbase is a free, open-source local desktop workspace designed to store instructions, templates, and past work in ordinary files for recurring tasks. It allows users to reuse context across Claude, Codex, Antigravity, and the built-in StashBase Agent to draft updates and organize project notes. Documents remain stored in local folders while users retain control over inline edits and reviews.",
+        "benefits": "Keep local files under direct control and share context seamlessly across supported AI tools. Review or undo agent edits inline through an integrated document interface.",
+        "install": "Download the appropriate installer from the official GitHub releases page for your operating system. Alternatively, macOS users can install the application via Homebrew using the command line.",
+        "limitations": "Agent runtime requirements vary, and specific features like local search or PDF text extraction on Intel Macs require macOS 15+. Semantic search requires providing an external OpenAI or OpenRouter API key."
+      },
+      "fr": {
+        "title": "Stashbase Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez Stashbase pour Windows, macOS et Linux. Gérez des espaces de travail IA locaux, des instructions et des modèles.",
+        "keyword": "stashbase espace de travail",
+        "summary": "Stashbase est un espace de travail de bureau open-source et gratuit pour les tâches récurrentes, stockant les instructions et les modèles dans des fichiers locaux. Il permet de réutiliser le contexte avec Claude, Codex, Antigravity ou l'agent StashBase pour rédiger des notes et des mises à jour. Les documents restent stockés localement et les modifications peuvent être examinées ou annulées directement en ligne.",
+        "benefits": "Conservez vos fichiers locaux sous contrôle direct et réutilisez des modèles de travail à travers plusieurs assistants pris en charge. Gérez les modifications apportées par les agents grâce à un système de révision en ligne.",
+        "install": "Téléchargez le programme d'installation correspondant depuis la page officielle des versions GitHub pour votre système d'exploitation. Les utilisateurs de macOS peuvent également installer l'application via Homebrew.",
+        "limitations": "Les exigences d'exécution des agents varient et certaines fonctionnalités avancées sur les Mac Intel nécessitent macOS 15+. La recherche sémantique nécessite une clé API OpenAI ou OpenRouter configurée."
+      },
+      "ar": {
+        "title": "تحميل برنامج Stashbase ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Stashbase لأنظمة ويندوز، ماك، وليناكس. إدارة مساحة عمل الذكاء الاصطناعي المحلية للملفات والقوالب.",
+        "keyword": "مساحة عمل stashbase",
+        "summary": "Stashbase هو مساحة عمل مكتبية مجانية ومفتوحة المصدر للاستخدام المحلي، مصممة للاحتفاظ بالتعليمات والقوالب والأعمال السابقة في ملفات عادية للمهام المتكررة. يتيح البرنامج إعادة استخدام السياق مع أدوات مثل Claude و Codex و Antigravity أو وكيل StashBase المضمن لصياغة الملاحظات والتحديثات. تبقى المستندات مخزنة محلياً بينما يتيح النظام مراجعة التعديلات مباشرة.",
+        "benefits": "الاحتفاظ بالملفات المحلية تحت سيطرتك المباشرة ومشاركة السياق عبر أدوات الذكاء الاصطناعي المدعومة. مراجعة أو التراجع عن تعديلات الوكيل ضمن واجهة المستندات المتكاملة.",
+        "install": "قم بتنزيل مثبت التطبيق المناسب لنظام التشغيل الخاص بك من صفحة الإصدارات الرسمية على جيثب. يمكن لمستخدمي نظام ماك أيضاً تثبيت التطبيق باستخدام مدير الحزم Homebrew.",
+        "limitations": "تختلف متطلبات تشغيل الوكيل، وتتطلب ميزات مثل البحث المحلي على أجهزة ماك بمعالجات إنتل إصدار macOS 15+ كحد أدنى. يتطلب البحث الدلالي توفير مفتاح API خارجي لـ OpenAI أو OpenRouter."
+      }
+    }
+  },
+  {
+    "id": "KitionAI/kition",
+    "slug": "kition",
+    "name": "kition",
+    "description": "Kition: the open pro suite for AI. 16 professional editors in one desktop workspace, edited by you and your agent",
+    "stars": 780,
+    "last_release": "2026-12-05T14:30:34Z",
+    "last_push": "2026-12-05T16:07:10Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "Kition-0.1.4-linux-x64.AppImage",
+      "Kition-0.1.4-macos-arm64.dmg",
+      "Kition-0.1.4-macos-x64.dmg",
+      "Kition-0.1.4-windows-x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/KitionAI/kition",
+    "release_url": "https://github.com/KitionAI/kition/releases/tag/v0.1.4",
+    "topics": [
+      "3d",
+      "agent",
+      "ai",
+      "ai-agent",
+      "cad",
+      "developer",
+      "docx",
+      "excel",
+      "film",
+      "kit",
+      "kition",
+      "markdown",
+      "mcp",
+      "motion",
+      "pdf",
+      "photo",
+      "pptx",
+      "productivity",
+      "rust",
+      "whiteboard"
+    ],
+    "category": "Creative",
+    "score": 70.755,
+    "trends": [],
+    "selected_date": "2026-12-05",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/KitionAI/kition/main/docs/readme/kition-logo.png",
+    "copy": {
+      "en": {
+        "title": "Kition Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Kition desktop workspace featuring sixteen professional editors and an integrated AI agent. Review open source details, system setup, and usage constraints.",
+        "keyword": "Kition desktop app",
+        "summary": "Kition is a desktop workspace that combines sixteen professional editors into a single application for office, design, media, and engineering files. It allows an integrated AI agent to work directly on ordinary files stored in folders on your computer. Users can watch the agent execute targeted changes and choose what to retain.",
+        "benefits": "Includes sixteen specialized editors for formats such as Markdown, spreadsheets, slides, PDFs, and images within one environment. Operates on local files directly while supporting open-source transparency under the Apache-2.0 license.",
+        "install": "Download the appropriate setup installer or package from the official GitHub repository releases page. Execute the downloaded file to complete the desktop application installation on your supported operating system.",
+        "limitations": "Linux support is categorized as experimental by the publisher. The project is currently in a beta development status."
+      },
+      "fr": {
+        "title": "Télécharger Kition et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez l'espace de travail de bureau Kition comprenant seize éditeurs professionnels et un agent IA intégré. Consultez les détails open source et l'installation.",
+        "keyword": "application de bureau Kition",
+        "summary": "Kition est un espace de travail de bureau qui rassemble seize éditeurs professionnels dans une seule application pour les fichiers bureautiques, de design, de média et d'ingénierie. Il permet à un agent IA intégré de travailler directement sur des fichiers ordinaires stockés dans des dossiers sur votre ordinateur. Les utilisateurs peuvent observer l'agent effectuer des modifications ciblées et décider des éléments à conserver.",
+        "benefits": "Comprend seize éditeurs spécialisés pour des formats tels que Markdown, les tableuax, les présentations et les images dans un seul environnement. Fonctionne directement sur les fichiers locaux tout en offrant une transparence open source sous licence Apache-2.0.",
+        "install": "Téléchargez le programme d'installation ou le paquet approprié depuis la page officielle des versions du dépôt GitHub. Exécutez le fichier téléchargé pour finaliser l'installation de l'application de bureau sur votre système d'exploitation pris en charge.",
+        "limitations": "La prise en charge de Linux est considérée comme expérimentale par l'éditeur. Le projet se trouve actuellement en phase de bêta-test."
+      },
+      "ar": {
+        "title": "تنزيل تطبيق Kition ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل مساحة عمل سطح المكتب Kition التي تضم ستة عشر محرراً مهنياً ووكيل ذكاء اصطناعي مدمج. راجع تفاصيل المصدر المفتوح وتثبيت النظام.",
+        "keyword": "تطبيق سطح المكتب Kition",
+        "summary": "Kition هو مساحة عمل لسطح المكتب تدمج ستة عشر محرراً مهنياً في تطبيق واحد للملفات المكتبية والتصميم والوسائط والهندسة. يتيح التطبيق لوكيل ذكاء اصطناعي مدمج العمل مباشرة على الملفات العادية المخزنة في مجلدات على جهاز الكمبيوتر الخاص بك. يمكن للمستخدمين مراقبة الوكيل وهو ينفذ تغييرات مستهدفة وتحديد ما يجب الاحتفاظ به.",
+        "benefits": "يتضمن ستة عشر محرراً متخصصاً لتنسيق ملفات مثل Markdown والجداول والشرائح والصور ضمن بيئة واحدة. يعمل على الملفات المحلية مباشرة مع دعم الشفافية مفتوحة المصدر بموجب ترخيص Apache-2.0.",
+        "install": "قم بتنزيل مثبت الإعداد أو الحزمة المناسبة من صفحة الإصدارات الرسمية لمستودع GitHub. قم بتنفيذ الملف الذي تم تنزيله لإكمال تثبيت تطبيق سطح المكتب على نظام التشغيل المدعوم لديك.",
+        "limitations": "يتم تصنيف دعم نظام لينكس على أنه تجريبي بواسطة الناشر. المشروع حاليا في مرحلة التطوير التجريبي."
+      }
+    }
+  },
+  {
+    "id": "io.github.tobagin.scramble",
+    "slug": "scramble",
+    "name": "Scramble",
+    "description": "Remove metadata from your images",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/io.github.tobagin.scramble",
+    "release_url": "https://flathub.org/apps/io.github.tobagin.scramble",
+    "topics": [
+      "Graphics",
+      "Photography",
+      "Utility"
+    ],
+    "category": "Creative",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-05",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/io/github/tobagin.scramble/35d30d8f8c025ade538ff8c00e802251/icons/128x128/io.github.tobagin.scramble.png",
+    "source_readme": "Remove metadata from your images Scramble is a simple utility for viewing and removing metadata from images. The application\n      provides a clean interface with a drag-and-drop workflow. View detailed image metadata including EXIF, IPTC, and XMP Remove metadata with a single click Batch process multiple images at once — clean an entire folder in one go Load images via drag-and-drop Keep your original files safe with a non-destructive workflow Work offline with no data collection Support JPEG, PNG, TIFF, WebP, HEIF, and HEIC formats",
+    "copy": {
+      "en": {
+        "title": "Scramble Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Scramble desktop software to view and remove image metadata offline. Read installation steps, supported formats, and system constraints.",
+        "keyword": "Scramble desktop download",
+        "summary": "Scramble is an offline desktop utility designed to view and remove metadata such as EXIF, IPTC, and XMP from various image formats. It features a clean interface with drag-and-drop support, allowing users to process individual files or entire folders in batches. The software operates entirely locally without data collection to help keep original files safe.",
+        "benefits": "Supports batch processing of multiple images across formats like JPEG, PNG, TIFF, WebP, HEIF, and HEIC. Operates completely offline with a non-destructive workflow that protects original files.",
+        "install": "Obtain the Flatpak application package from the official Flathub repository link. Follow the standard installation process provided by your Linux desktop environment.",
+        "limitations": "Specific system requirements, exact release versions, and licensing fees are not detailed in the publisher data."
+      },
+      "fr": {
+        "title": "Télécharger Scramble | Guide Logiciel Bureau NEXDO",
+        "meta_description": "Téléchargez Scramble pour afficher et supprimer les métadonnées d'images hors ligne. Consultez les étapes d'installation et les formats pris en charge.",
+        "keyword": "télécharger Scramble bureau",
+        "summary": "Scramble est un utilitaire de bureau simple conçu pour afficher et supprimer les métadonnées EXIF, IPTC et XMP des images. L'application propose un flux de travail par glisser-déposer pour traiter des images individuelles ou des dossiers entiers en lot. Elle fonctionne entièrement hors ligne sans collecte de données.",
+        "benefits": "Prend en charge le traitement par lot de plusieurs images dans des formats tels que JPEG, PNG, TIFF, WebP, HEIF et HEIC. Fonctionne localement avec un flux de travail non destructif pour préserver les fichiers d'origine.",
+        "install": "Récupérez le paquet d'application Flatpak depuis le dépôt officiel Flathub. Suivez la procédure d'installation habituelle de votre environnement Linux.",
+        "limitations": "Les exigences système exactes, les versions de publication et les détails de licence ne sont pas spécifiés dans les données."
+      },
+      "ar": {
+        "title": "تحميل برنامج Scramble للسطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج Scramble لعرض وإزالة بيانات الصور الوصفية دون اتصال. اطلع على خطوات التثبيت والصيغ المدعومة.",
+        "keyword": "تحميل Scramble للكمبيوتر",
+        "summary": "برنامج Scramble هو أداة مكتبية بسيطة مخصصة لعرض وإزالة بيانات الصور الوصفية مثل EXIF وIPTC وXMP. يوفر التطبيق واجهة نظيفة تدعم السحب والإفلات لمعالجة الملفات الفردية أو مجلدات كاملة دفعة واحدة. يعمل البرنامج دون اتصال بالإنترنت بالكامل دون جمع أي بيانات.",
+        "benefits": "يدعم المعالجة الجماعية للصور بصيغ تشمل JPEG وPNG وTIFF وWebP وHEIF وHEIC. يعمل محلياً بالكامل مع تدفق عمل غير مدمر لحماية الملفات الأصلية.",
+        "install": "احصل على حزمة تطبيقات Flatpak من رابط مستودع Flathub الرسمي. اتبع خطوات التثبيت القياسية المتاحة في بيئة سطح المكتب لديك.",
+        "limitations": "متطلبات النظام المحددة وإصدارات الإصدار وتفاصيل الترخيص غير مذكورة في البيانات الرسمية."
+      }
+    }
+  },
+  {
+    "id": "im.riot.Riot",
+    "slug": "element",
+    "name": "Element",
+    "description": "Secure communications platform built around you",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "AGPL-3.0-only OR GPL-3.0-only",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/im.riot.Riot",
+    "release_url": "https://flathub.org/apps/im.riot.Riot",
+    "topics": [
+      "Network",
+      "InstantMessaging",
+      "Chat",
+      "VideoConference"
+    ],
+    "category": "Creative",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-05",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/im/riot/Riot/9bbd3d7fdf46ea030a23febc508c70a1/icons/128x128/im.riot.Riot.png",
+    "source_readme": "Secure communications platform built around you More than group chat: communication Communicate with your team and out of network colleagues more efficiently: use dedicated\n        rooms which persist information from their creation and forever. Forget group emails: join or create rooms per topic, per team, per event… Decide the level\n        of transparency you want to provide across the organisation or project. Cut through the noise by creating notifications that are customised by you and for you. Grab the attention of your colleague by calling out their name and don’t miss a thing with\n        keyword alerts. Deploy bots for fun or practical use with our integrations store. Preliminary Wayland support since 1.7.25. To try running Element natively under Wayland, run: flatpak run im.riot.Riot --enable-features=UseOzonePlatform,WebRTCPipeWireCapturer --ozone-platform=wayland For GNOME, window decorations are currently missing and you'll have to use keyboard shortcuts\n      instead to resize the window.",
+    "copy": {
+      "en": {
+        "title": "Element Download & Desktop Guide | NEXDO",
+        "meta_description": "Get the Element desktop app via Flatpak. Read secure communication features, Wayland setup notes, and known GNOME window constraints.",
+        "keyword": "Element Flatpak download",
+        "summary": "Element is a secure communications platform designed for team collaboration through persistent rooms, topic-based channels, and customized notifications. Users can communicate with colleagues within or outside their network, deploy bots via integrations, and manage communication transparency. The application is distributed as a Flatpak package from Flathub.",
+        "benefits": "Enables efficient communication through persistent dedicated rooms and targeted keyword alerts. Supports workflow automation and engagement using integrations and bots from the store.",
+        "install": "Obtain the Flatpak application package directly from the official Flathub repository link provided. Use the designated command-line instructions if configuring native Wayland support.",
+        "limitations": "Preliminary Wayland support requires manual flags and lacks window decorations on GNOME environments, requiring keyboard shortcuts for resizing."
+      },
+      "fr": {
+        "title": "Element Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez l'application de bureau Element via Flatpak. Découvrez la communication sécurisée, la configuration Wayland et les limites sous GNOME.",
+        "keyword": "Element téléchargement Flatpak",
+        "summary": "Element est une plateforme de communication sécurisée conçue pour la collaboration d'équipe grâce à des salons persistants et des notifications personnalisées. Elle permet de communiquer avec des collègues internes ou externes via des canaux dédiés par sujet et d'intégrer des bots. L'application est fournie en tant que paquet Flatpak officiel.",
+        "benefits": "Facilite les échanges professionnels grâce à des salons persistants et des alertes par mots-clés ciblées. Permet l'automatisation des tâches via une boutique d'intégrations et de bots.",
+        "install": "Récupérez le paquet d'application Flatpak depuis le dépôt officiel Flathub indiqué. Appliquez les paramètres de ligne de commande fournis pour tester l'exécution native sous Wayland.",
+        "limitations": "La prise en charge préliminaire de Wayland nécessite des options manuelles et prive l'interface de décorations de fenêtres sous GNOME."
+      },
+      "ar": {
+        "title": "تحميل برنامج Element ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل تطبيق سطح المكتب Element عبر Flatpak. تعرف على ميزات الاتصال الآمن وإعدادات Wayland والقيود المعروفة في بيئة GNOME.",
+        "keyword": "تحميل Element حزمة Flatpak",
+        "summary": "Element هي منصة اتصالات آمنة مصممة للتعاون الجماعي من خلال غرف دائمة وقنوات تعتمد على الموضوعات والإشعارات المخصصة. تتيح للمستخدمين التواصل مع الزملاء داخل الشبكة وخارجها، ونشر الروبوتات عبر متجر التكاملات. يتم توفير التطبيق كحزمة Flatpak من المستودع الرسمي.",
+        "benefits": "يتيح التواصل الفعال من خلال غرف مخصصة ودائمة وتنبيهات الكلمات الرئيسية المخصصة. يدعم أتمتة المهام وتكامل الروبوتات لاستخدامات العمل المختلفة.",
+        "install": "احصل على حزمة تطبيق Flatpak مباشرة من رابط مستودع Flathub الرسمي المرفق. است استخدم أوامر سطر الأوامر المحددة في حال الرغبة بتجربة التشغيل الأصلي على بيئة Wayland.",
+        "limitations": "يتطلب دعم Wayland الأولي إعدادات يدوية ويعاني من نقص ديكورات النوافذ على بيئة GNOME، مما يتطلب استخدام اختصارات لوحة المفاتيح لتغيير الحجم."
+      }
+    }
+  },
+  {
+    "id": "dev.nicx.mimick",
+    "slug": "mimick",
+    "name": "Mimick",
+    "description": "Back up and browse your photos",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/dev.nicx.mimick",
+    "release_url": "https://flathub.org/apps/dev.nicx.mimick",
+    "topics": [
+      "Utility",
+      "Network"
+    ],
+    "category": "Creative",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-05",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/dev/nicx/mimick/c674236f16b807a735785abf40332565/icons/128x128/dev.nicx.mimick.png",
+    "source_readme": "Back up and browse your photos Mimick is a native Linux desktop client for self-hosted Immich servers. It monitors your folders\n      in the background and automatically syncs photos and videos to your server. Per-folder sync methods: upload only, download only, or full bidirectional sync with optional\n        deletion mirroring. Built-in Library View for browsing your timeline, managing albums, and searching with Smart\n        Search, OCR, and metadata filters. SHA-1 deduplication, parallel upload workers, and offline retry queue for reliable transfers. Environment-aware: automatically pauses on battery or metered connections. Configurable quiet\n        hours and per-folder rules. Built in Rust with GTK4 and Libadwaita. System tray integration and Flatpak sandbox support. Mimick is a community-developed client and is not affiliated with or endorsed by the Immich\n      project.",
+    "copy": {
+      "en": {
+        "title": "Mimick Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Mimick, a native Linux client for self-hosted Immich servers. Back up photos, browse timelines, and sync folders with flexible options.",
+        "keyword": "Mimick desktop client",
+        "summary": "Mimick is a native Linux desktop client designed for self-hosted Immich servers, allowing users to back up and browse photos and videos. It monitors folders in the background to automatically sync media using upload, download, or bidirectional methods. The application also provides a built-in library view for timeline browsing, album management, and searching via metadata, OCR, and Smart Search.",
+        "benefits": "Supports SHA-1 deduplication, parallel upload workers, and an offline retry queue for reliable transfers. Features environment-aware controls that automatically pause on battery or metered connections alongside system tray integration.",
+        "install": "Download the software package as a Flatpak application from the official Flathub repository. Follow the repository instructions to complete the setup on your compatible Linux system.",
+        "limitations": "Mimick is a community-developed client and is not affiliated with or endorsed by the Immich project. Specific release dates and license pricing details are unstated in the available publisher data."
+      },
+      "fr": {
+        "title": "Télécharger Mimick et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez Mimick, un client Linux natif pour serveurs Immich auto-hébergés. Sauvegardez vos photos, parcourez les chronologies et synchronisez.",
+        "keyword": "client bureau Mimick",
+        "summary": "Mimick est un client de bureau Linux natif pour les serveurs Immich auto-hébergés, permettant de sauvegarder et de parcourir des photos et des vidéos. Il surveille les dossiers en arrière-plan pour synchroniser automatiquement les médias via des méthodes de téléchargement, de versement ou bidirectionnelles. L'application intègre également une vue bibliothèque pour explorer la chronologie, gérer les albums et effectuer des recherches avec filtres de métadonnées, OCR et recherche intelligente.",
+        "benefits": "Prend en charge la déduplication SHA-1, les travailleurs de téléversement parallèles et une file d'attente de nouvelle tentative hors ligne pour des transferts fiables. Propose des contrôles sensibles à l'environnement qui se mettent en pause sur batterie ou connexion mesurée, avec intégration dans la barre des tâches.",
+        "install": "Téléchargez le progiciel en tant qu'application Flatpak depuis le dépôt officiel Flathub. Suivez les instructions du dépôt pour terminer l'installation sur votre système Linux compatible.",
+        "limitations": "Mimick est un client développé par la communauté et n'est ni affilié ni endossé par le projet Immich. Les dates de sortie spécifiques et les détails des prix de licence ne sont pas indiqués."
+      },
+      "ar": {
+        "title": "تحميل برنامج Mimick ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Mimick، وهو عميل لينكس محلي لخوادم Immich ذاتية الاستضافة. انسخ الصور احتياطيًا وتصفح التسلسل الزمني بمزيد من الخيارات.",
+        "keyword": "عميل سطح المكتب Mimick",
+        "summary": "Mimick هو عميل سطح مكتب لينكس محلي مصمم لخوادم Immich ذاتية الاستضافة، مما يتيح للمستخدمين نسخ الصور وتخزينها وتصفحها. يقوم مراقبة المجلدات في الخلفية لمزامنة الصور ومقاطع الفيديو تلقائيًا باستخدام خيارات الرفع أو التنزيل أو المزامنة الثنائية الكاملة. يوفر التطبيق أيضًا عرض مكتبة مدمج لتصفح التسلسل الزمني وإدارة الألبومات والبحث باستخدام عوامل تصفح البيانات الوصفية والتعرف البصري على الحروف.",
+        "benefits": "يدعم إزالة البيانات المتكررة بتقنية SHA-1 وعمال الرفع المتوازيين وقائمة انتظار إعادة المحاولة دون اتصال لنقل موثوق. يتضمن إعدادات واعية للبيئة تتوقف مؤقتًا تلقائيًا عند استخدام البطارية أو الاتصالات المحدودة، مع تكامل لوحة النظام.",
+        "install": "قم بتنزيل حزمة البرنامج كتطبيق Flatpak من مستودع Flathub الرسمي. اتبع إرشادات المستودع لإكمال التثبيت على نظام لينكس المتوافق لديك.",
+        "limitations": "Mimick هو عميل مطور من قبل المجتمع وليس لها ارتباط أو تأييد من مشروع Immich. لم يتم ذكر تواريخ الإصدار المحددة أو تفاصيل أسعار التراخيص في البيانات المتوفرة."
+      }
+    }
+  },
+  {
+    "id": "com.github.mtkennerly.ludusavi",
+    "slug": "ludusavi",
+    "name": "Ludusavi",
+    "description": "Back up your PC video game save data",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "MIT",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/com.github.mtkennerly.ludusavi",
+    "release_url": "https://flathub.org/apps/com.github.mtkennerly.ludusavi",
+    "topics": [
+      "Utility",
+      "Archiving",
+      "Compression"
+    ],
+    "category": "Creative",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-05",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/com/github/mtkennerly.ludusavi/b1c67715b5de989f576f3958461edf86/icons/128x128/com.github.mtkennerly.ludusavi.png",
+    "source_readme": "Back up your PC video game save data Ludusavi is a tool for backing up your PC video game save data, written in Rust. It is cross-platform and supports multiple game stores. Features: Ability to back up data from more than 19,000 games plus your own custom entries. Backup and restore for Steam as well as other game libraries. Preview of the backup/restore before actually performing it. Both a graphical interface and command line interface for scripting. (NOTE: CLI is named \"com.github.mtkennerly.ludusavi\" for Flatpak) Tab completion is available for Bash, Fish, Zsh, PowerShell, and Elvish. Support for saves that are stored as files and in the Windows registry, Proton saves with Steam, and Steam screenshots.",
+    "copy": {
+      "en": {
+        "title": "Ludusavi Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Ludusavi for desktop to back up and restore PC game saves across multiple stores. Read the installation and system utility guide.",
+        "keyword": "Ludusavi desktop backup",
+        "summary": "Ludusavi is a desktop utility written in Rust designed to back up and restore PC video game save data. It supports more than 19,000 games, custom entries, and multiple game libraries including Steam, handling both file-based and registry-stored saves.",
+        "benefits": "Users can preview backup and restore operations before execution. The software offers both a graphical interface and a command-line interface with shell tab completion.",
+        "install": "Acquire the software package from the official Flathub repository. Complete the setup by installing the Flatpak application on your desktop environment.",
+        "limitations": "The publisher documentation does not specify precise operating system version requirements or hardware prerequisites beyond being a Flatpak application."
+      },
+      "fr": {
+        "title": "Télécharger Ludusavi | Guide de Bureau NEXDO",
+        "meta_description": "Téléchargez Ludusavi sur bureau pour sauvegarder et restaurer les données de jeux PC. Consultez le guide d'installation officiel.",
+        "keyword": "Ludusavi sauvegarde jeux",
+        "summary": "Ludusavi est un utilitaire de bureau écrit en Rust conçu pour sauvegarder et restaurer les données de sauvegarde de jeux vidéo sur PC. Il prend en charge plus de 19 000 jeux, des entrées personnalisées et plusieurs bibliothèques de jeux, y compris Steam.",
+        "benefits": "Il permet de prévisualiser les opérations de sauvegarde et de restauration avant leur exécution effective. L'outil inclut à la fois une interface graphique et une interface en ligne de commande.",
+        "install": "Obtenez le paquet logiciel depuis le catalogue officiel Flathub. Installez l'application Flatpak sur votre système pour commencer.",
+        "limitations": "La documentation de l'éditeur ne précise pas les exigences exactes du système d'exploitation ni les prérequis matériels."
+      },
+      "ar": {
+        "title": "تحميل برنامج Ludusavi للデスクトップ | NEXDO",
+        "meta_description": "قم بتنزيل Ludusavi لأجهزة سطح المكتب لنسخ بيانات ألعاب الكمبيوتر احتياطياً واستعادةها. اقرأ دليل التثبيت الرسمي.",
+        "keyword": "نسخ احتياطي Ludusavi",
+        "summary": "Ludusavi هي أداة سطح مكتب مكتوبة بلغة Rust مخصصة لعمل نسخ احتياطي واستعادة بيانات حفظ ألعاب الكمبيوتر. تدعم الأداة أكثر من 19,000 لعبة وإدخالات مخصصة ومكتبات ألعاب متعددة بما في ذلك Steam.",
+        "benefits": "تتيح الأداة معاينة عمليات النسخ الاحتياطي والاستعادة قبل تنفيذها بالفعل. يوفر البرنامج واجهة رسومية وواجهة سطر أوامر لدعم البرمجة النصية.",
+        "install": "احصل على حزمة البرمجيات من مستودع Flathub الرسمي. أكمل الإعداد عن طريق تثبيت تطبيق Flatpak على جهازك.",
+        "limitations": "لا توضح وثائق الناشر متطلبات نظام التشغيل الدقيقة أو المتطلبات المسبقة للأجهزة بخلاف كونه تطبيق Flatpak."
+      }
+    }
+  },
+  {
+    "id": "io.github.zarestia_dev.rclone-manager",
+    "slug": "rclone-manager",
+    "name": "RClone Manager",
+    "description": "Browse and sync cloud storage",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/io.github.zarestia_dev.rclone-manager",
+    "release_url": "https://flathub.org/apps/io.github.zarestia_dev.rclone-manager",
+    "topics": [
+      "Network",
+      "Utility"
+    ],
+    "category": "Creative",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-05",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/io/github/zarestia_dev.rclone-manager/6ef6088b60561eeb315b943371db243a/icons/128x128/io.github.zarestia_dev.rclone-manager.png",
+    "source_readme": "Browse and sync cloud storage A graphical interface for rclone that lets you manage cloud storage accounts without using the\n      command line. Supports dozens of providers including Google Drive, Dropbox, OneDrive, and S3. Key features: Visual workflow builder: design multi-step automations with an interactive node-based canvas,\n        triggers, logic, and notifications Quick Runs & Flow automation hub: one-click operation execution, CLI command import,\n        and reusable templates Built-in file manager (Nautilus): browse, copy, move, rename, delete, archive, and preview\n        remote files Rich media preview: support for images, videos, audio, PDFs, Markdown, and code with syntax\n        highlighting Mount cloud storage as a local drive with VFS cache controls Automations: schedule operations using cron expressions or trigger transfers with real-time\n        file system watchers Serve remote storage over HTTP or WebDAV Power management: prevents automatic system sleep while active transfers, mounts, or servers\n        are running System tray integration and customizable keyboard shortcuts for quick control Theme support: dark and light modes with automatic system theme synchronization Encrypted configuration storage with full backup and restore support Multi-backend management with customizable per-operation profiles Troubleshooting: If you encounter an \"Invalid binary\" error during setup, it is likely caused\n      by an outdated system rclone binary. Go to Settings → Core, clear the rclone binary path, and click\n      Save & Reset Engine. When prompted, let the app download and install the latest rclone version\n      automatically. For other issues such as a blank screen or freezes on Linux, refer to the Linux Troubleshooting\n      Guide linked below.",
+    "copy": {
+      "en": {
+        "title": "RClone Manager Download & Desktop Guide | NEXDO",
+        "meta_description": "Download RClone Manager desktop software to browse and sync cloud storage accounts graphically. Review installation steps, system requirements, and constraints.",
+        "keyword": "RClone Manager desktop",
+        "summary": "RClone Manager is a graphical interface designed for managing cloud storage accounts without using the command line. It supports dozens of providers including Google Drive, Dropbox, OneDrive, and S3. The software provides a built-in file manager, visual workflow builder, and options to mount cloud storage as a local drive.",
+        "benefits": "Users can visually browse, copy, move, and preview remote files directly from a desktop interface. It includes automation tools, media previews, and system tray integration.",
+        "install": "Obtain the Flatpak application package from the official Flathub repository link provided in the publisher catalog. Follow standard Flatpak installation procedures on your system to complete the setup.",
+        "limitations": "Setup may encounter an invalid binary error if the system rclone binary is outdated, requiring a manual reset in settings. Linux environments might experience a blank screen or freezes requiring specific troubleshooting."
+      },
+      "fr": {
+        "title": "RClone Manager Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez le logiciel RClone Manager pour parcourir et synchroniser vos stockages cloud graphiquement. Consultez l'installation, les limites et les détails.",
+        "keyword": "RClone Manager bureau",
+        "summary": "RClone Manager est une interface graphique conçue pour gérer des comptes de stockage cloud sans utiliser la ligne de commande. Il prend en charge de nombreux fournisseurs tels que Google Drive, Dropbox, OneDrive et S3. Le logiciel intègre un gestionnaire de fichiers, un constructeur de flux visuel et des options de montage local.",
+        "benefits": "Les utilisateurs peuvent parcourir, copier, déplacer et prévisualiser des fichiers distants directement depuis une interface de bureau. L'outil intègre des fonctions d'automatisation, des aperçus multimédias et une gestion de l'alimentation.",
+        "install": "Obtenez le paquet d'application Flatpak depuis le lien du dépôt officiel Flathub indiqué dans le catalogue. Suivez la procédure d'installation Flatpak standard sur votre système pour terminer.",
+        "limitations": "La configuration peut afficher une erreur de binaire invalide si le binaire rclone du système est obsolète, nécessitant une réinitialisation. Des écrans vides ou des gels peuvent survenir sous Linux selon le matériel."
+      },
+      "ar": {
+        "title": "تنزيل RClone Manager ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب RClone Manager لتصفح ومزامنة التخزين السحابي رسومياً. مراجعة خطوات التثبيت، القيود، والميزات بدقة.",
+        "keyword": "RClone Manager سطح المكتب",
+        "summary": "RClone Manager هي واجهة رسومية مصممة لإدارة حسابات التخزين السحابي دون الحاجة لاستخدام سطر الأوامر. يدعم البرنامج عشرات المزودين بما في ذلك Google Drive و Dropbox و OneDrive و S3. يتضمن التطبيق مدير ملفات مدمج، ومنشئ سير عمل مرئي، وإمكانية تثبيت التخزين السحابي كقرص محلي.",
+        "benefits": "يتيح للمستخدمين تصفح ونسخ ونقل ومعاينة الملفات البعيدة مباشرة من واجهة سطح المكتب. يتضمن أدوات أتمتة، ومعاينات وسائط غنية، وتكامل مع درج النظام.",
+        "install": "احصل على حزم تطبيقات Flatpak من رابط مستودع Flathub الرسمي المتوفر في فهرس الناشر. اتبع إجراءات تثبيت Flatpak القياسية على نظامك لإكمال الإعداد.",
+        "limitations": "قد تواجه خطأ في الملف الثنائي أثناء الإعداد إذا كان ملف rclone الخاص بالنظام قديمًا، مما يتطلب إعادة تعيين من الإعدادات. قد تحدث شاشات فارغة أو تجميد على نظام لينكس تتطلب الرجوع لدليل استكشاف الأخطاء وإصلاحها."
+      }
+    }
+  },
+  {
+    "id": "com.netxms.NetXMSClient52",
+    "slug": "netxms-5-2",
+    "name": "NetXMS 5.2",
+    "description": "Control your network monitoring",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-2.0-only",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/com.netxms.NetXMSClient52",
+    "release_url": "https://flathub.org/apps/com.netxms.NetXMSClient52",
+    "topics": [
+      "Network",
+      "Monitor"
+    ],
+    "category": "Creative",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-05",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/com/netxms/NetXMSClient52/cb3bf2afbdb7fc80eeb3a9bbb8fa7eaf/icons/128x128/com.netxms.NetXMSClient52.png",
+    "source_readme": "Control your network monitoring This app is a desktop client for accessing NetXMS v5.2.x server. NetXMS is an enterprise grade multi-platform modular open source network management and monitoring\n      system. It provides comprehensive event management, performance monitoring, alerting, reporting and\n      graphing for all layers of IT infrastructure — from network devices to business application layer. Having been designed with flexibility and scalability in mind, NetXMS features a wide range\n      of supported platforms. It is licensed under the GNU General Public License version 2 as published by the Free Software\n      Foundation.",
+    "copy": {
+      "en": {
+        "title": "NetXMS 5.2 Download & Desktop Guide | NEXDO",
+        "meta_description": "Download NetXMS 5.2 desktop client for IT infrastructure monitoring. Review open-source license terms, Flathub source details, and software limitations.",
+        "keyword": "NetXMS 5.2 desktop client",
+        "summary": "NetXMS 5.2 functions as a desktop client designed to access NetXMS v5.2.x network management servers. It supports event management, performance monitoring, alerting, reporting, and graphing across IT layers. The software is distributed under the GNU General Public License version 2.",
+        "benefits": "Provides multi-platform network management capabilities from a dedicated desktop interface. Covers comprehensive IT infrastructure monitoring from network devices to applications.",
+        "install": "Acquire the software package directly from the verified Flathub application catalog. Install the Flatpak application package to your compatible desktop environment.",
+        "limitations": "Requires a pre-existing NetXMS v5.2.x server connection to function. Exact release dates and hardware benchmarks are not specified by the publisher."
+      },
+      "fr": {
+        "title": "Télécharger NetXMS 5.2 et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez le client de bureau NetXMS 5.2 pour la supervision réseau. Consultez la licence open source, la source Flathub et les contraintes techniques.",
+        "keyword": "client bureau NetXMS 5.2",
+        "summary": "NetXMS 5.2 est un client de bureau conçu pour se connecter aux serveurs de gestion réseau NetXMS v5.2.x. Il prend en charge la gestion des événements, la surveillance des performances, les alertes, les rapports et les graphiques. Ce système open source est distribué sous licence GNU General Public License version 2.",
+        "benefits": "Permet de superviser l'infrastructure informatique et les applications depuis une interface dédiée. Offre des fonctionnalités modulaires pour la gestion des équipements réseau.",
+        "install": "Obtenez le paquet logiciel directement depuis le catalogue d'applications officiel Flathub. Installez l'application Flatpak sur votre système d'exploitation compatible.",
+        "limitations": "Nécessite une connexion préalable à un serveur NetXMS v5.2.x opérationnel. Les dates de sortie exactes et les prérequis matériels ne sont pas fournis."
+      },
+      "ar": {
+        "title": "تحميل برنامج NetXMS 5.2 ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل العميل المكتبى NetXMS 5.2 لمراقبة البنية التحتية لتكنولوجيا المعلومات. راجع شروط الترخيص ومصدر التنزيل القيود التقنية.",
+        "keyword": "عميل سطح المكتب NetXMS 5.2",
+        "summary": "يعمل NetXMS 5.2 كعميل لسطح المكتب مخصص للوصول إلى خوادم إدارة الشبكات NetXMS v5.2.x. يوفر نظام إدارة الأحداث ومراقبة الأداء والتنبيهات والتقارير لمختلف طبقات البنية التحتية. البرنامج مرخص بموجب رخصة جنو العمومية الإصدار 2.",
+        "benefits": "يوفر إمكانية التحكم في مراقبة الشبكات وتكنولوجيا المعلومات عبر واجهة سطح المكتب. يدعم إدارة الأحداث والرسوم البيانية الخاصة بأداء البنية التحتية.",
+        "install": "احصل على حزمة البرنامج مباشرة من مستودع تطبيقات Flathub الرسمي. قم بتثبيت حزمة تطبيق Flatpak على بيئة سطح المكتب المتوافقة لديك.",
+        "limitations": "يتطلب الاتصال بخادم NetXMS v5.2.x مسبق لكي يعمل بشكل صحيح. تواريخ الإصدار الدقيقة ومتطلبات الأجهزة غير محددة من قبل الناشر."
+      }
+    }
+  },
+  {
+    "id": "io.github.seja_arctic_fox.vidcom",
+    "slug": "vidcom",
+    "name": "VidCom",
+    "description": "Archive your videos easily",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-only",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/io.github.seja_arctic_fox.vidcom",
+    "release_url": "https://flathub.org/apps/io.github.seja_arctic_fox.vidcom",
+    "topics": [
+      "Utility",
+      "AudioVideo"
+    ],
+    "category": "Creative",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-05",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/io/github/seja_arctic_fox.vidcom/568d05e6db39d67a491c73947a7af618/icons/128x128/io.github.seja_arctic_fox.vidcom.png",
+    "source_readme": "Archive your videos easily VidCom (short for Video Compression) is a simple utility for archiving videos. It offers both\n      GUI and CLI interfaces and utilises ffmpeg for the video encoding. VidCom features two modes; Archive mode and Compress mode : Archive mode compresses a video as much as possible without losing target image\n        quality. Compress mode compresses a video to a specified target size. There are also other options for quick setup, such as reducing resolution and frame rate, choosing\n      an output directory and a trimming function. More advanced users can set the codec used for encoding\n      and tweak some parameters of chosen codec to trade time for better compression and vice versa. You can process as many videos as you want by adding them to a queue (GUI) or specifying their\n      paths in the command (CLI). Whether you want your memories to take up less space or just share a funny video clip with your\n      friends, this app makes it easy for you. Features Archiving videos Compressing videos to target sizes Simple and clean GTK4 + Adwaita user interface CLI for automation Uses ffmpeg for encoding Avaiable codecs are AV1, HEVC, VP9, AVC Written in C++",
+    "copy": {
+      "en": {
+        "title": "VidCom Download & Desktop Guide | NEXDO",
+        "meta_description": "Download VidCom for desktop from Flathub. Archive and compress video files using FFmpeg via a GTK4 GUI or CLI queue interface.",
+        "keyword": "VidCom download",
+        "summary": "VidCom is a desktop utility designed to archive and compress video files using FFmpeg. It provides both a GTK4 graphical user interface and a command-line interface, supporting batch processing through queues and multiple codecs such as AV1, HEVC, VP9, and AVC.",
+        "benefits": "Users can choose between Archive mode to minimize file size while preserving image quality or Compress mode to target a specific file size. Additional controls allow for resolution reduction, frame rate adjustment, trimming, and advanced codec parameter tweaking.",
+        "install": "Obtain the Flatpak application package directly from the official Flathub repository catalog. Follow the standard desktop installation instructions provided on the listing page.",
+        "limitations": "Encoding performance depends on the chosen codec and parameters, which may require significant processing time for better compression ratios."
+      },
+      "fr": {
+        "title": "Télécharger VidCom - Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez VidCom pour le bureau depuis Flathub. Archivez et compressez des fichiers vidéo à l'aide de FFmpeg via une interface GTK4 ou CLI.",
+        "keyword": "télécharger VidCom",
+        "summary": "VidCom est un utilitaire de bureau conçu pour archiver et compresser des vidéos à l'aide de FFmpeg. Il propose des interfaces graphiques GTK4 et en ligne de commande, prenant en charge le traitement par lots et divers codecs tels que AV1, HEVC, VP9 et AVC.",
+        "benefits": "Il offre un mode Archive pour réduire la taille sans perte de qualité visuelle et un mode Compresser pour atteindre une taille cible spécifique. Des options supplémentaires permettent de rogner les vidéos, de réduire la résolution ou de modifier les paramètres des codecs.",
+        "install": "Récupérez le paquet d'application Flatpak directement depuis le catalogue du dépôt officiel Flathub. Suivez les étapes d'installation indiquées sur la page de la source.",
+        "limitations": "Le temps de traitement peut varier de manière significative selon les codecs et les réglages de compression avancés sélectionnés."
+      },
+      "ar": {
+        "title": "تحميل برنامج VidCom للسطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل VidCom لسطح المكتب من Flathub. أرشفة واضغط ملفات الفيديو باستخدام FFmpeg عبر واجهة مستخدم GTK4 أو سطر الأوامر.",
+        "keyword": "تحميل VidCom",
+        "summary": "VidCom هو أداة لسطح المكتب مخصصة لأرشفة و ضغط ملفات الفيديو باستخدام برنامج FFmpeg. يوفر واجهة رسومية تعتمد على GTK4 وواجهة سطر أوامر، مع دعم قائمة الانتظار للمعالجة المتعددة واستخدام ترميزات مثل AV1 و HEVC و VP9 و AVC.",
+        "benefits": "يتيح وضع الأرشفة تقليل حجم الفيديو لأقصى حد مع الحفاظ على الجودة، بينما يضغط وضع الضغط الفيديو إلى حجم محدد مسبقاً. كما يتضمن خيارات لتعديل دقة العرض ومعدل الإطارات وقص المقاطع والتحكم في إعدادات الترميز المتقدمة.",
+        "install": "احصل على حزمة تطبيق Flatpak مباشرة من مستودع الفهرس الرسمي في Flathub. اتبع خطوات التثبيت المعتادة المذكورة في مصدر التطبيق.",
+        "limitations": "تعتمد سرعة المعالجة على خيارات الترميز المحددة، مما قد يتطلب وقتاً أطول للوصول إلى نسب ضغط أفضل."
+      }
+    }
+  },
+  {
+    "id": "com.toolstack.Folio",
+    "slug": "folio",
+    "name": "Folio",
+    "description": "Beautiful markdown note-taking app",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0+",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/com.toolstack.Folio",
+    "release_url": "https://flathub.org/apps/com.toolstack.Folio",
+    "topics": [
+      "Utility",
+      "TextEditor"
+    ],
+    "category": "Productivity",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-05",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/com/toolstack/Folio/ded7a90c389b6f92f62850de9650b6a5/icons/128x128/com.toolstack.Folio.png",
+    "source_readme": "Beautiful markdown note-taking app Create notebooks and take notes in markdown Some features include: Almost WYSIWYG markdown rendering Searchable through GNOME search Highlight and strikethrough text formatting App themeing based on notebook color Trash can Markdown document Optional line numbers Optional auto save Open links with Control-Click Link to other notes in Folio Automatically create links for bare URL's and e-mail addresses",
+    "copy": {
+      "en": {
+        "title": "Folio Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Folio desktop software for Linux via Flathub. Read verified installation steps, markdown note-taking features, and software limitations.",
+        "keyword": "Folio desktop download",
+        "summary": "Folio is a productivity desktop application designed for creating notebooks and taking notes using markdown. It provides near-WYSIWYG markdown rendering, text formatting options, and document management features like a trash can. Users can organize notes with custom notebook colors that influence app themeing and search entries via GNOME search.",
+        "benefits": "Features include optional auto-saving, line numbers, and internal linking between notes. Bare URLs and email addresses automatically convert to functional links.",
+        "install": "Obtain the Flatpak application package from the official Flathub repository catalog. Follow the standard Flathub platform instructions to complete the desktop installation.",
+        "limitations": "The exact release date and specific licensing details beyond GPL-3.0+ are unstated in the publisher data. Unverified device compatibility and performance benchmarks are unknown."
+      },
+      "fr": {
+        "title": "Télécharger Folio | Guide de Bureau NEXDO",
+        "meta_description": "Téléchargez l'application de bureau Folio pour Linux via Flathub. Consultez les étapes d'installation et les fonctionnalités de notes en markdown.",
+        "keyword": "télécharger Folio bureau",
+        "summary": "Folio est une application de bureau de productivité conçue pour créer des carnets et prendre des notes en markdown. Elle propose un rendu markdown quasi WYSIWYG, des options de formatage de texte et des fonctionnalités de gestion de documents comme une corbeille. Les utilisateurs peuvent organiser leurs notes avec des couleurs de carnets personnalisées et effectuer des recherches via GNOME search.",
+        "benefits": "Les fonctionnalités incluent la sauvegarde automatique optionnelle, les numéros de ligne et les liens internes entre les notes. Les URL nues et les adresses e-mail se convertissent automatiquement en liens actifs.",
+        "install": "Obtenez le paquet d'application Flatpak depuis le catalogue du dépôt officiel Flathub. Suivez la procédure standard de la plateforme Flathub pour terminer l'installation sur le bureau.",
+        "limitations": "La date de sortie exacte et les détails de licence spécifiques au-delà de GPL-3.0+ ne sont pas mentionnés dans les données de l'éditeur. La compatibilité des appareils et les performances restent non vérifiées."
+      },
+      "ar": {
+        "title": "تحميل برنامج Folio | دليل سطح المكتب NEXDO",
+        "meta_description": "قم بتنزيل تطبيق سطح المكتب Folio لنظام لينكس عبر Flathub. اطلع على خطوات التثبيت المعتمدة وميزات تدوين الملاحظات باستخدام ماركدون.",
+        "keyword": "تحميل برنامج Folio سطح المكتب",
+        "summary": "فوليو هو تطبيق سطح مكتب للإنتاجية مخصص لإنشاء دفاتر الملاحظات وتدوين الملاحظات باستخدام ماركدون. يوفر التطبيق عرضا تقريبيا يشبه ما ترى هو ما تحصل عليه لماركدون، وخيارات لتنسيق النصوص، وميزات لإدارة المستندات مثل سلة المهملات. يمكن للمستخدمين تنظيم ملاحظاتهم باستخدام ألوان مخصصة لدفاتر الملاحظات والبحث ضمن نظام بحث جنوم.",
+        "benefits": "تشمل الميزات الحفظ التلقائي الاختياري، وأرقام الأسطر، والربط الداخلي بين الملاحظات. تتحول عناوين وارتباطات الإنترنت الظاهرة وعناوين البريد الإلكتروني تلقائيا إلى روابط قابلة للنقر.",
+        "install": "احصل على حزمة تطبيق فلاتباك من كتالوج مستودع Flathub الرسمي. اتبع إرشادات منصة Flathub القياسية لإكمال تثبيت التطبيق على سطح المكتب.",
+        "limitations": "تاريخ الإصدار الدقيق وتفاصيل الترخيص المحددة بخلاف GPL-3.0+ غير معلنة في بيانات الناشر. توافق الأجهزة ومعايير الأداء غير مؤكدة."
+      }
+    }
   }
 ]
