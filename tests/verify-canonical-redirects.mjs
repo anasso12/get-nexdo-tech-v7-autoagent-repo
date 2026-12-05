@@ -10,7 +10,7 @@ assert.equal(cfg.main, 'worker/redirects.mjs');
 assert.equal(cfg.workers_dev, false);
 assert.equal(cfg.assets.binding, 'ASSETS');
 assert.equal(cfg.assets.html_handling, 'auto-trailing-slash');
-assert.equal(cfg.assets.not_found_handling, '404-page');
+assert.equal(cfg.assets.not_found_handling, 'none');
 assert.deepEqual(cfg.assets.run_worker_first, aliases);
 assert.equal(aliases.length, 5);
 
@@ -75,4 +75,18 @@ const postResp = await worker.fetch(new Request('https://nexdo.tech/developer-to
 assert.equal(await postResp.text(), '/developer-tools.html');
 assert.equal(calls, 9);
 
-console.log(`PASS: 30 exact alias checks, ${checkedRedirectRequests} scalable locale/slash redirects, legacy host redirects, and 9 asset/POST delegations.`);
+// 6. Genuine 404 paths render the custom /404 page with HTTP 404 status
+const notFoundEnv = {
+  ASSETS: {
+    fetch: async req => {
+      const p = new URL(req.url).pathname;
+      if (p === '/404') return new Response('NEXDO · HTTP 404', { status: 200, headers: { 'content-type': 'text/html' } });
+      return new Response('missing', { status: 404 });
+    },
+  },
+};
+const missingResp = await worker.fetch(new Request('https://nexdo.tech/definitely-missing-page-xyz/'), notFoundEnv);
+assert.equal(missingResp.status, 404);
+assert.match(await missingResp.text(), /NEXDO · HTTP 404/);
+
+console.log(`PASS: 30 exact alias checks, ${checkedRedirectRequests} scalable locale/slash redirects, legacy host redirects, custom 404 preservation, and 9 asset/POST delegations.`);

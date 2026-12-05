@@ -15,7 +15,7 @@ class TestConfig(unittest.TestCase):
             with self.subTest(key=key):
                 cfg=copy.deepcopy(self.cfg);cfg[key]=value
                 with self.assertRaises(AssertionError):validate(cfg)
-        for key,value in [('directory','./other'),('binding','OTHER'),('run_worker_first',True),('run_worker_first',['/*']),('not_found_handling','none')]:
+        for key,value in [('directory','./other'),('binding','OTHER'),('run_worker_first',True),('run_worker_first',['/*']),('not_found_handling','404-page'),('not_found_handling','single-page-application')]:
             with self.subTest(key=key):
                 cfg=copy.deepcopy(self.cfg);cfg['assets'][key]=value
                 with self.assertRaises(AssertionError):validate(cfg)

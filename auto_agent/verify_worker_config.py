@@ -17,7 +17,9 @@ def validate(cfg, root=ROOT):
     assert assets.get('directory') == './site', 'Unexpected asset directory'
     assert assets.get('binding') == 'ASSETS', 'Missing approved asset binding'
     assert assets.get('html_handling') == 'auto-trailing-slash', 'Unexpected HTML routing'
-    assert assets.get('not_found_handling') == '404-page', 'Missing genuine 404 handling'
+    # Unmatched legacy URLs rely on not_found_handling="none" so the Worker
+    # executes redirect-map lookups while existing static assets bypass Worker.
+    assert assets.get('not_found_handling') == 'none', 'not_found_handling must be "none" so unmatched paths reach Worker redirects'
     assert assets.get('run_worker_first') == HTML_ALIASES, 'Worker execution must remain restricted to approved aliases'
     for path in ('worker/redirects.mjs', 'worker/redirect-map.json', 'site/index.html', 'site/sitemap.xml'):
         assert (root / path).is_file(), 'Missing required file: ' + path

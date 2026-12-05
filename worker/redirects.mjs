@@ -17,9 +17,10 @@
 //     at runtime
 //   * static assets and current pages are served directly by Cloudflare Static
 //     Assets without invoking the Worker (run_worker_first is restricted to
-//     the 5 legacy .html aliases); unmatched paths invoke the Worker, and
-//     anything not in redirect-map.json falls through to env.ASSETS.fetch()
-//     so genuine 404s stay 404s
+//     the 5 legacy .html aliases); not_found_handling: "none" ensures
+//     unmatched legacy paths invoke the Worker for O(1) 301 redirects instead
+//     of returning an edge 404 before redirects run; genuine misses fall
+//     through to env.ASSETS.fetch() and render /404.html with HTTP 404
 
 import redirectMap from "./redirect-map.json" with { type: "json" };
 
@@ -90,7 +91,20 @@ export default {
       return redirect(destination, url.search);
     }
 
-    // 3. Serve the asset. not_found_handling: "404-page" keeps real 404s real.
-    return env.ASSETS.fetch(request);
+    // 3. Serve the asset or render the genuine 404 page with status 404.
+    const assetResponse = await env.ASSETS.fetch(request);
+    if (assetResponse.status !== 404) {
+      return assetResponse;
+    }
+    for (const notFoundPath of ["/404", "/404.html"]) {
+      const notFoundPage = await env.ASSETS.fetch(new Request(new URL(notFoundPath, url.origin)));
+      if (notFoundPage.ok) {
+        return new Response(request.method === "HEAD" ? null : notFoundPage.body, {
+          status: 404,
+          headers: new Headers(notFoundPage.headers),
+        });
+      }
+    }
+    return assetResponse;
   },
 };
