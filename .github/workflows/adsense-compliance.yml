@@ -15,6 +15,7 @@ permissions:
   contents: write
 jobs:
   preflight:
+    if: github.repository == 'anasso12/get-nexdo-tech-v7-autoagent-repo' && (github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch')
     runs-on: ${{ vars.NEXDO_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 20
     env:

@@ -8,7 +8,8 @@ permissions:
 
 jobs:
   upload-worker-preview:
-    runs-on: ubuntu-latest
+    if: github.repository == 'anasso12/get-nexdo-tech-v7-autoagent-repo'
+    runs-on: ${{ vars.NEXDO_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 20
     env:
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

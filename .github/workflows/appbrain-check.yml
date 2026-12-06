@@ -7,7 +7,8 @@ permissions:
   contents: read
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    if: github.repository == 'anasso12/get-nexdo-tech-v7-autoagent-repo'
+    runs-on: ${{ vars.NEXDO_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 5
     env:
       APPBRAIN_API_KEY: ${{ secrets.APPBRAIN_API_KEY }}
