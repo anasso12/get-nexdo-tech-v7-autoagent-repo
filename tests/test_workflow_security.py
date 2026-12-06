@@ -11,6 +11,7 @@ class TestWorkflowSecurity(unittest.TestCase):
         for wf in sorted(WORKFLOWS.glob("*.yml")):
             txt = wf.read_text(encoding="utf-8")
             self.assertNotIn("\t", txt, f"Tab indentation in {wf.name}")
+            self.assertNotIn("cache: 'pip'", txt, f"Unsupported pip cache without lockfile in {wf.name}")
             self.assertIsNone(
                 re.search(r"^\s*(pull_request|pull_request_target|issue_comment)\s*:", txt, re.M),
                 f"Untrusted PR/comment trigger disallowed in {wf.name}",
