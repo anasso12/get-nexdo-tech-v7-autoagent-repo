@@ -8,18 +8,11 @@ on:
       - 'auto_agent/agent.py'
       - '.github/workflows/auto-publish.yml'
   schedule:
-    # Discovery first, then up to ten individual publication slots. All times UTC.
+    # Consolidated from 11 crons/day to 3 batched crons/day (morning, midday, catch-up).
+    # Each run publishes up to 25 verified apps (stopping early at 50/50) so all 50 PC apps/day publish with minimal overhead.
     - cron: '17 6 * * *'
-    - cron: '11 8 * * *'
-    - cron: '41 9 * * *'
-    - cron: '11 11 * * *'
-    - cron: '41 12 * * *'
-    - cron: '11 14 * * *'
-    - cron: '41 15 * * *'
-    - cron: '11 17 * * *'
-    - cron: '41 18 * * *'
-    - cron: '11 20 * * *'
-    - cron: '11 22 * * *'
+    - cron: '11 13 * * *'
+    - cron: '11 21 * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -39,8 +32,8 @@ permissions:
 jobs:
   research-and-publish:
     if: ${{ github.event_name != 'push' || contains(github.event.head_commit.message, '[publish-today]') || contains(github.event.head_commit.message, '[recover-deploy]') }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 55
+    runs-on: ${{ vars.NEXDO_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 30
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GH_TOKEN: ${{ github.token }}
@@ -58,6 +51,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: 'pip'
+      - name: Restore incremental build cache
+        uses: actions/cache@v4
+        with:
+          path: .nexdo-cache
+          key: ${{ runner.os }}-nexdo-stage-${{ github.run_id }}
+          restore-keys: |
+            ${{ runner.os }}-nexdo-stage-
       - name: Install HTML parser
         run: python -m pip install --disable-pip-version-check "beautifulsoup4>=4.12,<5"
       - name: Choose daily mode
@@ -73,13 +74,33 @@ jobs:
             echo 'mode=deploy_existing' >> "$GITHUB_OUTPUT"
           elif [ "${EVENT_NAME}" = 'schedule' ] || [ "${EVENT_NAME}" = 'push' ] || [ "${REQUESTED}" = 'publish_today' ]; then
             echo 'mode=publish_today' >> "$GITHUB_OUTPUT"
-          elif [ "${REQUESTED}" = 'discover' ] || [ "${SCHEDULE}" = '17 6 * * *' ]; then
+          elif [ "${REQUESTED}" = 'discover' ]; then
             echo 'mode=discover' >> "$GITHUB_OUTPUT"
           else
             echo 'mode=publish' >> "$GITHUB_OUTPUT"
           fi
+      - name: Check remaining daily PC quota
+        id: quota
+        shell: bash
+        run: |
+          needs=true
+          if [ "${{ steps.choose.outputs.mode }}" = 'publish_today' ] && [ "${{ github.event_name }}" = 'schedule' ]; then
+            if python - <<'PY_QUOTA'
+          import sys
+          sys.path.insert(0, 'auto_agent')
+          import daily_quota_audit as q
+          rows = [r for r in q.build() if r['category'].startswith('PC ')]
+          missing = sum(max(0, r['target'] - r['published']) for r in rows)
+          print(f'Remaining PC quota today ({q.DAY}): {missing}')
+          sys.exit(0 if missing == 0 else 1)
+          PY_QUOTA
+            then
+              needs=false
+            fi
+          fi
+          echo "needs_work=$needs" >> "$GITHUB_OUTPUT"
       - name: Check API key is configured
-        if: steps.choose.outputs.mode != 'deploy_existing'
+        if: steps.choose.outputs.mode != 'deploy_existing' && steps.quota.outputs.needs_work == 'true'
         shell: bash
         run: |
           if [ -z "${GEMINI_API_KEY}" ]; then
@@ -87,18 +108,18 @@ jobs:
             exit 1
           fi
       - name: Discover today's candidates before publishing
-        if: steps.choose.outputs.mode == 'publish_today'
+        if: steps.choose.outputs.mode == 'publish_today' && steps.quota.outputs.needs_work == 'true'
         shell: bash
         run: |
           TODAY="$(TZ=Africa/Casablanca date +%F)"
           QUEUE="auto_agent/state/${TODAY}.json"
-          if [ ! -f "$QUEUE" ] || python -c 'import json,sys; q=json.load(open(sys.argv[1])); sys.exit(0 if len(q.get("published",[]))<50 else 1)' "$QUEUE"; then
-            echo "No queue for ${TODAY}; discovering candidates"
+          if [ ! -f "$QUEUE" ] || python -c 'import json,sys; q=json.load(open(sys.argv[1])); sys.exit(0 if len(q.get("published",[]))<50 and len(q.get("queue",[]))<60 else 1)' "$QUEUE"; then
+            echo "Discovering or refilling queue for ${TODAY}"
             python auto_agent/agent.py --mode discover
           fi
           test -s "$QUEUE" || { echo 'No validated discovery queue' >&2; exit 1; }
       - name: Commit discovery queue for safe retry
-        if: steps.choose.outputs.mode == 'publish_today'
+        if: steps.choose.outputs.mode == 'publish_today' && steps.quota.outputs.needs_work == 'true'
         shell: bash
         run: |
           git config user.name 'GET.NEXDO Auto Agent'
@@ -110,31 +131,43 @@ jobs:
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
       - name: Discover or publish verified apps
-        if: steps.choose.outputs.mode != 'deploy_existing'
+        id: publish
+        if: steps.choose.outputs.mode != 'deploy_existing' && steps.quota.outputs.needs_work == 'true'
         shell: bash
         run: |
           MODE="${{ steps.choose.outputs.mode }}"
+          successful=0
           if [ "$MODE" = 'publish_today' ]; then
             TODAY="$(TZ=Africa/Casablanca date +%F)"
             QUEUE="auto_agent/state/${TODAY}.json"
-            echo "Publishing a verified batch toward 10 apps/category (50 PC max per day) from ${QUEUE}"
-            successful=0
-            for i in $(seq 1 10); do
-              echo "::group::Publish attempt ${i}/10"
-              if python auto_agent/agent.py --mode publish; then
-                # Stage only verified apps. If a later app fails, the staged
-                # files provide a safe rollback point and still get deployed.
+            echo "Publishing verified batch toward 10 apps/category (50 PC max per day) from ${QUEUE}"
+            for i in $(seq 1 25); do
+              if python -c 'import json,sys; q=json.load(open(sys.argv[1])); sys.exit(0 if len(q.get("published",[]))>=50 else 1)' "$QUEUE" 2>/dev/null; then
+                echo "Daily PC quota 50/50 reached; stopping batch early."
+                break
+              fi
+              echo "::group::Publish attempt ${i}/25"
+              out_log="/tmp/nexdo-publish-${i}.log"
+              if python auto_agent/agent.py --mode publish >"$out_log" 2>&1; then
+                cat "$out_log"
+                if grep -q "No remaining eligible candidates for today" "$out_log"; then
+                  git add "$QUEUE"
+                  echo "::endgroup::"
+                  break
+                fi
                 git add site/ auto_agent/state/
                 successful=$((successful+1))
               else
+                cat "$out_log"
                 echo "::warning::App generation failed at attempt ${i}; preserving earlier verified apps and continuing."
-                # Reset files changed by the failed app to the staged snapshot.
-                # Preserve the failed candidate and its actual reason for later retries.
                 git restore --worktree -- site/
                 git restore --worktree -- auto_agent/state/published.json
                 git add "$QUEUE"
                 git clean -fd -- site/apps/ site/fr/apps/ site/ar/apps/
                 echo "::endgroup::"
+                if grep -Eq "GEMINI_API_KEY|401|403|429" "$out_log"; then
+                  break
+                fi
                 continue
               fi
               echo "::endgroup::"
@@ -142,15 +175,20 @@ jobs:
             echo "Publish attempts completed: ${successful}; verified changes will be committed and deployed."
           else
             python auto_agent/agent.py --mode "$MODE"
+            if [ "$MODE" = 'publish' ]; then
+              successful=1
+            fi
           fi
+          echo "added=${successful}" >> "$GITHUB_OUTPUT"
       - name: Replace generic GitHub social cards with verified software interface screenshots
-        if: steps.choose.outputs.mode == 'publish' || steps.choose.outputs.mode == 'publish_today'
-        run: python auto_agent/real_images.py --max-projects 120
+        if: steps.quota.outputs.needs_work == 'true' && steps.publish.outputs.added != '0' && (steps.choose.outputs.mode == 'publish' || steps.choose.outputs.mode == 'publish_today')
+        run: python auto_agent/real_images.py --max-projects 60
       - name: Normalize shared header and optional locker across all pages
-        if: steps.choose.outputs.mode != 'deploy_existing'
+        if: steps.quota.outputs.needs_work == 'true' && steps.publish.outputs.added != '0' && steps.choose.outputs.mode != 'deploy_existing'
         run: python auto_agent/normalize_site.py
       - name: Commit generated site and queue changes
         id: commit
+        if: steps.quota.outputs.needs_work == 'true' || steps.choose.outputs.mode == 'deploy_existing'
         shell: bash
         run: |
           if [ '${{ steps.choose.outputs.mode }}' = 'deploy_existing' ]; then

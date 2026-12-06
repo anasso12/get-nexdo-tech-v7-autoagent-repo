@@ -308,6 +308,7 @@ def rebuild_canonical_sitemap():
     """Build final apex sitemap from indexable deployed HTML routes."""
     from bs4 import BeautifulSoup
     from urllib.parse import urlsplit
+    from incremental_cache import StageCache, script_version, text_sha256
 
     ns = "http://www.sitemaps.org/schemas/sitemap/0.9"
     xhtml = "http://www.w3.org/1999/xhtml"
@@ -344,12 +345,24 @@ def rebuild_canonical_sitemap():
         if loc and mod:
             lastmod[normalize(loc)] = mod
     indexable = {}
+    alias_sig = text_sha256(json.dumps(aliases, ensure_ascii=False, sort_keys=True))
+    cache = StageCache("sitemap_index", script_version(Path(__file__), alias_sig))
+    valid_keys = set()
     for canonical, file in pages.items():
         if file.name in ("locker.html", "404.html"):
             continue
+        rel_key = file.relative_to(SITE).as_posix()
+        valid_keys.add(rel_key)
         old = file.read_text(encoding="utf-8")
+        in_digest = text_sha256(old)
+        hit, cached = cache.match(rel_key, in_digest)
+        if hit and isinstance(cached, dict):
+            if cached.get("ok"):
+                indexable[canonical] = [tuple(pair) for pair in cached.get("alt", [])]
+            continue
         soup = BeautifulSoup(old, "html.parser")
         if not soup.head:
+            cache.update(rel_key, in_digest, {"ok": False})
             continue
         robots = " ".join(
             tag.get("content", "")
@@ -357,8 +370,10 @@ def rebuild_canonical_sitemap():
             if tag.get("name", "").lower() in ("robots", "googlebot")
         )
         if re.search(r"\bnoindex\b", robots, re.I):
+            cache.update(rel_key, in_digest, {"ok": False})
             continue
         if any(tag.get("http-equiv", "").lower() == "refresh" for tag in soup.head.find_all("meta")):
+            cache.update(rel_key, in_digest, {"ok": False})
             continue
         for node in soup.head.find_all("link", rel="canonical"):
             node.decompose()
@@ -387,13 +402,20 @@ def rebuild_canonical_sitemap():
             revised = normalize_json(data)
             if revised != data:
                 node.string = json.dumps(revised, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-        indexable[canonical] = [
+        alternates = [
             (node.get("hreflang"), node.get("href"))
             for node in soup.head.find_all("link", rel="alternate", hreflang=True)
         ]
+        indexable[canonical] = alternates
         new = str(soup)
         if new != old:
             file.write_text(new, encoding="utf-8")
+            out_digest = text_sha256(new)
+        else:
+            out_digest = in_digest
+        cache.update(rel_key, out_digest, {"ok": True, "alt": [list(pair) for pair in alternates]})
+    cache.prune(valid_keys)
+    cache.save()
     root = ET.Element(q("urlset"))
     for canonical, alternates in indexable.items():
         entry = ET.SubElement(root, q("url"))

@@ -14,6 +14,8 @@ from collections import Counter
 import json
 import re
 import html
+import time
+from incremental_cache import StageCache, script_version, text_sha256, CACHE_DIR
 
 SITE=Path(__file__).resolve().parents[1]/'site'
 ROOT=SITE.parent
@@ -153,14 +155,32 @@ def resolve_apple_sites(ids):
     """Apple's Lookup API is source-of-truth for an app's own seller website."""
     result={}
     ids=sorted(set(x for x in ids if str(x).isdigit()))
-    for i in range(0,len(ids),70):
-        batch=ids[i:i+70]
+    cache_path=CACHE_DIR/'apple-sites.json'
+    cached={}
+    now=time.time()
+    if cache_path.is_file():
+        try:
+            raw=json.loads(cache_path.read_text(encoding='utf-8'))
+            if isinstance(raw,dict):cached=raw
+        except (OSError,ValueError):cached={}
+    todo=[]
+    for aid in ids:
+        entry=cached.get(aid)
+        if isinstance(entry,dict) and (now-entry.get('ts',0))<172800:
+            if entry.get('url'):result[aid]=entry['url']
+        else:
+            todo.append(aid)
+    dirty=False
+    for i in range(0,len(todo),70):
+        batch=todo[i:i+70]
         try:
             req=Request('https://itunes.apple.com/lookup?'+urlencode({'id':','.join(batch),'country':'us','entity':'software'}),headers={'User-Agent':'GET-NEXDO-Directory/1.0'})
             with urlopen(req,timeout=12) as response:
                 rows=json.load(response).get('results',[])
+            seen=set()
             for row in rows:
                 id=str(row.get('trackId',''))
+                seen.add(id)
                 website=row.get('sellerUrl') or ''
                 host=urlparse(website).hostname or ''
                 if id in batch and valid_url(website) and not (
@@ -169,8 +189,17 @@ def resolve_apple_sites(ids):
                     or host.endswith('twitter.com') or host.endswith('x.com')
                 ):
                     result[id]=website
+                    cached[id]={'url':website,'ts':now}
+                elif id in batch:
+                    cached[id]={'url':'','ts':now}
+            for id in batch:
+                if id not in seen:cached[id]={'url':'','ts':now}
+            dirty=True
         except Exception as exc:
             print('WARN Apple website lookup:',str(exc)[:100])
+    if dirty:
+        cache_path.parent.mkdir(parents=True,exist_ok=True)
+        cache_path.write_text(json.dumps(cached,separators=(',',':')),encoding='utf-8')
     return result
 
 def make_button(soup,platform,url,name,locale):
@@ -394,14 +423,30 @@ def run():
     sites=resolve_apple_sites(apple_ids)
     from mobile_website_fallback import resolve_websites
     sites=resolve_websites(sites,matched | ANDROID_BY_APPLE_ID)
+    cache=StageCache('platform_downloads',script_version(Path(__file__)))
+    valid_keys=set()
     counts=Counter();unresolved=[];report=[];changed=0
     for file in paths:
+        rel=file.relative_to(SITE).as_posix()
+        valid_keys.add(rel)
         old=file.read_text(encoding='utf-8')
+        parts=file.relative_to(SITE).parts
+        kind=parts[-4] if len(parts)>=4 else ''
+        slug=file.parent.name
+        dep_obj={'record':records.get((kind,slug)) if kind in EXTRA_KINDS else games.get(slug) if kind=='games' else None,'matched':{k:matched.get(k) for k in re.findall(r'https://apps\.apple\.com/[^"<> ]+/id(\d{6,15})',old)},'sites':{k:sites.get(k) for k in re.findall(r'https://apps\.apple\.com/[^"<> ]+/id(\d{6,15})',old)}}
+        in_sig=text_sha256(old)+'|'+text_sha256(json.dumps(dep_obj,ensure_ascii=False,sort_keys=True))
+        hit,cached_entry=cache.match(rel,in_sig)
+        if hit:
+            if isinstance(cached_entry,dict):
+                cat=cached_entry['kind']
+                counts[cat]+=1
+                if cached_entry['download_count']<2:
+                    unresolved.append({'path':cached_entry['path'],'app':cached_entry['app'],'real_downloads':cached_entry['download_count'],'available':cached_entry['platforms']})
+                report.append(cached_entry)
+            continue
         soup=BeautifulSoup(old,'html.parser')
         loc=(soup.html.get('lang','en') if soup.html else 'en')
         if loc not in WORDS:loc='en'
-        parts=file.relative_to(SITE).parts
-        kind=parts[-4] if len(parts)>=4 else ''
         if kind in EXTRA_KINDS:
             record=records.get((kind,file.parent.name))
             if not record:raise RuntimeError('Missing catalog source for '+str(file))
@@ -415,10 +460,12 @@ def run():
                 if previous and valid_url(previous['href']):options.append(('website',previous['href']))
             built=build(soup,area,media,name,loc,options)
             if not built:raise RuntimeError('Missing game action '+name)
-            for old in area.select('a.v-primary,a.v-btn'):old.decompose()
+            for old_btn in area.select('a.v-primary,a.v-btn'):old_btn.decompose()
             result={'name':name,'platforms':[p for p,_ in built],'urls':[u for _,u in built]}
         else:result=pc(soup,loc,file.parent.name) if soup.select_one('.detail-hero') else mobile(soup,loc,sites)
-        if result is None:continue
+        if result is None:
+            cache.update(rel,in_sig,None)
+            continue
         category=kind if kind in EXTRA_KINDS else 'pc' if soup.select_one('.detail-hero') else 'games' if '/games/' in str(file) else 'mobile'
         options=result['platforms']
         if category in EXTRA_KINDS:
@@ -432,12 +479,19 @@ def run():
         if real<2:
             unresolved.append({'path':file.relative_to(SITE).as_posix(),'app':result['name'],
                                'real_downloads':real,'available':options})
-        report.append({'path':file.relative_to(SITE).as_posix(),'app':result['name'],
-                       'kind':category,'locale':loc,'platforms':options,
-                       'download_count':real,'action_count':len(options)})
+        entry={'path':file.relative_to(SITE).as_posix(),'app':result['name'],
+               'kind':category,'locale':loc,'platforms':options,
+               'download_count':real,'action_count':len(options)}
+        report.append(entry)
         new=str(soup)
         if new!=old:
             file.write_text(new,encoding='utf-8');changed+=1
+            out_sig=text_sha256(new)+'|'+text_sha256(json.dumps(dep_obj,ensure_ascii=False,sort_keys=True))
+            cache.update(rel,out_sig,entry)
+        else:
+            cache.update(rel,in_sig,entry)
+    cache.prune(valid_keys)
+    cache.save()
     REPORT.parent.mkdir(parents=True,exist_ok=True)
     REPORT.write_text(json.dumps({'pages':len(report),'by_category':dict(counts),
         'with_two_or_more_downloads':sum(r['download_count']>=2 for r in report),

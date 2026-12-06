@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import urljoin,urlsplit,urlunsplit,unquote
 from xml.etree import ElementTree as ET
 from bs4 import BeautifulSoup
+from incremental_cache import StageCache, script_version, text_sha256
 ROOT=Path(__file__).resolve().parents[1]
 SITE=ROOT/'site'
 BASE='https://nexdo.tech'
@@ -35,13 +36,23 @@ def stage_coverage_repairs(site,mapping):
             if key in aliases and aliases[key]!=new:raise ValueError('Conflicting route: '+key)
             aliases[key]=new
     changes=0;broken={}
+    cache=StageCache('coverage_stage',script_version(Path(__file__),text_sha256(json.dumps(aliases,sort_keys=True))))
+    valid_keys=set()
     for p in sorted(site.rglob('*.html')):
         rel=p.relative_to(site)
         if p.name in ('404.html','locker.html') or rel.parts[0]=='assets':continue
         page=aliases.get('/'+rel.as_posix())
         if not page:continue
-        raw=p.read_text(encoding='utf-8');s=BeautifulSoup(raw,'html.parser')
-        changed=False
+        rel_str=rel.as_posix()
+        valid_keys.add(rel_str)
+        raw=p.read_text(encoding='utf-8')
+        digest=text_sha256(raw)
+        hit,cached_broken=cache.match(rel_str,digest)
+        if hit and isinstance(cached_broken,list):
+            for entry in cached_broken:broken[(entry['page'],entry['resolved'])]=entry
+            continue
+        s=BeautifulSoup(raw,'html.parser')
+        changed=False;page_broken=[]
         for a in s.select('a[href]'):
             href=a['href'].strip()
             if not href or href.startswith('#'):continue
@@ -57,8 +68,15 @@ def stage_coverage_repairs(site,mapping):
                 if href!=new:a['href']=new;changed=True;changes+=1
             elif not (site/path.lstrip('/')).is_file() and path not in ('/locker','/fr/locker','/ar/locker'):
                 key=(page,path)
-                broken[key]={'page':page,'href':href,'resolved':path}
-        if changed:p.write_text(str(s),encoding='utf-8')
+                rec={'page':page,'href':href,'resolved':path}
+                broken[key]=rec;page_broken.append(rec)
+        if changed:
+            raw=str(s)
+            p.write_text(raw,encoding='utf-8')
+            digest=text_sha256(raw)
+        cache.update(rel_str,digest,page_broken)
+    cache.prune(valid_keys)
+    cache.save()
     (site/'404.html').write_text(ERROR_HTML,encoding='utf-8')
     (ROOT/'coverage-internal-links.json').write_text(json.dumps({'links_normalized':changes,'unresolved_links':list(broken.values())},ensure_ascii=False,indent=2),encoding='utf-8')
     print('COVERAGE STAGE:',changes,'known canonical links normalized;',len(broken),'unresolved source/target pairs; true 404 asset prepared',flush=True)

@@ -2,6 +2,7 @@
 from pathlib import Path
 import re
 from bs4 import BeautifulSoup
+from incremental_cache import StageCache, script_version, text_sha256
 SITE=Path(__file__).resolve().parents[1]/'site'
 CSS=['nexdo-design-system.css','nexdo-flat-glass.css','brand-flip-cards.css','detail-artwork.css','site-detail.css','platform-downloads.css','page-quality.css']
 THEME="""try{var t=localStorage.getItem('nexdo-theme');t=t==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t==='dark'?'dark':'light';document.documentElement.dataset.theme=t;document.documentElement.style.colorScheme=t}catch(e){}"""
@@ -78,7 +79,24 @@ def enhance(p):
     return False
 def run(paths=None, skip_catalog=False):
     pages=[p for p in (paths if paths is not None else SITE.rglob('*.html')) if p.name!='locker.html']
-    changed=sum(enhance(p) for p in pages)
+    cache=StageCache('page_quality',script_version(Path(__file__),SITE/'assets/page-quality.css'))
+    changed=0
+    valid_keys=set()
+    for p in sorted(pages):
+        rel=p.relative_to(SITE).as_posix()
+        valid_keys.add(rel)
+        is_detail=('/apps/' in '/'+rel or '/blog/' in '/'+rel) and p.name=='index.html'
+        if is_detail:
+            digest=text_sha256(p.read_text(encoding='utf-8'))
+            hit,_=cache.match(rel,digest)
+            if hit:continue
+            did=enhance(p)
+            changed+=did
+            cache.update(rel,text_sha256(p.read_text(encoding='utf-8')) if did else digest)
+        else:
+            changed+=enhance(p)
+    if paths is None:cache.prune(valid_keys)
+    cache.save()
     if not skip_catalog:
         from hero_motion import render as render_hero
         render_hero()

@@ -7,7 +7,7 @@ on:
       - 'site/ads.txt'
       - '.github/workflows/adsense-compliance.yml'
   schedule:
-    - cron: '17 22 * * *'
+    - cron: '17 22 * * 0'
 concurrency:
   group: get-nexdo-auto-publish
   cancel-in-progress: false
@@ -15,8 +15,8 @@ permissions:
   contents: write
 jobs:
   preflight:
-    runs-on: ubuntu-latest
-    timeout-minutes: 35
+    runs-on: ${{ vars.NEXDO_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 20
     env:
       ADSENSE_PUBLISHER_ID: ${{ vars.ADSENSE_PUBLISHER_ID }}
       SEARCH_CONSOLE_HTML_TOKEN: ${{ vars.SEARCH_CONSOLE_HTML_TOKEN }}
@@ -31,9 +31,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: 'pip'
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Restore incremental build cache
+        uses: actions/cache@v4
+        with:
+          path: .nexdo-cache
+          key: ${{ runner.os }}-nexdo-stage-${{ github.run_id }}
+          restore-keys: |
+            ${{ runner.os }}-nexdo-stage-
       - run: pip install 'beautifulsoup4>=4.12,<5'
       - name: Audit and clean existing content; configure real publisher ID if provided
         run: |
@@ -48,6 +56,8 @@ jobs:
             /tmp/nexdo-adsense-audit.json
             /tmp/nexdo-image-rights.csv
       - name: Commit cleaned pages
+        id: commit
+        shell: bash
         run: |
           git config user.name 'NEXDO Compliance Agent'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -56,14 +66,17 @@ jobs:
             git commit -m "auto: AdSense compliance content cleanup"
             git pull --rebase origin "$GITHUB_REF_NAME"
             git push origin "HEAD:$GITHUB_REF_NAME"
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
           fi
       - name: Deploy existing Worker
-        if: env.ENABLE_WORKER_DEPLOY == 'true'
+        if: (steps.commit.outputs.changed == 'true' || github.event_name != 'schedule') && env.ENABLE_WORKER_DEPLOY == 'true'
         run: |
           python auto_agent/public_urls.py
           python3 auto_agent/image_rights_registry.py --deploy
       - name: Check public endpoints
-        if: env.ENABLE_WORKER_DEPLOY == 'true'
+        if: (steps.commit.outputs.changed == 'true' || github.event_name != 'schedule') && env.ENABLE_WORKER_DEPLOY == 'true'
         run: |
           python auto_agent/verify_public_urls.py
           curl -fsSL --max-time 30 -o /tmp/nexdo-live-gate.js https://nexdo.tech/assets/download-gate.js

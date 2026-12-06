@@ -24,8 +24,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   repair:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
+    runs-on: ${{ vars.NEXDO_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 20
     env:
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -38,9 +38,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: 'pip'
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Restore incremental build cache
+        uses: actions/cache@v4
+        with:
+          path: .nexdo-cache
+          key: ${{ runner.os }}-nexdo-stage-${{ github.run_id }}
+          restore-keys: |
+            ${{ runner.os }}-nexdo-stage-
       - run: pip install 'beautifulsoup4>=4.12,<5'
       - name: Test scalable redirects and Worker config before touching production
         run: |

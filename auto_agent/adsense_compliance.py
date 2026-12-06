@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
+from incremental_cache import StageCache, script_version, text_sha256
 ROOT=Path(__file__).resolve().parents[1]
 SITE=ROOT/'site'
 ID_RE=re.compile(r'pub-[0-9]{16}\Z')
@@ -90,16 +91,37 @@ def rights_inventory(report,output):
     return rows
 
 def normalized(s):return ' '.join(s.casefold().split())
-def inspect_page(p,report):
-    raw=p.read_text(encoding='utf-8');s=BeautifulSoup(raw,'html.parser')
+def inspect_page(p,report,cache=None):
+    raw=p.read_text(encoding='utf-8')
+    rel=p.relative_to(SITE).as_posix()
+    digest=text_sha256(raw)
+    if cache is not None:
+        hit,cached=cache.match(rel,digest)
+        if hit and isinstance(cached,dict):
+            report['app_pages']+=cached.get('app_page',0)
+            for item in cached.get('ed',[]):report['editorial_review_needed'].append(item)
+            for item in cached.get('src',[]):report['source_review_needed'].append(item)
+            for host,cnt in cached.get('hosts',{}).items():report['remote_image_hosts'][host]+=cnt
+            for url in cached.get('imgs',[]):
+                pages=report['remote_images'].setdefault(url,[])
+                if rel not in pages:pages.append(rel)
+            for m in cached.get('missing',[]):
+                if not (SITE/m.split('?',1)[0].lstrip('/')).is_file():
+                    report['missing_local_images'].add(m)
+            for u in cached.get('smart',[]):report['unexpected_smart_links'].append(u)
+            return
+    s=BeautifulSoup(raw,'html.parser')
     lang=(s.html.get('lang','en') if s.html else 'en')[:2]
     lang=lang if lang in FAQ else 'en'
     changed=False
     if p.name=='locker.html':
         # Keep existing noindex direct-visit fallback; do not add ad units.
+        if cache is not None:cache.update(rel,digest,{})
         return
     main=s.find('main')
-    if not main:return
+    if not main:
+        if cache is not None:cache.update(rel,digest,{})
+        return
     for item in s.select('.nexdo-prefooter-faq details, section.faq details'):
         title=item.find('summary');body=item.find('p')
         if not title or not body:continue
@@ -113,8 +135,9 @@ def inspect_page(p,report):
         val=str(node);new=val
         for a,b in LEGACY.items():new=new.replace(a,b).replace(a.lower(),b)
         if val!=new:node.replace_with(new);changed=True
-    rel=p.relative_to(SITE).as_posix()
+    page_app=0;page_ed=[];page_src=[];page_hosts={};page_imgs=[];page_missing=[];page_smart=[]
     if '/apps/' in '/'+rel:
+        page_app=1
         report['app_pages']+=1
         article=main.select_one('.detail-copy,.v-article')
         if article:
@@ -127,29 +150,44 @@ def inspect_page(p,report):
                 for n in ps[:-1]:
                     if normalized(n.get_text(' ',strip=True)) in elsewhere:n.decompose();changed=True;report['duplicate_paragraphs_removed']+=1
             content=[normalized(n.get_text(' ',strip=True)) for n in article.select('section p') if len(n.get_text(' ',strip=True))>=60]
-            if len(set(content))<3:report['editorial_review_needed'].append(rel)
-        else:report['editorial_review_needed'].append(rel)
+            if len(set(content))<3:report['editorial_review_needed'].append(rel);page_ed.append(rel)
+        else:report['editorial_review_needed'].append(rel);page_ed.append(rel)
         if not main.select_one('[data-nexdo-source-card] a[href^="https://"],.nexdo-platform-grid a[href^="https://"]'):
-            report['source_review_needed'].append(rel)
+            report['source_review_needed'].append(rel);page_src.append(rel)
     for img in main.select('img[src]'):
         src=img['src'];u=urlsplit(src)
         if u.scheme in ('https','http') and u.hostname not in ('nexdo.tech','get.nexdo.tech'):
             # Origin evidence is not proof of a commercial image license.
-            report['remote_image_hosts'][u.hostname or 'unknown']+=1
+            host_key=u.hostname or 'unknown'
+            report['remote_image_hosts'][host_key]+=1
+            page_hosts[host_key]=page_hosts.get(host_key,0)+1
             pages=report['remote_images'].setdefault(src,[])
             if rel not in pages:pages.append(rel)
+            if src not in page_imgs:page_imgs.append(src)
         elif src.startswith('/') and not (SITE/src.split('?',1)[0].lstrip('/')).is_file():
             report['missing_local_images'].add(src)
+            page_missing.append(src)
     for a in main.select('a[href]'):
         url=a['href']
         if 'hub.hoprly.com/' in url and ('sponsored' not in a.get('rel',[]) or a.get('target')!='_blank'):
-            report['unexpected_smart_links'].append(rel)
-    if changed:p.write_text(str(s),encoding='utf-8');report['pages_cleaned']+=1
+            report['unexpected_smart_links'].append(rel);page_smart.append(rel)
+    if changed:
+        raw=str(s)
+        p.write_text(raw,encoding='utf-8');report['pages_cleaned']+=1
+        digest=text_sha256(raw)
+    if cache is not None:
+        cache.update(rel,digest,{'app_page':page_app,'ed':page_ed,'src':page_src,'hosts':page_hosts,'imgs':page_imgs,'missing':page_missing,'smart':page_smart})
 def run(output=None,rights_csv=None):
     configured=configure_adsense()
     search_token_configured=configure_search_console()
     report={'app_pages':0,'pages_cleaned':0,'duplicate_paragraphs_removed':0,'editorial_review_needed':[],'source_review_needed':[],'remote_image_hosts':collections.Counter(),'remote_images':{},'missing_local_images':set(),'unexpected_smart_links':[],'adsense_owner_configured':configured,'rights_status':'Remote image origin recorded; permissions and trademarks need evidence, not automatically cleared','smart_link_status':'Destination varies by location/device; owner/provider review required; no automated affiliate clicks'}
-    for p in sorted(SITE.rglob('*.html')):inspect_page(p,report)
+    cache=StageCache('adsense_compliance',script_version(Path(__file__)))
+    valid_keys=set()
+    for p in sorted(SITE.rglob('*.html')):
+        valid_keys.add(p.relative_to(SITE).as_posix())
+        inspect_page(p,report,cache)
+    cache.prune(valid_keys)
+    cache.save()
     report['missing_local_images']=sorted(report['missing_local_images'])
     report['search_console_html_token_configured']=search_token_configured
     rights_inventory(report,rights_csv)

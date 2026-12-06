@@ -6,9 +6,11 @@ from pathlib import Path
 from hashlib import sha256
 import re
 from bs4 import BeautifulSoup
+from incremental_cache import StageCache, script_version, text_sha256
 SITE=Path(__file__).resolve().parents[1]/'site'
 ASSETS=SITE/'assets'
 PARTS=('mobile-nav.js','nexdo-experience.js','brand-flip-cards.js')
+SHEETS=('nexdo-design-system.css','nexdo-flat-glass.css','brand-flip-cards.css','detail-artwork.css','site-detail.css','platform-downloads.css','page-quality.css')
 GUARD="""(function(){var d=document.documentElement;d.classList.add('nexdo-ui-pending');var timer;window.__nexdoReveal=function(){clearTimeout(timer);d.classList.remove('nexdo-ui-pending');};timer=setTimeout(window.__nexdoReveal,15000);})();"""
 CSS="""html.nexdo-ui-pending .header :is(.nav,.v-head){visibility:hidden!important}
 html.nexdo-ui-pending :is(#toolsGrid,#v-grid,.nexdo-category-shell,.metrics){visibility:hidden!important}
@@ -30,17 +32,36 @@ def run(paths=None):
     for stale in ASSETS.glob('nexdo-critical-ui-*.js'):
         if stale.name!=name:stale.unlink()
     (ASSETS/name).write_text(bundle,encoding='utf-8')
+    cache=StageCache('first_paint',script_version(Path(__file__),digest))
     changed=total=0
     targets=sorted(paths) if paths is not None else sorted(SITE.rglob('*.html'))
+    valid_keys=set()
     for idx,path in enumerate(targets,1):
         old=path.read_text(encoding='utf-8')
+        rel=path.relative_to(SITE).as_posix()
+        valid_keys.add(rel)
+        in_digest=text_sha256(old)
+        hit,has_header=cache.match(rel,in_digest)
+        if hit:
+            if has_header:total+=1
+            continue
+        # Fast pre-check when HTML already carries exact current bundle and stylesheets
+        head_end=old.find('</head>')
+        if head_end!=-1 and '/assets/'+name in old and old.count('data-nexdo-paint-guard="1"')==2 and 'data-nexdo-critical-ui="1"' in old[:head_end] and all('/assets/'+s in old[:head_end] for s in SHEETS) and not any('/assets/'+p in old for p in (*PARTS,'catalog-search.js','site.js','verticals.js')):
+            # Verify header exists quickly before counting
+            if 'class="nav"' in old or 'class="v-head"' in old or "class='nav'" in old:
+                total+=1
+                cache.update(rel,in_digest,True)
+                continue
         soup=BeautifulSoup(old,'html.parser')
-        if not soup.head or not soup.select_one('.header :is(.nav,.v-head)'):continue
+        if not soup.head or not soup.select_one('.header :is(.nav,.v-head)'):
+            cache.update(rel,in_digest,False)
+            continue
         total+=1
         for n in soup.select('[data-nexdo-critical-ui],[data-nexdo-paint-guard]'):n.decompose()
         # Keep existing CSS order and URLs. Ensure essential sheets exist before
         # script execution rather than injecting styles after the initial paint.
-        sheets=('nexdo-design-system.css','nexdo-flat-glass.css','brand-flip-cards.css','detail-artwork.css','site-detail.css','platform-downloads.css','page-quality.css')
+        sheets=SHEETS
         for sheet in sheets:
             href='/assets/'+sheet
             if not soup.head.select_one('link[href="'+href+'"]'):
@@ -77,9 +98,12 @@ def run(paths=None):
         script=soup.new_tag('script',src='/assets/'+name,attrs={'defer':'','data-nexdo-critical-ui':'1','onerror':'window.__nexdoReveal?.()'})
         soup.head.append(script)
         new=str(soup)
-        if old!=new:path.write_text(new,encoding='utf-8');changed+=1
+        if old!=new:path.write_text(new,encoding='utf-8');changed+=1;cache.update(rel,text_sha256(new),True)
+        else:cache.update(rel,in_digest,True)
         if idx % 500 == 0 or idx == len(targets):
             print(f'FIRST PAINT PROGRESS: {idx}/{len(targets)}',flush=True)
+    if paths is None:cache.prune(valid_keys)
+    cache.save()
     print(f'FIRST PAINT: {changed}/{total} pages; {name}; {len(bundle.encode())} bytes; ordered deferred UI',flush=True)
     assert total>0
 if __name__=='__main__':

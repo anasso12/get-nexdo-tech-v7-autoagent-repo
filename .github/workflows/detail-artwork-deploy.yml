@@ -20,8 +20,8 @@ permissions:
   contents: write
 jobs:
   artwork:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 50
+    runs-on: ${{ vars.NEXDO_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 35
     env:
       GH_TOKEN: ${{ github.token }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -34,9 +34,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: 'pip'
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Restore incremental build cache
+        uses: actions/cache@v4
+        with:
+          path: .nexdo-cache
+          key: ${{ runner.os }}-nexdo-stage-${{ github.run_id }}
+          restore-keys: |
+            ${{ runner.os }}-nexdo-stage-
       - name: Install parser
         run: python -m pip install beautifulsoup4
       - name: Refresh source branch after concurrent catalog deploys

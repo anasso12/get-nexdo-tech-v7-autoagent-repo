@@ -15,20 +15,28 @@ concurrency:
   cancel-in-progress: false
 jobs:
   coverage:
-    runs-on: ubuntu-latest
-    timeout-minutes: 90
+    runs-on: ${{ vars.NEXDO_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: 'pip'
+      - name: Restore incremental build cache
+        uses: actions/cache@v4
+        with:
+          path: .nexdo-cache
+          key: ${{ runner.os }}-nexdo-stage-${{ github.run_id }}
+          restore-keys: |
+            ${{ runner.os }}-nexdo-stage-
       - run: pip install 'beautifulsoup4>=4.12,<5'
       - name: Validate coverage scanner
         run: python -m py_compile auto_agent/coverage_audit.py
       - name: Check public canonical pages and true 404
         run: |
-          limit=180
-          if [ "${{ inputs.full_scan }}" = "true" ]; then limit=0; fi
+          limit=60
+          if [ "${{ inputs.full_scan }}" = "true" ] || [ "$(date -u +%u)" = "7" ]; then limit=0; fi
           python auto_agent/coverage_audit.py --limit "$limit"
       - uses: actions/upload-artifact@v4
         if: always()

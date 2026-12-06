@@ -12,17 +12,21 @@ SITE = ROOT / "site"
 WORKER_DIR = ROOT / "worker"
 WRANGLER_PATH = ROOT / "wrangler.jsonc"
 
-# Verified Cloudflare Workers Free limits (2026-12-04)
+# Verified Cloudflare Workers Free limits (official developers.cloudflare.com docs, verified 2026-12-06)
 LIMITS = {
     "static_asset_files": 20_000,
-    "worker_bundle_bytes": 64 * 1024 * 1024,  # 64 MiB uncompressed
+    "max_asset_file_bytes": 25 * 1024 * 1024,  # 25 MiB per static asset file
+    "worker_bundle_bytes": 64 * 1024 * 1024,  # 64 MiB uncompressed (3/10 MiB compressed limits retired)
     "redirects_static_rules": 2_000,
+    "redirects_dynamic_rules": 100,
     "run_worker_first_patterns": 100,
     "worker_requests_per_day": 100_000,
     "worker_cpu_ms": 10,
     "worker_external_subrequests": 50,
+    "worker_memory_bytes": 128 * 1024 * 1024,  # 128 MB isolate memory
     "kv_storage_bytes": 1024 * 1024 * 1024,  # 1 GB
     "d1_storage_bytes": 5 * 1024 * 1024 * 1024,  # 5 GB
+    "r2_storage_bytes": 10 * 1024 * 1024 * 1024,  # 10 GB Free tier
     "cron_triggers": 5,
 }
 
@@ -45,7 +49,14 @@ def measure(root: Path = ROOT) -> dict[str, object]:
     worker_dir = root / "worker"
     wrangler_path = root / "wrangler.jsonc"
 
-    asset_files = sum(1 for p in site.rglob("*") if p.is_file()) if site.exists() else 0
+    all_files = [p for p in site.rglob("*") if p.is_file()] if site.exists() else []
+    asset_files = len(all_files)
+    largest_asset_bytes = max((p.stat().st_size for p in all_files), default=0)
+    html_files = sum(1 for p in all_files if p.suffix.lower() == ".html" and "assets" not in p.relative_to(site).parts)
+    social_dir = site / "assets" / "social-previews"
+    social_preview_files = sum(1 for p in social_dir.glob("*") if p.is_file()) if social_dir.is_dir() else 0
+    # During staged deploy, social_previews adds ~1 JPEG card per public HTML page unless compacted/offloaded.
+    projected_staged_assets = asset_files if social_preview_files > 0 else asset_files + max(0, html_files - 10)
 
     redirects_file = site / "_redirects"
     static_redirect_rules = 0
@@ -88,6 +99,18 @@ def measure(root: Path = ROOT) -> dict[str, object]:
             "pct": round(asset_files / LIMITS["static_asset_files"] * 100, 2),
             "status": classify(asset_files / LIMITS["static_asset_files"]),
         },
+        "projected_staged_asset_files": {
+            "used": projected_staged_assets,
+            "limit": LIMITS["static_asset_files"],
+            "pct": round(projected_staged_assets / LIMITS["static_asset_files"] * 100, 2),
+            "status": classify(projected_staged_assets / LIMITS["static_asset_files"]),
+        },
+        "max_asset_file_bytes": {
+            "used": largest_asset_bytes,
+            "limit": LIMITS["max_asset_file_bytes"],
+            "pct": round(largest_asset_bytes / LIMITS["max_asset_file_bytes"] * 100, 4),
+            "status": classify(largest_asset_bytes / LIMITS["max_asset_file_bytes"]),
+        },
         "worker_bundle_bytes": {
             "used": bundle_bytes,
             "limit": LIMITS["worker_bundle_bytes"],
@@ -114,8 +137,10 @@ def measure(root: Path = ROOT) -> dict[str, object]:
         },
     }
 
-    daily_html_growth = 145 * 3  # 145 items/day x 3 locales
-    remaining_assets = max(0, LIMITS["static_asset_files"] - asset_files)
+    # Account for both HTML files (145 x 3 = 435/day) and per-page social preview JPEGs (+435/day) unless compacted.
+    daily_html_growth = 145 * 3 * (2 if social_preview_files > 0 or projected_staged_assets > asset_files else 1)
+    effective_assets = max(asset_files, projected_staged_assets)
+    remaining_assets = max(0, LIMITS["static_asset_files"] - effective_assets)
     days_to_asset_limit = round(remaining_assets / daily_html_growth, 1)
 
     statuses = [m["status"] for m in metrics.values()]
@@ -138,6 +163,7 @@ def measure(root: Path = ROOT) -> dict[str, object]:
         "plan": "Cloudflare Workers Free",
         "overall_status": overall,
         "redirect_map_entries": redirect_entries,
+        "social_preview_files": social_preview_files,
         "wildcard_worker_first": wildcard_worker_first,
         "daily_projected_asset_growth": daily_html_growth,
         "estimated_days_to_static_asset_limit": days_to_asset_limit,
@@ -146,8 +172,10 @@ def measure(root: Path = ROOT) -> dict[str, object]:
             "worker_requests_per_day": LIMITS["worker_requests_per_day"],
             "worker_cpu_ms": LIMITS["worker_cpu_ms"],
             "worker_external_subrequests": LIMITS["worker_external_subrequests"],
+            "worker_memory_bytes": LIMITS["worker_memory_bytes"],
             "kv_storage_bytes": LIMITS["kv_storage_bytes"],
             "d1_storage_bytes": LIMITS["d1_storage_bytes"],
+            "r2_storage_bytes": LIMITS["r2_storage_bytes"],
             "static_asset_delivery": "direct_from_edge" if not wildcard_worker_first else "worker_first",
         },
         "warnings": warnings,

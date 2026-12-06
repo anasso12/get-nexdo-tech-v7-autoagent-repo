@@ -412,11 +412,22 @@ def policy_files():
     return [SITE/path(lang,slug).strip('/') for slug in PAGES for lang in LOCALES]
 
 def finish(paths=None):
+    import json
+    from incremental_cache import StageCache, script_version, text_sha256
     from normalize_site import inject_gtm
     faq_templates=public_faq_templates()
+    faq_sig=text_sha256(json.dumps(faq_templates,ensure_ascii=False,sort_keys=True))
+    cache=StageCache('site_policies_finish',script_version(Path(__file__),faq_sig))
     targets=list(paths) if paths is not None else sorted(SITE.rglob('*.html'))
+    valid_keys=set()
     for idx,p in enumerate(targets,1):
-        soup=BeautifulSoup(inject_gtm(p.read_text(encoding='utf-8')),'html.parser')
+        rel=p.relative_to(SITE).as_posix()
+        valid_keys.add(rel)
+        raw=p.read_text(encoding='utf-8')
+        digest=text_sha256(raw)
+        hit,_=cache.match(rel,digest)
+        if hit:continue
+        soup=BeautifulSoup(inject_gtm(raw),'html.parser')
         lang=soup.html.get('lang','en') if soup.html else 'en';lang=lang if lang in LOCALES else 'en';i=LOCALES.index(lang);prefix='' if lang=='en' else '/'+lang
         for word in soup.select('header .brand-word'):
             hot=word.select_one('.brand-hot')
@@ -482,9 +493,16 @@ def finish(paths=None):
             u=urlparse(urljoin(BASE+'/',a['href']))
             if u.scheme in ('http','https') and u.hostname in ('nexdo.tech','get.nexdo.tech'):
                 a.attrs.pop('target',None)
-        p.write_text(str(soup),encoding='utf-8')
+        new=str(soup)
+        if new!=raw:
+            p.write_text(new,encoding='utf-8')
+            cache.update(rel,text_sha256(new))
+        else:
+            cache.update(rel,digest)
         if idx % 500 == 0 or idx == len(targets):
             print(f'SITE POLICIES FINISH: {idx}/{len(targets)}',flush=True)
+    if paths is None:cache.prune(valid_keys)
+    cache.save()
     ns='http://www.sitemaps.org/schemas/sitemap/0.9';xhtml='http://www.w3.org/1999/xhtml';ET.register_namespace('',ns);ET.register_namespace('xhtml',xhtml)
     sp=SITE/'sitemap.xml';tree=ET.parse(sp);root=tree.getroot();q=lambda n:'{'+ns+'}'+n
     existing={e.findtext(q('loc')):e for e in root.findall(q('url'))}

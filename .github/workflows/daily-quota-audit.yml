@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   quota-audit:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.NEXDO_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4

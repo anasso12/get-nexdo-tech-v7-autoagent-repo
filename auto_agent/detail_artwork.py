@@ -9,6 +9,7 @@ from pathlib import Path
 from urllib.parse import urlparse,quote
 from bs4 import BeautifulSoup
 import re
+from incremental_cache import StageCache, file_sha256, script_version
 
 SITE=Path(__file__).resolve().parents[1]/'site'
 BLOCKED={'github.com','gitlab.com','sourceforge.net','bitbucket.org','itch.io',
@@ -73,12 +74,26 @@ def update_mobile(path):
     if new!=old:path.write_text(new,encoding='utf-8');return True
     return False
 
-def run():
+def run(paths=None):
     a=b=0
-    for p in SITE.glob('**/apps/*/index.html'):
+    cache=StageCache('detail_artwork',script_version(Path(__file__)))
+    targets=sorted(paths) if paths is not None else sorted(SITE.glob('**/apps/*/index.html'))
+    valid_keys=set()
+    for p in targets:
+        rel=p.relative_to(SITE).as_posix()
+        valid_keys.add(rel)
+        digest=file_sha256(p)
+        hit,_=cache.match(rel,digest)
+        if hit:continue
         if '/mobile/' in str(p) or '/games/' in str(p):
-            b+=update_mobile(p)
-        else:a+=update_pc(p)
+            changed=update_mobile(p)
+            b+=changed
+        else:
+            changed=update_pc(p)
+            a+=changed
+        cache.update(rel,file_sha256(p) if changed else digest)
+    if paths is None:cache.prune(valid_keys)
+    cache.save()
     print(f'APP DETAIL ARTWORK UPDATED: {a} PC detail pages, {b} mobile/game detail pages')
 
 if __name__=='__main__':run()

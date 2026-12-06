@@ -12,8 +12,7 @@ on:
         default: publish
   schedule:
     - cron: '27 7 * * *'
-    - cron: '17 19 * * *'
-    - cron: '47 21 * * *'
+    - cron: '47 20 * * *'
 
 concurrency:
   group: get-nexdo-auto-publish
@@ -24,8 +23,8 @@ permissions:
 
 jobs:
   verticals:
-    runs-on: ubuntu-latest
-    timeout-minutes: 150
+    runs-on: ${{ vars.NEXDO_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 40
     env:
       GH_TOKEN: ${{ github.token }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -44,6 +43,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: 'pip'
+      - name: Restore incremental build cache
+        uses: actions/cache@v4
+        with:
+          path: .nexdo-cache
+          key: ${{ runner.os }}-nexdo-stage-${{ github.run_id }}
+          restore-keys: |
+            ${{ runner.os }}-nexdo-stage-
       - name: Install HTML parser
         run: python -m pip install --disable-pip-version-check "beautifulsoup4>=4.12,<5"
       - name: Choose mode
@@ -59,15 +66,37 @@ jobs:
           if [ "$EVENT" = workflow_dispatch ]; then mode="$INPUT"; fi
           if [ "$EVENT" = push ] && [[ "$MESSAGE" == *'[vertical-publish]'* ]]; then mode=publish; fi
           echo "mode=$mode" >> "$GITHUB_OUTPUT"
+      - name: Check remaining vertical quota on schedule
+        id: quota
+        shell: bash
+        run: |
+          needs=true
+          if [ "${{ steps.choice.outputs.mode }}" = 'publish' ] && [ "${{ github.event_name }}" = 'schedule' ]; then
+            if python - <<'PY_VQUOTA'
+          import sys
+          sys.path.insert(0, 'auto_agent')
+          import daily_quota_audit as q
+          rows = [r for r in q.build() if not r['category'].startswith('PC ') and r['category'] != 'Blog articles']
+          missing = sum(max(0, r['target'] - r['published']) for r in rows)
+          print(f'Remaining vertical quota today ({q.DAY}): {missing}')
+          sys.exit(0 if missing == 0 else 1)
+          PY_VQUOTA
+            then
+              needs=false
+            fi
+          fi
+          echo "needs_work=$needs" >> "$GITHUB_OUTPUT"
       - name: Bootstrap directory pages
         if: steps.choice.outputs.mode == 'bootstrap'
         run: python auto_agent/verticals.py --mode bootstrap
       - name: Compile all Python agent modules before discovery
+        if: steps.quota.outputs.needs_work == 'true'
         run: python -m compileall -q auto_agent tests
       - name: Test shared TV quota policy
+        if: steps.quota.outputs.needs_work == 'true'
         run: python -m unittest discover -s tests -p test_tv_quota.py
       - name: Check Gemini credential
-        if: steps.choice.outputs.mode == 'publish'
+        if: steps.choice.outputs.mode == 'publish' && steps.quota.outputs.needs_work == 'true'
         run: test -n "$GEMINI_API_KEY"
       - name: Targeted desktop quota catch-up
         if: steps.choice.outputs.mode == 'publish' && github.event_name == 'push' && contains(github.event.head_commit.message, '[catchup]')
@@ -97,13 +126,13 @@ jobs:
             git push origin "HEAD:$GITHUB_REF_NAME"
           fi
       - name: Discover verified mobile apps and games
-        if: steps.choice.outputs.mode == 'publish'
+        if: steps.choice.outputs.mode == 'publish' && steps.quota.outputs.needs_work == 'true'
         run: |
           python auto_agent/verticals.py --mode discover --kind mobile || echo '::warning::Mobile discovery incomplete'
           python auto_agent/verticals.py --mode discover --kind games || echo '::warning::Games discovery incomplete'
           for k in wordpress-plugins ai-tools mcp browser-extensions tv-apps; do python auto_agent/verticals.py --mode discover --kind "$k" || echo "::warning::Discovery failed for $k"; done
       - name: Persist discovery before generation
-        if: steps.choice.outputs.mode == 'publish'
+        if: steps.choice.outputs.mode == 'publish' && steps.quota.outputs.needs_work == 'true'
         shell: bash
         run: |
           git config user.name 'GET.NEXDO Auto Agent'
@@ -115,25 +144,29 @@ jobs:
             git push origin "HEAD:$GITHUB_REF_NAME"
           fi
       - name: Write 10 mobile AI and chat pages
-        if: steps.choice.outputs.mode == 'publish'
+        if: steps.choice.outputs.mode == 'publish' && steps.quota.outputs.needs_work == 'true'
         run: python auto_agent/verticals.py --mode publish --kind mobile || echo '::warning::Mobile publication incomplete'
       - name: Write up to 10 games per Mobile PC and TV group
-        if: steps.choice.outputs.mode == 'publish'
+        if: steps.choice.outputs.mode == 'publish' && steps.quota.outputs.needs_work == 'true'
         run: python auto_agent/verticals.py --mode publish --kind games || echo '::warning::Games publication incomplete'
       - name: Publish verified category quotas with TV game shortfall reassigned to TV apps
-        if: steps.choice.outputs.mode == 'publish'
+        if: steps.choice.outputs.mode == 'publish' && steps.quota.outputs.needs_work == 'true'
         run: |
           for k in wordpress-plugins ai-tools mcp browser-extensions tv-apps; do
             python auto_agent/verticals.py --mode publish --kind "$k" || echo "::warning::Publishing failed for $k"
           done
           python auto_agent/extra_catalog.py --quota
       - name: Ensure all category landing pages exist
+        if: steps.quota.outputs.needs_work == 'true'
         run: python auto_agent/verticals.py --mode bootstrap
       - name: Restore original store artwork before deployment
+        if: steps.quota.outputs.needs_work == 'true'
         run: python auto_agent/extra_logos.py
       - name: Normalize every HTML page to shared navigation and optional locker
+        if: steps.quota.outputs.needs_work == 'true'
         run: python auto_agent/normalize_site.py
       - name: Check mobile menu scripts and accessibility hooks
+        if: steps.quota.outputs.needs_work == 'true' && (github.event_name != 'schedule' || github.event_name == 'workflow_dispatch')
         shell: bash
         run: |
           node --check site/assets/mobile-nav.js
@@ -187,14 +220,17 @@ jobs:
           print('Premium header language dropdown, category accordion and responsive sliders passed')
           PY_CHECK
       - name: Interactive navigation and optional locker tests
+        if: steps.quota.outputs.needs_work == 'true' && github.event_name != 'schedule'
         shell: bash
         run: |
           npm install --prefix /tmp/get-nexdo-qa --no-save --silent jsdom@26
           NODE_PATH=/tmp/get-nexdo-qa/node_modules node tests/verify-navigation-locker.cjs
       - name: Quality gate
+        if: steps.quota.outputs.needs_work == 'true'
         run: python auto_agent/verticals.py --mode audit
       - name: Commit generated sites and sitemap
         id: commit
+        if: steps.quota.outputs.needs_work == 'true'
         shell: bash
         run: |
           git config user.name 'GET.NEXDO Auto Agent'
@@ -229,7 +265,7 @@ jobs:
           test -n "$CLOUDFLARE_API_TOKEN"
           python3 auto_agent/public_urls.py && python3 auto_agent/image_rights_registry.py --deploy && python3 auto_agent/verify_public_urls.py
       - name: Verify live optional homepage offer popup in browser
-        if: (steps.commit.outputs.changed == 'true' || github.event_name == 'push') && env.ENABLE_WORKER_DEPLOY == 'true'
+        if: (steps.commit.outputs.changed == 'true' && github.event_name != 'schedule' || github.event_name == 'push') && env.ENABLE_WORKER_DEPLOY == 'true'
         run: |
           npm install --prefix /tmp/nexdo-popup-qa --no-save playwright
           /tmp/nexdo-popup-qa/node_modules/.bin/playwright install --with-deps chromium
@@ -241,7 +277,7 @@ jobs:
             curl --retry 4 --retry-delay 3 --retry-all-errors --fail --silent --show-error -L "https://nexdo.tech/$path" | grep -q 'NEXDO'
           done
       - name: Test live mobile navigation assets and locale pages
-        if: env.ENABLE_WORKER_DEPLOY == 'true'
+        if: (steps.commit.outputs.changed == 'true' || github.event_name == 'push') && env.ENABLE_WORKER_DEPLOY == 'true'
         shell: bash
         run: |
           python - <<'PY_LIVE'

@@ -5,6 +5,7 @@ from urllib.parse import urlencode,urlparse
 from urllib.request import urlopen,Request
 from bs4 import BeautifulSoup
 import json,re
+from incremental_cache import StageCache, script_version, text_sha256
 ROOT=Path(__file__).resolve().parents[1];SITE=ROOT/'site'
 CACHE=SITE/'assets/catalog-ratings.json'
 KINDS=(('pc','apps','published.json'),('mobile','mobile/apps','mobile-published.json'),('games','games/apps','games-published.json'),('wordpress-plugins','wordpress-plugins/apps','wordpress-plugins-published.json'),('ai-tools','ai-tools/apps','ai-tools-published.json'),('mcp','mcp/apps','mcp-published.json'),('browser-extensions','browser-extensions/apps','browser-extensions-published.json'),('tv-apps','tv-apps/apps','tv-apps-published.json'))
@@ -398,19 +399,31 @@ def run():
             data=json.loads(source.string or '[]')
             for item in data:item['rating']=ratings.get(canonical(item['href']))
             featured[locale]=data
+    cache=StageCache('catalog_reviews',script_version(Path(__file__)))
+    valid_keys=set()
     reviewed=0
     for p in SITE.rglob('*.html'):
         if p.name=='locker.html':continue
-        old=p.read_text(encoding='utf-8');soup=BeautifulSoup(old,'html.parser')
+        old=p.read_text(encoding='utf-8')
+        relative=p.relative_to(SITE).as_posix()
+        valid_keys.add(relative)
+        path=re.sub(r'^(fr|ar)/','',relative)
+        detail='/apps/' in '/'+path and path.endswith('/index.html')
+        if detail and 'data-nexdo-editorial-review' in old and 'data-nexdo-source-review' in old:
+            cur_key='/'+path.removesuffix('index.html')
+            lang_guess='fr' if relative.startswith('fr/') else 'ar' if relative.startswith('ar/') else 'en'
+            dep_sig=text_sha256(old)+'|'+text_sha256(json.dumps({'r':ratings.get(canonical(cur_key)),'f':featured.get(lang_guess,[]),'row':rows.get(canonical(cur_key),{}).get('stars')},ensure_ascii=False,sort_keys=True))
+            hit,_=cache.match(relative,dep_sig)
+            if hit:
+                reviewed+=1
+                continue
+        soup=BeautifulSoup(old,'html.parser')
         lang=(soup.html.get('lang','en') if soup.html else 'en')[:2]
         if lang not in TEXT:lang='en'
         main=soup.select_one('main')
         if not main:continue
-        relative=p.relative_to(SITE).as_posix()
-        path=re.sub(r'^(fr|ar)/','',relative)
         home=path=='index.html'
         listing=main.select_one('#toolsGrid,#v-grid')
-        detail='/apps/' in '/'+path and path.endswith('/index.html')
         if not (listing or detail or home):continue
         # Keep earlier generated sidebar intact only until rebuilding it from current listing.
         for node in soup.select('[data-nexdo-rating]'):node.decompose()
@@ -452,6 +465,12 @@ def run():
                 node.string=json.dumps(data,ensure_ascii=False).replace('</','<\\/')
         new=str(soup)
         if old!=new:p.write_text(new,encoding='utf-8')
+        if detail:
+            cur_key='/'+path.removesuffix('index.html')
+            dep_sig=text_sha256(new)+'|'+text_sha256(json.dumps({'r':ratings.get(canonical(cur_key)),'f':featured.get(lang,[]),'row':rows.get(canonical(cur_key),{}).get('stars')},ensure_ascii=False,sort_keys=True))
+            cache.update(relative,dep_sig)
+    cache.prune(valid_keys)
+    cache.save()
     expected=sum(1 for p in SITE.rglob('index.html') if re.fullmatch(r'(?:(?:fr|ar)/)?(?:apps|mobile/apps|games/apps|wordpress-plugins/apps|ai-tools/apps|mcp/apps|browser-extensions/apps|tv-apps/apps)/[^/]+/index.html',p.relative_to(SITE).as_posix()))
     assert reviewed==expected and expected>0,(reviewed,expected)
     print('GitHub star card coverage:',sum(1 for x in ratings.values() if x.get('kind')=='github'))

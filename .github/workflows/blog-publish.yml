@@ -7,8 +7,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '43 8 * * *'
-    - cron: '43 13 * * *'
-    - cron: '43 20 * * *'
+    - cron: '43 19 * * *'
 concurrency:
   group: get-nexdo-auto-publish
   cancel-in-progress: false
@@ -16,14 +15,15 @@ permissions:
   contents: write
 jobs:
   blog:
-    runs-on: ubuntu-latest
-    timeout-minutes: 45
+    runs-on: ${{ vars.NEXDO_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 20
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       ENABLE_WORKER_DEPLOY: ${{ (vars.ENABLE_WORKER_DEPLOY == 'true' || secrets.ENABLE_WORKER_DEPLOY == 'true') && 'true' || 'false' }}
+      TZ: Africa/Casablanca
     steps:
       - uses: actions/checkout@v4
         with:
@@ -32,31 +32,66 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: 'pip'
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Restore incremental build cache
+        uses: actions/cache@v4
+        with:
+          path: .nexdo-cache
+          key: ${{ runner.os }}-nexdo-stage-${{ github.run_id }}
+          restore-keys: |
+            ${{ runner.os }}-nexdo-stage-
       - run: pip install 'beautifulsoup4>=4.12,<5'
+      - name: Check remaining daily blog quota
+        id: quota
+        shell: bash
+        run: |
+          needs=true
+          if [ "${{ github.event_name }}" = 'schedule' ]; then
+            if python - <<'PY_BQUOTA'
+          import sys
+          sys.path.insert(0, 'auto_agent')
+          import daily_quota_audit as q
+          rows = [r for r in q.build() if r['category'] == 'Blog articles']
+          missing = sum(max(0, r['target'] - r['published']) for r in rows)
+          print(f'Remaining blog quota today ({q.DAY}): {missing}')
+          sys.exit(0 if missing == 0 else 1)
+          PY_BQUOTA
+            then
+              needs=false
+            fi
+          fi
+          echo "needs_work=$needs" >> "$GITHUB_OUTPUT"
       - name: Generate and verify five distinct editorial topics
+        if: steps.quota.outputs.needs_work == 'true'
         run: python auto_agent/blog_agent.py --publish
       - name: Commit article pages and sitemap
+        id: commit
+        if: steps.quota.outputs.needs_work == 'true'
+        shell: bash
         run: |
           git config user.name 'NEXDO Editorial Agent'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add site/ auto_agent/state/blog-published.json
-          if ! git diff --cached --quiet; then
+          if git diff --cached --quiet; then
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+          else
             git commit -m "auto: localized editorial blog"
             git pull --rebase origin "$GITHUB_REF_NAME"
             git push origin "HEAD:$GITHUB_REF_NAME"
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi
       - name: Deploy existing Worker
-        if: env.ENABLE_WORKER_DEPLOY == 'true'
+        if: (steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch') && env.ENABLE_WORKER_DEPLOY == 'true'
         run: |
           python auto_agent/verify_worker_config.py
           node tests/verify-canonical-redirects.mjs
           python auto_agent/public_urls.py
           python3 auto_agent/image_rights_registry.py --deploy
       - name: Verify live article links
-        if: env.ENABLE_WORKER_DEPLOY == 'true'
+        if: (steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch') && env.ENABLE_WORKER_DEPLOY == 'true'
         run: |
           python - <<'PY'
           import json,urllib.request,time

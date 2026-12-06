@@ -1,6 +1,8 @@
 """Build crawler-ready NEXDO share cards for the final static deployment."""
 import hashlib
+import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -9,6 +11,7 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urljoin, urlsplit
 
 from bs4 import BeautifulSoup
+from incremental_cache import CACHE_DIR, StageCache, script_version, text_sha256
 
 BASE = "https://nexdo.tech"
 SIZE = (1200, 630)
@@ -141,15 +144,38 @@ def prepare(site):
     site = site.resolve()
     output = site / OUTPUT
     output.mkdir(parents=True, exist_ok=True)
+    cache_images = CACHE_DIR / "social-previews"
+    if cache_images.is_dir():
+        for cached_jpg in cache_images.glob("*.jpg"):
+            dest_jpg = output / cached_jpg.name
+            if not dest_jpg.exists():
+                shutil.copy2(cached_jpg, dest_jpg)
+    cache = StageCache("social_previews", script_version(Path(__file__), os.getenv("NEXDO_COMPACT_SOCIAL_PREVIEWS", "")))
+    html_files = sorted(site.rglob("*.html"))
+    compact_mode = os.getenv("NEXDO_COMPACT_SOCIAL_PREVIEWS", "").strip().lower() in ("1", "true", "yes") or (len(html_files) * 2 >= 14000)
+    if compact_mode:
+        print("SOCIAL PREVIEWS COMPACT MODE: sharing section cards for detail pages to stay under 20k static assets", flush=True)
+    valid_keys = set()
     generated = set()
     captures = 0
-    for file in sorted(site.rglob("*.html")):
+    for file in html_files:
         relative = file.relative_to(site)
         if relative.parts[0] in ("assets", "404.html"):
             continue
+        rel = relative.as_posix()
+        valid_keys.add(rel)
         original = file.read_text(encoding="utf-8")
+        in_digest = text_sha256(original)
+        hit, cached = cache.match(rel, in_digest)
+        if hit and isinstance(cached, dict):
+            fn = cached.get("fn")
+            if fn and (output / fn).is_file() and cached.get("url", "") in original:
+                generated.add(fn)
+                captures += int(cached.get("cap", 0))
+                continue
         page = BeautifulSoup(original, "html.parser")
         if not page.head or not page.title or page.head.find("meta", attrs={"http-equiv": re.compile("^refresh$", re.I)}):
+            cache.update(rel, in_digest, {})
             continue
         route = route_for(relative)
         parts = [part for part in route.strip("/").removesuffix(".html").split("/") if part]
@@ -159,6 +185,7 @@ def prepare(site):
         title = clean(heading.get_text(" ", strip=True) if heading else page.title.get_text(" ", strip=True))
         title = title or clean(page.title.get_text())
         if not title:
+            cache.update(rel, in_digest, {})
             continue
         description_meta = page.head.find("meta", attrs={"name": "description"})
         description = clean(description_meta.get("content", "") if description_meta else "")
@@ -167,6 +194,8 @@ def prepare(site):
         custom = site / "assets" / "share" / "nexdo-ai-tools-share.jpg"
         # Override only category landing pages, never individual tool pages.
         # Keep all pixels and the native aspect ratio of the approved artwork.
+        filename = ""
+        cap_flag = 0
         if parts == ["ai-tools"] and custom.is_file():
             with Image.open(custom) as approved:
                 if approved.format != "JPEG":
@@ -181,14 +210,27 @@ def prepare(site):
         else:
             image_width, image_height = SIZE
             artwork = local_artwork(site, page, route, screenshot_key)
-            captures += bool(artwork and artwork.parent == SCREENS)
+            has_capture = bool(artwork and artwork.parent == SCREENS)
+            cap_flag = int(has_capture)
+            captures += cap_flag
             art_digest = hashlib.sha256(artwork.read_bytes()).hexdigest() if artwork else ""
-            fingerprint = "\0".join((route, title, description, section, lang, art_digest, "v1"))
-            filename = hashlib.sha256(fingerprint.encode()).hexdigest()[:24] + ".jpg"
-            generated.add(filename)
-            destination = output / filename
-            if not destination.is_file():
-                paint(destination, title, description, artwork, section, route, lang == "ar")
+            is_detail = "/apps/" in route
+            if compact_mode and is_detail and not has_capture:
+                card_title = f"NEXDO {section.replace('-', ' ').title()}"
+                card_desc = f"Explore verified {section.replace('-', ' ')} downloads and official publisher links on NEXDO."
+                fingerprint = "\0".join((lang, section, "compact-v1"))
+                filename = hashlib.sha256(fingerprint.encode()).hexdigest()[:24] + ".jpg"
+                generated.add(filename)
+                destination = output / filename
+                if not destination.is_file():
+                    paint(destination, card_title, card_desc, None, section, f"/{section}/", lang == "ar")
+            else:
+                fingerprint = "\0".join((route, title, description, section, lang, art_digest, "v1"))
+                filename = hashlib.sha256(fingerprint.encode()).hexdigest()[:24] + ".jpg"
+                generated.add(filename)
+                destination = output / filename
+                if not destination.is_file():
+                    paint(destination, title, description, artwork, section, route, lang == "ar")
             image_url = BASE + "/" + OUTPUT + "/" + filename
         for tag in page.head.find_all("meta", property=re.compile(r"^og:image(?::|$)")):
             tag.decompose()
@@ -205,9 +247,25 @@ def prepare(site):
         updated = str(page)
         if updated != original:
             file.write_text(updated, encoding="utf-8")
+            out_digest = text_sha256(updated)
+        else:
+            out_digest = in_digest
+        if filename:
+            cache.update(rel, out_digest, {"fn": filename, "url": image_url, "cap": cap_flag})
+    cache.prune(valid_keys)
+    cache.save()
     if not generated:
         raise RuntimeError("No public HTML pages found for the share preview build")
     for stale in output.glob("*.jpg"):
+        if stale.name not in generated:
+            stale.unlink()
+    cache_images.mkdir(parents=True, exist_ok=True)
+    for fn in generated:
+        src_jpg = output / fn
+        dst_jpg = cache_images / fn
+        if src_jpg.is_file() and not dst_jpg.exists():
+            shutil.copy2(src_jpg, dst_jpg)
+    for stale in cache_images.glob("*.jpg"):
         if stale.name not in generated:
             stale.unlink()
     print(f"SOCIAL PREVIEWS: {len(generated)} dedicated JPEG cards ({captures} using page captures)")

@@ -8,6 +8,7 @@ from urllib.parse import urlparse,quote,urlencode
 from urllib.request import Request,urlopen
 from bs4 import BeautifulSoup
 import os
+from incremental_cache import StageCache, script_version, text_sha256
 ROOT=Path(__file__).resolve().parents[1]
 SITE=ROOT/'site'
 KINDS=('wordpress-plugins','ai-tools','mcp','browser-extensions','tv-apps')
@@ -151,8 +152,17 @@ def refresh():
             if old and old!=a.get('image'):mapping[old]=a['image']
             records[(kind,a['slug'])]=a
         path.write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf-8')
-    for f in SITE.rglob('*.html'):
-        old=f.read_text(encoding='utf-8');new=old
+    records_sig=text_sha256(json.dumps({f'{k[0]}:{k[1]}':(r.get('image',''),r.get('image_kind',''),r.get('name','')) for k,r in sorted(records.items())},ensure_ascii=False,sort_keys=True)+'|'+json.dumps(mapping,sort_keys=True))
+    cache=StageCache('extra_logos_html',script_version(Path(__file__),records_sig))
+    valid_keys=set()
+    for f in sorted(SITE.rglob('*.html')):
+        rel=f.relative_to(SITE).as_posix()
+        valid_keys.add(rel)
+        old=f.read_text(encoding='utf-8')
+        digest=text_sha256(old)
+        hit,_=cache.match(rel,digest)
+        if hit and not mapping:continue
+        new=old
         for before,after in mapping.items():
             if before in new:new=new.replace(before,after.replace('&','&amp;'))
         parts=f.relative_to(SITE).parts
@@ -165,6 +175,12 @@ def refresh():
                 if img:
                     r=records[key];img['src']=r['image'];img['alt']=r['name']+' — '+r['image_kind'].replace('_',' ')
                 new=str(soup)
-        if new!=old:f.write_text(new,encoding='utf-8')
+        if new!=old:
+            f.write_text(new,encoding='utf-8')
+            cache.update(rel,text_sha256(new))
+        else:
+            cache.update(rel,digest)
+    cache.prune(valid_keys)
+    cache.save()
     print('LOGO METADATA:',len(records),'apps;',missing,'without separately documented website')
 if __name__=='__main__':refresh()

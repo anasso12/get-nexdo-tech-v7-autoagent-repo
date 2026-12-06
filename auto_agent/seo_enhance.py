@@ -11,6 +11,7 @@ import re
 from pathlib import Path
 from urllib.parse import urlparse
 from bs4 import BeautifulSoup
+from incremental_cache import StageCache, script_version, text_sha256
 
 ROOT=Path(__file__).resolve().parents[1]
 SITE=ROOT/'site'
@@ -203,20 +204,37 @@ def enhance(file):
     return False
 
 def run(only_policies=False):
-    import argparse
     from site_policies import prepare,finish,policy_files
     if not only_policies:
         from migrate_domain import migrate
         migrate()
     prepare()
     targets=policy_files() if only_policies else sorted(SITE.rglob('*.html'))
+    cache=None if only_policies else StageCache('seo_enhance',script_version(Path(__file__)))
+    valid_keys=set()
     changed=0;total=0
     for idx,file in enumerate(targets,1):
         if file.name=='locker.html':continue # private optional offer pages are not search landing pages
         total+=1
-        changed+=enhance(file)
+        rel=file.relative_to(SITE).as_posix()
+        valid_keys.add(rel)
+        is_detail=('/apps/' in '/'+rel or '/blog/' in '/'+rel) and file.name=='index.html'
+        if cache is not None and is_detail:
+            old_text=file.read_text(encoding='utf-8')
+            in_digest=text_sha256(old_text)
+            hit,_=cache.match(rel,in_digest)
+            if hit:
+                continue
+            did_change=enhance(file)
+            changed+=did_change
+            cache.update(rel,text_sha256(file.read_text(encoding='utf-8')) if did_change else in_digest)
+        else:
+            changed+=enhance(file)
         if idx % 500 == 0 or idx == len(targets):
             print(f'SEO ENHANCE PROGRESS: {idx}/{len(targets)}',flush=True)
+    if cache is not None:
+        cache.prune(valid_keys)
+        cache.save()
     from page_quality import run as improve_pages
     improve_pages(paths=targets if only_policies else None, skip_catalog=only_policies)
     finish(paths=targets if only_policies else None)
