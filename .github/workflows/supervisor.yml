@@ -1,0 +1,33 @@
+name: NEXDO Supervisor audit
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 */4 * * *'
+  push:
+    branches: [feature/nexdo-supervisor]
+    paths:
+      - 'auto_agent/supervisor.py'
+      - 'tests/test_supervisor.py'
+      - '.github/workflows/supervisor.yml'
+permissions:
+  contents: read
+concurrency:
+  group: nexdo-supervisor-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.repository == 'anasso12/get-nexdo-tech-v7-autoagent-repo'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p test_supervisor.py -v
+      - run: python auto_agent/supervisor.py --output /tmp/nexdo-supervisor.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nexdo-supervisor-report
+          path: /tmp/nexdo-supervisor.json
+          retention-days: 7
