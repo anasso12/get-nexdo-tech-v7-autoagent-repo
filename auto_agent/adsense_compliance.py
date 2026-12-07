@@ -177,16 +177,17 @@ def inspect_page(p,report,cache=None):
         digest=text_sha256(raw)
     if cache is not None:
         cache.update(rel,digest,{'app_page':page_app,'ed':page_ed,'src':page_src,'hosts':page_hosts,'imgs':page_imgs,'missing':page_missing,'smart':page_smart})
-def run(output=None,rights_csv=None):
+def run(output=None,rights_csv=None,paths=None):
     configured=configure_adsense()
     search_token_configured=configure_search_console()
     report={'app_pages':0,'pages_cleaned':0,'duplicate_paragraphs_removed':0,'editorial_review_needed':[],'source_review_needed':[],'remote_image_hosts':collections.Counter(),'remote_images':{},'missing_local_images':set(),'unexpected_smart_links':[],'adsense_owner_configured':configured,'rights_status':'Remote image origin recorded; permissions and trademarks need evidence, not automatically cleared','smart_link_status':'Destination varies by location/device; owner/provider review required; no automated affiliate clicks'}
     cache=StageCache('adsense_compliance',script_version(Path(__file__)))
     valid_keys=set()
-    for p in sorted(SITE.rglob('*.html')):
+    targets=sorted(paths) if paths is not None else sorted(SITE.rglob('*.html'))
+    for p in targets:
         valid_keys.add(p.relative_to(SITE).as_posix())
         inspect_page(p,report,cache)
-    cache.prune(valid_keys)
+    if paths is None:cache.prune(valid_keys)
     cache.save()
     report['missing_local_images']=sorted(report['missing_local_images'])
     report['search_console_html_token_configured']=search_token_configured

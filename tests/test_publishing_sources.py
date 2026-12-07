@@ -62,6 +62,18 @@ class TestPublishingSources(unittest.TestCase):
                 slugs = {x["slug"] for x in new_doc["queue"]}
                 self.assertIn("good-sec-app", slugs)
 
+    def test_deterministic_sparse_readme_does_not_repeat(self):
+        c = {"slug": "sparse-prod", "category": "Productivity", "score": 80}
+        self.assertFalse(
+            agent._eligible(
+                c,
+                already=set(),
+                totals={"Productivity": 8},
+                failed={"sparse-prod": "Publisher README too sparse for useful page"},
+                attempts={"sparse-prod": 1},
+            )
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

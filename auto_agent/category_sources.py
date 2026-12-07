@@ -79,8 +79,8 @@ def flathub_pc(existing):
     import urllib.request
     out=[];seen=set(existing);app_ids=[]
     seen_ids=set()
-    # Prioritize Security and Utilities searches first to cover deficits.
-    queries=('password manager','encryption','firewall','privacy','vpn','backup','file manager','disk','system monitor','archive','note','video editor','code editor')
+    # Prioritize Security, Utilities, and Productivity deficits.
+    queries=('password manager','encryption','firewall','privacy','vpn','backup','file manager','disk','system monitor','archive','office','notes','calendar','task manager','markdown','time tracking','todo','video editor','code editor')
     for query in queries:
         try:
             req=urllib.request.Request(
@@ -119,7 +119,7 @@ def flathub_pc(existing):
                 icon=next((i.get('url','') for i in r['icons'] if isinstance(i,dict) and https(i.get('url'))),'')
             license_=r.get('project_license') or ''
             if not isinstance(license_,str) or not license_ or license_ in ('NOASSERTION','NONE','OTHER','LicenseRef-proprietary'):continue
-            if len(summary)<25 or len(full_readme)<200 or not name or a.BLOCK_RE.search(name+' '+summary):continue
+            if len(summary)<25 or len(full_readme)<350 or not name or a.BLOCK_RE.search(name+' '+summary):continue
             if not https(icon) or urlparse(icon).hostname not in ('dl.flathub.org','flathub.org'):continue
             cats=r.get('categories') or []
             if not isinstance(cats,list):cats=[]

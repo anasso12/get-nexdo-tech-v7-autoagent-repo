@@ -624,10 +624,10 @@ def _eligible(c, already, totals, failed, attempts):
     reason = failed.get(slug, '')
     if slug in already or totals.get(c['category'], 0) >= DAILY_PER_CATEGORY:
         return False
-    # Retry historical README-only logo misses with expanded logo/repo matching.
-    retry_logo = reason.startswith('No verified app logo') and attempts.get(slug, 0) < 3
-    if reason and not retry_logo and attempts.get(slug, 0) >= 2:
-        return False
+    if reason:
+        # Deterministic logo/README rejections shouldn't burn repeated retry cycles in the same queue.
+        if reason.startswith(('Publisher README too sparse', 'No verified app logo', 'App name missing')) or attempts.get(slug, 0) >= 2:
+            return False
     if slug in known_slugs():
         return False
     return True
@@ -666,10 +666,11 @@ def main():
     failed=document.setdefault('failures',{})
     attempts=document.setdefault('attempts',{})
     totals={cat:sum(x['slug'] in already and x['category']==cat for x in document['queue']) for cat in CATS}
-    # Auto-refill exhausted queues for categories still below daily quota.
+    # Auto-refill exhausted or thin queues for any category below daily quota.
     deficient_cats=[cat for cat in CATS if totals.get(cat,0)<DAILY_PER_CATEGORY]
-    if deficient_cats and not any(_eligible(c, already, totals, failed, attempts) and c['category'] in deficient_cats for c in document['queue']):
-        print('Queue exhausted for', ', '.join(deficient_cats), '— refilling from independent discovery sources', flush=True)
+    short_cats=[cat for cat in deficient_cats if sum(1 for c in document['queue'] if _eligible(c, already, totals, failed, attempts) and c['category']==cat) < (DAILY_PER_CATEGORY - totals.get(cat,0))]
+    if short_cats:
+        print('Queue thin/exhausted for', ', '.join(short_cats), '— refilling from independent discovery sources', flush=True)
         try:
             document, _ = _merge_discovery(state, args.date)
             already=set(document.get('published',[]))
@@ -679,34 +680,56 @@ def main():
         except Exception as exc:
             print('WARN queue refill failed:', str(exc)[:180], file=sys.stderr)
     published_now=0
-    # Prioritize deficient categories (Security/Utilities first) while keeping score order.
-    ordered_queue=sorted(
-        document['queue'],
-        key=lambda c: (-(1 if totals.get(c['category'],0)<DAILY_PER_CATEGORY and c['category'] in ('Security','Utilities') else 0), -float(c.get('score',0)))
-    )
-    for c in ordered_queue:
-        if published_now >= max(1, args.batch):
+    refilled_mid_batch=False
+    while published_now < max(1, args.batch):
+        ordered_queue=sorted(
+            document['queue'],
+            key=lambda c: (
+                -(2 if totals.get(c['category'],0)<DAILY_PER_CATEGORY and c['category'] in ('Security','Utilities') else 1 if totals.get(c['category'],0)<DAILY_PER_CATEGORY else 0),
+                attempts.get(c['slug'],0),
+                -float(c.get('score',0)),
+            )
+        )
+        progressed=False
+        for c in ordered_queue:
+            slug=c['slug']
+            if not _eligible(c, already, totals, failed, attempts):
+                continue
+            attempts[slug]=attempts.get(slug,0)+1
+            try:
+                publish(c)
+            except Exception as e:
+                msg=str(e)[:180]
+                print('ERROR publishing '+c['slug']+': '+msg,file=sys.stderr,flush=True)
+                failed[c['slug']]=msg
+                state.write_text(json.dumps(document,ensure_ascii=False,indent=2),encoding='utf8')
+                if any(code in msg for code in ('429','401','403','quota','GEMINI_API_KEY')):
+                    raise  # Retriable credential/quota blocker: stop batch safely.
+                continue # Skip an ineligible app and keep looking; never fabricate a screenshot.
+            document['published'].append(c['slug'])
+            already.add(c['slug'])
+            totals[c['category']]=totals.get(c['category'],0)+1
+            failed.pop(c['slug'],None)
+            published_now+=1
+            progressed=True
+            print('Published:',c['name'],'in en/fr/ar',flush=True)
             break
-        slug=c['slug']
-        if not _eligible(c, already, totals, failed, attempts):
+        if progressed:
             continue
-        attempts[slug]=attempts.get(slug,0)+1
-        try:
-            publish(c)
-        except Exception as e:
-            msg=str(e)[:180]
-            print('ERROR publishing '+c['slug']+': '+msg,file=sys.stderr,flush=True)
-            failed[c['slug']]=msg
-            state.write_text(json.dumps(document,ensure_ascii=False,indent=2),encoding='utf8')
-            if any(code in msg for code in ('429','401','403','quota','GEMINI_API_KEY')):
-                raise  # Retriable credential/quota blocker: stop batch safely.
-            continue # Skip an ineligible app and keep looking; never fabricate a screenshot.
-        document['published'].append(c['slug'])
-        already.add(c['slug'])
-        totals[c['category']]=totals.get(c['category'],0)+1
-        failed.pop(c['slug'],None)
-        published_now+=1
-        print('Published:',c['name'],'in en/fr/ar',flush=True)
+        remaining_deficient=[cat for cat in CATS if totals.get(cat,0)<DAILY_PER_CATEGORY]
+        if remaining_deficient and not refilled_mid_batch:
+            refilled_mid_batch=True
+            print('Mid-batch refill for', ', '.join(remaining_deficient), 'from verified providers', flush=True)
+            try:
+                document, _ = _merge_discovery(state, args.date)
+                already=set(document.get('published',[]))
+                failed=document.setdefault('failures',{})
+                attempts=document.setdefault('attempts',{})
+                totals={cat:sum(x['slug'] in already and x['category']==cat for x in document['queue']) for cat in CATS}
+                continue
+            except Exception as exc:
+                print('WARN mid-batch refill failed:', str(exc)[:180], file=sys.stderr)
+        break
     if published_now == 0:
         print('No remaining eligible candidates for today',flush=True)
     state.write_text(json.dumps(document,ensure_ascii=False,indent=2),encoding='utf8')

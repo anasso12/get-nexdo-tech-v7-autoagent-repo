@@ -52,12 +52,28 @@ def inject(html,src):
     pos=matches[0].start()
     return html[:pos]+tag+html[pos:]
 
-def normalize():
+def normalize(force_full=False):
+    from incremental_cache import StageCache, script_version, text_sha256
+    agent_dir=Path(__file__).resolve().parent
+    ver=script_version(
+        Path(__file__),
+        *(agent_dir/name for name in ('seo_enhance.py','detail_artwork.py','platform_downloads.py','related_apps.py','site_policies.py','page_quality.py','catalog_reviews.py','adsense_compliance.py'))
+    )
+    norm_cache=StageCache('normalize_site_complete',ver)
     changed=[]
-    count=0
-    for file in sorted(SITE.rglob('*.html')):
-        count+=1
+    dirty_paths=[]
+    all_files=sorted(SITE.rglob('*.html'))
+    count=len(all_files)
+    valid_keys=set()
+    cold=force_full or not norm_cache.entries or not norm_cache.enabled
+    for file in all_files:
+        rel=file.relative_to(SITE).as_posix()
+        valid_keys.add(rel)
+        is_detail=('/apps/' in '/'+rel or '/blog/' in '/'+rel) and file.name=='index.html'
         old=file.read_text(encoding='utf-8')
+        in_digest=text_sha256(old)
+        if not cold and is_detail and norm_cache.match(rel,in_digest)[0]:
+            continue
         new=inject_gtm(old)
         if file.name not in SKIP:
             if not re.search(r'<header\b',new,re.I):
@@ -70,20 +86,33 @@ def normalize():
         if new!=old:
             file.write_text(new,encoding='utf-8')
             changed.append(str(file.relative_to(ROOT)))
+        dirty_paths.append(file)
+    dirty_details=[p for p in dirty_paths if ('/apps/' in '/'+p.relative_to(SITE).as_posix() or '/blog/' in '/'+p.relative_to(SITE).as_posix()) and p.name=='index.html']
+    sub_paths=None if cold else dirty_paths
+    detail_sub_paths=None if cold else [p for p in dirty_details if '/apps/' in '/'+p.relative_to(SITE).as_posix()]
     from game_platforms import refresh
     refresh()
     from extra_logos import refresh
     refresh()
     from seo_enhance import run as enhance_seo
-    enhance_seo()
+    enhance_seo(paths=sub_paths)
     from detail_artwork import run as refresh_detail_artwork
-    refresh_detail_artwork()
+    refresh_detail_artwork(paths=detail_sub_paths)
     from platform_downloads import run as build_platform_downloads
-    build_platform_downloads()
+    build_platform_downloads(paths=detail_sub_paths)
     from related_apps import run as build_related_apps
-    build_related_apps()
-    print(f'NORMALIZED {len(changed)} of {count} HTML pages with GTM {", ".join(GTM_IDS)}; legacy locker routes excluded from app downloads')
+    build_related_apps(paths=detail_sub_paths)
+    for file in (all_files if cold else dirty_paths):
+        rel=file.relative_to(SITE).as_posix()
+        norm_cache.update(rel,text_sha256(file.read_text(encoding='utf-8')))
+    norm_cache.prune(valid_keys)
+    norm_cache.save()
+    print(f'NORMALIZED {len(changed)} of {count} HTML pages ({len(dirty_paths)} processed, {count-len(dirty_paths)} unchanged skipped) with GTM {", ".join(GTM_IDS)}; legacy locker routes excluded from app downloads')
     return count,len(changed)
 
 if __name__=='__main__':
-    normalize()
+    import argparse
+    ap=argparse.ArgumentParser()
+    ap.add_argument('--full',action='store_true',help='Force full-site normalization across all HTML files')
+    args=ap.parse_args()
+    normalize(force_full=args.full)

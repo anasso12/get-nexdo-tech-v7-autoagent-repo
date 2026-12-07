@@ -68,6 +68,119 @@ function redirect(location, search) {
   });
 }
 
+function escHtml(value) {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function renderD1AppHtml(row) {
+  const lang = LOCALES.has(row.locale) ? row.locale : "en";
+  const dirAttr = lang === "ar" ? ' dir="rtl"' : "";
+  const prefix = lang === "en" ? "" : `/${lang}`;
+  const canonUrl = `https://${CANONICAL_HOST}${row.canonical_path}`;
+  const basePath = row.canonical_path.replace(/^\/(fr|ar)(?=\/)/, "");
+  const btnText = lang === "fr" ? "Site officiel / Télécharger" : lang === "ar" ? "الموقع الرسمي / التنزيل" : "Official Website & Download";
+  return `<!doctype html>
+<html lang="${lang}"${dirAttr}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="google-adsense-account" content="ca-pub-8374518061453683">
+  <title>${escHtml(row.title)}</title>
+  <meta name="description" content="${escHtml(row.meta_description)}">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="${escHtml(canonUrl)}">
+  <link rel="alternate" hreflang="en" href="https://${CANONICAL_HOST}${escHtml(basePath)}">
+  <link rel="alternate" hreflang="fr" href="https://${CANONICAL_HOST}/fr${escHtml(basePath)}">
+  <link rel="alternate" hreflang="ar" href="https://${CANONICAL_HOST}/ar${escHtml(basePath)}">
+  <link rel="alternate" hreflang="x-default" href="https://${CANONICAL_HOST}${escHtml(basePath)}">
+  <link rel="stylesheet" href="/assets/nexdo-design-system.css">
+  <link rel="stylesheet" href="/assets/nexdo-flat-glass.css">
+  <link rel="stylesheet" href="/assets/site-detail.css">
+  <link rel="stylesheet" href="/assets/page-quality.css">
+  <script type="application/ld+json" data-getnexdo-seo="v1">${String(row.schema_json || "{}").replace(/<\//g, "<\\/")}</script>
+</head>
+<body>
+  <header class="header"><div class="wrap"><nav class="nav"><a class="brand" href="${prefix}/">NEXDO</a></nav></div></header>
+  <main id="main" class="wrap nexdo-detail-layout">
+    <section class="detail-hero">
+      <div class="detail-media nexdo-app-detail-art">${row.logo_url ? `<img src="${escHtml(row.logo_url)}" alt="${escHtml(row.title)}" loading="eager">` : ""}</div>
+      <div class="detail-meta">
+        <span class="badge">${escHtml(row.category)}</span>
+        <h1>${escHtml(row.title.replace(/\s*\|\s*NEXDO\s*$/, ""))}</h1>
+        <p>${escHtml(row.summary)}</p>
+        <div class="detail-buttons"><a class="back-link" href="${escHtml(row.official_url)}" target="_blank" rel="noopener noreferrer">${escHtml(btnText)}</a></div>
+      </div>
+    </section>
+    <article class="detail-copy">
+      ${row.benefits ? `<section><h2>Highlights</h2><p>${escHtml(row.benefits)}</p></section>` : ""}
+      ${row.install_guide ? `<section><h2>Installation</h2><p>${escHtml(row.install_guide)}</p></section>` : ""}
+      ${row.limitations ? `<section><h2>Notes &amp; Limitations</h2><p>${escHtml(row.limitations)}</p></section>` : ""}
+    </article>
+  </main>
+  <footer class="footer"><div class="wrap"><a href="${prefix}/about">About</a> · <a href="${prefix}/privacy-policy">Privacy</a> · <a href="${prefix}/terms">Terms</a></div></footer>
+  <script src="/assets/mobile-nav.js" defer></script>
+  <script src="/assets/download-gate.js" defer></script>
+</body>
+</html>`;
+}
+
+function renderD1ArticleHtml(row) {
+  const lang = LOCALES.has(row.locale) ? row.locale : "en";
+  const dirAttr = lang === "ar" ? ' dir="rtl"' : "";
+  const prefix = lang === "en" ? "" : `/${lang}`;
+  const canonUrl = `https://${CANONICAL_HOST}${row.canonical_path}`;
+  return `<!doctype html>
+<html lang="${lang}"${dirAttr}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="google-adsense-account" content="ca-pub-8374518061453683">
+  <title>${escHtml(row.title)} | NEXDO</title>
+  <meta name="description" content="${escHtml(row.meta_description)}">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="${escHtml(canonUrl)}">
+  <link rel="stylesheet" href="/assets/nexdo-design-system.css">
+  <link rel="stylesheet" href="/assets/page-quality.css">
+</head>
+<body>
+  <header class="header"><div class="wrap"><nav class="nav"><a class="brand" href="${prefix}/">NEXDO</a></nav></div></header>
+  <main id="main" class="wrap nexdo-blog blog-article-page"><article><h1>${escHtml(row.title)}</h1><p class="blog-meta">${escHtml(row.published_date)}</p>${row.body_html || ""}</article></main>
+  <footer class="footer"><div class="wrap"><a href="${prefix}/about">About</a> · <a href="${prefix}/privacy-policy">Privacy</a> · <a href="${prefix}/terms">Terms</a></div></footer>
+  <script src="/assets/mobile-nav.js" defer></script>
+</body>
+</html>`;
+}
+
+async function renderFromD1(env, request, url) {
+  if (!env || !env.DB) return null;
+  const normalized = normalizePath(url.pathname);
+  const canon = normalized === "/" ? "/" : `${normalized}/`;
+  const appRow = await env.DB.prepare(
+    "SELECT slug,locale,vertical,category,canonical_path,title,meta_description,summary,benefits,install_guide,limitations,official_url,logo_url,schema_json,published_date FROM apps WHERE canonical_path = ? LIMIT 1"
+  ).bind(canon).first();
+  if (appRow) {
+    return new Response(request.method === "HEAD" ? null : renderD1AppHtml(appRow), {
+      status: 200,
+      headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=3600", "X-NEXDO-Source": "d1" },
+    });
+  }
+  const articleRow = await env.DB.prepare(
+    "SELECT slug,locale,canonical_path,title,meta_description,body_html,cover_light,cover_dark,published_date FROM articles WHERE canonical_path = ? LIMIT 1"
+  ).bind(canon).first();
+  if (articleRow) {
+    return new Response(request.method === "HEAD" ? null : renderD1ArticleHtml(articleRow), {
+      status: 200,
+      headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=3600", "X-NEXDO-Source": "d1" },
+    });
+  }
+  return null;
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -91,10 +204,14 @@ export default {
       return redirect(destination, url.search);
     }
 
-    // 3. Serve the asset or render the genuine 404 page with status 404.
+    // 3. Serve static asset, then D1 dynamic catalog (when bound), else render 404.
     const assetResponse = await env.ASSETS.fetch(request);
     if (assetResponse.status !== 404) {
       return assetResponse;
+    }
+    const dynamicResponse = await renderFromD1(env, request, url);
+    if (dynamicResponse) {
+      return dynamicResponse;
     }
     for (const notFoundPath of ["/404", "/404.html"]) {
       const notFoundPage = await env.ASSETS.fetch(new Request(new URL(notFoundPath, url.origin)));

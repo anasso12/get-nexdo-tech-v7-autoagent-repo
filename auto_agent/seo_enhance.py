@@ -203,13 +203,13 @@ def enhance(file):
         return True
     return False
 
-def run(only_policies=False):
+def run(only_policies=False,paths=None):
     from site_policies import prepare,finish,policy_files
-    if not only_policies:
+    if not only_policies and paths is None:
         from migrate_domain import migrate
         migrate()
     prepare()
-    targets=policy_files() if only_policies else sorted(SITE.rglob('*.html'))
+    targets=policy_files() if only_policies else sorted(paths) if paths is not None else sorted(SITE.rglob('*.html'))
     cache=None if only_policies else StageCache('seo_enhance',script_version(Path(__file__)))
     valid_keys=set()
     changed=0;total=0
@@ -233,14 +233,15 @@ def run(only_policies=False):
         if idx % 500 == 0 or idx == len(targets):
             print(f'SEO ENHANCE PROGRESS: {idx}/{len(targets)}',flush=True)
     if cache is not None:
-        cache.prune(valid_keys)
+        if paths is None:cache.prune(valid_keys)
         cache.save()
     from page_quality import run as improve_pages
-    improve_pages(paths=targets if only_policies else None, skip_catalog=only_policies)
-    finish(paths=targets if only_policies else None)
+    subset=targets if (only_policies or paths is not None) else None
+    improve_pages(paths=subset, skip_catalog=only_policies)
+    finish(paths=subset)
     if not only_policies:
         from adsense_compliance import run as compliance_preflight
-        compliance_preflight()
+        compliance_preflight(paths=subset)
     print(f'SEO ENHANCED: {changed}/{total} indexable HTML pages; unique category intent, social metadata, real counts and image alts',flush=True)
 
 if __name__=='__main__':

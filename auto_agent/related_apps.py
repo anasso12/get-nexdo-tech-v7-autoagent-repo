@@ -123,7 +123,11 @@ def build_section(soup,app,choices,ratings=None):
     section.append(title);section.append(grid)
     return section
 
-def run():
+def run(paths=None):
+    target_rels={p.relative_to(SITE).as_posix() for p in paths} if paths is not None else None
+    if target_rels is not None and not any('/apps/' in '/'+rel for rel in target_rels):
+        print('RELATED APPS: 0 changed detail pages')
+        return
     from catalog_reviews import read_cache
     ratings=read_cache().get('ratings',{})
     ver=script_version(Path(__file__))
@@ -145,6 +149,9 @@ def run():
     meta_cache.save()
     updated=0;not_enough=0
     for app in apps:
+        rel=app['file'].relative_to(SITE).as_posix()
+        if target_rels is not None and rel not in target_rels:
+            continue
         candidates=[x for x in groups[(app['locale'],app['kind'])] if x['href']!=app['href']]
         preferred=[x for x in candidates if x['category']==app['category']]
         if len(preferred)<4:
@@ -154,7 +161,6 @@ def run():
             not_enough+=1
             continue
         file=app['file'];old=file.read_text(encoding='utf-8')
-        rel=file.relative_to(SITE).as_posix()
         choice_sig=text_sha256(json.dumps([(c['href'],c['name'],c['image'],c['desc'][:105],ratings.get(c['href'].lstrip('/'))) for c in choices],ensure_ascii=False))
         in_sig=text_sha256(old)+'|'+choice_sig
         hit,_=out_cache.match(rel,in_sig)
@@ -181,7 +187,7 @@ def run():
             out_cache.update(rel,text_sha256(new)+'|'+choice_sig)
         else:
             out_cache.update(rel,in_sig)
-    out_cache.prune(valid_meta)
+    if target_rels is None:out_cache.prune(valid_meta)
     out_cache.save()
     print(f'RELATED APPS: {updated}/{len(apps)} detail pages enriched; {not_enough} without peers')
 if __name__=='__main__':run()

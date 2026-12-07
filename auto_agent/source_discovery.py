@@ -333,7 +333,7 @@ def chocolatey_pc(existing):
     ns_atom='{http://www.w3.org/2005/Atom}'
     ns_meta='{http://schemas.microsoft.com/ado/2007/08/dataservices/metadata}'
     out=[];seen=set(existing)
-    tags=('security','password','encryption','privacy','backup','utilities','system','file-manager','antivirus')
+    tags=('security','password','encryption','privacy','backup','utilities','system','file-manager','antivirus','productivity','notes','calendar','markdown','office','task')
     for tag in tags:
         try:
             url='https://community.chocolatey.org/api/v2/Search()?'+urlencode({
@@ -353,7 +353,7 @@ def chocolatey_pc(existing):
                 if not ident or not slug or slug in seen or 'choco:'+ident in seen:continue
                 desc=_clean_text(vals.get('Description'))
                 summary=_clean_text(vals.get('Summary')) or desc[:300]
-                if len(desc)<200 or len(summary)<30 or a.BLOCK_RE.search(name+' '+summary):continue
+                if len(desc)<350 or len(summary)<30 or a.BLOCK_RE.search(name+' '+summary):continue
                 icon=vals.get('IconUrl','')
                 project=vals.get('ProjectUrl','')
                 pkg_url='https://community.chocolatey.org/packages/'+ident
@@ -379,7 +379,7 @@ def winget_pc(existing):
     """Independent Windows Package Manager catalog (WinGet)."""
     import agent as a
     out=[];seen=set(existing)
-    terms=('password manager','encryption','firewall','vpn','antivirus','backup','disk utility','file manager','system monitor')
+    terms=('password manager','encryption','firewall','vpn','antivirus','backup','disk utility','file manager','system monitor','note taking','markdown','calendar','task manager','time tracker','productivity')
     for term in terms:
         try:
             data=read_json('https://api.winget.run/v2/packages?'+urlencode({'query':term,'take':20}))
@@ -393,7 +393,7 @@ def winget_pc(existing):
                 homepage=str(latest.get('Homepage') or '')
                 icon=str(pkg.get('IconUrl') or pkg.get('Logo') or '')
                 lic=str(latest.get('License') or '')
-                if not homepage.startswith('https://') or not lic or len(desc)<180 or a.BLOCK_RE.search(name+' '+desc):continue
+                if not homepage.startswith('https://') or not lic or len(desc)<350 or a.BLOCK_RE.search(name+' '+desc):continue
                 if not _verify_image_url(icon):continue
                 tags=[str(t) for t in (latest.get('Tags') or []) if isinstance(t,str)]
                 cat=a.category({'description':desc,'topics':tags+[term]})
@@ -417,7 +417,7 @@ def kde_pc(existing):
     """Independent KDE desktop application catalog (apps.kde.org)."""
     import agent as a
     out=[];seen=set(existing)
-    for cat_path in ('utilities','system'):
+    for cat_path in ('utilities','system','office','productivity'):
         try:
             soup=BeautifulSoup(fetch(f'https://apps.kde.org/categories/{cat_path}/'),'html.parser')
             links=[]
@@ -436,7 +436,7 @@ def kde_pc(existing):
                     name=_clean_text(h1.get_text()) if h1 else app_slug
                     paras=[_clean_text(p.get_text()) for p in page.select('main p') if len(_clean_text(p.get_text()))>=40]
                     detail=' '.join(paras)
-                    if len(detail)<200 or a.BLOCK_RE.search(name+' '+detail):continue
+                    if len(detail)<350 or a.BLOCK_RE.search(name+' '+detail):continue
                     icon=''
                     for img in page.select('img[src]'):
                         src=img.get('src','')
@@ -467,7 +467,7 @@ def gnome_pc(existing):
     """Independent GNOME desktop application catalog (apps.gnome.org + gitlab.gnome.org)."""
     import agent as a
     out=[];seen=set(existing)
-    for term in ('password','encrypt','backup','disk','clean','secrets','authenticator','monitor','utility'):
+    for term in ('password','encrypt','backup','disk','clean','secrets','authenticator','monitor','utility','notes','calendar','tasks','markdown'):
         try:
             rows=read_json('https://gitlab.gnome.org/api/v4/groups/GNOME/projects?'+urlencode({'include_subgroups':'true','search':term,'order_by':'star_count','per_page':20}))
             for r in rows:
@@ -491,7 +491,7 @@ def gnome_pc(existing):
                         except Exception:continue
                 except Exception:pass
                 full_readme=(desc+' '+readme).strip()
-                if len(full_readme)<200:continue
+                if len(full_readme)<350:continue
                 cat=a.category({'description':desc+' '+full_readme[:400],'topics':['gnome',term]})
                 seen.update((slug,'gnome:'+gid))
                 out.append(dict(
@@ -531,7 +531,7 @@ def fosshub_pc(existing):
                     name=_clean_text(h1.get_text()) if h1 else app_slug.replace('-',' ')
                     paras=[_clean_text(p.get_text()) for p in detail_soup.select('main p, .software-description p, article p') if len(_clean_text(p.get_text()))>=40]
                     detail=' '.join(paras)
-                    if len(detail)<200 or a.BLOCK_RE.search(name+' '+detail):continue
+                    if len(detail)<350 or a.BLOCK_RE.search(name+' '+detail):continue
                     og=detail_soup.select_one('meta[property="og:image"]')
                     icon=og.get('content','') if og else ''
                     if not _verify_image_url(icon):continue

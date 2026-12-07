@@ -139,13 +139,15 @@ jobs:
           if [ "$MODE" = 'publish_today' ]; then
             TODAY="$(TZ=Africa/Casablanca date +%F)"
             QUEUE="auto_agent/state/${TODAY}.json"
+            git config user.name 'GET.NEXDO Auto Agent'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             echo "Publishing verified batch toward 10 apps/category (50 PC max per day) from ${QUEUE}"
-            for i in $(seq 1 25); do
+            for i in $(seq 1 35); do
               if python -c 'import json,sys; q=json.load(open(sys.argv[1])); sys.exit(0 if len(q.get("published",[]))>=50 else 1)' "$QUEUE" 2>/dev/null; then
                 echo "Daily PC quota 50/50 reached; stopping batch early."
                 break
               fi
-              echo "::group::Publish attempt ${i}/25"
+              echo "::group::Publish attempt ${i}/35"
               out_log="/tmp/nexdo-publish-${i}.log"
               if python auto_agent/agent.py --mode publish >"$out_log" 2>&1; then
                 cat "$out_log"
@@ -156,6 +158,11 @@ jobs:
                 fi
                 git add site/ auto_agent/state/
                 successful=$((successful+1))
+                if [ $((successful % 8)) -eq 0 ] && ! git diff --cached --quiet; then
+                  git commit -m "auto: checkpoint ${successful} verified PC apps [skip ci]"
+                  git pull --rebase origin "${GITHUB_REF_NAME}"
+                  git push origin "HEAD:${GITHUB_REF_NAME}"
+                fi
               else
                 cat "$out_log"
                 echo "::warning::App generation failed at attempt ${i}; preserving earlier verified apps and continuing."
@@ -171,6 +178,11 @@ jobs:
               fi
               echo "::endgroup::"
             done
+            if ! git diff --cached --quiet; then
+              git commit -m "auto: checkpoint PC publish batch (${successful} apps) [skip ci]"
+              git pull --rebase origin "${GITHUB_REF_NAME}"
+              git push origin "HEAD:${GITHUB_REF_NAME}"
+            fi
             echo "Publish attempts completed: ${successful}; verified changes will be committed and deployed."
           else
             python auto_agent/agent.py --mode "$MODE"

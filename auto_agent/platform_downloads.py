@@ -403,13 +403,17 @@ def extra(soup,locale,record,kind):
     if not built:raise RuntimeError('No verified official action for '+name)
     for old in area.select('a.v-primary,a.v-btn'):old.decompose()
     return {'name':name,'platforms':[p for p,_ in built],'urls':[u for _,u in built]}
-def run():
+def run(paths=None):
+    all_paths=paths
+    paths=sorted(p for p in paths if '/apps/' in p.as_posix() and p.name=='index.html') if paths is not None else sorted(SITE.glob('**/apps/*/index.html'))
+    if all_paths is not None and not paths:
+        print('PLATFORM AUDIT: 0 changed detail pages')
+        return
     from game_platforms import load_games, game_options
     games=load_games()
     from mobile_store_match import resolve
     matched=resolve()
     ANDROID_BY_APPLE_ID.update(matched)
-    paths=sorted(SITE.glob('**/apps/*/index.html'))
     records={}
     for kind in EXTRA_KINDS:
         state=ROOT/'auto_agent/state'/(kind+'-published.json')
@@ -490,17 +494,19 @@ def run():
             cache.update(rel,out_sig,entry)
         else:
             cache.update(rel,in_sig,entry)
-    cache.prune(valid_keys)
+    if all_paths is None:
+        cache.prune(valid_keys)
     cache.save()
-    REPORT.parent.mkdir(parents=True,exist_ok=True)
-    REPORT.write_text(json.dumps({'pages':len(report),'by_category':dict(counts),
-        'with_two_or_more_downloads':sum(r['download_count']>=2 for r in report),
-        'with_two_or_more_total_actions':sum(r['action_count']>=2 for r in report),
-        'missing_second_download':len(unresolved),
-        'examples_missing_second':unresolved[:80],
-        'mobile_store_coverage':{'eligible_pages':sum(r['kind'] in ('mobile','games') and 'ios' in r['platforms'] for r in report),'both_stores':sum(r['kind'] in ('mobile','games') and {'ios','android'}.issubset(r['platforms']) for r in report),'missing_play':[r['path'] for r in report if r['kind'] in ('mobile','games') and 'ios' in r['platforms'] and 'android' not in r['platforms']]},
-        'mobile_second_action_coverage':{'eligible_pages':sum(r['kind'] in ('mobile','games') and 'ios' in r['platforms'] for r in report),'with_play_or_website':sum(r['kind'] in ('mobile','games') and 'ios' in r['platforms'] and bool({'android','website'}.intersection(r['platforms'])) for r in report),'website_fallback_only':[r['path'] for r in report if r['kind'] in ('mobile','games') and 'ios' in r['platforms'] and 'website' in r['platforms'] and 'android' not in r['platforms']],'missing_both':[r['path'] for r in report if r['kind'] in ('mobile','games') and 'ios' in r['platforms'] and not {'android','website'}.intersection(r['platforms'])]},
-        'pages_detail':report},ensure_ascii=False,indent=2),encoding='utf-8')
+    if all_paths is None:
+        REPORT.parent.mkdir(parents=True,exist_ok=True)
+        REPORT.write_text(json.dumps({'pages':len(report),'by_category':dict(counts),
+            'with_two_or_more_downloads':sum(r['download_count']>=2 for r in report),
+            'with_two_or_more_total_actions':sum(r['action_count']>=2 for r in report),
+            'missing_second_download':len(unresolved),
+            'examples_missing_second':unresolved[:80],
+            'mobile_store_coverage':{'eligible_pages':sum(r['kind'] in ('mobile','games') and 'ios' in r['platforms'] for r in report),'both_stores':sum(r['kind'] in ('mobile','games') and {'ios','android'}.issubset(r['platforms']) for r in report),'missing_play':[r['path'] for r in report if r['kind'] in ('mobile','games') and 'ios' in r['platforms'] and 'android' not in r['platforms']]},
+            'mobile_second_action_coverage':{'eligible_pages':sum(r['kind'] in ('mobile','games') and 'ios' in r['platforms'] for r in report),'with_play_or_website':sum(r['kind'] in ('mobile','games') and 'ios' in r['platforms'] and bool({'android','website'}.intersection(r['platforms'])) for r in report),'website_fallback_only':[r['path'] for r in report if r['kind'] in ('mobile','games') and 'ios' in r['platforms'] and 'website' in r['platforms'] and 'android' not in r['platforms']],'missing_both':[r['path'] for r in report if r['kind'] in ('mobile','games') and 'ios' in r['platforms'] and not {'android','website'}.intersection(r['platforms'])]},
+            'pages_detail':report},ensure_ascii=False,indent=2),encoding='utf-8')
     print('PLATFORM AUDIT: pages',len(report),'category',dict(counts),
           '>=2 true download platforms',sum(r['download_count']>=2 for r in report),
           '>=2 total verified actions',sum(r['action_count']>=2 for r in report),
