@@ -416,7 +416,7 @@ def finish(paths=None):
     from incremental_cache import StageCache, script_version, text_sha256
     from normalize_site import inject_gtm
     faq_templates=public_faq_templates()
-    faq_sig=text_sha256(json.dumps(faq_templates,ensure_ascii=False,sort_keys=True))
+    faq_sig=text_sha256(json.dumps({k:str(v) for k,v in faq_templates.items()},ensure_ascii=False,sort_keys=True))
     cache=StageCache('site_policies_finish',script_version(Path(__file__),faq_sig))
     targets=list(paths) if paths is not None else sorted(SITE.rglob('*.html'))
     valid_keys=set()
