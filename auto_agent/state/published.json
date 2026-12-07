@@ -31023,5 +31023,1341 @@
         "limitations": "تاريخ الإصدار الدقيق وتفاصيل الترخيص المحددة بخلاف GPL-3.0+ غير معلنة في بيانات الناشر. توافق الأجهزة ومعايير الأداء غير مؤكدة."
       }
     }
+  },
+  {
+    "id": "io.github.alamahant.Ermis",
+    "slug": "ermis",
+    "name": "Ermis",
+    "description": "Hide content in images or audio",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/io.github.alamahant.Ermis",
+    "release_url": "https://flathub.org/apps/io.github.alamahant.Ermis",
+    "topics": [
+      "Graphics",
+      "Utility",
+      "Security"
+    ],
+    "category": "Security",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/io/github/alamahant.Ermis/c3595d59590c2365ce79741c2990cf0c/icons/128x128/io.github.alamahant.Ermis.png",
+    "source_readme": "Hide content in images or audio Ermis is a cross-platform steganography application that allows you to hide and extract \n      secret data within digital media files. Named after the Greek god of messages and \n      communication, Ermis enables covert communication through innocent-looking image and \n      audio files. Image Steganography: Hide data in PNG, JPG, and BMP images using LSB (Least Significant Bit) techniques Live preview of original and modified images with side-by-side comparison PRT Artistic Mode: Specialized visual steganography for camera-scannable codes Real-time capacity indicator showing available hiding space Audio Steganography: Support for WAV, MP3, FLAC, and OGG audio files Automatic conversion of non-WAV files using FFmpeg Built-in audio player with play/pause/stop and volume controls Metadata extraction for accurate capacity calculation Data Handling: Text input for hiding plain messages with UTF-8 encoding File input for hiding any file type with filename preservation Smart marker system (0x00 for text, length byte for files) Automatic detection of data type during extraction Security Features: Optional AES encryption with passphrase protection ENCR marker for automatic encrypted data detection Passphrase memory during current session Secure extraction with decryption prompts User Interface: Dual-tab interface for hiding and extracting data Drag and drop support for both images and audio files Clipboard integration for one-click text copying Image preview highlighting with file path display Camera integration for scanning PRT artistic codes",
+    "copy": {
+      "en": {
+        "title": "Ermis Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Ermis to hide and extract secret data in images or audio using steganography techniques. Review official Flatpak installation steps.",
+        "keyword": "Ermis desktop app",
+        "summary": "Ermis is a cross-platform steganography application designed to hide and extract secret data within digital media files. It supports image steganography for PNG, JPG, and BMP formats using LSB techniques, alongside audio steganography for WAV, MP3, FLAC, and OGG files. Users can also apply optional AES encryption with passphrase protection for added data security.",
+        "benefits": "Provides a dual-tab interface with live image previews and real-time capacity indicators for managing hidden content. Includes audio playback controls and FFmpeg-based conversion for non-WAV audio files.",
+        "install": "Obtain the official Flatpak application package from the verified Flathub repository link. Follow the standard Flatpak installation instructions provided on the official application catalog page.",
+        "limitations": "Requires external FFmpeg support for converting non-WAV audio files. Specific software version numbers and exact release dates are not provided in the publisher documentation."
+      },
+      "fr": {
+        "title": "Ermis Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez Ermis pour masquer et extraire des données secrètes dans des images ou des audio via la stéganographie. Consultez l'installation Flatpak.",
+        "keyword": "application de bureau Ermis",
+        "summary": "Ermis est une application de stéganographie multiplateforme permettant de masquer et d'extraire des données secrètes dans des fichiers multimédias numériques. Elle prend en charge la stéganographie d'images pour les formats PNG, JPG et BMP, ainsi que les fichiers audio WAV, MP3, FLAC et OGG. Les utilisateurs peuvent également intégrer un chiffrement AES optionnel avec une phrase de passe.",
+        "benefits": "Offre une interface à double onglet avec des aperçus d'images en direct et des indicateurs de capacité en temps réel. Intègre des contrôles de lecture audio et une conversion automatique via FFmpeg.",
+        "install": "Téléchargez le paquet d'application Flatpak officiel depuis le dépôt vérifié sur Flathub. Suivez les procédures d'installation standard indiquées sur la page du catalogue officiel.",
+        "limitations": "Nécessite la prise en charge de FFmpeg pour la conversion des fichiers audio non WAV. Les numéros de version précis et les dates de publication exactes ne sont pas spécifiés."
+      },
+      "ar": {
+        "title": "تنزيل تطبيق Ermis ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Ermis لإخفاء واستخراج البيانات السرية في الصور أو الملفات الصوتية باستخدام تقنيات التخفي. مراجعة خطوات تثبيت Flatpak الرسمية.",
+        "keyword": "تطبيق سطح المكتب Ermis",
+        "summary": "إرميس هو تطبيق إخفاء معلومات عبر منصات متعددة يتيح لك إخفاء واستخراج البيانات السرية ضمن ملفات الوسائط الرقمية. يدعم إخفاء الصور لأنماط PNG وJPG وBMP باستخدام تقنيات البت الأقل أهمية، بالإضافة إلى الملفات الصوتية WAV وMP3 وFLAC وOGG. يمكن للمستخدِمين أيضاً تطبيق تشفير AES اختياري لحماية البيانات بكلمة مرور.",
+        "benefits": "يوفر واجهة ذات علامة تبويب مزدوجة مع معاينات للصور الحية ومؤشرات السعة في الوقت الفعلي لإدارة المحتوى المخفي. يتضمن عناصر تحكم في تشغيل الصوت وتحويلاً تلقائياً للملفات الصوتية غير التابعة لصيغة WAV.",
+        "install": "احصل على حزمة تطبيقات Flatpak الرسمية من رابط مستودع Flathub المتحقق منه. اتبع إرشادات تثبيت Flatpak القياسية المتوفرة في صفحة الكتالوج الرسمي.",
+        "limitations": "يتطلب البرنامج دعماً لخارجياً من FFmpeg لتحويل الملفات الصوتية غير التابعة لصيغة WAV. أرقام إصدارات البرنامج المحددة وتواريخ الإطلاق الدقيقة غير متوفرة في وثائق الناشر."
+      }
+    }
+  },
+  {
+    "id": "ch.threema.threema-work-desktop",
+    "slug": "threema-work-beta",
+    "name": "Threema Work Beta",
+    "description": "Private and secure messenger",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "AGPL-3.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/ch.threema.threema-work-desktop",
+    "release_url": "https://flathub.org/apps/ch.threema.threema-work-desktop",
+    "topics": [
+      "Network",
+      "InstantMessaging",
+      "Chat"
+    ],
+    "category": "Security",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/ch/threema/threema-work-desktop/ca4ae58afa3ecb3e06aef11c9f4decca/icons/128x128/ch.threema.threema-work-desktop.png",
+    "source_readme": "Private and secure messenger Before using Threema Work for desktop on your computer, you must install the Threema Work\n      app on your phone. Threema Work is a highly secure, user-friendly, and GDPR-compliant communication solution for\n      business. Whether team chats, voice or video calls, or files, everything is end-to-end encrypted. Instead\n      of phone numbers or email addresses, randomly generated Threema IDs serve as unique identifiers,\n      so that your company’s communication remains protected.",
+    "copy": {
+      "en": {
+        "title": "Threema Work Beta Download & Desktop Guide | NEXDO",
+        "meta_description": "Get Threema Work Beta desktop app via Flathub. Read setup steps, system constraints, and use cases for this secure business messaging tool.",
+        "keyword": "Threema Work Beta desktop",
+        "summary": "Threema Work Beta is a secure desktop messaging solution designed for business communication. It provides end-to-end encrypted team chats, voice and video calls, and file sharing. Instead of phone numbers or email, it relies on randomly generated Threema IDs to protect company communications.",
+        "benefits": "Supports end-to-end encryption for team chats, file sharing, and voice or video calls. Utilizes anonymous Threema IDs instead of phone numbers or email addresses.",
+        "install": "Obtain the Flatpak application package from the official Flathub repository. Ensure you first install the Threema Work app on your mobile device before using the desktop version.",
+        "limitations": "Requires prior installation of the mobile application before desktop use. Distributed as a beta release via Flatpak."
+      },
+      "fr": {
+        "title": "Threema Work Beta Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez l'application de bureau Threema Work Beta via Flathub. Consultez les étapes d'installation et les contraintes de cette messagerie sécurisée.",
+        "keyword": "Threema Work Beta bureau",
+        "summary": "Threema Work Beta est une application de messagerie sécurisée conçue pour la communication d'entreprise. Elle prend en charge les discussions d'équipe chiffrées de bout en bout, les appels vocaux et vidéo, ainsi que le partage de fichiers. Elle utilise des identifiants Threema aléatoires à la place des numéros de téléphone ou des e-mails.",
+        "benefits": "Offre un chiffrement de bout en bout pour les appels, les fichiers et les discussions d'équipe professionnelles. Protège les données en évitant l'utilisation de numéros de téléphone ou d'e-mails.",
+        "install": "Téléchargez le paquet d'application Flatpak depuis le catalogue officiel Flathub. Vous devez d'abord installer l'application mobile Threema Work avant d'utiliser le bureau.",
+        "limitations": "Nécessite l'installation préalable de l'application mobile. Distribué en tant que version bêta via Flatpak."
+      },
+      "ar": {
+        "title": "تنزيل Threema Work Beta ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل تطبيق سطح المكتب Threema Work Beta عبر Flathub. تعرف على خطوات التثبيت والقيود لأداة المراسلة الآمنة هذه.",
+        "keyword": "Threema Work Beta سطح المكتب",
+        "summary": "ثريما ورك بيتا هو تطبيق مراسلة آمن مصمم للاتصالات التجارية والمهنية. يوفر محادثات جماعية مشفرة تماماً ومكالمات صوتية ومرئية ومشاركة ملفات. يعتمد على معرفات ثريما عشوائية بدلاً من أرقام الهواتف أو عناوين البريد الإلكتروني لحماية الاتصالات.",
+        "benefits": "يوفر تشفيراً كاملاً من البداية للنهاية لمحادثات الفرق ومشاركة الملفات والمكالمات. يعتمد على معرفات فريدة بدلاً من أرقام الهواتف أو البريد الإلكتروني لتعزيز الحماية.",
+        "install": "احصل على حزمة تطبيق Flatpak من مستودع Flathub الرسمي. تأكد من تثبيت تطبيق Threema Work على هاتفك المحمول أولاً قبل استخدام إصدار سطح المكتب.",
+        "limitations": "يتطلب التثبيت المسبق لتطبيق الهاتف المحمول قبل الاستخدام. يتم توزيعه كإصدار تجريبي عبر Flatpak."
+      }
+    }
+  },
+  {
+    "id": "page.codeberg.cozyowl.OpaqueFiles",
+    "slug": "opaquefiles",
+    "name": "OpaqueFiles",
+    "description": "File encryption software for cloud storage",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/page.codeberg.cozyowl.OpaqueFiles",
+    "release_url": "https://flathub.org/apps/page.codeberg.cozyowl.OpaqueFiles",
+    "topics": [
+      "Utility",
+      "Security",
+      "Archiving",
+      "Compression",
+      "FileTools"
+    ],
+    "category": "Security",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/page/codeberg/cozyowl.OpaqueFiles/67dff6fd92ae65552d29d9fb2a5929b0/icons/128x128/page.codeberg.cozyowl.OpaqueFiles.png",
+    "source_readme": "File encryption software for cloud storage OpaqueFiles is a free and open-source project that can be used to encrypt data before uploading it to cloud providers or local storage. Please also check out Cryptomator to see what suits you best. Features Encryption: ChaCha20-Poly1305 (default), AES-GCM-SIV Remember password: Password can be saved in ~/.config/OpaqueFiles/opaqueFiles.properties to avoid typing Compression: None, Zstd (default), gzip, XZ Reed–Solomon Error Correction Argon2id key derivation Verification: Checks your encrypted files for errors during encryption Checking: Check your encrypted files for malicious manipulation Scrubbing: Check your encrypted files for corruption, and fix the corruption UNIX Pipes Stress testing: Test CPU/Memory stabilty. Faster but not as reliable as Memtest",
+    "copy": {
+      "en": {
+        "title": "OpaqueFiles Download & Desktop Guide | NEXDO",
+        "meta_description": "Download OpaqueFiles desktop software for file encryption before cloud storage. Review verified GPL-3.0-or-later specs, Flatpak source, and system constraints.",
+        "keyword": "OpaqueFiles desktop software",
+        "summary": "OpaqueFiles is a free and open-source file encryption software designed to secure data before uploading it to cloud providers or local storage. It implements algorithms like ChaCha20-Poly1305 and AES-GCM-SIV, alongside Argon2id key derivation and optional compression methods such as Zstd. The application also provides integrity checks, error correction, and scrubbing features to manage encrypted files.",
+        "benefits": "Supports multiple encryption and compression algorithms to prepare data for cloud storage. Includes built-in error correction, verification, and corruption scrubbing tools.",
+        "install": "Acquire the software as a Flatpak application from the official Flathub catalog linked in the publisher repository. Ensure your desktop environment supports Flatpak package management before proceeding with setup.",
+        "limitations": "Passwords can be saved in plaintext configuration files, which may present a local security risk. The stress testing feature is noted as faster but less reliable than dedicated hardware diagnostics like Memtest."
+      },
+      "fr": {
+        "title": "OpaqueFiles Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez le logiciel OpaqueFiles pour chiffrer vos fichiers avant le stockage cloud. Consultez les sources Flathub, la licence GPL et les contraintes.",
+        "keyword": "OpaqueFiles logiciel de bureau",
+        "summary": "OpaqueFiles est un logiciel de chiffrement de fichiers libre et open-source conçu pour sécuriser les données avant de les transférer vers des fournisseurs cloud ou un stockage local. Il prend en charge des algorithmes tels que ChaCha20-Poly1305 et AES-GCM-SIV, ainsi que la dérivation de clés Argon2id et divers formats de compression. L'outil intègre également des fonctions de correction d'erreurs, de vérification et de nettoyage pour surveiller l'intégrité des données chiffrées.",
+        "benefits": "Offre des options de chiffrement et de compression configurables pour le stockage cloud. Intègre des mécanismes de vérification et de correction d'erreurs pour les données chiffrées.",
+        "install": "Obtenez le logiciel sous forme d'application Flatpak depuis le catalogue officiel Flathub référencé dans le dépôt de l'éditeur. Vérifiez la compatibilité de votre système avec les paquets Flatpak avant l'installation.",
+        "limitations": "Le mot de passe peut être enregistré dans un fichier de configuration, ce qui constitue un risque de sécurité potentiel en local. Le test de résistance intégré est indiqué comme étant moins fiable qu'un outil spécialisé tel que Memtest."
+      },
+      "ar": {
+        "title": "OpaqueFiles تحميل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب OpaqueFiles لتشفير الملفات قبل التخزين السحابي. اطلع على مصدر Flathub ورخصة GPL والقيود التقنية.",
+        "keyword": "برنامج OpaqueFiles لسطح المكتب",
+        "summary": "برنامج OpaqueFiles هو مشروع مجاني ومفتوح المصدر لتشفير الملفات لاستخدامها قبل رفع البيانات إلى المزودين السحابيين أو التخزين المحلي. يدعم خوارزميات تشفير متعددة مثل ChaCha20-Poly1305 وAES-GCM-SIV إلى جانب اشتقاق مفاتيح Argon2id وطرق ضغط مختلفة. يتضمن التطبيق أيضاً ميزات للتحقق من الأخطاء وتصحيحها وفحص الملفات المشفرة بحثاً عن أي تلف أو تلاعب.",
+        "benefits": "يقدم خوارزميات تشفيره وضغط متنوعة لتأمين الملفات الموجهة للتخزين السحابي. يحتوي على أدوات مدمجة للتحقق من صحة الملفات المشفرة وتصحيح الأخطاء.",
+        "install": "احصل على البرنامج كحزمة Flatpak من كتالوج Flathub الرسمي المرتبط في مستودع الناشر. تأكد من إعداد بيئة سطح المكتب لدعم حزم Flatpak قبل متابعة التثبيت.",
+        "limitations": "يمكن حفظ كلمة المرور في ملف تكوين محلي، مما قد يمثل مخاطرة أمنية. ميزة اختبار الضغط أسرع ولكنها أقل موثوقية مقارنة بأدوات فحص الذاكرة المخصصة مثل Memtest."
+      }
+    }
+  },
+  {
+    "id": "com.github.paolostivanin.OTPClient",
+    "slug": "otpclient",
+    "name": "OTPClient",
+    "description": "Application for managing TOTP/HOTP tokens with built-in encryption",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0+",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/com.github.paolostivanin.OTPClient",
+    "release_url": "https://flathub.org/apps/com.github.paolostivanin.OTPClient",
+    "topics": [
+      "System",
+      "Security"
+    ],
+    "category": "Security",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/com/github/paolostivanin.OTPClient.desktop/600656bf3156696f063c722d2eb203c4/icons/128x128/com.github.paolostivanin.OTPClient.desktop.png",
+    "source_readme": "Application for managing TOTP/HOTP tokens with built-in encryption OTPClient is a secure and easy-to-use desktop client for TOTP and HOTP one-time passwords, built\n      with GTK4 and libadwaita. Features: multiple databases with sidebar management and cross-database search token grouping with quick filtering, group-wide rename and removal, and multi-select actions review and repair of tokens that failed validation, and a preview before every import desktop search provider for GNOME Shell and KDE KRunner (opt-in trigger keyword) command-line companion (otpclient-cli) with scriptable table/JSON/CSV output support for TOTP, HOTP, and Steam codes configurable digits (4 to 10), period (1 to 120 seconds), and algorithm (SHA1, SHA256, SHA512) import and export of encrypted/plain Aegis backups import and export of encrypted/plain Authenticator Pro and 2FAS backups import and export of plain FreeOTP+ backups (key URI format) import of Google Authenticator migration QR codes (file, webcam, clipboard) integration with the OS secret service provider via libsecret (opt-in) local database encrypted with AES-256-GCM and Argon2id key derivation; plaintext lives only\n        in libgcrypt secure memory while unlocked",
+    "copy": {
+      "en": {
+        "title": "OTPClient Download & Desktop Guide | NEXDO",
+        "meta_description": "Download OTPClient for desktop security. Manage TOTP and HOTP tokens with AES-256-GCM encryption using this open-source Flatpak application.",
+        "keyword": "OTPClient desktop",
+        "summary": "OTPClient is a desktop utility designed for managing TOTP and HOTP one-time passwords with built-in encryption. Built using GTK4 and libadwaita, it provides features such as multiple database support, token grouping, and compatibility with various backup formats including Aegis and 2FAS. Users can secure their local databases using AES-256-GCM encryption paired with Argon2id key derivation.",
+        "benefits": "Supports flexible token configurations including custom digits, periods, and cryptographic algorithms like SHA1, SHA256, and SHA512. Integrates with the GNOME Shell and KDE KRunner desktop search providers for quick token retrieval.",
+        "install": "Acquire the software package as a Flatpak application from the official Flathub catalog source. Follow the standard Flatpak installation steps provided on the repository page to set up the tool on your system.",
+        "limitations": "Relies entirely on local database storage and manual backup handling without mentioning cloud synchronization natively. Unverified release dates and untracked search metrics mean compatibility should be verified manually per system."
+      },
+      "fr": {
+        "title": "OTPClient Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez OTPClient pour gérer vos jetons TOTP et HOTP avec chiffrement AES-256-GCM via cette application Flatpak open-source.",
+        "keyword": "OTPClient bureau",
+        "summary": "OTPClient est un utilitaire de bureau conçu pour gérer des jetons à usage unique TOTP et HOTP avec un chiffrement intégré. Développé avec GTK4 et libadwaita, il gère plusieurs bases de données, le regroupement de jetons et l'importation de sauvegardes variées comme Aegis ou Authenticator Pro. Les données locales sont protégées via un chiffrement AES-256-GCM et une dérivation de clé Argon2id.",
+        "benefits": "Prend en charge des configurations de jetons flexibles avec des algorithmes tels que SHA1, SHA256 et SHA512, ainsi que les codes Steam. S'intègre aux moteurs de recherche de bureau GNOME Shell et KDE KRunner pour un accès rapide.",
+        "install": "Obtenez le paquet logiciel en tant qu'application Flatpak depuis le catalogue officiel Flathub. Suivez la procédure standard de votre gestionnaire Flatpak pour installer l'outil sur votre bureau.",
+        "limitations": "L'application dépend du stockage de bases de données locales et nécessite une gestion manuelle des sauvegardes. Les métriques de popularité et les dates de dernière version exactes ne sont pas spécifiées dans les données fournies."
+      },
+      "ar": {
+        "title": "تحميل برنامج OTPClient ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل OTPClient لإدارة رموز التحقق الثنائي TOTP و HOTP مع التشفير باستخدام حزمة Flatpak المفتوحة المصدر.",
+        "keyword": "OTPClient سطح المكتب",
+        "summary": "تطبيق OTPClient هو أداة لسطح المكتب لإدارة كلمات المرور لمرة واحدة من نوع TOTP وHOTP مع تشفير مدمج يعتمد على واجهة GTK4 وlibadwaita. يوفر التطبيق إمكانية إدارة قواعد بيانات متعددة، وتجميع الرموز، واستيراد وتصدير النسخ الاحتياطية المتوافقة مع تطبيقات مثل Aegis و2FAS. تتم حماية قاعدة البيانات المحلية باستخدام تشفير AES-256-GCM واشتقاق المفاتيح عبر Argon2id.",
+        "benefits": "يدعم إعدادات الرموز المرنة بما في ذلك الخوارزميات مثل SHA1 وSHA256 وSHA512 وتكوينات الأرقام والفترات الزمنية المخصصة. يوفر تكاملاً اختيارياً مع موفري البحث لسطح المكتب في GNOME Shell وKDE KRunner.",
+        "install": "احصل على حزمة البرمجيات كتطبيق Flatpak من مستودع Flathub الرسمي المعتمد. اتبع خطوات التثبيت القياسية المتاحة في صفحة المستودع لإعداد الأداة على جهازك.",
+        "limitations": "يعتمد التطبيق على تخزين قاعدة البيانات المحلية وإدارة النسخ الاحتياطية اليدوية دون ذكر مزامنة سحابية مدمجة. لم يتم توفير تواريخ الإصدارات الأخيرة أو مقاييس البحث الرسمية ضمن البيانات المتاحة."
+      }
+    }
+  },
+  {
+    "id": "io.github._0_don.clippy",
+    "slug": "clippy",
+    "name": "Clippy",
+    "description": "Privacy focused clipboard manager with sync and encryption",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "MIT",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/io.github._0_don.clippy",
+    "release_url": "https://flathub.org/apps/io.github._0_don.clippy",
+    "topics": [
+      "Utility"
+    ],
+    "category": "Security",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/io/github/_0_don.clippy/5ce7027c43199348090536a317a71d63/icons/128x128/io.github._0_don.clippy.png",
+    "source_readme": "Privacy focused clipboard manager with sync and encryption Clippy is a clipboard manager built with Rust and TypeScript. It supports text, images, files,\n      HTML, and RTF content with smart search, favorites, and customizable hotkeys. Features include: Multi-content support (text, HTML, RTF, images, files) Cloud sync via Google Drive with end-to-end encryption Type out clipboard content where pasting is not allowed Smart search for links, colors, images, and hex codes Customizable global hotkeys and keyboard shortcuts Dark and light mode with multiple language support",
+    "copy": {
+      "en": {
+        "title": "Clippy Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Clippy desktop software safely from Flathub. Read verified system insights, privacy features, and limitations for this open-source clipboard manager.",
+        "keyword": "Clippy desktop download",
+        "summary": "Clippy is an open-source, privacy-focused clipboard manager built with Rust and TypeScript. It handles text, images, files, HTML, and RTF data while offering smart search, favorites, and configurable global hotkeys. Users can benefit from end-to-end encrypted cloud synchronization via Google Drive and a typing simulation feature for restricted text fields.",
+        "benefits": "Includes multi-content storage supporting text, HTML, RTF, images, and files with smart search capabilities. Features end-to-end encrypted Google Drive sync and customizable global keyboard shortcuts.",
+        "install": "Obtain the Flatpak application package directly from the official Flathub repository page. Follow standard desktop environment procedures to complete the installation.",
+        "limitations": "Specific device compatibility details, hardware prerequisites, and exact last release dates are not documented by the publisher."
+      },
+      "fr": {
+        "title": "Télécharger Clippy et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez le logiciel de bureau Clippy depuis Flathub. Consultez les fonctionnalités de confidentialité, les avantages et les limites de cet outil.",
+        "keyword": "Clippy télécharger bureau",
+        "summary": "Clippy est un gestionnaire de presse-papiers axé sur la confidentialité, développé en Rust et TypeScript. Il gère le texte, les images, les fichiers, le HTML et le RTF, tout en proposant une recherche intelligente et des raccourcis personnalisables. L'application intègre une synchronisation cloud chiffrée via Google Drive et un mode sombre ou clair.",
+        "benefits": "Prend en charge plusieurs types de contenu avec recherche intelligente et favoris intégrés. Propose une synchronisation cloud chiffrée de bout en bout via Google Drive.",
+        "install": "Téléchargez le package d'application Flatpak directement depuis la page officielle du dépôt Flathub. Procédez ensuite à l'installation selon les méthodes standard de votre système.",
+        "limitations": "Les détails sur la compatibilité des appareils et les dates des dernières versions ne sont pas fournis."
+      },
+      "ar": {
+        "title": "تنزيل تطبيق Clippy ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب Clippy من المصدر الرسمي Flathub. اطلع على ميزات الخصوصية والفوائد والقيود التقنية المتوفرة.",
+        "keyword": "تحميل برنامج Clippy سطح المكتب",
+        "summary": "تطبيق Clippy هو مدير حافظة نصوص يركز على الخصوصية ومبرمج بلغتي Rust و TypeScript. يدعم النصوص والصصور والملفات و HTML و RTF مع ميزات البحث الذكي والاختصارات المخصصة. يوفر البرنامج مزامنة سحابية مشفرة عبر Google Drive وإمكانية كتابة محتوى الحافظة حيث لا يُسمح باللصق.",
+        "benefits": "يتيح دعم محتوى متعدد مثل النصوص والصور والملفات مع قدرات البحث الذكي. يوفر مزامنة سحابية مشفرة من البداية للنهاية عبر Google Drive واختصارات لوحة مفاتيح قابلة للتخصيص.",
+        "install": "احصل على حزمة تطبيق Flatpak مباشرة من صفحة مستودع Flathub الرسمي. اتبع الخطوات القياسية لبيئة سطح المكتب لإكمال التثبيت.",
+        "limitations": "تفاصيل توافق الأجهزة ومتطلبات النظام وتواريخ الإصدارات الأخيرة غير مذكورة من قبل الناشر."
+      }
+    }
+  },
+  {
+    "id": "com.belmoussaoui.Authenticator",
+    "slug": "authenticator",
+    "name": "Authenticator",
+    "description": "Generate two-factor codes",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/com.belmoussaoui.Authenticator",
+    "release_url": "https://flathub.org/apps/com.belmoussaoui.Authenticator",
+    "topics": [
+      "Security",
+      "Utility"
+    ],
+    "category": "Security",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/com/belmoussaoui/Authenticator/cbb66aa59a1a410b7b890236a347dcf2/icons/128x128/com.belmoussaoui.Authenticator.png",
+    "source_readme": "Generate two-factor codes Simple application for generating Two-Factor Authentication Codes. Features: Time-based/Counter-based/Steam methods support SHA-1/SHA-256/SHA-512 algorithms support QR code scanner using a camera or from a screenshot Lock the application with a password Beautiful UI GNOME Shell search provider Backup/Restore from/into known applications like FreeOTP+, Aegis (encrypted / plain-text), andOTP, Google Authenticator",
+    "copy": {
+      "en": {
+        "title": "Authenticator Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Authenticator to generate two-factor authentication codes on your desktop. Read about features, open-source license, and setup steps.",
+        "keyword": "Authenticator desktop download",
+        "summary": "Authenticator is a desktop utility designed to generate two-factor authentication codes for enhanced security. It supports time-based, counter-based, and Steam methods alongside multiple hashing algorithms. Users can capture QR codes via camera or screenshots and secure the application with a password.",
+        "benefits": "Supports backup and restore functionality compatible with known apps like Aegis, andOTP, and Google Authenticator. Integrates with the GNOME Shell search provider for quick access.",
+        "install": "Obtain the Flatpak application package directly from the official Flathub repository catalog. Follow the standard Flathub installation process for your desktop environment.",
+        "limitations": "Specific release dates and device compatibility beyond Flatpak support are unknown based on current publisher data."
+      },
+      "fr": {
+        "title": "Télécharger Authenticator : Guide de bureau | NEXDO",
+        "meta_description": "Téléchargez Authenticator pour générer des codes d'authentification à deux facteurs sur le bureau. Consultez les fonctionnalités et l'installation.",
+        "keyword": "Authenticator application bureau",
+        "summary": "Authenticator est un utilitaire de bureau conçu pour générer des codes d'authentification à deux facteurs. Il prend en charge les méthodes temporelles, par compteur et Steam, ainsi que plusieurs algorithmes de hachage. Les utilisateurs peuvent scanner des codes QR par caméra ou capture d'écran et verrouiller l'application par mot de passe.",
+        "benefits": "Offre des fonctions de sauvegarde et de restauration compatibles avec des applications reconnues comme Aegis et Google Authenticator. Intègre un fournisseur de recherche GNOME Shell pour un accès rapide.",
+        "install": "Récupérez le paquet d'application Flatpak directement depuis le catalogue du dépôt officiel Flathub. Suivez la procédure d'installation standard de Flatpak pour votre environnement de bureau.",
+        "limitations": "Les dates de publication spécifiques et la compatibilité des appareils au-delà de Flatpak ne sont pas précisées dans les données fournies."
+      },
+      "ar": {
+        "title": "تنزيل تطبيق Authenticator ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Authenticator لتوليد رموز المصادقة الثنائية على سطح المكتب. تعرف على الميزات وخطوات التثبيت الرسمية.",
+        "keyword": "تنزيل Authenticator سطح المكتب",
+        "summary": "Authenticator هو برنامج لسطح المكتب مخصص لتوليد رموز المصادقة الثنائية لتعزيز الأمان. يدعم الطرق المستندة إلى الوقت والعداد وطريقة ستيم إلى جانب خوارزميات التشفير المختلفة. يتيح للمستخدمين مسح رموز الاستجابة السريعة عبر الكاميرا أو لقطات الشاشة وقفل التطبيق بكلمة مرور.",
+        "benefits": "يدعم وظائف النسخ الاحتياطي والاستعادة المتوافقة مع التطبيقات المعروفة مثل Aegis وGoogle Authenticator. يتكامل مع محرك بحث GNOME Shell لتسهيل الوصول.",
+        "install": "احصل على حزمة تطبيق Flatpak مباشرة من مستودع Flathub الرسمي. اتبع خطوات تثبيت Flatpak القياسية لبيئة سطح المكتب الخاصة بك.",
+        "limitations": "تاريخ الإصدار الدقيق ومدى توافق الأجهزة بخلاف دعم Flatpak غير معلومين بناءً على البيانات المتوفرة."
+      }
+    }
+  },
+  {
+    "id": "com.surfshark.Surfshark",
+    "slug": "surfshark",
+    "name": "Surfshark",
+    "description": "Connect to secure, private web!",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "LicenseRef-proprietary=https://surfshark.com/terms-of-service",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/com.surfshark.Surfshark",
+    "release_url": "https://flathub.org/apps/com.surfshark.Surfshark",
+    "topics": [
+      "Utility"
+    ],
+    "category": "Security",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/com/surfshark/Surfshark/b2ee31e8824010f3444c5d06b9af0bec/icons/128x128/com.surfshark.Surfshark.png",
+    "source_readme": "Connect to secure, private web! Protect yourself with the Surfshark VPN bundle for Linux! Surfshark VPN app protects you on both public and private Wi-Fi. It offers a VPN with global\n      server infrastructure, an integrated ad blocker, a dedicated IP option, and many features like\n      double VPN. Independently audited by Deloitte, Surfshark VPN doesn't track your activity and keeps it safe.\n      Surfshark has 4,500+ RAM-only servers with speeds of at least 10 Gbps and reaching 100 Gbps in\n      the most crowded areas. Surfshark’s servers located in 100 countries worldwide are connected to an industry-first self-healing\n      infrastructure Everlink that ensures even better VPN connection stability. Protect the entire household: Forget counting devices. With a single subscription, you'll get unlimited simultaneous connections.\n      Connect and protect all your household devices with Surfshark VPN. Secure your data and privacy: Your ISP can see the websites you visit and the products you look for. With a VPN and its end-to-end\n      encryption, your browsing remains private. Surf with blazing speeds: Surfshark offers 4,500+ servers in 100 countries. Use your favorite apps or browse websites\n      lag-free with a secure and fast VPN connection. Keep your data private: Surfshark has a no-activity-logs policy, proven by audits, which ensures we don't see or collect\n      your online activity. Stay safe on public Wi-Fi: Public Wi-Fi is a perfect space for hackers. And even more dangers might hide in these networks.\n      A VPN connection protects your data and ensures that it's safe. Access internet without censorship: Censorship or internet restrictions while traveling might stand between you and your favorite\n      things online. That's where a secure VPN steps in and helps you access your home content. Block ads and trackers: Websites collect info about you and display ads based on your online habits. Surfshark stops\n      those annoying ads and protects you from malware attacks. Discover more Surfshark Linux app features: Global server network — travel the world without leaving your room with more than\n        4,500 VPN servers in over 100 countries. Clean Web — block ads, trackers, malware, and pop-ups. Multi Hop — select two different servers to connect through simultaneously Dedicated IP — connect to your dedicated IP directly from your Linux devices. Everlink — get better IP protection with a self-healing mechanism that revives your\n        connection by reconfiguring the VPN tunnel without disconnecting you from the VPN. 24/7 customer support — get help via live chat, email, or social media. You can\n        also check our Blog and Help Center. If you have any questions, contact us directly at support@surfshark.com or via live\n      chat.",
+    "copy": {
+      "en": {
+        "title": "Surfshark Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Surfshark for Linux desktop via Flathub. Secure your web connection with a global server network, ad blocker, and audited privacy policy.",
+        "keyword": "Surfshark Linux download",
+        "summary": "Surfshark is a proprietary security application for Linux that provides a virtual private network service with global server infrastructure across 100 countries. It includes features such as an integrated ad blocker, dedicated IP options, double VPN connections, and a self-healing Everlink infrastructure. The application is distributed as a Flatpak package to help protect your data and privacy on public and private networks.",
+        "benefits": "Protects your browsing activity using end-to-end encryption and a strict no-activity-logs policy proven by independent audits. Offers unlimited simultaneous device connections under a single subscription for household coverage.",
+        "install": "Obtain the application package from the official Flathub repository catalog. Install the Flatpak application safely using your desktop environment's package manager or command-line instructions provided on Flathub.",
+        "limitations": "Requires a proprietary software license governed by Surfshark terms of service. Specific release dates and local performance benchmarks are unknown."
+      },
+      "fr": {
+        "title": "Surfshark Téléchargement & Guide | NEXDO",
+        "meta_description": "Téléchargez Surfshark pour Linux via Flathub. Sécurisez votre navigation avec un réseau mondial de serveurs, un bloqueur de publicités et une politique de confidentialité.",
+        "keyword": "Surfshark Linux télécharger",
+        "summary": "Surfshark est une application de sécurité propriétaire pour Linux qui propose un service réseau virtuel privé avec une infrastructure mondiale de serveurs répartis dans 100 pays. Elle intègre un bloqueur de publicités, une option d'adresse IP dédiée, des connexions double VPN et une infrastructure Everlink auto-réparatrice. L'application est distribuée sous forme de paquet Flatpak pour protéger vos données sur les réseaux publics et privés.",
+        "benefits": "Protège votre navigation à l'aide d'un chiffrement de bout en bout et d'une politique de non-journalisation vérifiée par des audits indépendants. Permet des connexions simultanées illimitées pour l'ensemble des appareils du foyer avec un seul abonnement.",
+        "install": "Obtenez le paquet de l'application depuis le catalogue officiel du dépôt Flathub. Installez l'application Flatpak en utilisant le gestionnaire de paquets de votre bureau ou les instructions en ligne de commande.",
+        "limitations": "Nécessite une licence logicielle propriétaire régie par les conditions d'utilisation de Surfshark. Les dates de sortie spécifiques et les repères de performance locaux ne sont pas connus."
+      },
+      "ar": {
+        "title": "Surfshark تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Surfshark لنظام لينكس عبر Flathub. تأمين اتصال الويب الخاص بك باستخدام شبكة خوادم عالمية، مانع إعلانات، وسياسة الخصوصية.",
+        "keyword": "تحميل Surfshark لينكس",
+        "summary": "Surfshark هو تطبيق أمان مملوك لنظام لينكس يوفر خدمة شبكة افتراضية خاصة مع بنية تحتية عالمية للخوادم عبر 100 دولة. يتضمن ميزات مثل مانع الإعلانات المدمج، خيار IP مخصص، اتصالات VPN مزدوجة، وبنية تحتية Everlink ذاتية الإصلاح. يتم توزيع التطبيق كحزمة Flatpak للمساعدة في حماية بياناتك وخصوصيتك على الشبكات العامة والخاصة.",
+        "benefits": "يحمي نشاط التصفح الخاص بك باستخدام التشفير من طرف إلى طرف وسياسة عدم الاحتفاظ بسجلات النشاط المدعومة بعمليات تدقيق مستقلة. يوفر اتصالات غير محدودة ومتزامنة للأجهزة تحت اشتراك واحد لتغطية المنزل.",
+        "install": "احصل على حزمة التطبيق من كتالوج مستودع Flathub الرسمي. قم بتثبيت تطبيق Flatpak باستخدام مدير الحزم الخاص ببيئة سطح المكتب أو تعليمات سطر الأوامر المتاحة.",
+        "limitations": "يتطلب ترخيص برمجيات مملوكاً يخضع لشروط خدمة Surfshark. تواريخ الإصدار المحددة ومعايير الأداء المحلية غير معروفة."
+      }
+    }
+  },
+  {
+    "id": "io.github.milkshiift.GoofCord",
+    "slug": "goofcord",
+    "name": "GoofCord",
+    "description": "A privacy minded and highly configurable Discord client",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "OSL-3.0",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/io.github.milkshiift.GoofCord",
+    "release_url": "https://flathub.org/apps/io.github.milkshiift.GoofCord",
+    "topics": [
+      "InstantMessaging",
+      "AudioVideo",
+      "Security"
+    ],
+    "category": "Security",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/io/github/milkshiift.GoofCord/cccc9a82278856975b0b2df0b9f217fd/icons/128x128/io.github.milkshiift.GoofCord.png",
+    "source_readme": "A privacy minded and highly configurable Discord client With Privacy in mind: GoofCord blocks as much tracking as possible and uses multiple techniques\n        like message encryption to improve your privacy and security. Learn more on the GitHub wiki Fast and Performant: Noticeable speed and responsiveness improvement compared to the official\n        client. Standalone: GoofCord is a standalone client, not reliant on the original Discord client in\n        any way. Plugins & Themes support: Easily use client mods like Vencord, Equicord or Shelter for\n        plugins and themes. Global Keybinds: Set up keybinds and use them across the system. Linux support: Seamless screen sharing with audio and native Wayland support on Linux.",
+    "copy": {
+      "en": {
+        "title": "GoofCord Download & Desktop Guide | NEXDO",
+        "meta_description": "Download GoofCord, a privacy-focused and configurable desktop Discord client. Read installation steps for Linux via Flathub, features, and constraints.",
+        "keyword": "GoofCord desktop client",
+        "summary": "GoofCord is a standalone desktop Discord client designed with privacy and high configurability in mind. It blocks tracking attempts, employs message encryption, and aims to offer performance improvements over the official client. Additionally, it supports various client mods, global keybinds, and native Linux features.",
+        "benefits": "Improves user privacy by blocking trackers and utilizing message encryption techniques. Supports popular client mods such as Vencord, Equicord, or Shelter for customized plugins and themes.",
+        "install": "Obtain the Flatpak application package from the official Flathub repository catalog page. Install it on your compatible Linux desktop environment using your system package manager or terminal instructions provided by Flathub.",
+        "limitations": "Requires reliance on external documentation such as the GitHub wiki for learning about specific privacy implementation details. License is restricted to OSL-3.0 terms."
+      },
+      "fr": {
+        "title": "GoofCord Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez GoofCord, un client Discord de bureau axé sur la confidentialité. Consultez les étapes d'installation Linux via Flathub et les contraintes.",
+        "keyword": "client bureau GoofCord",
+        "summary": "GoofCord est un client Discord de bureau autonome conçu pour privilégier la confidentialité et la configurabilité. Il bloque le traçage, utilise le cryptage des messages et prend en charge divers modules complémentaires ainsi que des raccourcis clavier globaux. L'application offre également une compatibilité native Wayland et un partage d'écran avec audio sous Linux.",
+        "benefits": "Améliore la sécurité grâce à des techniques de cryptage des messages et au blocage des traceurs. Permet l'intégration facile de mods clients comme Vencord, Equicord ou Shelter pour les thèmes et plugins.",
+        "install": "Récupérez le paquet d'application Flatpak depuis le catalogue officiel du dépôt Flathub. Installez le logiciel sur votre système Linux en suivant la méthode indiquée sur la source officielle.",
+        "limitations": "Dépend des informations fournies sur le wiki GitHub pour des détails approfondis sur les fonctionnalités de sécurité. Licence régie par les conditions OSL-3.0."
+      },
+      "ar": {
+        "title": "تحميل برنامج GoofCord ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل GoofCord، عميل ديسكورد لسطح المكتب يركز على الخصوصية. اطلع على خطوات تثبيت لينكس عبر فلاتهاب والميزات والقيود.",
+        "keyword": "عميل سطح المكتب GoofCord",
+        "summary": "GoofCord هو عميل ديسكورد مستقل لسطح المكتب مصمم مع وضع الخصوصية وقابلية التخصيص العالية في الاعتبار. يعمل التطبيق على حظر التتبع واستخدام تقنيات تشفير الرسائل لتحسين الأمان مقارنة بالعميل الرسمي. كما يدعم تعديلات العميل والاختصارات العامة وميزات نظام لينكس الأصلية.",
+        "benefits": "يعزز خصوصية المستخدم من خلال حظر أدوات التتبع وتطبيق تقنيات تشفير الرسائل. يدعم تعديلات العميل الشائعة مثل Vencord أو Equicord أو Shelter للحصول على الإضافات والسمات المخصصة.",
+        "install": "احصل على حزمة تطبيقات فلاتباك من صفحة مستودع فلاتهاب الرسمي. قم بتثبيت البرنامج على نظام لينكس الخاص بك باتباع الإرشادات الموجودة في المصدر الرسمي.",
+        "limitations": "يتطلب الرجوع إلى ويكي جيت هاب لمعرفة تفاصيل إضافية حول آليات الخصوصية. يخضع شروط ترخيص OSL-3.0."
+      }
+    }
+  },
+  {
+    "id": "org.mozilla.vpn",
+    "slug": "mozilla-vpn",
+    "name": "Mozilla VPN",
+    "description": "A fast, secure and easy to use VPN. Built by the makers of Firefox.",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "MPL-2.0",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/org.mozilla.vpn",
+    "release_url": "https://flathub.org/apps/org.mozilla.vpn",
+    "topics": [
+      "Network",
+      "Security"
+    ],
+    "category": "Security",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/org/mozilla/vpn/860bf7a76fcc7f3aa238cc849b9424ae/icons/128x128/org.mozilla.vpn.png",
+    "source_readme": "A fast, secure and easy to use VPN. Built by the makers of Firefox. A virtual private network protects your connection to the internet, keeping your location and what you do online more private across your devices. Keeps your data safe on public Wi-Fi Log in to your bank or doctor's office from the airport, cafe or anywhere, with peace of mind. Blocks advertisers from targeting you Hide your activity from trackers and malware so you can shop without being watched. Helps you access global content Check out streaming media, websites and live-streams from other countries while you're traveling or at home. Features that protect your life online Connect up to 5 devices More than 500 servers in 30+ countries Fast network speeds even while gaming No logging, tracking or sharing of network data No bandwidth restrictions or throttling Extra security: whole device protection, multi-hop routing and more",
+    "copy": {
+      "en": {
+        "title": "Mozilla VPN Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Mozilla VPN via Flatpak. Protect your internet connection with this MPL-2.0 licensed security application built by the makers of Firefox.",
+        "keyword": "Mozilla VPN desktop",
+        "summary": "Mozilla VPN is a virtual private network tool built by the creators of Firefox to protect your internet connection and keep online activity private. It helps secure your data on public Wi-Fi, block advertisers, and access global content while traveling. The application supports up to 5 device connections and includes features like whole device protection and multi-hop routing.",
+        "benefits": "Connect up to 5 devices simultaneously across more than 500 servers in over 30 countries. Enjoy no bandwidth restrictions, no throttling, and a strict no-logging policy for network data.",
+        "install": "Obtain the Flatpak application package from the official Flathub repository. Follow the repository instructions to complete the desktop setup.",
+        "limitations": "Specific license terms, exact pricing, and precise system requirements are not detailed in the available publisher documentation."
+      },
+      "fr": {
+        "title": "Télécharger Mozilla VPN & Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez Mozilla VPN via Flatpak. Protégez votre connexion Internet avec cet outil de sécurité sous licence MPL-2.0 conçu par les créateurs de Firefox.",
+        "keyword": "Mozilla VPN bureau",
+        "summary": "Mozilla VPN est un réseau virtuel privé conçu par les créateurs de Firefox pour sécuriser votre connexion Internet et préserver la confidentialité de vos activités. Il protège vos données sur les réseaux Wi-Fi publics, bloque les traqueurs publicitaires et permet d'accéder à du contenu mondial. L'outil prend en charge jusqu'à 5 appareils et propose plus de 500 serveurs dans plus de 30 pays.",
+        "benefits": "Bénéficiez d'une navigation sans restrictions de bande passante ni bridage, ainsi que d'une politique stricte de non-journalisation des données réseau. Profitez d'une protection sur l'ensemble de l'appareil et du routage multi-sauts.",
+        "install": "Récupérez le paquet d'application Flatpak depuis le dépôt officiel Flathub. Suivez les instructions indiquées sur la source pour procéder à l'installation.",
+        "limitations": "Les conditions de licence exactes, les tarifs et les configurations matérielles requises ne sont pas précisés dans la documentation."
+      },
+      "ar": {
+        "title": "تنزيل Mozilla VPN ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Mozilla VPN عبر Flatpak. احمِ اتصالك بالإنترنت باستخدام تطبيق الأمان هذا المرخص برخصة MPL-2.0 والمطور بواسطة صانعي متصفح فايرفوكس.",
+        "keyword": "Mozilla VPN سطح المكتب",
+        "summary": "تطبيق Mozilla VPN هو شبكة افتراضية خاصة تم تطويرها بواسطة مطوري فايرفوكس لحماية اتصالك بالإنترنت والحفاظ على خصوصية نشاطك عبر الإنترنت. يساعد التطبيق في تأمين بياناتك على شبكات الواي فاي العامة، وحظر المعلنين، والوصول إلى المحتوى العالمي أثناء السفر. يتيح التطبيق توصيل ما يصل إلى 5 أجهزة ويوفر أكثر من 500 خادم في أكثر من 30 دولة.",
+        "benefits": "استمتع باتصال دون قيود على النطاق الترددي أو التخنق، مع سياسة عدم الاحتفاظ بسجلات أو تتبع بيانات الشبكة. يتيح التطبيق حماية الجهاز بالكامل والتوجيه عبر عدة قفزات لمزيد من الأمان.",
+        "install": "احصل على حزمة تطبيق Flatpak من مستودع Flathub الرسمي. اتبع الخطوات المتاحة في المصدر الرسمي لإتمام التثبيت.",
+        "limitations": "شخصية الترخيص المحددة، والأسعار الدقيقة، ومتطلبات النظام غير مفصلة في وثائق الناشر المتاحة."
+      }
+    }
+  },
+  {
+    "id": "io.keet.Keet",
+    "slug": "keet",
+    "name": "Keet",
+    "description": "Secure Messenger, No tracking",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "LicenseRef-proprietary=https://keet.io/application-terms/",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/io.keet.Keet",
+    "release_url": "https://flathub.org/apps/io.keet.Keet",
+    "topics": [
+      "Network",
+      "P2P"
+    ],
+    "category": "Security",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/io/keet/Keet/beaa98e69bf6937708093b12a3ae0db9/icons/128x128/io.keet.Keet.png",
+    "source_readme": "Secure Messenger, No tracking Discover Keet, the ultimate decentralized, peer-to-peer communication platform. Enjoy secure,\n      private, and efficient messaging and file sharing without intermediaries. Experience true digital\n      privacy and freedom with Keet. Features: Decentralized Communication : No central servers, ensuring privacy. Peer-to-peer Messaging : Direct, secure conversations. End-to-end Encryption : Full privacy and security for all messages. Enhanced Video Calls : High-quality, secure video communications. Unlimited File Sharing : Share files without size limitations.",
+    "copy": {
+      "en": {
+        "title": "Keet Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Keet desktop software safely from Flathub. Read about decentralized peer-to-peer messaging, system constraints, and official installation steps.",
+        "keyword": "Keet desktop download",
+        "summary": "Keet is a decentralized, peer-to-peer communication platform designed for secure messaging and file sharing without central servers. It facilitates direct user connections, end-to-end encrypted conversations, and video calls. Users can also share files without strict size limitations.",
+        "benefits": "Enables direct peer-to-peer communication without relying on central intermediary servers. Provides end-to-end encryption for messages, video calls, and file sharing.",
+        "install": "Acquire the Flatpak application package from the official Flathub repository catalog. Follow the standard desktop environment prompts to complete the software installation.",
+        "limitations": "Uses a proprietary license governed by specific application terms. Software stability and release frequency depend on the publisher updates available via Flathub."
+      },
+      "fr": {
+        "title": "Télécharger Keet | Guide de bureau | NEXDO",
+        "meta_description": "Téléchargez Keet pour le bureau depuis Flathub. Découvrez la messagerie décentralisée pair à pair, les contraintes et les étapes d'installation.",
+        "keyword": "télécharger Keet bureau",
+        "summary": "Keet est une plateforme de communication décentralisée de pair à pair conçue pour la messagerie sécurisée et le partage de fichiers sans serveurs centraux. Elle permet des conversations directes chiffrées de bout en bout ainsi que des appels vidéo. Les utilisateurs peuvent également partager des fichiers sans limites de taille strictes.",
+        "benefits": "Permet une communication directe de pair à pair sans dépendre de serveurs centraux intermédiaires. Fournit un chiffrement de bout en bout pour les messages, les appels vidéo et le partage de fichiers.",
+        "install": "Obtenez le paquet d'application Flatpak depuis le catalogue du dépôt officiel Flathub. Suivez les instructions standard de votre environnement de bureau pour terminer l'installation.",
+        "limitations": "Utilise une licence propriétaire régie par des conditions d'application spécifiques. La stabilité du logiciel et la fréquence des versions dépendent des mises à jour de l'éditeur."
+      },
+      "ar": {
+        "title": "تحميل برنامج Keet ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب Keet بأمان من Flathub. تعرف على المراسلة اللامركزية من نظير إلى نظير والقيود وخطوات التثبيت الرسمية.",
+        "keyword": "تحميل برنامج Keet سطح المكتب",
+        "summary": "كيت هي منصة اتصالات لامركزية من نظير إلى نظير مصممة للمراسلة الآمنة ومشاركة الملفات بدون خوادم مركزية. تسهل المنصة المحادثات المباشرة والمكالمات المرئية المشفرة من طرف إلى طرف. يمكن للمستخدمين أيضاً مشاركة الملفات دون قيود صارمة على الحجم.",
+        "benefits": "يتيح الاتصالات المباشرة بين النظراء دون الاعتماد على خوادم وسيطة مركزية. يوفر تشفيراً من طرف إلى طرف للرسائل والمكالمات المرئية ومشاركة الملفات.",
+        "install": "احصل على حزمة تطبيق Flatpak من كتالوج مستودع Flathub الرسمي. اتبع موجهاته البيئية القياسية لسطح المكتب لإكمال تثبيت البرنامج.",
+        "limitations": "يستخدم رخصة احتكارية تحكمها شروط تطبيق محددة. يعتمد استقرار البرنامج وتواتر الإصدارات على تحديثات الناشر المتاحة عبر Flathub."
+      }
+    }
+  },
+  {
+    "id": "org.linux_hardware.hw-probe",
+    "slug": "hardware-probe",
+    "name": "Hardware Probe",
+    "description": "Check operability of computer hardware and find drivers",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "BSD-2-Clause",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/org.linux_hardware.hw-probe",
+    "release_url": "https://flathub.org/apps/org.linux_hardware.hw-probe",
+    "topics": [
+      "System",
+      "Utility"
+    ],
+    "category": "Utilities",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/org/linux_hardware/hw-probe/a4aed333094509288f4fd7d6c86ea4fd/icons/128x128/org.linux_hardware.hw-probe.png",
+    "source_readme": "Check operability of computer hardware and find drivers A tool to probe for hardware, check operability and find drivers with the help of Linux Hardware Database. Probe is a snapshot of your computer hardware state. The tool checks operability of devices by analysis of logs, uploads anonymized hardware info to the database and returns a permanent url to view the probe of the computer. If some of hardware devices doesn't work due to a missed driver then the tool will suggest a proper Linux kernel version according to the LKDDb or third-party drivers. Run as root if you want to check health of all your hard drives: flatpak run org.linux_hardware.hw-probe -all -upload",
+    "copy": {
+      "en": {
+        "title": "Hardware Probe Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Hardware Probe desktop utility to check hardware operability, find missing drivers, and analyze logs via the Linux Hardware Database.",
+        "keyword": "Hardware Probe desktop",
+        "summary": "Hardware Probe is a utility designed to examine computer hardware states, check operability through log analysis, and locate missing drivers using the Linux Hardware Database. The software generates a permanent URL snapshot of the system configuration and suggests appropriate Linux kernel versions or third-party drivers when devices fail to function correctly. Users can optionally run the tool with root privileges to check the health status of all connected hard drives.",
+        "benefits": "Analyzes system logs to assess hardware operability and suggests compatible kernel versions or third-party drivers. Generates a permanent URL to easily view and share an anonymized hardware probe snapshot.",
+        "install": "Download and install the application from the official Flathub repository. Execute the Flatpak package through your desktop environment or terminal following standard repository procedures.",
+        "limitations": "Requires root execution privileges to check the health status of all hard drives. Relies on internet connectivity to upload information to the Linux Hardware Database."
+      },
+      "fr": {
+        "title": "Hardware Probe Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez l'utilitaire Hardware Probe pour vérifier le fonctionnement du matériel, trouver des pilotes et analyser les journaux sous Linux.",
+        "keyword": "Hardware Probe Linux",
+        "summary": "Hardware Probe est un utilitaire conçu pour examiner l'état du matériel informatique, vérifier son fonctionnement par l'analyse des journaux et trouver les pilotes manquants via la base de données Linux Hardware. Le logiciel génère un instantané permanent de la configuration du système sous forme d'URL et suggère des versions adaptées du noyau Linux ou des pilotes tiers. Les utilisateurs peuvent éventuellement exécuter l'outil avec les privilèges root pour vérifier l'état de santé de tous les disques durs.",
+        "benefits": "Permet d'analyser les journaux du système pour évaluer le fonctionnement du matériel et suggérer des pilotes compatibles. Fournit une URL permanente pour consulter et partager un instantané anonymisé de la configuration matérielle.",
+        "install": "Téléchargez et installez l'application à partir du dépôt officiel Flathub. Exécutez le paquet Flatpak via votre environnement de bureau ou votre terminal selon les procédures standard.",
+        "limitations": "Nécessite des privilèges root pour vérifier l'état de santé de l'ensemble des disques durs. Dépend d'une connexion Internet pour téléverser les données vers la base de données Linux Hardware."
+      },
+      "ar": {
+        "title": "تحميل برنامج Hardware Probe ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل أداة Hardware Probe لفحص توافق عتاد الكمبيوتر، العثور على برامج التشغيل، وتحليل السجلات عبر قاعدة بيانات Linux Hardware.",
+        "keyword": "Hardware Probe سطح المكتب",
+        "summary": "Hardware Probe هو أداة مصممة لفحص حالة عتاد الكمبيوتر، والتحقق من التشغيل من خلال تحليل السجلات، والعثور على برامج التشغيل المفقودة بمساعدة قاعدة بيانات Linux Hardware. يقوم البرنامج بإنشاء لقطة دائمة لرابط URL لحالة تكوين الكمبيوتر ويقترح إصدارات نواة لينكس المناسبة أو برامج التشغيل الطرفية عندما تعطل الأجهزة. يمكن للمستخدمين تشغيل الأداة بصلاحيات الجذر للتحقق من صحة جميع الأقراص الثابتة.",
+        "benefits": "يحلل سجلات النظام لتقييم عمل الأجهزة واقتراح إصدارات النواة المتوافقة أو برامج التشغيل. يوفر رابط URL دائم لعرض ومشاركة لقطة مجهولة لحالة عتاد الكمبيوتر بسهولة.",
+        "install": "قم بتنزيل وتثبيت التطبيق من مستودع Flathub الرسمي. شغّل حزمة Flatpak من خلال بيئة سطح المكتب أو الطرفية وفقاً للإجراءات القياسية للمستودع.",
+        "limitations": "يتطلب تشغيله بصلاحيات الجذر للتحقق من صحة جميع الأقراص الثابتة. يعتمد على اتصال الإنترنت لرفع المعلومات إلى قاعدة بيانات Linux Hardware."
+      }
+    }
+  },
+  {
+    "id": "io.github.hakandundar34coding.system-monitoring-center",
+    "slug": "system-monitoring-center",
+    "name": "System Monitoring Center",
+    "description": "Multi-featured system monitor",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/io.github.hakandundar34coding.system-monitoring-center",
+    "release_url": "https://flathub.org/apps/io.github.hakandundar34coding.system-monitoring-center",
+    "topics": [
+      "System",
+      "Utility"
+    ],
+    "category": "Utilities",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/io/github/hakandundar34coding.system-monitoring-center/e2fcd8889f0dd0183582407ae91255e7/icons/128x128/io.github.hakandundar34coding.system-monitoring-center.png",
+    "source_readme": "Multi-featured system monitor A multi-featured, low-resource system monitor that lets you easily track and manage CPU, RAM,\n      disk, network, and GPU usage Features: Detailed system performance and usage usage monitoring/managing features Monitoring CPU, RAM, Disk, Network, GPU hardware/usage information Monitoring and managing processes and services (systemd) Monitoring users, sensors and general system information Supports PolicyKit. No need to run the application with \"sudo\" Hardware selection options (selecting CPU cores, disks, network cards, GPUs) Plotting performance data of multiple devices at the same time Interactive charts for querying performance data on any point Option for showing processes as tree or list Optimized for low CPU usage Customization menus for almost all tabs Supports ARM architecture Free and open source Notes for Limitations: GPU usage information availability depends on vendor/driver. GPU load is not tracked if GPU tab is switched off (for lower CPU usage). Virtual machines may not provide CPU min-max frequencies, sensors and RAM hardware information. Non-Flatpak versions of the application has higher performance (start speed, CPU, RAM usage). Notes for Flatpak Support: Flatpak version of the application uses some permissions (like not sandboxed) to access performance/system\n        information of the host OS. Flatpak package of the application may be installed for system-wide instead of user-specific\n        for avoiding source code modifications.",
+    "copy": {
+      "en": {
+        "title": "System Monitoring Center Download & Desktop Guide | NEXDO",
+        "meta_description": "Download System Monitoring Center for desktop. Track CPU, RAM, disk, network, and GPU usage with this free, open-source utility via Flathub.",
+        "keyword": "System Monitoring Center Flatpak",
+        "summary": "System Monitoring Center is a multi-featured, low-resource utility designed to track and manage hardware performance including CPU, RAM, disk, network, and GPU usage. It offers interactive charts, process and service management, and support for ARM architecture without requiring root privileges. The software is distributed under the GPL-3.0 license.",
+        "benefits": "Users can monitor detailed system performance metrics and hardware information with optimized low CPU usage. It includes customization menus for almost all tabs and supports viewing processes as either a tree or a list.",
+        "install": "Acquire the software package from the official Flathub application catalog. Install the Flatpak application following standard repository instructions on your desktop environment.",
+        "limitations": "GPU usage tracking depends on vendor and driver availability, and virtual machines may lack certain hardware sensor metrics. Non-Flatpak versions may offer faster startup speeds and lower resource usage."
+      },
+      "fr": {
+        "title": "System Monitoring Center : Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez System Monitoring Center pour suivre l'utilisation du processeur, de la RAM, du disque et du GPU via Flathub. Logiciel libre et gratuit.",
+        "keyword": "System Monitoring Center Linux",
+        "summary": "System Monitoring Center est un moniteur système riche en fonctionnalités et peu gourmand en ressources, permettant de suivre et de gérer l'utilisation du processeur, de la RAM, du disque, du réseau et du GPU. Il fournit des graphiques interactifs, la gestion des services systemd et la prise en charge de l'architecture ARM. L'application est publiée sous licence GPL-3.0.",
+        "benefits": "L'outil permet de surveiller les performances matérielles détaillées via des graphiques interactifs et des menus de personnalisation. Il prend en charge l'affichage des processus sous forme d'arborescence ou de liste sans nécessiter les privilèges sudo.",
+        "install": "Obtenez le paquet logiciel depuis le catalogue officiel des applications Flathub. Installez l'application Flatpak en suivant les instructions de la source officielle.",
+        "limitations": "La disponibilité des informations GPU dépend du fournisseur et des pilotes, et les machines virtuelles peuvent restreindre l'accès aux capteurs. Les versions non-Flatpak peuvent présenter des performances de démarrage plus rapides."
+      },
+      "ar": {
+        "title": "تحميل برنامج System Monitoring Center ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل System Monitoring Center لمراقبة أداء وحدة المعالجة المركزية والذاكرة والقرص عبر Flathub. برنامج مجاني ومفتوح المصدر.",
+        "keyword": "System Monitoring Center برنامج",
+        "summary": "نظام مراقبة النظام هو أداة مساعدة متعددة الميزات ومنخفضة استهلاك الموارد تتيح لك تتبع وإدارة وحدة المعالجة المركزية، والذاكرة العشوائية، والأقراص، والشبكة، ووحدة معالجة الرسومات. يوفر البرنامج رسومًا بيانية تفاعلية وإدارة للعمليات والخدمات مع دعم بنية ARM دون الحاجة لصلاحيات الجذر. البرنامج مرخص برخصة GPL-3.0.",
+        "benefits": "يتيح البرنامج للمستخدمين مراقبة مقاييس أداء النظام بالتفصيل مع استهلاك منخفض لوحدة المعالجة المركزية. تتضمن الميزات قوائم مخصصة لجميع علامات التبويب تقريبًا وخيارات لعرض العمليات كشجرة أو قائمة.",
+        "install": "احصل على حزمة البرامج من كتالوج تطبيقات Flathub الرسمي. قم بتثبيت تطبيق Flatpak باتباع الخطوات المتاحة في المصدر الرسمي.",
+        "limitations": "تعتمد توفر معلومات وحدة معالجة الرسومات على الشركة المصنعة وبرنامج التشغيل، وقد تفتقر الأجهزة الافتراضية لبعض مقاييس المستشعرات. قد توفر الإصدارات غير المصممة كـ Flatpak سرعات بدء تشغيل أفضل."
+      }
+    }
+  },
+  {
+    "id": "io.missioncenter.MissionCenter",
+    "slug": "mission-center",
+    "name": "Mission Center",
+    "description": "Monitor system resource usage",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/io.missioncenter.MissionCenter",
+    "release_url": "https://flathub.org/apps/io.missioncenter.MissionCenter",
+    "topics": [
+      "System",
+      "Monitor"
+    ],
+    "category": "Utilities",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/io/missioncenter/MissionCenter/7794bb57afc07c0aeeaf1a88f93f0f62/icons/128x128/io.missioncenter.MissionCenter.png",
+    "source_readme": "Monitor system resource usage Monitor your CPU, Memory, Disk, Network and GPU usage, accompanied by a per app and process breakdown of these statistics Features: Monitor overall or per-thread CPU usage See system process, thread, and handle count, uptime, clock speed (base and current), cache sizes Monitor RAM and Swap usage See a breakdown how the memory is being used by the system Monitor Disk utilization and transfer rates Monitor network utilization and transfer speeds See network interface information such as network card name, connection type (Wi-Fi or Ethernet),\n                wireless speeds and frequency, hardware address, IP address Monitor overall GPU usage, video encoder and decoder usage, memory usage and power consumption, powered\n                by the popular NVTOP project Monitor system fans See a breakdown of resource usage by app and process Supports a minified summary view for simple monitoring Use hardware accelerated rendering for all the graphs in an effort to reduce CPU and overall resource\n                usage Uses GTK4 and Libadwaita Written in Rust Limitations (there is ongoing work to overcome all of these): Intel GPU monitoring is only supported for Broadwell and later GPUs; and does not support VRAM, power,\n                or temperature monitoring When using Linux Mint/Cinnamon, launched applications may not show up in the \"Applications\" section\n                (Upstream issue: https://github.com/linuxmint/cinnamon/issues/12015) Comments, suggestions, bug reports and contributions welcome",
+    "copy": {
+      "en": {
+        "title": "Mission Center Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Mission Center desktop software to monitor CPU, memory, disk, network, and GPU usage with per-process breakdowns on compatible Linux systems.",
+        "keyword": "Mission Center Linux utility",
+        "summary": "Mission Center is a desktop utility designed to monitor system resource usage including CPU, memory, disk, network, and GPU activity. Built using GTK4, Libadwaita, and Rust, it provides overall and per-thread statistics, process counts, and hardware telemetry. Users can view detailed breakdowns per application and process or switch to a minified summary view.",
+        "benefits": "Provides detailed monitoring of CPU, RAM, disk utilization, network transfer speeds, and GPU performance metrics. Features hardware-accelerated rendering for graphs and includes per-app resource breakdowns.",
+        "install": "Obtain the Flatpak application package from the official Flathub repository. Follow the platform instructions provided on the official source catalog to complete installation.",
+        "limitations": "Intel GPU monitoring is restricted to Broadwell and later models without VRAM, power, or temperature support. On Linux Mint and Cinnamon, launched applications may not appear in the applications section due to an upstream issue."
+      },
+      "fr": {
+        "title": "Mission Center Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez le logiciel de bureau Mission Center pour surveiller l'utilisation du processeur, de la mémoire, du disque, du réseau et du GPU sous Linux.",
+        "keyword": "Mission Center utilitaire Linux",
+        "summary": "Mission Center est un utilitaire de bureau conçu pour surveiller l'utilisation des ressources système, notamment le processeur, la mémoire, le disque, le réseau et le GPU. Développé avec GTK4, Libadwaita et Rust, il fournit des statistiques globales et par thread, ainsi que des données sur les processus. Les utilisateurs peuvent consulter des répartitions détaillées par application et par processus ou utiliser une vue résumée.",
+        "benefits": "Offre un suivi détaillé de l'utilisation du processeur, de la RAM, du disque, du réseau et du GPU. Intègre un rendu accéléré par matériel pour les graphiques et des ventilateurs système.",
+        "install": "Téléchargez le paquet d'application Flatpak depuis le dépôt officiel Flathub. Suivez les instructions de la plateforme fournies sur le catalogue source officiel pour l'installation.",
+        "limitations": "La surveillance des GPU Intel est limitée aux modèles Broadwell et récents sans prise en charge de la VRAM, de l'alimentation ou de la température. Sous Linux Mint et Cinnamon, les applications lancées peuvent ne pas s'afficher."
+      },
+      "ar": {
+        "title": "Mission Center تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب Mission Center لمراقبة استخدام وحدة المعالجة المركزية والذاكرة والقرص والشبكة ووحدة معالجة الرسومات على لينكس.",
+        "keyword": "أداة Mission Center لنظام لينكس",
+        "summary": "ميسشن سنتر هو أداة سطح مكتب مخصصة لمراقبة استخدام موارد النظام بما في ذلك وحدة المعالجة المركزية، والذاكرة، والقرص، والشبكة، ووحدة معالجة الرسومات. تم تطويره باستخدام GTK4 و Libadwaita و Rust، وهو يوفر إحصاءات شاملة ومفصلة لكل عملية ومعالج. يمكن للمستخدمين عرض تفاصيل استخدام الموارد لكل تطبيق على حدة أو استخدام عرض موجز.",
+        "benefits": "يوفر مراقبة مفصلة لاستخدام المعالجة المركزية، والذاكرة العشوائية، وأقراص التخزين، وسرعات نقل الشبكة، وأداء وحدة معالجة الرسومات. يتميز برسوم بيانية مدعومة بالترسيم التسريعي للعتاد.",
+        "install": "احصل على حزمة تطبيقات Flatpak من مستودع Flathub الرسمي. اتبع إرشادات المنصة الواردة في دليل المصدر الرسمي لإتمام التثبيت.",
+        "limitations": "تقتصر مراقبة وحدة معالجة الرسومات Intel على طرازات Broadwell الأحدث دون دعم للذاكرة الرسومية أو الطاقة أو الحرارة. قد لا تظهر التطبيقات المشغلة في قسم التطبيقات عند استخدام Linux Mint و Cinnamon."
+      }
+    }
+  },
+  {
+    "id": "io.github.jorchube.monitorets",
+    "slug": "monitorets",
+    "name": "Monitorets",
+    "description": "Have always at a glance the usage of system resources",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/io.github.jorchube.monitorets",
+    "release_url": "https://flathub.org/apps/io.github.jorchube.monitorets",
+    "topics": [
+      "System",
+      "Utility"
+    ],
+    "category": "Utilities",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/io/github/jorchube.monitorets/d149c95f20f77186982461aee2f465a4/icons/128x128/io.github.jorchube.monitorets.png",
+    "source_readme": "Have always at a glance the usage of system resources Have always at a glance the usage of system resources Monitorets is a small utility application offering a simple and quick view at the usage of several of your computer resources. Almost like an applet or a widget for your desktop. Available monitors: CPU GPU (experimental support) Memory Swap Network downlink traffic Network uplink traffic Home folder space Root space CPU, Memory and I/O pressure Temperature sensors",
+    "copy": {
+      "en": {
+        "title": "Monitorets Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Monitorets from Flathub to monitor system resources like CPU, memory, and network usage. Read the desktop setup guide and platform limitations.",
+        "keyword": "Monitorets desktop utility",
+        "summary": "Monitorets is a small utility application that provides a quick and simple view of several computer resource metrics directly on your desktop. It functions similarly to a desktop widget to help keep track of system performance at a glance. Available monitors include CPU, memory, swap, network traffic, storage space, and temperature sensors.",
+        "benefits": "Provides real-time visibility into multiple hardware and storage metrics in a single interface. Includes experimental GPU support along with CPU, memory, and I/O pressure tracking.",
+        "install": "Obtain the application package from the official Flathub repository. Complete the installation using your desktop environment's Flatpak application manager.",
+        "limitations": "GPU support is currently experimental and may not function reliably on all hardware configurations."
+      },
+      "fr": {
+        "title": "Télécharger Monitorets et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez Monitorets depuis Flathub pour surveiller les ressources système telles que le processeur, la mémoire et le réseau. Consultez le guide.",
+        "keyword": "utilitaire bureau Monitorets",
+        "summary": "Monitorets est un petit utilitaire qui offre un aperçu simple et rapide de l'utilisation de plusieurs ressources informatiques. Il fonctionne un peu comme un applet ou un widget pour votre bureau. Les moniteurs disponibles incluent le processeur, la mémoire, le swap, le trafic réseau, l'espace disque et les capteurs de température.",
+        "benefits": "Affiche les métriques matérielles et de stockage essentielles dans une interface compacte. Intègre un suivi de la pression du processeur, de la mémoire et des E/S.",
+        "install": "Récupérez le paquet de l'application sur le dépôt officiel Flathub. Finalisez l'installation via le gestionnaire d'applications Flatpak de votre système.",
+        "limitations": "La prise en charge du GPU est actuellement expérimentale et peut présenter des instabilités."
+      },
+      "ar": {
+        "title": "تحميل Monitorets ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Monitorets من متجر Flathub لمراقبة موارد النظام مثل وحدة المعالجة المركزية والذاكرة وحركة الشبكة. اقرأ دليل التثبيت.",
+        "keyword": "أداة سطح المكتب Monitorets",
+        "summary": "تطبيق Monitorets هو أداة صغيرة توفر نظرة سريعة وبسيطة على استخدام العديد من موارد حاسوبك. يعمل بشكل مشابه لعنصر واجهة مستخدم لسطح المكتب لمراقبة الأداء. تشمل الشاشات المتاحة وحدة المعالجة المركزية، والذاكرة، ومساحة التخزين، وحركة الشبكة، ومستشعرات الحرارة.",
+        "benefits": "يقدم رؤية واضحة لمقاييس الأجهزة ومساحات التخزين في واجهة واحدة. يتضمن دعماً تجريبياً لوحدة معالجة الرسومات إلى جانب تتبع ضغط النظام.",
+        "install": "احصل على حزمة التطبيق من مستودع Flathub الرسمي. أكمل عملية التثبيت باستخدام مدير تطبيقات Flatpak المتاح في نظامك.",
+        "limitations": "دعم وحدة معالجة الرسومات يعد تجريبياً في الوقت الحالي وقد لا يعمل بشكل موثوق على كافة الأجهزة."
+      }
+    }
+  },
+  {
+    "id": "dev.geopjr.Archives",
+    "slug": "archives",
+    "name": "Archives",
+    "description": "Create and view web archives",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "AGPL-3.0-only",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/dev.geopjr.Archives",
+    "release_url": "https://flathub.org/apps/dev.geopjr.Archives",
+    "topics": [
+      "Utility",
+      "Archiving"
+    ],
+    "category": "Utilities",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/dev/geopjr/Archives/9120514f4443b791a127734be75e0943/icons/128x128/dev.geopjr.Archives.png",
+    "source_readme": "Create and view web archives Every day, countless of websites go offline for good. High server costs, government censorship,\n      venture capitalism are some of the threats, many of your favorite websites are facing. Archives allows you to archive any website, including its assets, into a self-contained hybrid\n      HTML/ZIP. These HTML files can be viewed in any browser (or in-app), be shared or be extracted\n      like a regular ZIP file. Archives can additionally view WARC, WACZ, HAR, ZIM and SWF files.",
+    "copy": {
+      "en": {
+        "title": "Archives Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Archives desktop software to create and view web archives. Read verified constraints, AGPL-3.0 licensing details, and official Flatpak steps.",
+        "keyword": "Archives desktop software",
+        "summary": "Archives is a desktop utility designed to create and view web archives, preserving websites threatened by server costs or censorship into self-contained hybrid HTML or ZIP formats. The application also supports opening WARC, WACZ, HAR, ZIM, and SWF files directly. Users can share these packages or extract them like regular compressed files.",
+        "benefits": "Enables creation of self-contained hybrid HTML or ZIP archives that can be opened in any standard browser. Supports opening multiple archive formats including WARC, WACZ, HAR, ZIM, and SWF files.",
+        "install": "Obtain the Flatpak application package from the official Flathub repository catalog. Follow the standard Flatpak installation method for your Linux desktop environment.",
+        "limitations": "Specific hardware requirements, device compatibility lists, and release dates are not provided in the publisher documentation."
+      },
+      "fr": {
+        "title": "Télécharger Archives pour bureau | NEXDO",
+        "meta_description": "Téléchargez le logiciel Archives pour créer et consulter des archives Web. Consultez les licences AGPL-3.0 et les étapes d'installation Flatpak officielles.",
+        "keyword": "logiciel de bureau Archives",
+        "summary": "Archives est un utilitaire de bureau permettant de créer et de consulter des archives Web afin de préserver les sites menacés par la censure ou les coûts de serveurs. L'application stocke les sites et leurs ressources dans des fichiers hybrides HTML ou ZIP autonomes compatibles avec tous les navigateurs. Elle permet également de lire les formats WARC, WACZ, HAR, ZIM et SWF.",
+        "benefits": "Permet de générer des archives HTML ou ZIP autonomes consultables dans n'importe quel navigateur web. Prend en charge la lecture de formats variés tels que WARC, WACZ, HAR, ZIM et SWF.",
+        "install": "Téléchargez le paquet d'application Flatpak depuis le catalogue officiel Flathub. Procédez à l'installation en suivant la méthode standard pour votre environnement Linux.",
+        "limitations": "Les configurations matérielles requises et les dates de publication exactes ne sont pas spécifiées par l'éditeur."
+      },
+      "ar": {
+        "title": "تحميل برنامج Archives للdesktop | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب Archives لإنشاء وعرض أرشيفات الويب. اقرأ تفاصيل ترخيص AGPL-3.0 وخطوات التثبيت الرسمية عبر Flatpak.",
+        "keyword": "برنامج سطح المكتب Archives",
+        "summary": "برنامج Archives هو أداة لسطح المكتب تتيح إنشاء وعرض أرشيفات الويب لحماية المواقع المهددة بالتوقف بسبب تكاليف الخوادم أو الرقابة. يقوم البرنامج بحفظ المواقع مع أصولها في ملفات HTML أو ZIP مختلطة ومكتفية ذاتياً يمكن تصفحها عبر أي متصفح. كما يدعم البرنامج عرض ملفات WARC و WACZ و HAR و ZIM و SWF.",
+        "benefits": "يمكنك من إنشاء أرشيفات ويب مختلطة بصيغة HTML أو ZIP قابلة للعرض في أي متصفح قياسي. يدعم فتح وتصفح ملفات الأرشيف المتنوعة مثل WARC و WACZ و HAR و ZIM و SWF.",
+        "install": "احصل على حزمة تطبيق Flatpak من مستودع Flathub الرسمي المعتمد. اتبع خطوات التثبيت القياسية لبيئة سطح المكتب لديك.",
+        "limitations": "لم توفر وثائق الناشر متطلبات الأجهزة المحددة أو تفاصيل توافق الأجهزة أو تواريخ الإصدار بدقة."
+      }
+    }
+  },
+  {
+    "id": "com.geeks3d.furmark",
+    "slug": "furmark",
+    "name": "FurMark",
+    "description": "OpenGL and Vulkan GPU stress test",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "LicenseRef-proprietary=https://www.geeks3d.com/furmark/eula/",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/com.geeks3d.furmark",
+    "release_url": "https://flathub.org/apps/com.geeks3d.furmark",
+    "topics": [
+      "System"
+    ],
+    "category": "Utilities",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/com/geeks3d/furmark/bccbc22483993b20b7da0dff09d99fc1/icons/128x128/com.geeks3d.furmark.png",
+    "source_readme": "OpenGL and Vulkan GPU stress test OpenGL and Vulkan stress-test and benchmark for GPUs, that can upload the results to an online\n      database WARNING: Could damage your device if not adequately cooled Features Benchmarking graphic cards Stress testing graphic cards to test the reliability of the device or just for fun Publishing benchmarking scores",
+    "copy": {
+      "en": {
+        "title": "FurMark Download & Desktop Guide | NEXDO",
+        "meta_description": "Download FurMark safely from Flathub. Use this OpenGL and Vulkan GPU stress test and benchmark utility with caution to evaluate hardware reliability.",
+        "keyword": "FurMark desktop download",
+        "summary": "FurMark is a specialized desktop utility designed for OpenGL and Vulkan GPU stress testing and benchmarking. It allows users to evaluate graphics card reliability and publish scores to an online database. The application is distributed as a Flatpak package via Flathub.",
+        "benefits": "Enables formal benchmarking of graphic cards to measure performance metrics. Provides stress testing capabilities to check hardware reliability under heavy workloads.",
+        "install": "Acquire the official Flatpak application package directly from the Flathub repository link. Complete the setup on your desktop system following standard Flathub installation procedures.",
+        "limitations": "The publisher warns that running this software could damage your device if it is not adequately cooled. License terms are proprietary as specified in the official EULA."
+      },
+      "fr": {
+        "title": "FurMark Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez FurMark en toute sécurité depuis Flathub. Testez et analysez la fiabilité de votre GPU OpenGL et Vulkan avec cet outil de stress.",
+        "keyword": "FurMark télécharger bureau",
+        "summary": "FurMark est un utilitaire de bureau conçu pour le test de résistance et l'évaluation des GPU OpenGL et Vulkan. Il permet de mesurer la performance des cartes graphiques et de publier les scores sur une base de données en ligne. L'application est disponible sous forme de paquet Flatpak.",
+        "benefits": "Permet d'évaluer officiellement les performances des cartes graphiques. Offre des fonctions de test de charge pour vérifier la fiabilité du matériel.",
+        "install": "Obtenez le paquet d'application Flatpak officiel directement depuis le dépôt Flathub. Installez le logiciel sur votre bureau en suivant les procédures standard.",
+        "limitations": "L'éditeur avertit que ce logiciel peut endommager votre appareil s'il n'est pas suffisamment refroidi. Les conditions de licence sont propriétaires."
+      },
+      "ar": {
+        "title": "تحميل برنامج FurMark ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل FurMark بأمان من Flathub. استخدم أداة اختبار ضغط ومعيار وحدة معالجة الرسوميات OpenGL و Vulkan بحذر لتقييم الموثوقية.",
+        "keyword": "تحميل برنامج FurMark سطح المكتب",
+        "summary": "FurMark هي أداة سطح مكتب مخصصة لاختبار الضغط وتقييم أداء وحدات معالجة الرسوميات التي تدعم OpenGL و Vulkan. تتيح للمستخدمين اختبار موثوقية بطاقات الرسوميات ونشر نتائج القياس في قاعدة بيانات عبر الإنترنت. يتم توزيع التطبيق كحزمة Flatpak عبر متجر Flathub.",
+        "benefits": "يتيح إجراء اختبارات قياسية رسمية لبطاقات الرسوميات لقياس الأداء. يوفر إمكانيات اختبار الضغط للتحقق من موثوقية الجهاز تحت أحمال العمل الثقيلة.",
+        "install": "احصل على حزمة تطبيق Flatpak الرسمية مباشرة من رابط مستودع Flathub. أكمل الإعداد على نظام سطح المكتب الخاص بك باتباع خطوات التثبيت المعتادة.",
+        "limitations": "يحذر الناشر من أن تشغيل هذا البرنامج قد يؤدي إلى تلف جهازك إذا لم يتم تبريده بشكل كافٍ. ترخيص الاستخدام مملوك وفقاً لاتفاقية المستخدم الرسمية."
+      }
+    }
+  },
+  {
+    "id": "io.github.wiiznokes.fan-control",
+    "slug": "fan-control",
+    "name": "Fan Control",
+    "description": "Control your fans with different behaviors",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-only",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/io.github.wiiznokes.fan-control",
+    "release_url": "https://flathub.org/apps/io.github.wiiznokes.fan-control",
+    "topics": [
+      "System",
+      "Utility"
+    ],
+    "category": "Utilities",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/io/github/wiiznokes.fan-control/5c1594eea8889835eb3d8d189c654ed6/icons/128x128/io.github.wiiznokes.fan-control.png",
+    "source_readme": "Control your fans with different behaviors You can add items with the buttons on the right of the app.\n      To save a configuration, write a name in the \"Configuration name\" field, and click on the +.\n      To modify the value of a fan, you must select it in a Control item (the left column), select a\n      Behavior, and activate the swtich. Display sensors data on real time Control fans based on custom behaviors Save configuration Note: After installation, you will need to add the necessary udev rule to your system for\n      this to work. See the GitHub page for more details.",
+    "copy": {
+      "en": {
+        "title": "Fan Control Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Fan Control to manage system fans and display real-time sensor data on Linux desktops using Flatpak. Read installation steps and system needs.",
+        "keyword": "Fan Control Linux app",
+        "summary": "Fan Control is a desktop utility designed to manage computer fans using different behaviors and display real-time sensor data. Users can configure custom fan behaviors, add items via interface buttons, and save specific configurations by name. The application is distributed as a Flatpak package for Linux desktop environments.",
+        "benefits": "Displays sensor data in real time and allows users to control fan speeds based on custom behaviors. Configurations can be named and saved for later use within the application interface.",
+        "install": "Download the Flatpak application package from Flathub at https://flathub.org/apps/io.github.wiiznokes.fan-control. After installation, you must add the necessary udev rule to your system for proper functionality.",
+        "limitations": "Requires adding a specific udev rule to your system after installation for the utility to function correctly; consult the GitHub page for additional setup details."
+      },
+      "fr": {
+        "title": "Fan Control : Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez Fan Control pour gérer les ventilateurs et afficher les capteurs en temps réel sous Linux via Flatpak. Consultez le guide d'installation.",
+        "keyword": "Fan Control Linux",
+        "summary": "Fan Control est un utilitaire de bureau permettant de gérer les ventilateurs du système avec différents comportements et d'afficher les données des capteurs en temps réel. L'application permet d'ajouter des éléments via l'interface, d'associer des comportements et d'enregistrer des configurations personnalisées. Elle est fournie sous forme de paquet Flatpak.",
+        "benefits": "Affiche les données des capteurs en temps réel et permet d'ajuster la vitesse des ventilateurs selon des comportements personnalisés. Il est possible de sauvegarder des configurations en leur attribuant un nom.",
+        "install": "Téléchargez l'application Flatpak depuis le catalogue officiel sur https://flathub.org/apps/io.github.wiiznokes.fan-control. Après l'installation, vous devez ajouter la règle udev nécessaire à votre système.",
+        "limitations": "Nécessite l'ajout manuel d'une règle udev sur le système après l'installation pour fonctionner correctement ; consultez la page GitHub pour plus de détails."
+      },
+      "ar": {
+        "title": "تحميل برنامج Fan Control ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Fan Control لإدارة مروحة الحاسوب وعرض بيانات المستشعرات في الوقت الفعلي على نظام لينكس عبر Flatpak. تعرف على خطوات التثبيت.",
+        "keyword": "برنامج Fan Control لينكس",
+        "summary": "Fan Control هو تطبيق سطح مكتب مخصص للتحكم في مراوح النظام باستخدام سلوكيات مختلفة وعرض بيانات المستشعرات في الوقت الفعلي. يتيح التطبيق للمستخدمين إضافة عناصر وتحديد السلوكيات وحفظ الإعدادات المخصصة بالاسم. يتوفر التطبيق في شكل حزمة Flatpak لنظام لينكس.",
+        "benefits": "يعرض بيانات المستشعرات في الوقت الفعلي ويتيح التحكم في المراوح بناءً على سلوكيات مخصصة. يمكن للمستخدمين حفظ إعدادات التكوين وتسميتها للرجوع إليها لاحقاً.",
+        "install": "قم بتنزيل حزمة Flatpak الخاصة بالتطبيق من متجر Flathub عبر الرابط https://flathub.org/apps/io.github.wiiznokes.fan-control. بعد الانتهاء من التثبيت، يجب إضافة قاعدة udev اللازمة إلى نظامك لكي يعمل التطبيق بشكل صحيح.",
+        "limitations": "يتطلب إضافة قاعدة udev ضرورية إلى النظام بعد التثبيت لكي يعمل البرنامج؛ راجع صفحة GitHub لمزيد من التفاصيل والتحذيرات."
+      }
+    }
+  },
+  {
+    "id": "app.polychromatic.controller",
+    "slug": "polychromatic",
+    "name": "Polychromatic",
+    "description": "RGB lighting management software for OpenRazer",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/app.polychromatic.controller",
+    "release_url": "https://flathub.org/apps/app.polychromatic.controller",
+    "topics": [
+      "Settings",
+      "HardwareSettings",
+      "System"
+    ],
+    "category": "Utilities",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/app/polychromatic/controller/b0c3d12a7b627ab4910c439e7221be89/icons/128x128/app.polychromatic.controller.png",
+    "source_readme": "RGB lighting management software for OpenRazer Polychromatic is a front-end for configuring Razer peripherals: keyboards, mice, keypads, headsets,\n      laptops and more! The application utilizes the effects and settings available on the firmware, including DPI,\n      polling rate, brightness and device-specific hardware functions like Game Mode. It can view device\n      information like firmware version, serial number, battery levels and can test individually addressable\n      LEDs. Create your own lighting effects and animations using the effect editor. Great for key mapping\n      a game, application or for ambiance. Requires OpenRazer to be installed on the host distribution. Device support is dependant on\n      the version of OpenRazer installed.",
+    "copy": {
+      "en": {
+        "title": "Polychromatic Download & Desktop Guide | NEXDO",
+        "meta_description": "Manage RGB lighting and configure Razer peripherals on Linux. Get the official Flatpak application safely and review system prerequisites.",
+        "keyword": "Polychromatic desktop guide",
+        "summary": "Polychromatic is an open-source RGB lighting management software that serves as a front-end for OpenRazer on Linux systems. It allows users to configure Razer peripherals such as keyboards, mice, and headsets, adjusting settings like DPI, brightness, and polling rates. Additionally, users can create custom lighting animations using the built-in effect editor and monitor hardware details like battery levels.",
+        "benefits": "Provides a graphical interface to configure device firmware settings and hardware functions like Game Mode. Includes an effect editor to create custom lighting animations and map keys for specific applications.",
+        "install": "Download the software securely as a Flatpak application from the official Flathub repository link provided. Ensure OpenRazer is installed on your host distribution to enable device communication.",
+        "limitations": "Device support is strictly dependent on the version of OpenRazer installed on the host distribution. Requires OpenRazer to be installed beforehand for proper functionality."
+      },
+      "fr": {
+        "title": "Télécharger Polychromatic Guide Bureau | NEXDO",
+        "meta_description": "Gérez l'éclairage RGB et configurez vos périphériques Razer sur Linux. Obtenez l'application Flatpak officielle et consultez les prérequis.",
+        "keyword": "télécharger Polychromatic Linux",
+        "summary": "Polychromatic est un logiciel de gestion de l'éclairage RGB servant d'interface graphique pour OpenRazer sur les systèmes Linux. Il permet de configurer des périphériques Razer tels que les claviers et les souris en ajustant les DPI, la luminosité et les taux de rafraîchissement. Les utilisateurs peuvent également concevoir des animations lumineuses personnalisées via l'éditeur d'effets et surveiller l'état de la batterie.",
+        "benefits": "Offre une interface graphique pour configurer les paramètres du micrologiciel et les fonctions matérielles comme le mode jeu. Permet de créer des animations d'éclairage personnalisées grâce à un éditeur dédié.",
+        "install": "Téléchargez l'application sous forme de paquet Flatpak depuis le lien officiel du catalogue Flathub. Vérifiez qu'OpenRazer est installé sur votre distribution hôte.",
+        "limitations": "La prise en charge des appareils dépend entièrement de la version d'OpenRazer installée. OpenRazer doit impérativement être présent sur le système hôte."
+      },
+      "ar": {
+        "title": "تحميل برنامج Polychromatic دليل سطح المكتب | NEXDO",
+        "meta_description": "إدارة إضاءة RGB وتكوين ملحقات Razer على لينكس. احصل على تطبيق Flatpak الرسمي واطلع على المتطلبات.",
+        "keyword": "تحميل Polychromatic",
+        "summary": "Polychromatic هو برنامج لإدارة إضاءة RGB يعمل واجهة أمامية لنظام OpenRazer على أنظمة لينكس. يتيح للمستخدمين تكوين ملحقات Razer مثل لوحات المفاتيح والفئران، مع ضبط إعدادات مثل حساسية DPI والسطوع ومعدل التحديث. كما يوفر محرر تأثيرات لإنشاء رسوم متحركة ضوئية مخصصة ومراقبة مستويات البطارية.",
+        "benefits": "يوفر واجهة رسومية لتكوين إعدادات البرامج الثابتة للأجهزة ووظائف مثل وضع الألعاب. يتضمن محرراً لتصميم مؤثرات الإضاءة المخصصة وتعيين المفاتيح.",
+        "install": "قم بتنزيل التطبيق كتطبيق Flatpak بشكل آمن من رابط المستودع الرسمي في Flathub. تأكد من تثبيت OpenRazer على توزيعة المضيف.",
+        "limitations": "دعم الأجهزة يعتمد تماماً على إصدار OpenRazer المثبت على النظام. يتطلب تثبيت OpenRazer مسبقاً لكي يعمل بشكل صحيح."
+      }
+    }
+  },
+  {
+    "id": "rashn/RuSwitcher",
+    "slug": "ruswitcher",
+    "name": "RuSwitcher",
+    "description": "Fix a wrong keyboard layout on macOS — Latin, Cyrillic and Hebrew (RTL) — by a tap or automatically, locally and over Screen Sharing. Menu-bar app, clipboard-free, free & open-source.",
+    "stars": 401,
+    "last_release": "2026-12-04T11:01:41Z",
+    "last_push": "2026-12-06T06:00:24Z",
+    "license": "MIT",
+    "assets": [
+      "RuSwitcher-3.5.1.dmg"
+    ],
+    "repo_url": "https://github.com/rashn/RuSwitcher",
+    "release_url": "https://github.com/rashn/RuSwitcher/releases/tag/v3.5.1",
+    "topics": [
+      "keyboard",
+      "keyboard-layout",
+      "layout-switcher",
+      "macos",
+      "macos-app",
+      "open-source",
+      "punto-switcher",
+      "russian",
+      "swift",
+      "ukrainian"
+    ],
+    "category": "Utilities",
+    "score": 65.188,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/rashn/RuSwitcher/main/macos/icon.png",
+    "copy": {
+      "en": {
+        "title": "RuSwitcher Download & Desktop Guide | NEXDO",
+        "meta_description": "Download RuSwitcher for macOS to fix wrong keyboard layouts manually or automatically. Free, open-source menu-bar utility distributed under MIT license.",
+        "keyword": "RuSwitcher macOS layout switcher",
+        "summary": "RuSwitcher is a free and open-source menu-bar utility for macOS designed to correct incorrectly typed keyboard layouts for Latin, Cyrillic, and Hebrew scripts. It allows users to fix the last typed word or selected text via a configurable key tap, or handle conversions automatically using macOS system dictionaries. The application operates locally and functions across Apple Screen Sharing sessions without utilizing the system clipboard.",
+        "benefits": "Converts keyboard layouts locally without using the clipboard for improved privacy. Supports both manual key triggers and an optional automatic conversion mode tailored to system dictionaries.",
+        "install": "Download the official DMG installer from the repository releases or install it via Homebrew using the command brew install --cask ruswitcher. Ensure your system meets the macOS 13+ requirement before running the application.",
+        "limitations": "Automatic conversion skips short words under three letters, code identifiers, and password fields to prevent false fixes. Languages without a macOS system dictionary rely exclusively on manual triggers."
+      },
+      "fr": {
+        "title": "RuSwitcher Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez RuSwitcher pour macOS afin de corriger les dispositions de clavier erronées. Utilitaire open-source gratuit sous licence MIT.",
+        "keyword": "RuSwitcher macOS correcteur clavier",
+        "summary": "RuSwitcher est un utilitaire open-source gratuit pour la barre des menus de macOS, conçu pour corriger les dispositions de clavier erronées pour les alphabets latins, cyrilliques et hébreux. Il permet aux utilisateurs de rectifier le dernier mot saisi ou le texte sélectionné par une simple pression de touche, ou d'effectuer des conversions automatiques à l'aide des dictionnaires système macOS. L'application fonctionne localement et prend en charge les sessions de partage d'écran Apple sans utiliser le presse-papiers.",
+        "benefits": "Convertit les dispositions de clavier localement sans passer par le presse-papiers pour plus de confidentialité. Offre des déclencheurs manuels configurables ainsi qu'un mode de conversion automatique optionnel.",
+        "install": "Téléchargez l'installateur DMG officiel depuis les versions du dépôt ou installez-le via Homebrew avec la commande brew install --cask ruswitcher. Vérifiez que votre système respecte la configuration requise sous macOS 13 ou supérieur.",
+        "limitations": "La conversion automatique ignore les mots de moins de trois lettres, les identifiants de code et les champs de mot de passe. Les langues dépourvues de dictionnaire système macOS nécessitent l'utilisation du déclencheur manuel."
+      },
+      "ar": {
+        "title": "تحميل RuSwitcher ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل RuSwitcher لنظام ماك لتصحيح تخطيطات لوحة المفاتيح الخاطئة يدوياً أو تلقائياً. أداة مجانية مفتوحة المصدر مرخصة برخصة MIT.",
+        "keyword": "RuSwitcher تغيير تخطيط لوحة المفاتيح ماك",
+        "summary": "تطبيق RuSwitcher هو أداة مجانية ومفتوحة المصدر لشريط القوائم في نظام ماك مخصصة لتصحيح تخطيطات لوحة المفاتيح الخاطئة للغات اللاتينية والسيريلية والعبرية. تتيح للمستخدمين إصلاح الكلمة الأخيرة المكتوبة أو النص المحدد عبر ضغطة مفتاح قابلة للتخصيص، أو التعامل مع التحويلات تلقائياً باستخدام القواميس النظامية لنظام ماك. تعمل الأداة محلياً وتعمل عبر جلسات مشاركة شاشة أبل دون استخدام حافظة النظام.",
+        "benefits": "يقوم بتحويل تخطيطات لوحة المفاتيح محلياً دون استخدام الحافظة لحماية الخصوصية. يدعم محولات المفاتيح اليدوية ووضع تحويل تلقائي اختياري يعتمد على قواميس النظام.",
+        "install": "قم بتنزيل ملف التثبيت الرسمي بصيغة DMG من إصدارات المستودع أو قم بتثبيته عبر حزم Homebrew باستخدام الأمر brew install --cask ruswitcher. تأكد من أن جهازك يدعم نظام macOS 13 أو أحدث قبل التشغيل.",
+        "limitations": "يتخطى التحويل التلقائي الكلمات القصيرة الأقل من ثلاثة أحرف، ومعرفات البرمجة، وحقول كلمات المرور لمنع الأخطاء. اللغات التي تفتقر إلى قاموس نظام ماك تعتمد حصرياً على التشغيل اليدوي."
+      }
+    }
+  },
+  {
+    "id": "canonical/multipass",
+    "slug": "multipass",
+    "name": "multipass",
+    "description": "Multipass orchestrates virtual Ubuntu instances",
+    "stars": 9452,
+    "last_release": "2026-11-18T12:41:09Z",
+    "last_push": "2026-12-06T18:37:05Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "multipass-1.17.2+mac-Darwin.pkg",
+      "multipass-1.17.2+win-win64.msi"
+    ],
+    "repo_url": "https://github.com/canonical/multipass",
+    "release_url": "https://github.com/canonical/multipass/releases/tag/v1.17.2",
+    "topics": [
+      "cloud",
+      "container",
+      "hyper-v",
+      "linux",
+      "macos",
+      "qemu",
+      "qemu-kvm",
+      "virtual-machine",
+      "virtualbox",
+      "virtualization",
+      "virtualization-framework",
+      "windows"
+    ],
+    "category": "Utilities",
+    "score": 64.606,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "discovery_source": "Scoop",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/canonical/multipass/main/src/client/gui/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png",
+    "copy": {
+      "en": {
+        "title": "multipass Download & Desktop Guide | NEXDO",
+        "meta_description": "Download multipass to manage lightweight virtual Ubuntu instances using native hypervisors. Review installation steps, platform constraints, and commands.",
+        "keyword": "multipass download",
+        "summary": "Multipass is a lightweight virtual machine manager designed for developers to orchestrate fresh Linux instances with single-command deployment. It fetches and updates images automatically while leveraging native hypervisors like QEMU and the Apple Virtualization Framework on macOS or HCS on Windows. Users can also utilize cloud-init metadata to simulate small cloud environments directly on local workstations.",
+        "benefits": "Enables rapid provisioning of Ubuntu instances with minimal system overhead. Supports cloud-init metadata simulation for local cloud deployment testing.",
+        "install": "Download the official multipass-1.17.2+win-win64.msi installer for Windows or the pkg package for macOS from the official GitHub releases repository. Follow the on-screen setup prompts to complete the installation on your local machine.",
+        "limitations": "Some macOS installations may require entering sudo passwords and disabling the firewall to successfully launch instances."
+      },
+      "fr": {
+        "title": "Télécharger multipass | Guide et Bureau | NEXDO",
+        "meta_description": "Téléchargez multipass pour gérer des instances virtuelles Ubuntu légères. Consultez les étapes d'installation, les commandes et les limites.",
+        "keyword": "telecharger multipass",
+        "summary": "Multipass est un gestionnaire de machines virtuelles léger permettant de lancer des environnements Linux frais avec une seule commande. Il gère la récupération et la mise à jour des images tout en s'appuyant sur des hyperviseurs natifs pour minimiser la surcharge système. L'outil prend en charge les métadonnées cloud-init pour simuler un petit déploiement cloud sur une station de travail locale.",
+        "benefits": "Facilite le déploiement rapide d'environnements Ubuntu isolés avec une surcharge minimale. Permet de simuler des configurations cloud locales grâce à la prise en charge de cloud-init.",
+        "install": "Téléchargez le programme d'installation officiel depuis le dépôt GitHub des versions de multipass. Exécutez le fichier téléchargé et suivez les instructions à l'écran pour terminer la configuration.",
+        "limitations": "Certaines opérations sur macOS peuvent nécessiter la saisie d'un mot de passe sudo et la désactivation temporaire du pare-feu pour lancer des instances."
+      },
+      "ar": {
+        "title": "تحميل multipass ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل multipass لإدارة الأجهزة الافتراضية لخادوم أوبونتو. اطلع على خطوات التثبيت والأوامر والقيود التقنية المتوفرة.",
+        "keyword": "تحميل multipass",
+        "summary": "Multipass هو مدير أجهزة افتراضية خفيف الوزن مخصص للمطورين لإنشاء بيئات لينكس جديدة بأمر واحد. يقوم البرنامج جلب الصور وتحديثها تلقائياً مع الاستفادة من المكونات الافتراضية الأصلية لتقليل عبء التشغيل. يدعم البرنامج أيضاً بيانات وصفية لـ cloud-init لمحاكاة نشر سحابة مصغرة على حاسوبك الشخصي.",
+        "benefits": "يمكن المستخدمين من إنشاء بيئات أوبونتو افتراضية بسرعة مع أدنى مستوى من عبء النظام. يدعم محاكاة نشر السحابة المحلية عبر استخدام بيانات cloud-init الوصفية.",
+        "install": "قم بتنزيل المثبت الرسمي المخصص لنظام التشغيل الخاص بك من مستضد الإصدارات الرسمي لـ multipass على جيثب. اتبع خطوات المعالج على الشاشة لإكمال التثبيت.",
+        "limitations": "قد يتطلب تشغيل المثبت إدخال كلمات مرور المشرف أو تعطيل جدار الحماية بنجاح على بعض الأنظمة."
+      }
+    }
+  },
+  {
+    "id": "rorkai/App-Store-Connect-CLI",
+    "slug": "app-store-connect-cli",
+    "name": "App-Store-Connect-CLI",
+    "description": "Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, signing, analytics, screenshots, subscriptions, and more",
+    "stars": 8608,
+    "last_release": "2026-12-06T04:59:53Z",
+    "last_push": "2026-12-07T00:25:53Z",
+    "license": "MIT",
+    "assets": [
+      "asc_7.14.0_windows_amd64.exe"
+    ],
+    "repo_url": "https://github.com/rorkai/App-Store-Connect-CLI",
+    "release_url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/tag/7.14.0",
+    "topics": [
+      "app-store-connect",
+      "apple",
+      "automation",
+      "cicd",
+      "cli",
+      "command-line-tool",
+      "developer-tools",
+      "devops",
+      "go",
+      "golang",
+      "ios",
+      "macos",
+      "swift",
+      "testflight",
+      "xcode"
+    ],
+    "category": "Developer",
+    "score": 83.319,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/rorkai/App-Store-Connect-CLI/main/docs/images/rork-logo.svg",
+    "copy": {
+      "en": {
+        "title": "App-Store-Connect-CLI Download & Desktop Guide | NEXDO",
+        "meta_description": "Download App-Store-Connect-CLI to script and automate Apple App Store Connect workflows, builds, and TestFlight from your desktop terminal.",
+        "keyword": "App-Store-Connect-CLI",
+        "summary": "App-Store-Connect-CLI is a scriptable command-line interface designed to interact with the App Store Connect API. It enables developers to automate tasks such as TestFlight distribution, build management, submissions, signing, and analytics directly from a terminal or CI/CD pipeline. Released under an MIT license, the self-contained binary handles platform release workflows for iOS, macOS, tvOS, and visionOS.",
+        "benefits": "Streamlines multi-platform release automation using direct command-line execution without requiring local Go toolchain setups. Facilitates flexible authentication options including API key configurations and bearer token command extensions.",
+        "install": "Obtain the Windows executable asset from the official GitHub releases repository. Alternatively, Windows users may track and install the package via WinGet using the exact identifier specified in the publisher repository.",
+        "limitations": "Windows package availability via WinGet may depend on package acceptance status, requiring manual binary downloads as a fallback. macOS deployments built with Go 1.27 enforce a minimum requirement of macOS 13 Ventura or later."
+      },
+      "fr": {
+        "title": "Télécharger App-Store-Connect-CLI - Guide Desktop",
+        "meta_description": "Téléchargez App-Store-Connect-CLI pour automatiser les flux TestFlight et l'API App Store Connect depuis votre terminal.",
+        "keyword": "App-Store-Connect-CLI",
+        "summary": "App-Store-Connect-CLI est une interface en ligne de commande scriptable conçue pour interagir avec l'API App Store Connect. Elle permet d'automatiser la distribution TestFlight, la gestion des builds, les soumissions et les signatures depuis un terminal ou un pipeline CI/CD. Distribué sous licence MIT, l'exécutable gère les flux de publication pour iOS, macOS, tvOS et visionOS.",
+        "benefits": "Simplifie l'automatisation des versions multiplateformes via des commandes directes sans nécessiter d'installation locale de Go. Offre des options d'authentification flexibles prenant en charge les clés API et les jetons d'accès personnalisés.",
+        "install": "Récupérez l'exécutable Windows directement depuis le dépôt des versions officielles sur GitHub. Les utilisateurs Windows peuvent également suivre et installer le paquet via WinGet en utilisant l'identifiant exact fourni.",
+        "limitations": "La disponibilité du paquet WinGet peut varier, nécessitant un téléchargement manuel du binaire en cas de besoin. Les versions compilées avec Go 1.27 exigent au minimum macOS 13 Ventura ou une version ultérieure."
+      },
+      "ar": {
+        "title": "تحميل App-Store-Connect-CLI ودليل سطح المكتب",
+        "meta_description": "قم بتنزيل App-Store-Connect-CLI لأتمتة مهام TestFlight وواجهة برمجة تطبيقات متجر التطبيقات من خلال سطر الأوامر.",
+        "keyword": "App-Store-Connect-CLI",
+        "summary": "تطبيق App-Store-Connect-CLI هو واجهة سطر أوامر قابلة للبرمجة للتفاعل مع واجهة برمجة تطبيقات App Store Connect. يتيح للمطورين أتمتة مهام مثل توزيع TestFlight وإدارة البناء والتسليم والتوقيع من الطرفية أو خطوط الدمج المستمر. تم إصدار الأداة برخصة MIT وتعمل كملف ثنائي مستقل بذاته لتبسيط مسارات العمل لنظام التشغيل iOS و macOS و tvOS و visionOS.",
+        "benefits": "يسهل أتمتة الإصدارات المتعددة عبر التنفيذ المباشر لسطر الأوامر دون الحاجة لتثبيت أدوات Go محلياً. يوفر خيارات مصادقة مرنة تتضمن إعدادات مفتاح واجهة برمجة التطبيقات والأوامر المخصصة للرموز المميزة.",
+        "install": "قم بتنزيل الملف الثنائي الخاص بنظام ويندوز مباشرة من مستودع الإصدارات الرسمي على جيت هب. بدلاً من ذلك، يمكن لمستخدمي ويندوز تثبيت الحزمة عبر أداة WinGet باستخدام المعرف الدقيق المذكور في المستودع الرسمي.",
+        "limitations": "قد يعتمد توفر حزمة ويندوز عبر WinGet على حالة قبول الحزمة، مما يتطلب تنزيل الملفات الثنائية يدوياً كبديل. تتطلب الإصدارات المبنية باستخدام Go 1.27 نظام تشغيل macOS 13 Ventura أو أحدث كحد أدنى."
+      }
+    }
+  },
+  {
+    "id": "Santofer/Remindian",
+    "slug": "remindian",
+    "name": "Remindian",
+    "description": "Sync Obsidian Tasks or TaskNotes with Apple Reminders or Things 3 — two-way sync, surgical edits, tag mapping, menu-bar app for macOS",
+    "stars": 377,
+    "last_release": "2026-12-06T23:51:54Z",
+    "last_push": "2026-12-07T00:05:24Z",
+    "license": "MIT",
+    "assets": [
+      "Remindian-5.37.0.dmg"
+    ],
+    "repo_url": "https://github.com/Santofer/Remindian",
+    "release_url": "https://github.com/Santofer/Remindian/releases/tag/v5.37.0",
+    "topics": [
+      "apple-reminders",
+      "macos",
+      "menu-bar-app",
+      "obsidian",
+      "productivity",
+      "swiftui",
+      "sync",
+      "task-management",
+      "tasknotes",
+      "things3"
+    ],
+    "category": "Productivity",
+    "score": 67.316,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/Santofer/Remindian/main/screenshots/app-icon.png",
+    "copy": {
+      "en": {
+        "title": "Remindian Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Remindian for macOS to sync Obsidian tasks with Apple Reminders, Things 3, Todoist, and TickTick. Read our desktop guide and installation steps.",
+        "keyword": "Remindian macOS",
+        "summary": "Remindian is a native macOS menu-bar application designed to synchronize Obsidian tasks and TaskNotes with external task managers including Apple Reminders, Things 3, Todoist, and TickTick. The software provides two-way synchronization supporting completions, due dates, start dates, priority, and tag mapping. It operates using surgical metadata-preserving edits to update vault files without reconstructing entire task lines.",
+        "benefits": "Enables two-way synchronization between Obsidian vaults and multiple external task managers. Preserves file metadata through surgical edits while supporting recurring tasks and tag mapping.",
+        "install": "Install via Homebrew by running brew install --cask santofer/tap/remindian in your terminal. Alternatively, download the Universal Binary DMG directly from the official GitHub releases page and right-click to open on first launch.",
+        "limitations": "The application is currently unnotarized, requiring manual Gatekeeper bypass on first launch. Requires macOS 13.0 or later."
+      },
+      "fr": {
+        "title": "Télécharger Remindian pour macOS | NEXDO",
+        "meta_description": "Téléchargez Remindian sur macOS pour synchroniser vos tâches Obsidian avec Apple Reminders, Things 3 et plus. Consultez notre guide d'installation.",
+        "keyword": "Remindian macOS",
+        "summary": "Remindian est une application native pour la barre des menus de macOS qui synchronise les tâches Obsidian ou TaskNotes avec des gestionnaires externes tels qu'Apple Reminders, Things 3, Todoist et TickTick. L'outil assure une synchronisation bidirectionnelle en gérant les dates d'échéance, les priorités et les correspondances d'étiquettes. Il effectue des modifications chirurgicales pour mettre à jour les fichiers du coffre sans réécrire l'ensemble des lignes de tâches.",
+        "benefits": "Permet une synchronisation bidirectionnelle entre vos coffres Obsidian et plusieurs applications de gestion de tâches. Conserve les métadonnées des fichiers grâce à des modifications chirurgicales et gère les tâches récurrentes.",
+        "install": "Installez l'application via Homebrew en exécutant la commande brew install --cask santofer/tap/remindian dans le terminal. Vous pouvez également télécharger le binaire universel DMG depuis la page officielle des versions GitHub et effectuer un clic droit pour l'ouvrir au premier lancement.",
+        "limitations": "L'application n'est pas encore notariée, ce qui nécessite de contourner manuellement Gatekeeper au premier lancement. Requiert macOS 13.0 ou une version ultérieure."
+      },
+      "ar": {
+        "title": "تحميل برنامج Remindian لنظام ماك | NEXDO",
+        "meta_description": "قم بتنزيل برنامج Remindian لنظام macOS لمزامنة مهام Obsidian مع Apple Reminders و Things 3 وغيرها. اقرأ دليل التثبيت والمواصفات.",
+        "keyword": "Remindian macOS",
+        "summary": "تطبيق Remindian هو أداة مخصصة لشريط القوائم في نظام ماك تعمل على مزامنة مهام أوبسيديان مع تطبيقات إدارة المهام الخارجية مثل Apple Reminders و Things 3 و Todoist و TickTick. يتيح البرنامج مزامنة ثنائية الاتجاه تدعم تواريخ الاستحقاق والأولوية وتعيين العلامات والوسوم. يعتمد التطبيق على تعديلات دقيقة للملفات لحديث محتوى الخزنة دون إعادة بناء أسطر المهام بالكامل.",
+        "benefits": "يوفر مزامنة ثنائية الاتجاه بين خزنات أوبسيديان ومنصات إدارة المهام الخارجية. يحافظ على البيانات الوصفية للملفات باستخدام تعديلات دقيقة مع دعم المهام المتكررة.",
+        "install": "قم بالتثبيت عبر حزمة Homebrew بتنفيذ الأمر brew install --cask santofer/tap/remindian في الطرفية. بدلاً من ذلك، قم بتنزيل ملف DMG ثنائي الاتجاه مباشرة من صفحة الإصدارات الرسمية على جيت هاب واستخدم النقر بزر الموس الأيمن لفتحه عند التشغيل الأول.",
+        "limitations": "التطبيق غير معتمد رسمياً من أبل حتى الآن، مما يتطلب تجاوز ميزة الحماية Gatekeeper يدوياً عند التشغيل الأول. يتطلب نظام macOS 13.0 أو أحدث."
+      }
+    }
+  },
+  {
+    "id": "FuJacob/cotabby",
+    "slug": "cotabby",
+    "name": "cotabby",
+    "description": "Cotabby is local AI autocomplete for your entire Mac. Open source. On device. Everywhere you type.",
+    "stars": 1145,
+    "last_release": "2026-11-23T05:01:34Z",
+    "last_push": "2026-12-06T21:28:10Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "Cotabby.dmg"
+    ],
+    "repo_url": "https://github.com/FuJacob/cotabby",
+    "release_url": "https://github.com/FuJacob/cotabby/releases/tag/v0.7.0-beta",
+    "topics": [
+      "ai",
+      "autocomplete",
+      "cotabby",
+      "cotypist",
+      "llama",
+      "llama-cpp",
+      "local-ai",
+      "macos",
+      "menu-bar",
+      "productivity",
+      "writing-assistant"
+    ],
+    "category": "Productivity",
+    "score": 59.606,
+    "trends": [],
+    "selected_date": "2026-12-07",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/FuJacob/cotabby/main/.github/assets/readme/logo.png",
+    "copy": {
+      "en": {
+        "title": "Cotabby Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Cotabby for macOS to enable local AI autocomplete in text fields. Open-source, privacy-focused tool for inline suggestions and macros.",
+        "keyword": "Cotabby macOS autocomplete",
+        "summary": "Cotabby is an open-source, local-first AI autocomplete tool designed for macOS 14 and later. It provides inline text suggestions, emoji completion, and inline macros for math or unit conversions directly within most system text fields.",
+        "benefits": "The application operates entirely on-device using Apple Intelligence or local open-source models to ensure user privacy. It requires no accounts or telemetry, keeping all typed data off external servers by default.",
+        "install": "Download the official Cotabby.dmg file directly from the project's GitHub releases page. Once downloaded, mount the disk image and move the application to your local Applications folder to begin.",
+        "limitations": "The software is currently in beta and requires macOS 14 or later for compatibility. Users opting for the OpenAI-compatible engine must configure their own endpoints, as no default cloud service is provided."
+      },
+      "fr": {
+        "title": "Télécharger Cotabby pour macOS | Guide NEXDO",
+        "meta_description": "Téléchargez Cotabby pour macOS afin d'activer l'autocomplétion IA locale. Outil open-source pour des suggestions textuelles et macros intégrées.",
+        "keyword": "Cotabby autocomplétion macOS",
+        "summary": "Cotabby est un outil d'autocomplétion IA open-source fonctionnant localement sur macOS 14 et versions ultérieures. Il propose des suggestions de texte en temps réel, l'insertion d'émojis et des macros pour des calculs ou conversions directement dans vos champs de saisie.",
+        "benefits": "L'application traite les données localement via Apple Intelligence ou des modèles open-source, garantissant ainsi la confidentialité des informations saisies. Aucun compte utilisateur ni télémétrie n'est requis pour son fonctionnement.",
+        "install": "Téléchargez le fichier officiel Cotabby.dmg depuis la page des versions sur le dépôt GitHub du projet. Montez ensuite l'image disque et déplacez l'application dans votre dossier Applications pour l'installer.",
+        "limitations": "Le logiciel est en phase bêta et nécessite macOS 14 ou une version plus récente. L'utilisation d'un moteur compatible OpenAI nécessite une configuration manuelle par l'utilisateur."
+      },
+      "ar": {
+        "title": "تحميل Cotabby ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتحميل Cotabby لنظام macOS لتفعيل الإكمال التلقائي المدعوم بالذكاء الاصطناعي محلياً. أداة مفتوحة المصدر للاقتراحات النصية والماكرو.",
+        "keyword": "Cotabby إكمال تلقائي macOS",
+        "summary": "Cotabby هي أداة إكمال تلقائي تعتمد على الذكاء الاصطناعي وتعمل محلياً على نظام macOS 14 وما بعده. توفر الأداة اقتراحات نصية فورية، وإكمالاً للرموز التعبيرية، ووحدات ماكرو مدمجة للعمليات الحسابية وتحويل الوحدات داخل معظم حقول النصوص.",
+        "benefits": "تعمل الأداة بالكامل على الجهاز باستخدام Apple Intelligence أو نماذج مفتوحة المصدر لضمان خصوصية المستخدم. لا تتطلب الأداة إنشاء حسابات أو إرسال بيانات تتبع، مما يحافظ على خصوصية النصوص المدخلة.",
+        "install": "قم بتحميل ملف Cotabby.dmg الرسمي من صفحة الإصدارات على موقع GitHub الخاص بالمشروع. بعد التحميل، قم بفتح ملف القرص وانقل التطبيق إلى مجلد التطبيقات لبدء الاستخدام.",
+        "limitations": "البرنامج حالياً في مرحلة تجريبية (بيتا) ويتطلب نظام macOS 14 أو أحدث. يتطلب استخدام محرك متوافق مع OpenAI إعداداً يدوياً من قبل المستخدم، حيث لا توجد خدمة سحابية افتراضية مضمنة."
+      }
+    }
   }
 ]
