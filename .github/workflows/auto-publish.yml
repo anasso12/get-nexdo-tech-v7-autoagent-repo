@@ -33,7 +33,7 @@ jobs:
   research-and-publish:
     if: ${{ github.repository == 'anasso12/get-nexdo-tech-v7-autoagent-repo' && (github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch') && (github.event_name != 'push' || contains(github.event.head_commit.message, '[publish-today]') || contains(github.event.head_commit.message, '[recover-deploy]')) }}
     runs-on: ${{ vars.NEXDO_RUNNER || 'ubuntu-latest' }}
-    timeout-minutes: 30
+    timeout-minutes: 90
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GH_TOKEN: ${{ github.token }}
@@ -88,7 +88,7 @@ jobs:
           import sys
           sys.path.insert(0, 'auto_agent')
           import daily_quota_audit as q
-          rows = [r for r in q.build() if r['category'].startswith('PC ')]
+          rows = [r for r in q.build() if r['category'] in ('PC Security', 'PC Productivity', 'PC Creative', 'PC Utilities', 'PC Developer')]
           missing = sum(max(0, r['target'] - r['published']) for r in rows)
           print(f'Remaining PC quota today ({q.DAY}): {missing}')
           sys.exit(0 if missing == 0 else 1)
