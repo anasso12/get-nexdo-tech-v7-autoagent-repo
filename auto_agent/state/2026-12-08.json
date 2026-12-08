@@ -77,7 +77,37 @@
       "trends": [],
       "selected_date": "2026-12-08",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/ente/ente/main/mobile/apps/auth/assets/svg/app-logo.svg",
+      "copy": {
+        "en": {
+          "title": "ente Download & Desktop Guide | NEXDO",
+          "meta_description": "Download ente desktop software for secure, end-to-end encrypted cloud storage and tools. Access open-source repository assets safely via official links.",
+          "keyword": "ente desktop download",
+          "summary": "ente provides an open-source, end-to-end encrypted cloud platform designed to store data securely without trusting the service provider. The software repository includes client applications and servers for encrypted photo management, credential locking, and two-factor authentication. Users can utilize the platform services or choose to self-host using the available source code.",
+          "benefits": "Offers end-to-end encryption across multiple client applications for enhanced privacy. Source code and cryptography have been externally audited by independent security firms.",
+          "install": "Download the appropriate desktop package asset such as AppImage, deb, rpm, dmg, or setup.exe directly from the official GitHub releases page. Verify your operating system architecture before running the installer.",
+          "limitations": "Some ecosystem services operate as paid offerings, though free storage tiers are available. Self-hosting requires technical setup and management of the server components."
+        },
+        "fr": {
+          "title": "Télécharger ente | Guide de bureau NEXDO",
+          "meta_description": "Téléchargez le logiciel de bureau ente pour un stockage cloud chiffré de bout en bout. Accédez aux fichiers officiels du dépôt open source en toute sécurité.",
+          "keyword": "ente telecharger bureau",
+          "summary": "ente propose une plateforme cloud open source chiffrée de bout en bout, conçue pour stocker vos données en toute sécurité sans confier vos informations au fournisseur de services. Le dépôt rassemble des applications clientes et des serveurs pour la gestion chiffrée de photos, la protection de documents et l'authentification à deux facteurs. Les utilisateurs peuvent opter pour les services en ligne ou choisir d'héberger eux-mêmes la solution.",
+          "benefits": "Garantit un chiffrement de bout en bout sur plusieurs applications clientes pour préserver la confidentialité. Le code source et la cryptographie ont fait l'objet d'audits externes par des cabinets de sécurité indépendants.",
+          "install": "Téléchargez le paquet de bureau adapté à votre système, tel que AppImage, deb, rpm, dmg ou setup.exe, directement depuis la page officielle des versions GitHub. Vérifiez l'architecture de votre système d'exploitation avant d'exécuter l'installateur.",
+          "limitations": "Certains services de l'écosystème sont payants, bien qu'un espace de stockage gratuit soit proposé. L'auto-hébergement requiert une configuration technique et la gestion des serveurs."
+        },
+        "ar": {
+          "title": "تنزيل ente ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب ente للتخزين السحابي المشفر من البداية للنهاية. الوصول إلى ملفات المستودع الرسمي المفتوح المصدر بأمان.",
+          "keyword": "تحميل برنامج ente سطح المكتب",
+          "summary": "يقدم ente منصة سحابية مفتوحة المصدر ومشفرة من البداية للنهاية لتخزين البيانات بشكل آمن دون الحاجة إلى الوثوق بمزود الخدمة. يتضمن مستودع البرمجيات تطبيقات العميل والخوادم لإدارة الصور المشفرة، وتأمين المستندات، والمصادقة الثنائية. يمكن للمستخدِمين الاعتماد على خدمات المنصة أو اختيار الاستضافة الذاتية باستخدام الشفرة المصدرية المتوفرة.",
+          "benefits": "يوفر تشفيراً كاملاً من البداية للنهاية عبر تطبيقات العميل لتعزيز الخصوصية. تمت مراجعة الشفرة المصدرية وتقنيات التشفير خارجيًا بواسطة شركات أمنية مستقلة.",
+          "install": "قم بتنزيل حزمة سطح المكتب المناسبة مثل AppImage أو deb أو rpm أو dmg أو setup.exe مباشرة من صفحة الإصدارات الرسمية على GitHub. تحقق من توافق معمقية نظام التشغيل لديك قبل تشغيل المثبت.",
+          "limitations": "تعتبر بعض خدمات النظام البيئي مدفوعة، على توفر مساحة تخزين مجانية محدودة. تتطلب الاستضافة الذاتية إعدادًا تقنياً وإدارة لمكونات الخادم."
+        }
+      }
     },
     {
       "id": "vnotex/vnote",
@@ -161,7 +191,8 @@
       "trends": [],
       "selected_date": "2026-12-08",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/harry0703/MangoDisk/main/public/mangodisk.svg"
     },
     {
       "id": "router-for-me/EasyCLIProxyAPI",
@@ -184,7 +215,37 @@
       "trends": [],
       "selected_date": "2026-12-08",
       "discovery_source": "Scoop",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/router-for-me/EasyCLIProxyAPI/main/src/assets/logo.jpg",
+      "copy": {
+        "en": {
+          "title": "EasyCLIProxyAPI Download & Desktop Guide | NEXDO",
+          "meta_description": "Download EasyCLIProxyAPI desktop GUI and local API proxy tool. Manage AI accounts, pooling, and coding tool configurations with MIT license options.",
+          "keyword": "EasyCLIProxyAPI desktop GUI",
+          "summary": "EasyCLIProxyAPI is a desktop graphical user interface and local API proxy tool designed to aggregate multiple AI accounts and providers. It converts and pools subscription protocols, manages AI coding tools, and offers live quota and cost monitoring.",
+          "benefits": "Pools multiple accounts and third-party APIs together with automatic protocol conversion and smart failover. Automatically detects installed AI coding tools to apply configurations in one click without hand-editing files.",
+          "install": "Obtain the installation asset for your operating system directly from the official GitHub release page. Follow standard desktop setup procedures to complete installation.",
+          "limitations": "Ensure compatibility with your specific environment as headless server deployment or browser redirect setups may require manual callback paste."
+        },
+        "fr": {
+          "title": "EasyCLIProxyAPI Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez l'interface graphique de bureau EasyCLIProxyAPI et proxy API local. Gérez vos comptes d'intelligence artificielle et outils de code.",
+          "keyword": "EasyCLIProxyAPI bureau GUI",
+          "summary": "EasyCLIProxyAPI est une application de bureau et une interface WebUI qui regroupe plusieurs comptes et abonnements d'intelligence artificielle. Elle convertit les protocoles et permet de configurer automatiquement divers agents de codage.",
+          "benefits": "Permet de regrouper des abonnements et des fournisseurs d'API multiples avec un point de terminaison local unifié et une conversion de protocole transparente. Offre une surveillance en temps réel des quotas, de l'utilisation et des coûts associés.",
+          "install": "Téléchargez le fichier d'installation correspondant à votre système depuis la page officielle des versions GitHub. Exécutez le programme d'installation selon les procédures standard de votre bureau.",
+          "limitations": "Vérifiez la configuration requise pour votre système d'exploitation et notez que les environnements sans tête nécessitent parfois une configuration manuelle."
+        },
+        "ar": {
+          "title": "EasyCLIProxyAPI تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل واجهة سطح المكتب EasyCLIProxyAPI وأداة الوكيل البرمجي المحلي. إدارة حسابات الذكاء الاصطناعي وجمع الحصص بسهولة.",
+          "keyword": "EasyCLIProxyAPI سطح المكتب",
+          "summary": "تطبيق EasyCLIProxyAPI هو واجهة رسومية لسطح المكتب ووحدة تحكم لإدارة وكلاء وحسابات الذكاء الاصطناعي المتعددة. يعمل كوكيل برمجي محلي لدمج الاشتراكات وتحويل بروتوكولات الاتصال بسلاسة.",
+          "benefits": "يجمع حسابات ومزودي واجهات برمجة التطبيقات المتعددة في نقطة نهاية محلية واحدة مع تحويل تلقائي للبروتوكولات. يوفر مراقبة حية للحصص، واستهلاك الرموز، وتحليلات التكلفة.",
+          "install": "احصل على ملف التثبيت المخصص لنظام تشغيلك مباشرة من صفحة الإصدارات الرسمية على جيثب. اتبع خطوات التثبيت القياسية لإكمال الإعداد على جهازك.",
+          "limitations": "تأكد من توافق النظام لديك، حيث قد تتطلب بيئات الخوادم المستقلة أو عدم توفر إعادة توجيه المتصفح خطوات إضافية يدوية."
+        }
+      }
     },
     {
       "id": "syncthing/syncthing-macos",
@@ -621,7 +682,37 @@
       "trends": [],
       "selected_date": "2026-12-08",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/EthanYoQ/Invoice-Downloader/main/plugins/dsh-invoice-downloader/icon.svg",
+      "copy": {
+        "en": {
+          "title": "Invoice-Downloader Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Invoice-Downloader to batch collect PDF, OFD, and XML invoices via QQ or 163 IMAP email, featuring OCR and Excel reporting on desktop.",
+          "keyword": "Invoice-Downloader desktop",
+          "summary": "Invoice-Downloader is a desktop utility designed for individuals, freelancers, and small teams to batch collect PDF, OFD, and XML electronic invoices from QQ or 163 mailboxes. It utilizes dual-engine AI recognition, a four-layer intelligent filtering funnel, and automated link recovery to process invoice documents locally and generate Excel expense summaries.",
+          "benefits": "Automates the collection and categorization of chaotic email invoices into structured local directories. Generates comprehensive Excel summary reports to streamline monthly expense preparation.",
+          "install": "Download the official Windows installer file InvoiceFlowAI-v2026.12.08.1-windows-x64-setup.exe from the GitHub repository and run it to set up the application. Alternatively, choose the macOS arm64 disk image for compatible Apple Silicon devices.",
+          "limitations": "Email and invoice files are processed locally, but enabling GLM OCR or visual recognition sends invoice images to your configured model provider. Requires proper IMAP authorization codes and API keys for full functionality."
+        },
+        "fr": {
+          "title": "Invoice-Downloader Download & Desktop Guide | NEXDO",
+          "meta_description": "Téléchargez Invoice-Downloader pour collecter et classer par lot vos factures électroniques PDF, OFD et XML par e-mail IMAP sur le bureau.",
+          "keyword": "Invoice-Downloader bureau",
+          "summary": "Invoice-Downloader est un utilitaire de bureau conçu pour regrouper et trier les factures électroniques reçues sur les boîtes mail QQ ou 163. L'outil intègre une reconnaissance par IA à double moteur et un entonnoir de filtrage intelligent pour classer les documents et produire des rapports Excel récapitulatifs.",
+          "benefits": "Automatise la récupération des pièces justificatives et leur classement local pour simplifier la comptabilité. Évite la saisie manuelle répétitive grâce à une extraction intelligente des données.",
+          "install": "Téléchargez le fichier d'installation officiel Windows InvoiceFlowAI-v2026.12.08.1-windows-x64-setup.exe depuis le dépôt GitHub officiel. Vous pouvez également utiliser l'image disque macOS arm64 pour les systèmes compatibles.",
+          "limitations": "L'utilisation de la reconnaissance visuelle GLM envoie les images de factures vers un fournisseur tiers configuré. Des codes d'autorisation IMAP valides sont requis pour accéder aux boîtes aux lettres."
+        },
+        "ar": {
+          "title": "Invoice-Downloader Download & Desktop Guide | NEXDO",
+          "meta_description": "قم بتنزيل Invoice-Downloader لجمع الفواتير الإلكترونية دفعة واحدة عبر بريد QQ أو 163 وتصنيفها محلياً باستخدام الذكاء الاصطناعي.",
+          "keyword": "Invoice-Downloader سطح المكتب",
+          "summary": "أداة سطح مكتب مصممة للأفراد وفرق العمل الصغيرة لجمع فواتير البريد الإلكتروني بتنسيقات PDF و OFD و XML بشكل مجمع. تعتمد على محرك ذكاء اصطناعي ثنائي وتصفية ذكية لاستخراج البيانات وإنشاء تقارير مصروفات بصيغة Excel.",
+          "benefits": "تسهل تنظيم الفواتير المتناثرة في البريد الإلكتروني داخل مجلدات محلية مرتبة. توفر تقارير تلخيصية شاملة بصيغة إكسل لتسريع وتيرة إعداد النفقات الشهرية.",
+          "install": "قم بتنزيل ملف تثبيت ويندوز الرسمي InvoiceFlowAI-v2026.12.08.1-windows-x64-setup.exe من المستودع الرسمي على جيت هب وتشغيله. أو حدد ملف التثبيت المخصص لأجهزة ماك القائمة على معالجات آرم.",
+          "limitations": "تتطلب عملية التعرف البصري على الفواتير إرسال الصور إلى مزود النموذج المُكوّن حسب رغبتك. تستوجب إعداد رموز تفويض IMAP الصحيحة للبريد الإلكتروني لضمان نجاح عملية الجلب."
+        }
+      }
     },
     {
       "id": "xuzhougeng/wispterm",
@@ -676,7 +767,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/org/gnome/DejaDup/00692dcba561d76fbde09a6cf43b953a/icons/128x128/org.gnome.DejaDup.png",
-      "source_readme": "Protect yourself from data loss Déjà Dup is a simple backup tool. It hides the complexity of backing up the Right Way (encrypted, off-site, and regular) and uses Restic behind the scenes. Support for local, remote, or cloud backup locations such as Google Drive Securely encrypts and compresses your data Incrementally backs up, letting you restore from any particular backup Schedules regular backups Integrates well into your GNOME desktop Déjà Dup focuses on ease of use and recovering from personal, accidental data loss. If you need a full system backup or an archival program, you may prefer other backup apps."
+      "source_readme": "Protect yourself from data loss Déjà Dup is a simple backup tool. It hides the complexity of backing up the Right Way (encrypted, off-site, and regular) and uses Restic behind the scenes. Support for local, remote, or cloud backup locations such as Google Drive Securely encrypts and compresses your data Incrementally backs up, letting you restore from any particular backup Schedules regular backups Integrates well into your GNOME desktop Déjà Dup focuses on ease of use and recovering from personal, accidental data loss. If you need a full system backup or an archival program, you may prefer other backup apps.",
+      "copy": {
+        "en": {
+          "title": "Déjà Dup Backups Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Déjà Dup Backups for desktop. Secure your files with encrypted, compressed, and scheduled backups using this simple tool.",
+          "keyword": "Déjà Dup Backups desktop",
+          "summary": "Déjà Dup Backups is a simple backup utility designed to protect users from accidental data loss. It utilizes Restic behind the scenes to manage encryption, compression, and scheduling without user complexity. Users can store backups locally, remotely, or in cloud locations such as Google Drive.",
+          "benefits": "Provides encrypted, compressed, and incremental backups that integrate well with the GNOME desktop. Simplifies the process of setting up regular and off-site data protection.",
+          "install": "Obtain the Flatpak application asset directly from the official Flathub repository catalog. Follow the standard installation instructions provided on the Flathub page for your Linux environment.",
+          "limitations": "Focuses strictly on personal, accidental data loss recovery and is not designed for full system backups or archival programs. Exact release dates and license pricing details are unspecified in the provided publisher documentation."
+        },
+        "fr": {
+          "title": "Télécharger Déjà Dup Backups | Guide Bureau NEXDO",
+          "meta_description": "Téléchargez Déjà Dup Backups pour protéger vos fichiers contre la perte de données grâce à des sauvegardes chiffrées et planifiées.",
+          "keyword": "Déjà Dup Backups bureau",
+          "summary": "Déjà Dup Backups est un outil de sauvegarde simple conçu pour vous protéger contre la perte accidentelle de données. Il utilise Restic pour gérer en arrière-plan le chiffrement, la compression et la planification des tâches. L'application prend en charge les emplacements locaux, distants ou cloud comme Google Drive.",
+          "benefits": "Permet de réaliser des sauvegardes chiffrées, compressées et incrémentielles avec une bonne intégration au bureau GNOME. Simplifie la mise en place de sauvegardes régulières et hors site.",
+          "install": "Téléchargez l'application au format Flatpak depuis le catalogue officiel du dépôt Flathub. Suivez les consignes d'installation indiquées sur la page officielle pour votre système.",
+          "limitations": "Se concentre uniquement sur la récupération de données personnelles et ne convient pas pour une sauvegarde complète du système ou un archivage. Les détails sur les tarifs et les dates de version exactes ne sont pas fournis."
+        },
+        "ar": {
+          "title": "تنزيل Déjà Dup Backups ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Déjà Dup Backups لسطح المكتب لحماية ملفاتك من فقدان البيانات باستخدام نسخ احتياطي مشفر ومجدول.",
+          "keyword": "Déjà Dup Backups سطح المكتب",
+          "summary": "برنامج Déjà Dup Backups هو أداة نسخ احتياطي بسيطة مصممة لحمايتك من فقدان البيانات العرضي. يستخدم البرنامج أداة Restic في الخلفية للتعامل مع التشفير والضغط والجدولة دون تعقيد للمستخدم. يدعم حفظ النسخ الاحتياطية محلياً أو بعيداً أو في السحابة مثل Google Drive.",
+          "benefits": "يوفر نسخاً احتياطياً مشفراً ومضغوطاً وتراكمياً يتكامل بشكل جيد مع سطح المكتب GNOME. يبسط عملية إعداد الحماية المنتظمة للبيانات وخارج الموقع.",
+          "install": "احصل على حزمة تطبيق Flatpak مباشرة من مستودع كتالوج Flathub الرسمي. اتبع خطوات التثبيت القياسية المتاحة على صفحة الفلاب هับ لنظامك.",
+          "limitations": "يركز حصرياً على استرداد البيانات الشخصية العرضية ولا يعد مناسباً للنسخ الاحتياطي الكامل للنظام أو الأرشفة. لم يتم توفير تفاصيل الأسعار أو تواريخ الإصدار المحددة في المصدر."
+        }
+      }
     },
     {
       "id": "com.iche2.fileshows",
@@ -707,7 +827,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/com/iche2/fileshows/6f17ba1781ef3a807b4849f382973ce9/icons/128x128/com.iche2.fileshows.png",
-      "source_readme": "A file explorer with glob patterns and file streams No Ads, No Registration, No Network Access, Minimal Permissions; Local Data Storage, Privacy Guaranteed. Smart Matching: Supports file/path wildcards and content regular expressions for recursive, precise targeting. Batch Processing: Incremental mirroring, duplicate finding, searching, replacing, archiving, unarchiving, one-click cleaning, and more, for convenient operations. Secure Deletion: Multi-pass overwrite mechanisms ensure files are permanently unrecoverable. Scheduled Tasks: Execute file management tasks at scheduled times, compatible with CRON expressions. Customisation: Write custom rule scripts for complete command over file operations, similar to writing a Makefile, via the open-source CLI tool. Aliases: (Sandboxed); \n        Snap: alias ft=fileshows.ft ; \n        Flatpak: alias ft=\"flatpak run --command=/app/bin/ft com.iche2.fileshows\" ; \n      While `ft` is included with this application (and accessible via the aliases above), its access is limited by sandboxing. Security & Access: For unrestricted file access and full \"Makefile-style\" control, download the pre-compiled CLI tool `ft` from: github.com/huanguan1978/ft/releases"
+      "source_readme": "A file explorer with glob patterns and file streams No Ads, No Registration, No Network Access, Minimal Permissions; Local Data Storage, Privacy Guaranteed. Smart Matching: Supports file/path wildcards and content regular expressions for recursive, precise targeting. Batch Processing: Incremental mirroring, duplicate finding, searching, replacing, archiving, unarchiving, one-click cleaning, and more, for convenient operations. Secure Deletion: Multi-pass overwrite mechanisms ensure files are permanently unrecoverable. Scheduled Tasks: Execute file management tasks at scheduled times, compatible with CRON expressions. Customisation: Write custom rule scripts for complete command over file operations, similar to writing a Makefile, via the open-source CLI tool. Aliases: (Sandboxed); \n        Snap: alias ft=fileshows.ft ; \n        Flatpak: alias ft=\"flatpak run --command=/app/bin/ft com.iche2.fileshows\" ; \n      While `ft` is included with this application (and accessible via the aliases above), its access is limited by sandboxing. Security & Access: For unrestricted file access and full \"Makefile-style\" control, download the pre-compiled CLI tool `ft` from: github.com/huanguan1978/ft/releases",
+      "copy": {
+        "en": {
+          "title": "File Shows Download & Desktop Guide | NEXDO",
+          "meta_description": "Download File Shows desktop software to manage files with glob patterns, file streams, batch processing, and scheduled tasks. Read installation steps.",
+          "keyword": "File Shows desktop software",
+          "summary": "File Shows is a desktop file explorer designed for local data storage with support for glob patterns and file streams. It provides smart matching using file and path wildcards alongside content regular expressions for precise targeting. The utility runs locally without network access, ads, or required registration.",
+          "benefits": "Enables batch processing operations such as incremental mirroring, duplicate finding, searching, replacing, archiving, and one-click cleaning. Features secure multi-pass file deletion and scheduled task execution compatible with CRON expressions.",
+          "install": "Obtain the Flatpak application package directly from the official Flathub repository link. Complete the setup on a compatible Linux desktop environment supporting Flatpak.",
+          "limitations": "The Flatpak version operates inside a sandbox with limited file access. Full unrestricted file access and command-line rule scripts require downloading a separate pre-compiled CLI tool from GitHub."
+        },
+        "fr": {
+          "title": "Télécharger File Shows et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez le logiciel de bureau File Shows pour gérer les fichiers avec des motifs glob, des flux et des tâches planifiées. Voir les étapes d'installation.",
+          "keyword": "logiciel de bureau File Shows",
+          "summary": "File Shows est un explorateur de fichiers de bureau configuré pour le stockage de données locales avec la prise en charge des motifs glob et des flux de fichiers. L'application propose une correspondance intelligente par jokers et expressions régulières pour un ciblage précis. Elle fonctionne localement sans nécessiter d'accès réseau, d'inscription ou de diffusion de publicités.",
+          "benefits": "Prend en charge le traitement par lots incluant la recherche de doublons, la mise en miroir incrémentielle, l'archivage et le nettoyage en un clic. Permet l'exécution de tâches planifiées compatibles avec les expressions CRON et l'effacement sécurisé par écrasement.",
+          "install": "Récupérez le paquet d'application Flatpak directement depuis le dépôt officiel Flathub. Suivez la procédure standard d'installation pour votre environnement de bureau compatible.",
+          "limitations": "L'application Flatpak s'exécute dans un environnement cloisonné avec un accès restreint aux fichiers. L'utilisation complète des scripts de règles personnalisées nécessite de télécharger un outil CLI distinct depuis GitHub."
+        },
+        "ar": {
+          "title": "تنزيل برنامج File Shows ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب File Shows لإدارة الملفات باستخدام أنماط النطاق وتدفقات الملفات. اقرأ خطوات التثبيت الآمنة.",
+          "keyword": "برنامج سطح المكتب File Shows",
+          "summary": "File Shows هو مستكشف ملفات سطح المكتب مصمم للتخزين المحلي للبيانات مع دعم أنماط النطاق وتدفقات الملفات. يوفر التطبيق مطابقة ذكية باستخدام أحرف البدء وم تعبيرات المحتوى المنتظمة لاستهداف دقيق. يعمل المحتوى محليًا دون الحاجة إلى اتصال بالشبكة أو إعلانات أو تسجيل مسبق.",
+          "benefits": "يتيح عمليات المعالجة المجمعة مثل النسخ المتطابق التزايدي، والبحث عن الملفات المكررة، والأرشفة، والتنظيف بضغطة زر واحدة. يتضمن آليات حذف آمنة متعددة التمريرات وتنفيذ المهام المجدولة المتوافقة مع تعبيرات CRON.",
+          "install": "احصل على حزمة تطبيق Flatpak مباشرة من رابط مستودع Flathub الرسمي. أكمل التثبيت على نظام سطح مكتب متوافق يدعم حزم Flatpak.",
+          "limitations": "يعمل إصدار Flatpak داخل بيئة معزولة ذات صلاحيات وصول محدودة للملفات. تتطلب السيطرة الكاملة على الأوامر تنزيل أداة سطر أوامر منفصلة من مصادر خارجية."
+        }
+      }
     },
     {
       "id": "com.collaboraoffice.Office",
@@ -733,7 +882,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/com/collaboraoffice/Office/4ceecc24f1933cd1e4df1cd534b04ff0/icons/128x128/com.collaboraoffice.Office.png",
-      "source_readme": "The Collabora Office productivity suite Collabora Office brings the familiar Collabora Online experience to your computer - so you can\n      create, edit, and present with a beautiful, modern UI. It delivers excellent interoperability with\n      ODF and Microsoft Office formats (DOCX/XLSX/PPTX), and exports to PDF with ease. Your documents\n      stay on your device unless you choose to share them - privacy by design."
+      "source_readme": "The Collabora Office productivity suite Collabora Office brings the familiar Collabora Online experience to your computer - so you can\n      create, edit, and present with a beautiful, modern UI. It delivers excellent interoperability with\n      ODF and Microsoft Office formats (DOCX/XLSX/PPTX), and exports to PDF with ease. Your documents\n      stay on your device unless you choose to share them - privacy by design.",
+      "copy": {
+        "en": {
+          "title": "Collabora Office Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Collabora Office productivity suite on desktop. Edit ODF and MS Office documents locally with privacy by design. Get the official guide.",
+          "keyword": "Collabora Office desktop download",
+          "summary": "Collabora Office brings a modern productivity suite experience to your desktop, enabling you to create, edit, and present documents. It provides local document storage for privacy by design and exports files to PDF easily. The application is distributed as a Flatpak package via Flathub.",
+          "benefits": "Offers strong interoperability with OpenDocument Formats and Microsoft Office formats like DOCX, XLSX, and PPTX. Keeps your documents securely on your device unless you choose to share them.",
+          "install": "Access the official Flathub repository page at https://flathub.org/apps/com.collaboraoffice.Office to obtain the Flatpak application. Follow the platform-specific instructions provided on Flathub to complete the installation.",
+          "limitations": "Specific system requirements, exact last release version, and licensing details beyond MPL-2.0 are unknown from the provided publisher data."
+        },
+        "fr": {
+          "title": "Collabora Office Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez la suite bureautique Collabora Office. Éditez vos documents ODF et Microsoft Office localement en toute confidentialité.",
+          "keyword": "télécharger Collabora Office bureau",
+          "summary": "Collabora Office propose une suite bureautique moderne pour votre ordinateur permettant de créer, modifier et présenter des documents. Elle assure une gestion locale des fichiers pour préserver votre vie privée et facilite l'exportation au format PDF. L'application est fournie sous forme de paquet Flatpak.",
+          "benefits": "Garantit une excellente interopérabilité avec les formats ODF et Microsoft Office tels que DOCX, XLSX et PPTX. Vos documents restent stockés sur votre appareil sauf en cas de partage volontaire.",
+          "install": "Rendez-vous sur le dépôt officiel Flathub à l'adresse https://flathub.org/apps/com.collaboraoffice.Office pour récupérer l'application Flatpak. Suivez les instructions indiquées sur la plateforme pour installer le logiciel.",
+          "limitations": "Les configurations matérielles requises exactes et la date de dernière version ne sont pas précisées dans les données fournies."
+        },
+        "ar": {
+          "title": "تحميل برنامج Collabora Office ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتحميل حزمة الإنتاجية Collabora Office لسطح المكتب. قم بتحرير ملفات مايكروسوفت أوفيس محلياً مع الحفاظ على خصوصية بياناتك.",
+          "keyword": "تحميل Collabora Office سطح المكتب",
+          "summary": "يقدم برنامج Collabora Office حزمة إنتاجية مألوفة لسطح المكتب تتيح لك إنشاء المستندات وتعديلها وعرضها بواجهة حديثة. يتيح لك البرنامج تخزين المستندات محلياً على جهازك لضمان الخصوصية ويدعم تصدير الملفات إلى صيغة PDF بكل سهولة. يتم توفير التطبيق في حزمة Flatpak عبر المتجر الرسمي.",
+          "benefits": "يوفر توافقية عالية مع تنسيقات مستندات OpenDocument وملفات مايكروسوفت أوفيس مثل DOCX وXLSX وPPTX. يحافظ على بقاء مستنداتك على جهازك ما لمختار مشاركتها.",
+          "install": "انتقل إلى صفحة المستودع الرسمية على Flathub عبر الرابط https://flathub.org/apps/com.collaboraoffice.Office للحصول على تطبيق Flatpak. اتبع الإرشادات المقدمة في المصدر الرسمي لإتمام التثبيت.",
+          "limitations": "متطلبات النظام الدقيقة وتفاصيل الإصدار الأخير غير متوفرة في البيانات المتاحة من الناشر."
+        }
+      }
     },
     {
       "id": "me.proton.Lumo",
@@ -759,7 +937,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/me/proton/Lumo/a30e8ae75f05b7abea95ecf3e397fa5b/icons/128x128/me.proton.Lumo.png",
-      "source_readme": "Confidential AI chat assistant # AI should empower you, not exploit you for your data Millions rely on popular AI chat tools to simplify their lives — often unaware that every message,\n      idea, and piece of sensitive information can be harvested, stored, and sold. Lumo gives you the\n      power of AI with one key difference: All conversations with Lumo are stored with zero-access encryption,\n      so no one (not even Proton) can access them. Lumo is created by the scientists behind Proton Mail, Proton VPN, and the nonprofit Proton Foundation."
+      "source_readme": "Confidential AI chat assistant # AI should empower you, not exploit you for your data Millions rely on popular AI chat tools to simplify their lives — often unaware that every message,\n      idea, and piece of sensitive information can be harvested, stored, and sold. Lumo gives you the\n      power of AI with one key difference: All conversations with Lumo are stored with zero-access encryption,\n      so no one (not even Proton) can access them. Lumo is created by the scientists behind Proton Mail, Proton VPN, and the nonprofit Proton Foundation.",
+      "copy": {
+        "en": {
+          "title": "Lumo Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Lumo desktop software from Flathub. Use this confidential AI chat assistant with zero-access encryption to protect your sensitive data.",
+          "keyword": "Lumo desktop",
+          "summary": "Lumo is a confidential AI chat assistant created by the developers behind Proton Mail and Proton VPN. It allows users to interact with artificial intelligence while keeping all conversations secured with zero-access encryption.",
+          "benefits": "Interactions are encrypted so that no third party, including the provider, can access your data. It provides an AI chat experience designed to prevent the harvesting of sensitive personal information.",
+          "install": "Obtain the Flatpak application package directly from the official Flathub repository. Follow the repository instructions to complete the desktop setup safely.",
+          "limitations": "Specific device compatibility details and release version numbers are unknown in the current publisher documentation."
+        },
+        "fr": {
+          "title": "Télécharger Lumo | Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez le logiciel de bureau Lumo depuis Flathub. Assistant de discussion IA confidentiel doté d'un chiffrement garantissant la confidentialité.",
+          "keyword": "Lumo bureau",
+          "summary": "Lumo est un assistant de discussion IA confidentiel conçu par les créateurs de Proton Mail et Proton VPN. Cet outil permet d'utiliser l'intelligence artificielle tout en protégeant les conversations grâce à un chiffrement sans accès.",
+          "benefits": "Les messages et les informations sensibles sont protégés pour empêcher toute exploitation non désirée des données. L'application offre une alternative axée sur la confidentialité pour l'utilisation de l'intelligence artificielle.",
+          "install": "Téléchargez le paquet d'application Flatpak depuis le catalogue officiel Flathub. Suivez les instructions indiquées sur la source officielle pour installer le logiciel sur votre poste de travail.",
+          "limitations": "Les exigences de compatibilité matérielle exactes et les numéros de version ne sont pas précisés dans la documentation disponible."
+        },
+        "ar": {
+          "title": "تنزيل Lumo ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب Lumo من Flathub. مساعد دردشة ذكاء اصطناعي سرّي مع تشفير شامل لحماية بياناتك.",
+          "keyword": "تنزيل Lumo",
+          "summary": "لومو هو مساعد دردشة يعمل بالذكاء الاصطناعي ويوفر الخصوصية، تم تطويره بواسطة الفريق وراء Proton Mail و Proton VPN. يتيح البرنامج للمستخدمين التفاعل مع الذكاء الاصطناعي مع تخزين المحادثات بتشفير يمنع أي وصول خارجي.",
+          "benefits": "يتم تأمين المحادثات والأفكار بحيث لا يمكن لأي جهة، بما في ذلك المزود، الاطلاع عليها. يوفر تواصلًا ذكيًا دون التعرض لمخاطر جمع بيانات المستخدمين واستغلالها.",
+          "install": "احصل على حزمة تطبيق Flatpak مباشرة من مستودع Flathub الرسمي. اتبع الخطوات المتاحة في المصدر الرسمي لإتمام التثبيت على جهازك.",
+          "limitations": "تفاصيل توافق الجهاز وأرقام الإصدارات الأخيرة غير متوفرة في الوثائق الحالية."
+        }
+      }
     },
     {
       "id": "io.mimiri.notes",
@@ -786,7 +993,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/io/mimiri/notes/53639357328bc7139439c6c7c4117377/icons/128x128/io.mimiri.notes.png",
-      "source_readme": "Secure Device-Synchronized Notepad A secure, open-source notepad for your confidential notes, credentials, and sensitive data with end-to-end encryption and real-time synchronization across all your devices. Key features: End-to-end encryption with AES-GCM-256 to protect your data before it leaves your device Real-time synchronization across all platforms Hierarchical organization with unlimited nesting of notes Collaborative sharing of encrypted notes with trusted contacts Complete version history to track and restore previous versions Offline access with local encrypted cache Password masking for sensitive text No tracking - your data stays private All data is encrypted client-side before transmission. The open-source codebase (GPLv2) ensures transparent security with features like automatic locking, secure password fields, and a recycle bin for accidental deletions."
+      "source_readme": "Secure Device-Synchronized Notepad A secure, open-source notepad for your confidential notes, credentials, and sensitive data with end-to-end encryption and real-time synchronization across all your devices. Key features: End-to-end encryption with AES-GCM-256 to protect your data before it leaves your device Real-time synchronization across all platforms Hierarchical organization with unlimited nesting of notes Collaborative sharing of encrypted notes with trusted contacts Complete version history to track and restore previous versions Offline access with local encrypted cache Password masking for sensitive text No tracking - your data stays private All data is encrypted client-side before transmission. The open-source codebase (GPLv2) ensures transparent security with features like automatic locking, secure password fields, and a recycle bin for accidental deletions.",
+      "copy": {
+        "en": {
+          "title": "Mimiri Notes Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Mimiri Notes desktop software safely via Flathub. Learn about secure end-to-end encryption, device synchronization, and open-source constraints.",
+          "keyword": "Mimiri Notes desktop",
+          "summary": "Mimiri Notes is a secure, open-source desktop notepad designed for confidential notes, credentials, and sensitive data. It offers end-to-end encryption using AES-GCM-256 and real-time synchronization across devices. The application features hierarchical organization, password masking, and a local encrypted cache for offline access.",
+          "benefits": "Protects confidential data with client-side encryption and automatic locking before transmission. Provides transparent security auditing via its GPL-2.0-only open-source codebase.",
+          "install": "Obtain the Flatpak application package securely from the official Flathub repository. Follow the platform-specific instructions provided on the Flathub catalog page to complete the installation.",
+          "limitations": "Requires a Flatpak-compatible desktop environment for installation. Specific system requirements and release schedules are not detailed in the publisher data."
+        },
+        "fr": {
+          "title": "Mimiri Notes : Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau Mimiri Notes via Flathub. Découvrez le chiffrement de bout en bout, la synchronisation et les limites de la source.",
+          "keyword": "Mimiri Notes bureau",
+          "summary": "Mimiri Notes est un bloc-notes de bureau sécurisé et open source destiné aux notes confidentielles et aux données sensibles. Il propose un chiffrement de bout en bout avec AES-GCM-256 ainsi qu'une synchronisation en temps réel entre les appareils. L'outil intègre une organisation hiérarchique, un masquage des mots de passe et un cache local chiffré pour l'accès hors ligne.",
+          "benefits": "Sécurise les informations sensibles grâce à un chiffrement côté client et au verrouillage automatique. Offre une transparence totale de code sous licence GPL-2.0-only.",
+          "install": "Récupérez le paquet d'application Flatpak directement depuis le catalogue officiel Flathub. Suivez les consignes de la page du dépôt pour finaliser la mise en place.",
+          "limitations": "Nécessite un environnement de bureau compatible avec le format Flatpak. Les détails sur la compatibilité matérielle exacte ne sont pas fournis."
+        },
+        "ar": {
+          "title": "تحميل Mimiri Notes ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب Mimiri Notes بأمان عبر Flathub. تعرف على التشفير من End-to-End ومزامنة الأجهزة وقيود المصدر المفتوح.",
+          "keyword": "Mimiri Notes سطح المكتب",
+          "summary": "Mimiri Notes هو برنامج مفكرة مكتبي آمن ومفتوح المصدر لل ملاحظات السرية وبيانات الاعتماد والبيانات الحساسة. يوفّر تشفيراً شاملاً باستخدام AES-GCM-256 مع مزامنة في الوقت الفعلي عبر الأجهزة. يتضمن التطبيق تنظيم تسلسلي، وإخفاء كلمات المرور، وذاكرة تخزين مؤقت مشفرة محلية للوصول دون اتصال بالإنترنت.",
+          "benefits": "يحمي البيانات السرية من خلال التشفير من جانب العميل والقفل التلقائي قبل الإرسال. يضمن أماناً شفافاً بفضل اعتماده على ترخيص الكود المفتوح GPL-2.0-only.",
+          "install": "احصل على حزمة تطبيق Flatpak بشكل آمن من مستودع Flathub الرسمي. اتبع إرشادات الكتالوج الرسمية لإكمال عملية التثبيت على جهازك.",
+          "limitations": "يتطلب بيئة سطح مكتب متوافقة مع تقنية Flatpak لتثبيته. لم يتم توفير متطلبات النظام التفصيلية أو جداول الإصدارات في بيانات الناشر."
+        }
+      }
     },
     {
       "id": "me.proton.Mail",
@@ -5526,9 +5762,40 @@
       "default_branch": "2_0_master"
     }
   ],
-  "published": [],
-  "failures": {},
-  "attempts": {},
+  "published": [
+    "ente",
+    "easycliproxyapi",
+    "invoice-downloader",
+    "d-j-dup-backups",
+    "file-shows",
+    "collabora-office",
+    "lumo",
+    "mimiri-notes"
+  ],
+  "failures": {
+    "mangodisk": "No available Gemini Flash-Lite model completed generation; check status, quota or account access",
+    "syncthing-macos": "No verified app logo in publisher README or repository",
+    "simplenote-electron": "No verified app logo in publisher README or repository",
+    "slackdump": "No verified app logo in publisher README or repository",
+    "newt": "No verified app logo in publisher README or repository",
+    "patina": "No verified app logo in publisher README or repository"
+  },
+  "attempts": {
+    "ente": 1,
+    "mangodisk": 1,
+    "easycliproxyapi": 1,
+    "syncthing-macos": 1,
+    "simplenote-electron": 1,
+    "slackdump": 1,
+    "newt": 1,
+    "patina": 1,
+    "invoice-downloader": 1,
+    "d-j-dup-backups": 1,
+    "file-shows": 1,
+    "collabora-office": 1,
+    "lumo": 1,
+    "mimiri-notes": 1
+  },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 40,
