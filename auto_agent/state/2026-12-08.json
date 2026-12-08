@@ -3372,7 +3372,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/io/github/totoshko88.RustConn/125c4d4bc5733435eb01e2b3e82e0c40/icons/128x128/io.github.totoshko88.RustConn.png",
-      "source_readme": "Manage remote connections RustConn is a modern connection manager for Linux. Manage SSH, SFTP, RDP, VNC, SPICE, MOSH,\n      Telnet, Serial, WinRM, Web, Kubernetes, and Zero Trust connections from a single application. Terminals,\n      RDP and VNC sessions open inside the window. Web pages open there too in packages built with the\n      embedded browser, and in your web browser otherwise. SPICE sessions open in an external viewer\n      (remote-viewer). Some features use other command-line tools, such as a cloud provider's CLI for\n      Zero Trust connections or a password manager's client. Organize connections into groups and tags, split terminals side by side, automate tasks with\n      expect rules, session scripts and command snippets, and synchronize configurations across devices\n      via Cloud Sync. Import from Remmina, Asbru-CM, MobaXterm, PuTTY, mRemoteNG, Remote Desktop Manager,\n      Royal TS, SSH config, Ansible inventory, CSV, RDP and Virt-Viewer files, or libvirt. SSH, MOSH, Telnet, Serial, and Kubernetes terminals with scrollbar and font zoom Embedded RDP and VNC sessions with external client fallback, and SPICE through remote-viewer Zero Trust tunnels: AWS SSM, GCP IAP, Azure Bastion, Cloudflare, Teleport, Tailscale, and\n        more Cloud Sync via shared directories (Google Drive, Syncthing, Nextcloud, Dropbox) Tab Overview, Tab Pinning, Split View, and cluster commands for managing many sessions Credential storage via KeePassXC, the system keyring (GNOME Keyring, KDE Wallet), Bitwarden,\n        1Password, Proton Pass, Passbolt, Pass, or an encrypted file SFTP in your file manager or in Midnight Commander, and remote host monitoring Web connections, with an optional SOCKS5 proxy or SSH tunnel WinRM sessions, and Run Local Script to run a script from your computer on several SSH and\n        WinRM hosts Session recording, text highlighting, Wake-on-LAN, and custom terminal themes"
+      "source_readme": "Manage remote connections RustConn is a modern connection manager for Linux. Manage SSH, SFTP, RDP, VNC, SPICE, MOSH,\n      Telnet, Serial, WinRM, Web, Kubernetes, and Zero Trust connections from a single application. Terminals,\n      RDP and VNC sessions open inside the window. Web pages open there too in packages built with the\n      embedded browser, and in your web browser otherwise. SPICE sessions open in an external viewer\n      (remote-viewer). Some features use other command-line tools, such as a cloud provider's CLI for\n      Zero Trust connections or a password manager's client. Organize connections into groups and tags, split terminals side by side, automate tasks with\n      expect rules, session scripts and command snippets, and synchronize configurations across devices\n      via Cloud Sync. Import from Remmina, Asbru-CM, MobaXterm, PuTTY, mRemoteNG, Remote Desktop Manager,\n      Royal TS, SSH config, Ansible inventory, CSV, RDP and Virt-Viewer files, or libvirt. SSH, MOSH, Telnet, Serial, and Kubernetes terminals with scrollbar and font zoom Embedded RDP and VNC sessions with external client fallback, and SPICE through remote-viewer Zero Trust tunnels: AWS SSM, GCP IAP, Azure Bastion, Cloudflare, Teleport, Tailscale, and\n        more Cloud Sync via shared directories (Google Drive, Syncthing, Nextcloud, Dropbox) Tab Overview, Tab Pinning, Split View, and cluster commands for managing many sessions Credential storage via KeePassXC, the system keyring (GNOME Keyring, KDE Wallet), Bitwarden,\n        1Password, Proton Pass, Passbolt, Pass, or an encrypted file SFTP in your file manager or in Midnight Commander, and remote host monitoring Web connections, with an optional SOCKS5 proxy or SSH tunnel WinRM sessions, and Run Local Script to run a script from your computer on several SSH and\n        WinRM hosts Session recording, text highlighting, Wake-on-LAN, and custom terminal themes",
+      "copy": {
+        "en": {
+          "title": "RustConn Download & Desktop Guide | NEXDO",
+          "meta_description": "Download RustConn for Linux desktops to manage SSH, SFTP, RDP, VNC, and cloud connections from a single interface. Get official installation steps.",
+          "keyword": "RustConn Linux connection manager",
+          "summary": "RustConn is a connection manager for Linux that handles SSH, SFTP, RDP, VNC, SPICE, MOSH, Telnet, Serial, WinRM, Web, Kubernetes, and Zero Trust connections. It allows users to organize sessions into groups, split terminals side by side, and automate tasks using expect rules, scripts, and command snippets. Configurations can be synchronized across devices using shared cloud directories.",
+          "benefits": "Organize multiple remote sessions with tab overview, pinning, split view, and cluster commands. Integrate credential storage with external tools like KeePassXC, system keyrings, and password managers.",
+          "install": "Download the Flatpak application package from the official Flathub repository page. Install the package on your compatible Linux desktop environment using your system package manager or terminal.",
+          "limitations": "Some features rely on external command-line tools or client applications, such as remote-viewer for SPICE sessions or separate CLI utilities for Zero Trust connections."
+        },
+        "fr": {
+          "title": "Télécharger RustConn : Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez RustConn pour Linux afin de gérer vos connexions SSH, SFTP, RDP, VNC et cloud depuis une interface unique. Consultez les étapes.",
+          "keyword": "gestionnaire de connexions RustConn Linux",
+          "summary": "RustConn est un gestionnaire de connexions pour Linux prenant en charge les protocoles SSH, SFTP, RDP, VNC, SPICE, MOSH, Telnet, Serial, WinRM, Web, Kubernetes et Zero Trust. Il permet d'organiser les sessions en groupes, de diviser les terminaux et d'automatiser des tâches via des scripts. Les configurations peuvent être synchronisées entre appareils à l'aide de dossiers cloud partagés.",
+          "benefits": "Gérez de nombreuses sessions grâce à la vue en onglets, l'affichage fractionné et les commandes de cluster. Stockez vos identifiants en toute sécurité via des gestionnaires de mots de passe compatibles ou le trousseau système.",
+          "install": "Téléchargez le paquet de l'application Flatpak depuis le catalogue officiel Flathub. Installez le logiciel sur votre bureau Linux en suivant les instructions de votre gestionnaire.",
+          "limitations": "Certaines fonctionnalités nécessitent des outils en ligne de commande externes, comme remote-viewer pour les sessions SPICE ou des utilitaires cloud spécifiques."
+        },
+        "ar": {
+          "title": "تنزيل RustConn ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج RustConn لنظام لينكس لإدارة اتصالات SSH و SFTP و RDP و VNC من واجهة واحدة. تعرف على خطوات التثبيت الرسمية.",
+          "keyword": "إدارة الاتصالات RustConn لينكس",
+          "summary": "برنامج RustConn هو مدير اتصالات لنظام لينكس يدير اتصالات SSH و SFTP و RDP و VNC و SPICE و MOSH و Telnet و Serial و WinRM والويب و Kubernetes و Zero Trust. يتيح للمستخدمين تنظيم الجلسات في مجموعات، وتقسيم المحطات طرفاً بطرف، وأتمتة المهام باستخدام القواعد والبرامج النصية. يمكن مزامنة الإعدادات عبر الأجهزة باستخدام مجلّفات السحابة المشتركة.",
+          "benefits": "تنظيم الجلسات المتعددة باستخدام نظرة عامة على علامات التبويب والعرض المقسم والأوامر المجمعة. تخزين بيانات الاعتماد عبر مدير كلمات المرور أو حلقة المفاتيح الخاصة بالنظام.",
+          "install": "قم بتنزيل حزمة تطبيق Flatpak من مستودع Flathub الرسمي. ثبت التطبيق على بيئة سطح مكتب لينكس المتوافقة باستخدام مدير الحزم أو الطرفية.",
+          "limitations": "تعتمد بعض الميزات على أدوات سطر الأوامر الخارجية أو تطبيقات العميل الأخرى، مثل برنامج remote-viewer لجلسات SPICE."
+        }
+      }
     },
     {
       "id": "com.netxms.NetXMSClient61",
@@ -3399,7 +3428,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/com/netxms/NetXMSClient61/8fffcae076c30b9eb3f1e437c8edaabb/icons/128x128/com.netxms.NetXMSClient61.png",
-      "source_readme": "Control your network monitoring This app is a desktop client for accessing NetXMS v6.1.x server. NetXMS is an enterprise grade multi-platform modular open source network management and\n         monitoring system. It provides comprehensive event management, performance monitoring, alerting, reporting and\n         graphing for all layers of IT infrastructure — from network devices to business application\n         layer. Having been designed with flexibility and scalability in mind, NetXMS features a wide range\n         of supported platforms. It is licensed under the GNU General Public License version 2 as published by the Free\n         Software Foundation."
+      "source_readme": "Control your network monitoring This app is a desktop client for accessing NetXMS v6.1.x server. NetXMS is an enterprise grade multi-platform modular open source network management and\n         monitoring system. It provides comprehensive event management, performance monitoring, alerting, reporting and\n         graphing for all layers of IT infrastructure — from network devices to business application\n         layer. Having been designed with flexibility and scalability in mind, NetXMS features a wide range\n         of supported platforms. It is licensed under the GNU General Public License version 2 as published by the Free\n         Software Foundation.",
+      "copy": {
+        "en": {
+          "title": "NetXMS 6.1 Download & Desktop Guide | NEXDO",
+          "meta_description": "Download NetXMS 6.1 desktop client to connect with NetXMS v6.1.x servers. Manage enterprise network monitoring via Flathub.",
+          "keyword": "NetXMS 6.1 desktop client",
+          "summary": "NetXMS 6.1 is a desktop client designed for accessing NetXMS v6.1.x servers to help control and manage enterprise network monitoring. It connects to the multi-platform open-source network management system to handle event management, performance monitoring, alerting, reporting, and graphing. The application covers IT infrastructure layers ranging from network devices to the business application layer.",
+          "benefits": "Provides access to enterprise-grade event management, performance monitoring, alerting, reporting, and graphing across IT infrastructure layers. Built with flexibility and scalability to monitor everything from network devices to business applications.",
+          "install": "Obtain the Flatpak application package directly from the official Flathub repository. Follow the platform instructions provided on Flathub to complete the installation on compatible systems.",
+          "limitations": "Requires a running NetXMS v6.1.x server to function as it only acts as a desktop client. Specific system requirements, release dates, and license pricing details beyond the GPL-2.0-only terms are unknown from the provided data."
+        },
+        "fr": {
+          "title": "Télécharger NetXMS 6.1 - Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez le client de bureau NetXMS 6.1 pour vous connecter aux serveurs NetXMS v6.1.x et superviser votre réseau via Flathub.",
+          "keyword": "client bureau NetXMS 6.1",
+          "summary": "NetXMS 6.1 est un client de bureau conçu pour accéder aux serveurs NetXMS v6.1.x et contrôler la supervision de votre réseau. Il se connecte au système open-source de gestion et de surveillance pour gérer les événements, les performances, les alertes, les rapports et les graphiques. L'application prend en charge l'infrastructure informatique, des équipements réseau jusqu'à la couche des applications métier.",
+          "benefits": "Offre des outils complets de gestion des événements, de suivi des performances, d'alertes, de rapports et de graphiques. Conçu avec flexibilité et évolutivité pour couvrir l'ensemble des couches de l'infrastructure informatique.",
+          "install": "Récupérez le paquet d'application Flatpak directement depuis le dépôt officiel Flathub. Suivez les instructions indiquées sur Flathub pour finaliser l'installation sur votre système compatible.",
+          "limitations": "Nécessite un serveur NetXMS v6.1.x actif pour fonctionner car il s'agit d'un client distant. Les exigences système précises, les dates de sortie et les détails tarifaires au-delà de la licence GPL-2.0 ne sont pas fournis."
+        },
+        "ar": {
+          "title": "تحميل NetXMS 6.1 ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل عميل سطح المكتب NetXMS 6.1 للاتصال بخوادم NetXMS v6.1.x والتحكم في مراقبة الشبكة عبر متجر Flathub.",
+          "keyword": "عميل سطح المكتب NetXMS 6.1",
+          "summary": "برنامج NetXMS 6.1 هو عميل سطح مكتب مخصص للوصول إلى خوادم NetXMS v6.1.x والتحكم في مراقبة الشبكات الخاصة بك. يتصل بنظام إدارة ومراقبة الشبكات مفتوح المصدر للتعامل مع إدارة الأحداث، مراقبة الأداء، التنبيهات، التقارير، والرسوم البيانية. يغطي التطبيق طبقات البنية التحتية لتكنولوجيا المعلومات من أجهزة الشبكة وحتى طبقة تطبيقات الأعمال.",
+          "benefits": "يوفر إمكانية الوصول إلى إدارة الأحداث الشاملة، ومراقبة الأداء، والتنبيهات، والتقارير عبر طبقات البنية التحتية. مصمم بمرونة وقابلية للتوسع لمراقبة الأجهزة وتطبيقات الأعمال بكفاءة.",
+          "install": "احصل على حزمة تطبيق Flatpak مباشرة من مستودع Flathub الرسمي. اتبع الإرشادات المقدمة على المنصة لإكمال التثبيت على الأجهزة المتوافقة.",
+          "limitations": "يتطلب وجود خادم NetXMS v6.1.x قيد التشغيل لأنه يعمل كعميل سطح مكتب فقط. متطلبات النظام الدقيقة وتفاصيل الإصدار غير متوفرة في البيانات المقدمة باستثناء ترخيص GPL-2.0."
+        }
+      }
     },
     {
       "id": "com.netxms.NetXMSClient60",
@@ -3426,7 +3484,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/com/netxms/NetXMSClient60/14c53e92fcc9793669e8c23ef8f0621d/icons/128x128/com.netxms.NetXMSClient60.png",
-      "source_readme": "Control your network monitoring This app is a desktop client for accessing NetXMS v6.0.x server. NetXMS is an enterprise grade multi-platform modular open source network management and\n         monitoring system. It provides comprehensive event management, performance monitoring, alerting, reporting and\n         graphing for all layers of IT infrastructure — from network devices to business application\n         layer. Having been designed with flexibility and scalability in mind, NetXMS features a wide range\n         of supported platforms. It is licensed under the GNU General Public License version 2 as published by the Free\n         Software Foundation."
+      "source_readme": "Control your network monitoring This app is a desktop client for accessing NetXMS v6.0.x server. NetXMS is an enterprise grade multi-platform modular open source network management and\n         monitoring system. It provides comprehensive event management, performance monitoring, alerting, reporting and\n         graphing for all layers of IT infrastructure — from network devices to business application\n         layer. Having been designed with flexibility and scalability in mind, NetXMS features a wide range\n         of supported platforms. It is licensed under the GNU General Public License version 2 as published by the Free\n         Software Foundation.",
+      "copy": {
+        "en": {
+          "title": "NetXMS 6.0 Download & Desktop Guide | NEXDO",
+          "meta_description": "Download NetXMS 6.0 desktop client for network monitoring. Get secure installation steps and official source details for this open-source tool.",
+          "keyword": "NetXMS 6.0 desktop client",
+          "summary": "NetXMS 6.0 is a desktop client designed to access the NetXMS v6.0.x network management and monitoring server. It helps administrators oversee enterprise IT infrastructure layers, ranging from basic network devices to complex business application layers. The software offers multi-platform modular open-source capabilities under the GPL-2.0-only license.",
+          "benefits": "Provides comprehensive event management, performance monitoring, alerting, reporting, and graphing for IT environments. Features a flexible and scalable architecture designed to support a wide range of operational platforms.",
+          "install": "Obtain the Flatpak application package directly from the official Flathub repository link. Follow the standard Flatpak installation method provided on the official source page to set up the client.",
+          "limitations": "Requires access to a compatible NetXMS v6.0.x server instance to function properly. Specific hardware performance benchmarks and release dates are not provided in the publisher documentation."
+        },
+        "fr": {
+          "title": "Télécharger NetXMS 6.0 : Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez le client de bureau NetXMS 6.0 pour la supervision réseau. Consultez les étapes d'installation et les sources officielles.",
+          "keyword": "client de bureau NetXMS 6.0",
+          "summary": "NetXMS 6.0 est un client de bureau destiné à se connecter au serveur de gestion et de surveillance réseau NetXMS v6.0.x. Il permet aux administrateurs de contrôler les infrastructures informatiques, des équipements réseau jusqu'à la couche applicative. Ce système open source modulaire et multiplateforme est distribué sous licence GPL-2.0-only.",
+          "benefits": "Offre une gestion complète des événements, une surveillance des performances, des alertes, des rapports et des graphiques. Conçu avec une architecture flexible et évolutive pour s'adapter à diverses plateformes informatiques.",
+          "install": "Téléchargez le paquet de l'application Flatpak directement depuis le lien du dépôt officiel Flathub. Suivez la procédure d'installation standard indiquée sur la page de la source officielle.",
+          "limitations": "Nécessite l'accès à un serveur NetXMS v6.0.x compatible pour fonctionner correctement. Les configurations matérielles requises et les dates de publication exactes ne sont pas spécifiées."
+        },
+        "ar": {
+          "title": "تنزيل NetXMS 6.0 ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل العميل المكتبي NetXMS 6.0 لمراقبة الشبكات. تعرف على خطوات التثبيت الآمنة وتفاصيل المصدر الرسمي.",
+          "keyword": "عميل سطح المكتب NetXMS 6.0",
+          "summary": "برنامج NetXMS 6.0 هو عميل سطح مكتب للوصول إلى خادم إدارة ومراقبة الشبكات NetXMS v6.0.x. يساعد في الإشراف على طبقات البنية الأساسية لتكنولوجيا المعلومات، بدءاً من أجهزة الشبكة وحتى طبقة تطبيقات الأعمال. يأتي النظام كبرمجية مفتوحة المصدر مرخصة بموجب رخصة GNU General Public License v2.",
+          "benefits": "يوفر إدارة شاملة للأحداث ومراقبة الأداء والتنبيهات والتقارير والرسوم البيانية لبيئات تكنولوجيا المعلومات. يمتاز بتصميم مرن وقابل للتطوير لدعم نطاق واسع من المنصات التشغيلية.",
+          "install": "احصل على حزمة تطبيق Flatpak مباشرة من رابط مستودع Flathub الرسمي. اتبع خطوات التثبيت القياسية المذكورة في صفحة المصدر الرسمية لإعداد البرنامج.",
+          "limitations": "يتطلب الاتصال بخادم NetXMS v6.0.x متوافق لكي يعمل بشكل صحيح. لم تتوفر مقاييس الأداء المحددة أو تواريخ الإصدار في مستندات الناشر الرسمية."
+        }
+      }
     },
     {
       "id": "com.netxms.NetXMSClient51",
@@ -3453,7 +3540,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/com/netxms/NetXMSClient51/33b34d26010742c3c9bd46011400c989/icons/128x128/com.netxms.NetXMSClient51.png",
-      "source_readme": "Control your network monitoring This app is a desktop client for accessing NetXMS v5.1.x server. NetXMS is an enterprise grade multi-platform modular open source network management and\n         monitoring system. It provides comprehensive event management, performance monitoring, alerting, reporting and\n         graphing for all layers of IT infrastructure — from network devices to business application\n         layer. Having been designed with flexibility and scalability in mind, NetXMS features a wide range\n         of supported platforms. It is licensed under the GNU General Public License version 2 as published by the Free\n         Software Foundation."
+      "source_readme": "Control your network monitoring This app is a desktop client for accessing NetXMS v5.1.x server. NetXMS is an enterprise grade multi-platform modular open source network management and\n         monitoring system. It provides comprehensive event management, performance monitoring, alerting, reporting and\n         graphing for all layers of IT infrastructure — from network devices to business application\n         layer. Having been designed with flexibility and scalability in mind, NetXMS features a wide range\n         of supported platforms. It is licensed under the GNU General Public License version 2 as published by the Free\n         Software Foundation.",
+      "copy": {
+        "en": {
+          "title": "NetXMS 5.1 Download & Desktop Guide | NEXDO",
+          "meta_description": "Download NetXMS 5.1 desktop client to connect with NetXMS v5.1.x servers. Manage IT infrastructure monitoring via Flathub.",
+          "keyword": "NetXMS 5.1 desktop client",
+          "summary": "NetXMS 5.1 is a desktop client designed for accessing NetXMS v5.1.x servers to help control network monitoring. It functions as part of an enterprise-grade, multi-platform modular open-source network management and monitoring system. The software delivers event management, performance monitoring, alerting, reporting, and graphing across IT infrastructure layers.",
+          "benefits": "Provides administrative access for monitoring network devices and business application layers. Features scalability and flexibility for handling multi-platform environments.",
+          "install": "Download the software as a Flatpak application directly from the official Flathub repository. Ensure your desktop environment supports Flatpak packages before proceeding with installation.",
+          "limitations": "Requires a running NetXMS v5.1.x server to function. Distributed under the GNU General Public License version 2."
+        },
+        "fr": {
+          "title": "Télécharger NetXMS 5.1 : Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez le client de bureau NetXMS 5.1 pour vous connecter aux serveurs NetXMS v5.1.x. Gérez la surveillance depuis Flathub.",
+          "keyword": "client de bureau NetXMS 5.1",
+          "summary": "NetXMS 5.1 est un client de bureau conçu pour accéder aux serveurs NetXMS v5.1.x et contrôler la surveillance réseau. Il s'intègre à un système ouvert, modulaire et multiplateforme de gestion et de surveillance des réseaux. L'application prend en charge la gestion des événements, le suivi des performances, les alertes, les rapports et les graphiques.",
+          "benefits": "Permet de superviser l'ensemble de l'infrastructure IT, des équipements réseau jusqu'à la couche applicative. Conçu pour offrir flexibilité et évolutivité dans le suivi technique.",
+          "install": "Installez l'application sous forme de paquet Flatpak en utilisant le dépôt officiel Flathub. Vérifiez la compatibilité de votre système avec le format Flatpak.",
+          "limitations": "Nécessite un serveur NetXMS v5.1.x fonctionnel pour opérer. Distribué sous licence GNU General Public License version 2."
+        },
+        "ar": {
+          "title": "تنزيل NetXMS 5.1 ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل عميل سطح المكتب NetXMS 5.1 للاتصال بخوادم NetXMS v5.1.x. إدارة مراقبة الشبكة عبر متجر Flathub.",
+          "keyword": "عميل سطح المكتب NetXMS 5.1",
+          "summary": "تطبيق NetXMS 5.1 هو عميل سطح مكتب مخصص للوصول إلى خوادم NetXMS الإصدار 5.1.x والتحكم في مراقبة الشبكة. يعمل كجزء من نظام مفتوح المصدر ومتعدد المنصات لإدارة ومراقبة الشبكات. يوفر إدارة شاملة للأحداث، ومراقبة الأداء، والتنبيهات، والتقارير عبر طبقات البنية التحتية لتكنولوجيا المعلومات.",
+          "benefits": "يوفر واجهة للتحكم في مراقبة أجهزة الشبكة وطبقات تطبيقات الأعمال. صُمم بميزات المرونة والقابلية للتوسع لتلائم البيئات المختلفة.",
+          "install": "قم بتنزيل البرنامج كحطبيق Flatpak مباشرة من مستودع Flathub الرسمي. تأكد من إعداد بيئة سطح المكتب لدعم حزم Flatpak قبل التثبيت.",
+          "limitations": "يتطلب وجود خادم NetXMS v5.1.x يعمل لكي يتصل به. مرخص بموجب رخصة جنو العمومية الإصدار 2."
+        }
+      }
     },
     {
       "id": "com.netxms.NetXMSClient50",
@@ -3480,7 +3596,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/com/netxms/NetXMSClient50/80474f8c600eb8b6b63d94fb34b0e373/icons/128x128/com.netxms.NetXMSClient50.png",
-      "source_readme": "Control your network monitoring This app is a desktop client for accessing NetXMS v5.0.x server. NetXMS is an enterprise grade multi-platform modular open source network management and\n         monitoring system. It provides comprehensive event management, performance monitoring, alerting, reporting and\n         graphing for all layers of IT infrastructure — from network devices to business application\n         layer. Having been designed with flexibility and scalability in mind, NetXMS features a wide range\n         of supported platforms. It is licensed under the GNU General Public License version 2 as published by the Free\n         Software Foundation."
+      "source_readme": "Control your network monitoring This app is a desktop client for accessing NetXMS v5.0.x server. NetXMS is an enterprise grade multi-platform modular open source network management and\n         monitoring system. It provides comprehensive event management, performance monitoring, alerting, reporting and\n         graphing for all layers of IT infrastructure — from network devices to business application\n         layer. Having been designed with flexibility and scalability in mind, NetXMS features a wide range\n         of supported platforms. It is licensed under the GNU General Public License version 2 as published by the Free\n         Software Foundation.",
+      "copy": {
+        "en": {
+          "title": "NetXMS 5.0 Download & Desktop Guide | NEXDO",
+          "meta_description": "Download NetXMS 5.0 desktop client for network monitoring. Access enterprise open source management tools safely from the official Flathub repository.",
+          "keyword": "NetXMS 5.0 desktop client",
+          "summary": "NetXMS 5.0 functions as a desktop client designed to access NetXMS v5.0.x network management and monitoring servers. It provides enterprise-grade infrastructure observation capabilities including event management, performance tracking, alerting, reporting, and graphing across IT layers. The software operates under the GNU General Public License version 2.",
+          "benefits": "Enables remote control of enterprise network monitoring servers from a unified desktop interface. Supports comprehensive infrastructure observation ranging from network devices to business applications.",
+          "install": "Obtain the application package as a Flatpak application. Download the software directly from the official Flathub repository page.",
+          "limitations": "Requires a running NetXMS v5.0.x server instance to function. Specific device compatibility details and hardware benchmarks are not provided by the publisher."
+        },
+        "fr": {
+          "title": "Télécharger NetXMS 5.0 : Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez le client de bureau NetXMS 5.0 pour la supervision réseau. Gérez votre infrastructure open source depuis le dépôt officiel Flathub.",
+          "keyword": "client de bureau NetXMS 5.0",
+          "summary": "NetXMS 5.0 est un client de bureau conçu pour se connecter aux serveurs de gestion et de surveillance réseau NetXMS v5.0.x. Il offre des fonctionnalités d'observation d'infrastructure de niveau entreprise, incluant la gestion des événements, le suivi des performances et l'établissement de rapports. Le logiciel est distribué sous la licence publique générale GNU version 2.",
+          "benefits": "Permet de contrôler à distance les serveurs de surveillance de réseau d'entreprise depuis une interface unifiée. Offre une surveillance complète de l'infrastructure informatique, des équipements réseau aux applications.",
+          "install": "Récupérez le paquet logiciel sous forme d'application Flatpak. Installez le programme en suivant les indications de la page du dépôt officiel Flathub.",
+          "limitations": "Nécessite une instance de serveur NetXMS v5.0.x opérationnelle pour fonctionner. Les détails de compatibilité matérielle ne sont pas spécifiés par l'éditeur."
+        },
+        "ar": {
+          "title": "تحميل برنامج NetXMS 5.0 الدليل | NEXDO",
+          "meta_description": "قم بتنزيل عميل سطح المكتب NetXMS 5.0 لمراقبة الشبكات. إدارة البنية التحتية مفتوحة المصدر بأمان من مستودع Flathub الرسمي.",
+          "keyword": "عميل سطح المكتب NetXMS 5.0",
+          "summary": "يُعد NetXMS 5.0 عميل سطح مكتب مخصصاً للوصول إلى خوادم إدارة ومراقبة الشبكات NetXMS الإصدار v5.0.x. يوفر النظام إمكانات شاملة لمراقبة البنية التحتية للمؤسسات تشمل إدارة الأحداث، وتتبع الأداء، والتنبيه، وإعداد التقارير. البرنامج مرخص بموجب رخصة جنو العمومية الإصدار 2.",
+          "benefits": "يمكن المستخدمين من التحكم عن بعد في خوادم مراقبة شبكات المؤسسات من واجهة سطح مكتب موحدة. يوفر أدوات مراقبة شاملة تغطي أجهزة الشبكة وحتى طبقة تطبيقات الأعمال.",
+          "install": "احصل على حزمة التطبيق في صورة تطبيق Flatpak. قم بتنزيل البرنامج مباشرة من صفحة مستودع Flathub الرسمي.",
+          "limitations": "يتطلب وجود خادم NetXMS v5.0.x قيد التشغيل لكي يعمل البرنامج. تفاصيل توافق الأجهزة محددة ولا توجد معلومات إضافية من الناشر."
+        }
+      }
     },
     {
       "id": "gay.brie.CheesePaper",
@@ -3507,7 +3652,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/gay/brie/CheesePaper/5c861688e0105f9f1eda972236442316/icons/128x128/gay.brie.CheesePaper.png",
-      "source_readme": "Organized writing in sections Cheese Paper is a text editor for writing long form prose, particularly fiction. Projects are broken down into scenes which each have notes and summaries, and can be moved around independently. Features: See your notes as you write: jot down something for later, plan our where a scene will go before writing it, or summarize a scene to help organize your story Fill out notes in the editor: Dedicated documents for characters and information about the world Syncing support: delete files, move them, or add new ones. Cheese Paper will automatically process it, no restart required Simple files: the file format is specifically designed to be simple enough to edit on a phone. Sync to another device and access your project at all times Themes: Use supplied dark and light themes, or create your own Outline Export: Produce a single file outline containing your notes (but not story prose) which can easily be shared Story Export: Combine all of the scenes into a single markdown file that can easily be transformed into a wide variety of formats, including epub, docx, html, or pdf (with programs such as Pandoc) Randomize your theme: text too readable? Colors too pleasant? Not enough whimsy? Randomize every single color with no coordination, no consistency, and no concern for contrast (to the horror of everyone around you) The underlying text is all Markdown, so the file format is simple. Metadata is added to the underlying format in a TOML header, also simple and easy to edit. Any files created outside the editor are automatically read in and processed like any other files, even if some or all of the metadata is missing. It is entirely possible to create, edit, move, and delete files from another text editor, even your phone. Cheese Paper also plays nicely with syncing programs - if you sync the files on disk, it will happily load them."
+      "source_readme": "Organized writing in sections Cheese Paper is a text editor for writing long form prose, particularly fiction. Projects are broken down into scenes which each have notes and summaries, and can be moved around independently. Features: See your notes as you write: jot down something for later, plan our where a scene will go before writing it, or summarize a scene to help organize your story Fill out notes in the editor: Dedicated documents for characters and information about the world Syncing support: delete files, move them, or add new ones. Cheese Paper will automatically process it, no restart required Simple files: the file format is specifically designed to be simple enough to edit on a phone. Sync to another device and access your project at all times Themes: Use supplied dark and light themes, or create your own Outline Export: Produce a single file outline containing your notes (but not story prose) which can easily be shared Story Export: Combine all of the scenes into a single markdown file that can easily be transformed into a wide variety of formats, including epub, docx, html, or pdf (with programs such as Pandoc) Randomize your theme: text too readable? Colors too pleasant? Not enough whimsy? Randomize every single color with no coordination, no consistency, and no concern for contrast (to the horror of everyone around you) The underlying text is all Markdown, so the file format is simple. Metadata is added to the underlying format in a TOML header, also simple and easy to edit. Any files created outside the editor are automatically read in and processed like any other files, even if some or all of the metadata is missing. It is entirely possible to create, edit, move, and delete files from another text editor, even your phone. Cheese Paper also plays nicely with syncing programs - if you sync the files on disk, it will happily load them.",
+      "copy": {
+        "en": {
+          "title": "Cheese Paper Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Cheese Paper desktop software to organize long-form prose and fiction writing into scenes with Markdown, TOML headers, and file syncing support.",
+          "keyword": "Cheese Paper desktop",
+          "summary": "Cheese Paper is a creative text editor designed for long-form prose and fiction writing, allowing users to organize projects into distinct scenes with independent notes and summaries. The underlying file format uses simple Markdown with TOML headers, supporting external edits and automatic synchronization without requiring application restarts. Users can export projects into a single Markdown file for conversion via external programs like Pandoc or generate outline-only summary files.",
+          "benefits": "Includes dedicated documents for managing characters and world-building information alongside your prose. Features dark and light themes, outline and story export options, and automatic file syncing capabilities.",
+          "install": "Download the Flatpak application package directly from the official Flathub repository page. Follow standard Flatpak installation steps on your Linux desktop environment to complete setup.",
+          "limitations": "The random theme generator creates uncoordinated and whimsical color schemes with no regard for contrast. Requires external tools like Pandoc to convert exported Markdown files into formats such as epub, docx, html, or pdf."
+        },
+        "fr": {
+          "title": "Télécharger Cheese Paper et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez le logiciel de bureau Cheese Paper pour organiser l'écriture de prose longue et de fiction en scènes avec Markdown, TOML et synchronisation.",
+          "keyword": "Cheese Paper bureau",
+          "summary": "Cheese Paper est un éditeur de texte créatif conçu pour la prose et la fiction au format long, permettant d'organiser les projets en scènes distinctes dotées de notes et de résumés indépendants. Le format de fichier sous-jacent utilise du Markdown simple avec des en-têtes TOML, prenant en charge les modifications externes et la synchronisation automatique. Les utilisateurs peuvent exporter les projets dans un fichier Markdown unique pour les convertir via des programmes externes ou générer des plans.",
+          "benefits": "Comprend des documents dédiés pour gérer les personnages et les informations sur l'univers en paralèlle de votre texte. Offre des thèmes sombres et clairs, des options d'exportation de plans et de récits, ainsi qu'une synchronisation automatique des fichiers.",
+          "install": "Téléchargez le paquet d'application Flatpak directement depuis la page du dépôt officiel Flathub. Suivez les étapes d'installation standard de Flatpak sur votre environnement de bureau Linux.",
+          "limitations": "Le générateur de thèmes aléatoires crée des combinaisons de couleurs non coordonnées sans se soucier du contraste. Nécessite des outils externes tels que Pandoc pour convertir les fichiers Markdown exportés vers des formats comme epub, docx, html ou pdf."
+        },
+        "ar": {
+          "title": "تحميل برنامج Cheese Paper ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب Cheese Paper لتنظيم كتابة النثر الطويل والقصص في مشاهد باستخدام Markdown ورؤوس TOML ودعم المزامنة.",
+          "keyword": "Cheese Paper سطح المكتب",
+          "summary": "برنامج Cheese Paper هو محرر نصي إبداعي مخصص كتابة النثر الطويل والقصص الخيالية، مما يتيح للمستخدمين تقسيم المشاريع إلى مشاهد تحتوي على ملاحظات وملخصات مستقلة. يعتمد تنسيق الملفات الأساسي على لغة Markdown البسيطة مع رؤوس TOML، مما يدعم التعديلات الخارجية والمزامنة التلقائية دون الحاجة لإعادة تشغيل التطبيق. يمكن للمستخدمين تصدير المشاريع إلى ملف Markdown واحد لتحويله عبر برامج خارجية أو إنتاج ملفات مخطط تفصيلي.",
+          "benefits": "يتضمن مستندات مخصصة لإدارة الشخصيات والمعلومات حول العالم بجانب النصوص الخاصة بك. يوفر ثيمات داكنة وفاتحة، وخيارات تصدير للمخططات والقصص، وقدرات مزامنة تلقائية للملفات.",
+          "install": "قم بتنزيل حزمة تطبيق Flatpak مباشرة من صفحة مستودع Flathub الرسمي. اتبع خطوات تثبيت Flatpak القياسية على بيئة سطح مكتب لينكس الخاصة بك لإكمال الإعداد.",
+          "limitations": "منشئ الثيمات العشوائية ينشئ نظام ألوان غير متناسق ودون مراعاة للتباين. يتطلب أدوات خارجية مثل Pandoc لتحويل ملفات Markdown المصدرة إلى تنسيقات مثل epub أو docx أو html أو pdf."
+        }
+      }
     },
     {
       "id": "com.maxint.work",
@@ -3534,7 +3708,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/com/maxint/work/9421972b4f344dc6b824be76bc9653f1/icons/128x128/com.maxint.work.png",
-      "source_readme": "Projects, chat and calls for teams Maxint Work brings your team's projects, conversations, documents and meetings into one place,\n      with AI workers that pick up tasks alongside you. Track issues, milestones and sprints in boards and lists, with filters, labels and custom\n        fields Chat in channels, threads and direct messages Write documents together in real time and keep them organized in teamspaces Meet in video calls with screen sharing and live transcription Run recruiting, leads and other business processes with workflows you define Delegate work to AI workers that create issues, write documents and report what they did A Maxint Work account is required. Sign in with your email, Google or Apple."
+      "source_readme": "Projects, chat and calls for teams Maxint Work brings your team's projects, conversations, documents and meetings into one place,\n      with AI workers that pick up tasks alongside you. Track issues, milestones and sprints in boards and lists, with filters, labels and custom\n        fields Chat in channels, threads and direct messages Write documents together in real time and keep them organized in teamspaces Meet in video calls with screen sharing and live transcription Run recruiting, leads and other business processes with workflows you define Delegate work to AI workers that create issues, write documents and report what they did A Maxint Work account is required. Sign in with your email, Google or Apple.",
+      "copy": {
+        "en": {
+          "title": "Maxint Work Download & Desktop Guide | NEXDO",
+          "meta_description": "Get Maxint Work desktop software for team projects, chat, and calls. Read the official Flatpak install steps, system license, and usage constraints.",
+          "keyword": "Maxint Work desktop",
+          "summary": "Maxint Work is a proprietary desktop application designed to centralize team projects, chat, and calls into a single workspace. It includes tools for tracking issues on boards, real-time document editing, video meetings, and integrated AI workers that handle delegated tasks. Users must have a valid Maxint Work account to sign in via email, Google, or Apple.",
+          "benefits": "Streamlines team collaboration by combining project boards, channels, and video calls with real-time document writing. Features automated workflows and AI workers to assist with tasks, issues, and reporting.",
+          "install": "Download the software as a Flatpak application from the official Flathub repository. Follow the repository guidelines to complete the setup on your compatible desktop environment.",
+          "limitations": "A proprietary Maxint Work account is required to access the application. The publisher documentation does not specify precise hardware compatibility or offline functional constraints."
+        },
+        "fr": {
+          "title": "Télécharger Maxint Work : Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez le logiciel Maxint Work pour la gestion de projets d'équipe, le chat et les appels. Consultez le guide d'installation Flathub officiel.",
+          "keyword": "Maxint Work bureau",
+          "summary": "Maxint Work est une application de bureau propriétaire conçue pour regrouper les projets d'équipe, les discussions et les appels en un seul endroit. Elle intègre des tableaux de suivi des tâches, de l'édition de documents en temps réel, des appels vidéo ainsi que des assistants IA. Un compte Maxint Work est nécessaire pour se connecter par e-mail, Google ou Apple.",
+          "benefits": "Centralise la collaboration d'équipe grâce à des tableaux de bord, des messages et des réunions vidéo. Permet d'automatiser des processus métier et de déléguer des tâches à des assistants IA.",
+          "install": "Téléchargez l'application au format Flatpak depuis le catalogue officiel Flathub. Suivez les instructions de la source pour installer le logiciel sur votre système compatible.",
+          "limitations": "Un compte Maxint Work valide est obligatoire pour utiliser l'application. Les documents de l'éditeur ne précisent pas les configurations matérielles minimales requises."
+        },
+        "ar": {
+          "title": "تنزيل تطبيق Maxint Work للسطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج Maxint Work لمشاريع الفرق والدردشة والمكالمات. اقرأ خطوات التثبيت الرسمية عبر Flatpak والترخيص والقيود التقنية.",
+          "keyword": "تنزيل Maxint Work",
+          "summary": "ماكسينت وورك هو تطبيق سطح مكتب خاص يجمع مشاريع الفريق والمحادثات والمكالمات في مكان واحد مع عمال ذكاء اصطناعي. يتضمن أدوات لتتبع المشكلات واللوحات، وتحرير المستندات في الوقت الفعلي، ومكالمات الفيديو، وسير العمل المعرّف. يتطلب استخدام التطبيق حساب ماكسينت وورك مسجل عبر البريد الإلكتروني أو جوجل أو أبل.",
+          "benefits": "يسهل تعاون الفريق من خلال دمج لوحات المشاريع وقنوات الدردشة والمكالمات المرئية في مساحة عمل واحدة. يوفر ميزات لتنفيذ العمليات وتفويض المهام لعناصر الذكاء الاصطناعي.",
+          "install": "قم بتنزيل البرنامج كحزمة Flatpak من مستودع Flathub الرسمي. اتبع الإرشادات الموجودة في المصدر الرسمي لإتمام التثبيت على نظام سطح المكتب الخاص بك.",
+          "limitations": "يُشترط وجود حساب مستخدم لتسجيل الدخول والاستفادة من وظائف التطبيق. لا توضح مستندات الناشر معلومات مفصلة حول متطلبات الأجهزة أو التوافق."
+        }
+      }
     },
     {
       "id": "io.github.faridjaff.StickyNotesCanvas",
@@ -3561,7 +3764,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/io/github/faridjaff.StickyNotesCanvas/580d1a8d7c20dababd8d5e92dc32eaee/icons/128x128/io.github.faridjaff.StickyNotesCanvas.png",
-      "source_readme": "Spatial sticky notes canvas for Linux Sticky Notes is a spatial canvas for organizing sticky notes into folders.\n      Pan, zoom, and drop notes wherever they feel right on an infinite workspace.\n      Link two notes together and the connection shows up as a dashed arrow on\n      the canvas. Features: Infinite pan-and-zoom canvas — your whole desk, at a glance Folders with colored badges, per-folder note counts, and a drawer that gets out of the way Three themes — Paper, Flat, and Terminal — for whatever mood the notes session is in Markdown bodies, link arrows between notes, color-coded folder badges Import notes from a photo using your own AI — snap your physical sticky notes and paste them straight onto the canvas Right-to-left language support, so notes in Arabic, Hebrew, or Persian read naturally Pinned notes that follow you into every folder Plain JSON storage you can read with cat, sync with rsync, or version with git Import and export your notes as JSON Keyboard shortcuts for the common actions, drag-and-drop for everything else What it does not do: cloud sync, real-time collaboration, push notifications,\n      or AI-generated insights. These are sticky notes."
+      "source_readme": "Spatial sticky notes canvas for Linux Sticky Notes is a spatial canvas for organizing sticky notes into folders.\n      Pan, zoom, and drop notes wherever they feel right on an infinite workspace.\n      Link two notes together and the connection shows up as a dashed arrow on\n      the canvas. Features: Infinite pan-and-zoom canvas — your whole desk, at a glance Folders with colored badges, per-folder note counts, and a drawer that gets out of the way Three themes — Paper, Flat, and Terminal — for whatever mood the notes session is in Markdown bodies, link arrows between notes, color-coded folder badges Import notes from a photo using your own AI — snap your physical sticky notes and paste them straight onto the canvas Right-to-left language support, so notes in Arabic, Hebrew, or Persian read naturally Pinned notes that follow you into every folder Plain JSON storage you can read with cat, sync with rsync, or version with git Import and export your notes as JSON Keyboard shortcuts for the common actions, drag-and-drop for everything else What it does not do: cloud sync, real-time collaboration, push notifications,\n      or AI-generated insights. These are sticky notes.",
+      "copy": {
+        "en": {
+          "title": "Sticky Notes Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Sticky Notes for Linux. Organize notes on a spatial infinite canvas with folders, Markdown, and JSON storage. Get official Flatpak installation steps.",
+          "keyword": "Sticky Notes Linux Flatpak",
+          "summary": "Sticky Notes is a spatial canvas application for Linux designed to organize notes into folders across an infinite workspace. Users can pan, zoom, link notes with dashed arrows, and apply three visual themes including Paper, Flat, and Terminal. The software stores data in plain JSON format for easy local management.",
+          "benefits": "Supports right-to-left languages such as Arabic, Hebrew, and Persian, alongside Markdown bodies and image imports. Offers pinned notes that follow users across folders and keyboard shortcuts for common actions.",
+          "install": "Obtain the Flatpak application package from the official Flathub catalog repository. Complete the setup through your desktop package manager or command line.",
+          "limitations": "The application lacks built-in cloud synchronization, real-time collaboration, push notifications, and AI-generated insights."
+        },
+        "fr": {
+          "title": "Sticky Notes Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez Sticky Notes pour Linux. Organisez vos notes sur un espace infini avec dossiers et stockage JSON. Instructions d'installation Flatpak.",
+          "keyword": "Sticky Notes Linux Flatpak",
+          "summary": "Sticky Notes est une application de canevas spatial pour Linux permettant d'organiser des notes dans des dossiers sur un espace de travail infini. Les utilisateurs peuvent naviguer, zoomer, relier des notes par des flèches et choisir parmi trois thèmes visuels. Les données sont stockées au format JSON brut pour faciliter la gestion locale.",
+          "benefits": "Prend en charge les langues s'écrivant de droite à gauche, le format Markdown et l'importation d'images. Propose des notes épinglées et des raccourcis clavier pour les actions courantes.",
+          "install": "Récupérez le paquet d'application Flatpak depuis le dépôt officiel du catalogue Flathub. Finalisez l'installation via votre gestionnaire de paquets ou la ligne de commande.",
+          "limitations": "L'application ne propose pas de synchronisation cloud native, de collaboration en temps réel, de notifications push ou d'analyses générées par IA."
+        },
+        "ar": {
+          "title": "تحميل Sticky Notes ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Sticky Notes لنظام لينكس. نظم ملاحظاتك على مساحة عمل فضائية مع مجلدات وتخزين JSON. احصل على خطوات تثبيت Flatpak الرسمية.",
+          "keyword": "Sticky Notes لينكس",
+          "summary": "تطبيق Sticky Notes هو لوحة فضائية لنظام لينكس لتنظيم الملاحظات داخل مجلدات على مساحة عمل غير محدودة. يتيح البرنامج تحريك اللوحة، التكبير، ربط الملاحظات بأسهم، والاختيار من بين ثلاثة مظاهر مرئية. يتم تخزين البيانات بتنسيق JSON البسيط لتسهيل القراءة والمزامنة المحلية.",
+          "benefits": "يدعم اللغات التي تكتب من اليمين إلى اليسار مثل العربية، وملاحظات بصيغة Markdown، وإمكانية تثبيت الملاحظات لتتبعك عبر المجلدات. يوفر اختصارات لوحة المفاتيح للإجراءات الشائعة وسحب وإفلات العناصر.",
+          "install": "احصل على حزمة تطبيق Flatpak من مستودع كتالوج Flathub الرسمي. أكمل التثبيت باستخدام مدير حزم سطح المكتب أو سطر الأوامر.",
+          "limitations": "لا يتيح التطبيق المزامنة السحابية، أو التعاون في الوقت الفعلي، أو الإشعارات الفورية، أو الرؤى المولدة بالذكاء الاصطناعي."
+        }
+      }
     },
     {
       "id": "com.danklinux.dankcalendar",
@@ -6255,7 +6487,15 @@
     "dstask",
     "wispterm",
     "terminal",
-    "vibex"
+    "vibex",
+    "rustconn",
+    "netxms-6-1",
+    "netxms-6-0",
+    "netxms-5-1",
+    "netxms-5-0",
+    "cheese-paper",
+    "maxint-work",
+    "sticky-notes"
   ],
   "failures": {
     "mangodisk": "No available Gemini Flash-Lite model completed generation; check status, quota or account access",
@@ -6274,7 +6514,15 @@
     "kitty": "No verified app logo in publisher README or repository",
     "ctx": "No verified app logo in publisher README or repository",
     "windshift": "No verified app logo in publisher README or repository",
-    "phosphene": "No verified app logo in publisher README or repository"
+    "phosphene": "No verified app logo in publisher README or repository",
+    "kiri": "No verified app logo in publisher README or repository",
+    "yapa-2": "No verified app logo in publisher README or repository",
+    "tinta": "No verified app logo in publisher README or repository",
+    "epiq": "No verified app logo in publisher README or repository",
+    "nomo": "No verified app logo in publisher README or repository",
+    "mnemo": "No verified app logo in publisher README or repository",
+    "screenrecorder": "No verified app logo in publisher README or repository",
+    "repoprompt-ce": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "ente": 1,
@@ -6317,7 +6565,23 @@
     "terminal": 1,
     "windshift": 1,
     "phosphene": 1,
-    "vibex": 1
+    "vibex": 1,
+    "kiri": 1,
+    "yapa-2": 1,
+    "tinta": 1,
+    "epiq": 1,
+    "nomo": 1,
+    "mnemo": 1,
+    "screenrecorder": 1,
+    "repoprompt-ce": 1,
+    "rustconn": 1,
+    "netxms-6-1": 1,
+    "netxms-6-0": 1,
+    "netxms-5-1": 1,
+    "netxms-5-0": 1,
+    "cheese-paper": 1,
+    "maxint-work": 1,
+    "sticky-notes": 1
   },
   "target_per_category": 10,
   "available_by_category": {
