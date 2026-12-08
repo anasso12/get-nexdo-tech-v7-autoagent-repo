@@ -19,5 +19,13 @@
   "main": "worker/redirects.mjs",
   "observability": {
     "enabled": true
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "nexdo-catalog",
+      "database_id": "8161d7f1-96de-4770-a583-40c1081200ff",
+      "migrations_dir": "worker/migrations"
+    }
+  ]
 }
