@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 137667,
+      "stars": 137670,
       "last_release": "2026-12-04T02:05:06Z",
-      "last_push": "2026-12-09T00:06:48Z",
+      "last_push": "2026-12-09T01:17:18Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -116,9 +116,9 @@
       "slug": "pdd",
       "name": "pdd",
       "description": " Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.",
-      "stars": 1402,
+      "stars": 1404,
       "last_release": "2026-12-08T09:29:53Z",
-      "last_push": "2026-12-09T00:04:21Z",
+      "last_push": "2026-12-09T01:16:13Z",
       "license": "MIT",
       "assets": [
         "pdd-win32-x64.exe"
@@ -139,7 +139,7 @@
         "prompts-template"
       ],
       "category": "Developer",
-      "score": 76.261,
+      "score": 76.268,
       "trends": [],
       "selected_date": "2026-12-09",
       "discovery_source": "GitHub",
@@ -174,7 +174,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 1863,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-08T23:24:33Z",
+      "last_push": "2026-12-09T00:57:23Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -402,9 +402,9 @@
       "slug": "gortex",
       "name": "gortex",
       "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
-      "stars": 2876,
-      "last_release": "2026-12-01T02:06:11Z",
-      "last_push": "2026-12-08T23:08:09Z",
+      "stars": 2877,
+      "last_release": "2026-12-09T00:48:08Z",
+      "last_push": "2026-12-09T01:15:39Z",
       "license": "Apache-2.0",
       "assets": [
         "gortex_linux_amd64.deb",
@@ -413,7 +413,7 @@
         "gortex_linux_arm64.rpm"
       ],
       "repo_url": "https://github.com/zzet/gortex",
-      "release_url": "https://github.com/zzet/gortex/releases/tag/v0.64.12",
+      "release_url": "https://github.com/zzet/gortex/releases/tag/v0.64.13",
       "topics": [
         "ai-tools",
         "claude-code",
@@ -433,7 +433,7 @@
         "tokens"
       ],
       "category": "Developer",
-      "score": 71.605,
+      "score": 80.007,
       "trends": [],
       "selected_date": "2026-12-09",
       "discovery_source": "GitHub",
@@ -446,7 +446,7 @@
       "description": "A friendly OpenTelemetry desktop app for traces, metrics, and logs, built for humans and coding agents.",
       "stars": 1373,
       "last_release": "2026-12-04T18:46:45Z",
-      "last_push": "2026-12-08T23:20:21Z",
+      "last_push": "2026-12-09T01:06:19Z",
       "license": "Apache-2.0",
       "assets": [
         "OTel-Desktop-Viewer-0.9.1-linux-arm64.AppImage",
@@ -550,7 +550,37 @@
       "trends": [],
       "selected_date": "2026-12-09",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/HerRei/local-upscale/main/mobile/Darwin/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "copy": {
+        "en": {
+          "title": "local-upscale Download & Desktop Guide | NEXDO",
+          "meta_description": "Download local-upscale, a free open-source desktop app for offline AI image and video upscaling, noise reduction, and restoration on macOS, Windows, and Linux.",
+          "keyword": "local-upscale desktop app",
+          "summary": "local-upscale is a free, open-source desktop application designed for offline AI image and video upscaling, denoising, and restoration running entirely on your local machine. Built using Tauri, Svelte, and a PyTorch engine, it provides options to enlarge media, remove noise or blur, and colorize black-and-white files. Users can process single files, queues, or folders while keeping their media locally processed.",
+          "benefits": "Enlarge photos and artwork by specific multipliers or exact pixel dimensions while removing artifacts and restoring details. Process video frames sequentially with audio, timing, and rotation preserved.",
+          "install": "Obtain the installation files from the official GitHub releases repository or the project download site. Choose the appropriate installer package matching your operating system architecture and hardware setup.",
+          "limitations": "The software is currently in beta status, and features such as prompt-based editing remain experimental. Specific model performance depends heavily on local hardware capabilities like available GPU memory."
+        },
+        "fr": {
+          "title": "local-upscale Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez local-upscale, une application de bureau open-source gratuite pour la mise à l'échelle d'images et de vidéos par IA hors ligne sur macOS, Windows et Linux.",
+          "keyword": "application de bureau local-upscale",
+          "summary": "local-upscale est une application de bureau gratuite et open-source conçue pour la mise à l'échelle, la réduction du bruit et la restauration d'images et de vidéos par IA hors ligne. S'exécutant entièrement sur votre machine grâce à Tauri, Svelte et un moteur PyTorch, elle permet d'agrandir des visuels et de nettoyer le bruit ou le flou. Les utilisateurs peuvent traiter des dossiers entiers ou des files d'attente tout en conservant leurs données localement.",
+          "benefits": "Agrandissez des photos et des œuvres d'art selon des multiplicateurs précis ou des dimensions exactes en pixels tout en éliminant les artefacts. Traitez des vidéos image par image en conservant la synchronisation audio, la rotation et le minutage d'origine.",
+          "install": "Récupérez les fichiers d'installation depuis le dépôt officiel des versions sur GitHub ou le site de téléchargement du projet. Sélectionnez le paquet d'installation adapté à votre système d'exploitation et à votre configuration matérielle.",
+          "limitations": "Le logiciel est actuellement en version bêta et certaines fonctions d'édition par invite textuelle restent expérimentales. Les performances dépendent fortement des capacités matérielles locales de votre ordinateur."
+        },
+        "ar": {
+          "title": "local-upscale تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل local-upscale، وهو تطبيق مكتب مجاني ومفتوح المصدر لتحسين وتكبير الصور والفيديوهات عبر الذكاء الاصطناعي دون اتصال بالإنترنت لنظام التشغيل macOS وWindows وLinux.",
+          "keyword": "تطبيق سطح المكتب local-upscale",
+          "summary": "local-upscale هو تطبيق سطح مكتب مجاني ومفتوح المصدر مخصص لتكبير وتقليل التشويش واستعادة الصور ومقاطع الفيديو باستخدام الذكاء الاصطناعي دون اتصال بالإنترنت. يعمل بالكامل على جهازك باستخدام إطار عمل Tauri وSvelte محرك PyTorch، مما يتيح تكبير الوسائط وإزالة التشويش أو الضبابية. يمكن للمستخدِمين معالجة مجلدات كاملة أو قوائم انتظار مع الاحتفاظ بالملفات محلياً على الجهاز.",
+          "benefits": "تكبير الصور والأعمال الفنية بمعاملات محددة أو أبعاد بكسل دقيقة مع إزالة التشوهات واستعادة التفاصيل. معالجة إطارات الفيديو تلو الأخرى مع الحفاظ على التوقيت والدوران والصوت الأصلي.",
+          "install": "احصل على ملفات التثبيت من مستودع الإصدارات الرسمي على جيثب أو من موقع تنزيل المشروع. اختر حزمة المثبت المناسبة التي تتوافق مع نظام التشغيل وإعدادات الأجهزة لديك.",
+          "limitations": "البرنامج حالياً في مرحلة التجربة الإصدارية (Beta)، وتظل ميزات التحرير الموجهة بالتعليمات تجريبية. يعتمد أداء النماذج بشكل كبير على قدرات الأجهزة المحلية المتوفرة لديك."
+        }
+      }
     },
     {
       "id": "ca.hamaluik.Timecop",
@@ -828,7 +858,37 @@
       "trends": [],
       "selected_date": "2026-12-09",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/krl-gr/upcomputer/main/assets/prod/logo.svg",
+      "copy": {
+        "en": {
+          "title": "upcomputer Download & Desktop Guide | NEXDO",
+          "meta_description": "Download upcomputer for macOS, Windows, and Linux. Manage coding agents like Claude Code and Codex with background workers and local data storage.",
+          "keyword": "upcomputer desktop app",
+          "summary": "upcomputer is a self-orchestrating control plane desktop application designed to manage multiple coding agents such as Claude Code and Codex from a single interface. Users can chat, convert ideas into background tasks, create persistent memory bots, and handle repository actions directly. Threads, settings, and tasks remain stored locally on the user machine.",
+          "benefits": "Enables side-by-side management of various coding agents and models within a unified sidebar. Supports background task execution, agent handoffs, scheduled automations, and persistent memory bots.",
+          "install": "Download the official build for your operating system from https://up.computer/download/ or the GitHub releases page. macOS builds are signed, while Windows users may need to bypass a SmartScreen prompt by selecting More info and Run anyway.",
+          "limitations": "The Windows installer is currently unsigned, triggering a SmartScreen warning on first launch. Homebrew, winget, and AUR are not official installation channels."
+        },
+        "fr": {
+          "title": "upcomputer Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez upcomputer pour macOS, Windows et Linux. Gérez vos agents de code avec des tâches en arrière-plan et un stockage local.",
+          "keyword": "upcomputer application bureau",
+          "summary": "upcomputer est un panneau de contrôle de bureau open-source conçu pour regrouper divers agents de codage comme Claude Code et Codex. L'application permet de chatter, de transformer des idées en tâches gérées par des workers en arrière-plan et d'utiliser des bots à mémoire persistante. Les données de discussion et les paramètres sont conservés sur l'ordinateur de l'utilisateur.",
+          "benefits": "Permet de basculer entre plusieurs agents et modèles de code depuis une barre latérale unique. Offre des fonctionnalités d'automatisation planifiée, de gestion des tâches et d'utilisation du navigateur par l'agent.",
+          "install": "Téléchargez l'application depuis le site officiel sur https://up.computer/download/ ou via la page des versions GitHub. Les builds macOS sont signés, tandis que l'installateur Windows nécessite de valider le lancement malgré l'avertissement SmartScreen.",
+          "limitations": "L'installateur Windows n'est pas encore signé, ce qui déclenche un avertissement SmartScreen au premier démarrage. Les gestionnaires Homebrew, winget et AUR ne sont pas officiels."
+        },
+        "ar": {
+          "title": "تحميل برنامج upcomputer ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل upcomputer لنظام التشغيل macOS وWindows وLinux. إدارة وكلاء البرمجة في واجهة واحدة مع مهام خلفية وتخزين محلي.",
+          "keyword": "تطبيق upcomputer لسطح المكتب",
+          "summary": "تطبيق upcomputer هو لوحة تحكم مكتبية مفتوحة المصدر لإدارة وكلاء البرمجة مثل Claude Code وCodex من مكان واحد. يتيح البرنامج إجراء المحادثات وتحويل الأفكار إلى مهام تعمل في الخلفية وتشغيل روبوتات ذات ذاكرة دائمة. تبقى خيوط المحادثة والإعدادات مخزنة محلياً على جهاز المستخدم.",
+          "benefits": "يتيح تشغيل وإدارة وكلاء النماذج المختلفة جنباً إلى جنب من خلال شريط جانبي موحد. يدعم تنفيذ المهام في الخلفية، والتسليم بين العمال، والأتمتة المجدولة.",
+          "install": "قم بتنزيل التطبيق من الرابط الرسمي https://up.computer/download/ أو من صفحة إصدارات GitHub. إصدارات macOS موقعة، بينما قد يتطلب تثبيت Windows تجاوز تحذير SmartScreen بالضغط على معلومات إضافية ثم تشغيل على أي حال.",
+          "limitations": "مثبت ويندوز غير موقع حالياً مما يتسبب في ظهور تحذير SmartScreen عند التشغيل الأول. لا تعد طرق Homebrew وwinget وAUR مسارات تثبيت رسمية حتى الآن."
+        }
+      }
     },
     {
       "id": "choco:WinSecurityBaseline",
@@ -1453,9 +1513,9 @@
       "id": "choco:avastfreeantivirus",
       "slug": "avast-free-antivirus-install",
       "name": "Avast Free Antivirus (Install)",
-      "description": "Free antivirus software from Avast.\n\n## Notes\n\n- The software and package do not support Server operating systems.\n- The vendor releases one installer and if they update it, the checksum changes and it then becomes invalid for any existing packages. Until the next version is released, please use the",
+      "description": "Free antivirus software from Avast.\n\n**NOTE:** This package can take upwards of 10 minutes to complete the install (depending on your computer specs and internet bandwidth).\n**NOTE:** The uninstall for this package **is not silent**.\n\n**NOTE**: This is an automatically updated package. If you find i",
       "stars": 0,
-      "last_release": "2025-08-20",
+      "last_release": "2021-07-28",
       "last_push": "",
       "license": "https://www.avast.com/eula-avast-consumer-products",
       "assets": [
@@ -1473,7 +1533,7 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://cdn.jsdelivr.net/gh/pauby/ChocoPackages@6cf2f9f5/icons/avastfreeantivirus.png",
-      "source_readme": "Free antivirus software from Avast.\n\n## Notes\n\n- The software and package do not support Server operating systems.\n- The vendor releases one installer and if they update it, the checksum changes and it then becomes invalid for any existing packages. Until the next version is released, please use the `--ignore-checksums` switch with Chocolatey CLI.\n- This package can take upwards of 10 minutes to complete the install (depending on your computer specs, internet bandwidth etc.).\n- The uninstall for this package **is not silent**.\n- This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly."
+      "source_readme": "Free antivirus software from Avast.\n\n**NOTE:** This package can take upwards of 10 minutes to complete the install (depending on your computer specs and internet bandwidth).\n**NOTE:** The uninstall for this package **is not silent**.\n\n**NOTE**: This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly."
     },
     {
       "id": "Windshiftapp/windshift",
@@ -2217,7 +2277,7 @@
       "slug": "tinta",
       "name": "tinta",
       "description": "Fast, lightweight markdown viewer & reader for Windows. Native C++ with Direct2D — <5MB binary, <100ms startup, no Electron. 10 themes, TOC, search, edit mode.",
-      "stars": 496,
+      "stars": 497,
       "last_release": "2026-12-02T10:25:49Z",
       "last_push": "2026-12-02T17:34:15Z",
       "license": "MIT",
@@ -2245,7 +2305,7 @@
         "windows-app"
       ],
       "category": "Creative",
-      "score": 61.496,
+      "score": 61.506,
       "trends": [],
       "selected_date": "2026-12-09",
       "discovery_source": "GitHub",
@@ -2256,7 +2316,7 @@
       "slug": "nomo",
       "name": "nomo",
       "description": "Nomo 是一款所见即所得、即时渲染、无干扰的 Markdown 编辑器，支持 macOS 与 Windows。Nomo is a WYSIWYG, real-time rendering, and distraction-free Markdown editor that supports macOS and Windows.",
-      "stars": 511,
+      "stars": 512,
       "last_release": "2026-12-01T16:37:15Z",
       "last_push": "2026-12-08T09:42:13Z",
       "license": "AGPL-3.0",
@@ -2274,7 +2334,7 @@
         "wysiwyg"
       ],
       "category": "Creative",
-      "score": 61.151,
+      "score": 61.161,
       "trends": [],
       "selected_date": "2026-12-09",
       "discovery_source": "GitHub",
@@ -2378,7 +2438,7 @@
         "wpf-application"
       ],
       "category": "Creative",
-      "score": 60.56,
+      "score": 59.36,
       "trends": [],
       "selected_date": "2026-12-09",
       "discovery_source": "GitHub",
@@ -2389,7 +2449,7 @@
       "slug": "rclone",
       "name": "rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 61637,
+      "stars": 61638,
       "last_release": "2026-11-06T16:29:59Z",
       "last_push": "2026-12-08T18:03:39Z",
       "license": "MIT",
@@ -2530,7 +2590,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20084,
+      "stars": 20088,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-06T18:59:17Z",
       "license": "GPL-3.0",
@@ -2553,7 +2613,7 @@
         "windows-app"
       ],
       "category": "Utilities",
-      "score": 54.134,
+      "score": 54.135,
       "trends": [],
       "selected_date": "2026-12-09",
       "discovery_source": "GitHub",
@@ -2583,7 +2643,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/org/gnome/Hamster/0bd8c03b94a13c0a51aba487d8bbc524/icons/128x128/org.gnome.Hamster.png",
-      "source_readme": "Personal time keeping tool Hamster is time tracking for individuals. It helps you to keep track of how much time you have\n      spent during the day on activities you choose to track. Whenever you change from doing one task to other, you change your current activity in Hamster.\n      After a while you can see how many hours you have spent on what. Maybe print it out, or export\n      to some suitable format, if time reporting is a request of your employer. Features: Fast and easy data entry with autocompletion of recent activities Flexible grouping with @categories and #tags Day, week, month or custom views with tallies by groups Generation of html reports (can be customized) Data export in text, xml and tsv formats"
+      "source_readme": "Personal time keeping tool Hamster is time tracking for individuals. It helps you to keep track of how much time you have\n      spent during the day on activities you choose to track. Whenever you change from doing one task to other, you change your current activity in Hamster.\n      After a while you can see how many hours you have spent on what. Maybe print it out, or export\n      to some suitable format, if time reporting is a request of your employer. Features: Fast and easy data entry with autocompletion of recent activities Flexible grouping with @categories and #tags Day, week, month or custom views with tallies by groups Generation of html reports (can be customized) Data export in text, xml and tsv formats",
+      "copy": {
+        "en": {
+          "title": "Hamster Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Hamster, a personal time tracking tool for desktop. View use cases, system source, and safe installation steps.",
+          "keyword": "Hamster desktop time tracker",
+          "summary": "Hamster is a personal time tracking tool designed for individuals to monitor daily activities and tasks. Users can manually switch tasks to log time spent, generate HTML reports, and export data in text, XML, or TSV formats for reporting purposes.",
+          "benefits": "Includes autocompletion for fast data entry of recent activities and flexible grouping using categories and tags. Provides views for days, weeks, months, or custom date ranges with tallies grouped accordingly.",
+          "install": "Obtain the Flatpak application package directly from the official Flathub repository catalog. Follow standard Flatpak installation procedures on your desktop environment.",
+          "limitations": "Specific device compatibility, licensing versions, and recent release dates are not provided in the publisher documentation."
+        },
+        "fr": {
+          "title": "Hamster Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Hamster, un outil de suivi du temps personnel. Découvrez les cas d'usage et les étapes d'installation sécurisées.",
+          "keyword": "Hamster gestion du temps bureau",
+          "summary": "Hamster est un outil de suivi du temps personnel qui aide les utilisateurs à enregistrer les heures consacrées à différentes activités quotidiennes. Il permet de changer de tâche facilement, de consulter des bilans et d'exporter les données sous divers formats.",
+          "benefits": "Offre une saisie rapide des données grâce à l'autocomplétion des activités récentes et un classement flexible par catégories et mots-clés. Permet d'afficher des rapports HTML personnalisables et des exports au format texte, XML et TSV.",
+          "install": "Téléchargez le paquet de l'application Flatpak directement depuis le catalogue officiel Flathub. Installez le logiciel en utilisant les commandes ou l'interface de gestion Flatpak de votre système.",
+          "limitations": "Les versions exactes de licence, la compatibilité matérielle détaillée et la date de la dernière version ne sont pas spécifiées."
+        },
+        "ar": {
+          "title": "Hamster تحميل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Hamster، أداة تتبع الوقت الشخصية لسطح المكتب. تعرف على حالات الاستخدام وخطوات التثبيت الآمنة.",
+          "keyword": "Hamster برنامج تتبع الوقت",
+          "summary": "Hamster هي أداة تتبع وقت شخصية للأفراد تساعد في مراقبة الوقت المستغرق في الأنشطة اليومية المختارة. تتيح لك الأداة تسجيل وقت المهام وتغييرها بسهولة، مع إمكانية طباعة أو تصدير التقارير لتناسب متطلبات العمل.",
+          "benefits": "تتضمن إدخالاً سريعاً للبيانات مع إكمال تلقائي للأنشطة الحديثة وتصنيفاً مرناً باستخدام الفئات والوسوم. توفر عرضاً للبيانات حسب اليوم أو الأسبوع أو الشهر وتتيح إنشاء تقارير بصيغة HTML وتصدير البيانات بتنسيقات مختلفة.",
+          "install": "احصل على حزمة تطبيق Flatpak مباشرة من مستودع Flathub الرسمي. اتبع خطوات التثبيت القياسية المتاحة لبيئة سطح المكتب لديك.",
+          "limitations": "تفاصيل توافق الأجهزة وإصدارات التراخيص المحددة وتاريخ الإصدار الأخير غير متوفرة في وثائق الناشر."
+        }
+      }
     },
     {
       "id": "com.fanuriotimetracking.fanurio",
@@ -2609,7 +2698,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/com/fanuriotimetracking/fanurio/063e5fda9d506b3fecc016cc86758b0d/icons/128x128/com.fanuriotimetracking.fanurio.png",
-      "source_readme": "Time tracking and billing for freelancers and small businesses Fanurio is a time tracking and billing application, highly appreciated for its intuitive interface, flexible timer, and ability to produce detailed invoices. With Fanurio you can: Use it solo or with a team Organize your work using projects Track time with minimal effort Create invoices and get paid for all your work Analyze your productivity and performance Use it across multiple platforms Fanurio is available as a 15-day fully functional trial. Continued use after the trial period requires purchasing a license from https://www.fanuriotimetracking.com"
+      "source_readme": "Time tracking and billing for freelancers and small businesses Fanurio is a time tracking and billing application, highly appreciated for its intuitive interface, flexible timer, and ability to produce detailed invoices. With Fanurio you can: Use it solo or with a team Organize your work using projects Track time with minimal effort Create invoices and get paid for all your work Analyze your productivity and performance Use it across multiple platforms Fanurio is available as a 15-day fully functional trial. Continued use after the trial period requires purchasing a license from https://www.fanuriotimetracking.com",
+      "copy": {
+        "en": {
+          "title": "Fanurio Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Fanurio desktop software for time tracking and billing. Review official installation steps, system use cases, and proprietary licensing details.",
+          "keyword": "Fanurio desktop download",
+          "summary": "Fanurio is a proprietary time tracking and billing application designed for freelancers and small businesses. It provides tools to organize work through projects, track time, and analyze overall performance and productivity. Users can operate the software individually or collaborate within a team across multiple platforms.",
+          "benefits": "Includes features for generating detailed invoices to bill clients for completed work. Offers a flexible timer and a 15-day fully functional trial period to evaluate the application.",
+          "install": "Obtain the Flatpak application package securely from the official Flathub repository page. Proceed to install the software on your compatible desktop environment using standard package management procedures.",
+          "limitations": "Continued use after the 15-day trial period requires purchasing a license directly from the official website. The exact release date and specific system hardware requirements are not specified in the publisher data."
+        },
+        "fr": {
+          "title": "Télécharger Fanurio | Guide et Logiciel de Bureau NEXDO",
+          "meta_description": "Téléchargez le logiciel Fanurio pour le suivi du temps et la facturation. Consultez les étapes d'installation officielles et les conditions de licence.",
+          "keyword": "Fanurio télécharger bureau",
+          "summary": "Fanurio est une application propriétaire de suivi du temps et de facturation conçue pour les indépendants et les petites entreprises. Elle permet d'organiser le travail par projets, de chronométrer les tâches et d'analyser la productivité. Le programme peut être utilisé seul ou en équipe sur plusieurs plateformes.",
+          "benefits": "Permet de créer des factures détaillées pour assurer le suivi des paiements. Intègre un minuteur flexible et une version d'évaluation fonctionnelle de 15 jours.",
+          "install": "Récupérez le paquet d'application Flatpak depuis le dépôt officiel Flathub. Installez ensuite le logiciel sur votre poste de travail en suivant les procédures habituelles.",
+          "limitations": "L'utilisation continue après la période d'essai de 15 jours nécessite l'achat d'une licence sur le site officiel. Les exigences matérielles exactes et la date de dernière version ne sont pas fournies."
+        },
+        "ar": {
+          "title": "تحميل برنامج Fanurio وتوابع سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق Fanurio لتتبع الوقت والفواتير. اطلع على خطوات التثبيت الرسمية وتفاصيل الترخيص المالك.",
+          "keyword": "تحميل برنامج Fanurio سطح المكتب",
+          "summary": "Fanurio هو تطبيق لتعقب الوقت والفواتير مصمم خصيصاً للمستقلين والشركات الصغيرة. يتيح البرنامج تنظيم العمل عبر المشاريع، وتتبع الوقت بأقل جهد، وتحليل الأداء والإنتاجية. يمكن استخدامه بشكل فردي أو ضمن فريق عمل عبر منصات متعددة.",
+          "benefits": "يساعد في إنشاء فواتير مفصلة لتحصيل المستحقات المالية عن الأعمال المنجزة. يوفر مؤقتاً مرناً وفترة تجريبية كاملة الميزات لمدة 15 يوماً للتقييم.",
+          "install": "احصل على حزمة تطبيق Flatpak بلطف من صفحة مستودع Flathub الرسمي. تابع تثبيت البرنامج على نظام سطح المكتب المتوافق لديك باستخدام إجراءات إدارة الحزم القياسية.",
+          "limitations": "يتطلب الاستمرار في استخدام البرنامج بعد انتهاء فترة التجربة البالغة 15 يوماً شراء ترخيص من الموقع الرسمي. تاريخ الإصدار الأخير ومتطلبات الجهاز الدقيقة غير مذكورة في البيانات."
+        }
+      }
     },
     {
       "id": "com.invoiceninja.InvoiceNinja",
@@ -2636,7 +2754,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/com/invoiceninja/InvoiceNinja/807d6d82b4b27980a55c9fc0382b52b7/icons/128x128/com.invoiceninja.InvoiceNinja.png",
-      "source_readme": "Invoices, payments and expenses Invoice Ninja is a suite of invoicing and payment tools for freelancers and small businesses.\n      Send branded invoices and quotes, accept online payments, track expenses and vendors, and time\n      billable tasks across projects. Invoices, quotes, credits, recurring invoices and purchase orders Payments, expenses, vendors, projects and time tracking Several companies in one app Edit offline; your changes sync when you reconnect Works with invoicing.co or your own self-hosted Invoice Ninja server An Invoice Ninja account is required: sign up free in the app, or sign in to a hosted or self-hosted\n      server."
+      "source_readme": "Invoices, payments and expenses Invoice Ninja is a suite of invoicing and payment tools for freelancers and small businesses.\n      Send branded invoices and quotes, accept online payments, track expenses and vendors, and time\n      billable tasks across projects. Invoices, quotes, credits, recurring invoices and purchase orders Payments, expenses, vendors, projects and time tracking Several companies in one app Edit offline; your changes sync when you reconnect Works with invoicing.co or your own self-hosted Invoice Ninja server An Invoice Ninja account is required: sign up free in the app, or sign in to a hosted or self-hosted\n      server.",
+      "copy": {
+        "en": {
+          "title": "Invoice Ninja Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Invoice Ninja desktop app for invoicing, payments, and expense tracking. Get setup steps and system constraints for this productivity tool.",
+          "keyword": "Invoice Ninja desktop",
+          "summary": "Invoice Ninja is a productivity suite designed for freelancers and small businesses to handle invoices, payments, and expenses. The software allows users to send branded quotes, track time on projects, and manage vendor records. It supports offline editing with automatic syncing upon reconnection and works with either self-hosted servers or invoicing.co.",
+          "benefits": "Enables creation of recurring invoices, purchase orders, and multi-company management within a single application. Users can accept online payments and track billable hours across various client projects.",
+          "install": "Download the official Flatpak application package from Flathub at https://flathub.org/apps/com.invoiceninja.InvoiceNinja. Follow standard Flatpak installation steps for your Linux desktop environment.",
+          "limitations": "An Invoice Ninja account is strictly required to use the software, which can be signed up for free inside the app or connected to a hosted server."
+        },
+        "fr": {
+          "title": "Télécharger Invoice Ninja - Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Invoice Ninja pour gérer factures, paiements et dépenses. Consultez les étapes d'installation et les limites de cet outil de productivité.",
+          "keyword": "Invoice Ninja bureau",
+          "summary": "Invoice Ninja est une suite d'outils de facturation et de paiement destinée aux indépendants et petites entreprises. Elle permet d'envoyer des devis personnalisés, d'accepter des paiements en ligne et de suivre les dépenses ainsi que le temps de travail. L'application prend en charge la modification hors ligne avec synchronisation ultérieure et se connecte à un serveur auto-hébergé ou à invoicing.co.",
+          "benefits": "Permet de gérer plusieurs sociétés dans une seule application et de suivre des tâches facturables sur différents projets. Prend en charge les factures récurrente, les bons de commande et les notes de crédit.",
+          "install": "Téléchargez le paquet d'application Flatpak officiel depuis Flathub à l'adresse https://flathub.org/apps/com.invoiceninja.InvoiceNinja. Procédez ensuite à l'installation en utilisant votre gestionnaire de paquets ou la ligne de commande compatible.",
+          "limitations": "Un compte Invoice Ninja est obligatoire pour utiliser l'application, nécessitant une inscription gratuite ou la connexion à un serveur personnel."
+        },
+        "ar": {
+          "title": "تحميل برنامج Invoice Ninja ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب Invoice Ninja لإدارة الفواتير والمدفوعات والمصروفات. اطلع على خطوات التثبيت والقيود التقنية.",
+          "keyword": "تنزيل Invoice Ninja",
+          "summary": "Invoice Ninja هو مجموعة أدوات لإدارة الفواتير والمدفوعات مصممة خصيصاً للمستقلين والشركات الصغيرة. يتيح البرنامج إرسال فواتير وعروض أسعار تحمل العلامة التجارية، وقبول المدفوعات عبر الإنترنت، وتتبع المصروفات والموردين. يدعم التطبيق التعديل في وضع عدم الاتصال مع مزامنة التغييرات عند إعادة الاتصال، ويتوافق مع خوادم الاستضافة الذاتية أو موقع invoicing.co.",
+          "benefits": "يدعم إدارة عدة شركات داخل تطبيق واحد وتتبع مهام المشاريع القابلة للفوترة. يوفر إمكانية إنشاء الفواتير المتكررة، وأوامر الشراء، وإدارة أرصدة الائتمان.",
+          "install": "قم بتنزيل حزمة Flatpak الرسمية من متجر Flathub عبر الرابط https://flathub.org/apps/com.invoiceninja.InvoiceNinja. اتبع خطوات تثبيت حزم Flatpak القياسية على نظام التشغيل لديك.",
+          "limitations": "يُشترط وجود حساب على Invoice Ninja لاستخدام التطبيق، حيث يمكنك التسجيل مجاناً داخل التطبيق أو تسجيل الدخول إلى خادم خاص."
+        }
+      }
     },
     {
       "id": "net.openhabittracker.OpenHabitTracker",
@@ -2662,7 +2809,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/net/openhabittracker/OpenHabitTracker/0114af21f7120eba27136a664488c403/icons/128x128/net.openhabittracker.OpenHabitTracker.png",
-      "source_readme": "Take notes, plan tasks, track habits Take notes, plan tasks, and track habits - native apps on all your devices, plus a web app.\n      Free, ad-free, and open source. No account needed: all your data stays on your device. Notes with full Markdown support Tasks with planned dates, duration and time tracking Habits with flexible repeat intervals - track repetitions, time or quantity Checklist sub-items on both tasks and habits Categories, colors, priorities, search, filters and sorting - for notes, tasks and habits Optional notifications: one daily summary of what is due, and a reminder before a task's\n        planned time Charts for every habit: progress toward the target, history, a year calendar, best streaks\n        and weekday frequency All data is stored locally on your device Export and import: Markdown, JSON, YAML, TSV Import from Google Keep, Loop Habit Tracker, HabitNow, Habitica and Habitify Optional sync for multiple users: host the Docker image on your own server and every app,\n        desktop or mobile, can log in and sync 26 themes with dark and light mode Customizable UI - show or hide almost every element Available in 20 languages Keyboard navigation and screen reader support"
+      "source_readme": "Take notes, plan tasks, track habits Take notes, plan tasks, and track habits - native apps on all your devices, plus a web app.\n      Free, ad-free, and open source. No account needed: all your data stays on your device. Notes with full Markdown support Tasks with planned dates, duration and time tracking Habits with flexible repeat intervals - track repetitions, time or quantity Checklist sub-items on both tasks and habits Categories, colors, priorities, search, filters and sorting - for notes, tasks and habits Optional notifications: one daily summary of what is due, and a reminder before a task's\n        planned time Charts for every habit: progress toward the target, history, a year calendar, best streaks\n        and weekday frequency All data is stored locally on your device Export and import: Markdown, JSON, YAML, TSV Import from Google Keep, Loop Habit Tracker, HabitNow, Habitica and Habitify Optional sync for multiple users: host the Docker image on your own server and every app,\n        desktop or mobile, can log in and sync 26 themes with dark and light mode Customizable UI - show or hide almost every element Available in 20 languages Keyboard navigation and screen reader support",
+      "copy": {
+        "en": {
+          "title": "OpenHabitTracker Download & Desktop Guide | NEXDO",
+          "meta_description": "Download OpenHabitTracker desktop software from Flathub. Manage notes, plan tasks, and track habits locally with open-source privacy and export tools.",
+          "keyword": "OpenHabitTracker desktop",
+          "summary": "OpenHabitTracker is a productivity application that allows users to take notes, plan tasks, and track habits. It operates as a local tool under the GPL-3.0-or-later license, storing all data directly on the user device by default. The software includes options for Markdown note-taking, time-tracked tasks, flexible habit intervals, and data import or export.",
+          "benefits": "Users can maintain complete local control over their productivity data with no required user account or advertisements. The software provides extensive customization options including 26 themes, keyboard navigation, and support for importing from various external formats.",
+          "install": "Obtain the Flatpak application package securely from the official Flathub repository catalog. Follow the standard installation instructions provided on the Flathub page to set up the software on a compatible desktop system.",
+          "limitations": "The publisher provides no specific release date details or verified benchmarks in the documentation. Multi-user synchronization requires hosting a separate Docker image on a personal server."
+        },
+        "fr": {
+          "title": "OpenHabitTracker Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez OpenHabitTracker pour le bureau depuis Flathub. Gérez notes, planifiez des tâches et suivez vos habitudes localement avec respect de la vie privée.",
+          "keyword": "OpenHabitTracker bureau",
+          "summary": "OpenHabitTracker est une application de productivité permettant de prendre des notes, de planifier des tâches et de suivre des habitudes. Distribué sous licence GPL-3.0-or-later, le logiciel stocke l'ensemble des données localement sur l'appareil de l'utilisateur sans nécessiter de compte. Il propose la prise en charge du Markdown, des graphiques de progression et divers outils d'importation et d'exportation.",
+          "benefits": "L'application fonctionne sans publicité et conserve toutes les informations sur l'appareil pour préserver la confidentialité. Elle offre une interface personnalisable avec 26 thèmes, la navigation au clavier et la gestion des sous-éléments de tâches.",
+          "install": "Récupérez le paquet d'application Flatpak directement depuis le catalogue officiel de l'application sur Flathub. Suivez les indications de la source pour installer le logiciel sur votre environnement de bureau.",
+          "limitations": "Aucune date de dernière version ni statistique de performance n'est fournie par l'éditeur. La synchronisation multi-utilisateurs nécessite l'hébergement manuel d'une image Docker sur un serveur personnel."
+        },
+        "ar": {
+          "title": "OpenHabitTracker تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب OpenHabitTracker من Flathub. إدارة الملاحظات، تخطيط المهام، وتتبع العادات محلياً بخصوصية تامة.",
+          "keyword": "OpenHabitTracker سطح المكتب",
+          "summary": "تطبيق OpenHabitTracker هو أداة إنتاجية تتيح للمستخدمين تدوين الملاحظات وتخطيط المهام وتتبع العادات. يعمل البرنامج محلياً تحت ترخيص GPL-3.0-or-later، حيث يتم تخزين جميع البيانات على جهاز المستخدم دون الحاجة لإنشاء حساب. يتضمن التطبيق دعماً لملاحظات Markdown، وتتبع الوقت للمهام، وفترات تكرار مرنة للعادات مع أدوات الاستيراد والتصدير.",
+          "benefits": "يحافظ التطبيق على خصوصية البيانات بشكل كامل من خلال التخزين المحلي ودون إعلانات مزعجة. يوفر واجهة قابلة للتخصيص تتضمن 26 سمة، ودعم التنقل لوحة المفاتيح، وقدرات استيراد البيانات من تطبيقات أخرى.",
+          "install": "احصل على حزمة تطبيق Flatpak بأمان من مستودع المنصة الرسمي في Flathub. اتبع خطوات التثبيت المعتمدة المعروضة في صفحة الكتالوج الرسمي لتشغيل البرنامج.",
+          "limitations": "لا توجد تفاصيل محددة حول تاريخ الإصدار الأخير أو مقاييس الأداء في الوثائق المتاحة. تتطلب المزامنة متعددة المستخدمين استضافة صورة Docker على خادم شخصي مستقل."
+        }
+      }
     },
     {
       "id": "io.github.rafatosta.gtasks",
@@ -3670,7 +3846,7 @@
       "selected_date": "2026-12-09",
       "source_type": "flathub",
       "discovery_source": "Flathub",
-      "logo_url": "https://dl.flathub.org/media/io/github/CyberTimon.RapidRAW/d578a2613bba26ecbd8619a640002a52/icons/128x128/io.github.CyberTimon.RapidRAW.png",
+      "logo_url": "https://dl.flathub.org/media/io/github/CyberTimon.RapidRAW/5cd750dd026406fab43ad897a8ac1ab1/icons/128x128/io.github.CyberTimon.RapidRAW.png",
       "source_readme": "A non-destructive, and GPU-accelerated RAW image editor built with performance in mind RapidRAW is a modern, high-performance alternative to Adobe Lightroom®. It delivers a simple,\n      beautiful editing experience in a lightweight package (under 20MB) for Windows, macOS, and Linux. I started developing this project as a personal challenge when I was 18. My goal was to create\n      a high-performance tool for my own photography workflow while deepening my understanding of React,\n      WGSL and Rust, with the support from Google Gemini."
     },
     {
@@ -3921,7 +4097,7 @@
       "description": "Yet another cross-platform graphical process/system monitor.",
       "stars": 14518,
       "last_release": "2026-11-01T01:51:14Z",
-      "last_push": "2026-12-08T22:19:53Z",
+      "last_push": "2026-12-09T00:35:56Z",
       "license": "MIT",
       "assets": [
         "bottom-0.15.0-1.x86_64.rpm",
@@ -4807,7 +4983,7 @@
       "selected_date": "2026-12-09",
       "source_type": "gnome",
       "discovery_source": "GNOME",
-      "logo_url": "https://gitlab.gnome.org/uploads/-/system/project/avatar/1854/gnome-disks.png?v=1796415596",
+      "logo_url": "https://gitlab.gnome.org/uploads/-/system/project/avatar/1854/gnome-disks.png?v=1796777326",
       "source_readme": "GNOME Disks, gnome-disk-image-mounter and gsd-disk-utility-notify are libraries and applications for dealing with storage devices. # gnome-disk-utility\n\nThis gnome-disk-utility repository provides libraries and applications for\ndealing with storage devices.\n\nDevelopment location: https://gitlab.gnome.org/GNOME/gnome-disk-utility\n\n## GNOME Disks\n\nView, modify and configure disks and media\n\nHomepage: https://apps.gnome.org/DiskUtility/\n\n## gnome-disk-image-mounter\n\nAttach and mount disk images\n\n## gsd-disk-utility-notify\n\ngnome-disk-utility notification plugin for GNOME Settings Daemon\nDisk health failure notification (SMART status)\n\n## Development\n\nFor building and running the local build, read the `INSTALL` file, in\nparticular the Flatpak instructions which help you to run a\ndevelopment version of UDisks as well.\n\nThe release is done with the `./release` script."
     },
     {
@@ -4952,7 +5128,7 @@
       "description": " 🛡 I2P: End-to-End encrypted and anonymous Internet",
       "stars": 4297,
       "last_release": "2026-10-20T19:06:15Z",
-      "last_push": "2026-12-08T22:09:36Z",
+      "last_push": "2026-12-09T00:26:03Z",
       "license": "BSD-3-Clause",
       "assets": [
         "i2pd-3.0.0-1.el10.aarch64.rpm",
@@ -5211,7 +5387,37 @@
       "trends": [],
       "selected_date": "2026-12-09",
       "discovery_source": "WinGet",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://github.com/satisfactorymodding.png?size=24",
+      "copy": {
+        "en": {
+          "title": "SatisfactoryModManager Download & Desktop Guide | NEXDO",
+          "meta_description": "Download SatisfactoryModManager to handle mod installations for Satisfactory. Read utility requirements, GPL-3.0 license details, and setup steps.",
+          "keyword": "SatisfactoryModManager download",
+          "summary": "SatisfactoryModManager is a desktop utility designed to manage and install game modifications and modloaders for Satisfactory. The software streamlines setup workflows by automatically handling mod dependencies and providing update notifications. Built using Wails, Svelte, and Skeleton, the application also supports mod profiles and sharing capabilities.",
+          "benefits": "Enables one-click installation of individual mods alongside automated dependency management. Provides dedicated profile organization features and update alerts within the app interface.",
+          "install": "Retrieve the setup file from the official GitHub repository releases page. Execute the installer on your desktop system to complete the application deployment.",
+          "limitations": "Requires correct configuration and adherence to publisher documentation for troubleshooting errors. Profile records and logs are stored locally in standard system directories."
+        },
+        "fr": {
+          "title": "Télécharger SatisfactoryModManager et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez SatisfactoryModManager pour gérer l'installation de mods sur Satisfactory. Consultez les conditions, la licence GPL-3.0 et les étapes.",
+          "keyword": "télécharger SatisfactoryModManager",
+          "summary": "SatisfactoryModManager est un utilitaire de bureau conçu pour installer et gérer des modifications ainsi que le chargeur de mods pour Satisfactory. Le programme simplifie les procédures d'installation en gérant automatiquement les dépendances et en signalant les mises à jour disponibles. Développé avec Wails, Svelte et Skeleton, l'outil prend en charge les profils de mods et le partage.",
+          "benefits": "Permet l'installation en un clic des modifications avec gestion automatisée des dépendances. Intègre des fonctions d'organisation des profils et des notifications de mise à jour.",
+          "install": "Téléchargez le fichier d'installation depuis la page officielle des versions sur GitHub. Lancez l'exécutable sur votre système pour finaliser la mise en place.",
+          "limitations": "Nécessite le respect de la documentation officielle pour résoudre les éventuels dysfonctionnements. Les journaux et profils d'installation résident dans des dossiers système locaux."
+        },
+        "ar": {
+          "title": "تنزيل SatisfactoryModManager ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل SatisfactoryModManager لإدارة تثبيت التعديلات لعبة Satisfactory. تعرف على المتطلبات وترخيص GPL-3.0 وخطوات التثبيت.",
+          "keyword": "تنزيل SatisfactoryModManager",
+          "summary": "برنامج SatisfactoryModManager هو أداة مكتبية مخصصة لإدارة وتثبيت تعديلات وبرامج التحميل الخاصة بلعبة Satisfactory. تعمل البرمجية على تبسيط خطوات التثبيت من خلال معالجة تبعيات التعديلات تلقائياً وتوفير إشعارات التحديث. تم تطوير التطبيق باستخدام تقنيات Wails وSvelte وSkeleton، وهو يدعم أيضاً إدارة الملفات الشخصية للتعديلات ومشاركتها.",
+          "benefits": "يوفر إمكانية تثبيت التعديلات بنقرة واحدة مع الإدارة التلقائية للتبعيات. يتضمن ميزات مخصصة لتنظيم الملفات الشخصية وتنبيهات التحديث داخل واجهة التطبيق.",
+          "install": "احصل على ملف التثبيت من صفحة الإصدارات الرسمية على مستودع جيثب. قم بتشغيل المثبت على نظام سطح المكتب لديك لإتمام نشر التطبيق.",
+          "limitations": "يتطلب الالتزام بالتوثيق الرسمي لمعالجة الأخطاء وحلها. يتم تخزين سجلات وملفات التثبيت محلياً في مجلات النظام القياسية."
+        }
+      }
     },
     {
       "id": "OneOhCloud/OneBox",
@@ -5244,7 +5450,37 @@
       "trends": [],
       "selected_date": "2026-12-09",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/OneOhCloud/OneBox/main/.github/assets/brand/readme-hero.png",
+      "copy": {
+        "en": {
+          "title": "OneBox Download & Desktop Guide | NEXDO",
+          "meta_description": "Download OneBox, a cross-platform desktop GUI client powered by the sing-box kernel. Read system requirements, installation steps, and limitations.",
+          "keyword": "OneBox desktop client",
+          "summary": "OneBox is a cross-platform desktop GUI client built using Tauri, React, Rust, and the sing-box network core. It is designed to provide a streamlined subscription-first workflow where users can import remote configurations, select route modes, and start network services. The software manages platform-specific details and includes tray controls, system proxy helpers, and local storage mechanisms for sensitive values.",
+          "benefits": "Provides an intuitive subscription-first workflow for managing remote configuration links and tracking traffic metadata. Features built-in system integration options such as tray controls, system proxy helpers, and automated updater flows.",
+          "install": "Obtain the installation files directly from the official GitHub releases page. Select the appropriate package for your operating system, such as the Windows executable or macOS DMG, and follow the standard installation prompts.",
+          "limitations": "Project maintenance is scheduled to end on December 31, 2027. It does not support exhaustive manual configuration customization for the underlying sing-box core."
+        },
+        "fr": {
+          "title": "Télécharger OneBox | Guide du Logiciel de Bureau NEXDO",
+          "meta_description": "Téléchargez OneBox, un client graphique de bureau multiplateforme basé sur le noyau sing-box. Consultez les étapes d'installation et les limites.",
+          "keyword": "client de bureau OneBox",
+          "summary": "OneBox est un client graphique de bureau multiplateforme développé avec Tauri, React, Rust et le noyau réseau sing-box. Il offre un flux de travail axé sur les abonnements permettant d'importer des configurations distantes, de choisir des modes de routage et de démarrer le service réseau. L'application gère les détails spécifiques à la plateforme, intègre des commandes dans la barre des tâches et propose des mécanismes de stockage sécurisés.",
+          "benefits": "Permet une gestion intuitive des liens de configuration distants et le suivi des métadonnées de trafic. Intègre des options système pratiques comme les contrôles dans la barre des tâches et des assistants de proxy.",
+          "install": "Récupérez la dernière version directement depuis la page officielle des versions GitHub. Choisissez le package adapté à votre système d'exploitation et suivez les instructions de configuration.",
+          "limitations": "La maintenance de ce projet doit s'arrêter le 31 décembre 2027. L'outil ne convient pas aux utilisateurs recherchant un contrôle manuel approfondi du noyau sing-box."
+        },
+        "ar": {
+          "title": "تنزيل عميل سطح المكتب OneBox | NEXDO",
+          "meta_description": "قم بتنزيل OneBox، وهو عميل سطح مكتب رسومي متعدد المنصات مدعوم بنواة sing-box. تعرف على خطوات التثبيت والقيود التقنية.",
+          "keyword": "عميل سطح المكتب OneBox",
+          "summary": "يعتبر OneBox عميل سطح مكتب رسومي متعدد المنصات يعتمد على نواة الشبكة sing-box ومبني باستخدام Tauri وReact وRust. صُمم لتوفير سير عمل يعتمد على الاشتراكات لإيراد تكوينات التحكم عن بعد، وتحديد أوضاع التوجيه، وبدء خدمة الشبكة. يدير التطبيق التفاصيل الخاصة بالمنصات ويشمل عناصر التحكم في علبة النظام ومساعدي الوكيل.",
+          "benefits": "يوفر سير عمل يركز على الاشتراكات لإدارة روابط التكوين عن بعد وتتبع بيانات حركة المرور. يتضمن خيارات تكامل النظام مثل أدوات التحكم في علبة النظام ومساعدين للخادم الوكيل.",
+          "install": "احصل على الإصدار الأحدث مباشرة من صفحة الإصدارات الرسمية على GitHub. اختر الحزمة الملائمة لنظام تشغيلك واتبع خطوات التثبيت القياسية.",
+          "limitations": "من المقرر أن ينتهي دعم وصيانة هذا المشروع في 31 ديسمبر 2027. لا يوفر التطبيق تخصيصاً يدوياً كاملاً ومخصصاً لإعدادات نواة sing-box."
+        }
+      }
     },
     {
       "id": "wilsonglasser/oryxis",
@@ -5420,6 +5656,344 @@
       "selected_date": "2026-12-09",
       "discovery_source": "GitHub Productivity",
       "default_branch": "2_0_master"
+    },
+    {
+      "id": "choco:stunnel",
+      "slug": "stunnel",
+      "name": "stunnel",
+      "description": "SSL encryption wrapper between remote client and local (inetd-startable) or remote server. It can be used to add SSL functionality to commonly used inetd daemons like POP2, POP3, and IMAP servers without any changes in the programs' code. It will negotiate an SSL connection using the OpenSSL or SSLe",
+      "stars": 0,
+      "last_release": "2018-03-29",
+      "last_push": "",
+      "license": "https://www.stunnel.org/sdf_copying.html",
+      "assets": [
+        "Chocolatey Windows package"
+      ],
+      "repo_url": "https://www.stunnel.org/",
+      "release_url": "https://community.chocolatey.org/packages/stunnel",
+      "topics": [
+        "encryption"
+      ],
+      "category": "Security",
+      "score": 66,
+      "trends": [],
+      "selected_date": "2026-12-09",
+      "source_type": "chocolatey",
+      "discovery_source": "Chocolatey",
+      "logo_url": "https://cdn.rawgit.com/dtgm/chocolatey-packages/347e9c828bcbe16a820ef36b07343b058e27a670/icons/stunnel.png",
+      "source_readme": "SSL encryption wrapper between remote client and local (inetd-startable) or remote server. It can be used to add SSL functionality to commonly used inetd daemons like POP2, POP3, and IMAP servers without any changes in the programs' code. It will negotiate an SSL connection using the OpenSSL or SSLeay libraries. It calls the underlying crypto libraries, so stunnel supports whatever cryptographic algorithms you compiled into your crypto package.  Written in C.\n\n#### Documentation\n* [Features](https://www.stunnel.org/features.html)\n* [Screenshot](https://www.stunnel.org/screenshot.html)\n* [FAQ](http://www.usenix.org.uk/mirrors/stunnel/archive/doc-en/FAQ)\n* [Examples](https://www.stunnel.org/examples.html)\n* [Related docs](https://www.stunnel.org/docs.html)"
+    },
+    {
+      "id": "kde:crowtranslate",
+      "slug": "crowtranslate",
+      "name": "Crow Translate",
+      "description": "Application written in C++ / Qt that allows you to translate and speak text using Mozhi.",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/crowtranslate/",
+      "release_url": "https://apps.kde.org/crowtranslate/",
+      "topics": [
+        "kde",
+        "office"
+      ],
+      "category": "Security",
+      "score": 64,
+      "trends": [],
+      "selected_date": "2026-12-09",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.CrowTranslate.png",
+      "source_readme": "Application written in C++ / Qt that allows you to translate and speak text using Mozhi. *While Mozhi acts as a proxy to protect your privacy, the third-party services it uses may store and analyze the text you send. Crow Translate nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch."
+    },
+    {
+      "id": "MacPacker/MacPacker",
+      "slug": "macpacker",
+      "name": "MacPacker",
+      "description": "Archive manager and 7zip replacement for macOS. Preview (nested) archives without extracting them. Extract single files.",
+      "stars": 1693,
+      "last_release": "2026-11-26T00:42:40Z",
+      "last_push": "2026-12-08T23:56:56Z",
+      "license": "GPL-3.0",
+      "assets": [
+        "MacPacker_v1.3.1.dmg"
+      ],
+      "repo_url": "https://github.com/MacPacker/MacPacker",
+      "release_url": "https://github.com/MacPacker/MacPacker/releases/tag/v1.3.1",
+      "topics": [
+        "7z",
+        "7zip",
+        "appkit",
+        "archive",
+        "archive-manager-tools",
+        "archiver",
+        "compression",
+        "decompression",
+        "developer-tools",
+        "extractor",
+        "finder-extension",
+        "gzip",
+        "macos",
+        "macpacker",
+        "nested-archives",
+        "quick-look",
+        "rar",
+        "swiftui",
+        "tar",
+        "zip"
+      ],
+      "category": "Developer",
+      "score": 61.644,
+      "trends": [],
+      "selected_date": "2026-12-09",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
+    },
+    {
+      "id": "kde:chessament",
+      "slug": "chessament",
+      "name": "Chessament",
+      "description": "Chessament nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better!",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/chessament/",
+      "release_url": "https://apps.kde.org/chessament/",
+      "topics": [
+        "kde",
+        "office"
+      ],
+      "category": "Developer",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-09",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.chessament.svg",
+      "source_readme": "Chessament nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/chessament-nightly/org.kde.chessament.flatpakref"
+    },
+    {
+      "id": "kde:calligra.gemini",
+      "slug": "calligra-gemini",
+      "name": "Gemini",
+      "description": "The KDE Office suite for 2-in-1 devices. 2-in-1 devices which can act as both a touch only tablet and a classic clamshell notebook are fast becoming very popular, and after the success of Krita Gemini, the team behind it realised there were plenty of reasons to apply that same concept to other applications, and especially the others in the Calligra suite. In particular the word processor component",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/calligra.gemini/",
+      "release_url": "https://apps.kde.org/calligra.gemini/",
+      "topics": [
+        "kde",
+        "office"
+      ],
+      "category": "Productivity",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-09",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.calligra.gemini.svg",
+      "source_readme": "The KDE Office suite for 2-in-1 devices. 2-in-1 devices which can act as both a touch only tablet and a classic clamshell notebook are fast becoming very popular, and after the success of Krita Gemini, the team behind it realised there were plenty of reasons to apply that same concept to other applications, and especially the others in the Calligra suite. In particular the word processor component Words and presentation tool Stage were deemed ripe for this treatment. With that realisation was born the desire to create Calligra Gemini, an application encasing word processor and presentation components which would function both as a traditional desktop application with a mouse and keyboard, and transform into a touch friendly application on the go, changing the experience to one suitable for all-touch devices without the inconvenience of having to switch to a different application. The Gemini applications combine the power of Calligra's main applications (in Calligra Gemini's case the main office desktop applications, at the moment Words and Stage), with pleasant and explicitly touch optimised experiences based around the same document types. Calligra itself is a large suite of applications, split into three main categories: Office applications, Graphics Applications and Project Management. Please visit the Calligra website to see full descriptions of the many tools. The applications in the Calligra Suite shares some common UI concepts that gives it a modern look better suited for the wide screens of today. One of them is that most formatting is done using dockers which are placed at the side of the windows instead of on the top. This makes more space available for the actual document contents and avoids opening dialogs on top of it. If the user chooses, s/he can rearrange the placement of the dockers around the document area or even tear loose them and let them float freely. The arrangement is saved and reused the next time Calligra is opened. There are many objects and shapes that you can insert into your document, such as geometric shapes, sheet music score, and many more amazing options. All of these shapes are available in all applications, which makes implementing these objects much easier. Calligra uses the Open Document Format (ODF) as its main file format which makes it compatible with most other office applications including OpenOffice.org, LibreOffice and Microsoft Office. It can also import the native file formats of Microsoft Office with great accuracy, in many cases the best you can find."
+    },
+    {
+      "id": "org.ghidra_sre.Ghidra",
+      "slug": "ghidra",
+      "name": "Ghidra",
+      "description": "Ghidra Reverse Engineering Suite",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "Apache-2.0",
+      "assets": [
+        "Flatpak application"
+      ],
+      "repo_url": "https://flathub.org/apps/org.ghidra_sre.Ghidra",
+      "release_url": "https://flathub.org/apps/org.ghidra_sre.Ghidra",
+      "topics": [
+        "Development"
+      ],
+      "category": "Developer",
+      "score": 54,
+      "trends": [],
+      "selected_date": "2026-12-09",
+      "source_type": "flathub",
+      "discovery_source": "Flathub",
+      "logo_url": "https://dl.flathub.org/media/org/ghidra_sre/Ghidra/14d8ad821251bc65df581b02db0aa698/icons/128x128/org.ghidra_sre.Ghidra.png",
+      "source_readme": "Ghidra Reverse Engineering Suite Ghidra is a software reverse engineering (SRE) framework. This framework includes\n      a suite of full-featured, high-end software analysis tools that enable users to\n      analyze compiled code. Capabilities include disassembly, assembly, decompilation, graphing, and scripting,\n      along with hundreds of other features. Ghidra supports a wide variety of processor\n      instruction sets and executable formats and can be run in both user-interactive and\n      automated modes. Users may also develop their own Ghidra plug-in components and/or\n      scripts using Java or Python."
+    },
+    {
+      "id": "kde:ark",
+      "slug": "ark",
+      "name": "Ark",
+      "description": "Ark is a graphical file compression/decompression utility with support for multiple formats,\nincluding tar, gzip, bzip2, rar and zip, as well as CD-ROM images.\nArk can be used to browse, extract, create, and modify archives.",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/ark/",
+      "release_url": "https://apps.kde.org/ark/",
+      "topics": [
+        "kde",
+        "utilities"
+      ],
+      "category": "Creative",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-09",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.ark.svg",
+      "source_readme": "Ark is a graphical file compression/decompression utility with support for multiple formats,\nincluding tar, gzip, bzip2, rar and zip, as well as CD-ROM images.\nArk can be used to browse, extract, create, and modify archives. Qt Designer UI File Viewer in KParts-using software Rendered display of Markdown files in KParts-using software Rendered display of SVG files in KParts-using software Ark nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/ark-nightly/org.kde.ark.flatpakref"
+    },
+    {
+      "id": "kde:okteta",
+      "slug": "okteta",
+      "name": "Okteta",
+      "description": "Okteta is a simple editor for the raw data of files.",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/okteta/",
+      "release_url": "https://apps.kde.org/okteta/",
+      "topics": [
+        "kde",
+        "utilities"
+      ],
+      "category": "Creative",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-09",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.okteta.svg",
+      "source_readme": "Okteta is a simple editor for the raw data of files. Okteta nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/okteta-nightly/org.kde.okteta.flatpakref"
+    },
+    {
+      "id": "kde:calligra",
+      "slug": "calligra",
+      "name": "Calligra",
+      "description": "Calligra is an office and graphics suite. It contains applications for word processing, spreadsheets, presentation and vector graphics.",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/calligra/",
+      "release_url": "https://apps.kde.org/calligra/",
+      "topics": [
+        "kde",
+        "office"
+      ],
+      "category": "Creative",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-09",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.calligra.svg",
+      "source_readme": "Calligra is an office and graphics suite. It contains applications for word processing, spreadsheets, presentation and vector graphics. Words is an intuitive word processor and desktop publisher application.\nWith it, you can create informative and attractive documents with pleasure and ease. Calligra Sheets is a fully-featured calculation and spreadsheet tool.\nUse it to quickly create and calculate various business-related spreadsheets, such as income and expenditure, employee working hours, etc. Calligra Stage is an easy to use yet still flexible presentation application.\nYou can easily create presentations containing a rich variety of elements, from graphics to text, from charts to images. Calligra Stage is extensible through a plugin system,\nso it is easy to add new effects, new content elements or even new ways of managing your presentation. Because of the integration with Calligra, all the power and flexibility\nof the Calligra content elements are available to Stage. Karbon is a vector drawing application with a user interface that is easy to use, highly customizable and extensible.\nThat makes Karbon a great application for users starting to explore the world of vector graphics as well as for artists\nwanting to create breathtaking vector art. The most significant changes are that Calligra has been fully transitioned to Qt6 and KF6, along with a major overhaul of its user interface. Words, Sheets, and Stage now feature a new sidebar design. The “Custom Shape” docker has been removed, and custom shapes are now accessible through a popup menu in the toolbar across all Calligra applications. We simplified the toolbar and removed the basic copy, paste and cut actions. Calligra nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/calligra-nightly/org.kde.calligra.flatpakref"
+    },
+    {
+      "id": "kde:calligra.stage",
+      "slug": "calligra-stage",
+      "name": "Calligra Stage",
+      "description": "Calligra Stage is an easy to use yet still flexible presentation application.\nYou can easily create presentations containing a rich variety of elements, from graphics to text, from charts to images. Calligra Stage is extensible through a plugin system,\nso it is easy to add new effects, new content elements or even new ways of managing your presentation. Because of the integration with Calligra, al",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/calligra.stage/",
+      "release_url": "https://apps.kde.org/calligra.stage/",
+      "topics": [
+        "kde",
+        "office"
+      ],
+      "category": "Creative",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-09",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.calligra.stage.svg",
+      "source_readme": "Calligra Stage is an easy to use yet still flexible presentation application.\nYou can easily create presentations containing a rich variety of elements, from graphics to text, from charts to images. Calligra Stage is extensible through a plugin system,\nso it is easy to add new effects, new content elements or even new ways of managing your presentation. Because of the integration with Calligra, all the power and flexibility\nof the Calligra content elements are available to Stage. The most significant changes are that Calligra has been fully transitioned to Qt6 and KF6, along with a major overhaul of its user interface. Stage didn’t really change aside of the sidebar redesign. The tooltip for the slides are also now compatible with Wayland."
+    },
+    {
+      "id": "kde:calligra.words",
+      "slug": "calligra-words",
+      "name": "Calligra Words",
+      "description": "Words is an intuitive word processor and desktop publisher application.\nWith it, you can create informative and attractive documents with pleasure and ease.",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/calligra.words/",
+      "release_url": "https://apps.kde.org/calligra.words/",
+      "topics": [
+        "kde",
+        "office"
+      ],
+      "category": "Creative",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-09",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.calligra.words.svg",
+      "source_readme": "Words is an intuitive word processor and desktop publisher application.\nWith it, you can create informative and attractive documents with pleasure and ease. The most significant changes are that Calligra has been fully transitioned to Qt6 and KF6, along with a major overhaul of its user interface. Word now features the new sidebar design, and the main view uses a shadow to define the document borders. The Style Manager and Page Layout dialog were also updated with a new design."
+    },
+    {
+      "id": "gnome:1839",
+      "slug": "gupnp-dlna",
+      "name": "gupnp-dlna",
+      "description": "GUPnP DLNA is a small utility library that aims to ease the DLNA-related tasks\r\nsuch as media profile guessing, transcoding to a given profile, etc.",
+      "stars": 1,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-3.0-or-later",
+      "assets": [
+        "GNOME desktop application"
+      ],
+      "repo_url": "https://gitlab.gnome.org/GNOME/gupnp-dlna",
+      "release_url": "https://gitlab.gnome.org/GNOME/gupnp-dlna",
+      "topics": [
+        "gnome",
+        "utility"
+      ],
+      "category": "Developer",
+      "score": 49,
+      "trends": [],
+      "selected_date": "2026-12-09",
+      "source_type": "gnome",
+      "discovery_source": "GNOME",
+      "logo_url": "https://gitlab.gnome.org/uploads/-/system/project/avatar/1839/rect5352.png?v=1776875660",
+      "source_readme": "GUPnP DLNA is a small utility library that aims to ease the DLNA-related tasks\r\nsuch as media profile guessing, transcoding to a given profile, etc. # GUPnP DLNA\n\nGUPnP is an object-oriented open source framework for creating UPnP devices and\ncontrol points, written in C using GObject and libsoup. The GUPnP API is\nintended to be easy to use, efficient and flexible.\n\nGUPnP DLNA is a small utility library that aims to ease the DLNA-related tasks\nsuch as media profile guessing, transcoding to a given profile, etc.\n\nGUPnP DLNA is free software released under the GNU LGPL."
     }
   ],
   "published": [
@@ -5438,7 +6012,15 @@
     "ksystemlog",
     "calligra-sheets",
     "epiphany",
-    "gupnp-av"
+    "gupnp-av",
+    "satisfactorymodmanager",
+    "onebox",
+    "local-upscale",
+    "upcomputer",
+    "hamster",
+    "fanurio",
+    "invoice-ninja",
+    "openhabittracker"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -5448,7 +6030,34 @@
     "patina": "No verified app logo in publisher README or repository",
     "intellij-idea": "Expecting property name enclosed in double quotes: line 25 column 5 (char 3065)",
     "1password": "Malformed id selector at position 7\n  line 1:\narticle#1password\n       ^",
-    "urbackup-client-install": "App name missing in en title"
+    "urbackup-client-install": "App name missing in en title",
+    "moonlight-qt": "No verified app logo in publisher README or repository",
+    "vykar": "No verified app logo in publisher README or repository",
+    "imessage-exporter": "No verified app logo in publisher README or repository",
+    "docker-credential-helpers": "No verified app logo in publisher README or repository",
+    "webman-mod": "No verified app logo in publisher README or repository",
+    "urbackup-backend": "No verified app logo in publisher README or repository",
+    "codex": "No verified app logo in publisher README or repository",
+    "vnote": "No verified app logo in publisher README or repository",
+    "pdd": "No verified app logo in publisher README or repository",
+    "diy-layout-creator": "No verified app logo in publisher README or repository",
+    "neomacs": "No verified app logo in publisher README or repository",
+    "sleek": "No verified app logo in publisher README or repository",
+    "kitty": "No verified app logo in publisher README or repository",
+    "gortex": "No verified app logo in publisher README or repository",
+    "otel-desktop-viewer": "No verified app logo in publisher README or repository",
+    "windshift": "No verified app logo in publisher README or repository",
+    "phosphene": "No verified app logo in publisher README or repository",
+    "mnemo": "No verified app logo in publisher README or repository",
+    "kiri": "No verified app logo in publisher README or repository",
+    "yapa-2": "No verified app logo in publisher README or repository",
+    "macpacker": "No verified app logo in publisher README or repository",
+    "tinta": "No verified app logo in publisher README or repository",
+    "nomo": "No verified app logo in publisher README or repository",
+    "epiq": "No verified app logo in publisher README or repository",
+    "codeaf": "No verified app logo in publisher README or repository",
+    "screenrecorder": "No verified app logo in publisher README or repository",
+    "knovum": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "syncthing-macos": 1,
@@ -5474,14 +6083,49 @@
     "ksystemlog": 1,
     "calligra-sheets": 1,
     "epiphany": 1,
-    "gupnp-av": 1
+    "gupnp-av": 1,
+    "moonlight-qt": 1,
+    "vykar": 1,
+    "imessage-exporter": 1,
+    "docker-credential-helpers": 1,
+    "webman-mod": 1,
+    "urbackup-backend": 1,
+    "satisfactorymodmanager": 1,
+    "onebox": 1,
+    "codex": 1,
+    "vnote": 1,
+    "pdd": 1,
+    "diy-layout-creator": 1,
+    "neomacs": 1,
+    "sleek": 1,
+    "kitty": 1,
+    "gortex": 1,
+    "otel-desktop-viewer": 1,
+    "local-upscale": 1,
+    "upcomputer": 1,
+    "windshift": 1,
+    "phosphene": 1,
+    "mnemo": 1,
+    "kiri": 1,
+    "yapa-2": 1,
+    "macpacker": 1,
+    "tinta": 1,
+    "nomo": 1,
+    "epiq": 1,
+    "codeaf": 1,
+    "screenrecorder": 1,
+    "knovum": 1,
+    "hamster": 1,
+    "fanurio": 1,
+    "invoice-ninja": 1,
+    "openhabittracker": 1
   },
   "target_per_category": 10,
   "available_by_category": {
-    "Security": 37,
-    "Productivity": 30,
-    "Creative": 40,
+    "Security": 39,
+    "Productivity": 31,
+    "Creative": 45,
     "Utilities": 19,
-    "Developer": 40
+    "Developer": 44
   }
 }
