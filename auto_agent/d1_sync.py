@@ -333,7 +333,6 @@ def verify_remote_state(
         "UNION ALL SELECT 'articles_count', COUNT(*), COUNT(DISTINCT canonical_path) FROM articles;"
         "SELECT locale, vertical, COUNT(*) AS cnt FROM apps GROUP BY locale, vertical ORDER BY locale, vertical;"
         "SELECT locale, COUNT(*) AS cnt FROM articles GROUP BY locale ORDER BY locale;"
-        "PRAGMA page_count; PRAGMA page_size;"
         "SELECT name FROM sqlite_master WHERE type='table' AND name='d1_migrations';"
         "SELECT canonical_path FROM apps;"
         "SELECT canonical_path FROM articles;"
@@ -343,29 +342,26 @@ def verify_remote_state(
     summary_rows = entries[0].get("results", []) if len(entries) > 0 else []
     app_locale_vertical = entries[1].get("results", []) if len(entries) > 1 else []
     article_locale = entries[2].get("results", []) if len(entries) > 2 else []
-    page_count_res = entries[3].get("results", [{}]) if len(entries) > 3 else [{}]
-    page_size_res = entries[4].get("results", [{}]) if len(entries) > 4 else [{}]
-    has_mig_table = bool(entries[5].get("results", []) if len(entries) > 5 else [])
-    remote_app_paths = {r.get("canonical_path") for r in (entries[6].get("results", []) if len(entries) > 6 else []) if isinstance(r, dict)}
-    remote_art_paths = {r.get("canonical_path") for r in (entries[7].get("results", []) if len(entries) > 7 else []) if isinstance(r, dict)}
+    has_mig_table = bool(entries[3].get("results", []) if len(entries) > 3 else [])
+    remote_app_paths = {r.get("canonical_path") for r in (entries[4].get("results", []) if len(entries) > 4 else []) if isinstance(r, dict)}
+    remote_art_paths = {r.get("canonical_path") for r in (entries[5].get("results", []) if len(entries) > 5 else []) if isinstance(r, dict)}
 
     mig_rows: list[dict[str, Any]] = []
     if has_mig_table:
-        mig_entries, m_reads, m_writes, _ = _exec_sql(
+        mig_entries, m_reads, m_writes, m_size = _exec_sql(
             sql="SELECT name FROM d1_migrations ORDER BY id;",
             wrangler_path=wrangler_path,
             runner=runner,
         )
         reads += m_reads
         writes += m_writes
+        size_after = max(size_after, m_size)
         mig_rows = mig_entries[0].get("results", []) if mig_entries else []
 
     counts_map = {r["k"]: (int(r["v"]), int(r["u"])) for r in summary_rows if isinstance(r, dict) and "k" in r}
     apps_total, apps_unique = counts_map.get("apps_count", (0, 0))
     articles_total, articles_unique = counts_map.get("articles_count", (0, 0))
-    page_count = int((page_count_res[0] if page_count_res else {}).get("page_count") or 0)
-    page_size = int((page_size_res[0] if page_size_res else {}).get("page_size") or 4096)
-    db_size_bytes = size_after or (page_count * page_size)
+    db_size_bytes = size_after
 
     expected_app_set = {r["canonical_path"] for r in expected_apps}
     expected_art_set = {r["canonical_path"] for r in expected_articles}

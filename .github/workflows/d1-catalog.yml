@@ -68,7 +68,7 @@ jobs:
         run: |
           python auto_agent/d1_sync.py \
             --mode full \
-            --batch-size 80
+            --batch-size 120
       - name: Commit D1 sync checkpoint and status
         shell: bash
         run: |

@@ -90,11 +90,9 @@ class D1SyncTests(unittest.TestCase):
                 # verify_remote_state queries
                 if "sqlite_master" in " ".join(cmd):
                     return 0, json.dumps([
-                        {"results": [{"k": "apps_count", "v": 5, "u": 5}, {"k": "articles_count", "v": 1, "u": 1}], "success": True, "meta": {"rows_read": 6, "rows_written": 0}},
+                        {"results": [{"k": "apps_count", "v": 5, "u": 5}, {"k": "articles_count", "v": 1, "u": 1}], "success": True, "meta": {"rows_read": 6, "rows_written": 0, "size_after": 65536}},
                         {"results": [{"locale": "en", "vertical": "pc", "cnt": 5}], "success": True, "meta": {}},
                         {"results": [{"locale": "en", "cnt": 1}], "success": True, "meta": {}},
-                        {"results": [{"page_count": 16}], "success": True, "meta": {}},
-                        {"results": [{"page_size": 4096}], "success": True, "meta": {}},
                         {"results": [{"name": "d1_migrations"}], "success": True, "meta": {}},
                         {"results": [{"canonical_path": a["canonical_path"]} for a in SAMPLE_APPS], "success": True, "meta": {}},
                         {"results": [{"canonical_path": "/blog/guide-1/"}], "success": True, "meta": {}},
