@@ -1,0 +1,186 @@
+{
+  "status": "synced",
+  "binding_configured": true,
+  "mode": "full",
+  "synced_rows_this_run": 5870,
+  "last_successful_sync": "2026-12-09T22:40:25Z",
+  "last_error": null,
+  "record_counts": {
+    "local_apps": 5678,
+    "local_articles": 192,
+    "remote_apps": 5678,
+    "remote_articles": 192,
+    "missing_apps": 0,
+    "missing_articles": 0
+  },
+  "database_size_bytes": 16633856,
+  "migrations_applied": [
+    "0001_catalog.sql"
+  ],
+  "daily_usage": {
+    "date": "2026-12-09",
+    "rows_read": 35559,
+    "rows_written": 29191
+  },
+  "free_limits": {
+    "daily_writes_limit": 100000,
+    "daily_reads_limit": 5000000,
+    "database_size_limit_bytes": 524288000
+  },
+  "remote_details": {
+    "database_name": "nexdo-catalog",
+    "database_id": "8161d7f1-96de-4770-a583-40c1081200ff",
+    "apps_count": 5678,
+    "apps_unique_paths": 5678,
+    "articles_count": 192,
+    "articles_unique_paths": 192,
+    "apps_by_locale_vertical": [
+      {
+        "locale": "ar",
+        "vertical": "ai-tools",
+        "cnt": 120
+      },
+      {
+        "locale": "ar",
+        "vertical": "browser-extensions",
+        "cnt": 120
+      },
+      {
+        "locale": "ar",
+        "vertical": "games",
+        "cnt": 333
+      },
+      {
+        "locale": "ar",
+        "vertical": "mcp",
+        "cnt": 120
+      },
+      {
+        "locale": "ar",
+        "vertical": "mobile",
+        "cnt": 200
+      },
+      {
+        "locale": "ar",
+        "vertical": "pc",
+        "cnt": 671
+      },
+      {
+        "locale": "ar",
+        "vertical": "tv-apps",
+        "cnt": 208
+      },
+      {
+        "locale": "ar",
+        "vertical": "wordpress-plugins",
+        "cnt": 120
+      },
+      {
+        "locale": "en",
+        "vertical": "ai-tools",
+        "cnt": 120
+      },
+      {
+        "locale": "en",
+        "vertical": "browser-extensions",
+        "cnt": 120
+      },
+      {
+        "locale": "en",
+        "vertical": "games",
+        "cnt": 333
+      },
+      {
+        "locale": "en",
+        "vertical": "mcp",
+        "cnt": 120
+      },
+      {
+        "locale": "en",
+        "vertical": "mobile",
+        "cnt": 200
+      },
+      {
+        "locale": "en",
+        "vertical": "pc",
+        "cnt": 673
+      },
+      {
+        "locale": "en",
+        "vertical": "tv-apps",
+        "cnt": 208
+      },
+      {
+        "locale": "en",
+        "vertical": "wordpress-plugins",
+        "cnt": 120
+      },
+      {
+        "locale": "fr",
+        "vertical": "ai-tools",
+        "cnt": 120
+      },
+      {
+        "locale": "fr",
+        "vertical": "browser-extensions",
+        "cnt": 120
+      },
+      {
+        "locale": "fr",
+        "vertical": "games",
+        "cnt": 333
+      },
+      {
+        "locale": "fr",
+        "vertical": "mcp",
+        "cnt": 120
+      },
+      {
+        "locale": "fr",
+        "vertical": "mobile",
+        "cnt": 200
+      },
+      {
+        "locale": "fr",
+        "vertical": "pc",
+        "cnt": 671
+      },
+      {
+        "locale": "fr",
+        "vertical": "tv-apps",
+        "cnt": 208
+      },
+      {
+        "locale": "fr",
+        "vertical": "wordpress-plugins",
+        "cnt": 120
+      }
+    ],
+    "articles_by_locale": [
+      {
+        "locale": "ar",
+        "cnt": 64
+      },
+      {
+        "locale": "en",
+        "cnt": 64
+      },
+      {
+        "locale": "fr",
+        "cnt": 64
+      }
+    ],
+    "database_size_bytes": 16633856,
+    "migrations_applied": [
+      "0001_catalog.sql"
+    ],
+    "missing_app_count": 0,
+    "missing_article_count": 0,
+    "missing_sample": [],
+    "reconciled": true,
+    "verify_rows_read": 17622,
+    "verify_rows_written": 0
+  },
+  "sample_verified": null,
+  "updated_at": "2026-12-09T22:40:25Z"
+}
