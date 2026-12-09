@@ -200,7 +200,7 @@ jobs:
           (preview_root / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf-8')
           print('Prepared isolated D1 preview QA targets:', json.dumps(manifest))
           PY_PREP
-      - name: Upload non-production Worker version for D1 QA
+      - name: Upload non-production Worker version and start isolated remote D1 QA session
         id: upload
         shell: bash
         run: |
@@ -209,12 +209,64 @@ jobs:
             --config /tmp/nexdo-preview/wrangler.jsonc \
             --preview-alias d1-qa \
             --message "NEXDO Phase 7 D1 Preview QA" | tee /tmp/nexdo-preview/upload.log
-          url=$(grep -oE 'https://[a-zA-Z0-9.-]+\.workers\.dev' /tmp/nexdo-preview/upload.log | tail -n1)
-          test -n "$url" || { echo "No preview URL emitted"; exit 1; }
-          echo "preview_url=$url" >> "$GITHUB_OUTPUT"
+          url=$(grep -oE 'https://[a-zA-Z0-9.-]+\.workers\.dev' /tmp/nexdo-preview/upload.log | tail -n1 || true)
+          if [ -n "$url" ]; then
+            echo "preview_url=$url" >> "$GITHUB_OUTPUT"
+            echo "qa_mode=version_url" >> "$GITHUB_OUTPUT"
+          else
+            echo "No workers.dev preview URL emitted (workers_dev=false on service); starting isolated wrangler dev --remote preview against nexdo-catalog"
+            echo "preview_url=http://127.0.0.1:8787" >> "$GITHUB_OUTPUT"
+            echo "qa_mode=wrangler_dev_remote" >> "$GITHUB_OUTPUT"
+          fi
       - name: Verify live D1 rendering, SEO, RTL, redirects, 404 and static delivery on preview URL
         shell: bash
         run: |
+          DEV_PID=""
+          cleanup() {
+            if [ -n "$DEV_PID" ]; then
+              kill "$DEV_PID" 2>/dev/null || true
+            fi
+          }
+          trap cleanup EXIT
+
+          if [ "${{ steps.upload.outputs.qa_mode }}" = "wrangler_dev_remote" ]; then
+            npx --yes wrangler@4 dev --remote --config /tmp/nexdo-preview/wrangler.jsonc --port 8787 --ip 127.0.0.1 >/tmp/nexdo-preview/dev.log 2>&1 &
+            DEV_PID=$!
+            ready=0
+            for i in $(seq 1 40); do
+              if ! kill -0 "$DEV_PID" 2>/dev/null; then
+                break
+              fi
+              if curl -sSf "http://127.0.0.1:8787/_nexdo/d1-health" >/dev/null 2>&1; then
+                ready=1
+                break
+              fi
+              sleep 2
+            done
+            if [ "$ready" -ne 1 ]; then
+              cat /tmp/nexdo-preview/dev.log || true
+              echo "Falling back to remote D1 binding mode inside isolated workerd"
+              python - <<'PY_REMOTE_CFG'
+          import json
+          from pathlib import Path
+          p = Path('/tmp/nexdo-preview/wrangler.jsonc')
+          c = json.loads(p.read_text())
+          c['d1_databases'][0]['remote'] = True
+          p.write_text(json.dumps(c, indent=2) + '\n')
+          PY_REMOTE_CFG
+              npx --yes wrangler@4 dev --config /tmp/nexdo-preview/wrangler.jsonc --port 8787 --ip 127.0.0.1 >/tmp/nexdo-preview/dev.log 2>&1 &
+              DEV_PID=$!
+              for i in $(seq 1 40); do
+                if curl -sSf "http://127.0.0.1:8787/_nexdo/d1-health" >/dev/null 2>&1; then
+                  ready=1
+                  break
+                fi
+                sleep 2
+              done
+              test "$ready" -eq 1 || { cat /tmp/nexdo-preview/dev.log || true; exit 1; }
+            fi
+          fi
+
           python - <<'PY_QA'
           import json, time, urllib.error, urllib.request
           from bs4 import BeautifulSoup
@@ -290,6 +342,7 @@ jobs:
           path: |
             /tmp/nexdo-preview/qa-report.json
             /tmp/nexdo-preview/upload.log
+            /tmp/nexdo-preview/dev.log
           retention-days: 14
 
   verify_live:
