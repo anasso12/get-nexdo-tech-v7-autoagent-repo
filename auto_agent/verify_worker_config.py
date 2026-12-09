@@ -7,6 +7,31 @@ from public_urls import RedirectBuildResult, validate as validate_redirect_map
 
 ROOT = Path(__file__).resolve().parents[1]
 
+D1_DETAIL_PREFIXES = [
+    '/apps/*', '/fr/apps/*', '/ar/apps/*',
+    '/mobile/apps/*', '/fr/mobile/apps/*', '/ar/mobile/apps/*',
+    '/games/apps/*', '/fr/games/apps/*', '/ar/games/apps/*',
+    '/wordpress-plugins/apps/*', '/fr/wordpress-plugins/apps/*', '/ar/wordpress-plugins/apps/*',
+    '/ai-tools/apps/*', '/fr/ai-tools/apps/*', '/ar/ai-tools/apps/*',
+    '/mcp/apps/*', '/fr/mcp/apps/*', '/ar/mcp/apps/*',
+    '/browser-extensions/apps/*', '/fr/browser-extensions/apps/*', '/ar/browser-extensions/apps/*',
+    '/tv-apps/apps/*', '/fr/tv-apps/apps/*', '/ar/tv-apps/apps/*',
+    '/blog/*', '/fr/blog/*', '/ar/blog/*',
+]
+
+
+def _validate_d1_binding(cfg: dict) -> bool:
+    dbs = cfg.get('d1_databases')
+    if not dbs:
+        return False
+    assert isinstance(dbs, list) and len(dbs) == 1, 'Expected single DB binding in d1_databases'
+    db = dbs[0]
+    assert db.get('binding') == 'DB', 'D1 binding name must be DB'
+    assert db.get('database_name') == 'nexdo-catalog', 'D1 database_name must be nexdo-catalog'
+    assert db.get('database_id') == '8161d7f1-96de-4770-a583-40c1081200ff', 'Unexpected D1 database_id'
+    assert db.get('migrations_dir') == 'worker/migrations', 'D1 migrations_dir must be worker/migrations'
+    return True
+
 
 def validate(cfg, root=ROOT):
     assert cfg.get('name') == 'nexdo', 'Refusing to deploy to another Worker'
@@ -20,7 +45,11 @@ def validate(cfg, root=ROOT):
     # Unmatched legacy URLs rely on not_found_handling="none" so the Worker
     # executes redirect-map lookups while existing static assets bypass Worker.
     assert assets.get('not_found_handling') == 'none', 'not_found_handling must be "none" so unmatched paths reach Worker redirects'
-    assert assets.get('run_worker_first') == HTML_ALIASES, 'Worker execution must remain restricted to approved aliases'
+    d1_enabled = _validate_d1_binding(cfg)
+    expected_rwf = list(HTML_ALIASES) + (D1_DETAIL_PREFIXES if d1_enabled else [])
+    assert assets.get('run_worker_first') == expected_rwf, (
+        f'Worker execution must match exact selective patterns ({len(expected_rwf)} expected)'
+    )
     for path in ('worker/redirects.mjs', 'worker/redirect-map.json', 'site/index.html', 'site/sitemap.xml'):
         assert (root / path).is_file(), 'Missing required file: ' + path
     for alias in HTML_ALIASES:

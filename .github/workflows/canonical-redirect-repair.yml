@@ -76,6 +76,13 @@ jobs:
         run: python auto_agent/search_console_technical.py
       - name: Verify production SEO and AdSense ownership
         run: bash auto_agent/verify_live_seo.sh
+      - name: Verify live D1 binding on production when bound
+        if: env.ENABLE_WORKER_DEPLOY == 'true'
+        shell: bash
+        run: |
+          if grep -q '"d1_databases"' wrangler.jsonc; then
+            python auto_agent/d1_sync.py --mode verify-live --live-url https://nexdo.tech
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:

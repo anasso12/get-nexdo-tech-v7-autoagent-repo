@@ -11,7 +11,19 @@ assert.equal(cfg.workers_dev, false);
 assert.equal(cfg.assets.binding, 'ASSETS');
 assert.equal(cfg.assets.html_handling, 'auto-trailing-slash');
 assert.equal(cfg.assets.not_found_handling, 'none');
-assert.deepEqual(cfg.assets.run_worker_first, aliases);
+const d1DetailPrefixes = [
+  '/apps/*', '/fr/apps/*', '/ar/apps/*',
+  '/mobile/apps/*', '/fr/mobile/apps/*', '/ar/mobile/apps/*',
+  '/games/apps/*', '/fr/games/apps/*', '/ar/games/apps/*',
+  '/wordpress-plugins/apps/*', '/fr/wordpress-plugins/apps/*', '/ar/wordpress-plugins/apps/*',
+  '/ai-tools/apps/*', '/fr/ai-tools/apps/*', '/ar/ai-tools/apps/*',
+  '/mcp/apps/*', '/fr/mcp/apps/*', '/ar/mcp/apps/*',
+  '/browser-extensions/apps/*', '/fr/browser-extensions/apps/*', '/ar/browser-extensions/apps/*',
+  '/tv-apps/apps/*', '/fr/tv-apps/apps/*', '/ar/tv-apps/apps/*',
+  '/blog/*', '/fr/blog/*', '/ar/blog/*',
+];
+const hasD1 = Array.isArray(cfg.d1_databases) && cfg.d1_databases.some(d => d.binding === 'DB');
+assert.deepEqual(cfg.assets.run_worker_first, hasD1 ? [...aliases, ...d1DetailPrefixes] : aliases);
 assert.equal(aliases.length, 5);
 
 let calls = 0;

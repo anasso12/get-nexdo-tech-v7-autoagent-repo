@@ -1,0 +1,327 @@
+name: NEXDO — D1 Catalog Sync and Preview QA
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'D1 bootstrap import, incremental sync, non-production preview QA, or live verification'
+        required: true
+        type: choice
+        options: [bootstrap_import, incremental_sync, preview_qa, verify_live]
+        default: incremental_sync
+
+permissions:
+  contents: write
+
+concurrency:
+  group: get-nexdo-d1-catalog
+  cancel-in-progress: false
+
+jobs:
+  bootstrap_import:
+    if: github.repository == 'anasso12/get-nexdo-tech-v7-autoagent-repo' && inputs.mode == 'bootstrap_import'
+    runs-on: ${{ vars.NEXDO_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 45
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CI: 'true'
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Restore incremental build cache
+        uses: actions/cache@v4
+        with:
+          path: .nexdo-cache
+          key: ${{ runner.os }}-nexdo-d1-${{ github.run_id }}
+          restore-keys: |
+            ${{ runner.os }}-nexdo-d1-
+            ${{ runner.os }}-nexdo-stage-
+      - run: python -m pip install --disable-pip-version-check "beautifulsoup4>=4.12,<5"
+      - name: Verify Cloudflare credentials
+        run: |
+          test -n "$CLOUDFLARE_ACCOUNT_ID"
+          test -n "$CLOUDFLARE_API_TOKEN"
+      - name: Audit and export SQLite-verified D1 catalog
+        run: |
+          python auto_agent/d1_catalog.py \
+            --export-sql /tmp/nexdo-catalog.sql \
+            --audit-json /tmp/d1-audit.json \
+            --verify-sqlite \
+            --plan-offload \
+            --strict
+      - name: Reconcile Wrangler migrations & verify sample D1 import
+        run: |
+          python auto_agent/d1_sync.py \
+            --reconcile-migrations \
+            --mode sample \
+            --sample 12
+      - name: Import complete catalog in Free-tier controlled batches
+        run: |
+          python auto_agent/d1_sync.py \
+            --mode full \
+            --batch-size 80
+      - name: Commit D1 sync checkpoint and status
+        shell: bash
+        run: |
+          git config user.name 'NEXDO D1 Agent'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add auto_agent/state/d1-sync-checkpoint.json auto_agent/state/d1-sync-status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "auto: bootstrap D1 catalog sync and verification [skip ci]"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: d1-bootstrap-report
+          path: |
+            /tmp/d1-audit.json
+            auto_agent/state/d1-sync-status.json
+          retention-days: 14
+
+  incremental_sync:
+    if: github.repository == 'anasso12/get-nexdo-tech-v7-autoagent-repo' && inputs.mode == 'incremental_sync'
+    runs-on: ${{ vars.NEXDO_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 20
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CI: 'true'
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/cache@v4
+        with:
+          path: .nexdo-cache
+          key: ${{ runner.os }}-nexdo-d1-${{ github.run_id }}
+          restore-keys: |
+            ${{ runner.os }}-nexdo-d1-
+            ${{ runner.os }}-nexdo-stage-
+      - run: python -m pip install --disable-pip-version-check "beautifulsoup4>=4.12,<5"
+      - run: python auto_agent/d1_sync.py --mode incremental
+      - name: Commit incremental checkpoint
+        shell: bash
+        run: |
+          git config user.name 'NEXDO D1 Agent'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add auto_agent/state/d1-sync-checkpoint.json auto_agent/state/d1-sync-status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "auto: incremental D1 catalog sync [skip ci]"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+
+  preview_qa:
+    if: github.repository == 'anasso12/get-nexdo-tech-v7-autoagent-repo' && inputs.mode == 'preview_qa'
+    runs-on: ${{ vars.NEXDO_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 25
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CI: 'true'
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install --disable-pip-version-check "beautifulsoup4>=4.12,<5"
+      - name: Prepare isolated preview bundle with omitted sample detail pages
+        id: prep
+        shell: bash
+        run: |
+          rm -rf /tmp/nexdo-preview
+          mkdir -p /tmp/nexdo-preview
+          cp -r site /tmp/nexdo-preview/site
+          python - <<'PY_PREP'
+          import json
+          from pathlib import Path
+
+          preview_root = Path('/tmp/nexdo-preview')
+          preview_site = preview_root / 'site'
+          repo_root = Path('.').resolve()
+
+          app_slug = next(
+              p.parent.name for p in sorted(preview_site.glob('apps/*/index.html'))
+              if (preview_site / 'fr/apps' / p.parent.name / 'index.html').is_file()
+              and (preview_site / 'ar/apps' / p.parent.name / 'index.html').is_file()
+          )
+          game_slug = next(
+              p.parent.name for p in sorted(preview_site.glob('games/apps/*/index.html'))
+              if (preview_site / 'fr/games/apps' / p.parent.name / 'index.html').is_file()
+              and (preview_site / 'ar/games/apps' / p.parent.name / 'index.html').is_file()
+          )
+          blog_slug = next(
+              p.parent.name for p in sorted(preview_site.glob('blog/*/index.html'))
+              if (preview_site / 'fr/blog' / p.parent.name / 'index.html').is_file()
+              and (preview_site / 'ar/blog' / p.parent.name / 'index.html').is_file()
+          )
+          kept_app_slug = next(
+              p.parent.name for p in sorted(preview_site.glob('apps/*/index.html'))
+              if p.parent.name != app_slug
+          )
+
+          omitted = []
+          for prefix in ('', 'fr/', 'ar/'):
+              for rel in (f'{prefix}apps/{app_slug}', f'{prefix}games/apps/{game_slug}', f'{prefix}blog/{blog_slug}'):
+                  target = preview_site / rel / 'index.html'
+                  assert target.is_file(), f'Missing expected source HTML: {target}'
+                  target.unlink()
+                  omitted.append(f'/{rel}/')
+
+          cfg = json.loads((repo_root / 'wrangler.jsonc').read_text(encoding='utf-8'))
+          cfg['preview_urls'] = True
+          cfg['workers_dev'] = False
+          cfg['main'] = str(repo_root / 'worker/redirects.mjs')
+          cfg['assets']['directory'] = str(preview_site)
+          (preview_root / 'wrangler.jsonc').write_text(json.dumps(cfg, indent=2) + '\n', encoding='utf-8')
+          manifest = {'omitted': omitted, 'kept_static': f'/apps/{kept_app_slug}/'}
+          (preview_root / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf-8')
+          print('Prepared isolated D1 preview QA targets:', json.dumps(manifest))
+          PY_PREP
+      - name: Upload non-production Worker version for D1 QA
+        id: upload
+        shell: bash
+        run: |
+          set -o pipefail
+          npx --yes wrangler@4 versions upload \
+            --config /tmp/nexdo-preview/wrangler.jsonc \
+            --preview-alias d1-qa \
+            --message "NEXDO Phase 7 D1 Preview QA" | tee /tmp/nexdo-preview/upload.log
+          url=$(grep -oE 'https://[a-zA-Z0-9.-]+\.workers\.dev' /tmp/nexdo-preview/upload.log | tail -n1)
+          test -n "$url" || { echo "No preview URL emitted"; exit 1; }
+          echo "preview_url=$url" >> "$GITHUB_OUTPUT"
+      - name: Verify live D1 rendering, SEO, RTL, redirects, 404 and static delivery on preview URL
+        shell: bash
+        run: |
+          python - <<'PY_QA'
+          import json, time, urllib.error, urllib.request
+          from bs4 import BeautifulSoup
+
+          base = "${{ steps.upload.outputs.preview_url }}".rstrip("/")
+          manifest = json.loads(open('/tmp/nexdo-preview/manifest.json').read())
+
+          class NoRedir(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+
+          def fetch(path, follow=True):
+              opener = urllib.request.build_opener() if follow else urllib.request.build_opener(NoRedir)
+              for attempt in range(4):
+                  try:
+                      req = urllib.request.Request(f"{base}{path}", headers={"User-Agent": "NEXDO-Phase7-QA/1.0"})
+                      t0 = time.perf_counter()
+                      with opener.open(req, timeout=20) as resp:
+                          return resp.status, {k.lower(): v for k, v in resp.headers.items()}, resp.read().decode("utf-8", "replace"), round((time.perf_counter() - t0) * 1000, 1)
+                  except urllib.error.HTTPError as err:
+                      return err.code, {k.lower(): v for k, v in (err.headers.items() if err.headers else [])}, err.read().decode("utf-8", "replace"), 0.0
+                  except Exception:
+                      if attempt == 3:
+                          raise
+                      time.sleep(2)
+
+          results = {"preview_url": base, "d1_pages": [], "checks": {}}
+          h_code, h_hdrs, h_body, h_ms = fetch("/_nexdo/d1-health", follow=False)
+          assert h_code == 200 and h_hdrs.get("x-nexdo-db") == "bound", (h_code, h_hdrs, h_body)
+          results["checks"]["d1_health"] = {"status": h_code, "ms": h_ms, "body": json.loads(h_body)}
+
+          for path in manifest["omitted"]:
+              code, hdrs, html, ms = fetch(path, follow=False)
+              assert code == 200, f"Expected 200 on D1 route {path}, got {code}"
+              assert hdrs.get("x-nexdo-source") == "d1", f"Expected X-NEXDO-Source: d1 on {path}, got {hdrs}"
+              soup = BeautifulSoup(html, "html.parser")
+              canon = soup.find("link", rel="canonical")
+              assert canon and canon.get("href", "").endswith(path), f"Canonical mismatch on {path}"
+              assert len(soup.select('link[rel="alternate"][hreflang]')) >= 3, f"Missing hreflang on {path}"
+              assert soup.select_one('meta[name="viewport"]'), f"Missing responsive viewport on {path}"
+              assert "nexdo-design-system.css" in html and "nexdo-flat-glass.css" in html, f"Missing CSS on {path}"
+              if path.startswith("/ar/"):
+                  assert soup.html.get("dir") == "rtl" and soup.html.get("lang") == "ar", f"Arabic RTL missing on {path}"
+              if "/blog/" not in path:
+                  assert soup.select_one('script[data-getnexdo-seo="v1"]'), f"Missing JSON-LD on {path}"
+                  assert soup.select_one('a[href^="https://"]'), f"Missing official link on {path}"
+              results["d1_pages"].append({"path": path, "status": code, "source": hdrs.get("x-nexdo-source"), "ms": ms})
+
+          # Untouched static page must still serve as static asset (NOT X-NEXDO-Source: d1)
+          s_code, s_hdrs, _, s_ms = fetch(manifest["kept_static"], follow=False)
+          assert s_code == 200 and s_hdrs.get("x-nexdo-source") != "d1", f"Static asset regression: {s_code} {s_hdrs}"
+          css_code, css_hdrs, _, _ = fetch("/assets/site.css", follow=False)
+          assert css_code == 200 and css_hdrs.get("x-nexdo-source") != "d1"
+          results["checks"]["static_preserved"] = {"app_status": s_code, "css_status": css_code, "ms": s_ms}
+
+          # Legacy 301 & query string preservation
+          r_code, r_hdrs, _, _ = fetch("/security-tools.html?qa=1", follow=False)
+          assert r_code == 301 and str(r_hdrs.get("location", "")).endswith("/security-tools?qa=1"), (r_code, r_hdrs)
+          results["checks"]["legacy_redirect_301"] = {"status": r_code, "location": r_hdrs.get("location")}
+
+          # Genuine 404 preservation
+          m_code, _, _, _ = fetch("/apps/nonexistent-phase7-d1-404/", follow=False)
+          assert m_code == 404, f"Expected 404, got {m_code}"
+          results["checks"]["genuine_404"] = {"status": m_code}
+
+          open('/tmp/nexdo-preview/qa-report.json', 'w').write(json.dumps(results, indent=2) + '\n')
+          print("PHASE 7 D1 PREVIEW QA PASSED:", json.dumps(results, indent=2))
+          PY_QA
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: d1-preview-qa-report
+          path: |
+            /tmp/nexdo-preview/qa-report.json
+            /tmp/nexdo-preview/upload.log
+          retention-days: 14
+
+  verify_live:
+    if: github.repository == 'anasso12/get-nexdo-tech-v7-autoagent-repo' && inputs.mode == 'verify_live'
+    runs-on: ${{ vars.NEXDO_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check "beautifulsoup4>=4.12,<5"
+      - run: python auto_agent/d1_sync.py --mode verify-live --live-url https://nexdo.tech
+      - run: python auto_agent/supervisor.py --output /tmp/nexdo-supervisor.json
+      - name: Commit verified live D1 status
+        shell: bash
+        run: |
+          git config user.name 'NEXDO D1 Agent'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add auto_agent/state/d1-sync-status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "auto: record live D1 deployment verification [skip ci]"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: d1-live-verification-report
+          path: |
+            /tmp/nexdo-supervisor.json
+            auto_agent/state/d1-sync-status.json
+          retention-days: 14
