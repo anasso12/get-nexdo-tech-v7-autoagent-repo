@@ -42,6 +42,12 @@ function makeMockDb() {
   return {
     prepare(sql) {
       return {
+        async first() {
+          if (sql.includes("COUNT(*) FROM apps") && sql.includes("COUNT(*) FROM articles")) {
+            return { apps: Object.keys(SAMPLE_APPS).length, articles: 1 };
+          }
+          return null;
+        },
         bind(key) {
           return {
             async first() {
@@ -116,4 +122,16 @@ assert.equal(rMiss.status, 404);
 const rNoDb = await worker.fetch(new Request("https://nexdo.tech/apps/sample-d1-app/"), envNoDb);
 assert.equal(rNoDb.status, 404);
 
-console.log("PASS: D1 dynamic rendering (EN/AR RTL/blog), redirect precedence, and genuine 404 preservation verified.");
+// 7. Health endpoint proves live DB binding without mutating static pages
+const rHealthOk = await worker.fetch(new Request("https://nexdo.tech/_nexdo/d1-health"), envWithDb);
+assert.equal(rHealthOk.status, 200);
+assert.equal(rHealthOk.headers.get("X-NEXDO-DB"), "bound");
+assert.equal(rHealthOk.headers.get("X-Robots-Tag"), "noindex, nofollow");
+const hOkJson = await rHealthOk.json();
+assert.deepEqual(hOkJson, { ok: true, db_bound: true, database: "nexdo-catalog", apps: 2, articles: 1 });
+
+const rHealthMiss = await worker.fetch(new Request("https://nexdo.tech/_nexdo/d1-health"), envNoDb);
+assert.equal(rHealthMiss.status, 503);
+assert.equal(rHealthMiss.headers.get("X-NEXDO-DB"), "unbound");
+
+console.log("PASS: D1 dynamic rendering (EN/AR RTL/blog), redirect precedence, health check, and genuine 404 preservation verified.");

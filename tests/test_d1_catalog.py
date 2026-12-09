@@ -18,8 +18,19 @@ class TestD1Catalog(unittest.TestCase):
             state_dir = tmp_path / "state"
             site_dir = tmp_path / "site"
             state_dir.mkdir(parents=True)
-            (site_dir / "apps" / "sample-app").mkdir(parents=True)
-            (site_dir / "apps" / "sample-app" / "index.html").write_text("<html></html>", encoding="utf-8")
+            for rel in (
+                "apps/sample-app",
+                "fr/apps/sample-app",
+                "ar/apps/sample-app",
+                "blog/sample-article-2026-12-07",
+                "fr/blog/sample-article-2026-12-07",
+                "ar/blog/sample-article-2026-12-07",
+            ):
+                (site_dir / rel).mkdir(parents=True)
+                (site_dir / rel / "index.html").write_text("<html><body><time datetime='2026-11-20'></time></body></html>", encoding="utf-8")
+            (site_dir / "assets").mkdir(parents=True)
+            (site_dir / "assets" / "blog-ai-light.svg").write_text("<svg/>", encoding="utf-8")
+            (site_dir / "assets" / "blog-ai-dark.svg").write_text("<svg/>", encoding="utf-8")
 
             (state_dir / "published.json").write_text(
                 json.dumps(
@@ -105,6 +116,38 @@ class TestD1Catalog(unittest.TestCase):
 
             plan = d1_catalog.plan_static_offload(apps, keep_days=7, site_dir=site_dir)
             self.assertGreaterEqual(plan["offloadable_static_pages"], 1)
+            audit = d1_catalog.audit_export(apps, articles, site_dir=site_dir)
+            self.assertEqual(audit["problems"], [])
+            self.assertTrue(audit["apps_reconciled"])
+            self.assertTrue(audit["articles_reconciled"])
+
+    def test_audit_detects_unsafe_url_and_html_escaping(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            site_dir = Path(tmp) / "site"
+            (site_dir / "apps" / "bad-app").mkdir(parents=True)
+            (site_dir / "apps" / "bad-app" / "index.html").write_text("<html></html>", encoding="utf-8")
+            bad_app = {
+                "slug": "bad-app",
+                "locale": "en",
+                "vertical": "pc",
+                "category": "Utilities",
+                "canonical_path": "/apps/bad-app/",
+                "title": "Bad",
+                "meta_description": "Desc",
+                "summary": "<script>alert(1)</script>",
+                "benefits": "",
+                "install_guide": "",
+                "limitations": "",
+                "official_url": "http://insecure.example.com",
+                "logo_url": "",
+                "schema_json": "{}",
+                "published_date": "2026-12-09",
+            }
+            audit = d1_catalog.audit_export([bad_app], [], site_dir=site_dir)
+            joined = " | ".join(audit["problems"])
+            self.assertIn("Missing/invalid official HTTPS url", joined)
+            self.assertIn("Unsafe script tag", joined)
+            self.assertEqual(d1_catalog._esc("<script>"), "&lt;script&gt;")
 
     def test_full_repo_sqlite_export_is_valid(self):
         apps, articles = d1_catalog.collect_records()

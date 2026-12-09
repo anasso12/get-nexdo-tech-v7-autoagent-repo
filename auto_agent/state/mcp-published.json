@@ -4568,5 +4568,925 @@
     },
     "owner_avatar": "https://avatars.githubusercontent.com/u/160371962?v=4",
     "metadata_checked": true
+  },
+  {
+    "id": "github-1481116531",
+    "slug": "wrong-nebula-sculta-1481116531",
+    "name": "sculta",
+    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "publisher": "wrong-nebula",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/wrong-nebula/sculta",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/263823322?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-08",
+    "kind": "mcp",
+    "stars": 13127,
+    "score": 4.118198568045036,
+    "copy": {
+      "en": {
+        "title": "sculta",
+        "meta_description": "Explore sculta, a Rust-based headless 3D B-rep modeling engine designed for AI agents and MCP server integration.",
+        "summary": "sculta is a lightweight, headless 3D modeling engine written in Rust that functions as an MCP server. It is designed to provide 3D B-rep modeling capabilities specifically for AI agents.",
+        "why": "It offers a specialized CLI interface for programmatic 3D geometry manipulation. The project is built for integration with the Model Context Protocol to facilitate AI-driven modeling tasks.",
+        "caution": "This is a technical developer tool requiring manual compilation or setup from source; users should review the repository for specific system dependencies and hardware requirements."
+      },
+      "fr": {
+        "title": "sculta",
+        "meta_description": "Découvrez sculta, un moteur de modélisation 3D B-rep en Rust conçu pour les agents IA et l'intégration serveur MCP.",
+        "summary": "sculta est un moteur de modélisation 3D headless léger écrit en Rust qui fonctionne comme un serveur MCP. Il est conçu pour offrir des capacités de modélisation B-rep spécifiquement aux agents IA.",
+        "why": "Il propose une interface CLI spécialisée pour la manipulation programmatique de géométries 3D. Le projet est conçu pour s'intégrer au protocole MCP afin de faciliter les tâches de modélisation assistées par IA.",
+        "caution": "Il s'agit d'un outil technique nécessitant une compilation ou une configuration manuelle depuis le code source ; veuillez vérifier les dépendances système et les prérequis matériels."
+      },
+      "ar": {
+        "title": "sculta",
+        "meta_description": "اكتشف sculta، محرك نمذجة ثلاثي الأبعاد بلغة Rust مصمم لوكلاء الذكاء الاصطناعي وتكامل خادم MCP.",
+        "summary": "يعد sculta محرك نمذجة ثلاثي الأبعاد خفيف الوزن ومستند إلى لغة Rust ويعمل كخادم MCP. تم تصميمه لتوفير إمكانات نمذجة B-rep ثلاثية الأبعاد خصيصًا لوكلاء الذكاء الاصطناعي.",
+        "why": "يوفر واجهة سطر أوامر متخصصة لمعالجة الهندسة ثلاثية الأبعاد برمجياً. تم بناء المشروع ليتكامل مع بروتوكول سياق النموذج (MCP) لتسهيل مهام النمذجة المعتمدة على الذكاء الاصطناعي.",
+        "caution": "هذه أداة تقنية تتطلب التجميع أو الإعداد اليدوي من المصدر؛ يجب على المستخدمين مراجعة المستودع لمعرفة التبعيات البرمجية ومتطلبات النظام المحددة."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/263823322?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-1463683138",
+    "slug": "ink-q-agy-fast-1463683138",
+    "name": "agy-fast",
+    "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+    "publisher": "INK-Q",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/INK-Q/agy-fast",
+    "url": "https://github.com/INK-Q/agy-fast",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/55076202?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-08",
+    "kind": "mcp",
+    "stars": 4715,
+    "score": 3.6735737964230517,
+    "copy": {
+      "en": {
+        "title": "agy-fast",
+        "meta_description": "An MCP accelerator plugin for Google Antigravity designed to optimize token usage and reduce upload traffic for CLI, Desktop, and IDE environments.",
+        "summary": "agy-fast is an MCP plugin engineered to optimize Google Antigravity workflows. It focuses on reducing LLM turn counts, token consumption, and network upload traffic.",
+        "why": "The tool aims to improve efficiency in CLI and IDE environments by streamlining data transmission. It operates as a non-invasive plugin without altering native UI elements or diff outputs.",
+        "caution": "This is a technical plugin requiring manual setup via GitHub; ensure your environment supports MCP and review all permissions before integrating with your IDE."
+      },
+      "fr": {
+        "title": "agy-fast",
+        "meta_description": "Un plugin accélérateur MCP pour Google Antigravity visant à optimiser la consommation de jetons et le trafic réseau pour les environnements de développement.",
+        "summary": "agy-fast est un plugin MCP conçu pour optimiser les flux de travail avec Google Antigravity. Il permet de réduire le nombre de tours LLM, la consommation de jetons et le trafic d'envoi.",
+        "why": "L'outil cherche à améliorer l'efficacité dans les environnements CLI et IDE en rationalisant la transmission des données. Il fonctionne comme un plugin non invasif sans modifier l'interface utilisateur native ou les diffs.",
+        "caution": "Il s'agit d'un plugin technique nécessitant une installation manuelle via GitHub ; vérifiez la compatibilité de votre environnement MCP et les autorisations avant toute intégration."
+      },
+      "ar": {
+        "title": "agy-fast",
+        "meta_description": "إضافة تسريع MCP لـ Google Antigravity تهدف إلى تحسين استهلاك الرموز وتقليل حركة مرور البيانات في بيئات التطوير.",
+        "summary": "تعد agy-fast إضافة MCP مصممة لتحسين سير عمل Google Antigravity. تركز الأداة على تقليل عدد دورات LLM واستهلاك الرموز وحجم حركة مرور البيانات المرفوعة.",
+        "why": "تهدف الأداة إلى تعزيز الكفاءة في بيئات CLI وIDE من خلال تبسيط نقل البيانات. تعمل الإضافة بشكل غير تدخلي دون التأثير على واجهة المستخدم الأصلية أو مخرجات diff.",
+        "caution": "هذه إضافة تقنية تتطلب إعداداً يدوياً عبر GitHub؛ تأكد من توافق بيئة العمل الخاصة بك مع MCP وراجع الأذونات المطلوبة قبل دمجها في بيئة التطوير."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/55076202?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-1219009070",
+    "slug": "aws-agent-toolkit-for-aws-1219009070",
+    "name": "agent-toolkit-for-aws",
+    "description": "Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS",
+    "publisher": "aws",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/aws/agent-toolkit-for-aws",
+    "url": "https://github.com/aws/agent-toolkit-for-aws",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/2232217?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-08",
+    "kind": "mcp",
+    "stars": 3786,
+    "score": 3.578295305120826,
+    "copy": {
+      "en": {
+        "title": "agent-toolkit-for-aws",
+        "meta_description": "Explore official AWS-supported MCP servers, skills, and plugins designed to assist AI agents in building and interacting with AWS services.",
+        "summary": "The agent-toolkit-for-aws provides a collection of Model Context Protocol (MCP) servers and plugins maintained by AWS. It is designed to facilitate the integration of AI agents with various AWS infrastructure components.",
+        "why": "This toolkit offers official resources for developers looking to standardize how AI agents interface with AWS services. It provides pre-built skills and plugins that may streamline the development of agentic workflows.",
+        "caution": "This is a developer-focused repository requiring technical setup; ensure you review the documentation for specific AWS service permissions and potential costs associated with API usage."
+      },
+      "fr": {
+        "title": "agent-toolkit-for-aws",
+        "meta_description": "Découvrez les serveurs, compétences et plugins MCP officiels d'AWS pour aider les agents IA à interagir avec les services AWS.",
+        "summary": "Le projet agent-toolkit-for-aws propose une série de serveurs et de plugins basés sur le protocole MCP (Model Context Protocol) maintenus par AWS. Il vise à faciliter l'intégration des agents d'intelligence artificielle avec les services d'infrastructure AWS.",
+        "why": "Cette boîte à outils fournit des ressources officielles pour les développeurs souhaitant standardiser l'interface entre les agents IA et AWS. Elle inclut des composants prêts à l'emploi pour simplifier le développement de flux de travail automatisés.",
+        "caution": "Il s'agit d'un outil destiné aux développeurs nécessitant une configuration technique ; vérifiez la documentation pour les autorisations d'accès aux services AWS et les coûts potentiels liés à l'utilisation des API."
+      },
+      "ar": {
+        "title": "agent-toolkit-for-aws",
+        "meta_description": "اكتشف خوادم ومهارات وإضافات MCP الرسمية من AWS لمساعدة وكلاء الذكاء الاصطناعي على التفاعل مع خدمات AWS.",
+        "summary": "يوفر مشروع agent-toolkit-for-aws مجموعة من خوادم وإضافات بروتوكول سياق النموذج (MCP) المدعومة من AWS. تم تصميم هذه الأدوات لتسهيل دمج وكلاء الذكاء الاصطناعي مع مكونات البنية التحتية لخدمات أمازون السحابية.",
+        "why": "تقدم هذه المجموعة موارد رسمية للمطورين الذين يسعون لتوحيد كيفية تفاعل وكلاء الذكاء الاصطناعي مع خدمات AWS. توفر الأدوات مهارات وإضافات جاهزة قد تساهم في تبسيط تطوير سير عمل الوكلاء.",
+        "caution": "هذه الأداة مخصصة للمطورين وتتطلب إعداداً تقنياً؛ يرجى مراجعة الوثائق الخاصة بأذونات خدمات AWS والتكاليف المحتملة المرتبطة باستخدام واجهات برمجة التطبيقات."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/2232217?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-957825149",
+    "slug": "samanhappy-mcphub-957825149",
+    "name": "mcphub",
+    "description": "Self-hosted MCP gateway and control plane for connecting, controlling, and operating MCP servers.",
+    "publisher": "samanhappy",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/samanhappy/mcphub",
+    "url": "https://github.com/samanhappy/mcphub",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=mcphub.app&sz=256",
+    "homepage": "https://mcphub.app",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-08",
+    "kind": "mcp",
+    "stars": 2840,
+    "score": 3.4534712337229356,
+    "copy": {
+      "en": {
+        "title": "mcphub",
+        "meta_description": "A self-hosted gateway and control plane designed for managing and operating Model Context Protocol (MCP) servers.",
+        "summary": "mcphub is a self-hosted gateway designed to facilitate the connection and operation of Model Context Protocol servers. It functions as a control plane for managing MCP-based infrastructure.",
+        "why": "It provides a centralized interface for users to manage multiple MCP server connections. The tool is designed to streamline the orchestration of server-side operations within an MCP environment.",
+        "caution": "As a self-hosted project, users are responsible for managing their own server deployment, security configurations, and dependencies required for operation."
+      },
+      "fr": {
+        "title": "mcphub",
+        "meta_description": "Une passerelle auto-hébergée et un plan de contrôle pour connecter et gérer les serveurs du protocole MCP.",
+        "summary": "mcphub est une passerelle auto-hébergée conçue pour faciliter la connexion et le fonctionnement des serveurs basés sur le protocole MCP. Il sert de plan de contrôle pour la gestion de l'infrastructure MCP.",
+        "why": "Il offre une interface centralisée permettant aux utilisateurs de gérer plusieurs connexions de serveurs MCP. L'outil est conçu pour simplifier l'orchestration des opérations côté serveur dans un environnement MCP.",
+        "caution": "En tant que projet auto-hébergé, les utilisateurs doivent gérer eux-mêmes le déploiement du serveur, les configurations de sécurité et les dépendances nécessaires au fonctionnement."
+      },
+      "ar": {
+        "title": "mcphub",
+        "meta_description": "بوابة ذاتية الاستضافة ولوحة تحكم لربط وتشغيل خوادم بروتوكول سياق النموذج (MCP).",
+        "summary": "يعد mcphub بوابة ذاتية الاستضافة مصممة لتسهيل ربط وتشغيل خوادم بروتوكول سياق النموذج (MCP). يعمل البرنامج كلوحة تحكم لإدارة البنية التحتية القائمة على بروتوكول MCP.",
+        "why": "يوفر واجهة مركزية للمستخدمين لإدارة اتصالات خوادم MCP المتعددة. تم تصميم الأداة لتبسيط تنسيق العمليات من جانب الخادم ضمن بيئة MCP.",
+        "caution": "باعتباره مشروعاً ذاتي الاستضافة، يتحمل المستخدمون مسؤولية إدارة نشر الخادم الخاص بهم، وتكوينات الأمان، والتبعيات المطلوبة للتشغيل."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/2755122?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-966718614",
+    "slug": "brightdata-brightdata-mcp-966718614",
+    "name": "brightdata-mcp",
+    "description": "A powerful Model Context Protocol (MCP) server that provides an all-in-one solution for public web access.",
+    "publisher": "brightdata",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/brightdata/brightdata-mcp",
+    "url": "https://github.com/brightdata/brightdata-mcp",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=brightdata.com&sz=256",
+    "homepage": "https://brightdata.com/",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-08",
+    "kind": "mcp",
+    "stars": 2803,
+    "score": 3.447778009294621,
+    "copy": {
+      "en": {
+        "title": "brightdata-mcp",
+        "meta_description": "Explore the brightdata-mcp server, a tool designed to facilitate public web data access through the Model Context Protocol.",
+        "summary": "brightdata-mcp is a server implementation designed to integrate public web data access into environments supporting the Model Context Protocol. It serves as a bridge for developers looking to connect LLM workflows with external web information.",
+        "why": "This tool provides a structured way to interface with web data using the standardized MCP framework. It is intended for technical users who need to integrate specific data retrieval capabilities into their existing MCP-compatible applications.",
+        "caution": "As this is a technical GitHub project, users must manage their own installation, dependencies, and API configurations; ensure you review the source code for security and compatibility before deployment."
+      },
+      "fr": {
+        "title": "brightdata-mcp",
+        "meta_description": "Découvrez le serveur brightdata-mcp, un outil conçu pour faciliter l'accès aux données web publiques via le protocole MCP.",
+        "summary": "brightdata-mcp est une implémentation de serveur conçue pour intégrer l'accès aux données web publiques dans les environnements prenant en charge le Model Context Protocol. Il agit comme une passerelle pour les développeurs souhaitant connecter des flux de travail LLM à des informations web externes.",
+        "why": "Cet outil offre un moyen structuré d'interfacer les données web en utilisant le cadre standardisé MCP. Il est destiné aux utilisateurs techniques ayant besoin d'intégrer des capacités de récupération de données spécifiques dans leurs applications compatibles MCP.",
+        "caution": "S'agissant d'un projet technique hébergé sur GitHub, les utilisateurs doivent gérer eux-mêmes l'installation, les dépendances et les configurations d'API ; examinez le code source pour vérifier la sécurité et la compatibilité avant tout déploiement."
+      },
+      "ar": {
+        "title": "brightdata-mcp",
+        "meta_description": "اكتشف خادم brightdata-mcp، وهو أداة مصممة لتسهيل الوصول إلى بيانات الويب العامة عبر بروتوكول سياق النموذج (MCP).",
+        "summary": "يعد brightdata-mcp خادماً مصمماً لدمج الوصول إلى بيانات الويب العامة في البيئات التي تدعم بروتوكول سياق النموذج (MCP). يعمل هذا الخادم كجسر للمطورين الذين يتطلعون إلى ربط سير عمل نماذج اللغة الكبيرة بمعلومات الويب الخارجية.",
+        "why": "توفر هذه الأداة طريقة منظمة للتعامل مع بيانات الويب باستخدام إطار عمل MCP الموحد. وهي مخصصة للمستخدمين التقنيين الذين يحتاجون إلى دمج قدرات محددة لاسترجاع البيانات في تطبيقاتهم المتوافقة مع MCP.",
+        "caution": "بما أن هذا المشروع تقني ومستضاف على GitHub، يجب على المستخدمين إدارة التثبيت والتبعيات وإعدادات واجهة برمجة التطبيقات بأنفسهم؛ تأكد من مراجعة الكود المصدري للتحقق من الأمان والتوافق قبل البدء في الاستخدام."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/213028976?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-927967893",
+    "slug": "modelcontextprotocol-swift-sdk-927967893",
+    "name": "swift-sdk",
+    "description": "The official Swift SDK for Model Context Protocol servers and clients. Maintained in collaboration with Apple",
+    "publisher": "modelcontextprotocol",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/modelcontextprotocol/swift-sdk",
+    "url": "https://github.com/modelcontextprotocol/swift-sdk",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/182288589?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-08",
+    "kind": "mcp",
+    "stars": 1594,
+    "score": 3.2027606873931997,
+    "copy": {
+      "en": {
+        "title": "swift-sdk by modelcontextprotocol",
+        "meta_description": "Explore the official Swift SDK for Model Context Protocol, designed for building MCP servers and clients using Swift.",
+        "summary": "The swift-sdk provides a structured framework for developers to implement Model Context Protocol servers and clients. It is maintained as an open-source project in collaboration with Apple.",
+        "why": "This SDK facilitates the integration of MCP standards within Swift-based environments. It offers the necessary tools for developers to establish communication between AI models and local data sources.",
+        "caution": "This is a developer-focused library requiring Swift environment setup; verify your project's dependency compatibility and review the open-source license terms before integration."
+      },
+      "fr": {
+        "title": "swift-sdk par modelcontextprotocol",
+        "meta_description": "Découvrez le SDK Swift officiel pour le protocole Model Context, conçu pour créer des serveurs et clients MCP avec Swift.",
+        "summary": "Le swift-sdk fournit un cadre structuré permettant aux développeurs d'implémenter des serveurs et des clients pour le protocole Model Context. Ce projet est maintenu en collaboration avec Apple.",
+        "why": "Ce SDK facilite l'intégration des normes MCP dans les environnements Swift. Il propose les outils nécessaires pour établir une communication entre les modèles d'IA et les sources de données locales.",
+        "caution": "Il s'agit d'une bibliothèque destinée aux développeurs nécessitant une configuration Swift ; vérifiez la compatibilité des dépendances de votre projet et les conditions de licence open-source."
+      },
+      "ar": {
+        "title": "swift-sdk من modelcontextprotocol",
+        "meta_description": "استكشف حزمة تطوير البرمجيات Swift الرسمية لبروتوكول Model Context، المصممة لبناء خوادم وعملاء MCP باستخدام لغة Swift.",
+        "summary": "توفر حزمة swift-sdk إطار عمل منظم للمطورين لتنفيذ خوادم وعملاء بروتوكول Model Context. يتم صيانة هذا المشروع مفتوح المصدر بالتعاون مع شركة Apple.",
+        "why": "تسهل هذه الحزمة دمج معايير MCP ضمن بيئات Swift. كما توفر الأدوات اللازمة للمطورين لإنشاء اتصال بين نماذج الذكاء الاصطناعي ومصادر البيانات المحلية.",
+        "caution": "هذه مكتبة موجهة للمطورين تتطلب إعداد بيئة Swift؛ يرجى التحقق من توافق تبعيات مشروعك ومراجعة شروط ترخيص المصدر المفتوح قبل البدء في الاستخدام."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/182288589?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-1051990253",
+    "slug": "chir24-unreal-mcp-1051990253",
+    "name": "Unreal_mcp",
+    "description": "A comprehensive Model Context Protocol (MCP) server that enables AI assistants to control Unreal Engine through the native C++ Automation Bridge plugin. Built with TypeScript and C++.",
+    "publisher": "ChiR24",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/ChiR24/Unreal_mcp",
+    "url": "https://github.com/ChiR24/Unreal_mcp",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=enginewire.dev&sz=256",
+    "homepage": "https://enginewire.dev",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-08",
+    "kind": "mcp",
+    "stars": 1084,
+    "score": 3.0354297381845483,
+    "copy": {
+      "en": {
+        "title": "Unreal_mcp",
+        "meta_description": "Unreal_mcp is a Model Context Protocol server designed to facilitate AI assistant interaction with Unreal Engine via the C++ Automation Bridge.",
+        "summary": "Unreal_mcp is a technical tool that bridges AI assistants with Unreal Engine. It utilizes the native C++ Automation Bridge plugin to enable external control.",
+        "why": "This project provides a structured interface for integrating AI workflows with Unreal Engine development environments. It is built using a combination of TypeScript and C++ for technical compatibility.",
+        "caution": "This is a developer-focused tool requiring manual setup and configuration of the Automation Bridge plugin; ensure you review the repository documentation for system dependencies and security implications before implementation."
+      },
+      "fr": {
+        "title": "Unreal_mcp",
+        "meta_description": "Unreal_mcp est un serveur MCP permettant aux assistants IA d'interagir avec Unreal Engine via le plugin C++ Automation Bridge.",
+        "summary": "Unreal_mcp est un outil technique conçu pour connecter des assistants IA à l'environnement Unreal Engine. Il s'appuie sur le plugin natif C++ Automation Bridge pour permettre le contrôle du moteur.",
+        "why": "Ce projet offre une interface structurée pour intégrer des flux de travail IA dans les environnements de développement Unreal Engine. Il est développé en utilisant TypeScript et C++ pour assurer la compatibilité technique.",
+        "caution": "Il s'agit d'un outil destiné aux développeurs nécessitant une configuration manuelle du plugin Automation Bridge ; veuillez consulter la documentation du dépôt pour les dépendances système et les risques de sécurité avant toute installation."
+      },
+      "ar": {
+        "title": "Unreal_mcp",
+        "meta_description": "خادم Unreal_mcp يتيح لمساعدي الذكاء الاصطناعي التفاعل مع محرك Unreal Engine عبر إضافة C++ Automation Bridge.",
+        "summary": "يعد Unreal_mcp أداة تقنية مصممة لربط مساعدي الذكاء الاصطناعي ببيئة عمل Unreal Engine. يعتمد الخادم على إضافة C++ Automation Bridge الأصلية لتمكين التحكم في المحرك.",
+        "why": "يوفر هذا المشروع واجهة منظمة لدمج سير عمل الذكاء الاصطناعي في بيئات تطوير Unreal Engine. تم بناء الأداة باستخدام TypeScript و C++ لضمان التوافق التقني.",
+        "caution": "هذه الأداة مخصصة للمطورين وتتطلب إعداداً يدوياً لإضافة Automation Bridge؛ يرجى مراجعة وثائق المستودع لمعرفة متطلبات النظام والآثار الأمنية قبل البدء في الاستخدام."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/125826529?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-1414867785",
+    "slug": "zaneris-passenger-1414867785",
+    "name": "passenger",
+    "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+    "publisher": "Zaneris",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/Zaneris/passenger",
+    "url": "https://github.com/Zaneris/passenger",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=passenger-ide.net&sz=256",
+    "homepage": "https://passenger-ide.net",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-08",
+    "kind": "mcp",
+    "stars": 1061,
+    "score": 3.0261245167454502,
+    "copy": {
+      "en": {
+        "title": "Passenger",
+        "meta_description": "Passenger is an open-source C# and .NET IDE built with Avalonia, featuring Roslyn integration, debugging tools, and an MCP server for coding agents.",
+        "summary": "Passenger is an open-source integrated development environment designed for C# and .NET development. It is built using the Avalonia framework and supports Windows, macOS, and Linux platforms.",
+        "why": "The software includes a Roslyn-powered editor, a built-in debugger with Hot Reload, and dedicated XAML tooling for Avalonia and WPF. It also provides an MCP server interface to facilitate integration with coding agents.",
+        "caution": "As an open-source project, users should review the repository documentation for specific system dependencies and build requirements before installation, as it may require manual configuration."
+      },
+      "fr": {
+        "title": "Passenger",
+        "meta_description": "Passenger est un IDE open-source pour C# et .NET basé sur Avalonia, incluant un éditeur Roslyn, des outils de débogage et un serveur MCP pour agents.",
+        "summary": "Passenger est un environnement de développement intégré open-source conçu pour le développement C# et .NET. Il est développé avec le framework Avalonia et est compatible avec Windows, macOS et Linux.",
+        "why": "L'outil propose un éditeur basé sur Roslyn, un débogueur avec Hot Reload, ainsi que des outils XAML pour Avalonia et WPF. Il intègre également un serveur MCP pour interagir avec des agents de codage.",
+        "caution": "En tant que projet open-source, veuillez consulter la documentation du dépôt pour les dépendances système nécessaires, car une configuration manuelle peut être requise pour son exécution."
+      },
+      "ar": {
+        "title": "Passenger",
+        "meta_description": "Passenger هو بيئة تطوير متكاملة مفتوحة المصدر للغات C# و .NET، تدعم خادم MCP وتوفر أدوات تصحيح الأخطاء وتحرير الأكواد.",
+        "summary": "Passenger هي بيئة تطوير متكاملة مفتوحة المصدر مخصصة للغات C# و .NET. تم بناء البرنامج باستخدام إطار عمل Avalonia ويدعم أنظمة التشغيل Windows و macOS و Linux.",
+        "why": "يحتوي البرنامج على محرر يعتمد على Roslyn، ومصحح أخطاء مع ميزة Hot Reload، وأدوات XAML لـ Avalonia و WPF. كما يوفر خادم MCP لتسهيل التكامل مع وكلاء البرمجة.",
+        "caution": "باعتباره مشروعاً مفتوح المصدر، يرجى مراجعة وثائق المستودع لمعرفة المتطلبات التقنية اللازمة، حيث قد يتطلب البرنامج إعدادات يدوية لضمان التوافق والتشغيل الصحيح."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/1270698?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-1237013741",
+    "slug": "repoprompt-repoprompt-ce-1237013741",
+    "name": "repoprompt-ce",
+    "description": "Community edition of RepoPrompt: a native macOS context engineering app for AI coding agents, with an MCP CLI.",
+    "publisher": "repoprompt",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/repoprompt/repoprompt-ce",
+    "url": "https://github.com/repoprompt/repoprompt-ce",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=repoprompt.com&sz=256",
+    "homepage": "https://repoprompt.com",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-08",
+    "kind": "mcp",
+    "stars": 1006,
+    "score": 3.003029470553618,
+    "copy": {
+      "en": {
+        "title": "repoprompt-ce",
+        "meta_description": "Explore repoprompt-ce, a native macOS tool for AI context engineering and MCP CLI integration. Access the open-source repository for setup details.",
+        "summary": "repoprompt-ce is a community-focused macOS application designed to assist with context engineering for AI coding agents. It includes a command-line interface (CLI) specifically built for Model Context Protocol (MCP) workflows.",
+        "why": "This tool provides a native interface for managing AI context on macOS systems. It offers developers a dedicated utility to streamline interactions between local codebases and AI agents via MCP.",
+        "caution": "As an open-source project, users must manually review the GitHub repository for installation requirements and system compatibility, as there is no automated installer or verified support for non-macOS platforms."
+      },
+      "fr": {
+        "title": "repoprompt-ce",
+        "meta_description": "Découvrez repoprompt-ce, un outil natif macOS pour l'ingénierie de contexte IA et l'intégration MCP CLI. Consultez le dépôt open-source pour les détails.",
+        "summary": "repoprompt-ce est une application communautaire pour macOS conçue pour faciliter l'ingénierie de contexte pour les agents de codage IA. Elle intègre une interface en ligne de commande (CLI) dédiée aux flux de travail du protocole MCP.",
+        "why": "Cet outil propose une interface native pour gérer le contexte IA sur les systèmes macOS. Il offre aux développeurs un utilitaire spécialisé pour optimiser les échanges entre les bases de code locales et les agents IA via MCP.",
+        "caution": "En tant que projet open-source, les utilisateurs doivent vérifier manuellement les prérequis d'installation et la compatibilité système sur GitHub, car aucun installateur automatisé ni support officiel pour d'autres plateformes n'est garanti."
+      },
+      "ar": {
+        "title": "repoprompt-ce",
+        "meta_description": "اكتشف repoprompt-ce، أداة أصلية لنظام macOS لهندسة سياق الذكاء الاصطناعي وتكامل MCP CLI. راجع مستودع المصدر المفتوح للحصول على تفاصيل الإعداد.",
+        "summary": "تعد repoprompt-ce أداة مجتمعية لنظام macOS مصممة للمساعدة في هندسة السياق لوكلاء البرمجة المعتمدين على الذكاء الاصطناعي. تتضمن الأداة واجهة سطر أوامر (CLI) مخصصة لسير عمل بروتوكول سياق النموذج (MCP).",
+        "why": "توفر هذه الأداة واجهة أصلية لإدارة سياق الذكاء الاصطناعي على أنظمة macOS. كما تمنح المطورين وسيلة متخصصة لتبسيط التفاعل بين قواعد الأكواد المحلية ووكلاء الذكاء الاصطناعي عبر بروتوكول MCP.",
+        "caution": "باعتباره مشروعاً مفتوح المصدر، يجب على المستخدمين مراجعة متطلبات التثبيت وتوافق النظام يدوياً عبر GitHub، حيث لا يوجد مثبت تلقائي أو دعم مؤكد لمنصات أخرى غير macOS."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/289327073?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-940241698",
+    "slug": "modelcontextprotocol-ruby-sdk-940241698",
+    "name": "ruby-sdk",
+    "description": "The official Ruby SDK for the Model Context Protocol servers and clients.",
+    "publisher": "modelcontextprotocol",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/modelcontextprotocol/ruby-sdk",
+    "url": "https://github.com/modelcontextprotocol/ruby-sdk",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=ruby.sdk.modelcontextprotocol.io&sz=256",
+    "homepage": "https://ruby.sdk.modelcontextprotocol.io",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-08",
+    "kind": "mcp",
+    "stars": 973,
+    "score": 2.9885589568786157,
+    "copy": {
+      "en": {
+        "title": "ruby-sdk by modelcontextprotocol",
+        "meta_description": "Access the official Ruby SDK for Model Context Protocol servers and clients. Explore documentation and integration tools for MCP development.",
+        "summary": "The ruby-sdk provides a structured interface for developers to build Model Context Protocol servers and clients using the Ruby programming language. It is maintained by the Model Context Protocol organization as a foundational tool for protocol implementation.",
+        "why": "This SDK simplifies the process of integrating Ruby applications with the Model Context Protocol architecture. It serves as the official library for developers requiring native Ruby support for MCP-compliant services.",
+        "caution": "Ensure your development environment meets the specific Ruby version requirements and dependency constraints outlined in the project documentation before installation."
+      },
+      "fr": {
+        "title": "ruby-sdk par modelcontextprotocol",
+        "meta_description": "Accédez au SDK Ruby officiel pour les serveurs et clients du Model Context Protocol. Outils de développement pour l'intégration MCP.",
+        "summary": "Le ruby-sdk offre une interface structurée permettant aux développeurs de créer des serveurs et des clients Model Context Protocol en utilisant le langage Ruby. Il est maintenu par l'organisation Model Context Protocol en tant qu'outil fondamental pour l'implémentation du protocole.",
+        "why": "Ce SDK facilite l'intégration des applications Ruby avec l'architecture du Model Context Protocol. Il constitue la bibliothèque officielle pour les développeurs nécessitant un support Ruby natif pour les services compatibles MCP.",
+        "caution": "Vérifiez que votre environnement de développement respecte les versions de Ruby et les dépendances spécifiées dans la documentation du projet avant toute installation."
+      },
+      "ar": {
+        "title": "ruby-sdk من modelcontextprotocol",
+        "meta_description": "استخدم حزمة تطوير البرمجيات Ruby الرسمية لبروتوكول سياق النموذج (MCP). أدوات برمجية لدعم تطوير خوادم وعملاء MCP.",
+        "summary": "يوفر ruby-sdk واجهة منظمة للمطورين لبناء خوادم وعملاء بروتوكول سياق النموذج (MCP) باستخدام لغة البرمجة Ruby. يتم صيانة هذه الحزمة من قبل منظمة Model Context Protocol كأداة أساسية لتنفيذ البروتوكول.",
+        "why": "تعمل هذه الحزمة على تبسيط عملية دمج تطبيقات Ruby مع بنية بروتوكول سياق النموذج. إنها المكتبة الرسمية للمطورين الذين يحتاجون إلى دعم Ruby الأصلي للخدمات المتوافقة مع MCP.",
+        "caution": "تأكد من أن بيئة التطوير الخاصة بك تلبي متطلبات إصدار Ruby وقيود التبعيات الموضحة في وثائق المشروع قبل البدء في التثبيت."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/182288589?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-897809208",
+    "slug": "sooperset-mcp-atlassian-897809208",
+    "name": "mcp-atlassian",
+    "description": "MCP server for Atlassian tools (Confluence, Jira)",
+    "publisher": "sooperset",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/sooperset/mcp-atlassian",
+    "url": "https://github.com/sooperset/mcp-atlassian",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=mcp-atlassian.soomiles.com&sz=256",
+    "homepage": "https://mcp-atlassian.soomiles.com",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-09",
+    "kind": "mcp",
+    "stars": 6196,
+    "score": 3.792181496149679,
+    "copy": {
+      "en": {
+        "title": "mcp-atlassian",
+        "meta_description": "An open-source Model Context Protocol server designed to integrate Atlassian tools like Jira and Confluence into compatible AI environments.",
+        "summary": "mcp-atlassian is an open-source server implementation that facilitates communication between Atlassian products and MCP-compliant AI clients. It is hosted on GitHub and intended for technical users managing software development workflows.",
+        "why": "This tool enables AI models to interact with Jira and Confluence data through the standardized Model Context Protocol. It provides a structured interface for querying and managing project management tasks directly within supported AI interfaces.",
+        "caution": "This is a technical utility requiring manual configuration and environment setup; users should review the repository for specific API authentication requirements and potential data access permissions."
+      },
+      "fr": {
+        "title": "mcp-atlassian",
+        "meta_description": "Un serveur MCP open-source conçu pour intégrer les outils Atlassian comme Jira et Confluence dans des environnements IA compatibles.",
+        "summary": "mcp-atlassian est une implémentation de serveur open-source qui facilite la communication entre les produits Atlassian et les clients IA conformes au protocole MCP. Ce projet est hébergé sur GitHub et s'adresse aux utilisateurs techniques gérant des flux de travail de développement.",
+        "why": "Cet outil permet aux modèles d'IA d'interagir avec les données Jira et Confluence via le protocole standardisé Model Context Protocol. Il offre une interface structurée pour interroger et gérer les tâches de gestion de projet directement depuis les interfaces IA compatibles.",
+        "caution": "Il s'agit d'un utilitaire technique nécessitant une configuration manuelle ; veuillez consulter le dépôt pour connaître les exigences d'authentification API et les autorisations d'accès aux données nécessaires."
+      },
+      "ar": {
+        "title": "mcp-atlassian",
+        "meta_description": "خادم مفتوح المصدر لبروتوكول سياق النموذج (MCP) يهدف إلى ربط أدوات Atlassian مثل Jira وConfluence ببيئات الذكاء الاصطناعي المتوافقة.",
+        "summary": "يعد mcp-atlassian خادماً مفتوح المصدر يسهل التواصل بين منتجات Atlassian وعملاء الذكاء الاصطناعي المتوافقين مع بروتوكول MCP. المشروع متاح عبر منصة GitHub وموجه للمستخدمين التقنيين الذين يديرون سير عمل تطوير البرمجيات.",
+        "why": "تتيح هذه الأداة لنماذج الذكاء الاصطناعي التفاعل مع بيانات Jira وConfluence من خلال بروتوكول سياق النموذج الموحد. توفر الأداة واجهة منظمة للاستعلام عن مهام إدارة المشاريع وإدارتها مباشرة داخل واجهات الذكاء الاصطناعي المدعومة.",
+        "caution": "هذه أداة تقنية تتطلب إعداداً يدوياً للبيئة؛ يجب على المستخدمين مراجعة المستودع لمعرفة متطلبات مصادقة واجهة برمجة التطبيقات (API) وأذونات الوصول إلى البيانات المطلوبة."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/32061883?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-1194353632",
+    "slug": "chrisryugj-kordoc-1194353632",
+    "name": "kordoc",
+    "description": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.",
+    "publisher": "chrisryugj",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/chrisryugj/kordoc",
+    "url": "https://github.com/chrisryugj/kordoc",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=pubax.org&sz=256",
+    "homepage": "https://pubax.org/kordoc/",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-09",
+    "kind": "mcp",
+    "stars": 3286,
+    "score": 3.5167997040816243,
+    "copy": {
+      "en": {
+        "title": "kordoc",
+        "meta_description": "An MCP server and library for converting Korean document formats like HWPX and PDF into Markdown for AI processing and vice versa.",
+        "summary": "kordoc is a technical tool designed to facilitate the conversion of Korean document formats, including HWP, HWPX, and PDF, into Markdown. It provides a library, CLI, and MCP server to assist in integrating these documents into AI-driven workflows.",
+        "why": "It enables the parsing of specialized Korean office formats into a machine-readable Markdown structure. The inclusion of an MCP server allows for standardized interaction between AI agents and local document files.",
+        "caution": "This is a developer-focused tool requiring technical setup; ensure you review the repository documentation for system dependencies and potential data privacy implications when processing sensitive documents."
+      },
+      "fr": {
+        "title": "kordoc",
+        "meta_description": "Un serveur MCP et une bibliothèque pour convertir les documents coréens comme HWPX et PDF en Markdown pour l'IA.",
+        "summary": "kordoc est un outil technique conçu pour faciliter la conversion de formats de documents coréens, tels que HWP, HWPX et PDF, vers le format Markdown. Il propose une bibliothèque, une interface en ligne de commande et un serveur MCP pour intégrer ces documents dans des flux de travail basés sur l'IA.",
+        "why": "Il permet l'analyse de formats de documents coréens spécialisés vers une structure Markdown lisible par les machines. L'inclusion d'un serveur MCP permet une interaction standardisée entre les agents d'IA et les fichiers locaux.",
+        "caution": "Il s'agit d'un outil destiné aux développeurs nécessitant une configuration technique ; veuillez consulter la documentation du dépôt pour les dépendances système et les implications sur la confidentialité des données."
+      },
+      "ar": {
+        "title": "kordoc",
+        "meta_description": "خادم MCP ومكتبة لتحويل مستندات اللغة الكورية مثل HWPX وPDF إلى تنسيق Markdown لاستخدامها مع الذكاء الاصطناعي.",
+        "summary": "يعد kordoc أداة تقنية مصممة لتسهيل تحويل تنسيقات المستندات الكورية، بما في ذلك HWP وHWPX وPDF، إلى تنسيق Markdown. يوفر البرنامج مكتبة وواجهة سطر أوامر وخادم MCP للمساعدة في دمج هذه المستندات ضمن سير عمل الذكاء الاصطناعي.",
+        "why": "يسمح بتحليل تنسيقات المستندات الكورية المتخصصة إلى هيكل Markdown قابل للقراءة آلياً. يتيح تضمين خادم MCP تفاعلاً قياسياً بين وكلاء الذكاء الاصطناعي وملفات المستندات المحلية.",
+        "caution": "هذه الأداة موجهة للمطورين وتتطلب إعداداً تقنياً؛ يرجى مراجعة وثائق المستودع لمعرفة متطلبات النظام والآثار المترتبة على خصوصية البيانات عند معالجة المستندات الحساسة."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/212630997?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-809730532",
+    "slug": "crbnos-carbon-809730532",
+    "name": "carbon",
+    "description": "Open-source manufacturing ERP, MES and QMS. Quoting, MRP, inventory, shop floor, quality and lot/serial traceability on one Postgres schema, with a REST API and MCP server. Self-host or use Carbon Cloud.",
+    "publisher": "crbnos",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/crbnos/carbon",
+    "url": "https://github.com/crbnos/carbon",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=carbon.ms&sz=256",
+    "homepage": "https://carbon.ms",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-09",
+    "kind": "mcp",
+    "stars": 2886,
+    "score": 3.4604467838807205,
+    "copy": {
+      "en": {
+        "title": "Carbon",
+        "meta_description": "Carbon is an open-source manufacturing ERP, MES, and QMS platform featuring a REST API and MCP server for industrial data management.",
+        "summary": "Carbon is an open-source manufacturing resource planning system designed to manage inventory, shop floor operations, and quality control. It utilizes a unified Postgres schema to integrate MRP, MES, and QMS functions.",
+        "why": "The platform provides a REST API and an MCP server, facilitating integration with external data tools and automated workflows. It offers flexibility by supporting both self-hosted deployments and a cloud-based service model.",
+        "caution": "As a complex manufacturing ERP, implementation requires significant technical expertise in database management and server configuration; ensure you review the self-hosting requirements and data security protocols before deployment."
+      },
+      "fr": {
+        "title": "Carbon",
+        "meta_description": "Carbon est une plateforme open-source de gestion industrielle (ERP, MES, QMS) avec API REST et serveur MCP pour la gestion des données.",
+        "summary": "Carbon est un système de planification des ressources manufacturières open-source conçu pour gérer les stocks, les opérations d'atelier et le contrôle qualité. Il utilise un schéma Postgres unifié pour intégrer les fonctions MRP, MES et QMS.",
+        "why": "La plateforme propose une API REST et un serveur MCP, facilitant l'intégration avec des outils de données externes et des flux de travail automatisés. Elle offre une flexibilité en prenant en charge à la fois l'auto-hébergement et un modèle de service cloud.",
+        "caution": "En tant qu'ERP manufacturier complexe, sa mise en œuvre nécessite une expertise technique approfondie en gestion de bases de données et en configuration de serveurs ; vérifiez les exigences d'auto-hébergement et les protocoles de sécurité avant toute installation."
+      },
+      "ar": {
+        "title": "Carbon",
+        "meta_description": "Carbon هو نظام مفتوح المصدر لإدارة التصنيع (ERP, MES, QMS) مع دعم API وMCP لإدارة بيانات العمليات الصناعية.",
+        "summary": "Carbon هو نظام مفتوح المصدر لتخطيط موارد التصنيع مصمم لإدارة المخزون وعمليات الورش ومراقبة الجودة. يعتمد النظام على قاعدة بيانات Postgres موحدة لدمج وظائف MRP وMES وQMS.",
+        "why": "يوفر النظام واجهة برمجة تطبيقات REST وخادم MCP، مما يسهل التكامل مع أدوات البيانات الخارجية وسير العمل المؤتمت. كما يوفر مرونة من خلال دعم خيارات الاستضافة الذاتية أو الخدمة السحابية.",
+        "caution": "باعتباره نظام ERP صناعي معقد، يتطلب التنفيذ خبرة تقنية كبيرة في إدارة قواعد البيانات وإعداد الخوادم؛ تأكد من مراجعة متطلبات الاستضافة الذاتية وبروتوكولات أمن البيانات قبل البدء في التثبيت."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/170667614?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-1017209141",
+    "slug": "wordpress-mcp-adapter-1017209141",
+    "name": "mcp-adapter",
+    "description": "An MCP adapter that bridges the Abilities API to the Model Context Protocol, enabling MCP clients to discover and invoke WordPress plugin, theme, and core abilities programmatically.",
+    "publisher": "WordPress",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/WordPress/mcp-adapter",
+    "url": "https://github.com/WordPress/mcp-adapter",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/276006?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-09",
+    "kind": "mcp",
+    "stars": 1962,
+    "score": 3.292920299600006,
+    "copy": {
+      "en": {
+        "title": "mcp-adapter",
+        "meta_description": "Connect WordPress capabilities to the Model Context Protocol with the official mcp-adapter, enabling programmatic interaction with site data.",
+        "summary": "The mcp-adapter is a technical bridge designed to link the WordPress Abilities API with the Model Context Protocol. It allows compatible MCP clients to programmatically discover and execute functions related to WordPress plugins, themes, and core features.",
+        "why": "This tool provides a standardized interface for AI agents to interact with WordPress environments. It facilitates structured communication between external LLM clients and specific site-level capabilities.",
+        "caution": "This is a developer-focused utility requiring manual configuration and environment setup; ensure you review the repository documentation for specific system dependencies and security implications before deployment."
+      },
+      "fr": {
+        "title": "mcp-adapter",
+        "meta_description": "Connectez les capacités WordPress au protocole MCP avec mcp-adapter, permettant une interaction programmatique avec vos sites.",
+        "summary": "L'adaptateur mcp-adapter est un pont technique conçu pour relier l'API Abilities de WordPress au protocole Model Context Protocol. Il permet aux clients MCP compatibles de découvrir et d'exécuter par programmation des fonctions liées aux extensions, thèmes et fonctionnalités de base de WordPress.",
+        "why": "Cet outil fournit une interface standardisée permettant aux agents d'IA d'interagir avec les environnements WordPress. Il facilite une communication structurée entre les clients LLM externes et les capacités spécifiques du site.",
+        "caution": "Il s'agit d'un utilitaire destiné aux développeurs nécessitant une configuration manuelle ; veuillez consulter la documentation du dépôt pour connaître les dépendances système et les implications de sécurité avant toute installation."
+      },
+      "ar": {
+        "title": "mcp-adapter",
+        "meta_description": "اربط قدرات ووردبريس ببروتوكول MCP باستخدام mcp-adapter، مما يتيح التفاعل البرمجي مع بيانات موقعك.",
+        "summary": "يعد mcp-adapter جسراً تقنياً مصمماً لربط واجهة برمجة تطبيقات القدرات في ووردبريس ببروتوكول سياق النموذج (MCP). يتيح هذا للمستخدمين اكتشاف واستدعاء وظائف إضافات ووردبريس والقوالب والميزات الأساسية برمجياً عبر عملاء MCP المتوافقين.",
+        "why": "يوفر هذا الأداة واجهة موحدة لوكلاء الذكاء الاصطناعي للتفاعل مع بيئات ووردبريس. كما يسهل التواصل المنظم بين عملاء النماذج اللغوية الكبيرة الخارجية وقدرات الموقع المحددة.",
+        "caution": "هذه أداة موجهة للمطورين تتطلب إعداداً يدوياً؛ يرجى مراجعة وثائق المستودع للتعرف على متطلبات النظام والآثار الأمنية قبل البدء في عملية التثبيت."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/276006?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-1204488303",
+    "slug": "zhitongblog-solomd-1204488303",
+    "name": "solomd",
+    "description": "A markdown editor — and the bridge to your LLM. Local-first, MIT, ~15 MB. Bundled MCP server lets Claude Code / Codex / Cursor drive your vault directly. 14 AI providers BYOK.",
+    "publisher": "zhitongblog",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/zhitongblog/solomd",
+    "url": "https://github.com/zhitongblog/solomd",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=solomd.app&sz=256",
+    "homepage": "https://solomd.app",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-09",
+    "kind": "mcp",
+    "stars": 1887,
+    "score": 3.27600198996205,
+    "copy": {
+      "en": {
+        "title": "solomd",
+        "meta_description": "A local-first Markdown editor and MCP server for LLM integration. Manage your vault with AI providers using your own API keys.",
+        "summary": "solomd is a local-first Markdown editor designed to serve as a bridge between your local files and LLM environments. It includes a bundled MCP server to facilitate direct interaction with tools like Claude Code or Cursor.",
+        "why": "The application supports 14 different AI providers, allowing users to integrate their own API keys for LLM-driven vault management. It is released under an MIT license and maintains a small footprint of approximately 15 MB.",
+        "caution": "As this is a technical tool requiring manual setup and API key management, ensure your environment meets the specific MCP requirements before installation; be aware that third-party AI providers may have separate data privacy policies."
+      },
+      "fr": {
+        "title": "solomd",
+        "meta_description": "Éditeur Markdown local avec serveur MCP pour intégrer vos LLM. Gérez vos documents avec vos propres clés API.",
+        "summary": "solomd est un éditeur Markdown axé sur le stockage local, conçu pour servir de passerelle entre vos fichiers et les environnements LLM. Il intègre un serveur MCP pour permettre une interaction directe avec des outils comme Claude Code ou Cursor.",
+        "why": "L'application prend en charge 14 fournisseurs d'IA, permettant aux utilisateurs d'utiliser leurs propres clés API pour gérer leur coffre-fort numérique. Le projet est distribué sous licence MIT et présente une taille d'environ 15 Mo.",
+        "caution": "S'agissant d'un outil technique nécessitant une configuration manuelle et la gestion de clés API, vérifiez la compatibilité de votre environnement avec MCP ; soyez conscient que les fournisseurs d'IA tiers appliquent leurs propres politiques de confidentialité."
+      },
+      "ar": {
+        "title": "solomd",
+        "meta_description": "محرر Markdown محلي مع خادم MCP لربط نماذج اللغة الكبيرة. قم بإدارة ملفاتك باستخدام مفاتيح API الخاصة بك.",
+        "summary": "يعد solomd محرر Markdown محلي مصمم ليكون جسراً بين ملفاتك وبيئات نماذج اللغة الكبيرة (LLM). يتضمن خادم MCP مدمج لتسهيل التفاعل المباشر مع أدوات مثل Claude Code أو Cursor.",
+        "why": "يدعم التطبيق 14 مزوداً للذكاء الاصطناعي، مما يتيح للمستخدمين استخدام مفاتيح API الخاصة بهم لإدارة ملفاتهم. يتم إصدار البرنامج بموجب ترخيص MIT ويتميز بحجم تثبيت يبلغ حوالي 15 ميجابايت.",
+        "caution": "بما أن هذه الأداة تقنية وتتطلب إعداداً يدوياً وإدارة مفاتيح API، تأكد من توافق بيئة عملك مع متطلبات MCP قبل البدء؛ يرجى العلم بأن مزودي الذكاء الاصطناعي الخارجيين لديهم سياسات خصوصية مستقلة."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/257219176?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-1245355924",
+    "slug": "slothflowlabs-duckle-1245355924",
+    "name": "duckle",
+    "description": "Open-source ETL/ELT you deploy on your own servers or cloud. Built on DuckDB: no-code/low-code visual pipelines or SQL, 446 components, dbt, CDC, data quality, reverse ETL, lineage, MCP for AI agents. No vendor cloud, no per-row billing.",
+    "publisher": "slothflowlabs",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/slothflowlabs/duckle",
+    "url": "https://github.com/slothflowlabs/duckle",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=duckle.org&sz=256",
+    "homepage": "https://duckle.org/",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-09",
+    "kind": "mcp",
+    "stars": 1579,
+    "score": 3.1986570869544226,
+    "copy": {
+      "en": {
+        "title": "Duckle",
+        "meta_description": "Duckle is an open-source ETL/ELT tool built on DuckDB for self-hosted data pipelines, featuring MCP support for AI agents and visual workflow management.",
+        "summary": "Duckle is an open-source ETL/ELT platform designed for self-hosting on your own servers or cloud infrastructure. It leverages DuckDB to provide visual pipeline construction and SQL-based data transformation capabilities.",
+        "why": "It offers a vendor-neutral alternative to traditional data integration tools by avoiding per-row billing models. The inclusion of Model Context Protocol (MCP) support allows for integration with AI agents for data-driven workflows.",
+        "caution": "As a self-hosted project, users are responsible for managing their own infrastructure, security, and data governance; verify compatibility with your specific environment before deployment."
+      },
+      "fr": {
+        "title": "Duckle",
+        "meta_description": "Duckle est un outil ETL/ELT open-source basé sur DuckDB pour le traitement de données auto-hébergé, incluant le support MCP pour les agents IA.",
+        "summary": "Duckle est une plateforme ETL/ELT open-source conçue pour être déployée sur vos propres serveurs ou infrastructures cloud. Elle utilise DuckDB pour permettre la création de pipelines visuels et la transformation de données via SQL.",
+        "why": "Cet outil propose une alternative indépendante des fournisseurs en évitant les modèles de facturation basés sur le volume de lignes. Le support du protocole MCP facilite l'intégration avec des agents IA pour automatiser les flux de travail.",
+        "caution": "En tant que projet auto-hébergé, la gestion de l'infrastructure, de la sécurité et de la gouvernance des données incombe à l'utilisateur ; vérifiez la compatibilité avec votre environnement avant toute installation."
+      },
+      "ar": {
+        "title": "Duckle",
+        "meta_description": "Duckle هي أداة ETL/ELT مفتوحة المصدر تعتمد على DuckDB لمعالجة البيانات ذاتياً، مع دعم بروتوكول MCP لوكلاء الذكاء الاصطناعي.",
+        "summary": "Duckle هي منصة ETL/ELT مفتوحة المصدر مصممة للاستضافة الذاتية على خوادمك الخاصة أو السحابة. تعتمد الأداة على DuckDB لتوفير إمكانات بناء مسارات البيانات المرئية وتحويل البيانات باستخدام لغة SQL.",
+        "why": "توفر الأداة بديلاً مستقلاً عن الموردين من خلال تجنب نماذج الفوترة القائمة على عدد الصفوف. كما يتيح دعم بروتوكول سياق النموذج (MCP) التكامل مع وكلاء الذكاء الاصطناعي لإدارة تدفقات العمل.",
+        "caution": "بما أن هذا المشروع يتطلب استضافة ذاتية، فإن المستخدم مسؤول عن إدارة البنية التحتية والأمان وحوكمة البيانات؛ يرجى التحقق من توافق الأداة مع بيئة عملك قبل البدء في النشر."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/294401346?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-1449596949",
+    "slug": "21stware-bowel-1449596949",
+    "name": "bowel",
+    "description": "Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.",
+    "publisher": "21stware",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/21stware/bowel",
+    "url": "https://github.com/21stware/bowel",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=bowel.dev&sz=256",
+    "homepage": "https://bowel.dev",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-09",
+    "kind": "mcp",
+    "stars": 1394,
+    "score": 3.144574207609616,
+    "copy": {
+      "en": {
+        "title": "bowel",
+        "meta_description": "Explore bowel, a native mihomo (Clash Meta) client for desktop platforms featuring a GPU-rendered Go interface and built-in MCP server support.",
+        "summary": "bowel is a native client for the mihomo (Clash Meta) proxy core designed for macOS, Windows, and Linux. It utilizes a GPU-rendered Go interface to avoid the resource overhead of Electron or WebView frameworks.",
+        "why": "The application provides a variety of operational modes including TUN, gateway, and CLI/TUI interfaces. It also integrates a built-in Model Context Protocol (MCP) server for enhanced connectivity management.",
+        "caution": "Users should verify specific platform compatibility and system requirements via the official GitHub repository, as advanced networking tools may require administrative privileges and manual configuration."
+      },
+      "fr": {
+        "title": "bowel",
+        "meta_description": "Découvrez bowel, un client natif mihomo (Clash Meta) pour ordinateurs, doté d'une interface Go accélérée par GPU et d'un serveur MCP intégré.",
+        "summary": "bowel est un client natif pour le noyau proxy mihomo (Clash Meta) conçu pour macOS, Windows et Linux. Il utilise une interface Go rendue par GPU pour éviter la surcharge liée aux frameworks Electron ou WebView.",
+        "why": "L'application propose divers modes de fonctionnement, notamment TUN, passerelle, ainsi que des interfaces CLI/TUI. Elle intègre également un serveur MCP (Model Context Protocol) pour une gestion avancée des connexions.",
+        "caution": "Veuillez vérifier la compatibilité spécifique avec votre système d'exploitation sur le dépôt GitHub officiel, car ces outils réseau avancés peuvent nécessiter des privilèges administrateur et une configuration manuelle."
+      },
+      "ar": {
+        "title": "bowel",
+        "meta_description": "اكتشف bowel، وهو عميل mihomo (Clash Meta) أصلي لأنظمة سطح المكتب، يتميز بواجهة Go معالجة عبر GPU وخادم MCP مدمج.",
+        "summary": "يعد bowel عميلاً أصلياً لنواة الوكيل mihomo (Clash Meta) مصمماً لأنظمة macOS وWindows وLinux. يستخدم واجهة Go معالجة عبر وحدة معالجة الرسومات لتجنب استهلاك الموارد المرتبط بإطارات عمل Electron أو WebView.",
+        "why": "يوفر التطبيق مجموعة متنوعة من أوضاع التشغيل بما في ذلك TUN والبوابة وواجهات CLI/TUI. كما يتضمن خادم بروتوكول سياق النموذج (MCP) المدمج لإدارة الاتصال بشكل متقدم.",
+        "caution": "يرجى التحقق من توافق النظام ومتطلبات التشغيل عبر مستودع GitHub الرسمي، حيث قد تتطلب أدوات الشبكة المتقدمة هذه صلاحيات المسؤول وإجراء إعدادات يدوية."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/291497202?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-1387755954",
+    "slug": "keptinventory-kept-1387755954",
+    "name": "kept",
+    "description": "Self-hosted, open-source inventory of everything you own and where it is. AI assistant and MCP server built in.",
+    "publisher": "keptinventory",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/keptinventory/kept",
+    "url": "https://github.com/keptinventory/kept",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=keptinventory.info&sz=256",
+    "homepage": "https://keptinventory.info/",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-09",
+    "kind": "mcp",
+    "stars": 692,
+    "score": 2.8407332346118066,
+    "copy": {
+      "en": {
+        "title": "kept",
+        "meta_description": "An open-source, self-hosted inventory management tool featuring an AI assistant and MCP server integration for tracking personal assets.",
+        "summary": "kept is an open-source project designed to help users catalog their personal belongings and track their physical locations. It includes an integrated AI assistant and functions as an MCP server for data accessibility.",
+        "why": "The tool provides a self-hosted solution for users who prefer to maintain control over their inventory data locally. Its architecture supports Model Context Protocol, allowing for potential integration with compatible AI interfaces.",
+        "caution": "As a self-hosted project, users must manage their own server environment and security configurations. Ensure you review the repository documentation for specific hardware requirements and data privacy implications before deployment."
+      },
+      "fr": {
+        "title": "kept",
+        "meta_description": "Un outil open-source auto-hébergé pour la gestion d'inventaire, incluant un assistant IA et un serveur MCP pour suivre vos biens.",
+        "summary": "kept est un projet open-source conçu pour aider les utilisateurs à cataloguer leurs effets personnels et à suivre leur emplacement physique. Il intègre un assistant IA et fonctionne comme un serveur MCP pour l'accessibilité des données.",
+        "why": "Cet outil offre une solution auto-hébergée pour les utilisateurs souhaitant garder le contrôle total de leurs données d'inventaire localement. Son architecture prend en charge le protocole MCP, permettant une intégration avec des interfaces IA compatibles.",
+        "caution": "En tant que projet auto-hébergé, les utilisateurs doivent gérer leur propre environnement serveur et leurs configurations de sécurité. Consultez la documentation du dépôt pour les prérequis matériels et les implications sur la confidentialité des données."
+      },
+      "ar": {
+        "title": "kept",
+        "meta_description": "أداة مفتوحة المصدر ومستضافة ذاتياً لإدارة المخزون، تتضمن مساعد ذكاء اصطناعي وخادم MCP لتتبع ممتلكاتك.",
+        "summary": "يعد kept مشروعاً مفتوح المصدر مصمماً لمساعدة المستخدمين على فهرسة ممتلكاتهم الشخصية وتتبع مواقعها الفعلية. يتضمن النظام مساعد ذكاء اصطناعي ويعمل كخادم MCP لتسهيل الوصول إلى البيانات.",
+        "why": "توفر الأداة حلاً مستضافاً ذاتياً للمستخدمين الذين يفضلون الاحتفاظ ببيانات مخزونهم محلياً وبشكل مستقل. تدعم بنية النظام بروتوكول سياق النموذج (MCP)، مما يسمح بالتكامل مع واجهات الذكاء الاصطناعي المتوافقة.",
+        "caution": "بما أن هذا المشروع مستضاف ذاتياً، يجب على المستخدمين إدارة بيئة الخادم الخاصة بهم وتكوينات الأمان. يرجى مراجعة وثائق المستودع لمعرفة المتطلبات التقنية وآثار خصوصية البيانات قبل البدء في التثبيت."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/342246468?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-939611454",
+    "slug": "mario-andreschak-flujo-939611454",
+    "name": "FLUJO",
+    "description": "Multi-Agent + Automation Harness: Graph-based Workflows, MCP, Self-Improving Agents. NextJs+React",
+    "publisher": "mario-andreschak",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/mario-andreschak/FLUJO",
+    "url": "https://github.com/mario-andreschak/FLUJO",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=try.flujo.com.co&sz=256",
+    "homepage": "https://try.flujo.com.co",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-09",
+    "kind": "mcp",
+    "stars": 678,
+    "score": 2.8318697742805017,
+    "copy": {
+      "en": {
+        "title": "FLUJO",
+        "meta_description": "Explore FLUJO, a graph-based workflow and multi-agent automation tool built with Next.js and React for MCP environments.",
+        "summary": "FLUJO is a technical framework designed to manage multi-agent automation through graph-based workflows. It leverages Next.js and React to provide a structured environment for agentic tasks.",
+        "why": "The project offers a visual approach to orchestrating complex agent interactions. It is specifically built to integrate with the Model Context Protocol (MCP) ecosystem.",
+        "caution": "As a GitHub-hosted project, users must possess technical proficiency to configure the environment; verify all dependencies and system permissions before deployment."
+      },
+      "fr": {
+        "title": "FLUJO",
+        "meta_description": "Découvrez FLUJO, un outil d'automatisation multi-agents basé sur des graphes, conçu avec Next.js et React pour les environnements MCP.",
+        "summary": "FLUJO est un cadre technique destiné à gérer l'automatisation multi-agents via des flux de travail basés sur des graphes. Il utilise Next.js et React pour offrir un environnement structuré pour les tâches des agents.",
+        "why": "Le projet propose une approche visuelle pour orchestrer les interactions complexes entre agents. Il est spécifiquement conçu pour s'intégrer à l'écosystème du protocole de contexte de modèle (MCP).",
+        "caution": "En tant que projet hébergé sur GitHub, les utilisateurs doivent posséder des compétences techniques pour configurer l'environnement ; vérifiez toutes les dépendances et autorisations système avant le déploiement."
+      },
+      "ar": {
+        "title": "FLUJO",
+        "meta_description": "استكشف FLUJO، أداة أتمتة تعتمد على الرسوم البيانية والوكلاء المتعددين، مبنية باستخدام Next.js وReact لبيئات MCP.",
+        "summary": "يعد FLUJO إطاراً تقنياً مصمماً لإدارة أتمتة الوكلاء المتعددين من خلال سير عمل يعتمد على الرسوم البيانية. يستخدم الإطار تقنيات Next.js وReact لتوفير بيئة منظمة لمهام الوكلاء.",
+        "why": "يوفر المشروع نهجاً مرئياً لتنظيم التفاعلات المعقدة بين الوكلاء. تم تصميمه خصيصاً ليتكامل مع نظام بروتوكول سياق النموذج (MCP).",
+        "caution": "باعتباره مشروعاً مستضافاً على GitHub، يجب أن يتمتع المستخدمون بمهارات تقنية لإعداد البيئة؛ تحقق من جميع التبعيات وأذونات النظام قبل البدء في التشغيل."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/196235471?v=4",
+    "metadata_checked": true
+  },
+  {
+    "id": "github-1246738326",
+    "slug": "weftcut-weftcut-1246738326",
+    "name": "WeftCut",
+    "description": "Free, open-source AI video editor for macOS, Windows and Linux — drive the whole timeline from any MCP client.",
+    "publisher": "WeftCut",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/WeftCut/WeftCut",
+    "url": "https://github.com/WeftCut/WeftCut",
+    "source_type": "github_project",
+    "image": "https://www.google.com/s2/favicons?domain=weftcut.com&sz=256",
+    "homepage": "https://weftcut.com",
+    "image_kind": "publisher_website_icon",
+    "category": "mcp",
+    "discovered_at": "2026-12-09",
+    "kind": "mcp",
+    "stars": 647,
+    "score": 2.8115750058705933,
+    "copy": {
+      "en": {
+        "title": "WeftCut",
+        "meta_description": "WeftCut is an open-source AI video editor for desktop platforms that integrates with Model Context Protocol (MCP) clients for timeline control.",
+        "summary": "WeftCut is an open-source AI-driven video editing tool designed for macOS, Windows, and Linux. It allows users to manage video timelines through compatible Model Context Protocol (MCP) clients.",
+        "why": "The software provides a bridge between AI-driven automation and video editing workflows. It is distributed as an open-source project, allowing for transparency in its technical implementation.",
+        "caution": "As an MCP-based tool, functionality depends on your specific MCP client configuration; ensure you review all system permissions and local dependencies before installation."
+      },
+      "fr": {
+        "title": "WeftCut",
+        "meta_description": "WeftCut est un éditeur vidéo open-source pilotable via le protocole MCP, disponible sur macOS, Windows et Linux.",
+        "summary": "WeftCut est un logiciel de montage vidéo open-source intégrant l'intelligence artificielle pour macOS, Windows et Linux. Il permet de piloter la timeline via des clients compatibles avec le protocole MCP.",
+        "why": "Cet outil offre une interface pour automatiser le montage vidéo grâce au protocole MCP. Sa nature open-source permet aux utilisateurs d'examiner le code source directement sur GitHub.",
+        "caution": "L'utilisation nécessite une configuration technique spécifique via un client MCP ; vérifiez les autorisations système et les dépendances logicielles requises avant toute installation."
+      },
+      "ar": {
+        "title": "WeftCut",
+        "meta_description": "برنامج WeftCut هو محرر فيديو مفتوح المصدر لأنظمة سطح المكتب يدعم بروتوكول سياق النموذج (MCP) للتحكم في الجدول الزمني.",
+        "summary": "يعد WeftCut محرر فيديو مفتوح المصدر يعتمد على الذكاء الاصطناعي لأنظمة macOS وWindows وLinux. يتيح البرنامج للمستخدمين إدارة الجدول الزمني للفيديو من خلال عملاء بروتوكول سياق النموذج (MCP) المتوافقين.",
+        "why": "يوفر البرنامج وسيلة تقنية لربط أتمتة الذكاء الاصطناعي بمهام تحرير الفيديو. كونه مشروعاً مفتوح المصدر، فإنه يتيح للمستخدمين الاطلاع على الكود المصدري لضمان الشفافية.",
+        "caution": "يعتمد تشغيل البرنامج على إعدادات عميل MCP الخاص بك؛ تأكد من مراجعة أذونات النظام والمتطلبات البرمجية اللازمة قبل البدء في التثبيت."
+      }
+    },
+    "owner_avatar": "https://avatars.githubusercontent.com/u/313234198?v=4",
+    "metadata_checked": true
   }
 ]

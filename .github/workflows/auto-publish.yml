@@ -245,3 +245,20 @@ jobs:
             exit 1
           fi
           python3 auto_agent/public_urls.py && python3 auto_agent/image_rights_registry.py --deploy && python3 auto_agent/verify_public_urls.py
+      - name: Incrementally sync new/updated PC apps to D1
+        if: steps.commit.outputs.changed == 'true' && (steps.choose.outputs.mode == 'publish' || steps.choose.outputs.mode == 'publish_today') && env.CLOUDFLARE_API_TOKEN != ''
+        shell: bash
+        run: |
+          if python auto_agent/d1_sync.py --mode incremental; then
+            echo "D1 incremental sync succeeded"
+          else
+            echo "::warning::D1 incremental sync failed; error persisted for Supervisor"
+          fi
+          git config user.name 'GET.NEXDO Auto Agent'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add auto_agent/state/d1-sync-checkpoint.json auto_agent/state/d1-sync-status.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "auto: sync PC batch to D1 [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
