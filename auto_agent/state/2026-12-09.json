@@ -1129,7 +1129,36 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://cdn.jsdelivr.net/gh/mkevenaar/chocolatey-packages@611b500941a16ba0195a925ea04d6d8c695b6fa3/icons/signal.png",
-      "source_readme": "Signal is an encrypted communications application. It uses the Internet to send one-to-one and group messages, which can include files, voice notes, images and videos, and make one-to-one voice and video calls.\n\n## Features\n\n- Send high-quality group, text, voice, video, document, and picture messages anywhere in the world without SMS or MMS fees\n- Crystal-clear voice and video calls to people who live across town, or across the ocean, with no long-distance charges\n- Signal messages and calls are always end-to-end encrypted\n- Keeps your chat history tidy with messages that you can set to disappear\n- Free for everyone\n\n## Package parameters\n\n- `/NoAutoUpdate` - Block `updates.signal.org` via hosts file to prevent automatic update\n- `/NoProxy`      - Do not set system proxy\n- `/NoTray`       - Do not use tray icon\n- `/NoShortcut`   - Do not create shortcut icon on the desktop\n\n**Please Note**: This is an automatically updated package. If you find it is out of date by more than a day or two, please contact the maintainer(s) and let them know [here](https://github.com/mkevenaar/chocolatey-packages/issues) that the package is no longer updating correctly."
+      "source_readme": "Signal is an encrypted communications application. It uses the Internet to send one-to-one and group messages, which can include files, voice notes, images and videos, and make one-to-one voice and video calls.\n\n## Features\n\n- Send high-quality group, text, voice, video, document, and picture messages anywhere in the world without SMS or MMS fees\n- Crystal-clear voice and video calls to people who live across town, or across the ocean, with no long-distance charges\n- Signal messages and calls are always end-to-end encrypted\n- Keeps your chat history tidy with messages that you can set to disappear\n- Free for everyone\n\n## Package parameters\n\n- `/NoAutoUpdate` - Block `updates.signal.org` via hosts file to prevent automatic update\n- `/NoProxy`      - Do not set system proxy\n- `/NoTray`       - Do not use tray icon\n- `/NoShortcut`   - Do not create shortcut icon on the desktop\n\n**Please Note**: This is an automatically updated package. If you find it is out of date by more than a day or two, please contact the maintainer(s) and let them know [here](https://github.com/mkevenaar/chocolatey-packages/issues) that the package is no longer updating correctly.",
+      "copy": {
+        "en": {
+          "title": "Signal (Desktop) Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Signal (Desktop) securely using the official Chocolatey repository. Read setup steps, system constraints, and package parameters.",
+          "keyword": "Signal Desktop download",
+          "summary": "Signal (Desktop) is an encrypted communications application utilizing the internet for messaging and calls. Users can exchange text, files, voice notes, images, and videos, as well as conduct voice and video calls. The software is distributed under the GNU GPL v3.0 license.",
+          "benefits": "Enables end-to-end encrypted messaging and high-quality voice or video calls globally without SMS fees. Includes options for disappearing messages to keep chat histories organized.",
+          "install": "Retrieve the package from the official community Chocolatey release repository. Execute installation commands using supported parameters like /NoAutoUpdate or /NoTray if specific deployment configurations are needed.",
+          "limitations": "This is an automatically updated community package that may require manual oversight if update intervals lapse. System administrators should verify package status on GitHub if updates stall."
+        },
+        "fr": {
+          "title": "Télécharger Signal (Desktop) et Guide | NEXDO",
+          "meta_description": "Téléchargez Signal (Desktop) en toute sécurité via le dépôt Chocolatey officiel. Consultez les étapes d'installation et les contraintes.",
+          "keyword": "télécharger Signal Desktop",
+          "summary": "Signal (Desktop) est une application de communication chiffrée qui utilise internet pour les messages et les appels. Elle permet d'envoyer des textes, des fichiers, des notes vocales, des images, des vidéos et de passer des appels vocaux ou vidéo. Le logiciel est publié sous licence GNU GPL v3.0.",
+          "benefits": "Permet des communications chiffrées de bout en bout et des appels vocaux ou vidéo mondiaux sans frais de SMS. Propose des messages éphémères pour garder l'historique des discussions ordonné.",
+          "install": "Obtenez le paquet depuis le dépôt officiel de la communauté Chocolatey. Exécutez l'installation en utilisant les paramètres optionnels pris en charge tels que /NoAutoUpdate ou /NoTray selon vos besoins.",
+          "limitations": "Il s'agit d'un paquet communautaire mis à jour automatiquement qui peut nécessiter une vérification manuelle en cas de retard. Contactez le responsable sur GitHub si les mises à jour s'arrêtent."
+        },
+        "ar": {
+          "title": "تحميل برنامج Signal (Desktop) ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتحميل برنامج Signal (Desktop) بأمان عبر مستودع شوكولاتسي الرسمي. اقرأ خطوات الإعداد والقيود التقنية المتوفرة.",
+          "keyword": "تحميل Signal Desktop",
+          "summary": "تطبيق Signal (Desktop) هو برنامج اتصالات مشفر يستخدم شبكة الإنترنت لإرسال الرسائل الفردية والجماعية. يتيح التطبيق مشاركة الملفات، الملاحظات الصوتية، الصور، الفيديوهات، وإجراء المكالمات الصوتية والمرئية. مرخص بموجب رخصة جنو العمومية الإصدار 3.0.",
+          "benefits": "يوفر مراسلات ومكالمات مشفرة من الطرف إلى الطرف عالمياً دون رسوم للرسائل القصيرة. يتضمن ميزة الرسائل المختفية للحفاظ على تنظيم سجل الدردشة.",
+          "install": "احصل على الحزمة من مستودع مجتمع شوكولاتسي الرسمي المخصص للإصدارات. قم بتنفيذ خطوات التثبيت باستخدام المعلمات المتاحة مثل /NoAutoUpdate أو /NoTray إذا لزم الأمر.",
+          "limitations": "هذه حزمة مجتمعية يتم تحديثها تلقائياً وقد تتطلب متابعة يدوية إذا تأخرت التحديثات. يجب التواصل عبر جيت هاب في حال توقف التحديث التلقائي للحزمة."
+        }
+      }
     },
     {
       "id": "choco:onionshare",
@@ -1155,7 +1184,36 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://cdn.jsdelivr.net/gh/AdmiringWorm/chocolatey-packages@c17eafc7449264771b68e5854e6b952371c6b517/automatic/onionshare/icons/128x128.png",
-      "source_readme": "OnionShare lets you securely and anonymously share files of any size. It works by starting a web server, making it accessible as a Tor onion service, and generating an unguessable URL to access and download the files. It doesn't require setting up a server on the internet somewhere or using a third party file-sharing service. You host the file on your own computer and use a Tor onion service to make it temporarily accessible over the internet. The other user just needs to use Tor Browser to download the file from you.\n\n### Notes\n\n- Versions prior to 2.3 will not get uninstalled automatically by this package, due to problems with the uninstaller not running unattended. Please remove OnionShare manually before installing this package."
+      "source_readme": "OnionShare lets you securely and anonymously share files of any size. It works by starting a web server, making it accessible as a Tor onion service, and generating an unguessable URL to access and download the files. It doesn't require setting up a server on the internet somewhere or using a third party file-sharing service. You host the file on your own computer and use a Tor onion service to make it temporarily accessible over the internet. The other user just needs to use Tor Browser to download the file from you.\n\n### Notes\n\n- Versions prior to 2.3 will not get uninstalled automatically by this package, due to problems with the uninstaller not running unattended. Please remove OnionShare manually before installing this package.",
+      "copy": {
+        "en": {
+          "title": "OnionShare Download & Desktop Guide | NEXDO",
+          "meta_description": "Download OnionShare for Windows via Chocolatey. Securely share files anonymously of any size using a local web server and Tor onion service.",
+          "keyword": "OnionShare Windows download",
+          "summary": "OnionShare enables users to share files of any size securely and anonymously directly from their computer. It operates by launching a local web server, creating a Tor onion service, and generating a unique unguessable URL. Recipients can then download the hosted files using the Tor Browser without relying on third-party cloud services.",
+          "benefits": "Allows peer-to-peer file hosting directly from your own machine without third-party intermediaries. Generates unguessable URLs for secure, anonymous access.",
+          "install": "Retrieve the Windows package from the official Chocolatey repository using the provided release URL. Ensure versions prior to 2.3 are uninstalled manually before proceeding with the new installation.",
+          "limitations": "Older versions prior to 2.3 do not uninstall automatically and require manual removal. Users downloading files must use the Tor Browser."
+        },
+        "fr": {
+          "title": "Télécharger OnionShare | Guide Bureau NEXDO",
+          "meta_description": "Téléchargez OnionShare pour Windows via Chocolatey. Partagez des fichiers de toute taille de manière sécurisée et anonyme via le réseau Tor.",
+          "keyword": "télécharger OnionShare Windows",
+          "summary": "OnionShare permet de partager des fichiers de toute taille de manière sécurisée et anonyme en démarrant un serveur web local. L'outil convertit votre machine en service oignon Tor et génère une URL unique et imprévisible pour le téléchargement. Les destinataires peuvent ainsi récupérer les données directement depuis votre ordinateur à l'aide du navigateur Tor.",
+          "benefits": "Hébergement direct des fichiers sur votre propre ordinateur sans recourir à un tiers. Création d'une URL secrète pour un accès temporaire sur Internet.",
+          "install": "Obtenez le paquet Windows depuis le dépôt officiel Chocolatey via le lien de publication indiqué. Désinstallez manuellement les versions antérieures à 2.3 avant d'exécuter la nouvelle installation.",
+          "limitations": "Les versions antérieures à 2.3 ne se désinstallent pas automatiquement et nécessitent une intervention manuelle. Le téléchargement requiert l'utilisation du navigateur Tor."
+        },
+        "ar": {
+          "title": "تحميل برنامج OnionShare للسطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل OnionShare لنظام ويندوز عبر مستودع Chocolatey. شارك الملفات بأمان ودون الكشف عن هويتك باستخدام خدمة تور.",
+          "keyword": "تحميل OnionShare ويندوز",
+          "summary": "يُمكن برنامج OnionShare المستخدمين من مشاركة الملفات بأمان وبشكل مجهول بغض النظر عن حجمها مباشرة من أجهزة حواسيبهم. يعمل التطبيق عبر تشغيل خادم ويب محلي وتحويله إلى خدمة بصلية عبر شبكة تور مع إنتاج رابط فريد يصعب تخمينه لتنزيل الملفات. يستطيع الطرف الآخر تنزيل الملفات عبر متصفح تور دون الحاجة لاستخدام خدمات طرف ثالث.",
+          "benefits": "استضافة الملفات محلياً على جهازك الشخصي دون الحاجة لخدمات تخزين سحابية خارجية. توليد روابط فريدة وغير قابلة للتخمين لضمان الخصوصية أثناء المشاركة.",
+          "install": "احصل على حزمة ويندوز من مستودع Chocolatey الرسمي باستخدام رابط الإصدار المرفق. تأكد من إلغاء تثبيت الإصدارات الأقدم من 2.3 يدويًا قبل متابعة التثبيت الجديد.",
+          "limitations": "الإصدارات السابقة لنسخة 2.3 لا تُحذف تلقائياً وتتطلب إزالة يدوية مسبقة. يتطلب تنزيل الملفات من الطرف الآخر استخدام متصفح تور حصراً."
+        }
+      }
     },
     {
       "id": "choco:nordvpn-teams",
@@ -1566,7 +1624,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.klimbgrades.svg",
-      "source_readme": "This app is still in development and isn't released yet by the KDE community. Example application to demonstrate KDE's Kirigami Qt-based framework for building cross-platform applications. Klimbgrades nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/klimbgrades-nightly/org.kde.klimbgrades.flatpakref"
+      "source_readme": "This app is still in development and isn't released yet by the KDE community. Example application to demonstrate KDE's Kirigami Qt-based framework for building cross-platform applications. Klimbgrades nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/klimbgrades-nightly/org.kde.klimbgrades.flatpakref",
+      "copy": {
+        "en": {
+          "title": "Klimbgrades Download & Desktop Guide | NEXDO",
+          "meta_description": "Explore the KDE Klimbgrades utility application in development. Read installation steps using nightly Flatpak builds and review current software status.",
+          "keyword": "Klimbgrades desktop utility",
+          "summary": "Klimbgrades is an unreleased utility application from the KDE community designed to demonstrate the Kirigami Qt-based framework for cross-platform software. The project is currently in development and is distributed primarily through nightly builds intended for testing purposes. Users can examine the application's source code and repository details directly via the official KDE catalog.",
+          "benefits": "Serves as an example implementation for the KDE Kirigami Qt-based framework. Allows developers and testers to evaluate cross-platform development approaches.",
+          "install": "Download the flatpakref file from the official KDE repository and open it using your desktop software center. Alternatively, install it via terminal by running the provided Flatpak command referencing the KDE CDN source.",
+          "limitations": "The application is still in development, has not had a stable release, and nightly versions are intended strictly for testing."
+        },
+        "fr": {
+          "title": "Télécharger Klimbgrades : Guide de bureau | NEXDO",
+          "meta_description": "Découvrez l'utilitaire Klimbgrades de KDE en cours de développement. Consultez les étapes d'installation via Flatpak et les limites actuelles.",
+          "keyword": "Klimbgrades utilitaire bureau",
+          "summary": "Klimbgrades est un utilitaire non publié de la communauté KDE conçu pour démontrer le framework multiplateforme Kirigami basé sur Qt. Le projet est actuellement en cours de développement et est principalement distribué via des versions nocturnes destinées aux tests. Les utilisateurs peuvent consulter les détails du dépôt directement sur le catalogue officiel de KDE.",
+          "benefits": "Sert d'exemple d'implémentation pour le framework Qt Kirigami de KDE. Permet aux développeurs et testeurs d'évaluer les approches de développement multiplateforme.",
+          "install": "Téléchargez le fichier flatpakref depuis le dépôt officiel de KDE et ouvrez-le avec votre logithèque. Vous pouvez également l'installer via le terminal en exécutant la commande Flatpak fournie pointant vers le CDN de KDE.",
+          "limitations": "L'application est toujours en développement, ne dispose pas d'une version stable et les versions nocturnes sont réservées aux tests."
+        },
+        "ar": {
+          "title": "تنزيل تطبيق Klimbgrades ودليل سطح المكتب | NEXDO",
+          "meta_description": "تعرف على أداة Klimbgrades التابعة لمجتمع كدي والتي لا تزال قيد التطوير. اقرأ خطوات التثبيت عبر حزم فلاتباك والقيود الحالية.",
+          "keyword": "أداة سطح المكتب Klimbgrades",
+          "summary": "تطبيق Klimbgrades هو أداة خدمية غير مُصدرة بعد من مجتمع كدي مصممة لاستعراض إطار عمل Kirigami القائم على مكتبة Qt لتطوير التطبيقات متعددة المنصات. المشروع لا يزال قيد التطوير ويتم توفيره أساساً عبر بناءات ليلية مخصصة لأغراض الاختبار. يمكن للمستخدمين الاطلاع على تفاصيل المستودع مباشرة من خلال كتالوج كدي الرسمي.",
+          "benefits": "يعمل كنموذج تطبيقي لإطار عمل Kirigami التابع لمجتمع كدي. يتيح للمطورين والمختبرين تقييم أساليب تطوير التطبيقات متعددة المنصات.",
+          "install": "قم بتنزيل ملف flatpakref من مستودع كدي الرسمي وافتحه باستخدام مركز برمجيات سطح المكتب الخاص بك. بدلاً من ذلك، قم بتثبيته عبر الطرفية بتشغيل أمر فلاتباك المحدد الذي يشير إلى شبكة توزيع كدي.",
+          "limitations": "التطبيق لا يزال قيد التطوير ولم يصدر بشكل نهائي، والنسخ الليلية مخصصة حصرياً لأغراض الاختبار."
+        }
+      }
     },
     {
       "id": "kde:discover",
@@ -1593,7 +1680,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.discover.svg",
-      "source_readme": "Discover helps you find and install applications, games, and tools. You can search or browse by category, and look at screenshots and read reviews to help you pick the perfect app. With Discover, you can manage software from multiple sources, including your operating system's software repository, Flatpak repos, the Snap store, or even AppImages from store.kde.org. Finally, Discover also allows you to find, install, and manage add-ons for Plasma and all your favorite KDE apps! Integrates Flatpak applications into Discover Integrates distribution applications into Discover Integrates Snap applications into Discover"
+      "source_readme": "Discover helps you find and install applications, games, and tools. You can search or browse by category, and look at screenshots and read reviews to help you pick the perfect app. With Discover, you can manage software from multiple sources, including your operating system's software repository, Flatpak repos, the Snap store, or even AppImages from store.kde.org. Finally, Discover also allows you to find, install, and manage add-ons for Plasma and all your favorite KDE apps! Integrates Flatpak applications into Discover Integrates distribution applications into Discover Integrates Snap applications into Discover",
+      "copy": {
+        "en": {
+          "title": "Discover Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Discover to manage KDE Plasma apps, games, tools, Flatpaks, Snaps, and add-ons from one central desktop interface. Read our guide.",
+          "keyword": "Discover KDE software manager",
+          "summary": "Discover is a KDE desktop application designed to help users find and install applications, games, and tools. The software allows you to browse items by category, view screenshots, and read reviews to select the right software. Additionally, it provides management capabilities for multiple sources including operating system repositories, Flatpak, Snap, and AppImages.",
+          "benefits": "Users can manage software from multiple sources and operating system repositories within a single interface. The utility also enables you to find, install, and manage add-ons for Plasma and KDE applications.",
+          "install": "Visit the official KDE applications catalog at https://apps.kde.org/discover/ to access the repository and download details. Follow the installation instructions provided for your specific Linux distribution.",
+          "limitations": "Compatible specifically as a KDE desktop application. Release schedule and specific dependency requirements depend on your host operating system distribution."
+        },
+        "fr": {
+          "title": "Télécharger Discover - Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Discover pour gérer les applications KDE, Flatpak, Snap et les modules complémentaires depuis une interface unique. Consultez notre guide.",
+          "keyword": "gestionnaire de logiciels Discover KDE",
+          "summary": "Discover est une application de bureau KDE conçue pour vous aider à trouver et à installer des applications, des jeux et des outils. Le programme permet de parcourir les éléments par catégorie, de consulter des captures d'écran et de lire des avis pour faire votre choix. Il prend également en charge la gestion de sources multiples telles que les dépôts système, Flatpak, Snap et AppImages.",
+          "benefits": "Il centralise la gestion des logiciels provenant de plusieurs sources et dépôts de système d'exploitation. L'outil permet en outre de trouver et d'installer des extensions pour Plasma et les applications KDE.",
+          "install": "Visitez le catalogue officiel des applications KDE sur https://apps.kde.org/discover/ pour accéder aux sources et aux détails. Suivez les instructions d'installation adaptées à votre distribution Linux.",
+          "limitations": "Conçu spécifiquement comme une application de bureau KDE. Les dépendances exactes varient selon la distribution du système d'exploitation hôte."
+        },
+        "ar": {
+          "title": "تحميل برنامج Discover ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج Discover لإدارة تطبيقات سطح المكتب وألعاب كدي والحزم المختلفة من مكان واحد. اقرأ دليلنا لمعرفة التفاصيل.",
+          "keyword": "مدير برامج Discover كدي",
+          "summary": "تطبيق Discover هو أستاذ سطح مكتب يتبع بيئة كدي ومصمم لمساعدتك في العثور على التطبيقات والألعاب والأدوات وتثبيتها. يتيح لك البرنامج البحث أو التصفح حسب الفئة، مع عرض لقطات الشاشة وقراءة المراجعات لمساعدتك في اختيار البرنامج المناسب. كما يتيح لك إدارة البرمجيات من مصادر متعددة تشمل مستودعات نظام التشغيل وحزم Flatpak وSnap وAppImages.",
+          "benefits": "يمكّن المستخدمين من إدارة البرامج من مصادر متعددة ومستودعات نظام التشغيل ضمن واجهة واحدة. يتيح التطبيق أيضًا العثور على الإضافات وتثبيتها وإدارتها لبيئة بلازما وتطبيقات كدي المفضلة لديك.",
+          "install": "قم بتزيارة كتالوج تطبيقات كدي الرسمي على الرابط https://apps.kde.org/discover/ للوصول إلى المستودع ومعلومات التحميل. اتبع إرشادات التثبيت المتاحة لتوزيعة لينكس الخاصة بك.",
+          "limitations": "متوافق خصيصاً كتطبيق لسطح مكتب كدي. قد تختلف متطلبات الإصدار والتبعيات وفقاً لتوزيعة نظام التشغيل الخاص بك."
+        }
+      }
     },
     {
       "id": "kde:keepsecret",
@@ -1647,7 +1763,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.ksystemlog.svg",
-      "source_readme": "KSystemLog show all logs of your system, grouped by General (Default system\nlog, Authentication, Kernel, X.org...), and optional Services (Apache, Cups,\netc, ...). It includes many features to read nicely your log files: KSystemLog nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/ksystemlog-nightly/org.kde.ksystemlog.flatpakref"
+      "source_readme": "KSystemLog show all logs of your system, grouped by General (Default system\nlog, Authentication, Kernel, X.org...), and optional Services (Apache, Cups,\netc, ...). It includes many features to read nicely your log files: KSystemLog nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/ksystemlog-nightly/org.kde.ksystemlog.flatpakref",
+      "copy": {
+        "en": {
+          "title": "KSystemLog Download & Desktop Guide | NEXDO",
+          "meta_description": "Download KSystemLog to view and organize system logs like kernel and authentication logs. Follow official installation steps for KDE desktop.",
+          "keyword": "KSystemLog desktop utility",
+          "summary": "KSystemLog displays various system logs grouped by general categories such as authentication and kernel, alongside optional services like Apache and CUPS. It provides structured viewing features for reading log files on the KDE desktop environment. Nightly installers are available for testing purposes from the official KDE CDN.",
+          "benefits": "Organizes complex system logs into clear categories for easier reading. Supports monitoring of both default system logs and optional services.",
+          "install": "Download the flatpakref file from the official KDE repository and open it with your software center. Alternatively, run the flatpak install command in your terminal using the provided KDE CDN link.",
+          "limitations": "Nightly installers from the KDE CDN are intended strictly for testing purposes and may lack stability."
+        },
+        "fr": {
+          "title": "Télécharger KSystemLog et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez KSystemLog pour afficher et organiser les journaux système comme le noyau et l'authentification. Suivez les étapes d'installation.",
+          "keyword": "utilitaire bureau KSystemLog",
+          "summary": "KSystemLog affiche l'ensemble des journaux de votre système en les regroupant par catégories générales telles que l'authentification et le noyau, ainsi que par services optionnels comme Apache et CUPS. L'application inclut de nombreuses fonctionnalités pour lire vos fichiers de journaux de manière structurée. Des installateurs nocturnes sont également proposés pour les tests sur le CDN KDE.",
+          "benefits": "Permet de structurer la lecture des journaux système et d'authentification. Centralise la surveillance des services optionnels pris en charge.",
+          "install": "Téléchargez le fichier flatpakref depuis la source officielle et ouvrez-le avec votre logithèque. Vous pouvez également exécuter la commande d'installation flatpak correspondante dans un terminal.",
+          "limitations": "Les versions nocturnes disponibles sur le CDN sont destinées aux tests et peuvent présenter des comportements instables."
+        },
+        "ar": {
+          "title": "تنزيل KSystemLog ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل KSystemLog لعرض وتنظيم سجلات النظام مثل النواة والمصادقة. اتبع خطوات التثبيت الرسمية المتاحة من المصدر.",
+          "keyword": "أداة سطح المكتب KSystemLog",
+          "summary": "يقوم برنامج KSystemLog بإظهار كافة سجلات النظام مصنفة ضمن فئات عامة مثل السجل الافتراضي والمصادقة والنواة، إلى جانب خدمات اختيارية أخرى مثل أباتشي وكابس. يتضمن البرنامج ميزات عديدة لقراءة ملفات السجل بشكل منظم على بيئة كدي. تتوفر أيضاً مثبتات ليلية لأغراض الاختبار حصرياً من شبكة توزيع المحتوى الرسمية.",
+          "benefits": "يسهل قراءة وتنظيم سجلات النظام المعقدة ضمن مجموعات واضحة. يتيح متابعة السجلات الافتراضية والخدمات الاختيارية في واجهة واحدة.",
+          "install": "قم بتنزيل ملف flatpakref من المستودع الرسمي وافتحه عبر مركز البرمجيات الخاص بك. بدلاً من ذلك، يمكنك تنفيذ أمر التثبيت عبر طرفية الأوامر مستخدماً رابط شبكة توزيع المحتوى.",
+          "limitations": "المثبتات الليلية موجهة لأغراض الاختبار فقط وقد لا تكون مستقرة تماماً."
+        }
+      }
     },
     {
       "id": "kde:calligra.sheets",
@@ -1674,7 +1819,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.calligra.sheets.svg",
-      "source_readme": "Calligra Sheets is a fully-featured calculation and spreadsheet tool.\nUse it to quickly create and calculate various business-related spreadsheets, such as income and expenditure, employee working hours, etc. The most significant changes are that Calligra has been fully transitioned to Qt6 and KF6, along with a major overhaul of its user interface. As part of the Qt6 port, Sheets lost its scripting system based on the unmaintained Kross framework. Visually a noticable change is that the cell editor moved from a docker positioned on the left of the spreadsheet view by default to a normal widget on the top. This takes a lot less space which can be used by the spreadsheet."
+      "source_readme": "Calligra Sheets is a fully-featured calculation and spreadsheet tool.\nUse it to quickly create and calculate various business-related spreadsheets, such as income and expenditure, employee working hours, etc. The most significant changes are that Calligra has been fully transitioned to Qt6 and KF6, along with a major overhaul of its user interface. As part of the Qt6 port, Sheets lost its scripting system based on the unmaintained Kross framework. Visually a noticable change is that the cell editor moved from a docker positioned on the left of the spreadsheet view by default to a normal widget on the top. This takes a lot less space which can be used by the spreadsheet.",
+      "copy": {
+        "en": {
+          "title": "Calligra Sheets Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Calligra Sheets desktop software for business spreadsheets. Read official system details, install steps, and current software constraints.",
+          "keyword": "Calligra Sheets desktop",
+          "summary": "Calligra Sheets is a calculation and spreadsheet tool designed for creating business-related spreadsheets like income and expenditure logs or employee working hours. The software features an updated interface transitioning to Qt6 and KF6 with a top-positioned cell editor widget. It provides a structured environment for managing various numerical and tabular data tasks.",
+          "benefits": "Enables users to efficiently generate income, expenditure, and employee working hours spreadsheets. The redesigned layout moves the cell editor to the top as a standard widget, freeing up valuable screen space for viewing data.",
+          "install": "Visit the official KDE applications repository at https://apps.kde.org/calligra.sheets/ to access the download resources. Follow the specific package instructions provided for your desktop environment.",
+          "limitations": "The spreadsheet scripting system based on the unmaintained Kross framework was removed during the Qt6 port. Release timing, pricing, and hardware compatibility details are not specified in the official publisher documentation."
+        },
+        "fr": {
+          "title": "Télécharger Calligra Sheets | Guide Bureau NEXDO",
+          "meta_description": "Téléchargez le logiciel de bureau Calligra Sheets pour les tableurs professionnels. Consultez les détails officiels et les limites.",
+          "keyword": "Calligra Sheets bureau",
+          "summary": "Calligra Sheets est un outil de calcul et de tableur conçu pour créer divers documents professionnels tels que des budgets de revenus et dépenses ou des heures de travail. L'application intègre une interface mise à jour sous Qt6 et KF6 avec un éditeur de cellules placé en haut. Elle offre un cadre structuré pour la gestion des données numériques.",
+          "benefits": "Permet de concevoir rapidement des tableurs de gestion financière et de suivi des heures de travail. Le repositionnement de l'éditeur de cellules en haut libère de l'espace d'affichage pour la feuille de calcul.",
+          "install": "Accédez au dépôt officiel des applications KDE sur https://apps.kde.org/calligra.sheets/ pour obtenir les ressources de téléchargement. Suivez les consignes d'installation adaptées à votre système de bureau.",
+          "limitations": "Le système de script basé sur l'infrastructure Kross a été supprimé lors du passage à Qt6. Les informations sur les prix, les dates de sortie exactes et la compatibilité matérielle ne sont pas mentionnées."
+        },
+        "ar": {
+          "title": "تحميل Calligra Sheets | دليل سطح المكتب NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب Calligra Sheets لجداول البيانات المهنية. تعرف على التفاصيل الرسمية وخطوات التثبيت والقيود.",
+          "keyword": "Calligra Sheets سطح المكتب",
+          "summary": "Calligra Sheets هو أداة حساب وجداول بيانات مصممة لإنشاء مستندات مالية وإدارية مثل جداول الإيرادات والمصروفات ساعات عمل الموظفين. يتميز البرنامج بواجهة محدثة انتقلت إلى Qt6 و KF6 مع نقل محرر الخلايا ليصبح أداة علوية. يوفر التطبيق بيئة منظمة لإدارة البيانات الرقمية المتنوعة.",
+          "benefits": "يساعد المستخدمين على إنشاء جداول بيانات الإيرادات والمصروفات وساعات العمل بكفاءة. يعمل وضع محرر الخلايا في الأعلى على توفير مساحة أكبر لعرض جدول البيانات.",
+          "install": "تفضل بزيارة مستودع تطبيقات KDE الرسمي على https://apps.kde.org/calligra.sheets/ للوصول إلى موارد التنزيل. اتبع إرشادات الحزمة المحددة المتاحة لبيئة سطح المكتب الخاصة بك.",
+          "limitations": "تمت إزالة نظام البرمجة النصية القائم على إطار عمل Kross أثناء التحديث إلى Qt6. تفاصيل الأسعار وتواريخ الإصدار الدقيقة غير توضيحية في المصادر الرسمية المتاحة."
+        }
+      }
     },
     {
       "id": "kageroumado/phosphene",
@@ -1795,7 +1969,36 @@
       "source_type": "gnome",
       "discovery_source": "GNOME",
       "logo_url": "https://gitlab.gnome.org/uploads/-/system/project/avatar/1906/org.gnome.Epiphany-symbolic.png?v=1796774552",
-      "source_readme": "A simple, clean, beautiful view of the Web # GNOME Web\n\nGNOME Web (codename: Epiphany) is a GNOME web browser based on\n[the WebKit rendering engine](https://webkit.org/). The codename means \"a\nusually sudden manifestation or perception of the essential nature or meaning of\nsomething\" ([Merriam-Webster](https://www.merriam-webster.com/dictionary/epiphany)).\n\nEpiphany is opinionated.\n\n## Download and Install\n\nEpiphany is designed for Linux systems. The recommended way to install Epiphany\nis via [Flatpak](https://www.flatpak.org/). You may:\n\n * [Download the latest stable version from Flathub](https://flathub.org/apps/details/org.gnome.Epiphany)\n   (recommended).\n * [Download Epiphany Technology Preview](https://nightly.gnome.org/repo/appstream/org.gnome.Epiphany.Devel.flatpakref)\n   if you are adventurous and want to help test tomorrow's Epiphany today. It\n   is **not stable**.\n\n * Download Epiphany Canary if you are even more adventurous and want to help\n   test the most recent development versions of WebKitGTK and Epiphany. This\n   flavor of Epiphany is more likely to be **very unstable** because the code\n   being built comes directly from WebKit's git main branch and Epiphany's git\n   master branch. Epiphany Canary can be installed by executing the following\n   flatpak command in a terminal:\n\n   ```shell\n   flatpak --user install https://nightly.gnome.org/repo/appstream/org.gnome.Epiphany.Canary.flatpakref\n   ```\n\nEpiphany is probably also available via your operating system's package manager,\nbut such packages are often outdated and insecure. Flatpak is the best\napplication distribution mechanism for Linux.\n\n## Building from Source\n\n### The Easy Way\n\nThe recommended way to build Epiphany locally is using the flatpak-builder\nmanifest with GNOME Builder. After installing Builder and launching it, you'll\nsee the Select a Project page. Select Open, then select the toplevel Epiphany\ndirectory. Builder will detect the org.gnome.Epiphany.json flatpak-builder\nmanifest and you will be able to build the project in Builder. All required\ndependencies will be provided by the manifest.\n\n### Building Manually\n\nEpiphany uses the [Meson build system](http://mesonbuild.com/). You can build\nEpiphany the same way you would any software that uses Meson. For example:\n\n```\n$ mkdir build && cd build\n$ meson ..\n$ ninja\n$ sudo ninja install\n```\n\nYou will have to install several pkg-config dependencies. If you are missing a\ndependency, meson will present an error that looks like this:\n\n```\nmeson.build:84:0: ERROR:  Native dependency 'hogweed' not found\n```\n\nIn RPM-based distributions, you can install the missing dependencies\nautomatically. For example, in Fedora:\n\n```\n$ sudo dnf install 'pkgconfig(hogweed)'\n```\n\nIn deb-based distributions:\n\n```\n$ sudo apt install $(apt-file search --package-only hogweed)\n```\n\nIn other distributions, you must research each dependency to determine which\npackage provides the required pkg-config file.\n\n### Rebuilding Dependencies\n\nNewcomers should try to avoid bugs that require making changes in WebKit or\nother dependencies of Epiphany. Once you've contributed a few easier patches to\nEpiphany and are ready to start making code changes in WebKit or other\ndependencies, then your development setup becomes a bit more complicated. You\nare welcome to use whatever method you prefer for development, but the\nrecommended method is to use either [Toolbox](https://containertoolbx.org/) or\n[JHBuild](https://gnome.pages.gitlab.gnome.org/jhbuild/index.html). Here is an\nexample of how to build your own WebKit using JHBuild, assuming your JHBuild\ninstallation prefix is `$HOME/jhbuild install/`:\n\n```\n$ git clone https://github.com/WebKit/WebKit.git WebKit\n$ mkdir -p WebKit/WebKitBuild/GNOME\n$ cd WebKit/WebKitBuild/GNOME\n$ jhbuild run cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo -DPORT=GTK -DDEVELOPER_MODE=ON -DCMAKE_INSTALL_PREFIX=$HOME/jhbuild/install/ -DCMAKE_INSTALL_LIBDIR=lib -GNinja ../..\n$ jhbuild run ninja\n$ jhbuild run cmake -P cmake_install.cmake\n```\n\n## Manifesto\n\nA web browser is more than an application: it is a way of thinking, a way of\nseeing the world. Epiphany's principles are simplicity, standards compliance,\nand software f"
+      "source_readme": "A simple, clean, beautiful view of the Web # GNOME Web\n\nGNOME Web (codename: Epiphany) is a GNOME web browser based on\n[the WebKit rendering engine](https://webkit.org/). The codename means \"a\nusually sudden manifestation or perception of the essential nature or meaning of\nsomething\" ([Merriam-Webster](https://www.merriam-webster.com/dictionary/epiphany)).\n\nEpiphany is opinionated.\n\n## Download and Install\n\nEpiphany is designed for Linux systems. The recommended way to install Epiphany\nis via [Flatpak](https://www.flatpak.org/). You may:\n\n * [Download the latest stable version from Flathub](https://flathub.org/apps/details/org.gnome.Epiphany)\n   (recommended).\n * [Download Epiphany Technology Preview](https://nightly.gnome.org/repo/appstream/org.gnome.Epiphany.Devel.flatpakref)\n   if you are adventurous and want to help test tomorrow's Epiphany today. It\n   is **not stable**.\n\n * Download Epiphany Canary if you are even more adventurous and want to help\n   test the most recent development versions of WebKitGTK and Epiphany. This\n   flavor of Epiphany is more likely to be **very unstable** because the code\n   being built comes directly from WebKit's git main branch and Epiphany's git\n   master branch. Epiphany Canary can be installed by executing the following\n   flatpak command in a terminal:\n\n   ```shell\n   flatpak --user install https://nightly.gnome.org/repo/appstream/org.gnome.Epiphany.Canary.flatpakref\n   ```\n\nEpiphany is probably also available via your operating system's package manager,\nbut such packages are often outdated and insecure. Flatpak is the best\napplication distribution mechanism for Linux.\n\n## Building from Source\n\n### The Easy Way\n\nThe recommended way to build Epiphany locally is using the flatpak-builder\nmanifest with GNOME Builder. After installing Builder and launching it, you'll\nsee the Select a Project page. Select Open, then select the toplevel Epiphany\ndirectory. Builder will detect the org.gnome.Epiphany.json flatpak-builder\nmanifest and you will be able to build the project in Builder. All required\ndependencies will be provided by the manifest.\n\n### Building Manually\n\nEpiphany uses the [Meson build system](http://mesonbuild.com/). You can build\nEpiphany the same way you would any software that uses Meson. For example:\n\n```\n$ mkdir build && cd build\n$ meson ..\n$ ninja\n$ sudo ninja install\n```\n\nYou will have to install several pkg-config dependencies. If you are missing a\ndependency, meson will present an error that looks like this:\n\n```\nmeson.build:84:0: ERROR:  Native dependency 'hogweed' not found\n```\n\nIn RPM-based distributions, you can install the missing dependencies\nautomatically. For example, in Fedora:\n\n```\n$ sudo dnf install 'pkgconfig(hogweed)'\n```\n\nIn deb-based distributions:\n\n```\n$ sudo apt install $(apt-file search --package-only hogweed)\n```\n\nIn other distributions, you must research each dependency to determine which\npackage provides the required pkg-config file.\n\n### Rebuilding Dependencies\n\nNewcomers should try to avoid bugs that require making changes in WebKit or\nother dependencies of Epiphany. Once you've contributed a few easier patches to\nEpiphany and are ready to start making code changes in WebKit or other\ndependencies, then your development setup becomes a bit more complicated. You\nare welcome to use whatever method you prefer for development, but the\nrecommended method is to use either [Toolbox](https://containertoolbx.org/) or\n[JHBuild](https://gnome.pages.gitlab.gnome.org/jhbuild/index.html). Here is an\nexample of how to build your own WebKit using JHBuild, assuming your JHBuild\ninstallation prefix is `$HOME/jhbuild install/`:\n\n```\n$ git clone https://github.com/WebKit/WebKit.git WebKit\n$ mkdir -p WebKit/WebKitBuild/GNOME\n$ cd WebKit/WebKitBuild/GNOME\n$ jhbuild run cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo -DPORT=GTK -DDEVELOPER_MODE=ON -DCMAKE_INSTALL_PREFIX=$HOME/jhbuild/install/ -DCMAKE_INSTALL_LIBDIR=lib -GNinja ../..\n$ jhbuild run ninja\n$ jhbuild run cmake -P cmake_install.cmake\n```\n\n## Manifesto\n\nA web browser is more than an application: it is a way of thinking, a way of\nseeing the world. Epiphany's principles are simplicity, standards compliance,\nand software f",
+      "copy": {
+        "en": {
+          "title": "Epiphany Download & Desktop Guide | NEXDO",
+          "meta_description": "Explore Epiphany (GNOME Web), a WebKit-based browser for Linux. Learn installation steps via Flatpak, source build options, and software constraints.",
+          "keyword": "Epiphany browser Linux",
+          "summary": "Epiphany, also known as GNOME Web, is a Linux web browser powered by the WebKit rendering engine with a focus on simplicity and standards compliance. It is designed specifically for desktop environments using the GNOME application framework and follows an opinionated design philosophy. The project provides stable releases as well as development variants like Technology Preview and Canary.",
+          "benefits": "Provides a clean and minimalist interface tailored for GNOME desktop users. Supports both standard Flatpak installation and manual source compilation using Meson.",
+          "install": "Download the stable version from Flathub as the recommended method for Linux systems. Alternatively, use terminal commands to install development builds like Epiphany Canary.",
+          "limitations": "Operating system package manager versions may be outdated. Unstable preview flavors can exhibit bugs or unexpected behavior."
+        },
+        "fr": {
+          "title": "Télécharger Epiphany Guide Bureau | NEXDO",
+          "meta_description": "Découvrez le navigateur Linux Epiphany basé sur WebKit. Guide d'installation via Flatpak, compilation source et informations utiles.",
+          "keyword": "navigateur Epiphany Linux",
+          "summary": "Epiphany, également nommé GNOME Web, est un navigateur internet pour Linux basé sur le moteur de rendu WebKit et conçu pour l'environnement GNOME. Il privilégie une approche minimaliste axée sur la simplicité et le respect des standards du web. Le dépôt officiel propose des versions stables ainsi que des déclinaisons de test et de développement.",
+          "benefits": "Offre une interface épurée s'intégrant nativement aux environnements de bureau GNOME. Permet une installation simplifiée sur les systèmes Linux grâce aux paquets Flatpak.",
+          "install": "Téléchargez la version stable directement depuis Flathub pour une installation recommandée sur Linux. Il est également possible d'installer des versions de développement via des commandes Flatpak dédiées.",
+          "limitations": "Les versions fournies par les gestionnaires de paquets traditionnels risquent d'être obsolètes. Les versions de préversion Canary ou Technology Preview peuvent être très instables."
+        },
+        "ar": {
+          "title": "تحميل متصفح Epiphany للسطح المكتب | NEXDO",
+          "meta_description": "تعرف على متصفح Epiphany لنظام لينكس المبني على محرك WebKit. دليل التثبيت عبر Flatpak وبناء المصدر والمحددات التقنية.",
+          "keyword": "متصفح Epiphany لينكس",
+          "summary": "متصفح Epiphany، المعروف أيضاً باسم GNOME Web، هو متصفح ويب لنظام لينكس يعتمد على محرك رندرينغ WebKit ويركز على البساطة والامتثال للمعايير. صُمم خصيصاً لبيئة سطح المكتب GNOME ويتبع فلسفة تصميم محددة. يوفر المشروع اصدارات مستقرة بالإضافة إلى نسخ تجريبية وتطويرية للمختبرين والمطورين.",
+          "benefits": "يقدم واجهة نظيفة وبسيطة مصممة خصيصاً لمستخدمي بيئة سطح المكتب GNOME. يدعم التثبيت عبر حزم Flatpak وطرق البناء اليدوي للمصدر باستخدام نظام Meson.",
+          "install": "قم بتنزيل الإصدار المستقر من متجر Flathub باعتبارها الطريقة الموصى بها لنظام لينكس. بدلاً من ذلك، يمكن استخدام الأوامر الطرفية لتثبيت إصدارات التطوير مثل Epiphany Canary.",
+          "limitations": "قد تكون حزم مدير الحزم التقليدية لنظام التشغيل قديمة. قد تحتوي إصدارات المعاينة غير المستقرة على أخطاء برمجية وتغيرات متكررة."
+        }
+      }
     },
     {
       "id": "gnome:1750",
@@ -1822,7 +2025,36 @@
       "source_type": "gnome",
       "discovery_source": "GNOME",
       "logo_url": "https://gitlab.gnome.org/uploads/-/system/project/avatar/1750/rect5352.png?v=1795444547",
-      "source_readme": "GUPnP A/V is a small utility library that aims to ease the handling and\r\nimplementation of UPnP A/V profiles. # GUPnP A/V\n\nGUPnP is an object-oriented open source framework for creating UPnP devices and\ncontrol points, written in C using GObject and libsoup. The GUPnP API is\nintended to be easy to use, efficient and flexible.\n\nGUPnP A/V is a small utility library that aims to ease the handling and\nimplementation of UPnP A/V profiles.\n\nGUPnP A/V is free software released under the GNU LGPL."
+      "source_readme": "GUPnP A/V is a small utility library that aims to ease the handling and\r\nimplementation of UPnP A/V profiles. # GUPnP A/V\n\nGUPnP is an object-oriented open source framework for creating UPnP devices and\ncontrol points, written in C using GObject and libsoup. The GUPnP API is\nintended to be easy to use, efficient and flexible.\n\nGUPnP A/V is a small utility library that aims to ease the handling and\nimplementation of UPnP A/V profiles.\n\nGUPnP A/V is free software released under the GNU LGPL.",
+      "copy": {
+        "en": {
+          "title": "gupnp-av Download & Desktop Guide | NEXDO",
+          "meta_description": "Download gupnp-av desktop utility library for UPnP A/V profiles. Review official installation steps, open-source license details, and technical scope.",
+          "keyword": "gupnp-av desktop download",
+          "summary": "GUPnP A/V is a small utility library designed to simplify the handling and implementation of UPnP A/V profiles. Built as part of the GNOME desktop application ecosystem, it provides foundational tools for developers working with media streaming standards. The software is released as free software under an open-source license.",
+          "benefits": "Provides an efficient framework for managing UPnP A/V profiles and media control points. Integrates into the GNOME development ecosystem using C, GObject, and libsoup.",
+          "install": "Obtain the source code directly from the official GNOME GitLab repository. Compile and install the library according to the instructions provided in the publisher repository.",
+          "limitations": "Specific system requirements, dependencies, and release versions are not documented in the provided publisher data."
+        },
+        "fr": {
+          "title": "Télécharger gupnp-av et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez la bibliothèque utilitaire gupnp-av pour les profils UPnP A/V. Consultez les étapes d'installation et les détails de la licence open-source.",
+          "keyword": "gupnp-av telecharger bureau",
+          "summary": "GUPnP A/V est une petite bibliothèque utilitaire conçue pour faciliter la gestion et la mise en œuvre des profils UPnP A/V. Développée pour l'écosystème de bureau GNOME, elle fournit des composants logiciels pour les développeurs travaillant avec des flux multimédias. Le projet est publié en tant que logiciel libre sous licence open-source.",
+          "benefits": "Simplifie le traitement des profils UPnP A/V et la création de points de contrôle. S'intègre dans l'écosystème GNOME en utilisant C, GObject et libsoup.",
+          "install": "Récupérez le code source directement depuis le dépôt officiel GNOME GitLab. Compilez et installez la bibliothèque en suivant les instructions du dépôt de l'éditeur.",
+          "limitations": "Les exigences système spécifiques et les numéros de version ne sont pas documentés dans les données fournies."
+        },
+        "ar": {
+          "title": "تحميل gupnp-av ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل مكتبة الأدوات المساعدة gupnp-av لملفات تعريف UPnP A/V. راجع خطوات التثبيت الرسمية وتفاصيل رخصة المصدر المفتوح.",
+          "keyword": "تحميل برنامج gupnp-av سطح المكتب",
+          "summary": "جي يو بي إن بي إيه/في هي مكتبة أداة مساعدة صغيرة تهدف إلى تسهيل التعامل مع وتنفيذ ملفات تعريف يو بي إن بي للوسائط المتعددة. تم تصميمها كجزء من بيئة سطح المكتب جنوم، وتوفر أدوات أساسية للمطورين الذين يتعاملون مع معايير تدفق الوسائط. يتم توزيع البرمجيات برخصة مفتوحة المصدر مجانية.",
+          "benefits": "توفر إطارا عمليا لإدارة ملفات تعريف يو بي إن بي ونقاط التحكم في الوسائط. تتكامل مع بيئة تطوير جنوم باستخدام لغة سي وجي أوبجكت وليب سوب.",
+          "install": "احصل على الشفرة المصدرية مباشرة من مستودع جنوم جيت لاب الرسمي. قم بتجميع وتثبيت المكتبة وفقا للتعليمات المقدمة في مستودع الناشر.",
+          "limitations": "متطلبات النظام المحددة وإصدارات الحزم غير موثقة في بيانات الناشر المتوفرة."
+        }
+      }
     },
     {
       "id": "onemnemo/mnemo",
@@ -5198,7 +5430,15 @@
     "winsecuritybaseline",
     "microsoft-local-administrator-password-solution-laps",
     "stunnel-ssl-encryption-wrapper",
-    "i2p-daemon"
+    "i2p-daemon",
+    "signal-desktop",
+    "onionshare",
+    "klimbgrades",
+    "discover",
+    "ksystemlog",
+    "calligra-sheets",
+    "epiphany",
+    "gupnp-av"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -5207,7 +5447,8 @@
     "newt": "No verified app logo in publisher README or repository",
     "patina": "No verified app logo in publisher README or repository",
     "intellij-idea": "Expecting property name enclosed in double quotes: line 25 column 5 (char 3065)",
-    "1password": "Malformed id selector at position 7\n  line 1:\narticle#1password\n       ^"
+    "1password": "Malformed id selector at position 7\n  line 1:\narticle#1password\n       ^",
+    "urbackup-client-install": "App name missing in en title"
   },
   "attempts": {
     "syncthing-macos": 1,
@@ -5224,7 +5465,16 @@
     "1password": 1,
     "microsoft-local-administrator-password-solution-laps": 1,
     "stunnel-ssl-encryption-wrapper": 1,
-    "i2p-daemon": 1
+    "i2p-daemon": 1,
+    "signal-desktop": 1,
+    "onionshare": 1,
+    "urbackup-client-install": 1,
+    "klimbgrades": 1,
+    "discover": 1,
+    "ksystemlog": 1,
+    "calligra-sheets": 1,
+    "epiphany": 1,
+    "gupnp-av": 1
   },
   "target_per_category": 10,
   "available_by_category": {
