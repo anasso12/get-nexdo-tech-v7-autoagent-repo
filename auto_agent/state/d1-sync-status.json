@@ -182,5 +182,14 @@
     "verify_rows_written": 0
   },
   "sample_verified": null,
-  "updated_at": "2026-12-09T22:40:25Z"
+  "updated_at": "2026-12-09T22:40:25Z",
+  "live_deployment_verified": true,
+  "live_verified_at": "2026-12-09T23:09:26Z",
+  "live_health": {
+    "ok": true,
+    "db_bound": true,
+    "database": "nexdo-catalog",
+    "apps": 5678,
+    "articles": 192
+  }
 }
