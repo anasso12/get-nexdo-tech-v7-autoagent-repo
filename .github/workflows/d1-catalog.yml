@@ -162,24 +162,35 @@ jobs:
           preview_site = preview_root / 'site'
           repo_root = Path('.').resolve()
 
+          redir_map = json.loads((repo_root / 'worker/redirect-map.json').read_text(encoding='utf-8'))
+          redir_keys = {k.rstrip('/').lower() for k in redir_map.keys()}
+
+          def is_canonical(rel_prefix: str, slug: str) -> bool:
+              if slug.startswith('-'):
+                  return False
+              return f"/{rel_prefix}/{slug}".rstrip('/').lower() not in redir_keys
+
           app_slug = next(
               p.parent.name for p in sorted(preview_site.glob('apps/*/index.html'))
-              if (preview_site / 'fr/apps' / p.parent.name / 'index.html').is_file()
+              if is_canonical('apps', p.parent.name)
+              and (preview_site / 'fr/apps' / p.parent.name / 'index.html').is_file()
               and (preview_site / 'ar/apps' / p.parent.name / 'index.html').is_file()
           )
           game_slug = next(
               p.parent.name for p in sorted(preview_site.glob('games/apps/*/index.html'))
-              if (preview_site / 'fr/games/apps' / p.parent.name / 'index.html').is_file()
+              if is_canonical('games/apps', p.parent.name)
+              and (preview_site / 'fr/games/apps' / p.parent.name / 'index.html').is_file()
               and (preview_site / 'ar/games/apps' / p.parent.name / 'index.html').is_file()
           )
           blog_slug = next(
               p.parent.name for p in sorted(preview_site.glob('blog/*/index.html'))
-              if (preview_site / 'fr/blog' / p.parent.name / 'index.html').is_file()
+              if is_canonical('blog', p.parent.name)
+              and (preview_site / 'fr/blog' / p.parent.name / 'index.html').is_file()
               and (preview_site / 'ar/blog' / p.parent.name / 'index.html').is_file()
           )
           kept_app_slug = next(
               p.parent.name for p in sorted(preview_site.glob('apps/*/index.html'))
-              if p.parent.name != app_slug
+              if is_canonical('apps', p.parent.name) and p.parent.name != app_slug
           )
 
           omitted = []
