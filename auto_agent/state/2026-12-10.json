@@ -13,7 +13,7 @@
       "description": "Lightweight coding agent that runs in your terminal",
       "stars": 137802,
       "last_release": "2026-12-09T01:53:45Z",
-      "last_push": "2026-12-10T04:45:13Z",
+      "last_push": "2026-12-10T05:07:10Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -40,7 +40,7 @@
       "slug": "rclone",
       "name": "rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 61673,
+      "stars": 61674,
       "last_release": "2026-12-09T20:24:19Z",
       "last_push": "2026-12-09T20:31:03Z",
       "license": "MIT",
@@ -157,7 +157,7 @@
       "slug": "officecli",
       "name": "OfficeCLI",
       "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
-      "stars": 33883,
+      "stars": 33885,
       "last_release": "2026-12-07T08:00:12Z",
       "last_push": "2026-12-08T08:29:42Z",
       "license": "Apache-2.0",
@@ -191,38 +191,30 @@
       "default_branch": "main"
     },
     {
-      "id": "vnotex/vnote",
+      "id": "fun.vnote.app.VNote",
       "slug": "vnote",
-      "name": "vnote",
-      "description": "A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, and plain text.",
-      "stars": 13094,
-      "last_release": "2026-12-10T03:26:51Z",
-      "last_push": "2026-12-10T03:58:03Z",
-      "license": "LGPL-3.0",
+      "name": "VNote",
+      "description": "A pleasant note-taking platform",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "LGPL-3.0-only",
       "assets": [
-        "VNote-4.17.1-linux-arm64.AppImage",
-        "VNote-4.17.1-linux-x64.AppImage",
-        "VNote-4.17.1-mac-universal-macos12.dmg",
-        "VNote-4.17.1-mac-universal.dmg"
+        "Flatpak application"
       ],
-      "repo_url": "https://github.com/vnotex/vnote",
-      "release_url": "https://github.com/vnotex/vnote/releases/tag/v4.17.1",
+      "repo_url": "https://flathub.org/apps/fun.vnote.app.VNote",
+      "release_url": "https://flathub.org/apps/fun.vnote.app.VNote",
       "topics": [
-        "editor",
-        "markdown",
-        "mathjax",
-        "mindmap",
-        "note-taking",
-        "typora-alternative",
-        "typst",
-        "vim"
+        "Utility"
       ],
       "category": "Productivity",
-      "score": 87.905,
+      "score": 54,
       "trends": [],
       "selected_date": "2026-12-10",
-      "discovery_source": "GitHub Productivity",
-      "default_branch": "master"
+      "source_type": "flathub",
+      "discovery_source": "Flathub",
+      "logo_url": "https://dl.flathub.org/media/fun/vnote/app.VNote/2db9023351af7574b5ef84bab9527d44/icons/128x128/fun.vnote.app.VNote.png",
+      "source_readme": "A pleasant note-taking platform Simple notes management All plain text, no database Self-contained notebooks, infinite levels of folders, plain notes Tags and attachments Explore and edit external files Your data belongs to you All files on your local disk One notebook is exactly one directory Work from anywhere seamlessly via third-party service of your choice Concentrate on your notes In-place preview or side-by-side live preview Focus on your note in both read and edit mode Pleasant Markdown experience Minimized gap between read and write of Markdown Syntax highlights and in-place preview Effective images management Interactive outline UML diagrams, flowcharts, and math formulas Highly customizable interface Themes and styles Shortcuts and behaviors By programmers, for programmers Vi mode and Vi-like navigation Line number in editor Multiple tabs Window splits Fuzzy search and jump Versatile shortcuts"
     },
     {
       "id": "dbeaver/dbeaver",
@@ -418,7 +410,7 @@
       "slug": "pdd",
       "name": "pdd",
       "description": " Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.",
-      "stars": 1419,
+      "stars": 1420,
       "last_release": "2026-12-09T13:56:45Z",
       "last_push": "2026-12-10T04:07:12Z",
       "license": "MIT",
@@ -441,7 +433,7 @@
         "prompts-template"
       ],
       "category": "Developer",
-      "score": 76.324,
+      "score": 76.327,
       "trends": [],
       "selected_date": "2026-12-10",
       "discovery_source": "GitHub",
@@ -703,7 +695,7 @@
       "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
       "stars": 36120,
       "last_release": "2026-11-23T06:15:27Z",
-      "last_push": "2026-12-10T04:30:49Z",
+      "last_push": "2026-12-10T04:51:40Z",
       "license": "GPL-3.0",
       "assets": [
         "kitty-0.51.1.dmg"
@@ -725,7 +717,7 @@
         "vt100"
       ],
       "category": "Developer",
-      "score": 72.093,
+      "score": 72.043,
       "trends": [],
       "selected_date": "2026-12-10",
       "discovery_source": "GitHub",
@@ -1199,7 +1191,36 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://cdn.jsdelivr.net/gh/AdmiringWorm/chocolatey-packages@28991f5d0cb658a025d15e888bafd904a14f5a5e/automatic/nordvpn-teams/icons/128x128.png",
-      "source_readme": "**Protect your company’s network with a business VPN**  \nOnline security and convenience wherever you are.\n\nAccess corporate data securely — wherever you are, Cutting-edge digital protection with a VPN for business.\n\n## Features\n\n- **Take full control of your network:** NordVPN Teams control panel enables you to manage every user account and feature from one centralized Control Panel.\n- **Reach content in 32 countries:** Connect to 3000+ servers around the world. Choose from 20+ dedicated server locations. Our global infrastructure means your team can easily reach international content, conduct QA testing, and evaluate international marketing campaigns.\n- **Protect the whole team with a single invoice:** NordVPN Teams offers easy-to-use centralized billing. This means you won’t have to sort out payment every time you add a new user.\n- and [more](https://nordvpnteams.com/features/)\n\n## Notes\n\n- This package only supports installing the latest version, any other version will fail with a checksum error. This also means that there will be a time between the release of a new NordVPN Teams version and until the package gets updated that this package will fail."
+      "source_readme": "**Protect your company’s network with a business VPN**  \nOnline security and convenience wherever you are.\n\nAccess corporate data securely — wherever you are, Cutting-edge digital protection with a VPN for business.\n\n## Features\n\n- **Take full control of your network:** NordVPN Teams control panel enables you to manage every user account and feature from one centralized Control Panel.\n- **Reach content in 32 countries:** Connect to 3000+ servers around the world. Choose from 20+ dedicated server locations. Our global infrastructure means your team can easily reach international content, conduct QA testing, and evaluate international marketing campaigns.\n- **Protect the whole team with a single invoice:** NordVPN Teams offers easy-to-use centralized billing. This means you won’t have to sort out payment every time you add a new user.\n- and [more](https://nordvpnteams.com/features/)\n\n## Notes\n\n- This package only supports installing the latest version, any other version will fail with a checksum error. This also means that there will be a time between the release of a new NordVPN Teams version and until the package gets updated that this package will fail.",
+      "copy": {
+        "en": {
+          "title": "NordVPN Teams Download & Desktop Guide | NEXDO",
+          "meta_description": "Download NordVPN Teams for Windows via Chocolatey. Protect company networks and access business data securely with centralized control.",
+          "keyword": "NordVPN Teams Windows download",
+          "summary": "NordVPN Teams is a business virtual private network solution designed to protect corporate networks and provide secure access to company data from remote locations. It features a centralized control panel for managing user accounts and a global server infrastructure spanning multiple countries. Teams can utilize centralized billing and dedicated server locations for international tasks such as quality assurance testing.",
+          "benefits": "Administrators can manage every user account and feature through a single centralized control panel. The global server infrastructure allows teams to reach international content and evaluate marketing campaigns across various locations.",
+          "install": "Install the package from the official Chocolatey repository using the command line interface. Ensure you are installing the latest version to avoid checksum errors.",
+          "limitations": "The package only supports installing the latest version, meaning any other version will fail with a checksum error. Additionally, there may be a delay between the release of a new software version and the update of the package."
+        },
+        "fr": {
+          "title": "NordVPN Teams Télécharger et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez NordVPN Teams pour Windows via Chocolatey. Protégez les réseaux d'entreprise et accédez aux données en toute sécurité.",
+          "keyword": "NordVPN Teams télécharger Windows",
+          "summary": "NordVPN Teams est une solution de réseau virtuel privé professionnel conçue pour protéger les réseaux d'entreprise et sécuriser l'accès aux données à distance. Elle intègre un panneau de configuration centralisé pour la gestion des comptes utilisateurs et une infrastructure de serveurs mondiaux. L'outil facilite la facturation centralisée et l'accès à des emplacements de serveurs dédiés pour les tests et le marketing international.",
+          "benefits": "Les administrateurs peuvent gérer l'ensemble des comptes utilisateurs et des fonctionnalités via un panneau de configuration unique. L'infrastructure mondiale permet d'accéder à des contenus internationaux et de mener des tests de contrôle qualité.",
+          "install": "Installez le paquet à partir du catalogue officiel Chocolatey en utilisant la ligne de commande. Assurez-vous d'installer la version la plus récente pour prévenir les erreurs de somme de contrôle.",
+          "limitations": "Ce paquet ne prend en charge que l'installation de la dernière version, ce qui provoquera une erreur de somme de contrôle pour toute autre version. Un décalage peut survenir entre la sortie d'une nouvelle version et la mise à jour du paquet."
+        },
+        "ar": {
+          "title": "تنزيل NordVPN Teams ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل NordVPN Teams لنظام ويندوز عبر تشوكليتي. احم شبكات الشركات وقم بالوصول إلى بيانات العمل بشكل آمن.",
+          "keyword": "تنزيل NordVPN Teams ويندوز",
+          "summary": "NordVPN Teams هو حل شبكة افتراضية خاصة للأعمال مصمم لحماية شبكات الشركات وتوفير وصول آمن إلى بيانات العمل من المواقع البعيدة. يتضمن لوحة تحكم مركزية لإدارة حسابات المستخدمين والبنى التحتية للخوادم العالمية. يتيح النظام فوترة مركزية ومواقع خوادم مخصصة للارتباط بالمحتوى الدولي وإجراء اختبارات الجودة.",
+          "benefits": "يمكن للمسؤولين إدارة كل حساب مستخدم وميزة من خلال لوحة تحكم مركزية واحدة. تتيح البنية التحتية العالمية للخوادم للفريق الوصول بسهولة إلى المحتوى الدولي وتقييم الحملات التسويقية.",
+          "install": "قم بتثبيت الحزم من مستودع تشوكليتي الرسمي باستخدام واجهة سطر الأوامر. تأكد من تثبيت الإصدار الأحدث لتجنب أخطاء المجموع الاختباري.",
+          "limitations": "يدعم هذا الحزم تثبيت الأحدث فقط، وسف يفشل أي إصدار آخر مع خطأ في المجموع الاختباري. قد يكون هناك وقت فاصل بين إصدار النسخة الجديدة وتحديث الحزم."
+        }
+      }
     },
     {
       "id": "choco:nordvpn",
@@ -1225,7 +1246,36 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://cdn.jsdelivr.net/gh/AdmiringWorm/chocolatey-packages@25a4543b38acaadc800639b203a00610ff05bf77/automatic/nordvpn/icons/128x128.png",
-      "source_readme": "**Enjoy secure and private access to the Internet**\n\nWith NordVPN, encrypt your online activity to protect your private data from hackers or snoopy advertisers. Enjoy global connectivity along with high-performance speed and secure access to streaming websites, censored content and social networks.\n\n**Security**\nOnline security is the biggest challenge in today's interconnected world, so it's important to take it seriously. With NordVPN, you can choose from Double VPN combinations to encrypt your Internet traffic, protect yourself from snoopy advertisers with the CyberSec technology, and do it witht he most advanced security technologies available today.\n\n## Features\n\n- **Military-grade encyrption:** Secure your Internet traffic with cutting-edge encryption technologies.\n- **CyberSec:** Shield yourself from intrusive advertisements and malicious online threats.\n- **Double VPN:** Encrypt your Internet traffic twice to create an extra layer of online privacy.\n- See [here](https://nordvpn.com/features/) for more features."
+      "source_readme": "**Enjoy secure and private access to the Internet**\n\nWith NordVPN, encrypt your online activity to protect your private data from hackers or snoopy advertisers. Enjoy global connectivity along with high-performance speed and secure access to streaming websites, censored content and social networks.\n\n**Security**\nOnline security is the biggest challenge in today's interconnected world, so it's important to take it seriously. With NordVPN, you can choose from Double VPN combinations to encrypt your Internet traffic, protect yourself from snoopy advertisers with the CyberSec technology, and do it witht he most advanced security technologies available today.\n\n## Features\n\n- **Military-grade encyrption:** Secure your Internet traffic with cutting-edge encryption technologies.\n- **CyberSec:** Shield yourself from intrusive advertisements and malicious online threats.\n- **Double VPN:** Encrypt your Internet traffic twice to create an extra layer of online privacy.\n- See [here](https://nordvpn.com/features/) for more features.",
+      "copy": {
+        "en": {
+          "title": "NordVPN Download & Desktop Guide | NEXDO",
+          "meta_description": "Download NordVPN via Chocolatey to encrypt online traffic, protect private data from hackers, and bypass internet censorship with security tools.",
+          "keyword": "NordVPN desktop download",
+          "summary": "NordVPN is a desktop security application designed to encrypt online activity and protect private user data from hackers and advertisers. It provides global connectivity, high-performance speed, and secure access to streaming sites and censored content. Users can leverage advanced tools such as Double VPN and CyberSec for enhanced internet privacy.",
+          "benefits": "Provides military-grade encryption technologies to secure internet traffic against threats. Includes Double VPN capabilities to route traffic through two servers for an extra layer of privacy.",
+          "install": "Access the official Chocolatey community package repository for NordVPN. Download and run the package installer following the platform's standard command-line deployment steps.",
+          "limitations": "Review the publisher terms of service for specific licensing conditions and subscription requirements. Last official package release on this channel dates to October 2021."
+        },
+        "fr": {
+          "title": "Télécharger NordVPN pour Bureau | NEXDO",
+          "meta_description": "Téléchargez NordVPN via Chocolatey pour chiffrer le trafic en ligne, protéger vos données privées et accéder aux contenus en toute sécurité.",
+          "keyword": "télécharger NordVPN bureau",
+          "summary": "NordVPN est une application de bureau conçue pour chiffrer l'activité en ligne et protéger les données personnelles contre les pirates informatiques et les annonceurs. Elle offre une connectivité mondiale, des vitesses élevées et un accès sécurisé aux sites de streaming et aux réseaux sociaux. Les utilisateurs bénéficient de technologies avancées telles que le Double VPN et CyberSec.",
+          "benefits": "Intègre des technologies de chiffrement de niveau militaire pour sécuriser le trafic Internet. Permet d'utiliser le Double VPN pour chiffrer les données deux fois et renforcer la confidentialité.",
+          "install": "Accédez au dépôt officiel du paquet Chocolatey pour NordVPN. Téléchargez et exécutez le programme d'installation en suivant les instructions de déploiement standard.",
+          "limitations": "Consultez les conditions d'utilisation de l'éditeur pour connaître les abonnements requis. La dernière version officielle répertoriée sur ce canal date d'octobre 2021."
+        },
+        "ar": {
+          "title": "تنزيل تطبيق سطح المكتب NordVPN | NEXDO",
+          "meta_description": "قم بتنزيل NordVPN عبر Chocolatey لتشفير نشاطك على الإنترنت، حماية بياناتك الشخصية من المتسللين، والوصول الآمن إلى المحتوى المحجوب.",
+          "keyword": "تنزيل NordVPN لسطح المكتب",
+          "summary": "NordVPN هو تطبيق أمان لسطح المكتب مصمم لتشفير النشاط عبر الإنترنت وحماية البيانات الخاصة من المتسللين والمعلنين. يوفر اتصالاً عالمياً وسرعات عالية ووصولاً آمناً إلى مواقع البث والمحتوى المحجوب وشبكات التواصل الاجتماعي. يمكن للمستخدمين الاستفادة من تقنيات متقدمة مثل Double VPN و CyberSec.",
+          "benefits": "يوفر تقنيات تشفير متطورة لتأمين حركة المرور على الإنترنت ضد التهديدات. يتضمن ميزة Double VPN لتشفير حركة المرور مرتين للحصول على طبقة إضافية من الخصوصية.",
+          "install": "انتقل إلى مستودع حزم Chocolatey الرسمي الخاص بـ NordVPN. قم بتنزيل مثبت الحزمة وتشغيله باتباع خطوات التثبيت القياسية للبرنامج.",
+          "limitations": "راجع شروط خدمة الناشر لمعرفة متطلبات الترخيص والاشتراك. تاريخ آخر إصدار رسمي موثق على هذه القناة يعود إلى أكتوبر 2021."
+        }
+      }
     },
     {
       "id": "choco:bleachbit.portable",
@@ -1251,7 +1301,36 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://cdn.rawgit.com/dtgm/chocolatey-packages/1074d4e05e2fa41b930ac8f5cd8f2ea54141be23/icons/bleachbit.png",
-      "source_readme": "BleachBit quickly frees disk space and tirelessly guards your privacy. Free cache, delete cookies, clear Internet history, shred temporary files, delete logs, and discard junk you didn't know was there. Designed for Linux and Windows systems, it wipes clean a thousand applications including Firefox, Internet Explorer, Adobe Flash, Google Chrome, Opera, Safari,and more. Beyond simply deleting files, BleachBit includes advanced features such as shredding files to prevent recovery, wiping free disk space to hide traces of files deleted by other applications, and vacuuming Firefox to make it faster. Better than free, BleachBit is open source."
+      "source_readme": "BleachBit quickly frees disk space and tirelessly guards your privacy. Free cache, delete cookies, clear Internet history, shred temporary files, delete logs, and discard junk you didn't know was there. Designed for Linux and Windows systems, it wipes clean a thousand applications including Firefox, Internet Explorer, Adobe Flash, Google Chrome, Opera, Safari,and more. Beyond simply deleting files, BleachBit includes advanced features such as shredding files to prevent recovery, wiping free disk space to hide traces of files deleted by other applications, and vacuuming Firefox to make it faster. Better than free, BleachBit is open source.",
+      "copy": {
+        "en": {
+          "title": "BleachBit (Portable) Download & Desktop Guide | NEXDO",
+          "meta_description": "Download BleachBit (Portable) for Windows via Chocolatey. Free disk space, clear browser caches, and shred files using this open-source security tool.",
+          "keyword": "BleachBit Portable download Windows",
+          "summary": "BleachBit (Portable) is an open-source security and disk space management utility designed for Windows and Linux systems. It helps users free disk space by clearing caches, cookies, internet history, logs, and temporary files from numerous supported applications like Firefox and Chrome. The software also includes advanced capabilities such as file shredding and free space wiping.",
+          "benefits": "Users can permanently shred files to prevent recovery and wipe free disk space to remove traces left by other applications. It also provides maintenance functions like vacuuming Firefox to improve performance.",
+          "install": "Obtain the software package through the Chocolatey Windows package manager using the official release URL. Ensure you review the package details on the community repository before proceeding with the installation steps.",
+          "limitations": "The provided publisher information does not list system requirements or compatibility details beyond general Windows and Linux support. The last recorded release date in the data is July 1, 2016."
+        },
+        "fr": {
+          "title": "BleachBit (Portable) Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez BleachBit (Portable) pour Windows via Chocolatey. Libérez de l'espace disque, effacez les caches et détruisez des fichiers en toute sécurité.",
+          "keyword": "télécharger BleachBit Portable Windows",
+          "summary": "BleachBit (Portable) est un utilitaire open source de sécurité et de gestion d'espace disque conçu pour les systèmes Windows et Linux. Il permet de libérer de l'espace disque en supprimant les caches, les cookies, l'historique Internet, les journaux et les fichiers temporaires de diverses applications. Le logiciel intègre également des fonctions avancées telles que le broyage de fichiers et l'effacement de l'espace disque libre.",
+          "benefits": "L'application permet de détruire définitivement des fichiers pour empêcher leur récupération et de nettoyer les traces laissées par d'autres programmes. Elle inclut en outre des fonctions de maintenance pour optimiser des navigateurs comme Firefox.",
+          "install": "Récupérez le paquet logiciel via le gestionnaire de paquets Windows Chocolatey en utilisant l'URL de publication officielle. Vérifiez les informations du paquet sur le catalogue communautaire avant d'exécuter l'installation.",
+          "limitations": "Les informations fournies par l'éditeur ne précisent pas les exigences matérielles détaillées au-delà d'une compatibilité générale Windows et Linux. La dernière date de version répertoriée dans les données est le 1er juillet 2016."
+        },
+        "ar": {
+          "title": "تحميل BleachBit (Portable) ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل BleachBit (Portable) لنظام ويندوز عبر تشوكليتي. تحرير مساحة القرص، مسح ذاكرة التخزين المؤقت، وتمزيق الملفات باستخدام أداة الأمان مفتوحة المصدر.",
+          "keyword": "تحميل BleachBit Portable ويندوز",
+          "summary": "برنامج BleachBit (Portable) هو أداة أمان وإدارة مساحة قرص مفتوحة المصدر مصممة لنظامي التشغيل ويندوز وليكسوس. يساعد المستخدمين على توفر مساحة القرص عن طريق مسح ذاكرة التخزين المؤقت، ملفات تعريف الارتباط، سجل الإنترنت، السجلات، والملفات المؤقتة من العديد من التطبيقات المدعومة. يتضمن البرنامج أيضاً ميزات متقدمة مثل تمزيق الملفات لمنع استرجاعها ومسح المساحة الحرة على القرص.",
+          "benefits": "يمكن للمستخدمين تمزيق الملفات بشكل دائم لمنع استعادتها ومسح المساحة الحرة لإخفاء آثار الملفات المحذوفة بواسطة تطبيقات أخرى. كما يوفر وظائف صيانة إضافية مثل تحسين أداء متصفح فايرفوكس.",
+          "install": "احصل على حزمة البرمجيات عبر مدير حزم ويندوز Chocolatey باستخدام رابط الإصدار الرسمي. تأكد من مراجعة تفاصيل الحزمة على المستودع الرسمي قبل متابعة خطوات التثبيت.",
+          "limitations": "لا تتضمن المعلومات المقدمة من الناشر متطلبات النظام التفصيلية بخلاف التوافق العام مع أنظمة ويندوز وليناكس. تاريخ الإصدار الأخير المسجل في البيانات هو 1 يوليو 2016."
+        }
+      }
     },
     {
       "id": "choco:freenet",
@@ -1277,7 +1356,36 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://cdn.jsdelivr.net/gh/dtgm/chocolatey-packages@78be841b359bc919b340717b4b3901d33805e4a9/icons/freenet.png",
-      "source_readme": "Freenet is a peer-to-peer platform for censorship-resistant communication. It uses a decentralized distributed data store to keep and deliver information, and has a suite of free software for publishing and communicating on the Web without fear of censorship. Both Freenet and some of its associated tools were originally designed by Ian Clarke, who defined Freenet's goal as providing freedom of speech on the Internet with strong anonymity protection.\n\nBy running this program you contribute to the security of the overall Freenet network.\n\n#### Default installation path\n* CMD: `%LocalAppData%\\Freenet`\n* Powershell: `$Env:LocalAppData\\Freenet`\n\n#### Post-install instructions\n* After launching the program the freenet service must be configured. This is done by a web browser that should automatically be launched upon startup that connects to the local service as designated by the URI http://127.0.0.1:8888/\n\n#### Documentation\n* [FAQ](https://freenetproject.org/faq.html)\n* [Wiki](https://wiki.freenetproject.org/Main_Page)\n* [Freenet social networking guide](http://freesocial.draketo.de/)\n* [Release log](https://github.com/freenet/fred/releases)\n* [Roadmap](https://bugs.freenetproject.org/roadmap_page.php?project_id=1)\n* [Changelog](https://bugs.freenetproject.org/changelog_page.php?project_id=1)"
+      "source_readme": "Freenet is a peer-to-peer platform for censorship-resistant communication. It uses a decentralized distributed data store to keep and deliver information, and has a suite of free software for publishing and communicating on the Web without fear of censorship. Both Freenet and some of its associated tools were originally designed by Ian Clarke, who defined Freenet's goal as providing freedom of speech on the Internet with strong anonymity protection.\n\nBy running this program you contribute to the security of the overall Freenet network.\n\n#### Default installation path\n* CMD: `%LocalAppData%\\Freenet`\n* Powershell: `$Env:LocalAppData\\Freenet`\n\n#### Post-install instructions\n* After launching the program the freenet service must be configured. This is done by a web browser that should automatically be launched upon startup that connects to the local service as designated by the URI http://127.0.0.1:8888/\n\n#### Documentation\n* [FAQ](https://freenetproject.org/faq.html)\n* [Wiki](https://wiki.freenetproject.org/Main_Page)\n* [Freenet social networking guide](http://freesocial.draketo.de/)\n* [Release log](https://github.com/freenet/fred/releases)\n* [Roadmap](https://bugs.freenetproject.org/roadmap_page.php?project_id=1)\n* [Changelog](https://bugs.freenetproject.org/changelog_page.php?project_id=1)",
+      "copy": {
+        "en": {
+          "title": "Freenet Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Freenet for desktop through official channels. Access a peer-to-peer, decentralized platform designed for censorship-resistant communication.",
+          "keyword": "Freenet desktop download",
+          "summary": "Freenet is a peer-to-peer platform designed for censorship-resistant communication and decentralized information sharing. It utilizes a distributed data store to enable publishing and web communication with anonymity protection. Running the software also contributes to the overall security of the network.",
+          "benefits": "Provides tools for censorship-resistant publishing and communication on the web. Features a decentralized distributed data store for keeping and delivering information.",
+          "install": "Obtain the application package from the official Chocolatey repository at community.chocolatey.org/packages/freenet. Complete the configuration through the local browser service launched automatically at http://127.0.0.1:8888/.",
+          "limitations": "Default installation places files in the local application data directory. Post-installation configuration requires setting up the service via a web browser."
+        },
+        "fr": {
+          "title": "Télécharger Freenet : Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Freenet pour bureau via les canaux officiels. Utilisez une plateforme pair-à-pair décentralisée pour une communication résistante à la censure.",
+          "keyword": "télécharger Freenet bureau",
+          "summary": "Freenet est une plateforme pair-à-pair conçue pour une communication résistante à la censure et le partage d'informations décentralisé. Elle utilise un stockage de données distribué pour permettre la publication et la communication Web avec une protection de l'anonymat. L'exécution du programme contribue également à la sécurité globale du réseau.",
+          "benefits": "Offre des outils pour la publication et la communication sur le web résistantes à la censure. Utilise un magasin de données décentralisé et distribué pour conserver et diffuser l'information.",
+          "install": "Obtenez le paquet de l'application depuis le dépôt officiel Chocolatey sur community.chocolatey.org/packages/freenet. Terminez la configuration via le service de navigateur local lancé automatiquement sur http://127.0.0.1:8888/.",
+          "limitations": "L'installation par défaut place les fichiers dans le répertoire de données de l'application locale. La configuration post-installation nécessite de paramétrer le service via un navigateur web."
+        },
+        "ar": {
+          "title": "تحميل برنامج Freenet ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Freenet لسطح المكتب عبر القنوات الرسمية. استخدم منصة نظير إلى نظير اللامركزية لاتصالات مقاومة للرقابة.",
+          "keyword": "تحميل Freenet لسطح المكتب",
+          "summary": "Freenet هي منصة تعتمد على بنية نظير إلى نظير مخصصة للاتصالات المقاومة للرقابة ومشاركة المعلومات اللامركزية. تستخدم متجر بيانات موزع لامركزي تمكن من النشر والتواصل عبر الويب مع حماية قوية للخصوصية. يساهم تشغيل البرنامج أيضاً في أمان شبكة Freenet بشكل عام.",
+          "benefits": "يوفر أدوات للنشر والتواصل على شبكة الويب بمقاومة للرقابة. يعتمد على مخزن بيانات موزّع لامركزي للاحتفاظ بالمعلومات وتسليمها.",
+          "install": "احصل على حزمة التطبيق من مستودع Chocolatey الرسمي على community.chocolatey.org/packages/freenet. أكمل الإعداد عبر خدمة المتصفح المحلي التي يتم تشغيلها تلقائياً على الرابط http://127.0.0.1:8888/.",
+          "limitations": "يضع مسار التثبيت الافتراضي الملفات داخل دليل بيانات التطبيق المحلي. يتطلب التثبيت إجراء إعداد للخدمة من خلال متصفح الويب بعد التشغيل."
+        }
+      }
     },
     {
       "id": "choco:bleachbit.install",
@@ -1303,7 +1411,36 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://cdn.jsdelivr.net/gh/chocolatey-community/chocolatey-packages@0c81599a51b9f9c9418ba8dd46caf6d3081ec8ac/icons/bleachbit.svg",
-      "source_readme": "When your computer is getting full, BleachBit quickly frees disk space. When your information is only your business, BleachBit guards your privacy. With BleachBit you can free cache, delete cookies, clear Internet history, shred temporary files, delete logs, and discard junk you didn't know was there. Designed for Linux and Windows systems, it wipes clean thousands of applications including Firefox, Internet Explorer, Adobe Flash, Google Chrome, Opera, Safari, and more. Beyond simply deleting files, BleachBit includes advanced features such as shredding files to prevent recovery, wiping free disk space to hide traces of files deleted by other applications, and vacuuming Firefox to make it faster. Better than free, BleachBit is open source.\n\nBleachBit has many useful features designed to help you easily [clean](https://www.bleachbit.org/features/cleaner) your computer to free space and maintain privacy.\n\n## Features\n\n- Delete your private files so completely that \"even God can't read them\" according to South Carolina Representative [Trey Gowdy](https://www.bleachbit.org/news/bleachbit-stifles-investigation-hillary-clinton).\n- Simple operation: read the descriptions, check the boxes you want, click preview, and click delete.\n- Multi-platform: Linux and Windows\n- [Free of charge](https://www.bleachbit.org/features/cost) and no money trail\n- Free to share, learn, and modify (open source)\n- No adware, spyware, malware, backdoors, browser toolbars, or \"value-added software\"\n- [Translated](https://www.bleachbit.org/features/translations) to 64 languages besides American English\n- Shred files to hide their contents and prevent data recovery\n- Shred any file (such as a spreadsheet on your desktop)\n- Overwrite free disk space to hide previously deleted files\n- Portable app for Windows: run without installation\n- [Command line interface](https://docs.bleachbit.org/doc/command-line-interface.html) for scripting and automation\n- [CleanerML](https://docs.bleachbit.org/doc/cleanerml.html) allows anyone to write a new cleaner using XML\n- Automatically import and update [winapp2.ini](https://www.bleachbit.org/documentation/winapp2_ini) cleaner files (a separate download) giving Windows users access to 2500+ additional cleaners\n- Frequent software updates with new features\n- Advanced wiping on Windows (requires BleachBit 2.0 with administrator access and local file system)"
+      "source_readme": "When your computer is getting full, BleachBit quickly frees disk space. When your information is only your business, BleachBit guards your privacy. With BleachBit you can free cache, delete cookies, clear Internet history, shred temporary files, delete logs, and discard junk you didn't know was there. Designed for Linux and Windows systems, it wipes clean thousands of applications including Firefox, Internet Explorer, Adobe Flash, Google Chrome, Opera, Safari, and more. Beyond simply deleting files, BleachBit includes advanced features such as shredding files to prevent recovery, wiping free disk space to hide traces of files deleted by other applications, and vacuuming Firefox to make it faster. Better than free, BleachBit is open source.\n\nBleachBit has many useful features designed to help you easily [clean](https://www.bleachbit.org/features/cleaner) your computer to free space and maintain privacy.\n\n## Features\n\n- Delete your private files so completely that \"even God can't read them\" according to South Carolina Representative [Trey Gowdy](https://www.bleachbit.org/news/bleachbit-stifles-investigation-hillary-clinton).\n- Simple operation: read the descriptions, check the boxes you want, click preview, and click delete.\n- Multi-platform: Linux and Windows\n- [Free of charge](https://www.bleachbit.org/features/cost) and no money trail\n- Free to share, learn, and modify (open source)\n- No adware, spyware, malware, backdoors, browser toolbars, or \"value-added software\"\n- [Translated](https://www.bleachbit.org/features/translations) to 64 languages besides American English\n- Shred files to hide their contents and prevent data recovery\n- Shred any file (such as a spreadsheet on your desktop)\n- Overwrite free disk space to hide previously deleted files\n- Portable app for Windows: run without installation\n- [Command line interface](https://docs.bleachbit.org/doc/command-line-interface.html) for scripting and automation\n- [CleanerML](https://docs.bleachbit.org/doc/cleanerml.html) allows anyone to write a new cleaner using XML\n- Automatically import and update [winapp2.ini](https://www.bleachbit.org/documentation/winapp2_ini) cleaner files (a separate download) giving Windows users access to 2500+ additional cleaners\n- Frequent software updates with new features\n- Advanced wiping on Windows (requires BleachBit 2.0 with administrator access and local file system)",
+      "copy": {
+        "en": {
+          "title": "BleachBit (Install) Download & Desktop Guide | NEXDO",
+          "meta_description": "Download BleachBit (Install) for Windows and Linux. Free disk space, delete cache, shred files, and clear browser history using this open-source utility.",
+          "keyword": "BleachBit install download",
+          "summary": "BleachBit is an open-source security and disk space management utility designed for Windows and Linux systems. It frees storage by clearing caches, cookies, internet history, and temporary files across thousands of applications. Additionally, it offers advanced functions such as file shredding and free disk space wiping.",
+          "benefits": "Frees up disk space by removing hidden junk and browser caches. Includes advanced privacy tools like file shredding and free space wiping.",
+          "install": "Acquire the Chocolatey Windows package from the official release URL. Follow the standard package manager installation steps to complete the setup on your desktop.",
+          "limitations": "Advanced wiping on Windows requires version 2.0 or higher along with administrator access and a local file system."
+        },
+        "fr": {
+          "title": "BleachBit (Install) Guide de Téléchargement | NEXDO",
+          "meta_description": "Téléchargez BleachBit (Install) pour Windows et Linux. Libérez de l'espace disque, supprimez les caches et protégez votre vie privée.",
+          "keyword": "télécharger BleachBit install",
+          "summary": "BleachBit est un utilitaire open-source de gestion de l'espace disque et de sécurité conçu pour les systèmes Windows et Linux. Il libère de la mémoire en effaçant les caches, les cookies, l'historique Internet et les fichiers temporaires de nombreuses applications. Il propose également des fonctions avancées telles que le broyage de fichiers et l'effacement de l'espace disque libre.",
+          "benefits": "Libère de l'espace de stockage en supprimant les fichiers inutiles et les caches de navigation. Intègre des fonctionnalités de confidentialité avancées comme le broyage de fichiers.",
+          "install": "Procurez-vous le paquet Windows Chocolatey depuis l'URL de publication officielle. Suivez la procédure standard du gestionnaire de paquets pour installer le logiciel.",
+          "limitations": "Le nettoyage avancé sous Windows nécessite la version 2.0, des privilèges administrateur et un système de fichiers local."
+        },
+        "ar": {
+          "title": "تحميل BleachBit (Install) ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل BleachBit (Install) لأنظمة ويندوز ولينكس. قم بتحرير مساحة القرص، حذف ملفات التخزين المؤقت، وحماية الخصوصية عبر هذه الأداة مفتوحة المصدر.",
+          "keyword": "تحميل BleachBit install",
+          "summary": "برنامج BleachBit هو أداة أمان وإدارة مساحة القرص مفتوحة المصدر مصممة لنظامي التشغيل ويندوز ولينكس. يعمل البرنامج على تحرير مساحة التخزين عن طريق مسح ذاكرة التخزين المؤقت، ملفات تعريف الارتباط، سجل الإنترنت، والملفات المؤقتة عبر آلاف التطبيقات. كما يتضمن وظائف متقدمة مثل تمزيق الملفات ومسح مساحة القرص الفارغة.",
+          "benefits": "يحرر مساحة التخزين على القرص عبر إزالة الملفات غير الضرورية وذاكرة التخزين المؤقت للمتصفح. يتضمن أدوات خصوصية متقدمة مثل تمزيق الملفات ومسح المساحة الفارغة.",
+          "install": "احصل على حزمة Chocolatey لنظام ويندوز من رابط الإصدار الرسمي. اتبع الخطوات القياسية لمدير الحزم لإكمال التثبيت على سطح المكتب.",
+          "limitations": "يتطلب الاستخدام المتقدم للمسح على ويندوز الإصدار 2.0 مع صلاحيات المسؤول ونظام ملفات محلي."
+        }
+      }
     },
     {
       "id": "choco:urbackup-client",
@@ -1355,7 +1492,36 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://www.glarysoft.com/images/update/updatelogo.png",
-      "source_readme": "Glary Utilities is a Free, Powerful and All-in-one utility for cleaning your PC.\nwith registry and disk cleaning, privacy protection, performance accelerator and amazing multifunctional tools. \nIt can fix dogged registry errors, wipe off clutters, optimize internet speed, safeguard confidential files and\nmaintain maximum performance. User-friendly interface shows clear & detailed directions. \nFor novices, all work can be done with just 1 or 2 clicks, while for professionals, abundant options are available.\n\nKey features:\n* Optimize, clean and boost the speed of your Windows.\n* Protect your privacy and security.\n* Block spyware, trojans, adware, etc.\n* Fix frustrating errors, crashes and freezes.\n* Simple, fast and user-friendly interface.\n* One-click functionality and easy, automated options.\n* Over 20 tools to maximize your Computer's performance.\n\nFor private use only."
+      "source_readme": "Glary Utilities is a Free, Powerful and All-in-one utility for cleaning your PC.\nwith registry and disk cleaning, privacy protection, performance accelerator and amazing multifunctional tools. \nIt can fix dogged registry errors, wipe off clutters, optimize internet speed, safeguard confidential files and\nmaintain maximum performance. User-friendly interface shows clear & detailed directions. \nFor novices, all work can be done with just 1 or 2 clicks, while for professionals, abundant options are available.\n\nKey features:\n* Optimize, clean and boost the speed of your Windows.\n* Protect your privacy and security.\n* Block spyware, trojans, adware, etc.\n* Fix frustrating errors, crashes and freezes.\n* Simple, fast and user-friendly interface.\n* One-click functionality and easy, automated options.\n* Over 20 tools to maximize your Computer's performance.\n\nFor private use only.",
+      "copy": {
+        "en": {
+          "title": "Glary Utilities (Free) Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Glary Utilities (Free) for Windows desktop. Review registry cleaning, privacy tools, system optimization, and installation steps via Chocolatey.",
+          "keyword": "Glary Utilities Free download",
+          "summary": "Glary Utilities (Free) is an all-in-one desktop utility designed for cleaning and optimizing Windows PCs. It includes features for registry and disk cleanup, privacy protection, and system performance acceleration. The software provides over 20 multifunctional tools accessible through a user-friendly interface.",
+          "benefits": "Users can execute basic maintenance tasks with one or two clicks while professionals have access to advanced options. It helps remove clutter, fix registry errors, and safeguard confidential files.",
+          "install": "Review the publisher EULA and repository details on the official site. Install the software on your Windows desktop using the Chocolatey package manager.",
+          "limitations": "The free version is restricted to private use only. The last recorded release in the provided repository data dates back to August 2020."
+        },
+        "fr": {
+          "title": "Glary Utilities (Free) : Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez Glary Utilities (Free) pour Windows. Consultez le nettoyage du registre, la protection de la vie privée et les étapes d'installation.",
+          "keyword": "télécharger Glary Utilities gratuit",
+          "summary": "Glary Utilities (Free) est un utilitaire tout-en-un pour PC Windows axé sur le nettoyage et l'optimisation du système. Il intègre des outils de nettoyage du registre et du disque, de protection de la vie privée et d'accélération des performances. L'interface propose des fonctions automatisées en un clic ainsi que des options avancées.",
+          "benefits": "Le programme aide à effacer les fichiers inutiles, à corriger les erreurs de registre et à optimiser la vitesse d'Internet. Il intègre plus de 20 outils pour maximiser les performances de l'ordinateur.",
+          "install": "Consultez le contrat de licence et le dépôt officiel de l'éditeur. Installez le logiciel sur votre bureau Windows via le gestionnaire de paquets Chocolatey.",
+          "limitations": "Cette édition gratuite est strictement réservée à un usage privé. La dernière version répertoriée dans les données fournies remonte à août 2020."
+        },
+        "ar": {
+          "title": "تحميل Glary Utilities (Free) ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Glary Utilities (Free) لنظام ويندوز. تعرف على ميزات تنظيف السجل، وحماية الخصوصية، وخطوات التثبيت عبر الحزمة الرسمية.",
+          "keyword": "تحميل برنامج Glary Utilities المجاني",
+          "summary": "برنامج Glary Utilities (Free) هو أداة شاملة لتنظيف وتحسين أجهزة الكمبيوتر التي تعمل بنظام ويندوز. يتضمن خصائص لتنظيف السجل والقرص الصلب، وحماية الخصوصية، وتسريع الأداء العام. يوفر واجهة مستخدم توفر خيارات تلقائية بنقرة واحدة أو نقرتين للمبتدئين.",
+          "benefits": "يساعد البرنامج في إصلاح أخطاء سجل النظام، وإزالة الملفات غير الضرورية، وحماية الملفات السرية. يتضمن أكثر من 20 أداة متعددة الوظائف لتحسين أداء الكمبيوتر.",
+          "install": "راجع اتفاقية ترخيص المستخدم النهائي والمستودع على الموقع الرسمي. قم بتثبيت البرنامج على سطح مكتب ويندوز باستخدام حزمة شوكولاتة (Chocolatey).",
+          "limitations": "الإصدار المجاني مخصص للاستخدام الشخصي فقط. يعود تاريخ اخر إصدار مسجل في بيانات الناشر المتاحة إلى شهر أغسطس 2020."
+        }
+      }
     },
     {
       "id": "choco:peazip.install",
@@ -2274,7 +2440,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/com/github/kmwallio.thiefmd/f913ca5a70e5eae93cb1076ab7d3ede1/icons/128x128/com.github.kmwallio.thiefmd.png",
-      "source_readme": "The markdown editor worth stealing Keep your Markdown managed. Write epic tales, a novel, that screen play, keep a journal, or finally write that book report. ThiefMD is a Markdown Editor providing an easy way to organize, format, and compile your markdown documents. When you're ready to Publish, go to ePub, PDF, Office, Ghost, WordPress, Write-Freely, or more. Import from and Export to Office, ePUB, HTML, and more. ThiefMD is your one stop shop for making and managing markdown mischief. Working on a screenplay? ThiefMD can handle and combine Fountain files as well. Write your novel and prepare for that movie deal all from the same app."
+      "source_readme": "The markdown editor worth stealing Keep your Markdown managed. Write epic tales, a novel, that screen play, keep a journal, or finally write that book report. ThiefMD is a Markdown Editor providing an easy way to organize, format, and compile your markdown documents. When you're ready to Publish, go to ePub, PDF, Office, Ghost, WordPress, Write-Freely, or more. Import from and Export to Office, ePUB, HTML, and more. ThiefMD is your one stop shop for making and managing markdown mischief. Working on a screenplay? ThiefMD can handle and combine Fountain files as well. Write your novel and prepare for that movie deal all from the same app.",
+      "copy": {
+        "en": {
+          "title": "ThiefMD Download & Desktop Guide | NEXDO",
+          "meta_description": "Download ThiefMD for desktop from Flathub. Manage Markdown, organize documents, and compile to ePub, PDF, Office, and CMS platforms.",
+          "keyword": "ThiefMD download",
+          "summary": "ThiefMD is a Markdown editor designed to help users organize, format, and compile text documents, novels, journals, and screenplays. It includes features for managing Fountain files and handling various import and export formats like ePub, PDF, and Office. Users can also publish directly to platforms such as Ghost, WordPress, and Write-Freely.",
+          "benefits": "Enables users to combine Fountain files for screenplays and manage extensive writing projects in one place. Supports publishing and exporting to multiple file formats including Office, HTML, and ePub.",
+          "install": "Acquire the Flatpak application package from the official Flathub repository. Follow the repository instructions to complete the installation on a compatible desktop system.",
+          "limitations": "Specific system requirements, exact license terms, and the most recent release version are not stated in the provided documentation."
+        },
+        "fr": {
+          "title": "Télécharger ThiefMD | Guide Bureau NEXDO",
+          "meta_description": "Téléchargez l'application de bureau ThiefMD depuis Flathub. Gérez vos fichiers Markdown et compilez-les en PDF, ePub, formats Office ou CMS.",
+          "keyword": "télécharger ThiefMD",
+          "summary": "ThiefMD est un éditeur Markdown conçu pour organiser, formater et compiler des documents textuels, des journaux, des romans et des scénarios. L'application gère les fichiers Fountain et permet d'importer ou d'exporter vers divers formats tels que l'ePub, le PDF et Office. Il est également possible de publier directement vers des plateformes comme WordPress, Ghost et Write-Freely.",
+          "benefits": "Permet de combiner des fichiers Fountain pour les scénarios et de gérer des projets d'écriture centralisés. Offre la prise en charge de l'exportation et de la publication vers de multiples formats et plateformes.",
+          "install": "Obtenez le paquet applicatif Flatpak depuis le dépôt officiel Flathub. Suivez les instructions indiquées sur la source pour procéder à l'installation.",
+          "limitations": "Les spécifications matérielles requises, les détails exacts de la licence et la date de la dernière version ne sont pas précisés dans les données."
+        },
+        "ar": {
+          "title": "تحميل برنامج ThiefMD | دليل سطح المكتب NEXDO",
+          "meta_description": "قم بتنزيل محرر النص التنازلي ThiefMD لسطح المكتب من Flathub. نظم مستنداتك وصدرها إلى صيغ متعددة مثل PDF و ePub ومنصات النشر.",
+          "keyword": "تحميل ThiefMD",
+          "summary": "برنامج ThiefMD هو محرر لملفات ماركداون مصمم لمساعدة المستخدمين على تنظيم وتنسيق وجمع مستندات النصوص والروايات والمجلات والسيناريوهات. يتضمن أدوات لإدارة ملفات Fountain ودعم استيراد وتصدير صيغ متعددة مثل ePub و PDF و Office. كما يتيح النشر المباشر إلى منصات مثل WordPress و Ghost و Write-Freely.",
+          "benefits": "يتيح للمستخدمين دمج ملفات Fountain للسيناريوهات وإدارة مشاريع الكتابة الكبيرة في مكان واحد. يوفر خيارات لتصدير ونشر المحتوى إلى صيغ ملفات متعددة بما في ذلك Office و HTML.",
+          "install": "احصل على حزمة تطبيق Flatpak من مستودع Flathub الرسمي. اتبع الخطوات المتاحة في المصدر لإتمام التثبيت على جهازك.",
+          "limitations": "متطلبات النظام الدقيقة وتفاصيل الترخيص ورقم الإصدار الأخير غير متوفرة في البيانات المقدمة."
+        }
+      }
     },
     {
       "id": "io.github.rafatosta.gtasks",
@@ -2301,7 +2496,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/io/github/rafatosta.gtasks/f043a5f4537ca97f0b3bd8fba57f826c/icons/128x128/io.github.rafatosta.gtasks.png",
-      "source_readme": "Organize local and Google tasks Plan your day, organize projects, and keep track of what you have finished. GTasks brings local\n      lists and Google Tasks together in an adaptive application for GNOME. Start with lists on your\n      computer without needing a Google account. Create and organize lists for work, studies, shopping, and personal projects. Add notes and dates to tasks, and break them into smaller steps with subtasks. Complete or reopen tasks, show or hide completed items, and move tasks between lists in the\n        same account or between local lists. Access multiple Google accounts configured in GNOME Online Accounts, with manual or automatic\n        refresh. Check spelling in task titles, notes, and list names using dictionaries available on your\n        system. Use a layout that adapts to narrow windows, with keyboard shortcuts for common actions. Local lists work fully offline and stay on your computer. Previously synchronized Google lists\n      and tasks can be viewed offline; creating or changing Google items requires an internet connection.\n      Local lists are not automatically uploaded to Google. Google Tasks integration is optional and requires GNOME Online Accounts (GOA) to be installed\n      and running on your host system, with a Google account authorized for Google Tasks. GOA is not\n      included in this Flatpak. Without GOA, you can still create and manage local lists and tasks offline."
+      "source_readme": "Organize local and Google tasks Plan your day, organize projects, and keep track of what you have finished. GTasks brings local\n      lists and Google Tasks together in an adaptive application for GNOME. Start with lists on your\n      computer without needing a Google account. Create and organize lists for work, studies, shopping, and personal projects. Add notes and dates to tasks, and break them into smaller steps with subtasks. Complete or reopen tasks, show or hide completed items, and move tasks between lists in the\n        same account or between local lists. Access multiple Google accounts configured in GNOME Online Accounts, with manual or automatic\n        refresh. Check spelling in task titles, notes, and list names using dictionaries available on your\n        system. Use a layout that adapts to narrow windows, with keyboard shortcuts for common actions. Local lists work fully offline and stay on your computer. Previously synchronized Google lists\n      and tasks can be viewed offline; creating or changing Google items requires an internet connection.\n      Local lists are not automatically uploaded to Google. Google Tasks integration is optional and requires GNOME Online Accounts (GOA) to be installed\n      and running on your host system, with a Google account authorized for Google Tasks. GOA is not\n      included in this Flatpak. Without GOA, you can still create and manage local lists and tasks offline.",
+      "copy": {
+        "en": {
+          "title": "GTasks Download & Desktop Guide | NEXDO",
+          "meta_description": "Download GTasks to organize local lists and Google Tasks on your GNOME desktop. Follow our secure installation guide using the official Flatpak source.",
+          "keyword": "GTasks desktop app",
+          "summary": "GTasks is a productivity application for GNOME designed to organize local lists and Google Tasks in one adaptive interface. Users can plan daily schedules, manage projects, add notes and dates, break tasks into subtasks, and check spelling using system dictionaries. The software operates fully offline for local lists while offering optional integration with multiple Google accounts.",
+          "benefits": "Enables offline management of local task lists and supports integration with multiple Google accounts via GNOME Online Accounts. Features an adaptive layout with keyboard shortcuts and subtask management.",
+          "install": "Obtain the Flatpak application package securely from the official Flathub repository link provided in the publisher catalog. Install the package on your compatible Linux desktop system using your standard package manager or terminal.",
+          "limitations": "Google Tasks integration requires GNOME Online Accounts to be installed and running on the host system. Local lists are kept on the computer and are not automatically uploaded to Google."
+        },
+        "fr": {
+          "title": "Télécharger GTasks - Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez GTasks pour organiser vos listes locales et Google Tasks sur le bureau GNOME. Suivez notre guide d'installation officiel via Flatpak.",
+          "keyword": "GTasks application bureau",
+          "summary": "GTasks est une application de productivité pour GNOME qui regroupe les listes locales et Google Tasks au sein d'une interface adaptative. Elle permet de planifier sa journée, de gérer des projets, d'ajouter des notes et des dates, ainsi que de diviser les tâches en sous-tâches. L'outil prend en charge la vérification orthographique et fonctionne entièrement hors ligne pour les listes locales.",
+          "benefits": "Permet la gestion hors ligne des listes locales et l'accès à plusieurs comptes Google grâce à l'intégration de GNOME. Offre une disposition adaptative avec des raccourcis clavier.",
+          "install": "Téléchargez l'application sous forme de paquet Flatpak depuis le dépôt officiel répertorié dans le catalogue de l'éditeur. Installez le logiciel sur votre système Linux compatible en suivant la méthode standard.",
+          "limitations": "L'intégration de Google Tasks nécessite l'installation et l'exécution de GNOME Online Accounts sur le système hôte. Les listes locales ne sont pas automatiquement transférées vers Google."
+        },
+        "ar": {
+          "title": "تحميل GTasks ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل GTasks لتنظيم المهام المحلية ومهام جوجل على سطح مكتب جنوم. اتبع دليل التثبيت الآمن باستخدام مصدر Flatpak الرسمي.",
+          "keyword": "تطبيق GTasks لسطح المكتب",
+          "summary": "تطبيق GTasks هو أداة إنتاجية لبيئة جنوم تهدف إلى تنظيم القوائم المحلية ومهام جوجل في واجهة متكيفة. يتيح للمستخدمين تخطيط الأيام، إدارة المشاريع، إضافة الملاحظات والتواريخ، وتقسيم المهام إلى خطوات أصغر. يعمل التطبيق بشكل كامل دون اتصال بالإنترنت عند استخدام القوائم المحلية مع إمكانية ربط حسابات جوجل.",
+          "benefits": "يوفر إمكانية إدارة القوائم المحلية دون اتصال ويدعم الربط مع حسابات جوجل المتعددة عبر حسابات جنوم عبر الإنترنت. يتضمن تخطيطا متكيفا مع الشاشات الضيقة واختصارات لوحة المفاتيح.",
+          "install": "احصل على حزمة تطبيق Flatpak بشكل آمن من رابط مستودع Flathub الرسمي المرفق في الكتالوج. قم بتثبيته على نظام التشغيل المتوافق لديك باستخدام مدير الحزم المعتاد.",
+          "limitations": "تتطلب تكامل مهام جوجل توفير خدمة حسابات جنوم عبر الإنترنت وتشغيلها على النظام المضيف. القوائم المحلية لا يتم رفعها تلقائيا إلى جوجل وتظل مخزنة محليا."
+        }
+      }
     },
     {
       "id": "io.vikunja.Vikunja",
@@ -4899,9 +5123,9 @@
       "slug": "munder-difflin",
       "name": "munder-difflin",
       "description": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
-      "stars": 10530,
+      "stars": 10531,
       "last_release": "2026-10-01T21:00:56Z",
-      "last_push": "2026-12-10T04:30:09Z",
+      "last_push": "2026-12-10T04:48:56Z",
       "license": "MIT",
       "assets": [
         "Munder-Difflin-0.5.5-linux-x86_64.AppImage",
@@ -4934,7 +5158,7 @@
         "self-hosted"
       ],
       "category": "Developer",
-      "score": 50.769,
+      "score": 50.77,
       "trends": [],
       "selected_date": "2026-12-10",
       "discovery_source": "GitHub",
@@ -5101,6 +5325,345 @@
       "selected_date": "2026-12-10",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "ntd4996/agentpet",
+      "slug": "agentpet",
+      "name": "agentpet",
+      "description": "A desktop pet for macOS & Windows that monitors your AI coding agents (Claude Code, Codex, Cursor, Gemini...) in real time, and grows as you code, feed it tokens, level it up, climb the leaderboard.",
+      "stars": 410,
+      "last_release": "2026-12-10T04:43:35Z",
+      "last_push": "2026-12-10T04:50:35Z",
+      "license": "MIT",
+      "assets": [
+        "AgentPet-1.17.6.dmg"
+      ],
+      "repo_url": "https://github.com/ntd4996/agentpet",
+      "release_url": "https://github.com/ntd4996/agentpet/releases/tag/v1.17.6",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "desktop-pet",
+        "developer-tools",
+        "macos",
+        "menubar",
+        "productivity",
+        "swift",
+        "swiftui"
+      ],
+      "category": "Developer",
+      "score": 67.853,
+      "trends": [],
+      "selected_date": "2026-12-10",
+      "discovery_source": "GitHub Productivity",
+      "default_branch": "main"
+    },
+    {
+      "id": "choco:synology-activebackup-for-business-agent",
+      "slug": "synology-activebackup-for-business-agent",
+      "name": "Synology ActiveBackup for Business Agent",
+      "description": "Active Backup for Business is the all-in-one backup solution, designed for streamlining and enhancing data protection in businesses' diverse IT environments. Before protecting and backing up data stored on personal computers as well as physical Windows Servers, this Active Backup Agent is required t",
+      "stars": 0,
+      "last_release": "2025-05-28",
+      "last_push": "",
+      "license": "https://www.synology.com/en-global/company/legal/terms_EULA",
+      "assets": [
+        "Chocolatey Windows package"
+      ],
+      "repo_url": "https://www.synology.com/en-us/dsm/feature/active_backup_business",
+      "release_url": "https://community.chocolatey.org/packages/synology-activebackup-for-business-agent",
+      "topics": [
+        "backup"
+      ],
+      "category": "Creative",
+      "score": 52,
+      "trends": [],
+      "selected_date": "2026-12-10",
+      "source_type": "chocolatey",
+      "discovery_source": "Chocolatey",
+      "logo_url": "https://cdn.jsdelivr.net/gh/itigoag/chocolatey.synology-activebackup-for-business-agent@master/icon/synology-activebackup-for-business-agent.png",
+      "source_readme": "Active Backup for Business is the all-in-one backup solution, designed for streamlining and enhancing data protection in businesses' diverse IT environments. Before protecting and backing up data stored on personal computers as well as physical Windows Servers, this Active Backup Agent is required to be installed on the target device to carry out the designed backup tasks and store the backed up data. As the management is centralized on the server end, most of the actions require either DSM or device's administrative privilege.\n\n### Package Specific\n\n#### Package Parameters\n\n- `/Address:` The hostname or IP address of the Synology NAS.\n- `/Username:` The username for accessing the Synology NAS.\n- `/Password:` The password for accessing the Synology NAS.\n- `/RemoveShortcut` Removes shortcut from Synology ActiveBackup for Business Agent.\n- `/ProxyAddress:` Proxy address only when your Synology NAS is required to be accessed via proxy.\n- `/ProxyPort:` Proxy port only when your Synology NAS is required to be accessed via proxy.\n- `/ProxyUsername:` Proxy username only when your Synology NAS is required to be accessed via proxy.\n- `/ProxyPassword:` Proxy password only when your Synology NAS is required to be accessed via proxy.\n- `/AllowUntrust:` if you want to connect to the Synology NAS using an IP address instead of a domain or DDNS.\n\nExample installation with parameters:\n\n```powershell\n choco install synology-activebackup-for-business-agent --params=\"'/Address:192.168.1.1 /Username:Synology /Password:MyPassword /RemoveShortcut'\"\n```"
+    },
+    {
+      "id": "kde:ark",
+      "slug": "ark",
+      "name": "Ark",
+      "description": "Ark is a graphical file compression/decompression utility with support for multiple formats,\nincluding tar, gzip, bzip2, rar and zip, as well as CD-ROM images.\nArk can be used to browse, extract, create, and modify archives.",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/ark/",
+      "release_url": "https://apps.kde.org/ark/",
+      "topics": [
+        "kde",
+        "utilities"
+      ],
+      "category": "Creative",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-10",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.ark.svg",
+      "source_readme": "Ark is a graphical file compression/decompression utility with support for multiple formats,\nincluding tar, gzip, bzip2, rar and zip, as well as CD-ROM images.\nArk can be used to browse, extract, create, and modify archives. Qt Designer UI File Viewer in KParts-using software Rendered display of Markdown files in KParts-using software Rendered display of SVG files in KParts-using software Ark nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/ark-nightly/org.kde.ark.flatpakref"
+    },
+    {
+      "id": "kde:okteta",
+      "slug": "okteta",
+      "name": "Okteta",
+      "description": "Okteta is a simple editor for the raw data of files.",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/okteta/",
+      "release_url": "https://apps.kde.org/okteta/",
+      "topics": [
+        "kde",
+        "utilities"
+      ],
+      "category": "Creative",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-10",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.okteta.svg",
+      "source_readme": "Okteta is a simple editor for the raw data of files. Okteta nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/okteta-nightly/org.kde.okteta.flatpakref"
+    },
+    {
+      "id": "kde:calligra",
+      "slug": "calligra",
+      "name": "Calligra",
+      "description": "Calligra is an office and graphics suite. It contains applications for word processing, spreadsheets, presentation and vector graphics.",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/calligra/",
+      "release_url": "https://apps.kde.org/calligra/",
+      "topics": [
+        "kde",
+        "office"
+      ],
+      "category": "Creative",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-10",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.calligra.svg",
+      "source_readme": "Calligra is an office and graphics suite. It contains applications for word processing, spreadsheets, presentation and vector graphics. Words is an intuitive word processor and desktop publisher application.\nWith it, you can create informative and attractive documents with pleasure and ease. Calligra Sheets is a fully-featured calculation and spreadsheet tool.\nUse it to quickly create and calculate various business-related spreadsheets, such as income and expenditure, employee working hours, etc. Calligra Stage is an easy to use yet still flexible presentation application.\nYou can easily create presentations containing a rich variety of elements, from graphics to text, from charts to images. Calligra Stage is extensible through a plugin system,\nso it is easy to add new effects, new content elements or even new ways of managing your presentation. Because of the integration with Calligra, all the power and flexibility\nof the Calligra content elements are available to Stage. Karbon is a vector drawing application with a user interface that is easy to use, highly customizable and extensible.\nThat makes Karbon a great application for users starting to explore the world of vector graphics as well as for artists\nwanting to create breathtaking vector art. The most significant changes are that Calligra has been fully transitioned to Qt6 and KF6, along with a major overhaul of its user interface. Words, Sheets, and Stage now feature a new sidebar design. The “Custom Shape” docker has been removed, and custom shapes are now accessible through a popup menu in the toolbar across all Calligra applications. We simplified the toolbar and removed the basic copy, paste and cut actions. Calligra nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/calligra-nightly/org.kde.calligra.flatpakref"
+    },
+    {
+      "id": "kde:calligra.stage",
+      "slug": "calligra-stage",
+      "name": "Calligra Stage",
+      "description": "Calligra Stage is an easy to use yet still flexible presentation application.\nYou can easily create presentations containing a rich variety of elements, from graphics to text, from charts to images. Calligra Stage is extensible through a plugin system,\nso it is easy to add new effects, new content elements or even new ways of managing your presentation. Because of the integration with Calligra, al",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/calligra.stage/",
+      "release_url": "https://apps.kde.org/calligra.stage/",
+      "topics": [
+        "kde",
+        "office"
+      ],
+      "category": "Creative",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-10",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.calligra.stage.svg",
+      "source_readme": "Calligra Stage is an easy to use yet still flexible presentation application.\nYou can easily create presentations containing a rich variety of elements, from graphics to text, from charts to images. Calligra Stage is extensible through a plugin system,\nso it is easy to add new effects, new content elements or even new ways of managing your presentation. Because of the integration with Calligra, all the power and flexibility\nof the Calligra content elements are available to Stage. The most significant changes are that Calligra has been fully transitioned to Qt6 and KF6, along with a major overhaul of its user interface. Stage didn’t really change aside of the sidebar redesign. The tooltip for the slides are also now compatible with Wayland."
+    },
+    {
+      "id": "kde:calligra.words",
+      "slug": "calligra-words",
+      "name": "Calligra Words",
+      "description": "Words is an intuitive word processor and desktop publisher application.\nWith it, you can create informative and attractive documents with pleasure and ease.",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/calligra.words/",
+      "release_url": "https://apps.kde.org/calligra.words/",
+      "topics": [
+        "kde",
+        "office"
+      ],
+      "category": "Creative",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-10",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.calligra.words.svg",
+      "source_readme": "Words is an intuitive word processor and desktop publisher application.\nWith it, you can create informative and attractive documents with pleasure and ease. The most significant changes are that Calligra has been fully transitioned to Qt6 and KF6, along with a major overhaul of its user interface. Word now features the new sidebar design, and the main view uses a shadow to define the document borders. The Style Manager and Page Layout dialog were also updated with a new design."
+    },
+    {
+      "id": "gnome:1839",
+      "slug": "gupnp-dlna",
+      "name": "gupnp-dlna",
+      "description": "GUPnP DLNA is a small utility library that aims to ease the DLNA-related tasks\r\nsuch as media profile guessing, transcoding to a given profile, etc.",
+      "stars": 1,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-3.0-or-later",
+      "assets": [
+        "GNOME desktop application"
+      ],
+      "repo_url": "https://gitlab.gnome.org/GNOME/gupnp-dlna",
+      "release_url": "https://gitlab.gnome.org/GNOME/gupnp-dlna",
+      "topics": [
+        "gnome",
+        "utility"
+      ],
+      "category": "Developer",
+      "score": 49,
+      "trends": [],
+      "selected_date": "2026-12-10",
+      "source_type": "gnome",
+      "discovery_source": "GNOME",
+      "logo_url": "https://gitlab.gnome.org/uploads/-/system/project/avatar/1839/rect5352.png?v=1776875660",
+      "source_readme": "GUPnP DLNA is a small utility library that aims to ease the DLNA-related tasks\r\nsuch as media profile guessing, transcoding to a given profile, etc. # GUPnP DLNA\n\nGUPnP is an object-oriented open source framework for creating UPnP devices and\ncontrol points, written in C using GObject and libsoup. The GUPnP API is\nintended to be easy to use, efficient and flexible.\n\nGUPnP DLNA is a small utility library that aims to ease the DLNA-related tasks\nsuch as media profile guessing, transcoding to a given profile, etc.\n\nGUPnP DLNA is free software released under the GNU LGPL."
+    },
+    {
+      "id": "cristicretu/diri",
+      "slug": "diri",
+      "name": "diri",
+      "description": "The best way to work with coding agents. Run fifty in parallel, let them spawn each other, review everything in one place.",
+      "stars": 509,
+      "last_release": "2026-11-19T21:05:20Z",
+      "last_push": "2026-12-09T17:57:29Z",
+      "license": "AGPL-3.0",
+      "assets": [
+        "diri-0.11.6-universal.dmg",
+        "diri_0.11.6_aarch64.AppImage",
+        "diri_0.11.6_amd64.deb",
+        "diri_0.11.6_arm64.deb",
+        "diri_0.11.6_x86_64.AppImage"
+      ],
+      "repo_url": "https://github.com/cristicretu/diri",
+      "release_url": "https://github.com/cristicretu/diri/releases/tag/v0.11.6",
+      "topics": [
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "gpui",
+        "rust"
+      ],
+      "category": "Developer",
+      "score": 46.481,
+      "trends": [],
+      "selected_date": "2026-12-10",
+      "discovery_source": "Homebrew Casks",
+      "default_branch": "main"
+    },
+    {
+      "id": "OpenChemistry/avogadrolibs",
+      "slug": "avogadrolibs",
+      "name": "avogadrolibs",
+      "description": "Avogadro libraries provide 3D rendering, visualization, analysis and data processing useful in computational chemistry, molecular modeling, bioinformatics, materials science, and related areas.",
+      "stars": 721,
+      "last_release": "2026-10-23T14:38:01Z",
+      "last_push": "2026-12-06T08:56:11Z",
+      "license": "BSD-3-Clause",
+      "assets": [
+        "Avogadro2-2.1.0-Darwin-arm64.dmg",
+        "Avogadro2-2.1.0-Darwin.dmg",
+        "Avogadro2-2.1.0-win-arm.exe",
+        "Avogadro2-2.1.0-win64.exe",
+        "Avogadro2-aarch64.AppImage",
+        "Avogadro2-Diagnostic-2.1.0-win-arm.exe",
+        "Avogadro2-Diagnostic-2.1.0-win64.exe",
+        "Avogadro2-x86_64.AppImage"
+      ],
+      "repo_url": "https://github.com/OpenChemistry/avogadrolibs",
+      "release_url": "https://github.com/OpenChemistry/avogadrolibs/releases/tag/2.1.0",
+      "topics": [
+        "avogadro",
+        "chemistry",
+        "compchem",
+        "computational-chemistry",
+        "cross-platform",
+        "desktop",
+        "hacktoberfest",
+        "open-science",
+        "open-source",
+        "openchemistry",
+        "opengl",
+        "qt6",
+        "scientific-computing",
+        "visualization"
+      ],
+      "category": "Developer",
+      "score": 36.795,
+      "trends": [],
+      "selected_date": "2026-12-10",
+      "discovery_source": "Homebrew Casks",
+      "default_branch": "master"
+    },
+    {
+      "id": "editorconfig-checker/editorconfig-checker",
+      "slug": "editorconfig-checker",
+      "name": "editorconfig-checker",
+      "description": "A tool to verify that your files are in harmony with your .editorconfig",
+      "stars": 663,
+      "last_release": "2026-09-19T11:47:24Z",
+      "last_push": "2026-12-09T07:47:55Z",
+      "license": "MIT",
+      "assets": [
+        "editorconfig-checker_4.0.2_linux_386.deb",
+        "editorconfig-checker_4.0.2_linux_386.rpm",
+        "editorconfig-checker_4.0.2_linux_amd64.deb",
+        "editorconfig-checker_4.0.2_linux_amd64.rpm",
+        "editorconfig-checker_4.0.2_linux_arm64.deb",
+        "editorconfig-checker_4.0.2_linux_arm64.rpm",
+        "editorconfig-checker_4.0.2_linux_armv6.deb",
+        "editorconfig-checker_4.0.2_linux_armv6.rpm"
+      ],
+      "repo_url": "https://github.com/editorconfig-checker/editorconfig-checker",
+      "release_url": "https://github.com/editorconfig-checker/editorconfig-checker/releases/tag/v4.0.2",
+      "topics": [
+        "clean-code",
+        "cleancode",
+        "code-quality",
+        "codequality",
+        "editorconfig",
+        "editorconfig-checker",
+        "hacktoberfest",
+        "lint",
+        "lintcode",
+        "linter",
+        "linters",
+        "linting"
+      ],
+      "category": "Creative",
+      "score": 35.558,
+      "trends": [],
+      "selected_date": "2026-12-10",
+      "discovery_source": "Scoop",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -5111,7 +5674,15 @@
     "intellij-idea",
     "dev-toolbox",
     "mangodisk",
-    "stunnel"
+    "stunnel",
+    "nordvpn-teams",
+    "nordvpn",
+    "bleachbit-portable",
+    "freenet",
+    "bleachbit-install",
+    "glary-utilities-free",
+    "thiefmd",
+    "gtasks"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -5121,7 +5692,40 @@
     "slackdump": "No verified app logo in publisher README or repository",
     "newt": "No verified app logo in publisher README or repository",
     "netfix": "No verified app logo in publisher README or repository",
-    "patina": "No verified app logo in publisher README or repository"
+    "patina": "No verified app logo in publisher README or repository",
+    "urbackup-client-install": "App name missing in en title",
+    "moonlight-qt": "No verified app logo in publisher README or repository",
+    "vykar": "No verified app logo in publisher README or repository",
+    "imessage-exporter": "No verified app logo in publisher README or repository",
+    "webman-mod": "No verified app logo in publisher README or repository",
+    "urbackup-backend": "No verified app logo in publisher README or repository",
+    "codex": "No verified app logo in publisher README or repository",
+    "officecli": "No verified app logo in publisher README or repository",
+    "vnote": "No verified app logo in publisher README or repository",
+    "gortex": "No verified app logo in publisher README or repository",
+    "pdd": "No verified app logo in publisher README or repository",
+    "diy-layout-creator": "No verified app logo in publisher README or repository",
+    "neomacs": "No verified app logo in publisher README or repository",
+    "sleek": "No verified app logo in publisher README or repository",
+    "kitty": "No verified app logo in publisher README or repository",
+    "windshift": "No verified app logo in publisher README or repository",
+    "rocket-chat-electron": "No verified app logo in publisher README or repository",
+    "agentpet": "No verified app logo in publisher README or repository",
+    "otel-desktop-viewer": "No verified app logo in publisher README or repository",
+    "keep-sorted": "No verified app logo in publisher README or repository",
+    "muxy": "No verified app logo in publisher README or repository",
+    "phosphene": "No verified app logo in publisher README or repository",
+    "velaterm": "No verified app logo in publisher README or repository",
+    "gridea-pro": "No verified app logo in publisher README or repository",
+    "mnemo": "No verified app logo in publisher README or repository",
+    "kiri": "No verified app logo in publisher README or repository",
+    "yapa-2": "No verified app logo in publisher README or repository",
+    "tinta": "No verified app logo in publisher README or repository",
+    "nomo": "No verified app logo in publisher README or repository",
+    "epiq": "No verified app logo in publisher README or repository",
+    "screenrecorder": "No verified app logo in publisher README or repository",
+    "knovum": "No verified app logo in publisher README or repository",
+    "linearmouse": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "rclone": 1,
@@ -5139,14 +5743,55 @@
     "intellij-idea": 1,
     "dev-toolbox": 1,
     "mangodisk": 1,
-    "stunnel": 1
+    "stunnel": 1,
+    "nordvpn-teams": 1,
+    "nordvpn": 1,
+    "bleachbit-portable": 1,
+    "freenet": 1,
+    "bleachbit-install": 1,
+    "urbackup-client-install": 1,
+    "glary-utilities-free": 1,
+    "moonlight-qt": 1,
+    "vykar": 1,
+    "imessage-exporter": 1,
+    "webman-mod": 1,
+    "urbackup-backend": 1,
+    "codex": 1,
+    "officecli": 1,
+    "vnote": 1,
+    "gortex": 1,
+    "pdd": 1,
+    "diy-layout-creator": 1,
+    "neomacs": 1,
+    "sleek": 1,
+    "kitty": 1,
+    "windshift": 1,
+    "rocket-chat-electron": 1,
+    "agentpet": 1,
+    "otel-desktop-viewer": 1,
+    "keep-sorted": 1,
+    "muxy": 1,
+    "phosphene": 1,
+    "velaterm": 1,
+    "gridea-pro": 1,
+    "mnemo": 1,
+    "kiri": 1,
+    "yapa-2": 1,
+    "tinta": 1,
+    "nomo": 1,
+    "epiq": 1,
+    "screenrecorder": 1,
+    "knovum": 1,
+    "linearmouse": 1,
+    "thiefmd": 1,
+    "gtasks": 1
   },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 31,
     "Productivity": 29,
-    "Creative": 41,
+    "Creative": 48,
     "Utilities": 15,
-    "Developer": 42
+    "Developer": 46
   }
 }
