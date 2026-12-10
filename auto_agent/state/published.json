@@ -39585,5 +39585,459 @@
         "limitations": "لا توضح وثائق الناشر تفاصيل توافق الأجهزة بدقة أو تواريخ الإصدارات الأخيرة."
       }
     }
+  },
+  {
+    "id": "Vortrix5/sifty",
+    "slug": "sifty",
+    "name": "sifty",
+    "description": "Windows maintenance CLI + TUI that sifts the junk from the keep. Dry-run by default, Recycle Bin only, undo included.",
+    "stars": 126,
+    "last_release": "2026-12-10T22:19:32Z",
+    "last_push": "2026-12-10T22:29:26Z",
+    "license": "MIT",
+    "assets": [
+      "sifty-setup.exe",
+      "sifty.exe"
+    ],
+    "repo_url": "https://github.com/Vortrix5/sifty",
+    "release_url": "https://github.com/Vortrix5/sifty/releases/tag/v0.11.0",
+    "topics": [
+      "clean",
+      "command-line",
+      "junk-cleaner",
+      "optimize",
+      "productivity",
+      "system-cleaner",
+      "tui",
+      "uninstall",
+      "windows"
+    ],
+    "category": "Productivity",
+    "score": 61.554,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/Vortrix5/sifty/main/docs/logo.png",
+    "copy": {
+      "en": {
+        "title": "sifty Download & Desktop Guide | NEXDO",
+        "meta_description": "Download sifty for Windows to clean junk, analyze disk usage, manage apps, and run developer artifact cleanup safely using dry-run defaults and Recycle Bin.",
+        "keyword": "sifty Windows maintenance tool",
+        "summary": "Sifty is an open-source Windows maintenance command-line interface and terminal user interface utility designed to safely clear system caches, analyze disk storage, and manage startup items. It incorporates safety mechanisms such as dry-run by default, Recycle Bin routing instead of permanent deletion, and audit logging. The tool also targets developer-specific clutter including node modules, git worktrees, and WSL2 virtual disks.",
+        "benefits": "Supports precise undo operations for both cleaned files and system setting modifications. Includes optional local AI integration via Ollama that reviews file metadata locally without inspecting file contents.",
+        "install": "Download sifty-setup.exe or sifty.exe directly from the official GitHub repository releases page. Verify system compatibility for Windows 10 or 11 running Python 3.11 or higher before execution.",
+        "limitations": "Operating system support is strictly limited to Windows 10 and 11. Protected core paths such as C:\\Windows and Program Files are blocked from modification."
+      },
+      "fr": {
+        "title": "sifty Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez sifty pour Windows afin de nettoyer les fichiers inutiles, analyser le stockage et gérer les applications avec des fonctions de sécurité intégrées.",
+        "keyword": "sifty outil maintenance Windows",
+        "summary": "Sifty est un utilitaire open-source de maintenance sous Windows doté d'une interface en ligne de commande et textuelle pour trier les fichiers superflus et analyser l'espace disque. Il intègre des fonctions de sécurité par défaut telles que la simulation à blanc, le renvoi vers la Corbeille et la journalisation des audits. L'application gère également le nettoyage des artefacts de développement comme les modules node et les disques WSL2.",
+        "benefits": "Permet une restauration exacte des fichiers supprimés via la Corbeille ainsi que des modifications de configuration système. Propose un assistant IA local optionnel fonctionnant avec Ollama qui analyse uniquement les métadonnées.",
+        "install": "Téléchargez le fichier sifty-setup.exe ou sifty.exe depuis la page officielle des versions sur le dépôt GitHub. Assurez-vous d'utiliser Windows 10 ou 11 avec Python 3.11 ou supérieur.",
+        "limitations": "La compatibilité est exclusivement réservée aux environnements Windows 10 et 11. Les répertoires système protégés comme C:\\Windows ne peuvent pas être modifiés."
+      },
+      "ar": {
+        "title": "تحميل برنامج sifty ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل sifty لنظام ويندوز لتنظيف المخلفات وإدارة التطبيقات بأمان بفضل وضع المعاينة الافتراضي والتوجيه لسلة المحذوفات.",
+        "keyword": "أداة صيانة ويندوز sifty",
+        "summary": "برنامج sifty هو أداة صيانة مفتوحة المصدر لنظام ويندوز تعتمد على واجهة سطر الأوامر والنص الطرفي لتصفية الملفات غير الضرورية وتحليل مساحة القرص. تتضمن الأداة آليات الأمان الأساسية مثل وضع التشغيل التجريبي الافتراضي وتوجيه الملفات المحذوفة إلى سلة المحذوفات وتوفير سجل للمراجعة. كما تستهدف الأداة إزالة المخلفات البرمجية الخاصة بالمطورين مثل وحدات النرد ومساحات عمل غيت.",
+        "benefits": "تدعم الأداة عمليات التراجع الدقيقة لكل من الملفات المنظفة وتعديلات إعدادات النظام. تتضمن مساعد ذكاء اصطناعي محلي اختياري عبر Ollama يعالج البيانات الوصفية محلياً فقط دون قراءة محتوى الملفات.",
+        "install": "قم بتنزيل ملف sifty-setup.exe أو sifty.exe مباشرة من صفحة الإصدارات الرسمية على مستودع جيثب. تأكد من توافق الجهاز مع نظام التشغيل ويندوز 10 أو 11 وتثبيت بايثون 3.11 أو أحدث قبل التشغيل.",
+        "limitations": "البرنامج مخصص حصرياً لنظامي التشغيل ويندوز 10 و11. يتم رفض تعديل المسارات النظامية المحمية مثل مجلدات ويندوز وملفات البرامج حتى عند محاولة تجاوزها."
+      }
+    }
+  },
+  {
+    "id": "io.github.thetumultuousunicornofdarkness.cpu-x",
+    "slug": "cpu-x",
+    "name": "CPU-X",
+    "description": "Gathers information on CPU, motherboard and more",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0+",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/io.github.thetumultuousunicornofdarkness.cpu-x",
+    "release_url": "https://flathub.org/apps/io.github.thetumultuousunicornofdarkness.cpu-x",
+    "topics": [
+      "System"
+    ],
+    "category": "Creative",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/io/github/thetumultuousunicornofdarkness.cpu-x/f6a679131300dfe4dd995ea7f4b201bc/icons/128x128/io.github.thetumultuousunicornofdarkness.cpu-x.png",
+    "source_readme": "Gathers information on CPU, motherboard and more CPU-X is a Free software that gathers information on CPU, motherboard and more.\n\t\tCPU-X is similar to CPU-Z (Windows), but CPU-X is a Free and Open Source software designed for GNU/Linux; also, it works on *BSD.\n\t\tThis software is written in C++ and built with CMake tool.\n\t\tIt can be used in graphical mode by using GTK or in text-based mode by using NCurses. A dump mode is present from command line.",
+    "copy": {
+      "en": {
+        "title": "CPU-X Download & Desktop Guide | NEXDO",
+        "meta_description": "Download CPU-X safely from Flathub. Gather detailed hardware information on CPU, motherboard, and system components for GNU/Linux and BSD.",
+        "keyword": "CPU-X desktop application",
+        "summary": "CPU-X is a free and open-source software written in C++ that gathers detailed system information regarding the CPU, motherboard, and other hardware components. Designed primarily for GNU/Linux and compatible with BSD systems, it functions similarly to CPU-Z on Windows. Users can operate the program in a graphical user interface using GTK, via a text-based mode using NCurses, or through a command-line dump mode.",
+        "benefits": "Provides multi-interface options including graphical GTK, text-based NCurses, and a command-line dump mode. Operates as free software under the GPL-3.0+ license for GNU/Linux and BSD environments.",
+        "install": "Obtain the Flatpak application package directly from the official Flathub repository catalog. Follow the standard installation process provided on the Flathub page to set up the software on your desktop system.",
+        "limitations": "Requires a compatible GNU/Linux or BSD operating system environment. Specific hardware metric availability may depend on system permissions and component support."
+      },
+      "fr": {
+        "title": "Télécharger CPU-X et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez CPU-X depuis Flathub. Obtenez des informations matérielles détaillées sur le processeur et la carte mère pour GNU/Linux et BSD.",
+        "keyword": "application de bureau CPU-X",
+        "summary": "CPU-X est un logiciel libre et open source écrit en C++ qui collecte des informations détaillées sur le processeur, la carte mère et d'autres composants matériels. Conçu principalement pour GNU/Linux et compatible avec les systèmes BSD, il remplit des fonctions similaires à CPU-Z sur Windows. Les utilisateurs peuvent exploiter le programme via une interface graphique GTK, un mode texte NCurses ou un mode de vidage en ligne de commande.",
+        "benefits": "Offre plusieurs modes d'affichage incluant une interface graphique GTK, un mode texte NCurses et un mode console. Distribué sous licence libre GPL-3.0+ pour les environnements GNU/Linux et BSD.",
+        "install": "Récupérez le paquet d'application Flatpak directement depuis le catalogue officiel du dépôt Flathub. Suivez les instructions d'installation indiquées sur la page Flathub pour déployer l'application sur votre système.",
+        "limitations": "Nécessite un système d'exploitation compatible GNU/Linux ou BSD. La disponibilité de certaines métriques matérielles peut varier selon les permissions du système."
+      },
+      "ar": {
+        "title": "تنزيل برنامج CPU-X ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل CPU-X من Flathub لجمع معلومات تفصيلية عن وحدة المعالجة المركزية واللوحة الأم لأنظمة لينكس وبسد.",
+        "keyword": "تطبيق سطح المكتب CPU-X",
+        "summary": "برنامج CPU-X هو برمجية حرة ومفتوحة المصدر مكتوبة بلغة C++ تقوم بجمع معلومات تفصيلية حول وحدة المعالجة المركزية واللوحة الأم ومكونات الأجهزة الأخرى. تم تصميم التطبيق خصيصاً لأنظمة GNU/Linux مع دعم أنظمة *BSD، وهو يقدم وظائف مشابهة لبرنامج CPU-Z على نظام ويندوز. يمكن تشغيل البرنامج في وضع رسومي باستخدام GTK أو في وضع نصي باستخدام NCurses أو عبر وضع التفريغ من سطر الأوامر.",
+        "benefits": "يوفر خيارات واجهة متعددة تشمل الوضع الرسومي GTK والوضع النصي NCurses ووضع سطر الأوامر. يعمل كبرمجية حرة تحت رخصة GPL-3.0+ لأنظمة لينكس وبسد.",
+        "install": "احصل على حزمة تطبيق Flatpak مباشرة من مستودع Flathub الرسمي. اتبع خطوات التثبيت القياسية الموضحة في صفحة المنصة لتشغيل البرنامج على حاسوبك.",
+        "limitations": "يتطلب بيئة نظام تشغيل متوافقة من نوع GNU/Linux أو BSD. قد تختلف دقة توفر بعض بيانات الأجهزة بحسب أذونات النظام والمكونات."
+      }
+    }
+  },
+  {
+    "id": "org.virt_manager.virt-manager",
+    "slug": "virtual-machine-manager",
+    "name": "Virtual Machine Manager",
+    "description": "Graphically manage KVM, Xen, or LXC via libvirt",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-2.0+",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/org.virt_manager.virt-manager",
+    "release_url": "https://flathub.org/apps/org.virt_manager.virt-manager",
+    "topics": [
+      "System",
+      "Emulator"
+    ],
+    "category": "Developer",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/org/virt_manager/virt-manager/fe6c166e40a6082774ef04fdee83593a/icons/128x128/org.virt_manager.virt-manager.png",
+    "source_readme": "Graphically manage KVM, Xen, or LXC via libvirt Virtual Machine Manager provides a graphical tool for administering virtual machines for KVM,\n      Xen, and LXC. Start, stop, add or remove virtual devices, connect to a graphical or serial console,\n      and see resource usage statistics for existing VMs on local or remote machines. Uses libvirt as\n      the backend management API.",
+    "copy": {
+      "en": {
+        "title": "Virtual Machine Manager Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Virtual Machine Manager for desktop to graphically manage KVM, Xen, or LXC virtual machines locally or remotely using libvirt.",
+        "keyword": "Virtual Machine Manager",
+        "summary": "Virtual Machine Manager provides a graphical interface for administering virtual machines on KVM, Xen, and LXC. It relies on the libvirt backend management API to handle operations such as starting, stopping, and device configuration. Users can monitor resource usage statistics and connect to graphical or serial consoles for local or remote setups.",
+        "benefits": "Provides a centralized graphical interface to manage local and remote virtual machines efficiently. Allows users to view real-time resource usage statistics and access virtual machine consoles directly.",
+        "install": "Obtain the Flatpak application package directly from the official Flathub repository. Follow standard desktop installation procedures associated with your Linux distribution's Flatpak setup.",
+        "limitations": "Requires existing hypervisor infrastructure and libvirt backend support. Release date and specific device compatibility details are not provided by the publisher."
+      },
+      "fr": {
+        "title": "Virtual Machine Manager : Guide de téléchargement | NEXDO",
+        "meta_description": "Téléchargez Virtual Machine Manager pour administrer graphiquement des machines virtuelles KVM, Xen ou LXC via libvirt sur votre bureau.",
+        "keyword": "Virtual Machine Manager",
+        "summary": "Virtual Machine Manager propose un outil graphique pour administrer les machines virtuelles pour KVM, Xen et LXC. Il utilise l'API de gestion libvirt comme base pour démarrer, arrêter et configurer des périphériques virtuels. Les utilisateurs peuvent consulter les statistiques d'utilisation des ressources et se connecter à des consoles graphiques ou série.",
+        "benefits": "Offre une gestion graphique centralisée pour les machines virtuelles locales ou distantes. Permet de surveiller les statistiques d'utilisation des ressources et d'accéder aux consoles.",
+        "install": "Récupérez le paquet d'application Flatpak directement depuis le dépôt officiel Flathub. Suivez la procédure d'installation standard prise en charge par votre environnement de bureau.",
+        "limitations": "Nécessite une infrastructure d'hyperviseur et un support libvirt préexistants. Les dates de publication et les détails de compatibilité matérielle ne sont pas spécifiés."
+      },
+      "ar": {
+        "title": "تنزيل Virtual Machine Manager ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Virtual Machine Manager لإدارة الأجهزة الافتراضية لـ KVM أو Xen أو LXC رسومياً عبر libvirt على جهاز المكتب الخاص بك.",
+        "keyword": "Virtual Machine Manager",
+        "summary": "يوفر Virtual Machine Manager أداة رسومية لإدارة الأجهزة الافتراضية لأنظمة KVM وXen وLXC. تعتمد التطبيق على واجهة برمجة تطبيقات الإدارة الخلفية libvirt لبدء تشغيل الأجهزة الافتراضية أو إيقافها أو تكوينها. ويمكن للمستخدمين الاطلاع على إحصاءات استخدام الموارد والاتصال بوحدات التحكم الرسومية أو التسلسلية للأجهزة المحلية أو البعيدة.",
+        "benefits": "يوفر واجهة رسومية مركزية لإدارة الأجهزة الافتراضية المحلية والبعيدة بكفاءة. يتيح للمستخدمين عرض إحصاءات استخدام الموارد والوصول إلى وحدات التحكم مباشرة.",
+        "install": "احصل على حزمة تطبيق Flatpak مباشرة من مستودع Flathub الرسمي. اتبع إجراءات تثبيت سطح المكتب القياسية المتوافقة مع إعدادات نظام التشغيل لديك.",
+        "limitations": "يتطلب وجود بنية تحتية للمشغل ودعم خلفي لـ libvirt. لم توفر الجهة الناشرة تاريخ الإصدار الأخير أو تفاصيل التوافق المحددة."
+      }
+    }
+  },
+  {
+    "id": "xyz.z3ntu.razergenie",
+    "slug": "razergenie",
+    "name": "RazerGenie",
+    "description": "Configure and control your Razer devices",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/xyz.z3ntu.razergenie",
+    "release_url": "https://flathub.org/apps/xyz.z3ntu.razergenie",
+    "topics": [
+      "Settings",
+      "HardwareSettings",
+      "System"
+    ],
+    "category": "Creative",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/xyz/z3ntu/razergenie/98135d7029825691f1066292bf921b57/icons/128x128/xyz.z3ntu.razergenie.png",
+    "source_readme": "Configure and control your Razer devices Adjust RGB lighting, brightness, DPI, polling rate and more on all of your Razer devices! Supports keyboards, mice, mousemats, headsets, keypads, mug holders, speakers, various docks, etc. Create your own custom lighting with per-key editor! RazerGenie is using OpenRazer for providing control over Razer peripherals. Requires OpenRazer to be installed outside of flatpak via a distribution package.",
+    "copy": {
+      "en": {
+        "title": "RazerGenie Download & Desktop Guide | NEXDO",
+        "meta_description": "Download RazerGenie to configure and control Razer devices on desktop. Read about features, GPL-3.0 licensing, and Flatpak installation steps.",
+        "keyword": "RazerGenie desktop software",
+        "summary": "RazerGenie is a desktop application designed to configure and control Razer peripherals such as keyboards, mice, headsets, and mousemats. It allows users to adjust RGB lighting, brightness, DPI, and polling rate, as well as create custom lighting using a per-key editor. The software relies on the OpenRazer backend to communicate with the hardware.",
+        "benefits": "Enables detailed adjustment of device settings including DPI and polling rates. Features a per-key editor for custom lighting configurations across supported peripherals.",
+        "install": "Obtain the Flatpak application from the official Flathub repository link. Ensure that OpenRazer is installed separately via your system package manager.",
+        "limitations": "Requires OpenRazer to be installed outside of Flatpak using a distribution package. Specific device compatibility depends on underlying OpenRazer support."
+      },
+      "fr": {
+        "title": "Télécharger RazerGenie - Guide de bureau | NEXDO",
+        "meta_description": "Téléchargez RazerGenie pour configurer vos périphériques Razer sur bureau. Découvrez la licence GPL-3.0 et les étapes d'installation Flatpak.",
+        "keyword": "logiciel bureau RazerGenie",
+        "summary": "RazerGenie est une application de bureau conçue pour configurer et contrôler les périphériques Razer tels que les claviers, souris et casques. Elle permet d'ajuster l'éclairage RGB, la luminosité, les DPI et le taux de rafraîchissement, tout en offrant un éditeur par touche. Le programme utilise OpenRazer pour assurer la communication avec le matériel.",
+        "benefits": "Permet un réglage précis des paramètres de périphériques comme les DPI et l'éclairage. Offre un éditeur par touche pour personnaliser les effets lumineux.",
+        "install": "Récupérez l'application Flatpak depuis le dépôt officiel Flathub. Vérifiez qu'OpenRazer est installé séparément via le gestionnaire de paquets de votre distribution.",
+        "limitations": "Nécessite l'installation préalable d'OpenRazer en dehors de Flatpak via un paquet système. La compatibilité dépend du support OpenRazer."
+      },
+      "ar": {
+        "title": "تنزيل RazerGenie ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج RazerGenie للتحكم في أجهزة Razer على سطح المكتب. تعرف على المتطلبات وخطوات تثبيت حزمة Flatpak الرسمية.",
+        "keyword": "برنامج RazerGenie لسطح المكتب",
+        "summary": "RazerGenie هو تطبيق لسطح المكتب يتيح تكوين والتحكم في أجهزة Razer الطرفية مثل لوحات المفاتيح والفئران وسماعات الرأس. يوفر البرنامج إمكانية ضبط إضاءة RGB والسطوع وDPI ومعدل التحديث، إلى جانب محرر للإضاءة المخصصة لكل مفتاح. يعتمد التطبيق على خلفية OpenRazer للتحكم في الأجهزة.",
+        "benefits": "يتيح ضبط إعدادات الأجهزة الطرفية بدقة بما في ذلك مؤشرات DPI ومعدلات الاستجابة. يتضمن محرراً لإضاءة المفاتيح الفردية لتخصيص المؤثرات الضوئية.",
+        "install": "احصل على تطبيق Flatpak من رابط مستودع Flathub الرسمي. تأكد من تثبيت OpenRazer بشكل منفصل عبر حزمة نظام التوزيع الخاص بك.",
+        "limitations": "يتطلب تثبيت OpenRazer خارج بيئة Flatpak باستخدام حزمة التوزيع. توافق الأجهزة يعتمد على دعم OpenRazer الأساسي."
+      }
+    }
+  },
+  {
+    "id": "org.fkoehler.KTailctl",
+    "slug": "ktailctl",
+    "name": "KTailctl",
+    "description": "Manage and monitor Tailscale",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0+",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/org.fkoehler.KTailctl",
+    "release_url": "https://flathub.org/apps/org.fkoehler.KTailctl",
+    "topics": [
+      "System"
+    ],
+    "category": "Developer",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/org/fkoehler/KTailctl/709b22a08f7dd9516f6cca2784959421/icons/128x128/org.fkoehler.KTailctl.png",
+    "source_readme": "Manage and monitor Tailscale KTailctl provides a graphical interface for the Tailscale mesh network with easy access to settings,\n      host information as well as the ability to send/receive files. ⚠️ To get the most out of KTailctl (sending/receiving files, changing Tailscale settings, …)\n      make sure you are the operator tailscale up --operator=$USER !",
+    "copy": {
+      "en": {
+        "title": "KTailctl Download & Desktop Guide | NEXDO",
+        "meta_description": "Download KTailctl desktop software to manage and monitor Tailscale. View host info, change settings, and transfer files securely.",
+        "keyword": "KTailctl desktop download",
+        "summary": "KTailctl provides a graphical interface for the Tailscale mesh network, offering easy access to settings and host information. Users can also send and receive files directly through the application interface. It is distributed as a Flatpak application for compatible Linux desktop environments.",
+        "benefits": "Provides a centralized graphical interface to monitor Tailscale nodes and network status. Enables direct file transfers and configuration changes within the desktop environment.",
+        "install": "Obtain the Flatpak application from the official Flathub repository link provided in the publisher metadata. Ensure your system is configured to support Flatpak installations before proceeding.",
+        "limitations": "Requires the user to be set as the Tailscale operator using the command tailscale up --operator=$USER to access advanced features like settings changes and file transfers."
+      },
+      "fr": {
+        "title": "Télécharger KTailctl | Guide Bureau NEXDO",
+        "meta_description": "Téléchargez le logiciel de bureau KTailctl pour gérer et surveiller Tailscale. Consultez les hôtes et transférez des fichiers.",
+        "keyword": "télécharger KTailctl bureau",
+        "summary": "KTailctl fournit une interface graphique pour le réseau maillé Tailscale, offrant un accès facile aux paramètres et aux informations sur les hôtes. Les utilisateurs peuvent également envoyer et recevoir des fichiers directement via l'interface de l'application. Il est distribué sous forme d'application Flatpak pour les environnements de bureau Linux compatibles.",
+        "benefits": "Offre une interface graphique centralisée pour surveiller les nœuds Tailscale et l'état du réseau. Permet les transferts de fichiers directs et les modifications de configuration.",
+        "install": "Obtenez l'application Flatpak à partir du dépôt officiel Flathub indiqué dans les métadonnées de l'éditeur. Assurez-vous que votre système prend en charge les installations Flatpak avant de continuer.",
+        "limitations": "Exige que l'utilisateur soit défini comme opérateur Tailscale à l'aide de la commande tailscale up --operator=$USER pour accéder aux fonctionnalités avancées."
+      },
+      "ar": {
+        "title": "تحميل KTailctl ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب KTailctl لإدارة ومراقبة Tailscale. عرض معلومات المضيف وتغيير الإعدادات ونقل الملفات.",
+        "keyword": "تنزيل KTailctl سطح المكتب",
+        "summary": "يوفر KTailctl واجهة رسومية لشبكة Tailscale المتداخلة مع سهولة الوصول إلى الإعدادات ومعلومات المضيف والقدرة على إرسال واستقبال الملفات. يتم توزيعه كبرنامج Flatpak لأنظمة سطح المكتب Linux المتوافقة. يعتمد على وجود حزمة Tailscale الأساسية للعمل بشكل صحيح.",
+        "benefits": "يوفر واجهة رسومية مركزية لمراقبة عقد شبكة Tailscale وحالتها. يتيح عمليات نقل الملفات المباشرة وتعديلات الإعدادات داخل بيئة سطح المكتب.",
+        "install": "احصل على تطبيق Flatpak من مستودع Flathub الرسمي المذكور في بيانات الناشر. تأكد من إعداد نظامك لدعم تثبيتات Flatpak قبل المتابعة.",
+        "limitations": "يتطلب تعيين المستخدم كمسؤول لـ Tailscale باستخدام الأمر tailscale up --operator=$USER للوصول إلى الميزات المتقدمة مثل تغيير الإعدادات ونقل الملفات."
+      }
+    }
+  },
+  {
+    "id": "io.github.phase1geo.minder",
+    "slug": "minder",
+    "name": "Minder",
+    "description": "Create, develop and visualize your ideas",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0+",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/io.github.phase1geo.minder",
+    "release_url": "https://flathub.org/apps/io.github.phase1geo.minder",
+    "topics": [
+      "Utility",
+      "Office",
+      "Development"
+    ],
+    "category": "Creative",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/io/github/phase1geo.minder/c906c697145150144421d5e0b424077c/icons/128x128/io.github.phase1geo.minder.png",
+    "source_readme": "Create, develop and visualize your ideas Use the power of mind-mapping to make your ideas come to life. Minder provides a mindmap creation\n      and exploration environment that focuses on a clean interface with smooth animations and rich,\n      expressive elements to help capture and organize your ideas quickly and stay in the your flow. Quickly create visual mind-maps using the keyboard and automatic layout. Choose from many tree layout choices. Support for Markdown formatting. Support for insertion of Unicode characters. Add notes, tasks, images, formulas and tables to your nodes. Add node-to-node connections with optional text and notes. Stylize nodes, callouts, links and connections to add more meaning and improve readability. Save and reuse style settings within and across open mindmaps. Add stickers, tags, callouts and node groups to call out and visibly organize information. Quick search of node and connection titles and notes, including filtering options. Zoom in or enable focus mode to focus on certain ideas or zoom out to see the bigger picture. Enter focus mode to better view and understand portions of the map. Quickly brainstorm ideas with the brainstorming interface and worry about where those ideas\n        belong in the mindmap later. Unlimited undo/redo of any change. Automatically and manual saving supported. Colorized node branches. Open multiple mindmaps with the use of tabs. Built-in and customizable theming. Gorgeous animations. Import from OPML, FreeMind, Freeplane, PlainText/Markdown (formatted), Outliner, Portable\n        Minder, filesystem and XMind formats. Export to CSV, FreeMind, Freeplane, JPEG, BMP, SVG, WebP, Markdown, Mermaid, Mermaid Mindmap,\n        OPML, Org-Mode, Outliner, PDF, PNG, PlainText, filesystem, XMind and yEd formats. Printer support.",
+    "copy": {
+      "en": {
+        "title": "Minder Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Minder desktop software for mind-mapping and idea visualization. Review open-source features, system constraints, and official installation steps.",
+        "keyword": "Minder desktop software",
+        "summary": "Minder is an open-source mind-mapping application designed to help users create, develop, and visualize ideas through a clean interface. It includes automated layouts, keyboard shortcuts, and multiple tree layout options to capture information quickly. Users can enrich nodes with Markdown formatting, images, formulas, tables, tasks, and notes.",
+        "benefits": "Supports extensive import and export options including OPML, FreeMind, PDF, and Markdown formats. Provides advanced organizational features such as node-to-node connections, styling presets, stickers, tags, and a dedicated brainstorming interface.",
+        "install": "Acquire the software package from the official Flathub repository catalog. Install the Flatpak application package on a compatible Linux desktop environment.",
+        "limitations": "Distributed under the GPL-3.0+ license with compatibility restricted to the provided Flatpak asset format. Specific device compatibility benchmarks and system performance metrics are not stated."
+      },
+      "fr": {
+        "title": "Télécharger Minder - Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez le logiciel de bureau Minder pour la cartographie mentale. Consultez les fonctionnalités open source, les contraintes et l'installation.",
+        "keyword": "logiciel de bureau Minder",
+        "summary": "Minder est une application de cartographie mentale open source conçue pour créer, développer et visualiser des idées grâce à une interface épurée. Elle intègre des dispositions automatiques, des raccourcis clavier et plusieurs choix d'arborescence pour organiser l'information. Les utilisateurs peuvent enrichir les nœuds avec du texte Markdown, des images, des formules, des tableaux et des notes.",
+        "benefits": "Prend en charge de nombreux formats d'importation et d'exportation, notamment OPML, FreeMind, PDF et Markdown. Offre des options d'organisation avancées telles que des connexions entre nœuds, des styles personnalisables et une interface de brainstorming.",
+        "install": "Téléchargez le paquet logiciel depuis le catalogue officiel du dépôt Flathub. Installez l'application au format Flatpak sur un environnement de bureau Linux compatible.",
+        "limitations": "Distribué sous licence GPL-3.0+ avec une compatibilité limitée au format de paquet Flatpak fourni. Les métriques de performance et de compatibilité matérielle ne sont pas spécifiées."
+      },
+      "ar": {
+        "title": "تحميل برنامج Minder ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب Minder لإنشاء الخرائط الذهنية وتصور الأفكار. اطلع على ميزات المصدر المفتوح والقيود وخطوات التثبيت الرسمية.",
+        "keyword": "برنامج سطح المكتب Minder",
+        "summary": "ميندر هو تطبيق خرائط ذهنية مفتوح المصدر مصمم لمساعدة المستخدمين على إنشاء وتطوير وتصور أفكارهم من خلال واجهة نظيفة. يوفر تخطيطات تلقائية واختصارات لوحة المفاتيح والعديد من خيارات هيكل الشجرة التقاط المعلومات بسرعة. يمكن للمستخدمين إثراء العقد بتنسيق ماركداون والصور والصيغ والجداول والمهام والملاحظات.",
+        "benefits": "يدعم خيارات استيراد وتصدير واسعة النطاق بما في ذلك تنسيقات OPML و FreeMind و PDF و Markdown. يوفر ميزات تنظيمية متقدمة مثل الاتصالات بين العقد وأنماط التصميم والملصقات وواجهة العصف الذهني المخصصة.",
+        "install": "احصل على حزمة البرامج من كتالوج مستودع Flathub الرسمي. قم بتثبيت حزمة تطبيقات Flatpak على بيئة سطح مكتب لينكس متوافقة.",
+        "limitations": "موزع بموجب ترخيص GPL-3.0+ مع توافق يقتصر على تنسيق حزمة Flatpak المقدمة. لم يتم تحديد مقاييس الأداء المحددة أو توافق الجهاز."
+      }
+    }
+  },
+  {
+    "id": "com.github.Matoking.protontricks",
+    "slug": "protontricks",
+    "name": "Protontricks",
+    "description": "Apps and fixes for Proton games",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/com.github.Matoking.protontricks",
+    "release_url": "https://flathub.org/apps/com.github.Matoking.protontricks",
+    "topics": [
+      "Utility"
+    ],
+    "category": "Developer",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/com/github/Matoking.protontricks/e5996179a6e9b36d68abf900073e284f/icons/128x128/com.github.Matoking.protontricks.png",
+    "source_readme": "Apps and fixes for Proton games Run Winetricks commands for Steam Play/Proton games among other common Wine features, such as\n      launching external Windows executables. This is often useful when a game requires closed-source\n      runtime libraries or applications that are not included with Proton. Note: To access Steam libraries on another drives, you need to grant access to them: flatpak override --user --filesystem=/path/to/other/Steam/Library com.github.Matoking.protontricks",
+    "copy": {
+      "en": {
+        "title": "Protontricks Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Protontricks to run Winetricks commands and apply fixes for Steam Play and Proton games on your desktop. Read installation steps and constraints.",
+        "keyword": "Protontricks",
+        "summary": "Protontricks is a desktop utility designed to run Winetricks commands and apply fixes for Steam Play and Proton games. It enables users to execute common Wine features, such as launching external Windows executables. This is typically required when a game depends on closed-source runtime libraries or applications absent from Proton.",
+        "benefits": "Facilitates running necessary Winetricks commands and external Windows executables for Steam Play games. Helps resolve missing closed-source runtime dependencies required by specific titles.",
+        "install": "Acquire the Flatpak application package from the official Flathub repository. Follow standard repository installation procedures to set up the software on your system.",
+        "limitations": "Access to Steam libraries located on secondary drives requires manual permission configuration using flatpak override commands."
+      },
+      "fr": {
+        "title": "Télécharger Protontricks : Guide de bureau | NEXDO",
+        "meta_description": "Téléchargez Protontricks pour exécuter des commandes Winetricks et des correctifs pour les jeux Proton. Consultez le guide d'installation et les limites.",
+        "keyword": "Protontricks",
+        "summary": "Protontricks est un utilitaire de bureau conçu pour exécuter des commandes Winetricks et appliquer des correctifs pour les jeux Steam Play et Proton. Il permet aux utilisateurs d'exécuter des fonctionnalités Wine courantes, telles que le lancement d'exécutables Windows externes. Cela s'avère souvent utile lorsqu'un jeu nécessite des bibliothèques d'exécution propriétaires absentes de Proton.",
+        "benefits": "Permet d'exécuter des commandes Winetricks et des fichiers exécutables Windows pour les jeux Proton. Aide à intégrer des bibliothèques d'exécution tierces non incluses par défaut dans Proton.",
+        "install": "Obtenez le paquet d'application Flatpak depuis le dépôt officiel Flathub. Installez le logiciel en suivant les procédures standard du gestionnaire.",
+        "limitations": "L'accès aux bibliothèques Steam situées sur d'autres disques nécessite l'attribution manuelle de permissions via la commande flatpak override."
+      },
+      "ar": {
+        "title": "تحميل برنامج Protontricks لسطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Protontricks لتشغيل أوامر Winetricks وإصلاحات ألعاب Proton على جهازك. تعرف على خطوات التثبيت والقيود التقنية.",
+        "keyword": "Protontricks",
+        "summary": "برنامج Protontricks هو أداة لسطح المكتب تهدف إلى تشغيل أوامر Winetricks وتطبيق الإصلاحات لألعاب Steam Play و Proton. يتيح للمستخدمين تنفيذ ميزات Wine الشائعة، مثل تشغيل ملفات تنفيذية خارجية لنظام ويندوز. وغالباً ما تكون هذه الأداة مفيدة عندما تتطلب اللعبة مكتبات وقت تشغيل مغلقة المصدر غير متضمنة مع Proton.",
+        "benefits": "يساعد في تشغيل أوامر Winetricks والملفات التنفيذية الخارجية لألعاب Proton. يتيح التعامل مع متطلبات وقت التشغيل غير المدمجة بشكل افتراضي.",
+        "install": "احصل على حزمة تطبيق Flatpak من مستودع Flathub الرسمي. اتبع إجراءات التثبيت القياسية للمستودع لإتمام الإعداد على نظامك.",
+        "limitations": "يتطلب الوصول إلى مكتبات Steam الموجودة على محركات أقراص أخرى منح الأذونات يدوياً باستخدام أمر flatpak override."
+      }
+    }
+  },
+  {
+    "id": "org.gnome.Calculator",
+    "slug": "calculator",
+    "name": "Calculator",
+    "description": "Perform arithmetic, scientific or financial calculations",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/org.gnome.Calculator",
+    "release_url": "https://flathub.org/apps/org.gnome.Calculator",
+    "topics": [
+      "Utility",
+      "Calculator"
+    ],
+    "category": "Developer",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/org/gnome/Calculator/e38157e4387ef6a0aef6faed3debf861/icons/128x128/org.gnome.Calculator.png",
+    "source_readme": "Perform arithmetic, scientific or financial calculations Calculator is an application that solves mathematical equations.\n      Though it at first appears to be a simple calculator with only basic\n      arithmetic operations, you can switch into Advanced, Financial, or\n      Programming mode to find a surprising set of capabilities. The Advanced calculator supports many operations, including:\n      logarithms, factorials, trigonometric and hyperbolic functions,\n      modulus division, complex numbers, random number generation and prime\n      factorization. Financial mode supports several computations, including periodic interest\n      rate, present and future value, double declining and straight line\n      depreciation, and many others. Programming mode supports calculations using common bases (binary, octal,\n      decimal, and hexadecimal), bitwise operations, two’s complement,\n      character to character code conversion, and more. Conversion mode supports conversions between common units, currencies and\n      number bases.",
+    "copy": {
+      "en": {
+        "title": "Calculator Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Calculator desktop application for Linux. Perform arithmetic, scientific, financial, and programming calculations securely via Flathub.",
+        "keyword": "Calculator desktop application",
+        "summary": "Calculator is a desktop application designed to solve mathematical equations, ranging from basic arithmetic to advanced computations. Users can switch between Advanced, Financial, Programming, and Conversion modes to access specialized calculation tools.",
+        "benefits": "Supports complex mathematical operations, trigonometric functions, and prime factorization in Advanced mode. Includes dedicated modes for financial computations, multi-base programming, and unit conversions.",
+        "install": "Obtain the Flatpak application package directly from the official Flathub repository. Follow the repository guidelines to complete the desktop installation process safely.",
+        "limitations": "Specific release dates, license pricing tiers beyond GPL-3.0-or-later, and hardware compatibility benchmarks are not specified in the publisher data."
+      },
+      "fr": {
+        "title": "Télécharger Calculator : Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez l'application de bureau Calculator sous Linux. Réalisez des calculs arithmétiques, scientifiques, financiers et de programmation via Flathub.",
+        "keyword": "application de bureau Calculator",
+        "summary": "Calculator est une application de bureau conçue pour résoudre des équations mathématiques, allant de l'arithmétique simple aux calculs avancés. Les utilisateurs peuvent basculer entre les modes Avancé, Financier, Programmation et Conversion pour accéder à des outils spécialisés.",
+        "benefits": "Prend en charge les opérations mathématiques complexes, les fonctions trigonométriques et la factorisation en nombres premiers en mode Avancé. Comprend des modes dédiés aux calculs financiers, à la programmation multi-base et aux conversions d'unités.",
+        "install": "Procurez-vous le paquet d'application Flatpak directement depuis le dépôt officiel Flathub. Suivez les instructions du dépôt pour terminer l'installation en toute sécurité.",
+        "limitations": "Les dates de sortie spécifiques, les tarifs de licence au-delà de GPL-3.0-or-later et les repères de compatibilité matérielle ne sont pas précisés."
+      },
+      "ar": {
+        "title": "تنزيل Calculator ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل تطبيق سطح المكتب Calculator لنظام لينكس. قم بإجراء حسابات حسابية وعلمية ومالية وبرمجية بأمان عبر منصة Flathub.",
+        "keyword": "تطبيق سطح المكتب Calculator",
+        "summary": "تطبيق Calculator هو برنامج لسطح المكتب مخصص لحل المعادلات الرياضية، بدءاً من العمليات الحسابية البسيطة وصولاً إلى العمليات المعقدة. يمكن للمستخدمين التبديل بين الوضع المتقدم، والمالي، والبرمجي، ووضع التحويل للوصول إلى أدوات حسابية متخصصة.",
+        "benefits": "يدعم العمليات الرياضية المعقدة والدوال المثلثية وتحليل الأعداد الأولية في الوضع المتقدم. يتضمن أوضاعاً مخصصة للحسابات المالية والبرمجة متعددة الأنظمة وتحويل الوحدات.",
+        "install": "احصل على حزمة تطبيق Flatpak مباشرة من مستودع Flathub الرسمي. اتبع إرشادات المستودع لإكمال عملية التثبيت على سطح المكتب بشكل آمن.",
+        "limitations": "تواريخ الإصدار المحددة، وأسعار التراخيص بخلاف رخصة GPL-3.0-or-later، ومعايير توافق الأجهزة غير متوفرة في بيانات الناشر."
+      }
+    }
   }
 ]
