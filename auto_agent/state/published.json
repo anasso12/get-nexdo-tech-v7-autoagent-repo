@@ -38162,5 +38162,521 @@
         "limitations": "لا توجد تفاصيل محددة حول تاريخ الإصدار الأخير أو مقاييس الأداء في الوثائق المتاحة. تتطلب المزامنة متعددة المستخدمين استضافة صورة Docker على خادم شخصي مستقل."
       }
     }
+  },
+  {
+    "id": "binwiederhier/ntfy",
+    "slug": "ntfy",
+    "name": "ntfy",
+    "description": "Send push notifications to your phone or desktop using PUT/POST",
+    "stars": 36003,
+    "last_release": "2026-12-08T15:50:52Z",
+    "last_push": "2026-12-08T21:42:07Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "ntfy_2.38.4_linux_amd64.deb",
+      "ntfy_2.38.4_linux_amd64.rpm",
+      "ntfy_2.38.4_linux_arm64.deb",
+      "ntfy_2.38.4_linux_arm64.rpm",
+      "ntfy_2.38.4_linux_armv6.deb",
+      "ntfy_2.38.4_linux_armv6.rpm",
+      "ntfy_2.38.4_linux_armv7.deb",
+      "ntfy_2.38.4_linux_armv7.rpm"
+    ],
+    "repo_url": "https://github.com/binwiederhier/ntfy",
+    "release_url": "https://github.com/binwiederhier/ntfy/releases/tag/v2.38.4",
+    "topics": [
+      "curl",
+      "notifications",
+      "ntfy",
+      "ntfysh",
+      "pubsub",
+      "push-notifications",
+      "rest-api"
+    ],
+    "category": "Utilities",
+    "score": 91.976,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "discovery_source": "Scoop",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/binwiederhier/ntfy/main/web/src/img/ntfy.png",
+    "copy": {
+      "en": {
+        "title": "ntfy Download & Desktop Guide | NEXDO",
+        "meta_description": "Download ntfy to send push notifications to your phone or desktop via simple HTTP PUT and POST requests. Explore open-source setup options.",
+        "keyword": "ntfy push notifications desktop",
+        "summary": "ntfy is an HTTP-based publish-subscribe notification service that allows you to send alerts to your phone or desktop using simple PUT and POST requests. The software is open source under the Apache-2.0 license, letting users either access the free version or self-host their own instance. Notifications can be triggered directly from scripts across any computer without requiring mandatory sign-ups.",
+        "benefits": "Enables sending notifications via basic HTTP requests without complex authentication setup. Offers flexibility between using the hosted version or self-hosting an independent instance.",
+        "install": "Obtain the official packages from the verified GitHub repository at https://github.com/binwiederhier/ntfy/releases/tag/v2.38.4. Select the appropriate .deb or .rpm asset matching your Linux architecture for deployment.",
+        "limitations": "Paid plans are offered for the hosted service if you choose not to self-host. An AI has not tested the software or its corresponding assets."
+      },
+      "fr": {
+        "title": "ntfy Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez ntfy pour envoyer des notifications push vers votre téléphone ou bureau via des requêtes HTTP PUT et POST.",
+        "keyword": "ntfy notifications push bureau",
+        "summary": "ntfy est un service de notification basé sur le modèle publish-subscribe HTTP qui permet d'envoyer des alertes vers un téléphone ou un bureau via des requêtes PUT et POST. Le logiciel open source est distribué sous licence Apache-2.0, offrant la possibilité d'utiliser la version gratuite ou d'héberger sa propre instance. Les notifications peuvent être déclenchées par des scripts depuis n'importe quel ordinateur.",
+        "benefits": "Permet d'envoyer des notifications à l'aide de requêtes HTTP simples depuis des scripts. Offre le choix entre l'utilisation du service hébergé ou l'auto-hébergement.",
+        "install": "Récupérez les paquets officiels depuis le dépôt GitHub vérifié à l'adresse https://github.com/binwiederhier/ntfy/releases/tag/v2.38.4. Choisissez l'installateur .deb ou .rpm correspondant à votre architecture Linux.",
+        "limitations": "Des abonnements payants existent pour le service hébergé si vous ne souhaitez pas auto-héberger. Ce logiciel n'a pas été testé par une intelligence artificielle."
+      },
+      "ar": {
+        "title": "ntfy تحميل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل ntfy لإرسال إشعارات دفع إلى هاتفك أو سطح المكتب عبر طلبات PUT و POST البسيطة.",
+        "keyword": "ntfy إشعارات سطح المكتب",
+        "summary": "نظام ntfy هو خدمة إشعارات تعتمد على بروتوكول HTTP وتستخدم نمط الإرسال والاشتراك لإرسال تنبيهات إلى هاتفك أو سطح المكتب باستخدام طلبات PUT وPOST البسيطة. البرنامج مفتوح المصدر تحت رخصة Apache-2.0، مما يتيح للمستخدمين استخدام الإصدار المجاني أو استضافة مثيل خاص بهم. يمكن تشغيل الإشعارات مباشرة من النصوص البرمجية عبر أي جهاز حاسوب.",
+        "benefits": "يتيح إرسال الإشعارات عبر طلبات HTTP الأساسية دون تعقيد. يمنح المرونة بين استخدام الإصدار المتاح أو الاستضافة الذاتية.",
+        "install": "احصل على الحزم الرسمية من مستودع GitHub المتحقق منه عبر الرابط https://github.com/binwiederhier/ntfy/releases/tag/v2.38.4. اختر ملف التثبيت بصيغة .deb أو .rpm الملائم لبنية نظام لينكس لديك.",
+        "limitations": "توفر الجهة المطورّة خطط مدفوعة للخدمة المستضافة إذا لم ترغب في الاستضافة الذاتية. لم يتم اختبار البرنامج بواسطة الذكاء الاصطناعي."
+      }
+    }
+  },
+  {
+    "id": "dbeaver/dbeaver",
+    "slug": "dbeaver",
+    "name": "dbeaver",
+    "description": "Free universal database tool and SQL client",
+    "stars": 52662,
+    "last_release": "2026-11-30T09:46:10Z",
+    "last_push": "2026-12-09T20:33:19Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "dbeaver-ce-26.3.0-linux-aarch64.deb",
+      "dbeaver-ce-26.3.0-linux-aarch64.rpm",
+      "dbeaver-ce-26.3.0-linux-x86_64.deb",
+      "dbeaver-ce-26.3.0-linux-x86_64.rpm",
+      "dbeaver-ce-26.3.0-macos-aarch64.dmg",
+      "dbeaver-ce-26.3.0-macos-x86_64.dmg",
+      "dbeaver-ce-26.3.0-windows-aarch64.exe",
+      "dbeaver-ce-26.3.0-windows-x86_64.exe"
+    ],
+    "repo_url": "https://github.com/dbeaver/dbeaver",
+    "release_url": "https://github.com/dbeaver/dbeaver/releases/tag/26.3.0",
+    "topics": [
+      "ai",
+      "database",
+      "databricks",
+      "db2",
+      "dbeaver",
+      "erd",
+      "gui",
+      "java",
+      "jdbc",
+      "mysql",
+      "nosql",
+      "oracle",
+      "postgresql",
+      "redshift",
+      "snowflake",
+      "sql",
+      "sqlite",
+      "sqlserver"
+    ],
+    "category": "Utilities",
+    "score": 84.358,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "discovery_source": "Scoop",
+    "default_branch": "devel",
+    "logo_url": "https://github.com/dbeaver/dbeaver/wiki/images/dbeaver-icon-64x64.png",
+    "copy": {
+      "en": {
+        "title": "dbeaver Download & Desktop Guide | NEXDO",
+        "meta_description": "Download dbeaver, a free universal database tool and SQL client under Apache-2.0 license. Review desktop installation instructions and system constraints.",
+        "keyword": "dbeaver desktop client",
+        "summary": "DBeaver is a free, multi-platform database tool and SQL client designed for developers, database administrators, and analysts. It provides built-in support for over 350 database drivers using JDBC or ODBC connectors out of the box. The application includes native components for schema editing, data management, SQL execution plans, and entity relationship diagrams.",
+        "benefits": "Users can access a spatial data viewer, handle proxy and SSH tunneling, and manage custom database drivers within a unified interface. It integrates structured tooling for data migration, import, export, and built-in AI assistant features.",
+        "install": "Download the official prebuilt binary matching your operating system architecture from the GitHub releases page or the official website. Run the downloaded installer or extract the archive to launch the application.",
+        "limitations": "The software requires a Java runtime environment to execute properly. Specific performance constraints may depend on the underlying database driver and network connectivity."
+      },
+      "fr": {
+        "title": "Télécharger dbeaver et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez dbeaver, un outil de base de données universel gratuit et client SQL sous licence Apache-2.0. Consultez les instructions d'installation.",
+        "keyword": "dbeaver client de bureau",
+        "summary": "DBeaver est un outil de base de données universel et gratuit ainsi qu'un client SQL destiné aux développeurs, administrateurs et analystes. Il offre une prise en charge native de plus de 350 pilotes de bases de données via des connecteurs JDBC ou ODBC. L'application intègre des composants pour l'édition de schémas, la gestion des données, les plans d'exécution SQL et les diagrammes relationnels.",
+        "benefits": "Les utilisateurs disposent d'un visualiseur de données spatiales, de tunnels SSH et de proxy, ainsi que d'un éditeur de pilotes personnalisés. L'outil intègre également des fonctionnalités d'IA pour interagir avec la structure des données et du code SQL.",
+        "install": "Téléchargez le binaire précompilé officiel correspondant à votre système depuis la page des versions GitHub ou le site officiel. Exécutez l'installateur ou décompressez l'archive pour lancer l'application.",
+        "limitations": "Le logiciel requiert un environnement d'exécution Java pour s'exécuter correctement. Les performances dépendent des pilotes de bases de données utilisés et de la connectivité réseau."
+      },
+      "ar": {
+        "title": "تحميل برنامج dbeaver ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتحميل dbeaver، أداة قواعد بيانات شاملة ومجانية وعميل SQL تحت رخصة Apache-2.0. اطلع على تعليمات التثبيت القياسية.",
+        "keyword": "برنامج dbeaver لسطح المكتب",
+        "summary": "دبيفر هي أداة قواعد بيانات متعددة المنصات ومجانية وعميل SQL مصمم للمطورين ومسؤولي قواعد البيانات والمحللين. توفر دعماً جاهزاً لأكثر من 350 برنامج تشغيل لقواعد البيانات باستخدام موصلات JDBC أو ODBC. يتضمن التطبيق مكونات لتحرير مخططات البيانات، وإدارة البيانات، وخطط تنفيذ SQL، ومخططات الكيانات وال علاقات.",
+        "benefits": "يمكن للمستخدمين الاستفادة من عارض البيانات المكانية، ودعم الأنفاق عبر SSH والوكيل، وإدارة برامج تشغيل قواعد البيانات المخصصة. يدمج التطبيق أيضاً أدوات ذكاء اصطناعي للعمل مع البيانات وهيكل قواعد البيانات.",
+        "install": "قم بتنزيل الملف الثنائي الرسمي الجاهز والمطابق لنظام تشغيلك من صفحة إصدارات جيت هاب أو الموقع الرسمي. قم بتشغيل مثبت البرنامج أو فك الضغط عن الملف الأرشيفي لبدء التشغيل.",
+        "limitations": "يتطلب البرنامج توفر بيئة تشغيل جافا ليعمل بشكل صحيح. قد تعتمد القيود الفنية والأداء على برنامج تشغيل قاعدة البيانات الأساسي واتصال الشبكة."
+      }
+    }
+  },
+  {
+    "id": "concord-net/FlClash",
+    "slug": "flclash",
+    "name": "FlClash",
+    "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
+    "stars": 68442,
+    "last_release": "2026-11-26T08:31:49Z",
+    "last_push": "2026-12-10T02:29:52Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "FlClash-0.9.5-linux-amd64.AppImage",
+      "FlClash-0.9.5-linux-amd64.deb",
+      "FlClash-0.9.5-linux-amd64.rpm",
+      "FlClash-0.9.5-linux-arm64.AppImage",
+      "FlClash-0.9.5-linux-arm64.deb",
+      "FlClash-0.9.5-linux-arm64.rpm",
+      "FlClash-0.9.5-macos-amd64.dmg",
+      "FlClash-0.9.5-macos-arm64.dmg"
+    ],
+    "repo_url": "https://github.com/concord-net/FlClash",
+    "release_url": "https://github.com/concord-net/FlClash/releases/tag/v0.9.5",
+    "topics": [
+      "clash",
+      "clash-meta",
+      "flutter",
+      "hysteria",
+      "multi-platform",
+      "proxy",
+      "v2ray",
+      "vless",
+      "vpn"
+    ],
+    "category": "Security",
+    "score": 80.924,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/concord-net/FlClash/main/assets/images/icon.png",
+    "copy": {
+      "en": {
+        "title": "FlClash Download & Desktop Guide | NEXDO",
+        "meta_description": "Download FlClash open-source proxy client for Linux and macOS. Review installation steps, system requirements, and platform-specific usage instructions.",
+        "keyword": "FlClash desktop proxy client",
+        "summary": "FlClash is an open-source, ad-free multi-platform proxy client built on the ClashMeta core. It provides rule routing, proxy groups, latency testing, system proxy settings, and TUN mode. Users can manage profiles via subscription links or local files, supported by live monitoring views for connections, requests, DNS queries, and logs.",
+        "benefits": "Includes desktop tray menus, global hotkeys, and backup/restore capabilities through WebDAV or local files. Employs a Material You design system with dynamic coloring and adaptive layouts.",
+        "install": "Retrieve the latest release packages from the official GitHub repository or download page. On macOS, follow the manual security prompt bypass instructions or use Homebrew to complete setup.",
+        "limitations": "The application is not notarized on macOS, requiring manual quarantine attribute removal on first launch. Linux desktop environments without native StatusNotifierItem support require the AppIndicator extension for tray icon visibility."
+      },
+      "fr": {
+        "title": "Télécharger FlClash et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez le client proxy open-source FlClash pour Linux et macOS. Consultez les étapes d'installation et les contraintes techniques.",
+        "keyword": "client proxy bureau FlClash",
+        "summary": "FlClash est un client proxy multiplateforme open-source et sans publicité reposant sur le noyau ClashMeta. Il propose le routage par règles, des groupes de proxy, des tests de latence et un mode TUN. L'application permet d'importer des profils de configuration et d'afficher en direct les requêtes, connexions et journaux DNS.",
+        "benefits": "Intègre un menu de barre d'état et des raccourcis clavier globaux sur les systèmes de bureau. Permet la sauvegarde et la restauration de données via WebDAV ou fichier local.",
+        "install": "Récupérez les derniers paquets de publication depuis le dépôt officiel GitHub ou la page de téléchargement dédiée. Sur macOS, contournez l'avertissement de sécurité initial selon la procédure documentée ou via Homebrew.",
+        "limitations": "Le logiciel n'est pas notarié sur macOS, ce qui nécessite une intervention manuelle dans les paramètres de sécurité ou en ligne de commande au premier lancement. Sous Linux, les environnements nécessitent une extension pour afficher l'icône de la barre d'état."
+      },
+      "ar": {
+        "title": "تحميل برنامج FlClash ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل عميل الوكيل المفتوح المصدر FlClash لأنظمة لينكس وماك. تعرف على خطوات التثبيت والمتطلبات القياسية.",
+        "keyword": "برنامج الوكيل FlClash سطح المكتب",
+        "summary": "تطبيق FlClash هو عميل وكيل متعدد المنصات مفتوح المصدر وخالٍ من الإعلانات ومبني على نواة ClashMeta. يوفر توجيه القواعد، ومجموعات الوكيل، واختبارات زمن الوصول، ووضع TUN. يتيح للمستخدمين إدارة ملفات التعريف من روابط الاشتراك أو الملفات مع عرض حي للاتصالات واستعلامات وسجلات نظام أسماء النطاقات.",
+        "benefits": "يتضمن قوائم شريط المهام واختصارات عامة لسطح المكتب مع دعم النسخ الاحتياطي والاستعادة عبر WebDAV أو ملف محلي. يعتمد تصميماً متكيفاً يتناسب مع مختلف الأجهزة.",
+        "install": "احصل على أحدث حزم الإصدارات من مستودع GitHub الرسمي أو صفحة التنزيل المخصصة. على نظام macOS، اتبع تعليمات تجاوز الأقراص غير الموثوقة يويفراً أو استخدم حزم Homebrew للتثبيت.",
+        "limitations": "التطبيق غير معتمد رسمياً على نظام macOS مما يتطلب إجراءً يدوياً لتجاوز قيود الأمان عند الفتح الأول. تتطلب بعض بيئات سطح المكتب في لينكس تثبيت امتداد إضافي لظهور أيقونة شريط المهام بشكل صحيح."
+      }
+    }
+  },
+  {
+    "id": "io.github.bardiakz.Qrypt",
+    "slug": "qrypt",
+    "name": "Qrypt",
+    "description": "Privacy-first text encryption, compression, and obfuscation",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "MIT",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/io.github.bardiakz.Qrypt",
+    "release_url": "https://flathub.org/apps/io.github.bardiakz.Qrypt",
+    "topics": [
+      "Utility",
+      "Security"
+    ],
+    "category": "Security",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/io/github/bardiakz.Qrypt/27d912d654a4ddfa7b6e813edd6b65c9/icons/128x128/io.github.bardiakz.Qrypt.png",
+    "source_readme": "Privacy-first text encryption, compression, and obfuscation Qrypt is a flexible, privacy-first application for manual text encryption, compression, digital\n      signing, and obfuscation. Designed for scenarios where end-to-end encryption is missing, restricted,\n      or unavailable, Qrypt puts full control in the user's hands to exchange messages securely across\n      any communication channel. Key Features: Encryption Methods: AES-GCM (recommended default), AES-CBC, AES-CTR, RSA-OAEP-256, and post-quantum\n        ML-KEM (512, 768, and 1024). Digital Signatures: Post-quantum ML-DSA (Dilithium) and RSASSA-PSS (SHA-256) using Encrypt-then-Sign. Compression Algorithms: GZip, LZ4, Brotli, and Zstandard (Zstd) with decompression bomb protection. Obfuscation Techniques: Natural-language character mapping (EN1/EN2, FA1/FA2), custom QR-shareable\n        profiles, Base64, ROT13, and XOR. Smart Tagging System: Deterministic routing tags with single-tap auto-detection and verification. Key Management: Generate, store, and share RSA, ML-KEM, ML-DSA, and AES keys locally with\n        air-gapped QR sharing.",
+    "copy": {
+      "en": {
+        "title": "Qrypt Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Qrypt desktop software from Flathub for privacy-first text encryption, compression, and obfuscation with support for AES and post-quantum methods.",
+        "keyword": "Qrypt desktop app",
+        "summary": "Qrypt is a privacy-first desktop application designed for manual text encryption, compression, digital signing, and obfuscation. It provides user-controlled security tools for communication channels lacking native end-to-end encryption. The software features algorithms such as AES-GCM, RSA-OAEP-256, and post-quantum ML-KEM.",
+        "benefits": "Supports multiple encryption standards, compression algorithms, and digital signature methods. Includes local key management with air-gapped QR sharing capabilities.",
+        "install": "Obtain the Flatpak application package from the official Flathub repository page. Follow standard desktop environment installation procedures for Flatpak applications.",
+        "limitations": "Requires manual handling of text encryption and key management. Specific release version details and compatibility constraints are not documented."
+      },
+      "fr": {
+        "title": "Télécharger Qrypt | Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez l'application de bureau Qrypt depuis Flathub pour le chiffrement de texte, la compression et l'obfuscation axés sur la confidentialité.",
+        "keyword": "application Qrypt bureau",
+        "summary": "Qrypt est une application de bureau axée sur la confidentialité pour le chiffrement manuel de texte, la compression, la signature numérique et l'obfuscation. Elle offre des outils de sécurité contrôlés par l'utilisateur pour les canaux de communication sans chiffrement de bout en bout natif. Le logiciel intègre des algorithmes tels qu'AES-GCM, RSA-OAEP-256 et ML-KEM post-quantique.",
+        "benefits": "Prend en charge diverses normes de chiffrement, algorithmes de compression et méthodes de signature numérique. Intègre une gestion locale des clés avec partage par QR code hors ligne.",
+        "install": "Téléchargez le paquet d'application Flatpak depuis la page officielle du dépôt Flathub. Procédez à l'installation en suivant les instructions standard de votre environnement pour Flatpak.",
+        "limitations": "Nécessite une gestion manuelle du chiffrement de texte et des clés. Les détails sur les versions spécifiques et les contraintes de compatibilité ne sont pas documentés."
+      },
+      "ar": {
+        "title": "تنزيل Qrypt ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل تطبيق سطح المكتب Qrypt من Flathub لتشفير النصوص وضغوطها وإخفائها مع دعم طرق التشفير المتقدمة.",
+        "keyword": "تطبيق سطح المكتب Qrypt",
+        "summary": "برنامج Qrypt هو تطبيق لسطح المكتب يركز على الخصوصية لتشفير النصوص يدوياً وضغطها والتوقيع الرقمي عليها وإخفائها. يوفر أدوات أمان يتحكم فيها المستخدم لقنوات الاتصال التي تفتقر إلى التشفير من الطرف إلى الطرف. يتضمن البرنامج خوارزميات مثل AES-GCM وRSA-OAEP-256 وML-KEM المقاوم للحوسبة الكمية.",
+        "benefits": "يدعم معايير تشفير متعددة وخوارزميات ضغط وطرق توقيع رقمي. يتيح إدارة المفاتيح محلياً مع إمكانية المشاركة عبر رمز الاستجابة السريعة المعزول.",
+        "install": "احصل على حزمة تطبيق Flatpak من مستودع Flathub الرسمي. اتبع إجراءات التثبيت القياسية لبيئة سطح المكتب لتطبيقات Flatpak.",
+        "limitations": "يتطلب معالجة يدوية لتشفير النصوص وإدارة المفاتيح. تفاصيل إصدارات معينة وقيود التوافق غير موثقة."
+      }
+    }
+  },
+  {
+    "id": "com.jetbrains.IntelliJ-IDEA-Ultimate",
+    "slug": "intellij-idea",
+    "name": "IntelliJ IDEA",
+    "description": "Java and Kotlin IDE with agents",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "LicenseRef-proprietary=https://www.jetbrains.com/legal/docs/toolbox/user/",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/com.jetbrains.IntelliJ-IDEA-Ultimate",
+    "release_url": "https://flathub.org/apps/com.jetbrains.IntelliJ-IDEA-Ultimate",
+    "topics": [
+      "Development",
+      "IDE"
+    ],
+    "category": "Security",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/com/jetbrains/IntelliJ-IDEA-Ultimate/dceae853b17d9bd08dd89b72f10a0d03/icons/128x128/com.jetbrains.IntelliJ-IDEA-Ultimate.png",
+    "source_readme": "Java and Kotlin IDE with agents IntelliJ IDEA is an Integrated Development Environment (IDE) for professional development in\n      Java and Kotlin. It is designed to maximize developer productivity and has a strong focus on privacy\n      and security. It does the routine and repetitive tasks for you by providing clever code completion,\n      static code analysis, and refactorings. It lets you focus on the bright side of software development,\n      making it not only productive but also an enjoyable experience. The development of modern applications involves using multiple languages, tools, frameworks,\n      and technologies. IntelliJ IDEA is designed as an IDE for JVM languages, but numerous plugins can\n      extend it to provide a polyglot experience. Use IntelliJ IDEA to develop applications in the following languages that can be compiled into\n      the JVM bytecode, namely: Java, Kotlin, Scala and Groovy Previously, IntelliJ IDEA was offered as two separate products: IntelliJ IDEA Community Edition\n      and IntelliJ IDEA Ultimate with extended capabilities. Starting with IntelliJ IDEA 2025.3, we're\n      combining these two editions into a single, unified product: IntelliJ IDEA. This change allows\n      all users to access essential functionality without needing to decide between editions. The core\n      functionality of IntelliJ IDEA remains free and now comes with even more features compared to the\n      former Community Edition. Additionally, the new Ultimate subscription gives you access to advanced\n      tooling with a free 30-day trial available for all users when installing IntelliJ IDEA. Afterward,\n      you can choose to subscribe or continue using IntelliJ IDEA for free.",
+    "copy": {
+      "en": {
+        "title": "IntelliJ IDEA Download & Desktop Guide | NEXDO",
+        "meta_description": "Download IntelliJ IDEA Java and Kotlin IDE on desktop. Read official Flatpak source steps, proprietary license details, and system capabilities.",
+        "keyword": "IntelliJ IDEA desktop download",
+        "summary": "IntelliJ IDEA is an integrated development environment tailored for Java and Kotlin development, supporting JVM languages like Scala and Groovy. It features clever code completion, static analysis, refactorings, and plugin support for polyglot application development. The software combines former community and ultimate editions into a unified product with core free functionality and optional subscription tooling.",
+        "benefits": "Automates routine tasks through static analysis and clever code completion to support professional developer workflows. Extends polyglot capabilities via plugins for multiple languages, tools, and frameworks targeting the JVM.",
+        "install": "Acquire the software package as a Flatpak application directly from the official Flathub repository catalog. Complete the setup process following standard desktop package manager procedures linked via the verified release URL.",
+        "limitations": "Operates under a proprietary license model with specific terms detailed in the publisher user agreement. Advanced tooling features require an active subscription after the initial 30-day trial period."
+      },
+      "fr": {
+        "title": "Télécharger IntelliJ IDEA : Guide de bureau | NEXDO",
+        "meta_description": "Téléchargez l'EDI Java et Kotlin IntelliJ IDEA sur bureau. Consultez les étapes Flatpak, la licence propriétaire et les fonctionnalités.",
+        "keyword": "télécharger IntelliJ IDEA bureau",
+        "summary": "IntelliJ IDEA est un environnement de développement intégré pour Java et Kotlin, prenant en charge les langages JVM tels que Scala et Groovy. Il intègre une autocomplétion intelligente, une analyse statique du code et des outils de refactorisation pour les développeurs professionnels. L'application unifie les anciennes éditions communautaire et ultimate en un seul produit proposant des fonctionnalités de base gratuites et des options payantes.",
+        "benefits": "Optimise la productivité des développeurs grâce à l'automatisation des tâches répétitives et à l'analyse de code. Offre une expérience polyglotte extensible via des plugins pour divers langages et frameworks compatibles JVM.",
+        "install": "Obtenez le logiciel en tant qu'application Flatpak directement depuis le catalogue du dépôt officiel Flathub. Suivez la procédure standard de votre gestionnaire de paquets de bureau en vous référant au lien de publication vérifié.",
+        "limitations": "Fonctionne sous une licence propriétaire régie par les conditions d'utilisation de l'éditeur. Les outils avancés nécessitent un abonnement payant après la période d'essai initiale de trente jours."
+      },
+      "ar": {
+        "title": "تحميل IntelliJ IDEA ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل بيئة التطوير IntelliJ IDEA للغتي Java وKotlin. تعرف على خطوات التثبيت عبر Flatpak وترخيص البرمجيات.",
+        "keyword": "تحميل IntelliJ IDEA سطح المكتب",
+        "summary": "برنامج IntelliJ IDEA هو بيئة تطوير متكاملة مخصصة للمحترفين في لغات Java وKotlin وتدعم لغات الجهاز الظاهري لجافا مثل Scala وGroovy. يوفر التطبيق إكمال التعليمات البرمجية الذكي والتحليل الثابت وإعادة الهيكلة لتعزيز إنتاجية المطورين. يجمع الإصدار الموحد الجديد بين الوظائف الأساسية المجانية وإمكانيات الأدوات المتقدمة عبر اشتراك اختيارية.",
+        "benefits": "يقلل المهام الروتينية عبر أدوات التحليل الثابت وإكمال التعليمات البرمجية الذكية لدعم سير عمل المطورين. يدعم تجربة متعددة لغات البرمجة والأطر التقنية من خلال الإضافات البرمجية المتوافقة مع JVM.",
+        "install": "احصل على حزمة البرمجيات كطبيق Flatpak مباشرة من مستودع Flathub الرسمي المعتمد. أكمل خطوات الإعداد باتباع الإجراءات القياسية المتاحة عبر رابط الإصدار الموثق.",
+        "limitations": "يخضع البرنامج لنموذج ترخيص خاص وفقاً لاتفاقية المستخدم الخاصة بالناشر. تتطلب الأدوات المتقدمة اشتراكاً مدفوعاً بعد انتهاء فترة التجربة المجانية المتاحة."
+      }
+    }
+  },
+  {
+    "id": "me.iepure.devtoolbox",
+    "slug": "dev-toolbox",
+    "name": "Dev Toolbox",
+    "description": "Dev tools at your fingertips",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/me.iepure.devtoolbox",
+    "release_url": "https://flathub.org/apps/me.iepure.devtoolbox",
+    "topics": [
+      "Development"
+    ],
+    "category": "Utilities",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/me/iepure/devtoolbox/640a058cc8ec23f49c5b63ac55b669d0/icons/128x128/me.iepure.devtoolbox.png",
+    "source_readme": "Dev tools at your fingertips If you're tired of endlessly looking online for the right tool, or to\n      find again that website of which you don't recall the name just for a quick\n      conversion, this is the right app for you. This is a collection of powerful yet simple-to-use tools\n      to solve the most common daily development problems. Includes: JSON to YAML converter and vice-versa CRON expressions parser GZip compressor and decompressor Formatters for common programming languages Hash generators Regex tester Markdown Previewer Image converters Much more...",
+    "copy": {
+      "en": {
+        "title": "Dev Toolbox Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Dev Toolbox desktop utility for common developer tasks. Access JSON/YAML converters, CRON parsers, and hash generators locally.",
+        "keyword": "Dev Toolbox desktop utility",
+        "summary": "Dev Toolbox is a desktop utility designed to collect common developer tools in one accessible interface. It aims to eliminate the need to search online for quick conversions or forgotten utility websites. The application includes converters, parsers, compressors, formatters, and hash generators for daily programming tasks.",
+        "benefits": "Provides a centralized collection of utilities to solve frequent development problems quickly. Includes specific tools like JSON to YAML converters, CRON expression parsers, GZip compressors, and Markdown previewers.",
+        "install": "Obtain the Flatpak application package from the official Flathub catalog repository. Follow standard Flatpak installation steps to set up the software on your desktop system.",
+        "limitations": "Specific release dates, exact device compatibility details, and the full comprehensive list of included tools are unknown based on current data."
+      },
+      "fr": {
+        "title": "Dev Toolbox Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez l'utilitaire de bureau Dev Toolbox pour les tâches de développement. Convertisseurs, analyseurs CRON et générateurs de hachage.",
+        "keyword": "télécharger Dev Toolbox utilitaire",
+        "summary": "Dev Toolbox est un utilitaire de bureau conçu pour rassembler des outils de développement courants dans une seule interface accessible. L'application vise à éliminer le besoin de chercher en ligne des conversions rapides ou des sites Web oubliés. Elle comprend des convertisseurs, des analyseurs, des compresseurs, des formateurs et des générateurs de hachage pour les tâches de programmation quotidiennes.",
+        "benefits": "Fournit une collection centralisée d'utilitaires pour résoudre rapidement les problèmes de développement fréquents. Intègre des outils spécifiques comme des convertisseurs JSON vers YAML, des analyseurs d'expressions CRON, des compresseurs GZip et des aperçus Markdown.",
+        "install": "Obtenez le paquet d'application Flatpak depuis le catalogue officiel Flathub. Suivez les étapes d'installation standard de Flatpak pour configurer le logiciel sur votre système de bureau.",
+        "limitations": "Les dates de sortie spécifiques, les détails exacts de compatibilité des appareils et la liste complète exhaustive des outils inclus sont inconnus selon les données actuelles."
+      },
+      "ar": {
+        "title": "تحميل Dev Toolbox ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل أداة سطح المكتب Dev Toolbox لمهام المطورين الشائعة. تضمن محولات، ومحللات CRON، ومولدات التجزئة محلياً.",
+        "keyword": "تحميل Dev Toolbox سطح المكتب",
+        "summary": "Dev Toolbox هي أداة مساعدة لسطح المكتب مصممة لجمع أدوات المطورين الشائعة في واجهة واحدة يمكن الوصول إليها. تهدف التطبيق إلى إزالة الحاجة للبحث عبر الإنترنت عن تحويلات سريعة أو مواقع الويب المنسية. يتضمن التطبيق محولات، ومحللات، وضواغط، ومنسقات، ومولدات تجزئة لمهام البرمجة اليومية.",
+        "benefits": "يوفر مجموعة مركزية من الأدوات المساعدة لحل مشكلات التطوير المتكررة بسرعة. يتضمن أدوات محددة مثل محولات JSON إلى YAML، ومحللات تعبيرات CRON، وضواغط GZip، ومعاينات Markdown.",
+        "install": "احصل على حزمة تطبيق Flatpak من مستودع كتالوج Flathub الرسمي. اتبع خطوات تثبيت Flatpak القياسية لإعداد البرنامج على نظام سطح المكتب الخاص بك.",
+        "limitations": "تواريخ الإصدار المحددة، وتفاصيل توافق الأجهزة الدقيقة، والقائمة الكاملة الشاملة للأدوات المضمنة غير معروفة بناءً على البيانات الحالية."
+      }
+    }
+  },
+  {
+    "id": "harry0703/MangoDisk",
+    "slug": "mangodisk",
+    "name": "MangoDisk",
+    "description": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
+    "stars": 6831,
+    "last_release": "2026-12-07T23:13:23Z",
+    "last_push": "2026-12-10T04:37:49Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "MangoDisk-3.0.0-linux-arm64.AppImage",
+      "MangoDisk-3.0.0-linux-arm64.deb",
+      "MangoDisk-3.0.0-linux-x64.AppImage",
+      "MangoDisk-3.0.0-linux-x64.deb",
+      "MangoDisk-3.0.0-macos.dmg",
+      "MangoDisk-3.0.0-windows-cli.exe",
+      "MangoDisk-3.0.0-windows-portable.exe",
+      "MangoDisk-3.0.0-windows.exe"
+    ],
+    "repo_url": "https://github.com/harry0703/MangoDisk",
+    "release_url": "https://github.com/harry0703/MangoDisk/releases/tag/v3.0.0",
+    "topics": [
+      "app-uninstaller",
+      "cache-cleaner",
+      "cross-platform",
+      "desktop-app",
+      "disk-cleaner",
+      "disk-cleanup",
+      "disk-space-analyzer",
+      "duplicate-files",
+      "duplicate-finder",
+      "large-files",
+      "linux",
+      "macos",
+      "rust",
+      "startup-manager",
+      "system-cleaner",
+      "system-optimization",
+      "tauri",
+      "treemap",
+      "uninstaller",
+      "windows"
+    ],
+    "category": "Utilities",
+    "score": 80.064,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/harry0703/MangoDisk/main/public/mangodisk.svg",
+    "copy": {
+      "en": {
+        "title": "MangoDisk Download & Desktop Guide | NEXDO",
+        "meta_description": "Download MangoDisk for macOS, Windows, and Linux. Analyze storage, find duplicates, clear system caches, and manage startup items securely.",
+        "keyword": "MangoDisk desktop utility",
+        "summary": "MangoDisk is an open-source disk cleaner and space analyzer built for macOS, Windows, and Linux systems. It features storage analysis tools such as treemap and sunburst charts, deep cleanup for caches and build artifacts, duplicate file removal, and application uninstallation. Users can also manage startup items, optimize supported applications, and monitor storage changes over time.",
+        "benefits": "Provides detailed storage distribution charts and scan history comparisons to track disk usage changes. Cleans up regenerable caches, developer build artifacts, and exact duplicate files safely.",
+        "install": "Download the appropriate installation asset directly from the official GitHub releases page for your operating system. Follow the standard setup process for your platform to complete the installation.",
+        "limitations": "Removing local AI models means you will need to download them again if you want to use them later. Specific device compatibility benchmarks and external security guarantees are unknown."
+      },
+      "fr": {
+        "title": "MangoDisk Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez MangoDisk pour macOS, Windows et Linux. Analysez le stockage, supprimez les doublons et nettoyez les caches du système.",
+        "keyword": "utilitaire de disque MangoDisk",
+        "summary": "MangoDisk est un nettoyeur de disque et un analyseur d'espace open source conçu pour macOS, Windows et Linux. Il propose des outils d'analyse de stockage avec des graphiques en treemap et sunburst, un nettoyage approfondi des caches, la suppression des fichiers en double et la gestion des applications. Les utilisateurs peuvent également surveiller les modifications de l'espace de stockage et optimiser les applications prises en charge.",
+        "benefits": "Offre des graphiques de distribution du stockage et des comparaisons d'historique de numérisation pour suivre l'utilisation du disque. Permet de supprimer en toute sécurité les caches régénérables et les doublons de fichiers exacts.",
+        "install": "Téléchargez l'installateur approprié directement depuis la page officielle des versions GitHub pour votre système d'exploitation. Suivez la procédure d'installation standard de votre plateforme.",
+        "limitations": "La suppression des modèles d'IA locaux nécessite de les télécharger à nouveau en cas de besoin ultérieur. Les performances exactes et les garanties de sécurité ne sont pas spécifiées."
+      },
+      "ar": {
+        "title": "تنزيل تطبيق MangoDisk ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل MangoDisk لنظام التشغيل macOS وWindows وLinux. تحليل التخزين، العثور على الملفات المكررة، وتنظيف التخزين المؤقت.",
+        "keyword": "أداة القرص MangoDisk",
+        "summary": "MangoDisk هو منظف أقراص مفتوح المصدر ومحلل مساحة مصمم لأنظمة macOS وWindows وLinux. ويتميز بأدوات تحليل التخزين مثل رسوم خرائط الشجرة، والتنظيف العميق للملفات المؤقتة، وإزالة الملفات المكررة، وإلغاء تثبيت التطبيقات. يمكن للمستخدمين أيضًا إدارة عناصر بدء التشغيل ومراقبة تغييرات المساحة بمرور الوقت.",
+        "benefits": "يوفر رسومًا بيانية مفصلة لتوزيع التخزين ومقارنات سجل الفحص لمتابعة استخدام القرص. يتيح تنظيف المخلفات المؤقتة وملفات التطوير والملفات المكررة المتطابقة.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة مباشرة من صفحة إصدارات GitHub الرسمية الخاصة بنظام التشغيل لديك. اتبع خطوات الإعداد القياسية لمنصتك لإكمال التثبيت.",
+        "limitations": "تؤدي إزالة نماذج الذكاء الاصطناعي المحلية إلى الحاجة لتنزيلها مرة أخرى إذا رغبت في استخدامها لاحقًا. القيود التقنية الداملة والتوافق غير محددة بشكل كامل."
+      }
+    }
+  },
+  {
+    "id": "choco:stunnel",
+    "slug": "stunnel",
+    "name": "stunnel",
+    "description": "SSL encryption wrapper between remote client and local (inetd-startable) or remote server. It can be used to add SSL functionality to commonly used inetd daemons like POP2, POP3, and IMAP servers without any changes in the programs' code. It will negotiate an SSL connection using the OpenSSL or SSLe",
+    "stars": 0,
+    "last_release": "2018-03-29",
+    "last_push": "",
+    "license": "https://www.stunnel.org/sdf_copying.html",
+    "assets": [
+      "Chocolatey Windows package"
+    ],
+    "repo_url": "https://www.stunnel.org/",
+    "release_url": "https://community.chocolatey.org/packages/stunnel",
+    "topics": [
+      "encryption"
+    ],
+    "category": "Security",
+    "score": 66,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "source_type": "chocolatey",
+    "discovery_source": "Chocolatey",
+    "logo_url": "https://cdn.rawgit.com/dtgm/chocolatey-packages/347e9c828bcbe16a820ef36b07343b058e27a670/icons/stunnel.png",
+    "source_readme": "SSL encryption wrapper between remote client and local (inetd-startable) or remote server. It can be used to add SSL functionality to commonly used inetd daemons like POP2, POP3, and IMAP servers without any changes in the programs' code. It will negotiate an SSL connection using the OpenSSL or SSLeay libraries. It calls the underlying crypto libraries, so stunnel supports whatever cryptographic algorithms you compiled into your crypto package.  Written in C.\n\n#### Documentation\n* [Features](https://www.stunnel.org/features.html)\n* [Screenshot](https://www.stunnel.org/screenshot.html)\n* [FAQ](http://www.usenix.org.uk/mirrors/stunnel/archive/doc-en/FAQ)\n* [Examples](https://www.stunnel.org/examples.html)\n* [Related docs](https://www.stunnel.org/docs.html)",
+    "copy": {
+      "en": {
+        "title": "stunnel Download & Desktop Guide | NEXDO",
+        "meta_description": "Download stunnel for Windows via Chocolatey to add SSL encryption to remote clients and servers without altering existing daemon code.",
+        "keyword": "stunnel download",
+        "summary": "stunnel functions as an SSL encryption wrapper sitting between a remote client and a local or remote server. It adds TLS and SSL functionality to standard inetd daemons like POP2, POP3, and IMAP servers without requiring modifications to the original program source code. Negotiating secure connections via underlying OpenSSL or SSLeay libraries, the software supports any cryptographic algorithms present in the compiled crypto package.",
+        "benefits": "Enables retrofitting secure SSL capability onto legacy network daemons without source code rewrites. Relies on underlying cryptographic libraries to support flexible cipher selections based on the active build.",
+        "install": "Retrieve the Windows software package from the official community Chocolatey repository. Complete the installation steps provided through the package manager interface.",
+        "limitations": "Requires a compatible underlying crypto package and library compilation to determine supported cryptographic algorithms. The last recorded release dates to March 2018."
+      },
+      "fr": {
+        "title": "Télécharger stunnel Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez stunnel pour Windows via Chocolatey pour ajouter un chiffrement SSL aux clients et serveurs sans modifier le code des démons existants.",
+        "keyword": "stunnel télécharger",
+        "summary": "stunnel agit comme un wrapper de chiffrement SSL positionné entre un client distant et un serveur local ou distant. Il ajoute des fonctionnalités SSL et TLS à des démons réseau courants tels que POP2, POP3 et IMAP sans nécessiter de modifications du code source d'origine. Négociant des connexions sécurisées via des bibliothèques OpenSSL ou SSLeay sous-jacentes, le logiciel prend en charge les algorithmes cryptographiques présents dans le paquet compilé.",
+        "benefits": "Permet d'ajouter une capacité SSL sécurisée à des démons réseau existants sans réécrire le code source. S'appuie sur les bibliothèques cryptographiques sous-jacentes pour prendre en charge divers algorithmes de chiffrement.",
+        "install": "Récupérez le paquet logiciel Windows sur le dépôt communautaire officiel Chocolatey. Suivez les instructions d'installation affichées par le gestionnaire de paquets.",
+        "limitations": "Nécessite un paquet cryptographique sous-jacent compatible et une compilation de bibliothèque pour définir les algorithmes pris en charge. La dernière version enregistrée date de mars 2018."
+      },
+      "ar": {
+        "title": "تحميل stunnel ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج stunnel لنظام ويندوز عبر حزم Chocolatey لإضافة تشفير SSL للعملاء والخوادم دون تعديل شيفرة البرامج الحالية.",
+        "keyword": "تحميل stunnel",
+        "summary": "يعمل برنامج stunnel غلافاً لتشفير SSL بين عميل بعيد وخادم محلي أو بعيد. يضيف وظائف SSL إلى خوادم الشبكة الشائعة مثل POP2 وPOP3 وIMAP دون الحاجة إلى إجراء تغييرات على الشيفرة المصدرية للبرامج. يتولى تفاوض الاتصالات الآمنة باستخدام مكتبات OpenSSL أو SSLeay الأساسية، ويدعم أي خوارزميات تشفير مضمنة في حزمة التشفير المُجمّعة.",
+        "benefits": "يمكن من إضافة قدرات تشفير SSL الآمنة إلى خوادم الشبكة القديمة دون الحاجة لإعادة كتابة شيفرتها المصدرية. يعتمد على مكتبات التشفير الأساسية لدعم خوارزميات مرنة بناءً على الحزمة المُثبتة.",
+        "install": "احصل على حزمة برنامج ويندوز من مستودع Chocolatey المجتمعي الرسمي. أتمم خطوات التثبيت المتاحة عبر واجهة مدير الحزم.",
+        "limitations": "يتطلب وجود حزمة تشفير أساسية متوافقة وتجميع مكتبة لتحديد خوارزميات التشفير المدعومة. يعود تاريخ آخر إصدار مسجل إلى مارس 2018."
+      }
+    }
   }
 ]
