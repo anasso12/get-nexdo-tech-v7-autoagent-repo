@@ -39120,5 +39120,470 @@
         "limitations": "تتطلب تكامل مهام جوجل توفير خدمة حسابات جنوم عبر الإنترنت وتشغيلها على النظام المضيف. القوائم المحلية لا يتم رفعها تلقائيا إلى جوجل وتظل مخزنة محليا."
       }
     }
+  },
+  {
+    "id": "fajarhide/contexere",
+    "slug": "contexere",
+    "name": "contexere",
+    "description": "The one place for the skills, keys and memory of every agent you use. Formerly OMNI.",
+    "stars": 382,
+    "last_release": "2026-12-04T20:30:19Z",
+    "last_push": "2026-12-10T08:29:18Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "contexere-desktop-v0.9.2-aarch64-apple-darwin.dmg",
+      "contexere-desktop-v0.9.2-amd64.deb",
+      "contexere-desktop-v0.9.2-x86_64.AppImage"
+    ],
+    "repo_url": "https://github.com/fajarhide/contexere",
+    "release_url": "https://github.com/fajarhide/contexere/releases/tag/v0.9.2",
+    "topics": [
+      "agentic-ai",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "contexere",
+      "context-compression",
+      "context-distillation",
+      "context-engineering",
+      "cost-reduction",
+      "cursor",
+      "developer-tools",
+      "homebrew",
+      "hooks",
+      "llm",
+      "mcp",
+      "memory",
+      "prompt-caching",
+      "rust",
+      "token-efficiency",
+      "token-optimization"
+    ],
+    "category": "Developer",
+    "score": 61.585,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/fajarhide/contexere/main/media/logo.png",
+    "copy": {
+      "en": {
+        "title": "Contexere Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Contexere for desktop environments. Manage agent skills, memory, and context optimization with Apache-2.0 open-source software.",
+        "keyword": "Contexere desktop",
+        "summary": "Contexere is an open-source Developer tool formerly known as OMNI, designed to manage skills, keys, and memory for AI agents. It functions as a context and token layer that removes noisy tool output, folds previously read files, and redacts credentials before they reach the model. Data is stored locally in your machine directory.",
+        "benefits": "Reduces billing and token usage by stripping out unnecessary progress bars and duplicate file reads. Automatically redacts sensitive tokens and passwords from command outputs before the model processes them.",
+        "install": "Download the software by visiting the official GitHub releases page or repository at https://github.com/fajarhide/contexere. Follow the official repository instructions to complete the installation for your desktop environment.",
+        "limitations": "In Claude Code, a nonzero exit fires a handler that cannot rewrite host output, meaning a credential printed by a failing command may still reach the agent. Upgrading from older versions requires running initialization commands to handle the name transition from OMNI."
+      },
+      "fr": {
+        "title": "Télécharger Contexere | Guide Bureau NEXDO",
+        "meta_description": "Téléchargez Contexere pour le bureau. Gérez le contexte, les compétences et la mémoire des agents IA avec ce logiciel open-source.",
+        "keyword": "Contexere bureau",
+        "summary": "Contexere est un outil de développement open-source, anciennement connu sous le nom d'OMNI, qui gère les compétences, les clés et la mémoire des agents IA. Il sert de couche de contexte et de jetons pour filtrer les sorties d'outils bruyantes et masquer les informations sensibles. Les données sont conservées localement sur votre machine.",
+        "benefits": "Diminue la consommation de jetons en éliminant les barres de progression et les lectures de fichiers en double. Masque automatiquement les mots de passe et les jetons dans les sorties de commandes.",
+        "install": "Téléchargez le logiciel depuis la page officielle des versions GitHub sur https://github.com/fajarhide/contexere. Suivez les instructions du dépôt officiel pour finaliser l'installation sur votre système.",
+        "limitations": "Dans Claude Code, une sortie en erreur non nulle peut empêcher la réécriture de la sortie, exposant potentiellement les identifiants. La mise à jour depuis des versions antérieures nécessite des commandes d'initialisation spécifiques."
+      },
+      "ar": {
+        "title": "تحميل برنامج Contexere للسطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Contexere لإدارة سياق ومهارات وكلاء الذكاء الاصطناعي على سطح المكتب. برنامج مفتوح المصدر برخصة Apache-2.0.",
+        "keyword": "Contexere سطح المكتب",
+        "summary": "كونتيكسير هو أداة للمطورين مفتوحة المصدر كانت تُعرف سابقاً باسم OMNI، وتهدف إلى إدارة المهارات والمفاتيح والذاكرة لوكلاء الذكاء الاصطناعي. يعمل كطبقة سياق ورموز تقلل من مخرجات الأدوات الصاخبة وتقوم بتنقيح بيانات الاعتماد قبل وصولها إلى النموذج. يتم تخزين البيانات محلياً على جهازك.",
+        "benefits": "يقلل استهلاك الرموز عبر إزالة شريط التقدم وقراءات الملفات المكررة غير الضرورية. يقوم تلقائياً بإخفاء كلمات المرور والرموز الحساسة في مخرجات الأوامر قبل معالجتها بواسطة النموذج.",
+        "install": "قم بتنزيل البرنامج من صفحة الإصدارات الرسمية على جيت هاب في https://github.com/fajarhide/contexere. اتبع الإرشادات الموجودة في المستودع الرسمي لإتمام تثبيت البرنامج على بيئة سطح المكتب لديك.",
+        "limitations": "في بيئة Claude Code، قد يؤدي الفشل إلى عدم القدرة على إعادة كتابة المخرجات مما قد يترك بيانات الاعتماد تصل إلى الوكيل. تتطلب الترقية من الإصدارات القديمة تنفيذ أوامر تهيئة للتعامل مع تغيير الاسم من OMNI."
+      }
+    }
+  },
+  {
+    "id": "io.vikunja.Vikunja",
+    "slug": "vikunja",
+    "name": "Vikunja",
+    "description": "The open-source to-do app",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "AGPL-3.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/io.vikunja.Vikunja",
+    "release_url": "https://flathub.org/apps/io.vikunja.Vikunja",
+    "topics": [
+      "Utility"
+    ],
+    "category": "Productivity",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/io/vikunja/Vikunja/6bf5f5f23733c36f975c7ec156be9912/icons/128x128/io.vikunja.Vikunja.png",
+    "source_readme": "The open-source to-do app Think of Vikunja like the notebook you have with all your things to keep track of. But with superpowers. ☑️ Stay organized Organize all of your tasks in projects. Create subprojects organize everything hierarchical and keep related stuff grouped together. 👥 Collaborate with peers Vikunja lets you easily share a project with another user or a whole team! Assignments show who's working on what. 🧩 Use it how you need it You can view your tasks in the classic list view -or in a Gantt Chart, or Table view, or Kanban\n      Board!",
+    "copy": {
+      "en": {
+        "title": "Vikunja Download & Desktop Guide | NEXDO",
+        "meta_description": "Get the open-source productivity app Vikunja for desktop via Flatpak. Organize tasks, collaborate with teams, and view data in lists, Gantt, and Kanban.",
+        "keyword": "Vikunja desktop",
+        "summary": "Vikunja is an open-source productivity application designed to help users track tasks and manage projects on the desktop. It functions like a digital notebook with hierarchical subprojects and multiple view options including lists, Gantt charts, tables, and Kanban boards. Users can also share projects and assign tasks to peers for team collaboration.",
+        "benefits": "Enables hierarchical task organization through projects, subprojects, and multiple viewing layouts. Supports peer collaboration with project sharing and task assignments.",
+        "install": "Acquire the Flatpak application package from the official Flathub repository. Follow the repository instructions to complete the desktop installation.",
+        "limitations": "Requires Flatpak support on the host desktop environment. Release version and specific system requirements are not detailed in the publisher data."
+      },
+      "fr": {
+        "title": "Télécharger Vikunja - Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez l'application de productivité open-source Vikunja pour bureau via Flatpak. Organisez vos tâches et collaborez avec votre équipe.",
+        "keyword": "Vikunja bureau",
+        "summary": "Vikunja est une application de tâches open-source conçue pour organiser les projets de manière hiérarchique avec des sous-projets. Elle propose plusieurs modes d'affichage, notamment des listes, des diagrammes de Gantt, des tableaux et des tableaux Kanban. L'outil permet également de partager des projets et d'attribuer des tâches à des collaborateurs.",
+        "benefits": "Permet de structurer les tâches en projets et sous-projets avec des affichages variés. Facilite le travail d'équipe grâce au partage de projets et aux attributions.",
+        "install": "Obtenez le paquet d'application Flatpak depuis le dépôt officiel Flathub. Suivez les instructions du dépôt pour finaliser l'installation sur le bureau.",
+        "limitations": "Nécessite la prise en charge de Flatpak sur le système. Les versions exactes et les prérequis matériels ne sont pas spécifiés par l'éditeur."
+      },
+      "ar": {
+        "title": "تنزيل تطبيق Vikunja ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل تطبيق المهام مفتوح المصدر Vikunja لسطح المكتب عبر Flatpak. نظّم مهامك وتعاون مع فرق العمل بسهولة.",
+        "keyword": "Vikunja سطح المكتب",
+        "summary": "Vikunja هو تطبيق مهام مفتوح المصدر مصمم لمساعدة المستخدمين على تتبع المهام وإدارة المشاريع هرمياً باستخدام المشاريع الفرعية. يوفر خيارات عرض متعددة تشمل قوائم مهام، ومخططات جانت، والجداول، لوحات كانبان. كما يتيح التطبيق مشاركة المشاريع وتعيين المهام بين أعضاء الفريق للتعاون الفعال.",
+        "benefits": "يسهل تنظيم المهام بشكل هرمي عبر المشاريع الفرعية وتخطيطات عرض متنوعة. يدعم تعاون الأفرقة من خلال مشاركة المشاريع وإسناد المهام.",
+        "install": "احصل على حزمة تطبيق Flatpak من مستودع Flathub الرسمي. اتبع إرشادات المستودع لإتمام عملية التثبيت على سطح المكتب.",
+        "limitations": "يتطلب توفر بيئة Flatpak على نظام التشغيل المستهدف. لم يتم تحديد إصدار التطبيق الأخير ومتطلبات الجهاز في البيانات الرسمية."
+      }
+    }
+  },
+  {
+    "id": "me.dumke.Reinschrift",
+    "slug": "reinschrift",
+    "name": "Reinschrift",
+    "description": "Manage your todos in Markdown",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/me.dumke.Reinschrift",
+    "release_url": "https://flathub.org/apps/me.dumke.Reinschrift",
+    "topics": [
+      "Office"
+    ],
+    "category": "Productivity",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/me/dumke/Reinschrift/739a6da86367e3f3446ee230c26e287e/icons/128x128/me.dumke.Reinschrift.png",
+    "source_readme": "Manage your todos in Markdown Reinschrift combines a native GNOME interface with the simplicity of plain text.\n      Your tasks remain a normal Markdown file – easy to back up, versionable via Git,\n      and editable on any device with your favorite editor. The app syncs the file via Nextcloud/WebDAV, reads changes live, writes directly back,\n      and thus makes classic to-do lists in plain text suitable for everyday use – without\n      proprietary silos. The format remains open, portable, and transparent.",
+    "copy": {
+      "en": {
+        "title": "Reinschrift Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Reinschrift for desktop via Flatpak. Manage todos in Markdown with a GNOME interface, Nextcloud sync, and Git support without proprietary silos.",
+        "keyword": "Reinschrift desktop download",
+        "summary": "Reinschrift is a desktop productivity application that manages to-do lists using plain Markdown files. It pairs a native GNOME interface with direct file editing, allowing task lists to be backed up easily and versioned with Git. The software syncs files via Nextcloud or WebDAV, updating changes live without relying on proprietary storage formats.",
+        "benefits": "Tasks are stored in an open, portable, and transparent text format that can be edited across multiple devices. Live synchronization ensures that external edits are read automatically and written back directly.",
+        "install": "Acquire the software from the verified Flathub repository by obtaining the Flatpak application package. Follow the standard Flatpak installation steps for your Linux desktop environment.",
+        "limitations": "Specific device compatibility outside of Linux Flatpak environments and detailed system requirements are not provided in the publisher documentation."
+      },
+      "fr": {
+        "title": "Télécharger Reinschrift | Guide du Logiciel Bureau | NEXDO",
+        "meta_description": "Téléchargez Reinschrift via Flatpak. Gérez vos tâches en Markdown avec une interface GNOME, synchronisation Nextcloud et gestion Git.",
+        "keyword": "télécharger Reinschrift bureau",
+        "summary": "Reinschrift est une application de productivité de bureau permettant de gérer des listes de tâches au format texte Markdown. Elle associe une interface GNOME native à l'édition directe de fichiers, facilitant ainsi les sauvegardes et le suivi des versions via Git. Le programme synchronise les données via Nextcloud ou WebDAV tout en lisant les modifications en temps réel.",
+        "benefits": "Les listes restent sous forme de fichiers ouverts et portables, évitant ainsi tout système de stockage propriétaire. Les modifications apportées par d'autres éditeurs sont lues et écrites directement par l'application.",
+        "install": "Obtenez l'application depuis le dépôt officiel Flathub sous forme de paquet Flatpak. Installez le logiciel en suivant la procédure standard de votre environnement Linux.",
+        "limitations": "La documentation ne précise pas la compatibilité avec d'autres systèmes d'exploitation ni les exigences matérielles détaillées."
+      },
+      "ar": {
+        "title": "تحميل برنامج Reinschrift | دليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتحميل Reinschrift المخصص لسطح المكتب عبر Flatpak لإدارة المهام باستخدام ملفات Markdown مع مزامنة Nextcloud ودعم Git.",
+        "keyword": "تحميل Reinschrift لسطح المكتب",
+        "summary": "Reinschrift هو تطبيق إنتاجية لسطح المكتب يتيح إدارة قوائم المهام باستخدام ملفات Markdown النصية البسيطة. يجمع التطبيق بين واجهة GNOME الأصلية والتحرير المباشر للملفات، مما يسهل عملية النسخ الاحتياطي وإصدار النسخ عبر Git. يقوم البرنامج بمزامنة الملفات عبر Nextcloud أو WebDAV مع قراءة التغييرات مباشرة دون الاعتماد على أنظمة مغلقة.",
+        "benefits": "تُحفظ المهام بتنسيق نصي مفتوح وقابل للنقل يمكن تحريره عبر أي جهاز باستخدام المحرر المفضل لديك. تضمن المزامنة الحية تحديث التغييرات وقراءتها وكتابتها مباشرة.",
+        "install": "احصل على التطبيق من مستودع Flathub الموثوق باستخدام حزمة تطبيق Flatpak. اتبع خطوات التثبيت القياسية المتاحة لبيئة سطح المكتب لديك.",
+        "limitations": "التوافق مع أنظمة التشغيل الأخرى غير المنصوص عليها ومتطلبات النظام التفصيلية غير متوفرة في وثائق الناشر."
+      }
+    }
+  },
+  {
+    "id": "dev.ensoft.ecode",
+    "slug": "ecode",
+    "name": "ecode",
+    "description": "Lightweight multi-platform code editor designed for modern hardware with a focus on responsiveness and performance",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "MIT",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/dev.ensoft.ecode",
+    "release_url": "https://flathub.org/apps/dev.ensoft.ecode",
+    "topics": [
+      "Utility",
+      "TextEditor"
+    ],
+    "category": "Creative",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/dev/ensoft/ecode/5db9c852304c206eb7ca108db5d541eb/icons/128x128/dev.ensoft.ecode.png",
+    "source_readme": "Lightweight multi-platform code editor designed for modern hardware with a focus on responsiveness and performance ecode is a lightweight multi-platform code editor designed for modern hardware with a focus\n      on responsiveness and performance. It has been developed with the hardware-accelerated eepp GUI,\n      which provides the core technology for the editor. The project comes as the first serious project\n      using the eepp GUI, and it's currently being developed to improve the eepp GUI library as part\n      of one of its main objectives.",
+    "copy": {
+      "en": {
+        "title": "ecode Download & Desktop Guide | NEXDO",
+        "meta_description": "Download ecode desktop software safely using official Flatpak sources. Read about this lightweight multi-platform code editor for modern hardware.",
+        "keyword": "ecode desktop software",
+        "summary": "ecode is a lightweight multi-platform code editor designed for modern hardware with a focus on responsiveness and performance. It is built using the hardware-accelerated eepp GUI, serving as a primary project to develop and improve that library. The software is distributed under the MIT license as a Flatpak application.",
+        "benefits": "Provides a responsive editing environment optimized for modern hardware. Leverages hardware-accelerated eepp GUI technology.",
+        "install": "Acquire the Flatpak application package directly from the official Flathub repository. Install the downloaded package using your system's Flatpak command-line tools or package manager.",
+        "limitations": "Serves as an early serious project for the eepp GUI library, which may impact feature breadth. Specific release version details and device compatibility scopes are not provided by the publisher."
+      },
+      "fr": {
+        "title": "Télécharger ecode et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez le logiciel ecode en toute sécurité via Flatpak. Découvrez cet éditeur de code multiplateforme léger pour le matériel moderne.",
+        "keyword": "logiciel ecode",
+        "summary": "ecode est un éditeur de code multiplateforme léger conçu pour le matériel moderne en mettant l'accent sur la réactivité et les performances. Il est développé avec l'interface graphique eepp accélérée matériellement, servant de projet principal pour améliorer cette bibliothèque. Le logiciel est distribué sous licence MIT sous forme d'application Flatpak.",
+        "benefits": "Fournit un environnement d'édition réactif optimisé pour le matériel moderne. Utilise la technologie d'interface graphique eepp accélérée par matériel.",
+        "install": "Téléchargez le paquet de l'application Flatpak directement depuis le dépôt officiel Flathub. Installez le paquet récupéré à l'aide des outils en ligne de commande ou du gestionnaire de paquets de votre système.",
+        "limitations": "Il s'agit d'un premier projet sérieux pour la bibliothèque eepp GUI, ce qui peut influencer la variété des fonctionnalités. Les détails spécifiques des versions et la compatibilité exacte des appareils ne sont pas fournis."
+      },
+      "ar": {
+        "title": "تحميل برنامج ecode ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب ecode بأمان باستخدام مصادر Flatpak الرسمية. تعرف على محرر الكود خفيف الوزن هذا.",
+        "keyword": "برنامج ecode",
+        "summary": "برنامج ecode هو محرر أكواد خفيف الوزن متعدد المنصات مصمم للعتاد الحديث مع التركيز على سرعة الاستجابة والأداء. تم تطويره باستخدام واجهة المستخدم الرسومية eepp المدعومة بتسريع الأجهزة، ويعد بمثابة مشروع رئيسي لتطوير وتحسين تلك المكتبة. يتم تووزيع البرنامج برخصة MIT كحزمة تطبيق Flatpak.",
+        "benefits": "يوفر بيئة تحرير سجيبة الاستجابة ومتحسنة للعتاد الحديث. يستفيد من تقنية واجهة المستخدم الرسومية eepp المسارعة بالعتاد.",
+        "install": "احصل على حزمة تطبيق Flatpak مباشرة من مستودع Flathub الرسمي. قم بتثبيت الحزمة التي تم تنزيلها باستخدام أدوات سطر الأوامر أو مدير الحزم الخاص بنظامك.",
+        "limitations": "يُعد بمثابة مشروع مبكر جاد لمكتبة واجهة المستخدم eepp، مما قد يؤثر على اتساع الميزات. لم يتم توفير تفاصيل محددة لإصدارات البرنامج أو نطاق توافق الأجهزة من قبل الناشر."
+      }
+    }
+  },
+  {
+    "id": "com.vscodium.codium",
+    "slug": "vscodium",
+    "name": "VSCodium",
+    "description": "Telemetry-less code editing",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "MIT",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/com.vscodium.codium",
+    "release_url": "https://flathub.org/apps/com.vscodium.codium",
+    "topics": [
+      "TextEditor",
+      "Development",
+      "IDE",
+      "Utility"
+    ],
+    "category": "Creative",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/com/vscodium/codium/e0a5c354f394516c7d99300ed5e4fd4a/icons/128x128/com.vscodium.codium.png",
+    "source_readme": "Telemetry-less code editing VSCodium combines the simplicity of a code editor with what developers need for the core edit-build-debug\n      cycle. This is the telemetry-less version of Visual Studio Code, packaged into a Flatpak. This repackaging is not supported by Microsoft. Note: To use certain features in this flatpak version, please see Readme file.",
+    "copy": {
+      "en": {
+        "title": "VSCodium Download & Desktop Guide | NEXDO",
+        "meta_description": "Get VSCodium desktop software for telemetry-less code editing. Read the installation guide, license details, and usage constraints from the official source.",
+        "keyword": "VSCodium desktop app",
+        "summary": "VSCodium is a desktop code editor designed to support the core edit, build, and debug cycle without telemetry. Distributed as a Flatpak application, this release serves as an independent build of Visual Studio Code. It provides a familiar development environment packaged specifically for Linux desktop environments.",
+        "benefits": "Offers a code editing environment without built-in telemetry tracking. Supports the standard core developer workflow including editing, building, and debugging.",
+        "install": "Acquire the Flatpak application package directly from the official Flathub repository link. Follow any supplementary instructions provided in the project Readme file for full feature access.",
+        "limitations": "This repackaging is not supported by Microsoft. Certain features within this Flatpak version may require consulting the project Readme file for proper setup."
+      },
+      "fr": {
+        "title": "Télécharger VSCodium | Guide Bureau NEXDO",
+        "meta_description": "Téléchargez VSCodium pour l'édition de code sans télémétrie. Consultez les étapes d'installation, la licence MIT et les contraintes techniques officielles.",
+        "keyword": "VSCodium application bureau",
+        "summary": "VSCodium est un éditeur de code de bureau conçu pour gérer le cycle de modification, de compilation et de débogage sans télémétrie. Distribué sous forme d'application Flatpak, ce logiciel propose une alternative indépendante à Visual Studio Code. Il offre un environnement de développement adapté aux postes de travail compatibles.",
+        "benefits": "Permet d'éditer du code sans aucun suivi par télémétrie. Prend en charge les tâches fondamentales de développement telles que l'édition et le débogage.",
+        "install": "Téléchargez le paquet d'application Flatpak depuis le dépôt officiel Flathub. Consultez le fichier Lisez-moi du projet pour activer certaines fonctionnalités spécifiques.",
+        "limitations": "Ce reconditionnement logiciel n'est pas pris en charge par Microsoft. L'utilisation de certaines fonctions dans cette version Flatpak nécessite de consulter la documentation."
+      },
+      "ar": {
+        "title": "تحميل برنامج VSCodium | دليل سطح المكتب NEXDO",
+        "meta_description": "قم بتنزيل برنامج VSCodium لتحرير الأكواد بدون تلمس البيانات. اقرأ دليل التثبيت، ونوع الرخصة، والقيود التقنية من المصدر الرسمي المعتمد.",
+        "keyword": "تنزيل برنامج VSCodium",
+        "summary": "فيس كوديوم هو محرر أكواد لسطح المكتب مصمم لدعم دورة التعديل والبناء والتصحيح الأساسية بدون قياس عن بعد. يتم توفير هذا الإصدار كحزمة تطبيق فلاتباك ويعمل كنسخة خالية من التلمس البرمجبي لبرنامج فيجوال ستوديو كود. يوفر بيئة تطوير مألوفة للمستخدمين على أنظمة التشغيل المدعومة.",
+        "benefits": "يوفر بيئة لتحرير الأكواد البرمجية من خلال تجنب تتبع البيانات عن بعد. يدعم دورة العمل البرمجية الأساسية التي تشمل التعديل والبناء والتصحيح.",
+        "install": "احصل على حزمة تطبيق فلاتباك مباشرة من مستودع فلاثب الرسمي. راجع ملف القراءة الخاص بالمشروع للتعرف على كيفية استخدام ميزات معينة في هذه النسخة.",
+        "limitations": "هذه الحزمة المعاد تعبئتها غير مدعومة من قبل شركة مايكروسوفت. يتطلب استخدام بعض الميزات في إصدار فلاتباك هذا الاطلاع على ملف الوثائق المرافق."
+      }
+    }
+  },
+  {
+    "id": "com.brainscanmedia.SafeScript",
+    "slug": "safescript",
+    "name": "SafeScript",
+    "description": "Organize and manage code snippets",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "MIT",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/com.brainscanmedia.SafeScript",
+    "release_url": "https://flathub.org/apps/com.brainscanmedia.SafeScript",
+    "topics": [
+      "Development"
+    ],
+    "category": "Creative",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/com/brainscanmedia/SafeScript/fd7d6dd55c46d542b01fa7b88de7dc55/icons/128x128/com.brainscanmedia.SafeScript.png",
+    "source_readme": "Organize and manage code snippets SafeScript is a fast, clean code snippet manager for developers. Organize your snippets into\n      folders, search instantly, and edit with a built-in syntax-aware code editor. Organize snippets into folders with drag-to-reorder Syntax-aware code editor with line numbers Dark and light mode Instant search across all snippets Notes field for each snippet 100% local storage — all data stays on your device",
+    "copy": {
+      "en": {
+        "title": "SafeScript Download & Desktop Guide | NEXDO",
+        "meta_description": "Download SafeScript for desktop to organize code snippets with 100% local storage. Follow safe steps to get this MIT-licensed Flatpak app.",
+        "keyword": "SafeScript desktop download",
+        "summary": "SafeScript is a desktop code snippet manager designed for developers to organize and edit programming text. It features a built-in syntax-aware editor, instant search capabilities, and customizable folder structures. All user data is kept entirely on the local device via 100% local storage.",
+        "benefits": "Users can structure snippets using folders with drag-to-reorder functionality and switch between dark and light themes. A dedicated notes field and line numbers improve code documentation and review.",
+        "install": "Acquire the Flatpak application package from the official Flathub repository page. Complete the installation by following the standard package setup procedures for your desktop environment.",
+        "limitations": "The publisher documentation does not specify operating system compatibility or hardware prerequisites. Release history details are currently unlisted."
+      },
+      "fr": {
+        "title": "Télécharger SafeScript pour Bureau | NEXDO",
+        "meta_description": "Téléchargez SafeScript sur bureau pour organiser vos extraits de code avec stockage local. Suivez les étapes depuis la source officielle Flathub.",
+        "keyword": "télécharger SafeScript bureau",
+        "summary": "SafeScript est un gestionnaire d'extraits de code pour le bureau permettant de classer et d'éditer des textes de programmation. Il intègre un éditeur conscient de la syntaxe, une recherche instantanée et des options de dossiers avec glisser-déposer. L'ensemble des données est conservé localement sur l'appareil.",
+        "benefits": "L'application prend en charge les modes sombre et clair ainsi qu'un champ de notes dédié pour chaque extrait. La numérotation des lignes et la réorganisation par glisser-déposer facilitent la gestion quotidienne.",
+        "install": "Obtenez le paquet d'application Flatpak depuis le catalogue officiel Flathub. Procédez à l'installation en suivant les directives standard de votre gestionnaire de paquets.",
+        "limitations": "La documentation officielle ne précise pas la compatibilité matérielle ni l'historique des versions. Aucune information n'est fournie sur les prérequis système."
+      },
+      "ar": {
+        "title": "تحميل برنامج SafeScript للデスكتوب | NEXDO",
+        "meta_description": "قم بتنزيل SafeScript المكتبي لتنظيم مقاطع البرمجة مع تخزين محلي كامل. اتبع خطوات التثبيت الآمنة من متجر Flathub الرسمي.",
+        "keyword": "تحميل SafeScript مكتبي",
+        "summary": "برنامج SafeScript هو مدير مقاطع برمجية مكتبي يتيح للمطورين تنظيم وتعديل النصوص البرمجية بسهولة. يتضمن محررًا مدركًا للبنية النحوية، وإمكانية البحث الفوري، وتنظيم المقاطع ضمن مجلدات. يتم تخزين كافة البيانات محلياً بنسبة مئوية كاملة على جهازك.",
+        "benefits": "يوفر البرنامج ميزة السحب والإفلات لإعادة ترتيب المجلدات ودعم الوضعين الداكن والفاتح. كما يتضمن حقل ملاحظات مخصص لكل مقطع برمجي وأرقام الأسطر لتسهيل المراجعة.",
+        "install": "احصل على حزمة تطبيق Flatpak من صفحة مستودع Flathub الرسمي. أكمل عملية التثبيت باتباع خطوات إعداد الحزم القياسية لنظام تشغيلك.",
+        "limitations": "لا توضح مستندات الناشر متطلبات النظام أو توافق الأجهزة بدقة. تاريخ الإصدار الأخير غير متوفر في البيانات الحالية."
+      }
+    }
+  },
+  {
+    "id": "com.google.AndroidStudio",
+    "slug": "android-studio",
+    "name": "Android Studio",
+    "description": "IDE for Android app development",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "LicenseRef-proprietary=https://developer.android.com/studio/terms",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/com.google.AndroidStudio",
+    "release_url": "https://flathub.org/apps/com.google.AndroidStudio",
+    "topics": [
+      "Development",
+      "IDE"
+    ],
+    "category": "Creative",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/com/google/AndroidStudio/4461327087e69fb579ef131edd302fc8/icons/128x128/com.google.AndroidStudio.png",
+    "source_readme": "IDE for Android app development Android Studio is the official Integrated Development Environment (IDE) for Android app development.\n      Based on the powerful code editor and developer tools from IntelliJ IDEA, Android Studio offers\n      even more features that enhance your productivity when building Android apps, such as: A flexible Gradle-based build system A fast and feature-rich emulator A unified environment where you can develop for all Android devices Live Edit to update composables in emulators and physical devices in real time Code templates and GitHub integration to help you build common app features and import sample\n        code Extensive testing tools and frameworks Lint tools to catch performance, usability, version compatibility, and other problems C++ and NDK support Built-in support for Google Cloud Platform, making it easy to integrate Google Cloud Messaging\n        and App Engine If you actively use this package, please star and/or +1 this issue: https://issuetracker.google.com/issues/523371278",
+    "copy": {
+      "en": {
+        "title": "Android Studio Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Android Studio for desktop via Flathub. Read official IDE features, system requirements, and installation steps for developers.",
+        "keyword": "Android Studio desktop download",
+        "summary": "Android Studio is the official integrated development environment for Android application development, built upon IntelliJ IDEA developer tools. It provides a flexible Gradle-based build system, a built-in emulator, live editing capabilities, and comprehensive testing frameworks. Developers can utilize code templates, GitHub integration, lint tools, and C++ or NDK support within a unified environment.",
+        "benefits": "Includes a fast emulator, live editing for composables, and integrated lint tools to catch performance or compatibility issues. Offers built-in Google Cloud Platform support and extensive testing frameworks to streamline application development.",
+        "install": "Acquire the software asset as a Flatpak application from the official Flathub repository link provided in the catalog. Follow standard desktop environment procedures to complete the Flatpak setup on your system.",
+        "limitations": "Specific device compatibility, licensing terms details beyond the proprietary reference, and precise hardware benchmark requirements are not stated in the source."
+      },
+      "fr": {
+        "title": "Télécharger Android Studio | Guide de Bureau NEXDO",
+        "meta_description": "Téléchargez Android Studio pour bureau via Flathub. Consultez les fonctionnalités officielles de l'IDE et les étapes d'installation.",
+        "keyword": "télécharger Android Studio bureau",
+        "summary": "Android Studio est l'environnement de développement intégré officiel pour les applications Android, basé sur les outils d'IntelliJ IDEA. Il propose un système de construction flexible basé sur Gradle, un émulateur rapide ainsi que des outils de test et d'analyse complète. Les développeurs bénéficient d'une intégration GitHub, de modèles de code et d'une prise en charge du C++ et du NDK.",
+        "benefits": "Intègre un émulateur riche en fonctionnalités, l'édition en direct pour les composables et des outils d'analyse pour détecter les problèmes de performance. Fournit un support pour Google Cloud Platform et des outils de test étendus.",
+        "install": "Obtenez l'application sous forme de paquet Flatpak depuis le dépôt officiel Flathub indiqué dans le catalogue. Suivez les instructions de votre gestionnaire de paquets de bureau pour finaliser l'installation.",
+        "limitations": "Les exigences matérielles exactes, les détails complets de la licence propriétaire et la compatibilité précise des appareils ne sont pas spécifiés."
+      },
+      "ar": {
+        "title": "تحميل Android Studio ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Android Studio لسطح المكتب عبر Flathub. اقرأ ميزات بيئة التطوير الرسمية وخطوات التثبيت للمطورين.",
+        "keyword": "تحميل Android Studio لسطح المكتب",
+        "summary": "أندرويد استوديو هو بيئة التطوير المتكاملة الرسمية لتطوير تطبيقات أندرويد، والمبنية على أدوات مطوري IntelliJ IDEA. توفر البيئة نظام بناء مرن يعتمد على Gradle، ومحاكياً سريعاً، وأدوات اختبار وتحليل شاملة للمشكلات. يمكن للمطورين الاستفادة من قوالب الكود، والتكامل مع GitHub، ودعم لغة C++ ومجموعة أدوات تطوير الأصلي NDK.",
+        "benefits": "يشتمل على محاكٍ سريع، وإمكانية التحرير المباشر للمكونات، وأدوات فحص لرصد مشكلات الأداء والتوافق. يوفر دعماً مدمجاً لمنصة سحابة جوجل وإطارات عمل واسعة النطاق لاختبار التطبيقات.",
+        "install": "احصل على أصول البرنامج كحطبيق Flatpak من رابط مستودع Flathub الرسمي الموفر في الكتالوج. اتبع الإجراءات القياسية لبيئة سطح المكتب لإكمال التثبيت.",
+        "limitations": "لم تذكر المصادر تفاصيل توافق الأجهزة بدقة، أو شروط الترخيص التفصيلية بخلاف مرجع الملكية، أو متطلبات الأداء المحددة."
+      }
+    }
+  },
+  {
+    "id": "net.nokyan.Resources",
+    "slug": "resources",
+    "name": "Resources",
+    "description": "Keep an eye on system resources",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/net.nokyan.Resources",
+    "release_url": "https://flathub.org/apps/net.nokyan.Resources",
+    "topics": [
+      "System"
+    ],
+    "category": "Creative",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-10",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/net/nokyan/Resources/26207441617772360b43556d7ac89840/icons/128x128/net.nokyan.Resources.png",
+    "source_readme": "Keep an eye on system resources Resources allows you to check the utilization of your system resources and control your running processes and apps. It’s designed to be user-friendly and feel right at home on a modern desktop by using GNOME’s libadwaita. Resources supports monitoring the following components: CPU Memory GPU Network Interfaces Storage Devices Batteries",
+    "copy": {
+      "en": {
+        "title": "Resources Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Resources for your desktop to monitor CPU, memory, GPU, network, and storage. Read the complete installation and usage guide.",
+        "keyword": "Resources app desktop",
+        "summary": "Resources is a desktop application designed to monitor system utilization and manage running processes and applications. It integrates with modern desktop environments using GNOME libadwaita to provide an interface for tracking system performance. Users can observe CPU, memory, GPU, network interfaces, storage devices, and batteries.",
+        "benefits": "Provides visibility into multiple system hardware components and metrics from a single interface. Allows users to actively control their running processes and applications.",
+        "install": "Obtain the Flatpak application package from the official Flathub repository. Follow the platform instructions provided on the official repository page to complete installation.",
+        "limitations": "Detailed benchmark data, specific hardware compatibility lists, and release dates are not specified in the publisher documentation."
+      },
+      "fr": {
+        "title": "Télécharger Resources et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez l'application Resources pour surveiller le processeur, la mémoire, le GPU et le stockage. Consultez le guide d'installation.",
+        "keyword": "application Resources bureau",
+        "summary": "Resources est une application de bureau conçue pour surveiller l'utilisation des ressources système et contrôler les processus en cours. Elle s'intègre aux environnements modernes grâce à libadwaita de GNOME pour offrir une interface de suivi. L'outil prend en charge la surveillance du processeur, de la mémoire, du GPU, du réseau, du stockage et des batteries.",
+        "benefits": "Permet de surveiller divers composants matériels et métriques système via une interface unifiée. Offre la possibilité de gérer directement les processus et applications actifs.",
+        "install": "Téléchargez le paquet d'application Flatpak depuis le catalogue officiel Flathub. Suivez les instructions indiquées sur la page du dépôt officiel pour installer le logiciel.",
+        "limitations": "Les spécifications sur la compatibilité matérielle détaillée et les dates de sortie ne sont pas mentionnées dans la source."
+      },
+      "ar": {
+        "title": "تحميل برنامج Resources ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل تطبيق Resources لمراقبة وحدة المعالجة المركزية والذاكرة ووحدة معالجة الرسومات والتخزين. اقرأ دليل التثبيت.",
+        "keyword": "تطبيق Resources لسطح المكتب",
+        "summary": "Resources هو تطبيق لسطح المكتب مصمم لمراقبة استخدام موارد النظام والتحكم في العمليات والتطبيقات قيد التشغيل. تم تصميم الواجهة لتتوافق مع بيئات سطح المكتب الحديثة باستخدام مكتبة libadwaita الخاصة بـ GNOME. يدعم التطبيق مراقبة مكونات تشمل المعالجة المركزية، والذاكرة، ووحدة معالجة الرسومات، وشبكات الاتصال، وأجهزة التخزين، والبطاريات.",
+        "benefits": "يوفر إمكانية مراقبة مكونات الأجهزة المقترنة ومؤشرات النظام من واجهة واحدة. يتيح للمستخدمين التحكم الفعال في العمليات والتطبيقات الجارية.",
+        "install": "احصل على حزمة تطبيق Flatpak من مستودع Flathub الرسمي. اتبع خطوات التثبيت الموضحة على صفحة المستودع الرسمي لإتمام العملية.",
+        "limitations": "لا توضح وثائق الناشر تفاصيل توافق الأجهزة بدقة أو تواريخ الإصدارات الأخيرة."
+      }
+    }
   }
 ]
