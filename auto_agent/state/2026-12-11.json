@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 137923,
+      "stars": 137926,
       "last_release": "2026-12-11T05:52:49Z",
-      "last_push": "2026-12-11T06:23:28Z",
+      "last_push": "2026-12-11T07:35:32Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -40,7 +40,7 @@
       "slug": "rclone",
       "name": "rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 61699,
+      "stars": 61700,
       "last_release": "2026-12-09T20:24:19Z",
       "last_push": "2026-12-10T18:08:18Z",
       "license": "MIT",
@@ -90,7 +90,7 @@
       "slug": "officecli",
       "name": "OfficeCLI",
       "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
-      "stars": 33941,
+      "stars": 33942,
       "last_release": "2026-12-07T08:00:12Z",
       "last_push": "2026-12-08T08:29:42Z",
       "license": "Apache-2.0",
@@ -204,9 +204,9 @@
       "slug": "pdd",
       "name": "pdd",
       "description": " Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.",
-      "stars": 1444,
+      "stars": 1446,
       "last_release": "2026-12-10T16:04:32Z",
-      "last_push": "2026-12-11T06:31:56Z",
+      "last_push": "2026-12-11T07:15:12Z",
       "license": "MIT",
       "assets": [
         "pdd-win32-x64.exe"
@@ -227,7 +227,7 @@
         "prompts-template"
       ],
       "category": "Developer",
-      "score": 76.415,
+      "score": 76.422,
       "trends": [],
       "selected_date": "2026-12-11",
       "discovery_source": "GitHub",
@@ -267,7 +267,37 @@
       "trends": [],
       "selected_date": "2026-12-11",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Tanq16/ExpenseOwl/main/assets/logo.png",
+      "copy": {
+        "en": {
+          "title": "ExpenseOwl Download & Desktop Guide | NEXDO",
+          "meta_description": "Download ExpenseOwl for Windows desktop. Access a self-hosted, simple expense tracking utility with a monthly pie-chart visualization.",
+          "keyword": "ExpenseOwl desktop download",
+          "summary": "ExpenseOwl is a self-hosted expense tracking utility designed for single-user home lab environments. It provides a straightforward monthly pie-chart visualization and cashflow showcase without complex budgeting workflows. Users can quickly log expenses and income using only a date, amount, and category.",
+          "benefits": "Offers a clean light and dark interface with recurring transaction support and custom categories. Includes CSV data export and import options along with multi-architecture binary availability for Windows.",
+          "install": "Download the appropriate Windows executable (expenseowl-windows-amd64.exe or expenseowl-windows-arm64.exe) from the official GitHub releases page. Run the binary locally on your system to start the self-hosted tracking server.",
+          "limitations": "The project notes that it is currently undergoing a full functionality rewrite under a separate repository branch. This application is strictly for tracking expenses and does not include advanced budgeting features."
+        },
+        "fr": {
+          "title": "Télécharger ExpenseOwl pour Bureau | NEXDO",
+          "meta_description": "Téléchargez ExpenseOwl pour Windows. Un outil de suivi des dépenses auto-hébergé avec visualisation mensuelle par graphique circulaire.",
+          "keyword": "ExpenseOwl telecharger windows",
+          "summary": "ExpenseOwl est un utilitaire de suivi des dépenses auto-hébergé, conçu principalement pour les environnements de laboratoire domestique à utilisateur unique. Il propose une visualisation mensuelle simple sous forme de graphique circulaire et un aperçu des flux de trésorerie. L'application se concentre exclusivement sur l'enregistrement rapide des dépenses et des revenus.",
+          "benefits": "Dispose d'une interface claire avec des thèmes clairs et sombres, ainsi que de la gestion des transactions récurrentes. Permet l'exportation et l'importation de données au format CSV avec des catégories personnalisables.",
+          "install": "Téléchargez l'exécutable Windows correspondant (expenseowl-windows-amd64.exe ou expenseowl-windows-arm64.exe) depuis la page officielle des versions GitHub. Exécutez le fichier binaire sur votre machine pour lancer le serveur local.",
+          "limitations": "Le projet fait actuellement l'objet d'une réécriture complète de ses fonctionnalités sur une autre branche du dépôt. Cet outil est strictement conçu pour le suivi et ne propose pas de fonctions budgétaires complexes."
+        },
+        "ar": {
+          "title": "تحميل برنامج ExpenseOwl للسطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل ExpenseOwl لنظام ويندوز. أداة ذاتية الاستضافة لتتبع المصروفات مع تصور شهري للتدفقات النقدية والرسوم البيانية.",
+          "keyword": "تحميل ExpenseOwl ويندوز",
+          "summary": "تعتبر أداة ExpenseOwl نظاماً ذاتي الاستضافة لتتبع المصروفات مصمماً للاستخدام الفردي في المختبرات المنزلية. توفر واجهة رسومية بسيطة تتضمن مخططاً دائرياً شهرياً وعرضاً للتدفقات النقدية دون تعقيدات الميزانيات المتقدمة. تركز الأداة على تسجيل المعاملات بسرعة باستخدام التاريخ والمبلغ والفئة فقط.",
+          "benefits": "توفر واجهة مستخدم بأوضاع فاتحة ومداكنة مع دعم المعاملات المتكررة والفئات القابلة للتخصيص. تتضمن ميزات لتصدير واستيراد البيانات بتنسيق CSV مع توفر ملفات ثنائية مخصصة لويندوز.",
+          "install": "قم بتنزيل ملف التنفيذ المناسب لنظام ويندوز (expenseowl-windows-amd64.exe أو expenseowl-windows-arm64.exe) من صفحة الإصدارات الرسمية على جيثب. قم بتشغيل الملف الثنائي محلياً على جهازك لبدء خادم التتبع.",
+          "limitations": "تشير وثائق المشروع إلى أنه يخضع حالياً لإعادة كتابة كاملة للوظائف ضمن فرع منفصل في المستودع. التطبيق مخصص للتتبع فقط ولا يحتوي على ميزات إدارة ميزانية متكاملة."
+        }
+      }
     },
     {
       "id": "docker/docker-credential-helpers",
@@ -331,7 +361,7 @@
       "slug": "netwatch",
       "name": "netwatch",
       "description": "Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.",
-      "stars": 4430,
+      "stars": 4440,
       "last_release": "2026-12-05T22:46:29Z",
       "last_push": "2026-12-11T05:58:51Z",
       "license": "MIT",
@@ -355,7 +385,7 @@
         "tui"
       ],
       "category": "Developer",
-      "score": 74.057,
+      "score": 74.069,
       "trends": [],
       "selected_date": "2026-12-11",
       "discovery_source": "GitHub",
@@ -388,9 +418,9 @@
       "slug": "neomacs",
       "name": "neomacs",
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
-      "stars": 1894,
+      "stars": 1899,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-11T06:05:32Z",
+      "last_push": "2026-12-11T06:36:02Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -420,7 +450,7 @@
         "winit"
       ],
       "category": "Creative",
-      "score": 73.029,
+      "score": 73.042,
       "trends": [],
       "selected_date": "2026-12-11",
       "discovery_source": "GitHub Productivity",
@@ -673,7 +703,7 @@
       "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
       "stars": 36128,
       "last_release": "2026-11-23T06:15:27Z",
-      "last_push": "2026-12-11T04:44:12Z",
+      "last_push": "2026-12-11T06:41:35Z",
       "license": "GPL-3.0",
       "assets": [
         "kitty-0.51.1.dmg"
@@ -695,7 +725,7 @@
         "vt100"
       ],
       "category": "Developer",
-      "score": 69.744,
+      "score": 69.844,
       "trends": [],
       "selected_date": "2026-12-11",
       "discovery_source": "GitHub",
@@ -724,7 +754,7 @@
         "wysiwyg"
       ],
       "category": "Creative",
-      "score": 69.402,
+      "score": 68.202,
       "trends": [],
       "selected_date": "2026-12-11",
       "discovery_source": "GitHub",
@@ -802,9 +832,9 @@
       "slug": "pmg",
       "name": "pmg",
       "description": "PMG protects developers, AI agents from malicious open source packages using proxy, sandbox and SafeDep's threat intelligence feed.",
-      "stars": 571,
+      "stars": 570,
       "last_release": "2026-12-08T07:43:52Z",
-      "last_push": "2026-12-11T06:19:10Z",
+      "last_push": "2026-12-11T07:03:23Z",
       "license": "Apache-2.0",
       "assets": [
         "pmg_Windows_x86_64.msi"
@@ -822,7 +852,7 @@
         "supply-chain-security"
       ],
       "category": "Security",
-      "score": 69.18,
+      "score": 69.17,
       "trends": [],
       "selected_date": "2026-12-11",
       "discovery_source": "GitHub",
@@ -852,7 +882,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/org/gnome/font-viewer/388b0b0297e7199e8bf79d73cb5a575e/icons/128x128/org.gnome.font-viewer.png",
-      "source_readme": "View fonts on your system Fonts shows you the fonts installed on your computer for your use as\n      thumbnails.\n      Selecting any thumbnails shows the full view of how the font would look under\n      various sizes. Fonts also supports installing new font files downloaded in the .ttf\n      and other formats.\n      Fonts may be installed only for your use or made available to all users on the computer."
+      "source_readme": "View fonts on your system Fonts shows you the fonts installed on your computer for your use as\n      thumbnails.\n      Selecting any thumbnails shows the full view of how the font would look under\n      various sizes. Fonts also supports installing new font files downloaded in the .ttf\n      and other formats.\n      Fonts may be installed only for your use or made available to all users on the computer.",
+      "copy": {
+        "en": {
+          "title": "Fonts Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Fonts to view system typefaces as thumbnails, preview sizes, and install new .ttf font files locally or globally via Flathub.",
+          "keyword": "Fonts desktop utility",
+          "summary": "Fonts is a desktop utility designed to display the typefaces currently installed on your computer as visual thumbnails. Users can select any thumbnail to inspect how the font renders across various text sizes. Additionally, the application provides functionality to install new font files, supporting formats such as .ttf.",
+          "benefits": "Allows you to preview font rendering at different sizes before use. Supports installing downloaded font files for individual user access or system-wide availability.",
+          "install": "Acquire the software package as a Flatpak application directly from the official Flathub repository. Follow the repository instructions to complete the setup on your desktop system.",
+          "limitations": "Only handles font viewing and installation tasks based on the provided publisher details. Exact system requirements and the full list of supported file formats beyond .ttf are not specified."
+        },
+        "fr": {
+          "title": "Télécharger Fonts : Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Fonts pour afficher les polices du système sous forme de vignettes, tester les tailles et installer de nouveaux fichiers .ttf.",
+          "keyword": "utilitaire de police Fonts",
+          "summary": "Fonts est un utilitaire de bureau conçu pour afficher les polices installées sur votre ordinateur sous forme de vignettes visuelles. La sélection d'une vignette permet d'afficher un aperçu complet du rendu de la police à différentes tailles. L'application prend également en charge l'installation de nouveaux fichiers de polices, notamment au format .ttf.",
+          "benefits": "Permet de prévisualiser le rendu des polices à différentes tailles avant utilisation. Prend en charge l'installation de fichiers de polices pour un usage personnel ou pour tous les utilisateurs.",
+          "install": "Obtenez le progiciel en tant qu'application Flatpak directement depuis le dépôt officiel Flathub. Suivez les instructions du dépôt pour terminer l'installation sur votre système de bureau.",
+          "limitations": "Se limite aux tâches de visualisation et d'installation de polices selon les données fournies. La liste complète des formats de fichiers pris en charge en dehors du format .ttf n'est pas spécifiée."
+        },
+        "ar": {
+          "title": "تنزيل برنامج Fonts ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Fonts لعرض الخطوط المثبتة كصور مصغرة، معاينة الأحجام، وتثبيت ملفات خطوط جديدة بصيغة .ttf عبر مستودع Flathub الرسمي.",
+          "keyword": "أداة الخطوط Fonts",
+          "summary": "Fonts هي أداة لسطح المكتب مصممة لعرض الخطوط المثبتة على جهاز الكمبيوتر الخاص بك في شكل صور مصغرة. يتيح تحديد أي صورة مصغرة معاينة كاملة لشكل الخط بأحجام مختلفة. تدعم الأداة أيضًا تثبيت ملفات خطوط جديدة تم تنزيلها بصيغة .ttf وتنسيقات أخرى.",
+          "benefits": "يتيح لك معاينة مظهر الخط بأحجام مختلفة قبل الاستخدام. يدعم تثبيت ملفات الخطوط لاستخدامك الشخصي أو إتاحتها لجميع مستخدمي الجهاز.",
+          "install": "احصل على حزمة البرامج كدالة تطبيق Flatpak مباشرة من مستودع Flathub الرسمي. اتبع إرشادات المستودع لإكمال التثبيت على نظام سطح المكتب لديك.",
+          "limitations": "يقتصر على مهام عرض الخطوط وتثبيتها بناءً على التفاصيل الواردة. متطلبات النظام الدقيقة وقائمة التنسيقات المدعومة بخلاف .ttf غير توضيحية."
+        }
+      }
     },
     {
       "id": "Ceceliaee/patina",
@@ -968,7 +1027,36 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://cdn.jsdelivr.net/gh/chocolatey-community/chocolatey-packages@a09d7c32df1ac4b8028df11d2b2b5196b8de2435/icons/peazip.svg",
-      "source_readme": "A cross-platform file archiver and file manager utility.\n\nThe program supports over 150 archive formats including 7Z, ACE, ARC, ARJ, BZ2, CAB, DMG, GZ, ISO, LHA, PAQ, PEA, RAR, TAR, UDF, WIM, ZIP, ZIPX...\n\n## Features\n\nFeatures of PeaZip includes extract, create and convert multiple archives at once, create self-extracting archives, split/join, encrypted password manager, strong encryption with two factor authentication, secure deletion, find duplicate files, calculate hashes, manage graphic files (rotate, crop, resize, convert)."
+      "source_readme": "A cross-platform file archiver and file manager utility.\n\nThe program supports over 150 archive formats including 7Z, ACE, ARC, ARJ, BZ2, CAB, DMG, GZ, ISO, LHA, PAQ, PEA, RAR, TAR, UDF, WIM, ZIP, ZIPX...\n\n## Features\n\nFeatures of PeaZip includes extract, create and convert multiple archives at once, create self-extracting archives, split/join, encrypted password manager, strong encryption with two factor authentication, secure deletion, find duplicate files, calculate hashes, manage graphic files (rotate, crop, resize, convert).",
+      "copy": {
+        "en": {
+          "title": "PeaZip (Install) Download & Desktop Guide | NEXDO",
+          "meta_description": "Download PeaZip (Install) using the official Chocolatey package. Manage archives, encrypt files, and convert over 150 formats securely.",
+          "keyword": "PeaZip install desktop software",
+          "summary": "PeaZip is a cross-platform file archiver and file manager utility that supports creating, extracting, and converting over 150 archive formats, including 7Z, RAR, TAR, and ZIP. The desktop software includes advanced functions such as an encrypted password manager, secure file deletion, hash calculation, and batch processing capabilities.",
+          "benefits": "Users can handle multiple archives simultaneously and perform operations like splitting, joining, and strong encryption with two-factor authentication. The utility also allows basic management of graphic files and finding duplicate files directly on the desktop.",
+          "install": "Retrieve the PeaZip (Install) package from the official Chocolatey community repository. Execute the package installation command through your local Windows package manager configuration.",
+          "limitations": "Specific device compatibility details beyond the Chocolatey Windows package asset are unknown. License terms and pricing models require review directly via the official publisher link."
+        },
+        "fr": {
+          "title": "Télécharger PeaZip (Install) et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez PeaZip (Install) via le dépôt officiel Chocolatey. Gérez les archives, chiffrequand les fichiers et convertissez plus de 150 formats.",
+          "keyword": "télécharger PeaZip install Windows",
+          "summary": "PeaZip est un utilitaire d'archivage et de gestion de fichiers multiplateforme qui permet de créer, d'extraire et de convertir plus de 150 formats d'archives, notamment 7Z, RAR, TAR et ZIP. Le logiciel de bureau intègre des fonctions avancées telles qu'un gestionnaire de mots de passe chiffré, la suppression sécurisée de fichiers et le traitement par lots.",
+          "benefits": "Les utilisateurs peuvent traiter plusieurs archives en même temps et effectuer des opérations de chiffrement fort avec authentification à deux facteurs. L'utilitaire offre également des outils pour calculer des empreintes de hachage et gérer des fichiers graphiques.",
+          "install": "Obtenez le paquet PeaZip (Install) depuis le dépôt communautaire officiel Chocolatey. Exécutez l'installation du paquet via votre gestionnaire de paquets Windows local.",
+          "limitations": "Les détails précis sur la compatibilité des appareils au-delà du paquet Windows Chocolatey ne sont pas spécifiés. Les conditions de licence exactes doivent être consultées sur le site de l'éditeur."
+        },
+        "ar": {
+          "title": "تحميل برنامج PeaZip (Install) ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل PeaZip (Install) عبر مستودع Chocolatey الرسمي. إدارة الأرشيف وتشفير الملفات ودعم أكثر من 150 صيغة.",
+          "keyword": "تحميل برنامج PeaZip install",
+          "summary": "بي زيب (PeaZip) هو أداة لإدارة الملفات وأرشفعتها تدعم إنشاء واستخراج وتحويل أكثر من 150 صيغة أرشيفية تشمل 7Z و RAR و TAR و ZIP. يتضمن البرنامج ميزات متقدمة مثل مدير كلمات المرور المشفر، الحذف الآمن للملفات، حساب التجزئة، ومعالجة الملفات دفعة واحدة.",
+          "benefits": "يمكن للمستخدمين التعامل مع عدة ملفات أرشيفية في وقت واحد وإجراء عمليات التشفير القوي مع المصادقة الثنائية. توفر الأداة أيضاً إمكانية البحث عن الملفات المكررة وإدارة الصور الأساسية مباشرة.",
+          "install": "احصل على حزمة تثبيت PeaZip من مستودع مجتمع Chocolatey الرسمي. قم بتنفيذ عملية تثبيت الحزمة عبر إعداد مدير حزم ويندوز المحلي.",
+          "limitations": "تفاصيل توافق الأجهزة المحددة بخلاف حزمة ويندوز عبر Chocolatey غير معروفة. يجب مراجعة شروط الترخيص مباشرة من خلال رابط الناشر الرسمي."
+        }
+      }
     },
     {
       "id": "choco:PandaFreeAntivirus",
@@ -994,15 +1082,44 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://cdn.jsdelivr.net/gh/chtof/chocolatey-packages/manual/pandafreeantivirus/pandafreeantivirus.png",
-      "source_readme": "## Secure\n**100% virus detection ratio*** with minimal device impact.\nStay protected at all times with free, up-to-the-minute updates.\n\n_* AV-Comparatives. Real-World Protection Test, July 2017. [www.av-comparatives.org]_\n\n## Easy\n**Install and forget:** Forget about product updates and complicated settings.\nSimply install the product and enjoy your digital life worry free.\n\n## Light\nAll the wotk is done **from the cloud.* You won't notice it's there! (but it is)\nAnd with no need to store files or perform daily updates!\n\n![screenshot](https://cdn.jsdelivr.net/gh/chtof/chocolatey-packages/manual/pandafreeantivirus/screenshot.png)"
+      "source_readme": "## Secure\n**100% virus detection ratio*** with minimal device impact.\nStay protected at all times with free, up-to-the-minute updates.\n\n_* AV-Comparatives. Real-World Protection Test, July 2017. [www.av-comparatives.org]_\n\n## Easy\n**Install and forget:** Forget about product updates and complicated settings.\nSimply install the product and enjoy your digital life worry free.\n\n## Light\nAll the wotk is done **from the cloud.* You won't notice it's there! (but it is)\nAnd with no need to store files or perform daily updates!\n\n![screenshot](https://cdn.jsdelivr.net/gh/chtof/chocolatey-packages/manual/pandafreeantivirus/screenshot.png)",
+      "copy": {
+        "en": {
+          "title": "Panda Free Antivirus Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Panda Free Antivirus via Chocolatey. Review cloud-based virus detection claims from July 2017, system requirements, and installation steps.",
+          "keyword": "Panda Free Antivirus download",
+          "summary": "Panda Free Antivirus is a desktop security application designed to protect Windows computers using cloud-based processing. According to publisher documentation citing a July 2017 AV-Comparatives test, it achieved a 100 percent virus detection ratio with minimal device impact. The software aims to reduce local storage demands by shifting workloads to the cloud.",
+          "benefits": "Cloud-based processing minimizes local file storage needs and daily manual updates. Users receive continuous background updates without managing complex configuration settings.",
+          "install": "Retrieve the application package from the official Chocolatey repository at community.chocolatey.org/packages/PandaFreeAntivirus. Execute the package installation command to set up the software on your compatible Windows system.",
+          "limitations": "Detection ratio claims are based on a specific test from July 2017 and may not reflect current performance. The last recorded release date in the available data is June 2020."
+        },
+        "fr": {
+          "title": "Télécharger Panda Free Antivirus : Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez Panda Free Antivirus via Chocolatey. Consultez les données de détection basées sur le cloud, les étapes d'installation et les limites.",
+          "keyword": "télécharger Panda Free Antivirus",
+          "summary": "Panda Free Antivirus est une application de sécurité de bureau conçue pour protéger les ordinateurs Windows grâce à un traitement basé sur le cloud. Selon la documentation de l'éditeur citant un test AV-Comparatives de juillet 2017, il a atteint un taux de détection de virus de 100 pour cent avec un impact minime sur l'appareil. Le logiciel vise à réduire les exigences de stockage local en déportant les charges de travail vers le cloud.",
+          "benefits": "Le traitement dans le cloud minimise les besoins de stockage de fichiers locaux et les mises à jour manuelles quotidiennes. Les utilisateurs bénéficient de mises à jour en arrière-plan sans avoir à gérer de paramètres complexes.",
+          "install": "Récupérez le paquet de l'application depuis le dépôt officiel Chocolatey sur community.chocolatey.org/packages/PandaFreeAntivirus. Exécutez la commande d'installation du paquet pour configurer le logiciel sur votre système Windows compatible.",
+          "limitations": "Les affirmations concernant le taux de détection reposent sur un test datant de juillet 2017 et peuvent ne pas refléter les performances actuelles. La dernière date de publication enregistrée dans les données disponibles est juin 2020."
+        },
+        "ar": {
+          "title": "تحميل Panda Free Antivirus دليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج Panda Free Antivirus عبر مستودع Chocolatey. مراجعة بيانات اكتشاف الفيروسات السحابية، خطوات التثبيت، والقيود.",
+          "keyword": "تحميل Panda Free Antivirus",
+          "summary": "Panda Free Antivirus هو تطبيق حماية لسطح المكتب مصمم لحماية أجهزة ويندوز باستخدام المعالجة السحابية. وفقاً لوثائق الناشر التي تشير إلى اختبار AV-Comparatives في يوليو 2017، فقد حقق معدل اكتشاف للفيروسات بنسبة 100 بالمائة مع الحد الأدنى من التأثير على الجهاز. يهدف البرنامج إلى تقليل متطلبات التخزين المحلي عن طريق نقل مهام العمل إلى السحابة.",
+          "benefits": "تقلل المعالجة السحابية من احتياجات تخزين الملفات محلياً والتحديثات اليومية اليدوية. يتلقى المستخدمون تحديثات مستمرة في الخلفية دون الحاجة إلى إدارة إعدادات معقدة.",
+          "install": "احصل على حزمة التطبيق من مستودع Chocolatey الرسمي على community.chocolatey.org/packages/PandaFreeAntivirus. قم بتنفيذ أمر تثبيت الحزمة لإعداد البرنامج على نظام ويندوز المتوافق لديك.",
+          "limitations": "تستند ادعاءات معدل الاكتشاف إلى اختبار محدد من يوليو 2017 وقد لا تعكس الأداء الحالي. تاريخ الإصدار الأخير المسجل في البيانات المتاحة هو يونيو 2020."
+        }
+      }
     },
     {
       "id": "choco:avastfreeantivirus",
       "slug": "avast-free-antivirus-install",
       "name": "Avast Free Antivirus (Install)",
-      "description": "Free antivirus software from Avast.\n\n**NOTE:** This package can take upwards of 10 minutes to complete the install (depending on your computer specs and internet bandwidth).\n**NOTE:** The uninstall for this package **is not silent**.\n\n**NOTE**: This is an automatically updated package. If you find i",
+      "description": "Free antivirus software from Avast.\n\n## Notes\n\n- The software and package do not support Server operating systems.\n- The vendor releases one installer and if they update it, the checksum changes and it then becomes invalid for any existing packages. Until the next version is released, please use the",
       "stars": 0,
-      "last_release": "2021-07-28",
+      "last_release": "2025-08-20",
       "last_push": "",
       "license": "https://www.avast.com/eula-avast-consumer-products",
       "assets": [
@@ -1020,7 +1137,7 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://cdn.jsdelivr.net/gh/pauby/ChocoPackages@6cf2f9f5/icons/avastfreeantivirus.png",
-      "source_readme": "Free antivirus software from Avast.\n\n**NOTE:** This package can take upwards of 10 minutes to complete the install (depending on your computer specs and internet bandwidth).\n**NOTE:** The uninstall for this package **is not silent**.\n\n**NOTE**: This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly."
+      "source_readme": "Free antivirus software from Avast.\n\n## Notes\n\n- The software and package do not support Server operating systems.\n- The vendor releases one installer and if they update it, the checksum changes and it then becomes invalid for any existing packages. Until the next version is released, please use the `--ignore-checksums` switch with Chocolatey CLI.\n- This package can take upwards of 10 minutes to complete the install (depending on your computer specs, internet bandwidth etc.).\n- The uninstall for this package **is not silent**.\n- This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly."
     },
     {
       "id": "kde:itinerary",
@@ -1047,7 +1164,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.itinerary.svg",
-      "source_readme": "KDE Itinerary is a digital travel assistant that protects your privacy. It makes collecting all the information about your travel inside a single application easy and straightforward. KDE Itinerary is available for Plasma Mobile and Android. Store all the information about your reservations in Itinerary. This includes QR-codes, check-in times, arrivial times, real-time delays, seat reservations, coach layout, and more. Itinerary supports train, bus and flight bookings, as well as hotel, restaurant, event and rental car reservations. Traveling in a group? Not a problem, Itinerary supports multi-traveler bookings. Itinerary automatically extracts booking data from various input formats. It's all performed locally on your device and your data is not sent to any remote servers. This works best when using KMail to extract tickets from your email and then KDE Connect to transfer tickets to your phone. This also works great with Nextcloud Mail and DavDroid to sync your tickets from Nextcloud. Aside from finding reservations automatically in your email, Itinerary lets you add train trips manually to your journey, find alternative connections if your train is cancelled, or, for some providers, import your train trip directly from your reservation number. Powered by OpenStreetMap, the indoor map at train stations or airports can be a life saver. Use Itinerary to locate your platform, and, if you have seat reservation and the train layout is available, it can even show you exactly which platform section is best for you. The indoor map also shows you which shops and restaurants are currently open, which elevator is broken (yet again!), where the toilets are and where the correct exit is. It is rare that a train or bus departs or arrives on time. Itinerary keeps you updated when delays are announced. On supported train and long distance buses, Itinerary will also use the onboard APIs to fetch the current live status of the vehicle and keep you updated on your current position and any announcements. We improved the usability of Itinerary on phones by making common actions available on a bottom navigation bar which makes it easy to switch to your passes and your current trip. The main timeline was redesigned and now entries can be expanded inline to show the intermediate stops and ongoing delays and disruptions. Speaking of events, it is now possible to manually add and edit entries and to share entire trips or single reservations to your phone via KDE Connect. The indoor map in Itinerary now lists all amenities in the building or area you are currently looking at. This helps with things like finding a place to grab a coffee in a big train station, or searching for a place to get food in the vicinity of your hotel. This feature is powered by OpenStreetMap, works without the need to connect to the internet and no search terms ever leave your device. When viewing a trip details, in addition to being able to consult the list of stops, it can look at a map of the trip. KDE Itinerary nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/itinerary-nightly/org.kde.itinerary.flatpakref"
+      "source_readme": "KDE Itinerary is a digital travel assistant that protects your privacy. It makes collecting all the information about your travel inside a single application easy and straightforward. KDE Itinerary is available for Plasma Mobile and Android. Store all the information about your reservations in Itinerary. This includes QR-codes, check-in times, arrivial times, real-time delays, seat reservations, coach layout, and more. Itinerary supports train, bus and flight bookings, as well as hotel, restaurant, event and rental car reservations. Traveling in a group? Not a problem, Itinerary supports multi-traveler bookings. Itinerary automatically extracts booking data from various input formats. It's all performed locally on your device and your data is not sent to any remote servers. This works best when using KMail to extract tickets from your email and then KDE Connect to transfer tickets to your phone. This also works great with Nextcloud Mail and DavDroid to sync your tickets from Nextcloud. Aside from finding reservations automatically in your email, Itinerary lets you add train trips manually to your journey, find alternative connections if your train is cancelled, or, for some providers, import your train trip directly from your reservation number. Powered by OpenStreetMap, the indoor map at train stations or airports can be a life saver. Use Itinerary to locate your platform, and, if you have seat reservation and the train layout is available, it can even show you exactly which platform section is best for you. The indoor map also shows you which shops and restaurants are currently open, which elevator is broken (yet again!), where the toilets are and where the correct exit is. It is rare that a train or bus departs or arrives on time. Itinerary keeps you updated when delays are announced. On supported train and long distance buses, Itinerary will also use the onboard APIs to fetch the current live status of the vehicle and keep you updated on your current position and any announcements. We improved the usability of Itinerary on phones by making common actions available on a bottom navigation bar which makes it easy to switch to your passes and your current trip. The main timeline was redesigned and now entries can be expanded inline to show the intermediate stops and ongoing delays and disruptions. Speaking of events, it is now possible to manually add and edit entries and to share entire trips or single reservations to your phone via KDE Connect. The indoor map in Itinerary now lists all amenities in the building or area you are currently looking at. This helps with things like finding a place to grab a coffee in a big train station, or searching for a place to get food in the vicinity of your hotel. This feature is powered by OpenStreetMap, works without the need to connect to the internet and no search terms ever leave your device. When viewing a trip details, in addition to being able to consult the list of stops, it can look at a map of the trip. KDE Itinerary nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/itinerary-nightly/org.kde.itinerary.flatpakref",
+      "copy": {
+        "en": {
+          "title": "KDE Itinerary Download & Desktop Guide | NEXDO",
+          "meta_description": "Download KDE Itinerary, a privacy-focused digital travel assistant for desktop and mobile. Read features, constraints, and official setup steps.",
+          "keyword": "KDE Itinerary download",
+          "summary": "KDE Itinerary is a privacy-focused digital travel assistant designed to gather and manage travel reservations within a single interface. It processes booking data locally on your device without sending information to remote servers. The application handles train, bus, flight, hotel, restaurant, event, and rental car bookings.",
+          "benefits": "It automatically extracts booking information from email clients like KMail and Nextcloud Mail and supports multi-traveler reservations. Users can view indoor maps powered by OpenStreetMap, track real-time delays, and monitor live vehicle status.",
+          "install": "Download the flatpakref file from the official KDE CDN release URL and open it with your software center, or execute the flatpak install command in your terminal. Nightly installers are intended for testing purposes.",
+          "limitations": "The publisher documentation does not specify stable desktop system requirements, licensing costs, or download counts beyond noting availability for Plasma Mobile and Android alongside nightly flatpak installers."
+        },
+        "fr": {
+          "title": "KDE Itinerary Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez KDE Itinerary, un assistant de voyage numérique axé sur la confidentialité. Consultez les fonctionnalités et les instructions d'installation.",
+          "keyword": "KDE Itinerary télécharger",
+          "summary": "KDE Itinerary est un assistant de voyage numérique conçu pour rassembler et gérer les réservations de voyage en un seul endroit tout en protégeant la confidentialité. Toutes les données de réservation sont traitées localement sur votre appareil sans être envoyées à des serveurs distants. L'outil prend en charge les réservations de trains, bus, vols, hôtels, restaurants, événements et voitures de location.",
+          "benefits": "Il extrait automatiquement les données de réservation à partir d'e-mails et prend en charge les réservations pour plusieurs voyageurs. Il intègre également des cartes intérieures alimentées par OpenStreetMap et des mises à jour des retards en temps réel.",
+          "install": "Téléchargez le fichier flatpakref depuis le CDN officiel de KDE et ouvrez-le avec votre centre logiciel, ou exécutez la commande d'installation flatpak dans votre terminal. Ces versions nocturnes sont destinées aux tests.",
+          "limitations": "La documentation ne précise pas les exigences complètes du système de bureau, les coûts de licence ni les statistiques de téléchargement en dehors de la disponibilité mobile et des programmes d'installation de test."
+        },
+        "ar": {
+          "title": "تحميل برنامج KDE Itinerary ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل KDE Itinerary، مساعد السفر الرقمي الذي يحمي خصوصيتك. تعرف على الميزات والقيود وخطوات التثبيت الرسمية.",
+          "keyword": "تحميل KDE Itinerary",
+          "summary": "برنامج KDE Itinerary هو مساعد سفر رقمي يهدف إلى جمع وإدارة معلومات السفر في تطبيق واحد مع حماية الخصوصية. تتم معالجة بيانات الحجز محلياً على جهازك دون إرسال أي معلومات إلى خوادم بعيدة. يدعم التطبيق حجوزات القطارات والحافلات والرحلات الجوية والفنادق والمطاعم والفعاليات وتأجير السيارات.",
+          "benefits": "يستخرج بيانات الحجز تلقائياً من تطبيقات البريد الإلكتروني ويدعم حجوزات المسافرين المتعددين. يتضمن أيضاً خرائط داخلية مدعومة بواسطة OpenStreetMap وتحديثات التأخير في الوقت الفعلي.",
+          "install": "قم بتنزيل ملف flatpakref من شبكة توزع المحتوى الرسمية لـ KDE وافتحه باستخدام مركز البرمجيات لديك، أو قم بتشغيل أمر تثبيت flatpak في طرفية الأوامر. إصدارات الاختبار متاحة للتنزيل.",
+          "limitations": "لا توضح وثائق الناشر متطلبات النظام الدقيقة لسطح المكتب أو تكاليف الترخيص، وتقتصر الإصدارات المذكورة على الميزات المتاحة وملفات التثبيت التجريبية."
+        }
+      }
     },
     {
       "id": "kde:keysmith",
@@ -1074,7 +1220,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.keysmith.svg",
-      "source_readme": "Keysmith generates tokens for your two-factor logins (2FA) Keysmith nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/keysmith-nightly/org.kde.keysmith.flatpakref"
+      "source_readme": "Keysmith generates tokens for your two-factor logins (2FA) Keysmith nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/keysmith-nightly/org.kde.keysmith.flatpakref",
+      "copy": {
+        "en": {
+          "title": "Keysmith Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Keysmith to generate tokens for your two-factor logins. Read the desktop guide for GPL-2.0-or-later licensing and official install steps.",
+          "keyword": "Keysmith desktop",
+          "summary": "Keysmith is a desktop application designed to generate security tokens for two-factor authentication (2FA) logins. Published under the GPL-2.0-or-later license, it operates as a KDE desktop utility. Nightly installers are also available from the official KDE content delivery network for testing purposes.",
+          "benefits": "Enables the generation of tokens for two-factor login security. Provides access to nightly development builds via the official KDE CDN.",
+          "install": "Download the flatpakref file from the official source and open it with your software center. Alternatively, execute the provided flatpak install command in your terminal.",
+          "limitations": "Nightly versions from the development branch are intended specifically for testing and may be unstable. Release date and exact hardware compatibility details are not specified."
+        },
+        "fr": {
+          "title": "Télécharger Keysmith et Guide du Bureau | NEXDO",
+          "meta_description": "Téléchargez Keysmith pour générer des jetons de connexion à double facteur. Consultez le guide pour l'installation et la licence GPL-2.0-or-later.",
+          "keyword": "Keysmith bureau",
+          "summary": "Keysmith est une application de bureau conçue pour générer des jetons pour vos connexions à double facteur (2FA). Diffusée sous licence GPL-2.0-or-later, elle fonctionne comme un utilitaire de bureau KDE. Des installateurs nocturnes sont également disponibles sur le CDN officiel de KDE.",
+          "benefits": "Permet de générer des jetons pour sécuriser les connexions à double facteur. Offre l'accès à des versions de développement nocturnes depuis le CDN officiel.",
+          "install": "Téléchargez le fichier flatpakref depuis la source officielle et ouvrez-le avec votre logithèque. Vous pouvez également exécuter la commande d'installation flatpak correspondante dans votre terminal.",
+          "limitations": "Les versions nocturnes de la branche de développement sont destinées aux tests. La date de dernière version et la compatibilité matérielle exacte ne sont pas précisées."
+        },
+        "ar": {
+          "title": "تحميل برنامج Keysmith ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج Keysmith لإنشاء رموز تسجيل الدخول الثنائي. اقرأ دليل سطح المكتب للتعرف على الترخيص وخطوات التثبيت الرسمية.",
+          "keyword": "Keysmith سطح المكتب",
+          "summary": "برنامج Keysmith هو تطبيق لسطح المكتب يُستخدم لإنشاء رموز لتسجيل الدخول بخطوتين (2FA). يتم إصدار البرنامج برخصة GPL-2.0-or-later كأداة لسطح مكتب KDE. تتوفر أيضاً مثبتات ليلية للتحميل من شبكة توزيع محتوى KDE الرسمية لأغراض الاختبار.",
+          "benefits": "يسهل إنشاء رموز أمان لتسجيل الدخول الثنائي. يوفر إمكانية الوصول إلى إصدارات التطوير الليلية من خلال شبكة KDE.",
+          "install": "قم بتنزيل ملف flatpakref من المصدر الرسمي وافتحه باستخدام مركز البرمجيات لديك. بدلاً من ذلك، قم بتشغيل أمر تثبيت flatpak المقدم في وحدة التوجيه الطرفية.",
+          "limitations": "الإصدارات الليلية من فرع التطوير مخصصة لأغراض الاختبار فقط. تاريخ الإصدار الأخير وتفاصيل توافق الأجهزة غير محددة."
+        }
+      }
     },
     {
       "id": "kde:kleopatra",
@@ -1101,7 +1276,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.kleopatra.svg",
-      "source_readme": "Kleopatra is an open-source certificate manager and graphical front-end for\ncryptographic services, primarily designed to handle OpenPGP and S/MIME (X.509)\ncertificates. Part of the KDE ecosystem, it provides an accessible interface\nfor managing encryption keys, signing and verifying data, and encrypting or\ndecrypting files and emails. OpenPGP: Commonly used in personal and enterprise settings for encrypting and signing emails and files. Kleopatra provides full support for creating, managing, and using OpenPGP certificates. S/MIME: Often used in enterprise environments for email security. Kleopatra supports S/MIME certificates, enabling it to handle encryption and signing based on the CMS standard. Kleopatra nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/kleopatra-nightly/org.kde.kleopatra.flatpakref"
+      "source_readme": "Kleopatra is an open-source certificate manager and graphical front-end for\ncryptographic services, primarily designed to handle OpenPGP and S/MIME (X.509)\ncertificates. Part of the KDE ecosystem, it provides an accessible interface\nfor managing encryption keys, signing and verifying data, and encrypting or\ndecrypting files and emails. OpenPGP: Commonly used in personal and enterprise settings for encrypting and signing emails and files. Kleopatra provides full support for creating, managing, and using OpenPGP certificates. S/MIME: Often used in enterprise environments for email security. Kleopatra supports S/MIME certificates, enabling it to handle encryption and signing based on the CMS standard. Kleopatra nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/kleopatra-nightly/org.kde.kleopatra.flatpakref",
+      "copy": {
+        "en": {
+          "title": "Kleopatra Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Kleopatra desktop software to manage OpenPGP and S/MIME certificates. Follow official installation steps from the KDE CDN repository.",
+          "keyword": "Kleopatra desktop",
+          "summary": "Kleopatra is an open-source certificate manager and graphical front-end for cryptographic services within the KDE ecosystem. It is primarily designed to handle OpenPGP and S/MIME X.509 certificates for encrypting, decrypting, signing, and verifying files and emails. The application provides an accessible interface for managing encryption keys in personal and enterprise environments.",
+          "benefits": "Enables creation, management, and usage of OpenPGP and S/MIME certificates for file and email security. Offers a graphical user interface for cryptographic services like signing and verifying data.",
+          "install": "Download the flatpakref file from the KDE CDN and open it with your software center. Alternatively, run the flatpak install command in your terminal using the official repository link.",
+          "limitations": "Nightly installers available from the KDE CDN are intended for testing purposes. Specific license terms apply under the GPL-2.0-or-later."
+        },
+        "fr": {
+          "title": "Kleopatra Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Kleopatra pour gérer les certificats OpenPGP et S/MIME. Suivez les étapes d'installation officielles depuis le CDN KDE.",
+          "keyword": "Kleopatra bureau",
+          "summary": "Kleopatra est un gestionnaire de certificats open-source et une interface graphique pour les services cryptographiques de l'écosystème KDE. Il est principalement conçu pour gérer les certificats OpenPGP et S/MIME X.509 afin de chiffrer, déchiffrer, signer et vérifier des fichiers et des e-mails. L'application offre une interface accessible pour la gestion des clés de chiffrement dans divers environnements.",
+          "benefits": "Permet la création et la gestion de certificats OpenPGP et S/MIME pour la sécurité des e-mails et des fichiers. Fournit une interface graphique pour les opérations de signature et de vérification des données.",
+          "install": "Téléchargez le fichier flatpakref depuis le CDN KDE et ouvrez-le via votre logithèque. Vous pouvez également exécuter la commande d'installation flatpak dans votre terminal.",
+          "limitations": "Les versions nocturnes disponibles sur le CDN KDE sont destinées aux tests. L'utilisation est régie par la licence GPL-2.0-or-later."
+        },
+        "ar": {
+          "title": "تنزيل تطبيق Kleopatra ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب Kleopatra لإدارة شهادات OpenPGP و S/MIME. اتبع خطوات التثبيت الرسمية من مستودع KDE.",
+          "keyword": "Kleopatra سطح المكتب",
+          "summary": "كيليوباترا (Kleopatra) هو مدير شهادات مفتوح المصدر وواجهة رسومية للخدمات التشفيرية ضمن بيئة KDE. تم تصميم التطبيق أساساً للتعامل مع شهادات OpenPGP و S/MIME لتشفير وفك تشفير وتوقيع والتحقق من الملفات والبريد الإلكتروني. توفر واجهة البرنامج سهولة في إدارة مفاتيح التشفير للاستخدام الشخصي والمؤسسي.",
+          "benefits": "يوفر إمكانية إنشاء وإدارة واستخدام شهادات OpenPGP و S/MIME لتأمين الملفات والبريد الإلكتروني. يتيح واجهة رسومية لإجراء عمليات التوقيع والتحقق من البيانات.",
+          "install": "قم بتنزيل ملف flatpakref من شبكة محتوى KDE وافتحه باستخدام مركز البرمجيات الخاص بك. بدلاً من ذلك، قم بتشغيل أمر تثبيت flatpak في سطر الأوامر.",
+          "limitations": "إصدارات الاختبار الليلية المتوفرة على شبكة محتوى KDE مخصصة لأغراض الاختبار فقط. يخضع البرنامج لشروط ترخيص GPL-2.0-or-later."
+        }
+      }
     },
     {
       "id": "kde:keepsecret",
@@ -1128,7 +1332,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.keepsecret.svg",
-      "source_readme": "Password manager for viewing, editing, creating, or deleting passwords, suitable for both desktop and mobile platforms. Works with KeepassXC, KWallet, Gnome Keyring, oo7, and any other password backend that's compatible with the Secret Service system. KeepSecret nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/keepsecret-nightly/org.kde.keepsecret.flatpakref"
+      "source_readme": "Password manager for viewing, editing, creating, or deleting passwords, suitable for both desktop and mobile platforms. Works with KeepassXC, KWallet, Gnome Keyring, oo7, and any other password backend that's compatible with the Secret Service system. KeepSecret nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/keepsecret-nightly/org.kde.keepsecret.flatpakref",
+      "copy": {
+        "en": {
+          "title": "KeepSecret Download & Desktop Guide | NEXDO",
+          "meta_description": "Download KeepSecret, an open source password manager for desktop and mobile platforms. View, edit, create, and delete passwords securely.",
+          "keyword": "KeepSecret download",
+          "summary": "KeepSecret is a password manager designed to view, edit, create, and delete passwords across desktop and mobile platforms. It integrates with KeePassXC, KWallet, Gnome Keyring, oo7, and other backends compatible with the Secret Service system. Nightly installers are available from the KDE CDN for testing purposes.",
+          "benefits": "Supports multiple password backends including KeePassXC and Gnome Keyring. Operates on both desktop and mobile platforms for managing login credentials.",
+          "install": "Download the flatpakref file from the official KDE repository and open it with your software center. Alternatively, install via terminal using the provided flatpak command.",
+          "limitations": "Nightly installers from the KDE CDN are intended strictly for testing purposes. Last release date and specific platform compatibility constraints are unknown."
+        },
+        "fr": {
+          "title": "Télécharger KeepSecret et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez KeepSecret, un gestionnaire de mots de passe open source pour ordinateurs et mobiles. Gérez vos identifiants en toute simplicité.",
+          "keyword": "télécharger KeepSecret",
+          "summary": "KeepSecret est un gestionnaire de mots de passe permettant de visualiser, modifier, créer et supprimer des mots de passe sur plateformes de bureau et mobiles. Il fonctionne avec KeePassXC, KWallet, Gnome Keyring, oo7 et d'autres backends compatibles avec le système Secret Service. Des installeurs nocturnes sont proposés sur le CDN de KDE à des fins de test.",
+          "benefits": "Assure la compatibilité avec divers systèmes de gestion de clés comme KeePassXC et Gnome Keyring. Permet la gestion des mots de passe sur bureau et mobile.",
+          "install": "Téléchargez le fichier flatpakref depuis la source officielle KDE et ouvrez-le via votre logithèque. Vous pouvez également exécuter la commande flatpak indiquée dans un terminal.",
+          "limitations": "Les versions nocturnes du CDN KDE sont réservées aux phases de test. La date de dernière version et les contraintes matérielles exactes ne sont pas spécifiées."
+        },
+        "ar": {
+          "title": "تحميل KeepSecret ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج KeepSecret، مدير كلمات المرور المفتوح المصدر لمنصات سطح المكتب والموبايل. اعرض وقم بتحرير وإنشاء وحذف كلمات المرور.",
+          "keyword": "تحميل KeepSecret",
+          "summary": "برنامج KeepSecret هو مدير كلمات مرور مصمم لعرض وتحرير وإنشاء وحذف كلمات المرور عبر منصات سطح المكتب والموبايل. يتوافق مع KeePassXC وKWallet وGnome Keyring وoo7 وأي خلفية أخرى متوافقة مع نظام Secret Service. تتوفر مثبتات ليلية من شبكة CDN الخاصة بـ KDE لأغراض الاختبار.",
+          "benefits": "يدعم أنظمة الخلفية متعددة كلمات المرور بما في ذلك KeePassXC وGnome Keyring. يعمل على منصات سطح المكتب والموبايل لإدارة بيانات الاعتماد.",
+          "install": "قم بتنزيل ملف flatpakref من المستودع الرسمي لـ KDE وافتحه باستخدام مركز البرامج الخاص بك. أو بدلاً من ذلك، قم بتثبيته عبر الطرفية باستخدام أمر flatpak الموفر.",
+          "limitations": "المثبتات الليلية المقدمة من KDE CDN مخصصة حصرياً لأغراض الاختبار. تاريخ الإصدار الأخير وقيود توافق الأجهزة الدقيقة غير معروفة."
+        }
+      }
     },
     {
       "id": "kde:crowtranslate",
@@ -1483,16 +1716,16 @@
       "name": "knovum",
       "description": "A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work.",
       "stars": 200,
-      "last_release": "2026-12-03T19:48:03Z",
+      "last_release": "2026-12-11T06:48:29Z",
       "last_push": "2026-12-11T05:13:50Z",
       "license": "MIT",
       "assets": [
-        "Knovum_0.5.0_aarch64.dmg",
-        "Knovum_0.5.0_x64-setup.exe",
-        "Knovum_0.5.0_x64.dmg"
+        "Knovum_0.6.0_aarch64.dmg",
+        "Knovum_0.6.0_x64-setup.exe",
+        "Knovum_0.6.0_x64.dmg"
       ],
       "repo_url": "https://github.com/madebyzan/knovum",
-      "release_url": "https://github.com/madebyzan/knovum/releases/tag/v0.5.0",
+      "release_url": "https://github.com/madebyzan/knovum/releases/tag/v0.6.0",
       "topics": [
         "ai-knowledge-base",
         "ai-notes",
@@ -1516,7 +1749,7 @@
         "transcription"
       ],
       "category": "Productivity",
-      "score": 55.512,
+      "score": 63.912,
       "trends": [],
       "selected_date": "2026-12-11",
       "discovery_source": "GitHub Productivity",
@@ -1527,7 +1760,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20138,
+      "stars": 20139,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-11T03:37:02Z",
       "license": "GPL-3.0",
@@ -2538,7 +2771,7 @@
       "name": "Google Workspace Sync for Microsoft Outlook® (GWSMO) (Install)",
       "description": "---\n\n### [choco://google-workspace-sync](choco://google-workspace-sync)\nTo use choco:// protocol URLs, install [(unofficial) choco:// Protocol support ](https://chocolatey.org/packages/choco-protocol-support)\n\n---\n\n## What is GWSMO?\n\nIf your organization has switched to a Google Account but you'd li",
       "stars": 0,
-      "last_release": "2021-07-28",
+      "last_release": "2022-05-23",
       "last_push": "",
       "license": "https://workspace.google.com/terms/premier_terms.html",
       "assets": [
@@ -2555,7 +2788,7 @@
       "selected_date": "2026-12-11",
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
-      "logo_url": "https://4.bp.blogspot.com/-Pp8TROoyTwc/VeXXFhKQwWI/AAAAAAAACPo/b2g71CJ_Hj8/s1600/inline-googles-new-logo.png",
+      "logo_url": "https://cdn.statically.io/gh/lansalot/google-workspace-sync/main/google.png",
       "source_readme": "---\n\n### [choco://google-workspace-sync](choco://google-workspace-sync)\nTo use choco:// protocol URLs, install [(unofficial) choco:// Protocol support ](https://chocolatey.org/packages/choco-protocol-support)\n\n---\n\n## What is GWSMO?\n\nIf your organization has switched to a Google Account but you'd like to keep using Microsoft Outlook, you can use GWSMO. GWSMO is a plugin that synchronizes your mail, calendar events, contacts, notes, and tasks between your new Google Account and Outlook.\n\n\n#### System requirements: \n* Requires G Suite, G Suite for Education, or G Suite for Government\n* Windows Vista (32 bit) SP1 \n* Windows Vista (64 bit) SP1 \n* Windows 7 (32 and 64 bit) \n* Windows 8 (32 and 64 bit) \n* Windows 10 (32 and 64 bit)\n* Microsoft Outlook 2003® SP3 \n* Microsoft Outlook 2007® SP2 (or SP1 with hotfix) \n* Microsoft Outlook 2010® (32 and 64 bit) \n* Microsoft Outlook 2013® (32 and 64 bit) \n* Microsoft Outlook 2016® (32 and 64 bit)\t\n* Microsoft Outlook 2019® (32 and 64 bit)\t\n---"
     },
     {
@@ -2693,9 +2926,9 @@
       "slug": "codeburn",
       "name": "codeburn",
       "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
-      "stars": 12073,
+      "stars": 12074,
       "last_release": "2026-11-08T02:28:10Z",
-      "last_push": "2026-12-11T06:20:03Z",
+      "last_push": "2026-12-11T07:11:36Z",
       "license": "MIT",
       "assets": [
         "CodeBurn-0.9.28-arm64.dmg",
@@ -3865,9 +4098,9 @@
       "slug": "qymcad",
       "name": "QymCAD",
       "description": "Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)",
-      "stars": 973,
+      "stars": 974,
       "last_release": "2026-10-23T12:48:02Z",
-      "last_push": "2026-12-11T04:37:59Z",
+      "last_push": "2026-12-11T07:08:01Z",
       "license": "AGPL-3.0",
       "assets": [
         "qymcad-0.1.1-dev.20261026-macos-arm64.dmg",
@@ -3891,7 +4124,7 @@
         "sketching"
       ],
       "category": "Utilities",
-      "score": 38.357,
+      "score": 38.363,
       "trends": [],
       "selected_date": "2026-12-11",
       "discovery_source": "GitHub",
@@ -4176,17 +4409,169 @@
       "selected_date": "2026-12-11",
       "discovery_source": "GitHub Productivity",
       "default_branch": "2_0_master"
+    },
+    {
+      "id": "cristicretu/diri",
+      "slug": "diri",
+      "name": "diri",
+      "description": "The best way to work with coding agents. Run fifty in parallel, let them spawn each other, review everything in one place.",
+      "stars": 508,
+      "last_release": "2026-11-19T21:05:20Z",
+      "last_push": "2026-12-11T07:21:33Z",
+      "license": "AGPL-3.0",
+      "assets": [
+        "diri-0.11.6-universal.dmg",
+        "diri_0.11.6_aarch64.AppImage",
+        "diri_0.11.6_amd64.deb",
+        "diri_0.11.6_arm64.deb",
+        "diri_0.11.6_x86_64.AppImage"
+      ],
+      "repo_url": "https://github.com/cristicretu/diri",
+      "release_url": "https://github.com/cristicretu/diri/releases/tag/v0.11.6",
+      "topics": [
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "gpui",
+        "rust"
+      ],
+      "category": "Developer",
+      "score": 45.62,
+      "trends": [],
+      "selected_date": "2026-12-11",
+      "discovery_source": "Homebrew Casks",
+      "default_branch": "main"
+    },
+    {
+      "id": "kde:calligra.karbon",
+      "slug": "calligra-karbon",
+      "name": "Karbon",
+      "description": "Karbon is a vector drawing application with a user interface that is easy to use, highly customizable and extensible.\nThat makes Karbon a great application for users starting to explore the world of vector graphics as well as for artists\nwanting to create breathtaking vector art.",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/calligra.karbon/",
+      "release_url": "https://apps.kde.org/calligra.karbon/",
+      "topics": [
+        "kde",
+        "office"
+      ],
+      "category": "Creative",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-11",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.calligra.karbon.svg",
+      "source_readme": "Karbon is a vector drawing application with a user interface that is easy to use, highly customizable and extensible.\nThat makes Karbon a great application for users starting to explore the world of vector graphics as well as for artists\nwanting to create breathtaking vector art. The most significant changes are that Calligra has been fully transitioned to Qt6 and KF6, along with a major overhaul of its user interface. Karbon didn’t received much change outside of the one affecting the whole platform."
+    },
+    {
+      "id": "kde:kexi-3.3",
+      "slug": "kexi-3-3",
+      "name": "KEXI",
+      "description": "This app is still in development and isn't released yet by the KDE community.",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/kexi-3.3/",
+      "release_url": "https://apps.kde.org/kexi-3.3/",
+      "topics": [
+        "kde",
+        "office"
+      ],
+      "category": "Creative",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-11",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.kexi-3.3.svg",
+      "source_readme": "This app is still in development and isn't released yet by the KDE community. KEXI is a visual database applications builder. It can be used for designing database applications,\ninserting and editing data, performing queries, and processing data. Forms can be created\nto provide a custom interface to your data. All database objects - tables, queries, forms,\nreports, etc. - are stored in the database, making it easy to share data and design."
+    },
+    {
+      "id": "kde:kile",
+      "slug": "kile",
+      "name": "Kile",
+      "description": "Kile is a user-friendly TeX/LaTeX editor by KDE. Kile gives you the ability to use all the functionality of LaTeX in a graphical interface and has interactive preview mechanisms to readily see the results of editing.",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/kile/",
+      "release_url": "https://apps.kde.org/kile/",
+      "topics": [
+        "kde",
+        "office"
+      ],
+      "category": "Creative",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-11",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.kile.svg",
+      "source_readme": "Kile is a user-friendly TeX/LaTeX editor by KDE. Kile gives you the ability to use all the functionality of LaTeX in a graphical interface and has interactive preview mechanisms to readily see the results of editing. Kile nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/kile-nightly/org.kde.kile.flatpakref"
     }
   ],
-  "published": [],
-  "failures": {},
-  "attempts": {},
+  "published": [
+    "expenseowl",
+    "fonts",
+    "peazip-install",
+    "panda-free-antivirus",
+    "itinerary",
+    "keysmith",
+    "kleopatra",
+    "keepsecret"
+  ],
+  "failures": {
+    "rclone": "No verified app logo in publisher README or repository",
+    "syncthing-macos": "No verified app logo in publisher README or repository",
+    "docker-credential-helpers": "No verified app logo in publisher README or repository",
+    "simplenote-electron": "No verified app logo in publisher README or repository",
+    "slackdump": "No verified app logo in publisher README or repository",
+    "snx-rs": "No verified app logo in publisher README or repository",
+    "pmg": "No verified app logo in publisher README or repository",
+    "patina": "No verified app logo in publisher README or repository",
+    "urbackup-client-install": "App name missing in en title",
+    "avast-free-antivirus-install": "App name missing in en title"
+  },
+  "attempts": {
+    "rclone": 1,
+    "syncthing-macos": 1,
+    "expenseowl": 1,
+    "docker-credential-helpers": 1,
+    "simplenote-electron": 1,
+    "slackdump": 1,
+    "snx-rs": 1,
+    "pmg": 1,
+    "fonts": 1,
+    "patina": 1,
+    "urbackup-client-install": 1,
+    "peazip-install": 1,
+    "panda-free-antivirus": 1,
+    "avast-free-antivirus-install": 1,
+    "itinerary": 1,
+    "keysmith": 1,
+    "kleopatra": 1,
+    "keepsecret": 1
+  },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 18,
     "Productivity": 27,
-    "Creative": 39,
+    "Creative": 42,
     "Utilities": 13,
-    "Developer": 40
+    "Developer": 41
   }
 }
