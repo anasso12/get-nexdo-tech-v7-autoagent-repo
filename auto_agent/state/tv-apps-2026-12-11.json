@@ -21,7 +21,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 1290,
-      "score": 3.1109262422664203
+      "score": 3.1109262422664203,
+      "copy": {
+        "en": {
+          "title": "halo-tv",
+          "meta_description": "Discover halo-tv, an open-source TV launcher for Android TV with multiple editions and companion apps.",
+          "summary": "halo-tv is an open-source TV launcher designed for Android TV systems, distributed via GitHub. The project includes standard, guardian, and lightweight editions alongside mobile companion apps.",
+          "why": "It provides open-source interface customization options for Android TV users. The availability of multiple launcher editions allows users to select a version suited to their specific system needs.",
+          "caution": "Platform compatibility and installation requirements vary by edition, and the iOS companion application requires manual self-signing to install."
+        },
+        "fr": {
+          "title": "halo-tv",
+          "meta_description": "Découvrez halo-tv, un lanceur TV open-source pour Android TV proposant plusieurs éditions et applications.",
+          "summary": "halo-tv est un lanceur de télévision open-source conçu pour les systèmes Android TV, disponible sur GitHub. Le projet propose des versions standard, gardien et allégée ainsi que des applications compagnons pour mobiles.",
+          "why": "Il offre des options de personnalisation d'interface open-source pour les utilisateurs d'Android TV. La diversité des éditions permet d'adapter le lanceur aux exigences spécifiques de l'appareil.",
+          "caution": "La compatibilité des plateformes et les méthodes d'installation varient selon l'édition, et l'application compagnon iOS nécessite une signature manuelle."
+        },
+        "ar": {
+          "title": "halo-tv",
+          "meta_description": "تعرف على halo-tv، وهو مشغل تلفزيون مفتوح المصدر لأجهزة Android TV مع إصدارات وتطبيقات مرافق.",
+          "summary": "تطبيق halo-tv هو مشغل تلفزيون مفتوح المصدر مصمم لأنظمة Android TV ومتاح عبر منصة GitHub. يوفر المشروع إصدارات قياسية وخفيفة وإصدار الحماية إلى جانب تطبيقات مرافقة للهواتف المحمولة.",
+          "why": "يوفر خيارات تخصيص واجهة مفتوحة المصدر لمستخدمي أجهزة Android TV. تتيح إتاحة الإصدارات المتعددة للمستخدمين اختيار النسخة التي تناسب احتياجات أجهزتهم.",
+          "caution": "تختلف توافقية المنصات ومتطلبات التثبيت حسب الإصدار، ويتطلب تطبيق iOS المرافق إجراء التوقيع الذاتي يدويًا لتثبيته."
+        }
+      }
     },
     {
       "id": "github-401079899",
@@ -42,7 +65,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 1109,
-      "score": 3.0453229787866576
+      "score": 3.0453229787866576,
+      "copy": {
+        "en": {
+          "title": "objc2",
+          "meta_description": "Explore objc2, a Rust-based project providing bindings for Apple frameworks. Learn about its technical scope and compatibility for Apple TV development.",
+          "summary": "objc2 is an open-source project designed to provide Rust language bindings for various Apple frameworks. It is intended for developers looking to interface with Apple's ecosystem using Rust.",
+          "why": "This project offers a structured way to interact with Objective-C APIs from Rust code. It is maintained as an open-source repository on GitHub for community-driven development.",
+          "caution": "This is a developer library, not a consumer application; ensure your development environment supports the required Rust toolchains and Apple SDKs before integration."
+        },
+        "fr": {
+          "title": "objc2",
+          "meta_description": "Découvrez objc2, un projet Rust offrant des liaisons pour les frameworks Apple. Informez-vous sur sa portée technique pour le développement Apple TV.",
+          "summary": "objc2 est un projet open-source conçu pour fournir des liaisons du langage Rust vers divers frameworks Apple. Il est destiné aux développeurs souhaitant interfacer le langage Rust avec l'écosystème Apple.",
+          "why": "Ce projet propose une méthode structurée pour interagir avec les API Objective-C depuis du code Rust. Il est maintenu en tant que dépôt open-source sur GitHub pour un développement communautaire.",
+          "caution": "Il s'agit d'une bibliothèque pour développeurs et non d'une application grand public ; vérifiez la compatibilité de votre environnement de développement avec les SDK Apple requis."
+        },
+        "ar": {
+          "title": "objc2",
+          "meta_description": "استكشف objc2، وهو مشروع بلغة Rust يوفر روابط لأطر عمل Apple. تعرف على نطاقه التقني وتوافقه مع تطوير Apple TV.",
+          "summary": "مشروع objc2 هو مشروع مفتوح المصدر مصمم لتوفير روابط لغة Rust لمختلف أطر عمل Apple. يهدف المشروع إلى مساعدة المطورين الذين يرغبون في ربط لغة Rust بنظام Apple البيئي.",
+          "why": "يوفر هذا المشروع طريقة منظمة للتفاعل مع واجهات برمجة تطبيقات Objective-C من خلال كود Rust. يتم صيانة المشروع كمستودع مفتوح المصدر على GitHub للتطوير المجتمعي.",
+          "caution": "هذه مكتبة برمجية للمطورين وليست تطبيقاً للمستهلكين؛ تأكد من توافق بيئة التطوير الخاصة بك مع أدوات Rust وSDKs الخاصة بشركة Apple قبل البدء في الدمج."
+        }
+      }
     },
     {
       "id": "github-25323654",
@@ -63,7 +109,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 728,
-      "score": 2.8627275283179747
+      "score": 2.8627275283179747,
+      "copy": {
+        "en": {
+          "title": "SimpleKeychain by auth0",
+          "meta_description": "A developer-focused Keychain wrapper for Apple platforms including tvOS. Explore the technical implementation details for secure credential storage.",
+          "summary": "SimpleKeychain is a library designed to simplify the management of secure items within the Keychain for Apple ecosystem developers. It provides a structured wrapper for handling sensitive data across iOS, macOS, tvOS, and watchOS environments.",
+          "why": "This tool streamlines the process of storing and retrieving credentials by abstracting complex Keychain APIs. It is maintained by auth0 as an open-source resource for developers building secure authentication flows.",
+          "caution": "This is a developer library, not a consumer application; implementation requires programming knowledge and integration into your own tvOS project code."
+        },
+        "fr": {
+          "title": "SimpleKeychain par auth0",
+          "meta_description": "Une bibliothèque de gestion du trousseau pour les plateformes Apple, incluant tvOS. Découvrez cet outil technique pour le stockage sécurisé des données.",
+          "summary": "SimpleKeychain est une bibliothèque conçue pour faciliter la gestion des éléments sécurisés dans le trousseau pour les développeurs Apple. Elle offre une interface simplifiée pour manipuler les données sensibles sur iOS, macOS, tvOS et watchOS.",
+          "why": "Cet outil simplifie le stockage et la récupération des identifiants en abstrayant les API complexes du trousseau. Il est proposé par auth0 comme une ressource open-source pour les développeurs créant des flux d'authentification.",
+          "caution": "Il s'agit d'une bibliothèque pour développeurs et non d'une application grand public ; son utilisation nécessite des compétences en programmation et une intégration directe dans votre code tvOS."
+        },
+        "ar": {
+          "title": "SimpleKeychain من auth0",
+          "meta_description": "مكتبة برمجية لإدارة سلسلة المفاتيح على منصات Apple بما في ذلك tvOS. استكشف التفاصيل التقنية لتخزين بيانات الاعتماد بشكل آمن.",
+          "summary": "تعد SimpleKeychain مكتبة مصممة لتبسيط إدارة العناصر الآمنة داخل سلسلة مفاتيح Apple للمطورين. توفر واجهة منظمة للتعامل مع البيانات الحساسة عبر بيئات iOS وmacOS وtvOS وwatchOS.",
+          "why": "تعمل هذه الأداة على تبسيط عملية تخزين واسترجاع بيانات الاعتماد من خلال تجريد واجهات برمجة تطبيقات سلسلة المفاتيح المعقدة. يتم توفيرها بواسطة auth0 كمورد مفتوح المصدر للمطورين الذين يبنون مسارات مصادقة آمنة.",
+          "caution": "هذه مكتبة برمجية للمطورين وليست تطبيقاً للمستخدم النهائي؛ يتطلب التنفيذ معرفة برمجية ودمجها مباشرة في كود مشروع tvOS الخاص بك."
+        }
+      }
     },
     {
       "id": "github-24687367",
@@ -84,7 +153,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 711,
-      "score": 2.8524799936368566
+      "score": 2.8524799936368566,
+      "copy": {
+        "en": {
+          "title": "JWTDecode.swift",
+          "meta_description": "Explore JWTDecode.swift by auth0, a utility designed for decoding JSON Web Tokens on Apple TV and other supported Apple platforms.",
+          "summary": "JWTDecode.swift is a software project provided by auth0 designed for decoding JSON Web Tokens. It explicitly lists support for tvOS alongside iOS, macOS, and watchOS.",
+          "why": "It provides a dedicated programmatic solution for handling JSON Web Tokens within Apple ecosystem applications. Developers working with Auth0 authentication workflows may find it relevant for token inspection.",
+          "caution": "Actual platform availability and integration requirements depend on the publisher's current codebase and dependency managers. Verify compatibility before implementation."
+        },
+        "fr": {
+          "title": "JWTDecode.swift",
+          "meta_description": "Découvrez JWTDecode.swift par auth0, un utilitaire conçu pour décoder les jetons JSON Web sur Apple TV et plateformes compatibles.",
+          "summary": "JWTDecode.swift est un projet logiciel proposé par auth0 permettant de décoder des jetons JSON Web. Il indique explicitement une compatibilité tvOS en plus d'iOS, macOS et watchOS.",
+          "why": "Il offre une solution programmatique dédiée pour la gestion des jetons JSON Web dans les applications de l'écosystème Apple. Les développeurs utilisant les flux d'authentification Auth0 peuvent l'utiliser pour l'inspection de jetons.",
+          "caution": "La disponibilité réelle de la plateforme et les exigences d'intégration dépendent du code source et des gestionnaires de dépendances. Vérifiez la compatibilité avant toute mise en œuvre."
+        },
+        "ar": {
+          "title": "JWTDecode.swift",
+          "meta_description": "استكشف أداة JWTDecode.swift بواسطة auth0، المصممة لفك رموز رموز JWT على أجهزة Apple TV والمنصات المدعومة الأخرى.",
+          "summary": "تُعد JWTDecode.swift مشروع برمجيات مقدم من auth0 مخصصاً لفك رموز مصادقة الويب JSON. وهي تشير صراحة إلى دعم tvOS إلى جانب iOS وmacOS وwatchOS.",
+          "why": "توفر حلاً برمجياً مخصصاً للتعامل مع رموز مصادقة الويب ضمن تطبيقات نظام تشغيل Apple. قد trouve المطورون الذين يعملون مع تدفقات مصادقة Auth0 فائدة في فحص الرموز.",
+          "caution": "تعتمد توفر المنصة الفعلية ومتطلبات التكامل على قاعدة الكود الحالية للناشر ومديري الحزم. تحقق من التوافق قبل التنفيذ."
+        }
+      }
     },
     {
       "id": "github-1221086371",
@@ -105,7 +197,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 618,
-      "score": 2.791690649020118
+      "score": 2.791690649020118,
+      "copy": {
+        "en": {
+          "title": "SmartTubeIOS",
+          "meta_description": "Explore SmartTubeIOS, an open-source native YouTube client for Apple devices supporting ad-free viewing, SponsorBlock, and up to 8K resolution.",
+          "summary": "SmartTubeIOS is an open-source native client for viewing YouTube on supported Apple hardware. It is built with Swift and SwiftUI to provide ad-free playback and integration tools.",
+          "why": "This open-source project integrates community-favored enhancements such as SponsorBlock and DeArrow. It also supports Google sign-in functionality and resolution playback up to 8K.",
+          "caution": "Platform availability depends on the publisher's specifications, and users must compile or sideload the app according to open-source developer guidelines."
+        },
+        "fr": {
+          "title": "SmartTubeIOS",
+          "meta_description": "Découvrez SmartTubeIOS, un client YouTube natif open source pour appareils Apple prenant en charge le visionnage sans publicité et SponsorBlock.",
+          "summary": "SmartTubeIOS est un client natif open source conçu pour visionner YouTube sur le matériel Apple pris en charge. Il est développé avec Swift et SwiftUI pour offrir une lecture sans publicité.",
+          "why": "Ce projet open source intègre des fonctionnalités communautaires telles que SponsorBlock et DeArrow. Il prend également en charge la connexion Google et la lecture en résolution jusqu'à 8K.",
+          "caution": "La compatibilité des appareils dépend des spécifications du développeur, et l'installation nécessite de compiler le code source open source disponible."
+        },
+        "ar": {
+          "title": "SmartTubeIOS",
+          "meta_description": "تعرف على SmartTubeIOS، وهو عميل يوتيوب مفتوح المصدر ومصمم خصيصاً لأجهزة أبل مع دعم لمنع الإعلانات وأداة SponsorBlock بدقة تصل إلى 8K.",
+          "summary": "تطبيق SmartTubeIOS هو عميل يوتيوب أصلي ومفتوح المصدر مخصص للاستخدام على أجهزة أبل المدعومة. تم بناء التطبيق بلغة سويفت لتقديم تشغيل خالٍ من الإعلانات مع أدوات تكامل متنوعة.",
+          "why": "يجمع هذا المشروع مفتوح المصدر تحسينات شهيرة مثل SponsorBlock وDeArrow ضمن واجهة واحدة. كما يدعم تسجيل الدخول بحساب جوجل وتشغيل مقاطع الفيديو بدقة تصل إلى 8K.",
+          "caution": "تعتمد توافقية المنصة على مواصفات الناشر، وقد تتطلب عملية التثبيت بناء الشيفرة البرمجية المصدرية بنفسك وفقاً لإرشادات المطور."
+        }
+      }
     },
     {
       "id": "github-1444612309",
@@ -168,7 +283,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 394,
-      "score": 2.59659709562646
+      "score": 2.59659709562646,
+      "copy": {
+        "en": {
+          "title": "awesome-webos",
+          "meta_description": "Explore a curated directory of resources, utilities, and management tools designed for webOS-based television systems.",
+          "summary": "awesome-webos is a community-maintained repository that aggregates various resources and tools for webOS television users. It serves as a central index for finding documentation, launchers, and system utilities.",
+          "why": "The project provides a structured overview of available software and configuration guides for webOS platforms. It helps users identify community-supported tools to manage their television interface and functionality.",
+          "caution": "This is a community-sourced list; verify compatibility with your specific webOS version and exercise care when installing third-party utilities or scripts."
+        },
+        "fr": {
+          "title": "awesome-webos",
+          "meta_description": "Découvrez un répertoire organisé de ressources, d'utilitaires et d'outils de gestion pour les téléviseurs fonctionnant sous webOS.",
+          "summary": "awesome-webos est un répertoire maintenu par la communauté qui regroupe diverses ressources et outils pour les utilisateurs de téléviseurs webOS. Il sert d'index central pour localiser des guides, des lanceurs et des utilitaires système.",
+          "why": "Le projet offre une vue d'ensemble structurée des logiciels et des guides de configuration disponibles pour les plateformes webOS. Il aide les utilisateurs à identifier des outils communautaires pour gérer l'interface et les fonctionnalités de leur téléviseur.",
+          "caution": "Il s'agit d'une liste issue de la communauté ; vérifiez la compatibilité avec votre version spécifique de webOS et soyez prudent lors de l'installation d'utilitaires ou de scripts tiers."
+        },
+        "ar": {
+          "title": "awesome-webos",
+          "meta_description": "اكتشف دليلاً منسقاً للموارد والأدوات المساعدة وأدوات الإدارة المصممة لأنظمة تلفاز webOS.",
+          "summary": "يعد awesome-webos مستودعاً تديره المجتمعات التقنية ويجمع موارد وأدوات متنوعة لمستخدمي أجهزة تلفاز webOS. يعمل هذا الدليل كفهرس مركزي للعثور على الأدلة والمشغلات والأدوات المساعدة للنظام.",
+          "why": "يوفر المشروع نظرة عامة منظمة على البرامج وأدلة الإعداد المتاحة لمنصات webOS. كما يساعد المستخدمين في تحديد الأدوات المدعومة من المجتمع لإدارة واجهة التلفاز ووظائفه.",
+          "caution": "هذه القائمة من مصادر مجتمعية؛ يرجى التحقق من التوافق مع إصدار webOS الخاص بك وتوخي الحذر عند تثبيت أدوات أو نصوص برمجية تابعة لجهات خارجية."
+        }
+      }
     },
     {
       "id": "github-1261501126",
@@ -189,7 +327,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 295,
-      "score": 2.4712917110589387
+      "score": 2.4712917110589387,
+      "copy": {
+        "en": {
+          "title": "VortX",
+          "meta_description": "Explore the VortX streaming application for Apple devices. Access personal media and encrypted account synchronization on compatible hardware.",
+          "summary": "VortX is a streaming utility designed for Apple ecosystem devices, including Apple TV, iPhone, iPad, and Apple-silicon Macs. It facilitates personal media management and encrypted account synchronization.",
+          "why": "The application provides a centralized interface for organizing and streaming personal media libraries. It emphasizes user privacy through the implementation of encrypted account syncing.",
+          "caution": "Compatibility for Android remains in a preview state and is not fully verified; users should review specific hardware requirements and potential in-app permission needs before installation."
+        },
+        "fr": {
+          "title": "VortX",
+          "meta_description": "Découvrez l'application de streaming VortX pour les appareils Apple. Gérez vos médias personnels avec une synchronisation de compte chiffrée.",
+          "summary": "VortX est un utilitaire de streaming conçu pour l'écosystème Apple, incluant Apple TV, iPhone, iPad et les Mac équipés de puces Apple. Il permet la gestion de médias personnels et la synchronisation chiffrée des comptes.",
+          "why": "L'application offre une interface centralisée pour organiser et diffuser des bibliothèques multimédias personnelles. Elle met l'accent sur la confidentialité des données grâce à la synchronisation chiffrée.",
+          "caution": "La compatibilité Android est au stade de prévisualisation et n'est pas garantie ; vérifiez les exigences matérielles et les autorisations nécessaires avant toute installation."
+        },
+        "ar": {
+          "title": "VortX",
+          "meta_description": "اكتشف تطبيق البث VortX لأجهزة Apple. قم بإدارة الوسائط الشخصية مع مزامنة مشفرة للحسابات.",
+          "summary": "تطبيق VortX هو أداة بث مصممة لنظام Apple، بما في ذلك Apple TV وiPhone وiPad وأجهزة Mac التي تعمل بمعالجات Apple. يتيح التطبيق إدارة الوسائط الشخصية ومزامنة الحسابات بشكل مشفر.",
+          "why": "يوفر التطبيق واجهة مركزية لتنظيم وبث مكتبات الوسائط الشخصية. يركز التطبيق على خصوصية المستخدم من خلال تنفيذ مزامنة مشفرة للحسابات.",
+          "caution": "لا تزال توافقية نظام Android في مرحلة المعاينة وغير مؤكدة؛ يرجى مراجعة متطلبات الأجهزة والأذونات المطلوبة قبل البدء في التثبيت."
+        }
+      }
     },
     {
       "id": "github-1012199522",
@@ -210,7 +371,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 217,
-      "score": 2.3384564936046046
+      "score": 2.3384564936046046,
+      "copy": {
+        "en": {
+          "title": "Immich-Gallery for Apple TV",
+          "meta_description": "Browse your Immich photo library on Apple TV with this native gallery application. View slideshows and manage your media on the big screen.",
+          "summary": "Immich-Gallery is a native application designed to display your Immich photo library on Apple TV devices. It provides a visual interface for browsing media collections and initiating slideshows.",
+          "why": "The app allows users to view their self-hosted photo library directly on a television screen. It includes customizable settings to adjust the viewing experience for slideshows and media navigation.",
+          "caution": "This is an open-source project; ensure your Immich server is properly configured and secured before connecting. Compatibility depends on your specific Apple TV model and server version."
+        },
+        "fr": {
+          "title": "Immich-Gallery pour Apple TV",
+          "meta_description": "Parcourez votre bibliothèque photo Immich sur Apple TV avec cette application native. Affichez des diaporamas et gérez vos médias sur grand écran.",
+          "summary": "Immich-Gallery est une application native conçue pour afficher votre bibliothèque photo Immich sur les appareils Apple TV. Elle offre une interface visuelle pour parcourir vos collections et lancer des diaporamas.",
+          "why": "L'application permet aux utilisateurs de visualiser leur bibliothèque photo auto-hébergée directement sur un téléviseur. Elle propose des paramètres personnalisables pour ajuster l'expérience de visionnage et la navigation.",
+          "caution": "Il s'agit d'un projet open-source ; assurez-vous que votre serveur Immich est correctement configuré et sécurisé avant toute connexion. La compatibilité dépend de votre modèle d'Apple TV."
+        },
+        "ar": {
+          "title": "Immich-Gallery لتلفاز آبل",
+          "meta_description": "تصفح مكتبة صور Immich الخاصة بك على Apple TV باستخدام هذا التطبيق الأصلي. اعرض شرائح الصور وقم بإدارة الوسائط على الشاشة الكبيرة.",
+          "summary": "تطبيق Immich-Gallery هو تطبيق أصلي مصمم لعرض مكتبة صور Immich الخاصة بك على أجهزة Apple TV. يوفر واجهة مرئية لتصفح مجموعات الوسائط وتشغيل عروض الشرائح.",
+          "why": "يتيح التطبيق للمستخدمين عرض مكتبة الصور المستضافة ذاتياً مباشرة على شاشة التلفاز. يتضمن التطبيق إعدادات قابلة للتخصيص لضبط تجربة المشاهدة والتنقل بين الوسائط.",
+          "caution": "هذا المشروع مفتوح المصدر؛ تأكد من تكوين خادم Immich الخاص بك وتأمينه بشكل صحيح قبل الاتصال. تعتمد التوافقية على طراز جهاز Apple TV الخاص بك وإصدار الخادم."
+        }
+      }
     },
     {
       "id": "github-1431111949",
@@ -231,7 +415,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 199,
-      "score": 2.3010299956639813
+      "score": 2.3010299956639813,
+      "copy": {
+        "en": {
+          "title": "ONCE (Once-Home)",
+          "meta_description": "Explore ONCE, an open-source launcher and live TV interface. Review compatibility and technical requirements for this project on GitHub.",
+          "summary": "ONCE is an open-source launcher and live TV interface designed for various computing environments. It provides a streamlined user interface without integrated advertisements or mandatory account requirements.",
+          "why": "The project is distributed as open-source software, allowing users to inspect the codebase directly. It aims to provide a simplified, ad-free experience for managing television and media content.",
+          "caution": "As an open-source project, verify compatibility with your specific hardware and operating system version before installation, as support for specific TV platforms may vary."
+        },
+        "fr": {
+          "title": "ONCE (Once-Home)",
+          "meta_description": "Découvrez ONCE, un lanceur open-source et interface TV en direct. Vérifiez la compatibilité technique de ce projet disponible sur GitHub.",
+          "summary": "ONCE est un lanceur open-source et une interface de télévision en direct conçus pour divers environnements informatiques. Il propose une interface utilisateur épurée sans publicités intégrées ni obligation de création de compte.",
+          "why": "Le projet est distribué en tant que logiciel libre, permettant aux utilisateurs d'examiner le code source. Il vise à offrir une expérience simplifiée et sans publicité pour la gestion de contenus télévisuels.",
+          "caution": "En tant que projet open-source, vérifiez la compatibilité avec votre matériel et votre système d'exploitation avant toute installation, car le support des plateformes TV peut varier."
+        },
+        "ar": {
+          "title": "ONCE (Once-Home)",
+          "meta_description": "اكتشف ONCE، وهو مشغل مفتوح المصدر وواجهة للبث التلفزيوني المباشر. تحقق من توافق هذا المشروع التقني المتاح عبر منصة GitHub.",
+          "summary": "يعد ONCE مشغلاً مفتوح المصدر وواجهة للبث التلفزيوني المباشر مصممة لبيئات حوسبة متنوعة. يوفر التطبيق واجهة مستخدم مبسطة خالية من الإعلانات المدمجة أو متطلبات الحساب الإلزامية.",
+          "why": "يتم توزيع المشروع كبرمجيات مفتوحة المصدر، مما يتيح للمستخدمين فحص الكود المصدري مباشرة. يهدف المشروع إلى تقديم تجربة مبسطة وخالية من الإعلانات لإدارة المحتوى التلفزيوني.",
+          "caution": "باعتباره مشروعاً مفتوح المصدر، يرجى التحقق من التوافق مع أجهزتك وإصدار نظام التشغيل قبل التثبيت، حيث قد يختلف دعم منصات التلفزيون المحددة."
+        }
+      }
     },
     {
       "id": "github-247681382",
@@ -252,7 +459,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 189,
-      "score": 2.278753600952829
+      "score": 2.278753600952829,
+      "copy": {
+        "en": {
+          "title": "xharness",
+          "meta_description": "A command-line utility by dotnet for executing tests on tvOS, iOS, and Android devices or simulators. Technical tool for developers.",
+          "summary": "xharness is a command-line tool developed by the .NET team to facilitate automated testing across various platforms. It is designed to run tests on connected devices or simulators for tvOS, iOS, and Android.",
+          "why": "It provides a centralized interface for developers to manage test execution cycles on multiple operating systems. The tool simplifies the integration of device-based testing into existing .NET development workflows.",
+          "caution": "This is a developer-focused utility requiring command-line proficiency; ensure your environment meets specific .NET SDK requirements before installation."
+        },
+        "fr": {
+          "title": "xharness",
+          "meta_description": "Outil en ligne de commande par dotnet pour exécuter des tests sur tvOS, iOS et Android. Destiné aux développeurs.",
+          "summary": "xharness est un outil en ligne de commande conçu par l'équipe .NET pour faciliter l'exécution de tests automatisés. Il permet de lancer des tests sur des appareils connectés ou des simulateurs pour tvOS, iOS et Android.",
+          "why": "Il offre une interface centralisée permettant aux développeurs de gérer les cycles de test sur plusieurs systèmes d'exploitation. L'outil simplifie l'intégration des tests sur appareil dans les flux de travail de développement .NET.",
+          "caution": "Il s'agit d'un utilitaire technique nécessitant des compétences en ligne de commande ; vérifiez la compatibilité de votre environnement SDK .NET avant toute utilisation."
+        },
+        "ar": {
+          "title": "xharness",
+          "meta_description": "أداة سطر أوامر من dotnet لتشغيل الاختبارات على أجهزة tvOS وiOS وAndroid. مخصصة للمطورين.",
+          "summary": "تعد xharness أداة سطر أوامر طورتها منصة .NET لتسهيل تنفيذ الاختبارات المؤتمتة. تم تصميمها لتشغيل الاختبارات على الأجهزة المتصلة أو المحاكيات الخاصة بأنظمة tvOS وiOS وAndroid.",
+          "why": "توفر واجهة مركزية للمطورين لإدارة دورات تنفيذ الاختبارات عبر أنظمة تشغيل متعددة. تعمل الأداة على تبسيط دمج الاختبارات المعتمدة على الأجهزة في سير عمل تطوير .NET الحالي.",
+          "caution": "هذه أداة تقنية موجهة للمطورين وتتطلب خبرة في سطر الأوامر؛ تأكد من توافق بيئة تطوير .NET الخاصة بك قبل البدء في استخدامها."
+        }
+      }
     },
     {
       "id": "github-1427067642",
@@ -294,7 +524,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 151,
-      "score": 2.1818435879447726
+      "score": 2.1818435879447726,
+      "copy": {
+        "en": {
+          "title": "react-tv-player",
+          "meta_description": "A React-based video player component designed for TV-oriented web applications with custom navigation support.",
+          "summary": "react-tv-player is a web-based component designed to facilitate video playback within React applications optimized for television screens. It supports various stream formats and utilizes arrow-key navigation for user interaction.",
+          "why": "The tool provides a structured way to implement custom button controls and navigation logic for big-screen web interfaces. It is compatible with multiple stream types, including HLS, DASH, and direct video file paths.",
+          "caution": "This is a developer-focused web component, not a standalone consumer app; ensure your specific TV browser environment supports the required React dependencies and stream codecs before integration."
+        },
+        "fr": {
+          "title": "react-tv-player",
+          "meta_description": "Un composant de lecteur vidéo React conçu pour les applications web sur téléviseur avec navigation personnalisée.",
+          "summary": "react-tv-player est un composant web destiné à faciliter la lecture vidéo au sein d'applications React optimisées pour les écrans de télévision. Il prend en charge divers formats de flux et utilise la navigation par touches directionnelles.",
+          "why": "L'outil offre une méthode structurée pour implémenter des contrôles personnalisés et une logique de navigation pour les interfaces web sur grand écran. Il est compatible avec plusieurs types de flux, notamment HLS, DASH et les chemins de fichiers vidéo directs.",
+          "caution": "Il s'agit d'un composant pour développeurs et non d'une application autonome ; vérifiez que votre environnement de navigateur TV prend en charge les dépendances React et les codecs de flux nécessaires avant toute intégration."
+        },
+        "ar": {
+          "title": "react-tv-player",
+          "meta_description": "مكون مشغل فيديو مبني على React مصمم لتطبيقات الويب على أجهزة التلفاز مع دعم التنقل المخصص.",
+          "summary": "يعد react-tv-player مكوناً برمجياً يعتمد على الويب لتسهيل تشغيل الفيديو داخل تطبيقات React المخصصة لشاشات التلفاز. يدعم المكون تنسيقات بث متنوعة ويعتمد على التنقل باستخدام مفاتيح الأسهم لتفاعل المستخدم.",
+          "why": "يوفر الأداة طريقة منظمة لتنفيذ أزرار تحكم مخصصة ومنطق تنقل لواجهات الويب على الشاشات الكبيرة. كما أنه متوافق مع أنواع متعددة من البث، بما في ذلك HLS وDASH ومسارات ملفات الفيديو المباشرة.",
+          "caution": "هذا المكون مخصص للمطورين وليس تطبيقاً مستقلاً للمستهلكين؛ تأكد من أن متصفح التلفاز الخاص بك يدعم مكتبات React وبرامج ترميز البث المطلوبة قبل البدء في عملية الدمج."
+        }
+      }
     },
     {
       "id": "github-203590193",
@@ -315,7 +568,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 145,
-      "score": 2.164352855784437
+      "score": 2.164352855784437,
+      "copy": {
+        "en": {
+          "title": "plugin.video.retrospect",
+          "meta_description": "Explore plugin.video.retrospect for Kodi, an open-source add-on designed to aggregate public online TV streams. Review compatibility and requirements.",
+          "summary": "plugin.video.retrospect is an open-source Kodi add-on designed to facilitate access to various publicly available online television streams. It functions as a third-party extension within the Kodi media center environment.",
+          "why": "The add-on provides a centralized interface for organizing multiple web-based video sources. It is developed as an open-source project hosted on GitHub, allowing users to inspect the underlying code.",
+          "caution": "As a third-party Kodi add-on, compatibility depends on your specific Kodi version and operating system; users should be aware that stream availability may change and permissions should be managed carefully."
+        },
+        "fr": {
+          "title": "plugin.video.retrospect",
+          "meta_description": "Découvrez plugin.video.retrospect pour Kodi, une extension open-source permettant d'accéder à des flux TV publics. Vérifiez la compatibilité et les détails.",
+          "summary": "plugin.video.retrospect est une extension Kodi open-source conçue pour faciliter l'accès à divers flux de télévision en ligne accessibles au public. Elle fonctionne comme une extension tierce au sein de l'environnement du centre multimédia Kodi.",
+          "why": "Cette extension offre une interface centralisée pour organiser plusieurs sources vidéo provenant du web. Le projet est disponible en open-source sur GitHub, ce qui permet aux utilisateurs d'examiner le code source.",
+          "caution": "En tant qu'extension tierce pour Kodi, la compatibilité dépend de votre version de Kodi et de votre système d'exploitation ; la disponibilité des flux peut varier et les autorisations doivent être gérées avec prudence."
+        },
+        "ar": {
+          "title": "plugin.video.retrospect",
+          "meta_description": "اكتشف إضافة plugin.video.retrospect لبرنامج Kodi، وهي أداة مفتوحة المصدر للوصول إلى بث القنوات التلفزيونية العامة عبر الإنترنت. تحقق من التوافق.",
+          "summary": "تعد plugin.video.retrospect إضافة مفتوحة المصدر لبرنامج Kodi مصممة لتسهيل الوصول إلى العديد من بث القنوات التلفزيونية المتاحة للجمهور عبر الإنترنت. تعمل هذه الأداة كإضافة خارجية ضمن بيئة مركز وسائط Kodi.",
+          "why": "توفر الإضافة واجهة مركزية لتنظيم مصادر الفيديو المتعددة المتاحة على الويب. يتم تطوير المشروع كمصدر مفتوح على منصة GitHub، مما يتيح للمستخدمين فحص الكود البرمجي.",
+          "caution": "باعتبارها إضافة خارجية لبرنامج Kodi، يعتمد التوافق على إصدار Kodi ونظام التشغيل لديك؛ يجب ملاحظة أن توفر البث قد يتغير، كما ينبغي إدارة الأذونات بحذر."
+        }
+      }
     },
     {
       "id": "github-1426211653",
@@ -336,7 +612,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 139,
-      "score": 2.146128035678238
+      "score": 2.146128035678238,
+      "copy": {
+        "en": {
+          "title": "AeroTizen",
+          "meta_description": "AeroTizen is a GitHub-hosted interface project for Samsung TVs. Explore this utility for managing system bloatware on compatible Tizen devices.",
+          "summary": "AeroTizen is an open-source project designed to provide a streamlined user interface for Samsung television sets. It includes specific tools intended to assist users in managing or removing pre-installed system software.",
+          "why": "This project offers a technical approach to customizing the Tizen OS experience on supported hardware. It is useful for users seeking to reduce system clutter through manual configuration.",
+          "caution": "As a GitHub-hosted project, compatibility is limited to specific Samsung TV models; users should verify their device firmware before attempting any system modifications, as improper use may affect TV functionality."
+        },
+        "fr": {
+          "title": "AeroTizen",
+          "meta_description": "AeroTizen est un projet open-source pour téléviseurs Samsung. Découvrez cet outil pour gérer les logiciels préinstallés sur les appareils Tizen compatibles.",
+          "summary": "AeroTizen est un projet open-source conçu pour offrir une interface utilisateur simplifiée pour les téléviseurs Samsung. Il propose des outils destinés à aider les utilisateurs à gérer ou supprimer les logiciels système préinstallés.",
+          "why": "Ce projet propose une approche technique pour personnaliser l'expérience du système d'exploitation Tizen sur le matériel pris en charge. Il est utile pour les utilisateurs cherchant à réduire l'encombrement du système via une configuration manuelle.",
+          "caution": "En tant que projet hébergé sur GitHub, la compatibilité est limitée à certains modèles de téléviseurs Samsung ; vérifiez le micrologiciel de votre appareil avant toute modification, car une mauvaise manipulation peut affecter le fonctionnement du téléviseur."
+        },
+        "ar": {
+          "title": "AeroTizen",
+          "meta_description": "AeroTizen هو مشروع واجهة مستخدم لأجهزة تلفاز سامسونج. استكشف هذه الأداة لإدارة البرامج المثبتة مسبقاً على أجهزة Tizen المتوافقة.",
+          "summary": "AeroTizen هو مشروع مفتوح المصدر مصمم لتوفير واجهة مستخدم مبسطة لأجهزة تلفاز سامسونج. يتضمن المشروع أدوات مخصصة لمساعدة المستخدمين في إدارة أو إزالة برامج النظام المثبتة مسبقاً.",
+          "why": "يوفر هذا المشروع نهجاً تقنياً لتخصيص تجربة نظام تشغيل Tizen على الأجهزة المدعومة. إنه مفيد للمستخدمين الذين يسعون إلى تقليل فوضى النظام من خلال التكوين اليدوي.",
+          "caution": "باعتباره مشروعاً مستضافاً على GitHub، تقتصر التوافقية على طرازات محددة من تلفاز سامسونج؛ يجب على المستخدمين التحقق من إصدار البرنامج الثابت للجهاز قبل إجراء أي تعديلات، حيث قد يؤدي الاستخدام غير الصحيح إلى التأثير على وظائف التلفاز."
+        }
+      }
     },
     {
       "id": "github-1439070183",
@@ -357,7 +656,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 139,
-      "score": 2.146128035678238
+      "score": 2.146128035678238,
+      "copy": {
+        "en": {
+          "title": "alvidaa",
+          "meta_description": "Discover alvidaa, a home-screen launcher and root path utility for Hisense VIDAA TVs. Explore platform details and repository resources on GitHub.",
+          "summary": "alvidaa is a self-installing home-screen launcher designed for Hisense VIDAA TVs. It provides root paths specifically for 2024 and newer VIDAA firmware versions.",
+          "why": "It offers a specialized solution for modifying the home screen interface on supported television hardware. Developers and advanced users can access the source code and repository details directly on GitHub.",
+          "caution": "Compatibility is restricted to specific TV hardware and firmware versions, and usage may carry risks regarding system stability and manufacturer warranties."
+        },
+        "fr": {
+          "title": "alvidaa",
+          "meta_description": "Découvrez alvidaa, un lanceur d'écran d'accueil et un utilitaire de root pour téléviseurs Hisense VIDAA. Consultez les détails sur GitHub.",
+          "summary": "alvidaa est un lanceur d'écran d'accueil auto-installable conçu pour les téléviseurs Hisense VIDAA. Il fournit des chemins root pour les micrologiciels VIDAA de 2024 et versions ultérieures.",
+          "why": "Il propose une solution spécialisée pour modifier l'interface de l'écran d'accueil sur le matériel de télévision pris en charge. Les utilisateurs avancés peuvent consulter le code source et les fichiers du projet directement sur GitHub.",
+          "caution": "La compatibilité est limitée à des modèles de téléviseurs et des versions de micrologiciels spécifiques, ce qui peut présenter des risques pour la stabilité du système."
+        },
+        "ar": {
+          "title": "alvidaa",
+          "meta_description": "اكتشف alvidaa، مشغل شاشة رئيسية وأداة جذر لأجهزة تلفزيون Hisense VIDAA. تصفح تفاصيل المشروع عبر جيت هب.",
+          "summary": "تطبيق alvidaa هو مشغل شاشة رئيسية ذاتي التثبيت مصمم لتلفزيون Hisense VIDAA. يوفر مسارات الجذر خصيصاً لإصدارات البرامج الثابتة VIDAA لعام 2024 والأحدث.",
+          "why": "يقدم حلاً متخصصة لتعديل واجهة الشاشة الرئيسية على الأجهزة التلفزيونية المدعومة. يمكن للمطورين والمستخدمين المتقدمين الوصول إلى التعليمات البرمجية والمستودع مباشرة على جيت هب.",
+          "caution": "التوافق يقتصر على أجهزة تلفزيون وإصدارات برامج ثابتة محددة، وقد يؤدي استخدامه إلى مخاطر محتملة على استقرار النظام وضمان الجهاز."
+        }
+      }
     },
     {
       "id": "github-313759082",
@@ -378,7 +700,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 138,
-      "score": 2.143014800254095
+      "score": 2.143014800254095,
+      "copy": {
+        "en": {
+          "title": "analytics-swift",
+          "meta_description": "Discover analytics-swift by segmentio, a development tool for adding Segment analytics to Swift applications across multiple Apple platforms.",
+          "summary": "analytics-swift is a software development tool created by segmentio to integrate Segment analytics into Swift applications. It targets developer workflows across supported platforms including tvOS, iOS, watchOS, macOS, and Linux.",
+          "why": "This utility simplifies the integration of analytics tracking within Swift codebases. It is hosted on GitHub as an open-source project for developers managing event data.",
+          "caution": "Compatibility depends entirely on your specific Swift environment and project setup; review the official repository for integration requirements and dependencies."
+        },
+        "fr": {
+          "title": "analytics-swift",
+          "meta_description": "Découvrez analytics-swift de segmentio, un outil de développement pour intégrer les analyses Segment dans les applications Swift.",
+          "summary": "analytics-swift est un outil de développement conçu par segmentio pour intégrer les analyses Segment dans les applications Swift. Il prend en charge différents environnements de développement, notamment tvOS, iOS, watchOS, macOS et Linux.",
+          "why": "Cet outil facilite l'intégration du suivi analytique dans les projets écrits en Swift. Il est disponible sur GitHub en tant que projet open-source pour les équipes de développement.",
+          "caution": "La compatibilité dépend strictement de votre environnement Swift et de la configuration de votre projet ; consultez le dépôt officiel pour connaître les dépendances."
+        },
+        "ar": {
+          "title": "analytics-swift",
+          "meta_description": "تعرف على analytics-swift من segmentio، وهي أداة تطوير لإضافة تحليل بيانات Segment إلى تطبيقات Swift.",
+          "summary": "تطبيق analytics-swift هو أداة تطوير برمجية تم إنشاؤها بواسطة segmentio لدمج تحليلات Segment في تطبيقات Swift. وهي تستهدف سير عمل المطورين عبر المنصات المدعومة بما في ذلك tvOS وiOS وwatchOS وmacOS وLinux.",
+          "why": "تساعد هذه الأداة في تبسيط عملية دمج تتبع التحليلات داخل قواعد mã Swift البرمجية. يتم استضافتها كمشروع مفتوح المصدر على موقع GitHub للمطورين.",
+          "caution": "تعتمد التوافقية بشكل كامل على بيئة Swift الخاصة بك وإعدادات مشروعك؛ يرجى مراجعة المستودع الرسمي لمعرفة متطلبات التكامل والتبعيات."
+        }
+      }
     },
     {
       "id": "github-1432261568",
@@ -399,7 +744,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 132,
-      "score": 2.123851640967086
+      "score": 2.123851640967086,
+      "copy": {
+        "en": {
+          "title": "OmniShizuku",
+          "meta_description": "Explore OmniShizuku, an open-source utility for Shizuku, ADB, and Dhizuku workflows supporting Android phones, TV, and Wear OS.",
+          "summary": "OmniShizuku is an open-source Android utility designed for managing Shizuku, ADB, and Dhizuku workflows. It provides specialized tools intended for Android phones, Android TV, and Wear OS devices.",
+          "why": "It offers an open-source approach to handling advanced system-level workflows on supported devices. The utility consolidates multiple developer-focused management tools into a single project.",
+          "caution": "Compatibility depends entirely on your specific hardware and system environment; verify your device support and required permissions before use."
+        },
+        "fr": {
+          "title": "OmniShizuku",
+          "meta_description": "Découvrez OmniShizuku, un utilitaire open source pour les flux Shizuku, ADB et Dhizuku sur Android, TV et Wear OS.",
+          "summary": "OmniShizuku est un utilitaire Android open source conçu pour la gestion des flux Shizuku, ADB et Dhizuku. Il intègre des outils adaptés aux téléphones Android, à Android TV et aux appareils Wear OS.",
+          "why": "Il propose une approche open source pour centraliser les tâches de configuration et de gestion système avancées. L'application regroupe plusieurs fonctions utiles pour les flux de travail techniques.",
+          "caution": "La compatibilité varie selon votre matériel et votre version du système ; vérifiez les prérequis et les autorisations nécessaires avant l'installation."
+        },
+        "ar": {
+          "title": "OmniShizuku",
+          "meta_description": "اكتشف OmniShizuku، أداة مفتوحة المصدر لإدارة مهام Shizuku وADB وDhizuku لأجهزة أندرويد والتلفزيون.",
+          "summary": "أداة OmniShizuku هي تطبيق أندرويد مفتوحة المصدر مخصصة لإدارة مهام Shizuku وADB وDhizuku. توفر أدوات مساعدة موجهة لهواتف أندرويد وأجهزة أندرويد تي في ونظام Wear OS.",
+          "why": "تقدم الأداة حلماً مفتوح المصدر للتعامل مع مهام النظام المتقدمة على الأجهزة المدعومة. تجمع المنصة أدوات متعددة للمطورين في مشروع واحد.",
+          "caution": "تعتمد التوافقية على الأجهزة وبيئة النظام الخاصة بك؛ تحقق من دعم جهازك والأذونات المطلوبة قبل البدء في الاستخدام."
+        }
+      }
     },
     {
       "id": "github-684513629",
@@ -420,7 +788,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 126,
-      "score": 2.103803720955957
+      "score": 2.103803720955957,
+      "copy": {
+        "en": {
+          "title": "plugin.video.jacktook",
+          "meta_description": "Explore the plugin.video.jacktook Kodi addon for media discovery and playback. Review compatibility and technical requirements before installation.",
+          "summary": "plugin.video.jacktook is a community-developed Kodi addon designed for media discovery and playback. It is hosted as an open-source project on GitHub.",
+          "why": "The addon provides a centralized interface for users to manage media playback within the Kodi environment. It is maintained as a public repository for those familiar with manual Kodi addon installation.",
+          "caution": "This is a third-party Kodi addon; verify compatibility with your specific Kodi version and operating system before use, as manual installation may pose security risks."
+        },
+        "fr": {
+          "title": "plugin.video.jacktook",
+          "meta_description": "Découvrez l'extension Kodi plugin.video.jacktook pour la lecture multimédia. Vérifiez la compatibilité et les prérequis techniques avant l'installation.",
+          "summary": "plugin.video.jacktook est une extension Kodi développée par la communauté pour la découverte et la lecture de médias. Ce projet est disponible en open-source sur GitHub.",
+          "why": "L'extension offre une interface pour gérer la lecture de contenus au sein de l'environnement Kodi. Elle est destinée aux utilisateurs habitués à l'installation manuelle d'extensions.",
+          "caution": "Il s'agit d'une extension tierce pour Kodi ; vérifiez la compatibilité avec votre version de Kodi et votre système d'exploitation, car l'installation manuelle comporte des risques."
+        },
+        "ar": {
+          "title": "plugin.video.jacktook",
+          "meta_description": "استكشف إضافة Kodi المسماة plugin.video.jacktook لاكتشاف الوسائط وتشغيلها. تحقق من التوافق والمتطلبات التقنية قبل التثبيت.",
+          "summary": "تعد plugin.video.jacktook إضافة لبرنامج Kodi تم تطويرها من قبل المجتمع لاكتشاف الوسائط وتشغيلها. يتم استضافة هذا المشروع كمصدر مفتوح على منصة GitHub.",
+          "why": "توفر الإضافة واجهة مركزية للمستخدمين لإدارة تشغيل الوسائط داخل بيئة Kodi. وهي مخصصة للمستخدمين الذين لديهم خبرة في التثبيت اليدوي لإضافات Kodi.",
+          "caution": "هذه إضافة تابعة لجهة خارجية؛ يرجى التحقق من توافقها مع إصدار Kodi ونظام التشغيل الخاص بك قبل الاستخدام، حيث إن التثبيت اليدوي قد ينطوي على مخاطر أمنية."
+        }
+      }
     },
     {
       "id": "github-35545868",
@@ -441,7 +832,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 125,
-      "score": 2.100370545117563
+      "score": 2.100370545117563,
+      "copy": {
+        "en": {
+          "title": "plugin.video.example",
+          "meta_description": "A basic video plugin for the Kodi media center. Explore this open-source project hosted on GitHub for custom media playback integration.",
+          "summary": "plugin.video.example is an open-source video plugin designed for the Kodi media center environment. It provides a foundational framework for users looking to integrate custom video playback functionality.",
+          "why": "This project is useful for developers or advanced users who need a template for building Kodi-compatible video add-ons. It is publicly available on GitHub, allowing for direct inspection of the source code.",
+          "caution": "Compatibility depends on your specific Kodi version and operating system; ensure you review the repository documentation for installation requirements and potential security implications of third-party add-ons."
+        },
+        "fr": {
+          "title": "plugin.video.example",
+          "meta_description": "Un plugin vidéo simple pour le centre multimédia Kodi. Découvrez ce projet open-source disponible sur GitHub pour l'intégration de lecture média.",
+          "summary": "plugin.video.example est un plugin vidéo open-source conçu pour l'environnement du centre multimédia Kodi. Il offre une structure de base pour les utilisateurs souhaitant intégrer des fonctionnalités de lecture vidéo personnalisées.",
+          "why": "Ce projet est utile aux développeurs ou aux utilisateurs avancés ayant besoin d'un modèle pour créer des extensions vidéo compatibles avec Kodi. Il est disponible publiquement sur GitHub, permettant une inspection directe du code source.",
+          "caution": "La compatibilité dépend de votre version de Kodi et de votre système d'exploitation ; veuillez consulter la documentation du dépôt pour les exigences d'installation et les implications de sécurité liées aux extensions tierces."
+        },
+        "ar": {
+          "title": "plugin.video.example",
+          "meta_description": "إضافة فيديو بسيطة لمركز الوسائط Kodi. استكشف هذا المشروع مفتوح المصدر على GitHub لدمج تشغيل الوسائط المخصصة.",
+          "summary": "تعد إضافة plugin.video.example إضافة فيديو مفتوحة المصدر مصممة لبيئة مركز الوسائط Kodi. توفر هذه الإضافة إطاراً أساسياً للمستخدمين الذين يتطلعون إلى دمج وظائف تشغيل الفيديو المخصصة.",
+          "why": "هذا المشروع مفيد للمطورين أو المستخدمين المتقدمين الذين يحتاجون إلى نموذج لبناء إضافات فيديو متوافقة مع Kodi. المشروع متاح للجمهور على GitHub، مما يسمح بالاطلاع المباشر على الكود المصدري.",
+          "caution": "تعتمد التوافقية على إصدار Kodi ونظام التشغيل لديك؛ تأكد من مراجعة وثائق المستودع لمعرفة متطلبات التثبيت والآثار الأمنية المحتملة المرتبطة بإضافات الطرف الثالث."
+        }
+      }
     },
     {
       "id": "github-1154079142",
@@ -462,7 +876,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 123,
-      "score": 2.093421685162235
+      "score": 2.093421685162235,
+      "copy": {
+        "en": {
+          "title": "CastBay",
+          "meta_description": "CastBay is an open-source receiver for AirPlay and DLNA protocols designed for Android-based display devices and TV hardware.",
+          "summary": "CastBay is an open-source software project that functions as a receiver for AirPlay and DLNA streaming protocols. It is designed to facilitate media casting and screen mirroring on Android-based TV hardware and displays.",
+          "why": "The application supports the reception of video, audio, and screen mirroring data from compatible sender devices. It provides a technical solution for users looking to integrate Android displays into existing AirPlay or DLNA home network environments.",
+          "caution": "As an open-source project hosted on GitHub, users should verify hardware compatibility with their specific TV model and be aware that performance may vary based on network stability and device-specific OS limitations."
+        },
+        "fr": {
+          "title": "CastBay",
+          "meta_description": "CastBay est un récepteur open-source pour les protocoles AirPlay et DLNA, conçu pour les appareils Android et les écrans de télévision.",
+          "summary": "CastBay est un projet logiciel open-source qui agit comme un récepteur pour les protocoles de diffusion AirPlay et DLNA. Il est conçu pour permettre la projection d'écran et la diffusion de médias sur des appareils équipés du système Android.",
+          "why": "L'application permet la réception de flux vidéo, audio et de mise en miroir d'écran provenant d'appareils compatibles sur le réseau. Elle offre une solution technique pour intégrer des écrans Android dans des environnements de diffusion domestiques existants.",
+          "caution": "En tant que projet open-source hébergé sur GitHub, les utilisateurs doivent vérifier la compatibilité matérielle avec leur modèle de téléviseur et noter que les performances dépendent de la stabilité du réseau et des limitations du système d'exploitation."
+        },
+        "ar": {
+          "title": "CastBay",
+          "meta_description": "CastBay هو تطبيق مفتوح المصدر لاستقبال بروتوكولات AirPlay و DLNA، مصمم لأجهزة العرض التي تعمل بنظام أندرويد.",
+          "summary": "يعد CastBay مشروعاً برمجياً مفتوح المصدر يعمل كمستقبل لبروتوكولات البث AirPlay و DLNA. تم تصميمه لتسهيل عرض الشاشة وبث الوسائط على أجهزة التلفاز والشاشات التي تعمل بنظام أندرويد.",
+          "why": "يدعم التطبيق استقبال بيانات الفيديو والصوت ومشاركة الشاشة من الأجهزة المرسلة المتوافقة عبر الشبكة. يوفر حلاً تقنياً للمستخدمين الذين يرغبون في دمج شاشات أندرويد ضمن بيئات البث المنزلية الحالية.",
+          "caution": "باعتباره مشروعاً مفتوح المصدر مستضافاً على GitHub، يجب على المستخدمين التحقق من توافق الأجهزة مع طراز التلفاز الخاص بهم، مع العلم أن الأداء قد يختلف بناءً على استقرار الشبكة وقيود نظام التشغيل."
+        }
+      }
     },
     {
       "id": "github-1488390077",
@@ -483,7 +920,30 @@
       "discovered_at": "2026-12-11",
       "kind": "tv-apps",
       "stars": 118,
-      "score": 2.075546961392531
+      "score": 2.075546961392531,
+      "copy": {
+        "en": {
+          "title": "simbox",
+          "meta_description": "Explore simbox, a GitHub-hosted project designed for running Apple ecosystem simulators on Linux environments without requiring Mac hardware.",
+          "summary": "simbox is a technical project hosted on GitHub that aims to facilitate the execution of Apple operating system simulators on Linux. It is designed for developers seeking to utilize SwiftUI and XCTest frameworks within a Linux-based workflow.",
+          "why": "The project provides a potential pathway for developers to test Apple-targeted code without dedicated Mac hardware. It focuses on integrating macOS KVM and simulator environments directly into Linux systems.",
+          "caution": "This is a complex technical tool that requires advanced Linux knowledge; users should verify hardware compatibility and system requirements before attempting installation, as it involves low-level virtualization."
+        },
+        "fr": {
+          "title": "simbox",
+          "meta_description": "Découvrez simbox, un projet GitHub permettant d'exécuter des simulateurs de l'écosystème Apple sur Linux sans matériel Mac dédié.",
+          "summary": "simbox est un projet technique hébergé sur GitHub visant à faciliter l'exécution de simulateurs de systèmes d'exploitation Apple sur Linux. Il est destiné aux développeurs souhaitant utiliser les frameworks SwiftUI et XCTest dans un environnement Linux.",
+          "why": "Ce projet offre une solution potentielle pour tester du code destiné à Apple sans posséder de matériel Mac. Il se concentre sur l'intégration de KVM macOS et d'environnements de simulation directement sur des systèmes Linux.",
+          "caution": "Il s'agit d'un outil technique complexe nécessitant des connaissances avancées en Linux ; vérifiez la compatibilité matérielle et les prérequis système avant toute installation, car cela implique une virtualisation de bas niveau."
+        },
+        "ar": {
+          "title": "simbox",
+          "meta_description": "استكشف مشروع simbox المتاح على GitHub لتشغيل محاكيات نظام Apple على بيئات Linux دون الحاجة إلى أجهزة Mac.",
+          "summary": "يعد simbox مشروعاً تقنياً مستضافاً على GitHub يهدف إلى تسهيل تشغيل محاكيات أنظمة تشغيل Apple على بيئة Linux. تم تصميم الأداة للمطورين الذين يسعون لاستخدام إطارات عمل SwiftUI و XCTest ضمن سير عمل يعتمد على Linux.",
+          "why": "يوفر المشروع مساراً محتملاً للمطورين لاختبار الأكواد الموجهة لأنظمة Apple دون الحاجة إلى أجهزة Mac مخصصة. يركز المشروع على دمج macOS KVM وبيئات المحاكاة مباشرة في أنظمة Linux.",
+          "caution": "هذه أداة تقنية معقدة تتطلب معرفة متقدمة بنظام Linux؛ يجب على المستخدمين التحقق من توافق الأجهزة ومتطلبات النظام قبل محاولة التثبيت، حيث يتضمن المشروع تقنيات محاكاة افتراضية منخفضة المستوى."
+        }
+      }
     },
     {
       "id": "github-1383906056",
@@ -2103,7 +2563,32 @@
       "score": 1.6127838567197355
     }
   ],
-  "published": [],
-  "failures": {},
+  "published": [
+    "github-1012199522",
+    "github-1154079142",
+    "github-1221086371",
+    "github-1261501126",
+    "github-1426211653",
+    "github-1430191134",
+    "github-1431111949",
+    "github-1432261568",
+    "github-1433351392",
+    "github-1439070183",
+    "github-1488390077",
+    "github-203590193",
+    "github-24687367",
+    "github-247681382",
+    "github-25323654",
+    "github-313759082",
+    "github-35545868",
+    "github-401079899",
+    "github-684513629",
+    "github-688997852"
+  ],
+  "failures": {
+    "github-1444612309": "Thin or incorrect localized copy en",
+    "github-311453102": "Thin or incorrect localized copy en",
+    "github-1427067642": "Thin or incorrect localized copy en"
+  },
   "source_note": "Multiple public catalogs; canonical publisher verification required; see SOURCE logs"
 }
