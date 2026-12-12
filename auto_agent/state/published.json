@@ -41559,5 +41559,571 @@
         "limitations": "يتطلب معرفة مسبقة بآلية عمل وكلاء Pi ويعتمد على الجلسات والإعدادات الأساسية لكي يعمل بشكل صحيح."
       }
     }
+  },
+  {
+    "id": "guohuiyuan/go-novel-dl",
+    "slug": "go-novel-dl",
+    "name": "go-novel-dl",
+    "description": "go-novel-dl 是 Go 语言开发的多源小说下载器，支持 CLI 与 Web 界面，可跨站点并发搜索、一键下载并导出，已适配 ESJZone、SFACG、刺猬猫、若初文学等多个书源。novel-dl交流群：1094455212",
+    "stars": 533,
+    "last_release": "2026-11-24T11:44:00Z",
+    "last_push": "2026-12-12T10:22:30Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "go-novel-dl-desktop-linux-amd64.AppImage",
+      "go-novel-dl-desktop-linux-amd64.deb",
+      "go-novel-dl-desktop-linux-amd64.rpm",
+      "go-novel-dl-desktop-macos-amd64.dmg",
+      "go-novel-dl-desktop-macos-amd64.pkg",
+      "go-novel-dl-desktop-macos-arm64.dmg",
+      "go-novel-dl-desktop-macos-arm64.pkg",
+      "go-novel-dl_linux_386.deb"
+    ],
+    "repo_url": "https://github.com/guohuiyuan/go-novel-dl",
+    "release_url": "https://github.com/guohuiyuan/go-novel-dl/releases/tag/v1.0.23",
+    "topics": [
+      "android",
+      "book-downloader",
+      "chinese-novel",
+      "cli",
+      "cross-platform",
+      "desktop-app",
+      "ebook",
+      "epub",
+      "go",
+      "golang",
+      "light-novel",
+      "novel",
+      "novel-downloader",
+      "novel-reader",
+      "novel-scraper",
+      "scraper",
+      "self-hosted",
+      "web-app",
+      "web-novel",
+      "web-scraping"
+    ],
+    "category": "Utilities",
+    "score": 48.821,
+    "trends": [],
+    "selected_date": "2026-12-12",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/guohuiyuan/go-novel-dl/main/internal/web/templates/icon-256.png",
+    "copy": {
+      "en": {
+        "title": "go-novel-dl Download & Desktop Guide | NEXDO",
+        "meta_description": "Explore go-novel-dl, a Go-based multi-source novel downloader with CLI, Web UI, and desktop support. Learn features, download links, and install safely.",
+        "keyword": "go-novel-dl",
+        "summary": "go-novel-dl is a multi-source novel downloader developed in Go, offering CLI, Web UI, and optional desktop shell wrappers. It supports concurrent cross-site searching, one-click downloading, and exporting across platforms like ESJZone and SFACG. The tool uses a unified runtime structure to handle task queues, configuration management, and local storage.",
+        "benefits": "Enables concurrent multi-site searches with custom sorting and supports exporting novels into TXT, HTML, or EPUB formats. Includes a built-in Web reader and an asynchronous task queue with progress tracking.",
+        "install": "Download the matching desktop package for your operating system and CPU architecture from the official GitHub releases page. Alternatively, select the appropriate installer from https://github.com/guohuiyuan/go-novel-dl/releases/latest.",
+        "limitations": "Some supported sites may require manual login cookies, configuration adjustments, or image handling parameters depending on the source structure."
+      },
+      "fr": {
+        "title": "go-novel-dl Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Découvrez go-novel-dl, un téléchargeur de romans multi-sources en Go avec CLI, interface Web et versions de bureau. Consultez le guide d'installation.",
+        "keyword": "go-novel-dl",
+        "summary": "go-novel-dl est un outil de téléchargement de romans multi-sources développé en Go, proposant une interface en ligne de commande (CLI), une interface Web et des enveloppes de bureau optionnelles. Il permet la recherche concurrente multi-sites, le téléchargement en un clic et l'exportation vers divers formats. L'architecture unifiée gère les files d'attente de tâches, le stockage local et la configuration centralisée.",
+        "benefits": "Permet des recherches simultanées sur plusieurs sites avec un tri personnalisé et prend en charge l'exportation au format TXT, HTML ou EPUB. Intègre un lecteur Web et une file d'attente de téléchargement asynchrone avec suivi de progression.",
+        "install": "Téléchargez le paquet de bureau correspondant à votre système d'exploitation et à l'architecture de votre processeur depuis la page officielle des versions GitHub. Vous pouvez également choisir le programme d'installation approprié sur https://github.com/guohuiyuan/go-novel-dl/releases/latest.",
+        "limitations": "Certains sites pris en charge peuvent nécessiter des cookies de connexion manuels ou des ajustements de configuration en fonction de la source."
+      },
+      "ar": {
+        "title": "go-novel-dl Download & Desktop Guide | NEXDO",
+        "meta_description": "تحميل برنامج go-novel-dl أداة تنزيل الروايات متعددة المصادر بلغة جو مع واجهة سطر الأوامر وتطبيق سطح المكتب. تعرف على خطوات التثبيت الآمنة.",
+        "keyword": "go-novel-dl",
+        "summary": "برنامج go-novel-dl هو أداة لتنزيل الروايات من مصادر متعددة مطورة بلغة Go، وتوفر واجهة سطر أوامر (CLI) وواجهة ويب وغلاف سطح مكتب اختيارياً. تدعم الأداة البحث المتزامن عبر مواقع متعددة والتنزيل بنقرة واحدة والتصدير إلى تنسيقات مختلفة. تعتمد على وقت تشغيل موحد لإدارة طوابير المهام والتخزين المحلي ومركز الإعدادات.",
+        "benefits": "يتيح البحث المتزامن عبر مواقع متعددة مع الفرز المخصص، ويدعم تصدير الروايات بتنسيقات TXT أو HTML أو EPUB. يتضمن قارئ ويب مدمج وطابور مهام غير متزامن مع تتبع التقدم.",
+        "install": "قم بتنزيل حزمة سطح المكتب المتوافقة مع نظام التشغيل ومعمارية المعالج الخاصة بك من صفحة الإصدارات الرسمية على جيثب. بدلاً من ذلك، حدد المثبت المناسب من الرابط https://github.com/guohuiyuan/go-novel-dl/releases/latest.",
+        "limitations": "قد تتطلب بعض المواقع المدعومة ملفات تعريف ارتباط لتسجيل الدخول اليدوي أو تعديلات في الإعدادات اعتماداً على هيكل المصدر."
+      }
+    }
+  },
+  {
+    "id": "since2006/shell-rs",
+    "slug": "shell-rs",
+    "name": "shell-rs",
+    "description": "High-performance native SSH client in Rust, GPU-rendered with GPUI: host manager, terminal, WinSCP-style SFTP and port forwarding. Rust 编写、GPU 渲染的原生 SSH 客户端。",
+    "stars": 937,
+    "last_release": "2026-12-12T00:05:03Z",
+    "last_push": "2026-12-12T10:56:52Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "ShellRS-0.1.23-linux-aarch64.AppImage",
+      "ShellRS-0.1.23-linux-x86_64.AppImage",
+      "ShellRS-0.1.23-macos-aarch64.dmg",
+      "ShellRS-0.1.23-macos-x86_64.dmg",
+      "ShellRS-0.1.23-windows-x86_64-setup.exe"
+    ],
+    "repo_url": "https://github.com/since2006/shell-rs",
+    "release_url": "https://github.com/since2006/shell-rs/releases/tag/v0.1.23",
+    "topics": [
+      "ai-agents",
+      "cross-platform",
+      "desktop-app",
+      "devops",
+      "gpu",
+      "gpui",
+      "jump-host",
+      "port-forwarding",
+      "rust",
+      "sftp",
+      "sftp-client",
+      "ssh",
+      "ssh-client",
+      "terminal",
+      "terminal-emulator",
+      "winscp",
+      "xshell"
+    ],
+    "category": "Developer",
+    "score": 73.811,
+    "trends": [],
+    "selected_date": "2026-12-12",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/since2006/shell-rs/main/assets/logo/shellrs.svg",
+    "copy": {
+      "en": {
+        "title": "shell-rs Download & Desktop Guide | NEXDO",
+        "meta_description": "Download shell-rs, a high-performance native SSH client written in Rust with GPU rendering, host manager, SFTP, and port forwarding.",
+        "keyword": "shell-rs SSH client",
+        "summary": "Shell-rs is a high-performance, native, cross-platform SSH client written in Rust and rendered via GPU using GPUI. It integrates host management, a tabbed terminal, a WinSCP-style dual-pane SFTP browser, and SSH port forwarding into a single application. Host configurations and forwarding rules are stored in a local SQLite database, while secrets are kept in the system keychain.",
+        "benefits": "Combines terminal access, SFTP file transfer, and port forwarding in a GPU-accelerated window. Employs system keychains and local SQLite storage for managing host credentials and configurations.",
+        "install": "Download the appropriate setup installer or AppImage for your operating system directly from the official GitHub releases repository. Verify your platform architecture before running the downloaded installation asset.",
+        "limitations": "Relies on system keychains for credential security, which requires proper configuration of Secret Service, macOS Keychain, or Windows Credential Manager."
+      },
+      "fr": {
+        "title": "shell-rs Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez shell-rs, un client SSH natif haute performance écrit en Rust avec rendu GPU, gestionnaire d'hôtes, SFTP et redirection de port.",
+        "keyword": "client SSH shell-rs",
+        "summary": "Shell-rs est un client SSH natif multiplateforme haute performance, écrit en Rust et rendu par GPU via GPUI. Il intègre la gestion des hôtes, un terminal à onglets, un explorateur SFTP à double volet de style WinSCP et la redirection de port SSH dans une seule application. Les configurations d'hôtes sont stockées dans une base de données SQLite locale, tandis que les secrets sont conservés dans le trousseau du système.",
+        "benefits": "Associe l'accès au terminal, le transfert de fichiers SFTP et la redirection de port dans une interface accélérée par GPU. Utilise les trousseaux de clés système et une base SQLite locale pour gérer les identifiants.",
+        "install": "Téléchargez le programme d'installation ou l'AppImage correspondant à votre système d'exploitation directement depuis le dépôt officiel des versions GitHub. Vérifiez l'architecture de votre plateforme avant d'exécuter le fichier.",
+        "limitations": "Nécessite une configuration adéquate du service de clés du système d'exploitation pour le stockage sécurisé des mots de passe."
+      },
+      "ar": {
+        "title": "shell-rs تحميل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل shell-rs، عميل SSH أصلي عالي الأداء مكتوب بلغة Rust مع رندر رسومي، وإدارة الخوادم، وSFTP، وإعادة توجيه المنافذ.",
+        "keyword": "عميل SSH shell-rs",
+        "summary": "برنامج shell-rs هو عميل SSH أصلي متعدد المنصات وعالي الأداء مكتوب بلغة Rust ومرئي عبر وحدة معالجة الرسومات باستخدام GPUI. يجمع التطبيق بين إدارة المضيفين، وطرفية تبويب، ومتصفح SFTP ثنائي اللوحة، وإعادة توجيه المنافذ في نافذة واحدة. يتم تخزين إعدادات المضيفين في قاعدة بيانات SQLite محلية، بينما يتم الاحتفاظ بكلمات المرور في سلسلة مفاتيح النظام.",
+        "benefits": "يجمع بين الوصول إلى الطرفية، ونقل ملفات SFTP، وإعادة توجيه المنافذ في واجهة واحدة محسنة رسومياً. يستخدم سلاسل مفاتيح النظام وقاعدة بيانات محلية لإدارة بيانات الاعتماد بأمان.",
+        "install": "قم بتنزيل المثبت المناسب أو حزمة AppImage لنظام التشغيل الخاص بك مباشرة من مستودع الإصدارات الرسمي على GitHub. تحقق من توافق بنية نظامك قبل تشغيل ملف التثبيت.",
+        "limitations": "يعتمد على خدمة سلاسل مفاتيح النظام لتخزين بيانات الاعتماد، مما يتطلب ضبط إعدادات التخزين السرية الخاصة بالنظام بشكل صحيح."
+      }
+    }
+  },
+  {
+    "id": "Wangnov/codex-threadripper",
+    "slug": "codex-threadripper",
+    "name": "codex-threadripper",
+    "description": "Keep Codex thread history aligned to one provider bucket.",
+    "stars": 395,
+    "last_release": "2026-12-12T10:00:01Z",
+    "last_push": "2026-12-12T09:48:46Z",
+    "license": "MIT",
+    "assets": [
+      "codex-threadripper-x86_64-pc-windows-msvc.msi"
+    ],
+    "repo_url": "https://github.com/Wangnov/codex-threadripper",
+    "release_url": "https://github.com/Wangnov/codex-threadripper/releases/tag/v0.3.7",
+    "topics": [
+      "ai-agents",
+      "cli",
+      "codex",
+      "developer-tools",
+      "openai-codex",
+      "worktree"
+    ],
+    "category": "Developer",
+    "score": 67.159,
+    "trends": [],
+    "selected_date": "2026-12-12",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/Wangnov/codex-threadripper/main/logo.png",
+    "copy": {
+      "en": {
+        "title": "codex-threadripper Download & Desktop Guide | NEXDO",
+        "meta_description": "Download codex-threadripper to keep Codex thread history aligned to one provider bucket. Access installation steps, requirements, and features.",
+        "keyword": "codex-threadripper",
+        "summary": "codex-threadripper is a developer utility designed to unify Codex thread history across different model providers. When switching model providers in Codex, previous sessions can become hidden because thread records are tied to specific provider buckets in the SQLite state database and rollout JSONL files. This software aligns these records into a single active provider bucket so that resume commands and client applications can access complete session histories.",
+        "benefits": "Enables seamless session continuity and history recovery when switching between multiple model providers within Codex. Automatically handles SQLite database updates and rollout JSONL file modifications while creating backups prior to synchronization.",
+        "install": "Download the official MSI installer or architecture-specific package directly from the GitHub releases page. Alternatively, install it using Homebrew via brew install wangnov/tap/codex-threadripper, npm, or Cargo.",
+        "limitations": "Modifies internal SQLite state databases and rollout JSONL files, requiring proper backups to prevent unexpected data loss during manual overrides. Specific legacy rollout configurations may involve padding constraints or require careful command usage."
+      },
+      "fr": {
+        "title": "codex-threadripper Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez codex-threadripper pour aligner l'historique des threads Codex sur un seul compartiment de fournisseur. Consultez l'installation et les détails.",
+        "keyword": "codex-threadripper",
+        "summary": "codex-threadripper est un outil de développement conçu pour regrouper l'historique des threads Codex sous un même fournisseur de modèles. Lorsque vous changez de fournisseur dans Codex, les sessions précédentes peuvent disparaître car les enregistrements sont rattachés à des compartiments spécifiques dans la base de données SQLite et les fichiers rollout JSONL. Ce logiciel unifie ces registres afin que les commandes de reprise et les applications clientes affichent l'intégralité de l'historique.",
+        "benefits": "Permet de maintenir la continuité des sessions et de retrouver l'historique complet lors de l'utilisation de plusieurs fournisseurs de modèles sur Codex. Effectue automatiquement des sauvegardes avant la synchronisation des bases de données SQLite et des fichiers journaux.",
+        "install": "Téléchargez le programme d'installation MSI officiel ou l'archive correspondante directement depuis la page des versions GitHub. Vous pouvez également l'installer via Homebrew avec brew install wangnov/tap/codex-threadripper, npm ou Cargo.",
+        "limitations": "Modifie les bases de données SQLite internes et les fichiers JSONL, ce qui nécessite de prêter attention aux sauvegardes automatiques. Certaines configurations héritées peuvent impliquer des contraintes de remplissage lors du traitement."
+      },
+      "ar": {
+        "title": "تحميل برنامج codex-threadripper ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل codex-threadripper لمزامنة سجل محادثات Codex في حاגת مزود واحد. تعرف على خطوات التثبيت والميزات والقيود بدقة.",
+        "keyword": "codex-threadripper",
+        "summary": "تطبيق codex-threadripper هو أداة مطورين مخصصة للحفاظ على توحيد سجل محادثات كودكس ضمن حاوية مزود واحد. عند التبديل بين مزودي النماذج، قد تختفي الجلسات السابقة نظراً لارتباط سجلات الخيوط بقواعد بيانات SQLite وملفات rollout JSONL الخاصة بكل مزود. يعمل هذا البرنامج على مواءمة هذه السجلات لكي تتمكن أوامر الاستئناف وتطبيقات العملاء من عرض سجل الجلسات كاملاً.",
+        "benefits": "يضمن استمرارية الجلسات واسترجاع السجل الكامل عند التنقل بين مزودي نماذج متعددة داخل كودكس. يتعامل تلقائياً مع تحديثات قاعدة بيانات SQLite وتعديلات ملفات السجل مع إنشاء نسخ احتياطية قبل المزامنة.",
+        "install": "قم بتنزيل مثبت MSI الرسمي أو الحزمة المتوافقة مباشرة من صفحة الإصدارات الرسمية على جيثب. بدلاً من ذلك، يمكن تثبيته عبر حزم Homebrew باستخدام الأمر brew install wangnov/tap/codex-threadripper أو عبر npm أو Cargo.",
+        "limitations": "يقوم بتعديل قاعدة بيانات SQLite وملفات السجل الداخلية، مما يستوجب الاعتماد على النسخ الاحتياطية لتفادي أي أخطاء. قد تتطلب بعض ملفات السجل القديمة قيوداً إضافية أثناء عمليات المعالجة."
+      }
+    }
+  },
+  {
+    "id": "SLEEPYBQ/MemoSync",
+    "slug": "memosync",
+    "name": "MemoSync",
+    "description": "Co-manage memory with your coding agent across sessions. A local workbench for Claude Code, Codex, Pi and OpenCode.",
+    "stars": 469,
+    "last_release": "2026-12-12T11:31:45Z",
+    "last_push": "2026-12-12T11:31:44Z",
+    "license": "MIT",
+    "assets": [
+      "MemoSync-0.48.0-linux-x64.AppImage",
+      "MemoSync-0.48.0-linux-x64.deb",
+      "MemoSync-0.48.0-macos-arm64.dmg",
+      "MemoSync-0.48.0-macos-x64.dmg",
+      "MemoSync-0.48.0-windows-x64-Setup.exe"
+    ],
+    "repo_url": "https://github.com/SLEEPYBQ/MemoSync",
+    "release_url": "https://github.com/SLEEPYBQ/MemoSync/releases/tag/v0.48.0",
+    "topics": [
+      "agent-memory",
+      "agentic-coding",
+      "ai-agents",
+      "ai-coding",
+      "claude",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "context-engineering",
+      "developer-tools",
+      "hci",
+      "human-ai-collaboration",
+      "llm-agents",
+      "llm-memory",
+      "local-first",
+      "memory-management",
+      "metacognition",
+      "openai-codex"
+    ],
+    "category": "Developer",
+    "score": 68.804,
+    "trends": [],
+    "selected_date": "2026-12-12",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/SLEEPYBQ/MemoSync/main/assets/icon.svg",
+    "copy": {
+      "en": {
+        "title": "MemoSync Download & Desktop Guide | NEXDO",
+        "meta_description": "Download MemoSync to co-manage memory with coding agents like Claude Code and Codex. Read system constraints and installation steps.",
+        "keyword": "MemoSync desktop app",
+        "summary": "MemoSync is a local-first workbench designed to co-manage memory with coding agents such as Claude Code, Codex, Pi, and OpenCode across sessions. It provides visibility into agent memory files, allowing developers to review, edit, accept, or dismiss memory changes before and after turns. Users can also switch to an automatic mode when less manual supervision is required.",
+        "benefits": "Enables granular review of proposed agent memory updates and tracks which memories were used during a turn. Helps maintain control over project context by filtering duplicates, conflicts, and stale rules.",
+        "install": "Download the appropriate setup asset for your operating system from the official GitHub releases page. Run the downloaded installer file to complete setup on your desktop environment.",
+        "limitations": "Requires Bun version 1.3.5 or higher as indicated in the publisher documentation. Specific performance benchmarks and hardware requirements are unknown."
+      },
+      "fr": {
+        "title": "Télécharger MemoSync - Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez MemoSync pour co-gérer la mémoire de vos agents de codage comme Claude Code et Codex. Consultez les étapes d'installation.",
+        "keyword": "MemoSync application de bureau",
+        "summary": "MemoSync est un atelier local conçu pour co-gérer la mémoire de vos agents de codage, notamment Claude Code, Codex, Pi et OpenCode, entre différentes sessions. Cet outil permet d'afficher et de contrôler les éléments mémorisés, offrant la possibilité de valider, modifier ou rejeter les modifications avant chaque intervention. Il inclut également un mode automatique pour déléguer la gestion de la mémoire lorsque cela est nécessaire.",
+        "benefits": "Permet de vérifier précisément les mises à jour de mémoire proposées par l'agent et d'identifier celles qui ont été appliquées. Aide à structurer et nettoyer le contexte de développement en éliminant les doublons et les règles obsolètes.",
+        "install": "Téléchargez l'installateur correspondant à votre système d'exploitation depuis la page officielle des versions GitHub. Exécutez ensuite le fichier téléchargé pour finaliser l'installation sur votre poste.",
+        "limitations": "Nécessite Bun version 1.3.5 ou supérieure selon la documentation officielle de l'éditeur. Les performances exactes et les exigences matérielles ne sont pas spécifiées."
+      },
+      "ar": {
+        "title": "تحميل برنامج MemoSync ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل MemoSync لإدارة ذاكرة وكلاء البرمجة مثل Claude Code وCodex. تعرف على خطوات التثبيت والقيود التقنية.",
+        "keyword": "تطبيق MemoSync لسطح المكتب",
+        "summary": "برنامج MemoSync هو مساحة عمل محلية الأولويات مخصصة للمشاركة في إدارة الذاكرة مع وكلاء البرمجة مثل Claude Code وCodex وPi وOpenCode عبر الجلسات المختلفة. يوفر البرنامج رؤية واضحة لملفات ذاكرة الوكيل، مما يتيح للمطورين مراجعة وتعديل أو قبول أو رفض تغييرات الذاكرة قبل وبعد تنفيذ المهام. كما يتيح التبديل إلى الوضع التلقائي عندما لا تتطلب الجلسة إشرافاً يدوياً مكثفاً.",
+        "benefits": "يتيح مراجعة دقيقة لتحديثات الذاكرة المقترحة وتتبع العناصر التي تم استخدامها أثناء المهام البرمجية. يساعد في الحفاظ على تنظيم سياق المشروع من خلال تصفية العناصر المتكررة والقواعد القديمة.",
+        "install": "قم بتنزيل ملف الإعداد المناسب لنظام التشغيل الخاص بك من صفحة الإصدارات الرسمية على GitHub. ثم قم بتشغيل الملف المُنزَّل لإكمال عملية التثبيت على جهازك.",
+        "limitations": "يتطلب الإصدار 1.3.5 أو أعلى من بيئة Bun وفقاً لوثائق الناشر الرسمية. معايير الأداء المحددة ومتطلبات العتاد غير مذكورة."
+      }
+    }
+  },
+  {
+    "id": "madebyzan/knovum",
+    "slug": "knovum",
+    "name": "knovum",
+    "description": "A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work.",
+    "stars": 203,
+    "last_release": "2026-12-11T06:48:29Z",
+    "last_push": "2026-12-12T11:29:56Z",
+    "license": "MIT",
+    "assets": [
+      "Knovum_0.6.0_aarch64.dmg",
+      "Knovum_0.6.0_x64-setup.exe",
+      "Knovum_0.6.0_x64.dmg"
+    ],
+    "repo_url": "https://github.com/madebyzan/knovum",
+    "release_url": "https://github.com/madebyzan/knovum/releases/tag/v0.6.0",
+    "topics": [
+      "ai-knowledge-base",
+      "ai-notes",
+      "desktop-app",
+      "heptabase-alternative",
+      "infinite-canvas",
+      "knowledge-graph",
+      "knowledge-management",
+      "local-ai",
+      "local-first",
+      "local-llm",
+      "mcp",
+      "note-taking",
+      "notebooklm-alternative",
+      "notion-alternative",
+      "obsidian-alternative",
+      "offline-first",
+      "pkm",
+      "research",
+      "tauri",
+      "transcription"
+    ],
+    "category": "Productivity",
+    "score": 62.84,
+    "trends": [],
+    "selected_date": "2026-12-12",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/madebyzan/knovum/main/public/app-icon.png",
+    "copy": {
+      "en": {
+        "title": "knovum Download & Desktop Guide | NEXDO",
+        "meta_description": "Download knovum, a local-first AI knowledge workspace for notes, PDFs, and recordings. Read system requirements and secure installation steps.",
+        "keyword": "knovum desktop",
+        "summary": "Knovum is a local-first desktop workspace designed to help users gather, explore, and create using their own knowledge files such as notes, PDFs, and recordings. It provides an infinite canvas to organize materials, discover connections, and run local AI capabilities like search, transcription, and OCR. Users can store their library locally on their machine without requiring a dedicated Knovum cloud account.",
+        "benefits": "Enables users to combine notes, media, documents, and code into a single visual space with traceable source citations. Offers flexible processing options allowing local AI execution or user-selected cloud model providers for specific tasks.",
+        "install": "Visit the official GitHub releases page to select the appropriate installation asset for your operating system architecture. Download the verified package and follow the standard installation prompts for your desktop environment.",
+        "limitations": "Requires macOS 14 or later (Apple Silicon or Intel) or Windows 10 version 2004 or later (x64). Advanced AI features depend on system hardware capabilities or configured external model providers."
+      },
+      "fr": {
+        "title": "Télécharger knovum et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez knovum, un espace de travail IA local pour notes, PDF et enregistrements. Consultez les prérequis et l'installation.",
+        "keyword": "knovum bureau",
+        "summary": "Knovum est un espace de travail de bureau orienté localement qui permet de rassembler, explorer et créer à partir de notes, PDF et enregistrements. Il propose un espace visuel pour organiser les documents, établir des connexions et effectuer des recherches ou des transcriptions via des fonctionnalités d'IA. La bibliothèque de l'utilisateur est stockée directement sur la machine sans compte cloud obligatoire.",
+        "benefits": "Permet de centraliser divers types de fichiers et de retracer les sources grâce à des citations directes. Offre le choix d'exécuter des capacités d'IA localement ou de sélectionner un fournisseur cloud tiers pour des tâches spécifiques.",
+        "install": "Accédez à la page officielle des versions sur GitHub pour choisir le fichier d'installation adapté à votre système d'exploitation. Téléchargez le programme et suivez les instructions de configuration affichées à l'écran.",
+        "limitations": "Nécessite macOS 14 ou version ultérieure (Apple Silicon ou Intel) ou Windows 10 (version 2004 ou ultérieure, x64). Les performances des fonctions d'IA locales dépendent des capacités matérielles de votre ordinateur."
+      },
+      "ar": {
+        "title": "تحميل برنامج knovum وتنزيل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل knovum، مساحة عمل ذكاء اصطناعي محلية للملاحظات وملفات PDF والتسجيلات. تعرف على متطلبات النظام وخطوات التثبيت.",
+        "keyword": "knovum سطح المكتب",
+        "summary": "برنامج knovum هو مساحة عمل مكتبية تعتمد على التخزين المحلي لمساعدة المستخدمين على جمع الملاحظات وملفات PDF والتسجيلات واستكشافها وإنشاء محتوى منها. يوفر مساحة مرئية لتنظيم المواد واكتشاف الروابط بينها وتشغيل ميزات الذكاء الاصطناعي مثل البحث والنسخ محلياً. يتم الاحتفاظ بالمكتبة بالكامل على جهازك دون الحاجة إلى حساب سحابي خاص بالمنصة.",
+        "benefits": "يسهل جمع المستندات والملاحظات والملفات ضمن واجهة واحدة مع القدرة على تتبع المصادر بدقة. يتيح خيارات مرنة لتشغيل الذكاء الاصطناعي محلياً أو اختيار مزود خدمة سحابي حسب تفضيل المستخدم.",
+        "install": "انتقل إلى صفحة الإصدارات الرسمية على منصة GitHub لاختيار ملف التثبيت المناسب لنظام تشغيل جهازك. قم بتنزيل الحزمة الرسمية واتبع خطوات التثبيت القياسية لإكمال الإعداد.",
+        "limitations": "يتطلب النظام تشغيل macOS 14 أو أحدث (معالجات Apple Silicon أو Intel) أو نظام Windows 10 الإصدار 2004 أو أحدث بنواة 64 بت. تعتمد إمكانيات الذكاء الاصطناعي على مواصفات الأجهزة المحلية ومزودي الخدمات الخارجيين."
+      }
+    }
+  },
+  {
+    "id": "abcwyc/pi-agent-desktop",
+    "slug": "pi-agent-desktop",
+    "name": "pi-agent-desktop",
+    "description": "Pi — A cross-platform AI coding agent, bringing the Claude Code experience to your desktop. No environment setup, no terminal commands. Download and start coding right away.",
+    "stars": 976,
+    "last_release": "2026-12-09T05:55:55Z",
+    "last_push": "2026-12-12T11:49:16Z",
+    "license": "MIT",
+    "assets": [
+      "Pi.Agent_0.9.1_amd64.deb",
+      "Pi.Agent_0.9.1_macOS_aarch64.dmg",
+      "Pi.Agent_0.9.1_macOS_x64.dmg",
+      "Pi.Agent_0.9.1_x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/abcwyc/pi-agent-desktop",
+    "release_url": "https://github.com/abcwyc/pi-agent-desktop/releases/tag/v0.9.1",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "desktop-app",
+      "pi"
+    ],
+    "category": "Developer",
+    "score": 68.423,
+    "trends": [],
+    "selected_date": "2026-12-12",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/abcwyc/pi-agent-desktop/main/public/icons/icon-512.png",
+    "copy": {
+      "en": {
+        "title": "pi-agent-desktop Download & Desktop Guide | NEXDO",
+        "meta_description": "Download pi-agent-desktop for Windows, macOS, and Linux. Read installation steps, requirements, and features for this local AI coding agent desktop app.",
+        "keyword": "pi-agent-desktop",
+        "summary": "Pi-agent-desktop is a cross-platform local AI agent desktop app that packs the capabilities of the pi project into a standalone interface. It removes the need for manual environment setup or terminal commands, allowing you to browse past sessions, talk to the agent in real time, and manage models and keys directly. The bundled Next.js server and Node.js runtime start automatically with the application.",
+        "benefits": "Manage Git worktrees, preview various file types, and configure scheduled tasks directly from a graphical interface. View thinking processes, tool calls, context usage, and cost tracking in real time during agent interactions.",
+        "install": "Download the appropriate release package from the official GitHub releases page for your operating system. Follow platform-specific installation steps, such as running the Windows installer or placing the macOS app in your Applications folder.",
+        "limitations": "macOS builds may trigger Gatekeeper warnings on first launch because they lack an Apple Developer ID signature. Installing the desktop app does not install the global pi terminal command."
+      },
+      "fr": {
+        "title": "pi-agent-desktop : Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez pi-agent-desktop pour Windows, macOS et Linux. Consultez les instructions d'installation et les fonctionnalités de cette application IA.",
+        "keyword": "pi-agent-desktop",
+        "summary": "Pi-agent-desktop est une application de bureau multiplateforme pour agent IA local qui intègre les fonctionnalités du projet pi dans une interface autonome. Elle élimine le besoin de configuration d'environnement ou de commandes de terminal, vous permettant de parcourir les sessions précédentes et de dialoguer en temps réel. Le serveur Next.js et l'environnement d'exécution Node.js intégrés se lancent automatiquement avec l'application.",
+        "benefits": "Gérez les arbres de travail Git, prévisualisez divers types de fichiers et configurez des tâches planifiées directement depuis une interface graphique. Visualisez en temps réel les processus de réflexion, les appels d'outils et le suivi des coûts lors des interactions.",
+        "install": "Téléchargez le paquet de publication approprié depuis la page officielle des versions GitHub pour votre système d'exploitation. Suivez les étapes d'installation spécifiques à votre plateforme, telles que l'exécution du programme d'installation Windows.",
+        "limitations": "Les versions pour macOS peuvent déclencher des avertissements Gatekeeper au premier lancement en raison de l'absence de signature Apple Developer ID. L'installation de l'application n'installe pas la commande de terminal globale pi."
+      },
+      "ar": {
+        "title": "تنزيل pi-agent-desktop ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل pi-agent-desktop لأنظمة Windows وmacOS وLinux. اقرأ خطوات التثبيت والمتطلبات لتطبيق وكيل الذكاء الاصطناعي المحلي.",
+        "keyword": "pi-agent-desktop",
+        "summary": "تطبيق pi-agent-desktop هو برنامج سطح مكتب عبر منصات متعددة لوكيل الذكاء الاصطناعي المحلي يجمع قدرات مشروع pi في واجهة مستقلة. يزيل الحاجة إلى إعداد البيئة اليدوي أو أوامر طرفية، مما يتيح لك تصفح الجلسات السابقة والتحدث إلى الوكيل فيเวลา الفعلي. يبدأ خادم Next.js المدمج وقت تشغيل Node.js تلقائياً مع التطبيق.",
+        "benefits": "إدارة مساحات عمل Git، ومعاينة أنواع الملفات المختلفة، وتكوين المهام المجدولة مباشرة من واجهة رسومية. عرض عمليات التفكير واستدعاء الأدوات وتتبع التكلفة في الوقت الفعلي أثناء تفاعلات الوكيل.",
+        "install": "قم بتنزيل حزمة الإصدار المناسبة من صفحة إصدارات GitHub الرسمية لنظام التشغيل الخاص بك. اتبع خطوات التثبيت الخاصة بالمنصة، مثل تشغيل مثبت Windows أو وضع تطبيق macOS في مجلد التطبيقات.",
+        "limitations": "قد تؤدي إصدارات macOS إلى ظهور تحذيرات Gatekeeper عند التشغيل الأول لعدم وجود توقيع معرف مطور Apple. لا يؤدي تثبيت تطبيق سطح المكتب إلى تثبيت أمر طرفي pi العام."
+      }
+    }
+  },
+  {
+    "id": "liuzhao1225/codex-account-switcher",
+    "slug": "codex-account-switcher",
+    "name": "codex-account-switcher",
+    "description": "Native Codex account switcher by Zhao Liu (liuzhao1225) for macOS and Windows. Local accounts, weekly/5h usage, confirmed Desktop switching.",
+    "stars": 181,
+    "last_release": "2026-12-09T04:48:31Z",
+    "last_push": "2026-12-12T11:15:24Z",
+    "license": "MIT",
+    "assets": [
+      "Codex-Account-Switcher-macos-universal.dmg",
+      "Codex-Account-Switcher-windows-x64.exe"
+    ],
+    "repo_url": "https://github.com/liuzhao1225/codex-account-switcher",
+    "release_url": "https://github.com/liuzhao1225/codex-account-switcher/releases/tag/v0.2.5",
+    "topics": [
+      "account-switcher",
+      "apple-silicon",
+      "codex-account-switcher",
+      "codex-desktop",
+      "codex-switcher",
+      "desktop-app",
+      "local-first",
+      "macos",
+      "menu-bar",
+      "menu-bar-app",
+      "multi-account",
+      "multiple-accounts",
+      "open-source",
+      "productivity",
+      "swift",
+      "swiftui",
+      "usage-monitor",
+      "weekly-usage",
+      "windows",
+      "wpf"
+    ],
+    "category": "Productivity",
+    "score": 59.542,
+    "trends": [],
+    "selected_date": "2026-12-12",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/liuzhao1225/codex-account-switcher/main/assets/account-switcher-logo.png",
+    "copy": {
+      "en": {
+        "title": "codex-account-switcher Download & Desktop Guide | NEXDO",
+        "meta_description": "Download codex-account-switcher for macOS and Windows to manage multiple Codex accounts locally with status bar switching and usage tracking.",
+        "keyword": "codex-account-switcher desktop",
+        "summary": "Codex Account Switcher is a native desktop application by Zhao Liu for macOS and Windows designed to manage multiple authorized Codex accounts. It allows users to add accounts once and switch between them directly from the macOS menu bar or Windows system tray without using the terminal. Saved account profiles and credentials remain stored locally on the computer.",
+        "benefits": "Enables quick switching between personal, work, or client accounts directly from the system tray or menu bar. Automatically tracks usage limits, subscription dates, and manages credential handoffs safely.",
+        "install": "Download the appropriate installer from the official GitHub releases page for macOS or Windows. For macOS, open the DMG file and drag the application to the Applications folder; for Windows, run the executable directly.",
+        "limitations": "Requires macOS 14 or later for Mac users and Windows 10 or 11 x64 for Windows users. The software is specifically built to handle Codex authentication files and local environment constraints."
+      },
+      "fr": {
+        "title": "codex-account-switcher Téléchargement et Guide Bureau",
+        "meta_description": "Téléchargez codex-account-switcher pour macOS et Windows afin de gérer plusieurs comptes Codex localement avec suivi d'utilisation.",
+        "keyword": "codex-account-switcher bureau",
+        "summary": "Codex Account Switcher est une application de bureau native développée par Zhao Liu pour macOS et Windows, conçue pour gérer plusieurs comptes Codex autorisés. Elle permet aux utilisateurs d'ajouter des comptes une seule fois et de basculer entre eux depuis la barre des menus macOS ou la barre d'état Windows. Les profils de compte enregistrés sont conservés localement sur l'ordinateur.",
+        "benefits": "Permet de basculer rapidement entre différents comptes professionnels ou personnels depuis la barre d'état. Intègre un suivi des limites d'utilisation et des dates d'abonnement pour chaque profil enregistré.",
+        "install": "Téléchargez le programme d'installation depuis la page officielle des versions GitHub pour macOS ou Windows. Sur macOS, ouvrez le fichier DMG et glissez l'application dans le dossier Applications ; sur Windows, exécutez le fichier téléchargé.",
+        "limitations": "Nécessite macOS 14 ou version ultérieure pour les utilisateurs Mac, ou Windows 10/11 x64 pour les utilisateurs Windows. L'outil est limité à la gestion des identifiants d'authentification Codex pris en charge."
+      },
+      "ar": {
+        "title": "تحميل برنامج codex-account-switcher ودليل سطح المكتب",
+        "meta_description": "قم بتنزيل codex-account-switcher لنظامي التشغيل macOS وWindows لإدارة حسابات Codex متعددة محلياً مع تتبع الاستخدام.",
+        "keyword": "codex-account-switcher سطح المكتب",
+        "summary": "تطبيق Codex Account Switcher هو برنامج أصلي لسطح المكتب تطوره Zhao Liu لأنظمة macOS وWindows لإدارة حسابات Codex متعددة المصرح بها. يتيح للمستخدمين إضافة الحسابات مرة واحدة ثم التبديل بينها مباشرة من شريط قوائم ماك أو علبة نظام ويندوز. تبقى ملفات تعريف الحسابات المحفوظة مخزنة محلياً على جهاز الكمبيوتر الخاص بك.",
+        "benefits": "يسهل التبديل السريع بين الحسابات الشخصية أو الخاصة بالعمل مباشرة من واجهة النظام. يعرض معلومات الاستخدام وتواريخ الاشتراكات لكل حساب مسجل محلياً.",
+        "install": "قم بتنزيل مثبت الحزمة المناسب من صفحة إصدارات GitHub الرسمية لأنظمة macOS أو Windows. بالنسبة لنظام ماك، افتح ملف DMG واسحب التطبيق إلى مجلد التطبيقات؛ وبالنسبة لنظام ويندوز، قم بتشغيل الملف القابل للتنفيذ مباشرة.",
+        "limitations": "يتطلب تشغيل البرنامج نظام macOS 14 أو أحدث لأجهزة ماك، أو نظام Windows 10/11 بمعمارية x64 لأجهزة ويندوز. يقتصر عمل الأداة على إدارة ملفات المصادقة المدعومة الخاصة بـ Codex."
+      }
+    }
+  },
+  {
+    "id": "kunkka19xx/look",
+    "slug": "look",
+    "name": "look",
+    "description": "An open-source, cross OS, community-driven launcher. A lightweight alternative to Spotlight and Raycast. Made with ❤️ from Viet Nam 🇻🇳",
+    "stars": 1407,
+    "last_release": "2026-11-28T03:06:05Z",
+    "last_push": "2026-12-12T05:00:10Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "Look_0.7.6_amd64.AppImage",
+      "Look_0.7.6_amd64.deb",
+      "Look_0.7.6_x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/kunkka19xx/look",
+    "release_url": "https://github.com/kunkka19xx/look/releases/tag/v0.7.6",
+    "topics": [
+      "cross-platform",
+      "gpui",
+      "launcher",
+      "linux",
+      "macos",
+      "made-in-vietnam",
+      "opensource",
+      "productivity",
+      "raycast-alternative",
+      "rofi-macos",
+      "rust",
+      "spotlight",
+      "swift",
+      "windows"
+    ],
+    "category": "Productivity",
+    "score": 58.78,
+    "trends": [],
+    "selected_date": "2026-12-12",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/kunkka19xx/look/main/assets/icon.png",
+    "copy": {
+      "en": {
+        "title": "look Download & Desktop Guide | NEXDO",
+        "meta_description": "Download look, an open-source, keyboard-first desktop launcher for macOS, Windows, and Linux. Read installation steps and local system constraints.",
+        "keyword": "look launcher download",
+        "summary": "look is an open-source, cross-platform, keyboard-first launcher designed for macOS, Windows, and Linux environments. It serves as a lightweight utility to open applications, local files, folders, clipboard history, and run quick commands without utilizing a browser engine. Built with a Rust core, it processes indexing and history locally on the user machine without background telemetry daemons.",
+        "benefits": "Provides instant search results mapped to keyboard shortcuts without requiring user accounts or cloud connectivity. Offers clipboard history support and an extension store called lookbook.",
+        "install": "Download the appropriate release package directly from the official GitHub repository at https://github.com/kunkka19xx/look/releases. Follow platform-specific package managers or manual binary execution steps provided in the publisher documentation.",
+        "limitations": "Linux releases are currently restricted to x86_64 architectures only. Default shortcut conflicts may require manual configuration adjustments on macOS or Linux systems."
+      },
+      "fr": {
+        "title": "look Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez look, un lanceur de bureau open-source axé sur le clavier pour macOS, Windows et Linux. Consultez les étapes d'installation.",
+        "keyword": "look launcher telecharger",
+        "summary": "look est un lanceur open-source multiplateforme axé sur le clavier pour macOS, Windows et Linux, conçu pour être une alternative légère. Il permet d'ouvrir des applications, des fichiers, des dossiers, l'historique du presse-papiers et des commandes rapides sans utiliser de moteur de navigateur. L'indexation et l'historique restent entièrement sur la machine locale sans démons d'arrière-plan.",
+        "benefits": "Permet un accès rapide aux recherches et aux commandes par raccourcis clavier sans nécessiter de compte utilisateur. Fonctionne entièrement en local pour préserver la confidentialité des données de l'historique.",
+        "install": "Téléchargez les paquets de la version officielle depuis le dépôt GitHub officiel à l'adresse https://github.com/kunkka19xx/look/releases. Utilisez les gestionnaires de paquets pris en charge ou exécutez les binaires selon votre système d'exploitation.",
+        "limitations": "Les versions Linux publiées prennent uniquement en charge les architectures x86_64. Des conflits de raccourcis par défaut peuvent nécessiter une configuration manuelle."
+      },
+      "ar": {
+        "title": "look تحميل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل look، وهو مشغل سطح مكتب مفتوح المصدر يعتمد على لوحة المفاتيح لنظام التشغيل macOS وWindows وLinux. اقرأ خطوات التثبيت.",
+        "keyword": "تحميل مشغل look",
+        "summary": "برنامج look هو مشغل مفتوح المصدر ومتعدد أنظمة التشغيل يعتمد على لوحة المفاتيح لنظام التشغيل macOS وWindows وLinux. يعمل كأداة خفيفة الوزن لفتح التطبيقات، الملفات، المجلدات، سجل الحافظة، والأوامر السريعة دون مغادرة لوحة المفاتيح. تتم معالجة الفهارس والتاريخ محلياً على جهازك دون قيود محرك المتصفح أو عمليات التجسس.",
+        "benefits": "يوفر نتائج بحث فورية عبر اختصارات لوحة المفاتيح دون الحاجة إلى حسابات مستخدمين. يحافظ على الخصوصية من خلال الاحتفاظ بسجل الحافظة والتاريخ على الجهاز المحلي.",
+        "install": "قم بتنزيل حزم الإصدارات مباشرة من مستودع GitHub الرسمي على الرابط https://github.com/kunkka19xx/look/releases. اتبع خطوات التثبيت الخاصة بمديري الحزم أو التشغيل اليدوي الموضحة في توثيق الناشر.",
+        "limitations": "تقتصر إصدارات Linux الحالية على معماريات x86_64 فقط. قد تتطلب اختصارات لوحة المفاتيح الافتراضية تعديلات يدوية لتجنب التعارضات."
+      }
+    }
   }
 ]
