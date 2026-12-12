@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138038,
-      "last_release": "2026-12-11T23:26:08Z",
-      "last_push": "2026-12-12T08:40:41Z",
+      "stars": 138093,
+      "last_release": "2026-12-12T21:59:07Z",
+      "last_push": "2026-12-12T20:56:37Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -26,10 +26,10 @@
         "codex-command-runner-x86_64-pc-windows-msvc.exe"
       ],
       "repo_url": "https://github.com/openai/codex",
-      "release_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "release_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
       "topics": [],
       "category": "Developer",
-      "score": 100.18,
+      "score": 100.182,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "Homebrew Casks",
@@ -40,7 +40,7 @@
       "slug": "rclone",
       "name": "rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 61715,
+      "stars": 61723,
       "last_release": "2026-12-09T20:24:19Z",
       "last_push": "2026-12-11T11:32:58Z",
       "license": "MIT",
@@ -79,7 +79,7 @@
         "webdav"
       ],
       "category": "Security",
-      "score": 93.585,
+      "score": 92.385,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub",
@@ -90,7 +90,7 @@
       "slug": "officecli",
       "name": "OfficeCLI",
       "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
-      "stars": 33975,
+      "stars": 33988,
       "last_release": "2026-12-07T08:00:12Z",
       "last_push": "2026-12-08T08:29:42Z",
       "license": "Apache-2.0",
@@ -117,52 +117,44 @@
         "xlsx"
       ],
       "category": "Productivity",
-      "score": 86.874,
+      "score": 86.876,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "Scoop",
       "default_branch": "main"
     },
     {
-      "id": "vnotex/vnote",
+      "id": "fun.vnote.app.VNote",
       "slug": "vnote",
-      "name": "vnote",
-      "description": "A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, and plain text.",
-      "stars": 13101,
-      "last_release": "2026-12-10T03:26:51Z",
-      "last_push": "2026-12-12T11:56:49Z",
-      "license": "LGPL-3.0",
+      "name": "VNote",
+      "description": "A pleasant note-taking platform",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "LGPL-3.0-only",
       "assets": [
-        "VNote-4.17.1-linux-arm64.AppImage",
-        "VNote-4.17.1-linux-x64.AppImage",
-        "VNote-4.17.1-mac-universal-macos12.dmg",
-        "VNote-4.17.1-mac-universal.dmg"
+        "Flatpak application"
       ],
-      "repo_url": "https://github.com/vnotex/vnote",
-      "release_url": "https://github.com/vnotex/vnote/releases/tag/v4.17.1",
+      "repo_url": "https://flathub.org/apps/fun.vnote.app.VNote",
+      "release_url": "https://flathub.org/apps/fun.vnote.app.VNote",
       "topics": [
-        "editor",
-        "markdown",
-        "mathjax",
-        "mindmap",
-        "note-taking",
-        "typora-alternative",
-        "typst",
-        "vim"
+        "Utility"
       ],
       "category": "Productivity",
-      "score": 85.508,
+      "score": 54,
       "trends": [],
       "selected_date": "2026-12-12",
-      "discovery_source": "GitHub Productivity",
-      "default_branch": "master"
+      "source_type": "flathub",
+      "discovery_source": "Flathub",
+      "logo_url": "https://dl.flathub.org/media/fun/vnote/app.VNote/2db9023351af7574b5ef84bab9527d44/icons/128x128/fun.vnote.app.VNote.png",
+      "source_readme": "A pleasant note-taking platform Simple notes management All plain text, no database Self-contained notebooks, infinite levels of folders, plain notes Tags and attachments Explore and edit external files Your data belongs to you All files on your local disk One notebook is exactly one directory Work from anywhere seamlessly via third-party service of your choice Concentrate on your notes In-place preview or side-by-side live preview Focus on your note in both read and edit mode Pleasant Markdown experience Minimized gap between read and write of Markdown Syntax highlights and in-place preview Effective images management Interactive outline UML diagrams, flowcharts, and math formulas Highly customizable interface Themes and styles Shortcuts and behaviors By programmers, for programmers Vi mode and Vi-like navigation Line number in editor Multiple tabs Window splits Fuzzy search and jump Versatile shortcuts"
     },
     {
       "id": "syncthing/syncthing-macos",
       "slug": "syncthing-macos",
       "name": "syncthing-macos",
       "description": "Official frugal and native macOS Syncthing application bundle",
-      "stars": 4089,
+      "stars": 4088,
       "last_release": "2026-12-10T21:46:10Z",
       "last_push": "2026-12-10T21:46:09Z",
       "license": "MIT",
@@ -193,7 +185,7 @@
         "syncthing"
       ],
       "category": "Utilities",
-      "score": 80.439,
+      "score": 79.238,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub",
@@ -204,15 +196,15 @@
       "slug": "pdd",
       "name": "pdd",
       "description": " Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.",
-      "stars": 1469,
-      "last_release": "2026-12-11T10:06:53Z",
-      "last_push": "2026-12-12T10:49:08Z",
+      "stars": 1471,
+      "last_release": "2026-12-12T13:38:04Z",
+      "last_push": "2026-12-12T19:54:22Z",
       "license": "MIT",
       "assets": [
         "pdd-win32-x64.exe"
       ],
       "repo_url": "https://github.com/promptdriven/pdd",
-      "release_url": "https://github.com/promptdriven/pdd/releases/tag/alpha-v0.2.0",
+      "release_url": "https://github.com/promptdriven/pdd/releases/tag/alpha-v0.2.1",
       "topics": [
         "ai",
         "cli",
@@ -227,7 +219,7 @@
         "prompts-template"
       ],
       "category": "Developer",
-      "score": 75.304,
+      "score": 76.511,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub",
@@ -238,9 +230,9 @@
       "slug": "gortex",
       "name": "gortex",
       "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
-      "stars": 2913,
+      "stars": 2921,
       "last_release": "2026-12-09T00:48:08Z",
-      "last_push": "2026-12-12T12:18:56Z",
+      "last_push": "2026-12-12T21:58:12Z",
       "license": "Apache-2.0",
       "assets": [
         "gortex_linux_amd64.deb",
@@ -269,7 +261,7 @@
         "tokens"
       ],
       "category": "Developer",
-      "score": 76.472,
+      "score": 76.486,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub",
@@ -336,9 +328,9 @@
       "slug": "netwatch",
       "name": "netwatch",
       "description": "Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.",
-      "stars": 4500,
+      "stars": 4521,
       "last_release": "2026-12-05T22:46:29Z",
-      "last_push": "2026-12-11T23:52:28Z",
+      "last_push": "2026-12-12T20:04:53Z",
       "license": "MIT",
       "assets": [
         "netwatch-1.0.2-1.aarch64.rpm",
@@ -360,7 +352,7 @@
         "tui"
       ],
       "category": "Developer",
-      "score": 72.889,
+      "score": 73.063,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub",
@@ -393,9 +385,9 @@
       "slug": "neomacs",
       "name": "neomacs",
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
-      "stars": 1928,
+      "stars": 1934,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-12T12:10:52Z",
+      "last_push": "2026-12-12T22:35:29Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -425,7 +417,7 @@
         "winit"
       ],
       "category": "Creative",
-      "score": 71.921,
+      "score": 70.737,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub Productivity",
@@ -486,7 +478,7 @@
       "slug": "simplenote-electron",
       "name": "simplenote-electron",
       "description": "Simplenote for Web, Windows, and Linux",
-      "stars": 5304,
+      "stars": 5307,
       "last_release": "2026-12-01T23:40:38Z",
       "last_push": "2026-12-12T11:00:03Z",
       "license": "GPL-2.0",
@@ -504,7 +496,7 @@
       "release_url": "https://github.com/Automattic/simplenote-electron/releases/tag/v2.27.2",
       "topics": [],
       "category": "Utilities",
-      "score": 71.195,
+      "score": 71.198,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "Arch AUR",
@@ -515,7 +507,7 @@
       "slug": "snowair",
       "name": "SnowAir",
       "description": "SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。",
-      "stars": 1410,
+      "stars": 1412,
       "last_release": "2026-12-09T01:15:46Z",
       "last_push": "2026-12-12T01:09:53Z",
       "license": "Apache-2.0",
@@ -544,7 +536,7 @@
         "whiteboard"
       ],
       "category": "Creative",
-      "score": 70.441,
+      "score": 70.398,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub",
@@ -557,7 +549,7 @@
       "description": "Save or export your private and public Slack messages, threads, files, and users locally without admin privileges.",
       "stars": 2902,
       "last_release": "2026-12-04T23:21:39Z",
-      "last_push": "2026-12-10T09:10:21Z",
+      "last_push": "2026-12-12T21:22:45Z",
       "license": "AGPL-3.0",
       "assets": [
         "slackdump_4.6.0_linux_386.deb",
@@ -584,7 +576,7 @@
         "slackdump"
       ],
       "category": "Utilities",
-      "score": 69.902,
+      "score": 69.952,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub",
@@ -730,9 +722,9 @@
       "slug": "windshift",
       "name": "windshift",
       "description": "Self-hosted, open-source work management platform and Jira alternative (AGPL v3).",
-      "stars": 586,
+      "stars": 591,
       "last_release": "2026-12-09T13:05:18Z",
-      "last_push": "2026-12-12T11:25:15Z",
+      "last_push": "2026-12-12T22:32:42Z",
       "license": "AGPL-3.0",
       "assets": [
         "Windshift-v1.0.0-rc2-macos-arm64.dmg"
@@ -762,7 +754,7 @@
         "work-management"
       ],
       "category": "Productivity",
-      "score": 69.315,
+      "score": 68.159,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub Productivity",
@@ -773,7 +765,7 @@
       "slug": "tinta",
       "name": "tinta",
       "description": "Fast, lightweight markdown viewer & reader for Windows. Native C++ with Direct2D — <5MB binary, <100ms startup, no Electron. 10 themes, TOC, search, edit mode.",
-      "stars": 507,
+      "stars": 510,
       "last_release": "2026-12-12T00:42:33Z",
       "last_push": "2026-12-12T08:40:56Z",
       "license": "MIT",
@@ -801,7 +793,7 @@
         "windows-app"
       ],
       "category": "Creative",
-      "score": 68.71,
+      "score": 68.741,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub",
@@ -894,7 +886,7 @@
         "tui"
       ],
       "category": "Productivity",
-      "score": 68.153,
+      "score": 66.953,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub Productivity",
@@ -907,7 +899,7 @@
       "description": "Open Source Client For Check Point VPN Tunnels",
       "stars": 559,
       "last_release": "2026-12-10T20:55:45Z",
-      "last_push": "2026-12-11T15:19:26Z",
+      "last_push": "2026-12-12T11:35:34Z",
       "license": "AGPL-3.0",
       "assets": [
         "snx-rs-6.7.2-x64.msi",
@@ -932,7 +924,7 @@
         "vpn"
       ],
       "category": "Security",
-      "score": 68.119,
+      "score": 66.919,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub",
@@ -1212,9 +1204,9 @@
       "slug": "patina",
       "name": "patina",
       "description": "An elegant local-first time tracker. Step back into your day, from the first page you opened to the last line you wrote.",
-      "stars": 652,
+      "stars": 653,
       "last_release": "2026-12-12T10:37:51Z",
-      "last_push": "2026-12-12T10:06:17Z",
+      "last_push": "2026-12-12T13:27:35Z",
       "license": "MIT",
       "assets": [
         "Patina_2.1.5_arm64-setup.exe",
@@ -1228,7 +1220,7 @@
         "time-tracking"
       ],
       "category": "Utilities",
-      "score": 70.121,
+      "score": 70.129,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub Productivity",
@@ -1264,9 +1256,9 @@
       "id": "choco:avastfreeantivirus",
       "slug": "avast-free-antivirus-install",
       "name": "Avast Free Antivirus (Install)",
-      "description": "Free antivirus software from Avast.\n\n## Notes\n\n- The software and package do not support Server operating systems.\n- The vendor releases one installer and if they update it, the checksum changes and it then becomes invalid for any existing packages. Until the next version is released, please use the",
+      "description": "Free antivirus software from Avast.\n\n**NOTE:** This package can take upwards of 10 minutes to complete the install (depending on your computer specs and internet bandwidth).\n**NOTE:** The uninstall for this package **is not silent**.\n\n**NOTE**: This is an automatically updated package. If you find i",
       "stars": 0,
-      "last_release": "2025-08-20",
+      "last_release": "2021-07-28",
       "last_push": "",
       "license": "https://www.avast.com/eula-avast-consumer-products",
       "assets": [
@@ -1284,16 +1276,16 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://cdn.jsdelivr.net/gh/pauby/ChocoPackages@6cf2f9f5/icons/avastfreeantivirus.png",
-      "source_readme": "Free antivirus software from Avast.\n\n## Notes\n\n- The software and package do not support Server operating systems.\n- The vendor releases one installer and if they update it, the checksum changes and it then becomes invalid for any existing packages. Until the next version is released, please use the `--ignore-checksums` switch with Chocolatey CLI.\n- This package can take upwards of 10 minutes to complete the install (depending on your computer specs, internet bandwidth etc.).\n- The uninstall for this package **is not silent**.\n- This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly."
+      "source_readme": "Free antivirus software from Avast.\n\n**NOTE:** This package can take upwards of 10 minutes to complete the install (depending on your computer specs and internet bandwidth).\n**NOTE:** The uninstall for this package **is not silent**.\n\n**NOTE**: This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly."
     },
     {
       "id": "CtrlSpice/otel-desktop-viewer",
       "slug": "otel-desktop-viewer",
       "name": "otel-desktop-viewer",
       "description": "A friendly OpenTelemetry desktop app for traces, metrics, and logs, built for humans and coding agents.",
-      "stars": 1378,
+      "stars": 1380,
       "last_release": "2026-12-04T18:46:45Z",
-      "last_push": "2026-12-12T10:03:19Z",
+      "last_push": "2026-12-12T22:06:15Z",
       "license": "Apache-2.0",
       "assets": [
         "OTel-Desktop-Viewer-0.9.1-linux-arm64.AppImage",
@@ -1317,7 +1309,7 @@
         "traces"
       ],
       "category": "Developer",
-      "score": 65.571,
+      "score": 64.279,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub",
@@ -1461,7 +1453,7 @@
       "description": "Mnemo is a free, open-source study application built with Photino X and .NET 10, designed to help students, researchers, and lifelong learners master any subject.",
       "stars": 148,
       "last_release": "2026-12-12T00:35:16Z",
-      "last_push": "2026-12-12T00:09:55Z",
+      "last_push": "2026-12-12T18:07:13Z",
       "license": "AGPL-3.0",
       "assets": [
         "Mnemo.Desktop.V2-linux-x64-stable.AppImage",
@@ -1542,7 +1534,7 @@
       "slug": "activitywatch",
       "name": "activitywatch",
       "description": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
-      "stars": 20034,
+      "stars": 20044,
       "last_release": "2026-11-15T18:37:58Z",
       "last_push": "2026-12-11T15:32:07Z",
       "license": "MPL-2.0",
@@ -1573,7 +1565,7 @@
         "timetracking"
       ],
       "category": "Security",
-      "score": 58.921,
+      "score": 57.724,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub Productivity",
@@ -1616,7 +1608,7 @@
         "x11"
       ],
       "category": "Creative",
-      "score": 58.85,
+      "score": 57.65,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub",
@@ -1658,7 +1650,37 @@
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/yyjeqhc/webcodex/main/docs/assets/brand/webcodex-app-icon.png",
+      "copy": {
+        "en": {
+          "title": "webcodex Download & Desktop Guide | NEXDO",
+          "meta_description": "Download webcodex for desktop to connect cloud AI agents to your local repositories, Git workflows, and tools securely. Apache-2.0 release guide.",
+          "keyword": "webcodex desktop download",
+          "summary": "WebCodex is a self-hosted runtime tool that connects cloud AI assistants like ChatGPT and Claude directly to development environments on your own machine. It routes authenticated requests to local repositories, allowing AI models to inspect code, run tests, and use Git tools without moving projects into hosted workspaces. The architecture divides operations between a Server and a Runner to execute commands locally.",
+          "benefits": "Enables AI clients to inspect and modify code directly within your existing local directory structure. Utilizes native project toolchains such as compilers, formatters, and test suites on the machine hosting the repository.",
+          "install": "Retrieve the appropriate desktop binary for your operating system from the official GitHub releases page. Follow the unified installation documentation provided in the repository to complete setup.",
+          "limitations": "Real-machine installation, reboot persistence, GUI behavior, and upgrades have not been uniformly accepted across all supported platforms. The unified installer workflow is under active development and requires careful validation before use."
+        },
+        "fr": {
+          "title": "webcodex Guide de Téléchargement & Bureau | NEXDO",
+          "meta_description": "Téléchargez webcodex pour connecter des agents IA cloud à vos environnements de développement locaux et outils Git. Licence Apache-2.0.",
+          "keyword": "webcodex telecharger bureau",
+          "summary": "WebCodex est un outil auto-hébergé qui relie des assistants IA cloud tels que ChatGPT et Claude à des environnements de développement sur vos propres machines. Il achemine les requêtes authentifiées vers des référentiels locaux, permettant aux modèles d'inspecter le code, d'exécuter des tests et d'utiliser des outils Git sans déplacer les projets. L'architecture sépare les rôles entre un serveur et un exécuteur local.",
+          "benefits": "Permet aux clients IA d'inspecter et de modifier du code directement dans la structure de répertoires locale existante. Utilise les chaînes d'outils natives du projet, telles que les compilateurs et les suites de tests, sur la machine propriétaire.",
+          "install": "Récupérez le binaire de bureau approprié pour votre système d'exploitation depuis la page officielle des versions GitHub. Suivez la documentation d'installation unifiée fournie dans le dépôt pour finaliser la configuration.",
+          "limitations": "L'installation sur machine réelle, la persistance au redémarrage, le comportement de l'interface graphique et les mises à niveau ne sont pas uniformément validés sur toutes les plateformes. Le flux d'installation unifié est en cours de développement."
+        },
+        "ar": {
+          "title": "webcodex دليل التنزيل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل webcodex لربط وكلاء الذكاء الاصطناعي السحابي بيئات التطوير المحلية ومستودعات Git بأمان. ترخيص Apache-2.0.",
+          "keyword": "تنزيل webcodex سطح المكتب",
+          "summary": "WebCodex هي أداة تشغيل ذاتية الاستضافة تربط مساعدي الذكاء الاصطناعي السحابي مثل ChatGPT و Claude ببيئات التطوير على أجهزتك الخاصة. تقوم بتوجيه الطلبات المصادق عليها إلى المستودعات المحلية، مما يسمح للنماذج بفحص الكود، وتشغيل الاختبارات، واستخدام أدوات Git دون نقل المشاريع إلى مساحات عمل استضافية. تقسم البنية العمليات بين الخادم والمشغل على الجهاز المحلي.",
+          "benefits": "تمكن عملاء الذكاء الاصطناعي من فحص وتعديل التعليمات البرمجية مباشرة داخل هيكل الدليل المحلي الحالي لديك. تستخدم سلاسل أدوات المشروع الأصلية مثل المترجمين ومجموعات الاختبار على الجهاز الذي يمتلك المستودع.",
+          "install": "احصل على ملف ثنائي سطح المكتب المناسب لنظام تشغيلك من صفحة الإصدارات الرسمية على GitHub. اتبع وثائق التثبيت الموحدة المتوفرة في المستودع لإكمال الإعداد.",
+          "limitations": "التثبيت على الجهاز الحقيقي، واستمرارية إعادة التشغيل، وسلوك واجهة المستخدم، والتحديثات لم يتم قبولها بشكل موحد عبر جميع المنصات. لا يزال سير عمل المثبت الموحد قيد التطوير."
+        }
+      }
     },
     {
       "id": "YetAnotherPomodoroApp/YAPA-2",
@@ -1724,7 +1746,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20162,
+      "stars": 20173,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-11T03:37:02Z",
       "license": "GPL-3.0",
@@ -1747,7 +1769,7 @@
         "windows-app"
       ],
       "category": "Utilities",
-      "score": 54.154,
+      "score": 54.157,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub",
@@ -1777,7 +1799,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/nl/euro_office/desktopeditors/0a93e97d398358ed623a79be66753ed4/icons/128x128/nl.euro_office.desktopeditors.png",
-      "source_readme": "Edit documents, spreadsheets, presentations and PDFs Euro-Office is a free office suite for text documents, spreadsheets, presentations and PDFs.\n      It opens and writes Office Open XML (.docx, .xlsx, .pptx) and OpenDocument files, and it edits\n      documents stored on the computer without an Internet connection. The editors can access Documents and Downloads directly. Open a file from your file manager\n      to share it through the document portal. Settings and the document cache stay in the application's\n      private directory. Printing uses CUPS. Offline help requires a separate upstream download, which this package does not include. Optional permissions: Connect to a document server: flatpak override --user --share=network nl.euro_office.desktopeditors Give the editors direct access to an additional folder by replacing /path/to/folder with\n        its path: flatpak override --user --filesystem=/path/to/folder nl.euro_office.desktopeditors Reset user overrides: flatpak override --user --reset nl.euro_office.desktopeditors"
+      "source_readme": "Edit documents, spreadsheets, presentations and PDFs Euro-Office is a free office suite for text documents, spreadsheets, presentations and PDFs.\n      It opens and writes Office Open XML (.docx, .xlsx, .pptx) and OpenDocument files, and it edits\n      documents stored on the computer without an Internet connection. The editors can access Documents and Downloads directly. Open a file from your file manager\n      to share it through the document portal. Settings and the document cache stay in the application's\n      private directory. Printing uses CUPS. Offline help requires a separate upstream download, which this package does not include. Optional permissions: Connect to a document server: flatpak override --user --share=network nl.euro_office.desktopeditors Give the editors direct access to an additional folder by replacing /path/to/folder with\n        its path: flatpak override --user --filesystem=/path/to/folder nl.euro_office.desktopeditors Reset user overrides: flatpak override --user --reset nl.euro_office.desktopeditors",
+      "copy": {
+        "en": {
+          "title": "Euro-Office Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Euro-Office for desktop. Edit documents, spreadsheets, presentations and PDFs offline using this AGPL-3.0-only suite via Flathub.",
+          "keyword": "Euro-Office desktop editors",
+          "summary": "Euro-Office is a free office suite designed to edit text documents, spreadsheets, presentations, and PDFs on your computer without an internet connection. It supports Office Open XML and OpenDocument formats, keeping your settings and cache within a private application directory. The software can access your Documents and Downloads directories directly while utilizing CUPS for printing tasks.",
+          "benefits": "Users can open and write standard office document formats locally without requiring an active internet connection. Optional permissions allow configuration for network server connections or access to custom local folders.",
+          "install": "Obtain the Flatpak application package from the official Flathub catalog repository. Follow standard Flatpak installation procedures to set up the software on your desktop system.",
+          "limitations": "Offline help is not included in this package and requires a separate upstream download. Network access and additional folder access require manual command-line overrides."
+        },
+        "fr": {
+          "title": "Euro-Office Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Euro-Office pour le bureau. Modifiez documents, tableurs, présentations et PDF hors ligne via Flathub sous licence AGPL-3.0-only.",
+          "keyword": "Euro-Office éditeurs de bureau",
+          "summary": "Euro-Office est une suite bureautique gratuite permettant d'éditer des documents texte, des tableurs, des présentations et des PDF sur votre ordinateur sans connexion Internet. Elle prend en charge les formats Office Open XML et OpenDocument, tout en conservant les paramètres et le cache dans un répertoire privé. Les éditeurs accèdent directement aux dossiers Documents et Téléchargements, et l'impression passe par CUPS.",
+          "benefits": "Il est possible d'ouvrir et de modifier des fichiers bureautiques standards localement sur le poste de travail. Des permissions optionnelles permettent d'activer la connexion réseau ou d'accorder l'accès à des dossiers supplémentaires.",
+          "install": "Récupérez l'application au format Flatpak depuis le catalogue officiel Flathub. Appliquez les procédures d'installation Flatpak habituelles pour déployer le logiciel.",
+          "limitations": "L'aide hors ligne n'est pas incluse dans ce paquet et nécessite un téléchargement séparé en amont. Les permissions réseau ou l'accès à des dossiers spécifiques requièrent des commandes de contournement."
+        },
+        "ar": {
+          "title": "Euro-Office تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Euro-Office لسطح المكتب. قم بتحرير المستندات والجداول والعروض التقديمية وملفات PDF بدون إنترنت عبر Flathub.",
+          "keyword": "محرر سطح المكتب Euro-Office",
+          "summary": "Euro-Office هو حزمة مكتبية مجانية لتحرير المستندات النصية وجداول البيانات والعروض التقديمية وملفات PDF على جهاز الكمبيوتر الخاص بك دون الحاجة إلى اتصال بالإنترنت. يدعم التطبيق تنسيقات Office Open XML وOpenDocument، مع الاحتفاظ بالإعدادات وذاكرة التخزين المؤقت في دليل تطبيق خاص. تستطيع أداة التحرير الوصول مباشرة إلى مجلدات المستندات والتنزيلات، وتستخدم CUPS للطباعة.",
+          "benefits": "يمكن للمستخدمين فتح وتعديل تنسيقات المستندات المكتبية القياسية محلياً دون اتصال بالإنترنت. تتيح الأذونات الاختيارية إعداد الاتصال بخادم شبكة أو الوصول إلى مجلدات محلية إضافية.",
+          "install": "احصل على حزمة تطبيق Flatpak من مستودع كتالوج Flathub الرسمي. اتبع خطوات تثبيت Flatpak القياسية لإعداد البرنامج على جهازك.",
+          "limitations": "مساعدة الاستخدام دون اتصال غير متضمنة في هذه الحزمة وتتطلب تنزيلًا منفصلاً. يتطلب الوصول إلى الشبكة أو المجلدات الإضافية أوامر تجاوز يدوية."
+        }
+      }
     },
     {
       "id": "net.rpdev.OpenTodoList",
@@ -1803,7 +1854,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/net/rpdev/OpenTodoList/9ac3310e5c222b1dcf01feca4192cfe8/icons/128x128/net.rpdev.OpenTodoList.png",
-      "source_readme": "Todo list and note taking application OpenTodoList is a todo list and note taking application. It is\n        available for Linux, macOS and Windows as well as on Android.\n        Your information can be shared across devices to keep everything\n        up date date, where ever you go. Organize todo lists, notes and other items in libraries Synchronize out-of-the-box with NextCloud, ownCloud and other WebDAV\n            servers Use sync clients of your choice to synchronize with arbitrary\n            services Schedule items by setting due dates on them Use Markdown in item titles and descriptions to format text\n            as you like"
+      "source_readme": "Todo list and note taking application OpenTodoList is a todo list and note taking application. It is\n        available for Linux, macOS and Windows as well as on Android.\n        Your information can be shared across devices to keep everything\n        up date date, where ever you go. Organize todo lists, notes and other items in libraries Synchronize out-of-the-box with NextCloud, ownCloud and other WebDAV\n            servers Use sync clients of your choice to synchronize with arbitrary\n            services Schedule items by setting due dates on them Use Markdown in item titles and descriptions to format text\n            as you like",
+      "copy": {
+        "en": {
+          "title": "OpenTodoList Download & Desktop Guide | NEXDO",
+          "meta_description": "Download OpenTodoList for desktop to manage notes and todo lists. Review verified installation steps via Flathub and system constraints.",
+          "keyword": "OpenTodoList desktop",
+          "summary": "OpenTodoList is a productivity application designed for managing todo lists and taking notes on your desktop. It allows users to organize items in libraries and format text using Markdown in titles and descriptions. The software supports synchronizing data across devices using WebDAV servers, NextCloud, ownCloud, or custom sync clients.",
+          "benefits": "Organize notes and todo lists within structured libraries with built-in Markdown formatting. Synchronize your data across multiple devices and storage services out of the box.",
+          "install": "Acquire the Flatpak application package from the official Flathub repository. Install the downloaded package through your desktop environment's package manager or command line.",
+          "limitations": "Specific hardware requirements and precise operating system version compatibilities are not detailed in the publisher data. License terms fall under GPL-3.0+."
+        },
+        "fr": {
+          "title": "Télécharger OpenTodoList : Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez OpenTodoList sur bureau pour gérer vos notes et listes de tâches. Consultez les étapes d'installation officielles et les limites.",
+          "keyword": "OpenTodoList bureau",
+          "summary": "OpenTodoList est une application de productivité pour la gestion de listes de tâches et la prise de notes sur le bureau. Elle permet d'organiser les éléments dans des bibliothèques et d'utiliser Markdown pour formater le texte. Le logiciel prend en charge la synchronisation des données via des serveurs WebDAV, NextCloud, ownCloud ou des clients de synchronisation tiers.",
+          "benefits": "Organisez des notes et des tâches dans des bibliothèques structurées avec un formatage Markdown intégré. Synchronisez vos données sur plusieurs appareils grâce à des serveurs WebDAV compatibles.",
+          "install": "Obtenez le paquet d'application Flatpak depuis le dépôt officiel Flathub. Installez le paquet téléchargé en utilisant le gestionnaire de paquets de votre système.",
+          "limitations": "Les exigences matérielles spécifiques et les versions exactes du système d'exploitation ne sont pas précisées par l'éditeur. Le logiciel est régi par la licence GPL-3.0+."
+        },
+        "ar": {
+          "title": "تنزيل OpenTodoList ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل OpenTodoList لسطح المكتب لإدارة الملاحظات وقوائم المهام. راجع خطوات التثبيت الرسمية والقيود التقنية.",
+          "keyword": "OpenTodoList سطح المكتب",
+          "summary": "برنامج OpenTodoList هو تطبيق إنتاجي مصمم لإدارة قوائم المهام وتدوين الملاحظات على سطح المكتب. يتيح للمستخدمين تنظيم العناصر في مكتبات وتنسيق النصوص باستخدام Markdown في العناوين والوصف. يدعم التطبيق مزامنة البيانات عبر أجهزة متعددة باستخدام خوادم WebDAV أو NextCloud أو ownCloud.",
+          "benefits": "تنظيم الملاحظات وقوائم المهام داخل مكتبات منظمة مع دعم تنسيق النصوص بلغة Markdown. مزامنة البيانات عبر الأجهزة وخوادم التخزين المدعومة خارج框 الصندوق.",
+          "install": "احصل على حزمة تطبيق Flatpak من مستودع Flathub الرسمي. قم بتثبيت الحزمة التي تم تنزيلها عبر مدير الحزم في نظام التشغيل الخاص بك.",
+          "limitations": "متطلبات الأجهزة المحددة وإصدارات نظم التشغيل المتوافقة غير موثقة بالتفصيل من قبل الناشر. يخضع البرنامج لرخصة GPL-3.0+."
+        }
+      }
     },
     {
       "id": "org.openrgb.OpenRGB",
@@ -1885,7 +1965,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/de/schmidhuberj/DieBahn/dc866136b68563e197919d5612a84e1a/icons/128x128/de.schmidhuberj.DieBahn.png",
-      "source_readme": "Find all your travel information Railway lets you look up travel information across networks and borders\n      without having to navigate through different websites. Due to the adaptive\n      design, it is suitable to plan your trip in advance or mobile on the go: View your tripsʼ details including platforms and delays Bookmark current and future trips as well as frequent search Make use of advance search options like filtering by mode of transport And all that for networks from all around the world, but mostly from Europe."
+      "source_readme": "Find all your travel information Railway lets you look up travel information across networks and borders\n      without having to navigate through different websites. Due to the adaptive\n      design, it is suitable to plan your trip in advance or mobile on the go: View your tripsʼ details including platforms and delays Bookmark current and future trips as well as frequent search Make use of advance search options like filtering by mode of transport And all that for networks from all around the world, but mostly from Europe.",
+      "copy": {
+        "en": {
+          "title": "Railway Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Railway desktop software to find international travel information and view trip details across networks. Get safe installation steps via Flathub.",
+          "keyword": "Railway desktop software",
+          "summary": "Railway is a creative category desktop application designed to help users look up travel information across multiple networks and borders without using multiple websites. It features an adaptive design suitable for planning trips in advance, viewing trip details such as platforms and delays, and bookmarking frequent searches. The software supports global transport networks, with a primary focus on Europe.",
+          "benefits": "Users can filter search results by specific modes of transport and save current or future trips for quick access. The adaptive interface functions effectively for both advance planning and on-the-go reference.",
+          "install": "Obtain the Flatpak application package directly from the official Flathub repository. Follow the platform prompts on the official repository page to complete the setup on your desktop system.",
+          "limitations": "Network coverage is primarily focused on Europe, and specific release version data is currently unknown."
+        },
+        "fr": {
+          "title": "Railway Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez le logiciel Railway pour consulter les informations de voyage et les détails de trajets sur plusieurs réseaux. Guide d'installation officiel.",
+          "keyword": "logiciel de bureau Railway",
+          "summary": "Railway est une application de bureau de la catégorie création conçue pour rechercher des informations de voyage à travers différents réseaux et frontières sans naviguer sur plusieurs sites web. Son design adaptatif permet de planifier des déplacements à l'avance, d'afficher les détails des trajets incluant les quais et les retards, et d'enregistrer des recherches fréquentes. L'outil prend en charge des réseaux mondiaux, avec une concentration particulière sur l'Europe.",
+          "benefits": "Il est possible de filtrer les recherches par mode de transport et de marquer d'un signet les voyages actuels ou futurs. L'interface s'adapte aux besoins de planification et d'utilisation mobile.",
+          "install": "Téléchargez le paquet d'application Flatpak depuis le dépôt officiel Flathub. Suivez les instructions indiquées sur la page du catalogue officiel pour installer le logiciel.",
+          "limitations": "La couverture des réseaux se concentre principalement sur l'Europe et les informations sur la dernière version ne sont pas spécifiées."
+        },
+        "ar": {
+          "title": "تحميل برنامج Railway ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب Railway للعثور على معلومات السفر وعرض تفاصيل الرحلات عبر الشبكات. خطوات التثبيت الآمنة من المصدر الرسمى.",
+          "keyword": "برنامج Railway لسطح المكتب",
+          "summary": "Railway هو تطبيق سطح مكتب في فئة الإبداع مصمم للبحث عن معلومات السفر عبر شبكات وحدود متعددة دون الحاجة لتصفح مواقع ويب مختلفة. يتميز بتصميم متكيف يناسب التخطيط للرحلات مسبقاً، وعرض تفاصيل الرحلات بما في ذلك الأرصفة والتأخيرات، وحفظ عمليات البحث المتكررة. يدعم البرنامج شبكات من جميع أنحاء العالم، مع تركيز أساسي على أوروبا.",
+          "benefits": "يمكن للمستخدمين تصفية نتائج البحث حسب وسيلة النقل وحفظ الرحلات الحالية والمستقبلية للوصول إليها سريعاً. الواجهة المتكيفة ملائمة للتخطيط المسبق والمتابعة أثناء التنقل.",
+          "install": "احصل على حزمة تطبيق Flatpak مباشرة من مستودع Flathub الرسمي. اتبع الإرشادات الموجودة على صفحة المستودع الرسمي لإتمام الإعداد على نظام سطح المكتب لديك.",
+          "limitations": "تقتصر تغطية الشبكات في الغالب على أوروبا، وبيانات الإصدار الأخير غير متوفرة حالياً."
+        }
+      }
     },
     {
       "id": "com.bilingify.readest",
@@ -1968,8 +2077,8 @@
       "selected_date": "2026-12-12",
       "source_type": "flathub",
       "discovery_source": "Flathub",
-      "logo_url": "https://dl.flathub.org/media/com/indomitusgroup/indipdf/3b37de77a7f67ca7a29b6a93c1496f44/icons/128x128/com.indomitusgroup.indipdf.png",
-      "source_readme": "A powerful PDF editor for Linux indiPDF is a comprehensive PDF editing application designed specifically for Linux. It provides\n      all the tools you need to view, annotate, edit, and manage PDF documents with a native GTK-styled\n      interface that integrates seamlessly with your desktop. Features include: View and navigate multi-page PDF documents Edit text in existing PDF documents Highlight, underline, and strikethrough text Add text annotations and sticky notes Draw freehand with customizable colors and stroke widths Insert shapes: rectangles, circles, lines, and arrows Add images to your documents Create and manage digital signatures Fill out PDF forms, including Adobe XFA forms that other readers show as a blank placeholder Merge multiple PDFs into one Split PDFs and extract pages Rotate, reorder, and delete pages Export pages as images (PNG, JPEG, WebP) OCR (Optical Character Recognition) for scanned documents Scanner support via SANE for digitizing paper documents Add non-PDF files (images, Office documents) to your PDFs Automatic update checking Built-in text search across documents Dark mode support following system preferences indiPDF respects your privacy and works entirely offline. Your documents never leave your computer."
+      "logo_url": "https://dl.flathub.org/media/com/indomitusgroup/indipdf/fff9907342827da8413dda1e767dac96/icons/128x128/com.indomitusgroup.indipdf.png",
+      "source_readme": "A powerful PDF editor for Linux indiPDF is a complete PDF editor for Linux. It changes what is in a document, not just what\n      sits on top of it: the text, the lines and pictures on the page, the page size, and the form fields.\n      Everything runs on your computer, and your documents never leave it. Edit the document itself: Edit existing text, matching its font, and rewrite whole paragraphs, re-wrapped to fit Move, copy and delete the lines, shapes and images a page is drawn with Change the page size, to A4, Letter or any size, scaling the content to fit Crop, rotate, reorder, insert, extract and delete pages Merge documents, split them, and add images and Office documents as pages Forms and signatures: Fill in forms, including Adobe XFA forms that other readers show as a blank placeholder Design your own fillable forms Sign by hand, or with a digital certificate Stamps that carry the date, time and your name Review and mark up: Highlight, underline, strike through, comment and draw Compare two versions of a document Redact text for good, and search for what to redact Prepare documents to send: Watermarks and backgrounds, headers and footers, and Bates numbering Password protection, compression and PDF/A for archiving Export to Word, Excel, OpenDocument, images and text Text recognition (OCR) for scanned documents, and scanning from your own scanner Small offices can work on the same documents together over their own network with Office Sharing,\n      with nothing hosted in the cloud."
     },
     {
       "id": "net.blix.BlueMail",
@@ -2134,8 +2243,8 @@
       "selected_date": "2026-12-12",
       "source_type": "flathub",
       "discovery_source": "Flathub",
-      "logo_url": "https://dl.flathub.org/media/com/github/PintaProject.Pinta/6036b596f8f5a6ce7c2dc8a7d9c0565f/icons/128x128/com.github.PintaProject.Pinta.png",
-      "source_readme": "Edit images and paint digitally Pinta is a image editing, drawing and painting application with a simple yet powerful interface. Pinta has a wide range of drawing tools, including: freehand, rectangles, circles and lines. It also has over 35 effects to apply to your images, and also has the ability to create unlimited layers to help organize your creativity."
+      "logo_url": "https://dl.flathub.org/media/com/github/PintaProject.Pinta/3d838c1bc7087f7f33cad13a670c93ae/icons/128x128/com.github.PintaProject.Pinta.png",
+      "source_readme": "Edit images and paint digitally Pinta is a image editing, drawing and painting application with a simple yet powerful interface.\n      Pinta has a wide range of drawing tools, including: freehand, rectangles, circles and lines. It\n      also has over 35 effects to apply to your images, and also has the ability to create unlimited\n      layers to help organize your creativity."
     },
     {
       "id": "org.kde.okular",
@@ -2299,8 +2408,8 @@
       "selected_date": "2026-12-12",
       "source_type": "flathub",
       "discovery_source": "Flathub",
-      "logo_url": "https://dl.flathub.org/media/com/github/maoschanz.drawing/353ee37bc2557f42e0d4fd0f5795db03/icons/128x128/com.github.maoschanz.drawing.png",
-      "source_readme": "Edit screenshots or memes This basic image editor can resize, crop, or rotate an image, apply simple\n      filters, insert or censor text, and manipulate a selected portion of the\n      picture (cut/copy/paste/drag/…) And of course, you can draw! Using tools such as the pencil, the straight\n      line, the curve tool, many shapes, several brushes, and their various\n      colors and options. Supported file types include PNG, JPEG and BMP."
+      "logo_url": "https://dl.flathub.org/media/com/github/maoschanz.drawing/5bc03ee79bd05cb9ea7e121403f7c743/icons/128x128/com.github.maoschanz.drawing.png",
+      "source_readme": "Edit screenshots or memes This basic image editor can resize, crop, or rotate an image, apply simple filters, insert or\n      censor text, and manipulate a selected portion of the picture (cut/copy/paste/drag/…) And of course, you can draw! Using tools such as the pencil, the straight line, the curve tool,\n      many shapes, several brushes, and their various colors and options. Supported file types include PNG, JPEG and BMP."
     },
     {
       "id": "net.epson.epsonscan2",
@@ -2763,7 +2872,7 @@
       "name": "Google Workspace Sync for Microsoft Outlook® (GWSMO) (Install)",
       "description": "---\n\n### [choco://google-workspace-sync](choco://google-workspace-sync)\nTo use choco:// protocol URLs, install [(unofficial) choco:// Protocol support ](https://chocolatey.org/packages/choco-protocol-support)\n\n---\n\n## What is GWSMO?\n\nIf your organization has switched to a Google Account but you'd li",
       "stars": 0,
-      "last_release": "2021-07-28",
+      "last_release": "2022-05-23",
       "last_push": "",
       "license": "https://workspace.google.com/terms/premier_terms.html",
       "assets": [
@@ -2780,7 +2889,7 @@
       "selected_date": "2026-12-12",
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
-      "logo_url": "https://4.bp.blogspot.com/-Pp8TROoyTwc/VeXXFhKQwWI/AAAAAAAACPo/b2g71CJ_Hj8/s1600/inline-googles-new-logo.png",
+      "logo_url": "https://cdn.statically.io/gh/lansalot/google-workspace-sync/main/google.png",
       "source_readme": "---\n\n### [choco://google-workspace-sync](choco://google-workspace-sync)\nTo use choco:// protocol URLs, install [(unofficial) choco:// Protocol support ](https://chocolatey.org/packages/choco-protocol-support)\n\n---\n\n## What is GWSMO?\n\nIf your organization has switched to a Google Account but you'd like to keep using Microsoft Outlook, you can use GWSMO. GWSMO is a plugin that synchronizes your mail, calendar events, contacts, notes, and tasks between your new Google Account and Outlook.\n\n\n#### System requirements: \n* Requires G Suite, G Suite for Education, or G Suite for Government\n* Windows Vista (32 bit) SP1 \n* Windows Vista (64 bit) SP1 \n* Windows 7 (32 and 64 bit) \n* Windows 8 (32 and 64 bit) \n* Windows 10 (32 and 64 bit)\n* Microsoft Outlook 2003® SP3 \n* Microsoft Outlook 2007® SP2 (or SP1 with hotfix) \n* Microsoft Outlook 2010® (32 and 64 bit) \n* Microsoft Outlook 2013® (32 and 64 bit) \n* Microsoft Outlook 2016® (32 and 64 bit)\t\n* Microsoft Outlook 2019® (32 and 64 bit)\t\n---"
     },
     {
@@ -2918,9 +3027,9 @@
       "slug": "codeburn",
       "name": "codeburn",
       "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
-      "stars": 12082,
+      "stars": 12086,
       "last_release": "2026-11-08T02:28:10Z",
-      "last_push": "2026-12-12T07:07:47Z",
+      "last_push": "2026-12-12T21:26:16Z",
       "license": "MIT",
       "assets": [
         "CodeBurn-0.9.28-arm64.dmg",
@@ -2947,7 +3056,7 @@
         "web-dashboard"
       ],
       "category": "Developer",
-      "score": 51.486,
+      "score": 51.487,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub",
@@ -2958,9 +3067,9 @@
       "slug": "munder-difflin",
       "name": "munder-difflin",
       "description": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
-      "stars": 10571,
+      "stars": 10575,
       "last_release": "2026-10-01T21:00:56Z",
-      "last_push": "2026-12-12T08:34:42Z",
+      "last_push": "2026-12-12T21:13:18Z",
       "license": "MIT",
       "assets": [
         "Munder-Difflin-0.5.5-linux-x86_64.AppImage",
@@ -2993,7 +3102,7 @@
         "self-hosted"
       ],
       "category": "Developer",
-      "score": 50.789,
+      "score": 50.791,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub",
@@ -3868,9 +3977,9 @@
       "slug": "i2pd",
       "name": "i2pd",
       "description": " 🛡 I2P: End-to-End encrypted and anonymous Internet",
-      "stars": 4302,
+      "stars": 4303,
       "last_release": "2026-10-20T19:06:15Z",
-      "last_push": "2026-12-11T21:41:39Z",
+      "last_push": "2026-12-12T18:24:58Z",
       "license": "BSD-3-Clause",
       "assets": [
         "i2pd-3.0.0-1.el10.aarch64.rpm",
@@ -3898,7 +4007,7 @@
         "vpn"
       ],
       "category": "Security",
-      "score": 46.104,
+      "score": 46.105,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub",
@@ -3909,7 +4018,7 @@
       "slug": "vykar",
       "name": "vykar",
       "description": "Fast, resource-efficient, deduplicated backups in Rust — with YAML config, built-in scheduling, desktop GUI, and multi-backend storage.",
-      "stars": 747,
+      "stars": 748,
       "last_release": "2026-12-12T09:32:28Z",
       "last_push": "2026-12-12T10:01:56Z",
       "license": "GPL-3.0",
@@ -3924,7 +4033,7 @@
         "sysadmin"
       ],
       "category": "Utilities",
-      "score": 72.03,
+      "score": 72.087,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub",
@@ -4339,7 +4448,7 @@
         "winforms"
       ],
       "category": "Productivity",
-      "score": 26.201,
+      "score": 25.001,
       "trends": [],
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub Productivity",
@@ -4556,7 +4665,7 @@
       "description": "Double Commander is a free cross platform open source file manager with two panels side by side.",
       "stars": 4927,
       "last_release": "2026-12-12T09:37:10Z",
-      "last_push": "2026-12-12T09:49:21Z",
+      "last_push": "2026-12-12T20:55:58Z",
       "license": "GPL-2.0",
       "assets": [
         "doublecmd-1.2.12.cocoa.aarch64.dmg",
@@ -5212,6 +5321,473 @@
       "selected_date": "2026-12-12",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "mrgodhani/raven-reader",
+      "slug": "raven-reader",
+      "name": "raven-reader",
+      "description": "📖 All your articles in one place. Beautiful.",
+      "stars": 2804,
+      "last_release": "2026-12-12T19:43:47Z",
+      "last_push": "2026-12-12T19:43:46Z",
+      "license": "MIT",
+      "assets": [
+        "raven-reader-2.0.6-arm64.AppImage",
+        "raven-reader-2.0.6-arm64.dmg",
+        "raven-reader-2.0.6-x64.dmg",
+        "raven-reader-2.0.6-x86_64.AppImage",
+        "raven-reader_2.0.6_amd64.deb",
+        "raven-reader_2.0.6_arm64.deb"
+      ],
+      "repo_url": "https://github.com/mrgodhani/raven-reader",
+      "release_url": "https://github.com/mrgodhani/raven-reader/releases/tag/v2.0.6",
+      "topics": [
+        "desktop-app",
+        "desktop-application",
+        "electron",
+        "electron-app",
+        "electron-application",
+        "feed-reader",
+        "hacktoberfest",
+        "javascript",
+        "linux",
+        "macos",
+        "newsfeed",
+        "newsreader",
+        "offline-app",
+        "offline-reader",
+        "reader",
+        "rss-feed",
+        "rss-reader",
+        "vue",
+        "vuejs",
+        "windows"
+      ],
+      "category": "Utilities",
+      "score": 77.423,
+      "trends": [],
+      "selected_date": "2026-12-12",
+      "discovery_source": "GitHub",
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/mrgodhani/raven-reader/master/build/icon.png",
+      "copy": {
+        "en": {
+          "title": "raven-reader Download & Desktop Guide | NEXDO",
+          "meta_description": "Download raven-reader desktop app to manage RSS feeds, podcasts, and YouTube channels locally on your machine with SQLite storage.",
+          "keyword": "raven-reader desktop app",
+          "summary": "Raven Reader is a local-first desktop reader designed for managing RSS feeds, podcasts, and YouTube channels in a single interface. Subscriptions, reading states, and favorites are stored locally using SQLite without requiring a proprietary account or server. Users can optionally bring their own sync accounts like Feedbin or Miniflux, or configure optional AI keys.",
+          "benefits": "Stores all reading data locally on your computer with optional two-way sync for supported services. Supports high-volume reading workflows designed to handle large article counts efficiently.",
+          "install": "Download the official installer package or disk image directly from the GitHub releases repository at https://github.com/mrgodhani/raven-reader/releases/latest. Choose the asset matching your operating system architecture and follow standard desktop installation steps.",
+          "limitations": "Self-hosted sync servers must use HTTPS connections. AI features require providing your own third-party API keys."
+        },
+        "fr": {
+          "title": "Télécharger raven-reader | Guide Bureau NEXDO",
+          "meta_description": "Téléchargez l'application de bureau raven-reader pour gérer vos flux RSS, podcasts et chaînes YouTube localement.",
+          "keyword": "raven-reader application bureau",
+          "summary": "Raven Reader est un lecteur de bureau local conçu pour regrouper des flux RSS, des podcasts et des vidéos YouTube. Les abonnements et les états de lecture sont enregistrés localement dans une base de données SQLite sans nécessiter de compte tiers. L'application prend également en charge la synchronisation facultative avec des services externes et des fonctionnalités d'IA optionnelles.",
+          "benefits": "Permet de stocker toutes vos données de lecture sur votre machine avec une prise en charge de la synchronisation optionnelle. Intègre un lecteur multimédia pour les podcasts et des options de recherche globale.",
+          "install": "Téléchargez le paquet d'installation ou l'image disque officielle depuis le dépôt GitHub à l'adresse https://github.com/mrgodhani/raven-reader/releases/latest. Sélectionnez le fichier correspondant à votre système d'exploitation et procédez à l'installation.",
+          "limitations": "Les serveurs de synchronisation auto-hébergés doivent obligatoirement utiliser HTTPS. Les fonctions d'intelligence artificielle nécessitent vos propres clés d'API."
+        },
+        "ar": {
+          "title": "تحميل برنامج raven-reader | دليل سطح المكتب NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب raven-reader لإدارة خلاصات RSS والبودكاست وقنوات يوتيوب محلياً باستخدام تخزين SQLite.",
+          "keyword": "تطبيق raven-reader للكمبيوتر",
+          "summary": "برنامج Raven Reader هو قارئ سطح مكتب يعتمد على التخزين المحلي لإدارة خلاصات RSS والبودكاست ومقاطع فيديو يوتيوب في واجهة واحدة. يتم تخزين الاشتراكات وحالة القراءة محلياً على جهازك باستخدام SQLite دون الحاجة لحساب خارجي. يدعم البرنامج أيضاً خيارات المزامنة الاختيارية وربط مفاتيح الذكاء الاصطناعي بشكل يدوي.",
+          "benefits": "يخزن كافة بيانات القراءة والاشتراكات محلياً على جهاز الكمبيوتر الخاص بك. يدعم استيراد وتصدير ملفات OPML مع أدوات بحث متقدمة.",
+          "install": "قم بتنزيل حزمة التثبيت الرسمية أو ملف التشغيل مباشرة من مستودع GitHub عبر الرابط https://github.com/mrgodhani/raven-reader/releases/latest. اختر الملف المناسب لنظام تشغيل جهازك واتبع خطوات التثبيت المعتادة.",
+          "limitations": "تتطلب خوادم المزامنة المستضافة ذاتياً استخدام بروتوكول HTTPS حصراً. ميزات الذكاء الاصطناعي معطلة افتراضياً وتتطلب إدخال مفتاح API خاص بك."
+        }
+      }
+    },
+    {
+      "id": "Agent-Field/CodeAF",
+      "slug": "codeaf",
+      "name": "CodeAF",
+      "description": "Open-Source Software factory for Open Models",
+      "stars": 936,
+      "last_release": "2026-12-12T03:40:44Z",
+      "last_push": "2026-12-12T21:52:21Z",
+      "license": "Apache-2.0",
+      "assets": [
+        "codeaf-windows-amd64.exe",
+        "codeaf-windows-arm64.exe"
+      ],
+      "repo_url": "https://github.com/Agent-Field/CodeAF",
+      "release_url": "https://github.com/Agent-Field/CodeAF/releases/tag/v0.9.0",
+      "topics": [
+        "agent-fleet",
+        "agent-harness",
+        "agentfield",
+        "agentic-coding",
+        "ai",
+        "ai-coding",
+        "ai-coding-agents",
+        "cli-agent",
+        "coding-agent",
+        "coding-agents",
+        "coding-assistant",
+        "coding-harness",
+        "developer-tools",
+        "harness-engineering",
+        "llm",
+        "open-models",
+        "open-source-models",
+        "openai-compatible",
+        "software-factory",
+        "terminal-agent"
+      ],
+      "category": "Developer",
+      "score": 74.155,
+      "trends": [],
+      "selected_date": "2026-12-12",
+      "discovery_source": "GitHub",
+      "default_branch": "dev"
+    },
+    {
+      "id": "klpod221/kerminal",
+      "slug": "kerminal",
+      "name": "kerminal",
+      "description": "// Modern Terminal Emulator & SSH Manager",
+      "stars": 469,
+      "last_release": "2026-12-12T18:48:22Z",
+      "last_push": "2026-12-12T18:48:14Z",
+      "license": "GPL-3.0",
+      "assets": [
+        "Kerminal-3.0.4-1.aarch64.rpm",
+        "Kerminal-3.0.4-1.x86_64.rpm",
+        "Kerminal_3.0.4_aarch64.dmg",
+        "Kerminal_3.0.4_amd64.AppImage",
+        "Kerminal_3.0.4_amd64.deb",
+        "Kerminal_3.0.4_arm64.AppImage",
+        "Kerminal_3.0.4_arm64.deb",
+        "Kerminal_3.0.4_x64-setup.exe"
+      ],
+      "repo_url": "https://github.com/klpod221/kerminal",
+      "release_url": "https://github.com/klpod221/kerminal/releases/tag/v3.0.4",
+      "topics": [
+        "command-automation",
+        "connection-manager",
+        "cross-platform",
+        "developer-tools",
+        "gpui",
+        "productivity",
+        "remote-access",
+        "rust",
+        "sftp",
+        "ssh",
+        "ssh-client",
+        "ssh-tunnel",
+        "system-administration",
+        "terminal",
+        "terminal-emulator"
+      ],
+      "category": "Developer",
+      "score": 68.054,
+      "trends": [],
+      "selected_date": "2026-12-12",
+      "discovery_source": "GitHub Productivity",
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/klpod221/kerminal/main/app-icon.png",
+      "copy": {
+        "en": {
+          "title": "Kerminal Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Kerminal, a GPU-accelerated terminal emulator and SSH manager built in Rust. Access dual-pane SFTP, port forwarding, and multi-device sync.",
+          "keyword": "Kerminal desktop download",
+          "summary": "Kerminal is a GPU-accelerated terminal emulator and SSH manager built in pure Rust using GPUI and alacritty terminal. It provides multi-pane local shells, encrypted SSH profiles, port forwarding, and a dual-pane SFTP browser with an integrated code editor. Designed for developers and system administrators, the application supports multi-device synchronization and selective-tab broadcast input.",
+          "benefits": "Enables efficient management of remote servers through encrypted SSH profiles, port forwarding, and jump host chains. Features a dual-pane SFTP browser with a built-in code editor for handling remote and local files seamlessly.",
+          "install": "Visit the official GitHub releases page to select the appropriate installation package for your operating system. Download the specific installer asset such as the AppImage, DEB, RPM, executable, or disk image for your environment.",
+          "limitations": "Multi-device synchronization requires an external database backend like MySQL, PostgreSQL, or MongoDB. Configuration depends on supported operating systems and available hardware architectures."
+        },
+        "fr": {
+          "title": "Télécharger Kerminal & Guide | NEXDO",
+          "meta_description": "Téléchargez Kerminal, un émulateur de terminal accéléré par GPU et gestionnaire SSH en Rust. Profitez du SFTP à double volet et de la synchronisation.",
+          "keyword": "télécharger Kerminal bureau",
+          "summary": "Kerminal est un émulateur de terminal accéléré par GPU et gestionnaire de connexions SSH développé en Rust avec GPUI et alacritty terminal. Il combine des shells locaux multi-panneaux, des profils SSH chiffrés, le transfert de port et un navigateur SFTP à double volet doté d'un éditeur de code intégré. L'outil s'adresse aux administrateurs système et développeurs recherchant l'organisation et la sécurité.",
+          "benefits": "Facilite l'administration de serveurs distants grâce à la gestion des clés SSH, aux tunnels et au navigateur SFTP intégré. Permet d'exécuter des commandes groupées sur des onglets sélectionnés tout en bénéficiant d'un rendu accéléré par GPU.",
+          "install": "Rendez-vous sur la page officielle des versions GitHub pour obtenir le paquet d'installation correspondant à votre système d'exploitation. Téléchargez le fichier d'installation approprié tel que AppImage, DEB, RPM, exécutable ou image disque.",
+          "limitations": "La synchronisation multi-appareils nécessite une base de données externe configurée telle que MySQL, PostgreSQL ou MongoDB. Les options d'installation varient selon la plateforme cible et l'architecture matérielle."
+        },
+        "ar": {
+          "title": "تحميل برنامج Kerminal ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Kerminal، محاكي طرفية معالج بالرسوميات ومرخص برخصة GPL-3.0. يتميز بإدارة SSH المتطورة، متصفح SFTP ثنائي اللوحة، ومزامنة بين الأجهزة.",
+          "keyword": "تحميل Kerminal للكمبيوتر",
+          "summary": "Kerminal هو محاكي طرفية حديث معالج بالرسوميات ومرتبط بإدارة اتصال SSH قوية، مبني بلغة Rust باستخدام GPUI. يوفر أصداف محلية متعددة اللوحات، وملفات تعريف SSH مشفرة، وتوجيه المنافذ، ومتصفح SFTP ثنائي اللوحة مع محرر أكواد مدمج. تم تصميم التطبيق خصيصاً للمطورين ومسؤولي الأنظمة الذين يحتاجون إلى الأمان والكفاءة في بيئة عمل موحدة.",
+          "benefits": "يسهل إدارة الخوادم البعيدة عبر ميزات تشفير AES-256-GCM، وتوجيه المنافذ، وسلاسل خوادم القفز. يتيح متصفح SFTP ثنائي اللوحة تعديل الملفات المحلية والبعيدة مع فحص تعارض المراجعات.",
+          "install": "قم بزيارة صفحة الإصدارات الرسمية على GitHub لتحديد وتنزيل حزمة التثبيت الملائمة لنظام التشغيل الخاص بك. اختر الملف التنفيذي أو حزمة التثبيت المطابقة لبيئة عملك لتنزيل التطبيق.",
+          "limitations": "تتطلب ميزة المزامنة المتعددة للأجهزة إعداد قاعدة بيانات خارجية مثل MySQL أو PostgreSQL أو MongoDB. تختلف متطلبات التشغيل وفقاً لأنظمة التشغيل والبنى المعمارية المدعومة."
+        }
+      }
+    },
+    {
+      "id": "DemonDamon/AgenticX",
+      "slug": "agenticx",
+      "name": "AgenticX",
+      "description": "A unified, production-ready agent stack spanning the Python Agent Runtime, Near Desktop, and Enterprise. SDK + agx CLI + Studio, Meta-Agent orchestration, 15+ LLM providers, MCP Hub, memory, avatars & group chat, skills, sandbox, and IM gateway (Feishu/WeChat).",
+      "stars": 1378,
+      "last_release": "2026-12-06T07:13:54Z",
+      "last_push": "2026-12-12T17:46:28Z",
+      "license": "Apache-2.0",
+      "assets": [
+        "Near-0.6.5-arm64.dmg",
+        "Near-0.6.5-win-x64.exe"
+      ],
+      "repo_url": "https://github.com/DemonDamon/AgenticX",
+      "release_url": "https://github.com/DemonDamon/AgenticX/releases/tag/v0.7.0",
+      "topics": [
+        "agent-framework",
+        "agentic-workflows",
+        "ai-agent",
+        "ai-orchestration",
+        "chatbot",
+        "desktop-app",
+        "electron",
+        "fastapi",
+        "graphrag",
+        "llm",
+        "mcp",
+        "multi-agent-system",
+        "python",
+        "rag",
+        "tool-use"
+      ],
+      "category": "Security",
+      "score": 66.521,
+      "trends": [],
+      "selected_date": "2026-12-12",
+      "discovery_source": "GitHub",
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/DemonDamon/AgenticX/main/assets/near-app-icon.png",
+      "copy": {
+        "en": {
+          "title": "AgenticX Download & Desktop Guide | NEXDO",
+          "meta_description": "Explore AgenticX, a unified desktop agent runtime and workspace stack. Review technical features, platform architecture, and secure download steps.",
+          "keyword": "AgenticX desktop application",
+          "summary": "AgenticX is a unified, production-ready agent technology stack featuring the Near Desktop local-first workspace alongside a Python Agent Runtime and enterprise components. The software provides an Electron and React interface with multi-pane chat, terminal integration, and an optional remote backend connection. It operates under the Apache-2.0 license, offering developers tools for multi-agent orchestration and local execution.",
+          "benefits": "Provides a local-first workspace featuring multi-pane chat and terminal integration via an Electron and React architecture. Integrates Python SDK orchestration capabilities with support for multiple LLM providers and sandbox tools.",
+          "install": "Retrieve the official installer assets such as Near-0.6.5-win-x64.exe or Near-0.6.5-arm64.dmg directly from the verified GitHub repository releases. Verify all downloaded binary files and check local environment dependencies before launching the desktop workspace.",
+          "limitations": "Upstream security advisories recommend auditing dependency environments, such as checking LiteLLM versions via pip show, to mitigate past supply-chain risks. Near Desktop and Enterprise deployment paths remain independent, requiring users to configure appropriate local-first or remote backend servers manually."
+        },
+        "fr": {
+          "title": "AgenticX Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Découvrez AgenticX, une pile logicielle unifiée pour agents avec un espace de travail de bureau. Consultez les fonctionnalités et l'installation.",
+          "keyword": "application de bureau AgenticX",
+          "summary": "AgenticX est une pile technologique d'agents unifiée et prête pour la production comprenant l'espace de travail local Near Desktop et un moteur d'exécution Python. Le logiciel propose une interface Electron et React avec discussion multipanneau et intégration de terminal. Distribué sous licence Apache-2.0, il offre aux développeurs des outils d'orchestration multi-agents.",
+          "benefits": "Fournit un espace de travail local doté d'une interface multipanneau et d'un terminal intégré reposant sur Electron et React. Intègre des capacités d'orchestration via un kit de développement Python prenant en charge divers fournisseurs de modèles.",
+          "install": "Téléchargez les fichiers d'installation officiels, tels que Near-0.6.5-win-x64.exe ou Near-0.6.5-arm64.dmg, depuis le dépôt GitHub officiel vérifié. Vérifiez l'intégrité des binaires téléchargés et configurez votre environnement local avant d'exécuter l'application.",
+          "limitations": "Des avis de sécurité antérieurs recommandent de vérifier les environnements de dépendance, notamment les versions de LiteLLM, pour écarter tout risque. Les chemins de déploiement de Near Desktop et d'Enterprise fonctionnent de manière indépendante."
+        },
+        "ar": {
+          "title": "AgenticX Download & Desktop Guide | NEXDO",
+          "meta_description": "قم بتنزيل واستكشاف AgenticX، بيئة عمل سطح المكتب للعملاء الذكيين. تعرف على الميزات الفنية وخطوات التثبيت الآمن من المصدر الرسمي.",
+          "keyword": "تطبيق سطح المكتب AgenticX",
+          "summary": "AgenticX هو حزمة تقنية موحدة للعملاء الذكيين جاهزة للإنتاج تتضمن مساحة عمل محلية للمكتب تسمى Near Desktop ومحرك تشغيل بايثون. يوفر البرنامج واجهة تعتمد على Electron وReact مع دردشة متعددة اللوحات وتكامل مع طرفية الأوامر. يأتي البرنامج برخصة Apache-2.0، مما يوفر للمطورين أدوات لتنسيق العملاء المتعددين والتشغيل المحلي.",
+          "benefits": "يوفر مساحة عمل محلية تتميز بدردشة متعددة اللوحات وتكامل طرفي باستخدام تقنيات Electron وReact. يدمج إمكانيات التنسيق عبر حزمة تطوير برمجيات بايثون مع دعم مزودي نماذج متعددين وأدوات حماية.",
+          "install": "قم بتحميل ملفات التثبيت الرسمية مثل Near-0.6.5-win-x64.exe أو Near-0.6.5-arm64.dmg مباشرة من مستودع جيت هاب الرسمي والتمثيليات المعتمدة. تحقق من سلامة الملفات الثنائية المحملة وتأكد من تبعيات البيئة المحلية قبل تشغيل مساحة العمل.",
+          "limitations": "توصي إرشادات الأمان السابقة بمراجعة بيئات التبعيات، مثل إصدارات LiteLLM، لتقليل المخاطر المحتملة. مسارات نشر Near Desktop وEnterprise منفصلة وتتطلب إعداداً يدوياً مناسباً."
+        }
+      }
+    },
+    {
+      "id": "muxy-app/muxy",
+      "slug": "muxy",
+      "name": "muxy",
+      "description": "Lightweight and Memory efficient terminal multiplexer",
+      "stars": 2408,
+      "last_release": "2026-11-29T13:42:43Z",
+      "last_push": "2026-12-12T20:20:00Z",
+      "license": "Apache-2.0",
+      "assets": [
+        "Muxy-2.6.0-arm64.dmg",
+        "Muxy-2.6.0-linux-arm64.AppImage",
+        "Muxy-2.6.0-linux-x86_64.AppImage",
+        "Muxy-2.6.0-x86_64.dmg",
+        "muxy-desktop_2.6.0_amd64.deb",
+        "muxy-desktop_2.6.0_arm64.deb"
+      ],
+      "repo_url": "https://github.com/muxy-app/muxy",
+      "release_url": "https://github.com/muxy-app/muxy/releases/tag/v2.6.0",
+      "topics": [
+        "amp",
+        "claude",
+        "codex",
+        "gemini",
+        "ghostty",
+        "macos",
+        "multiplexer",
+        "opencode",
+        "temux",
+        "terminal"
+      ],
+      "category": "Developer",
+      "score": 61.68,
+      "trends": [],
+      "selected_date": "2026-12-12",
+      "discovery_source": "GitHub",
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/muxy-app/muxy/main/packaging/macos/AppIcon.png",
+      "copy": {
+        "en": {
+          "title": "muxy Download & Desktop Guide | NEXDO",
+          "meta_description": "Download muxy for desktop. Lightweight terminal multiplexer built with Rust, GPUI, and libghostty. Check installation steps and formats.",
+          "keyword": "muxy terminal multiplexer desktop",
+          "summary": "muxy is a lightweight and memory efficient terminal multiplexer built using Rust, GPUI, and libghostty. It includes features such as background sessions, remote sessions, split panes, Git worktrees, extensions, and AI coding agent integrations. The software also provides 41 themes tuned for readable contrast and supports terminal user interfaces.",
+          "benefits": "Provides split panes, background sessions, and remote session handling for developer workflows. Features 41 readable contrast themes and AI coding agent integrations.",
+          "install": "On macOS, run brew install --cask muxy-app/tap/muxy or download the DMG from the official release page. Linux and Windows installation options include format-specific packages and binaries from the repository.",
+          "limitations": "Linux support is currently experimental and targets x86_64 and ARM64 architectures."
+        },
+        "fr": {
+          "title": "muxy Guide de Téléchargement & Bureau | NEXDO",
+          "meta_description": "Téléchargez muxy pour le bureau. Multiplexeur de terminal léger en Rust, GPUI et libghostty. Consultez les étapes d'installation.",
+          "keyword": "muxy multiplexeur terminal bureau",
+          "summary": "muxy est un multiplexeur de terminal léger et économe en mémoire développé avec Rust, GPUI et libghostty. Il offre des sessions d'arrière-plan et distantes, des volets partagés, des arborescences de travail Git ainsi que des intégrations d'agents de codage IA. L'application propose également 41 thèmes optimisés pour le contraste et des interfaces textuelles.",
+          "benefits": "Prend en charge la gestion des sessions distantes et les volets partagés pour optimiser l'organisation du terminal. Intègre des extensions et de multiples thèmes contrastés.",
+          "install": "Sur macOS, exécutez brew install --cask muxy-app/tap/muxy ou téléchargez le fichier DMG depuis la page des versions. Des formats de packages pour Linux et des archives pour Windows sont également fournis via le dépôt officiel.",
+          "limitations": "La prise en charge de Linux est actuellement expérimentale et cible les architectures x86_64 et ARM64."
+        },
+        "ar": {
+          "title": "muxy دليل التنزيل وسطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل muxy لسطح المكتب. مُموِّع طرفية خفيف الوزن مبني بلغة Rust و GPUI و libghostty. تعرف على خطوات التنزيل والصيغ.",
+          "keyword": "muxy مُموِّع طرفية سطح المكتب",
+          "summary": "برنامج muxy هو مُموِّع طرفية خفيف الوزن وفعال في استخدام الذاكرة، تم بناؤه باستخدام Rust و GPUI و libghostty. يتضمن ميزات مثل الجلسات في الخلفية، والجلسات البعيدة، واللوحات المقسمة، ومساحات عمل Git، والإضافات، وتكاملات وكلاء الترميز بالذكاء الاصطناعي. كما توفر الأداة 41 سمة مصممة بعناية لقراءة أفضل ودعم واجهات المستخدم الطرفية.",
+          "benefits": "يتيح تقسيم اللوحات وإدارة الجلسات الخلفية والبعيدة لتحسين سير عمل المطورين. يضم سمات متعددة مصممة لتباين قابل للقراءة.",
+          "install": "على نظام macOS، قم بتنفيذ الأمر brew install --cask muxy-app/tap/muxy أو قم بتنزيل ملف DMG من صفحة الإصدارات الرسمية. تتوفر حزم تثبيت إضافية لأنظمة Linux و Windows عبر مستودع التطبيق الرسمي.",
+          "limitations": "دعم نظام Linux يعد تجريبياً حالياً ويستهدف بنيات x86_64 و ARM64."
+        }
+      }
+    },
+    {
+      "id": "nickustinov/itsypin-macos",
+      "slug": "itsypin-macos",
+      "name": "itsypin-macos",
+      "description": "A lightweight macOS menu bar application for quick access to pinned websites",
+      "stars": 107,
+      "last_release": "2026-12-12T20:10:36Z",
+      "last_push": "2026-12-12T20:10:36Z",
+      "license": "MIT",
+      "assets": [
+        "Itsypin-2.2.0.dmg"
+      ],
+      "repo_url": "https://github.com/nickustinov/itsypin-macos",
+      "release_url": "https://github.com/nickustinov/itsypin-macos/releases/tag/v2.2.0",
+      "topics": [
+        "appkit",
+        "macos",
+        "menu-bar",
+        "menubar-app",
+        "productivity",
+        "swift",
+        "wkwebview"
+      ],
+      "category": "Productivity",
+      "score": 60.353,
+      "trends": [],
+      "selected_date": "2026-12-12",
+      "discovery_source": "GitHub Productivity",
+      "default_branch": "main"
+    },
+    {
+      "id": "amanthanvi/noctty",
+      "slug": "noctty",
+      "name": "noctty",
+      "description": "A fast, native terminal for Windows. Formerly winghostty. 🌙",
+      "stars": 613,
+      "last_release": "2026-11-25T07:59:14Z",
+      "last_push": "2026-12-12T22:46:54Z",
+      "license": "MIT",
+      "assets": [
+        "noctty-1.3.139-windows-arm64-setup.exe",
+        "noctty-1.3.139-windows-x64-setup.exe"
+      ],
+      "repo_url": "https://github.com/amanthanvi/noctty",
+      "release_url": "https://github.com/amanthanvi/noctty/releases/tag/v1.3.139",
+      "topics": [
+        "terminal",
+        "terminal-emulator",
+        "windows"
+      ],
+      "category": "Developer",
+      "score": 49.95,
+      "trends": [],
+      "selected_date": "2026-12-12",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
+    },
+    {
+      "id": "ViRb3/wgcf",
+      "slug": "wgcf",
+      "name": "wgcf",
+      "description": "🚤 Cross-platform, unofficial CLI for Cloudflare Warp",
+      "stars": 8978,
+      "last_release": "2026-10-11T23:40:32Z",
+      "last_push": "2026-12-12T20:10:41Z",
+      "license": "MIT",
+      "assets": [
+        "wgcf_2.3.1_windows_386.exe",
+        "wgcf_2.3.1_windows_amd64.exe",
+        "wgcf_2.3.1_windows_arm64.exe"
+      ],
+      "repo_url": "https://github.com/ViRb3/wgcf",
+      "release_url": "https://github.com/ViRb3/wgcf/releases/tag/v2.3.1",
+      "topics": [
+        "client",
+        "cloudflare",
+        "plus",
+        "security",
+        "vpn",
+        "warp",
+        "wireguard"
+      ],
+      "category": "Security",
+      "score": 49.238,
+      "trends": [],
+      "selected_date": "2026-12-12",
+      "discovery_source": "GitHub",
+      "default_branch": "master"
+    },
+    {
+      "id": "OpenChemistry/avogadrolibs",
+      "slug": "avogadrolibs",
+      "name": "avogadrolibs",
+      "description": "Avogadro libraries provide 3D rendering, visualization, analysis and data processing useful in computational chemistry, molecular modeling, bioinformatics, materials science, and related areas.",
+      "stars": 721,
+      "last_release": "2026-10-23T14:38:01Z",
+      "last_push": "2026-12-12T21:44:50Z",
+      "license": "BSD-3-Clause",
+      "assets": [
+        "Avogadro2-2.1.0-Darwin-arm64.dmg",
+        "Avogadro2-2.1.0-Darwin.dmg",
+        "Avogadro2-2.1.0-win-arm.exe",
+        "Avogadro2-2.1.0-win64.exe",
+        "Avogadro2-aarch64.AppImage",
+        "Avogadro2-Diagnostic-2.1.0-win-arm.exe",
+        "Avogadro2-Diagnostic-2.1.0-win64.exe",
+        "Avogadro2-x86_64.AppImage"
+      ],
+      "repo_url": "https://github.com/OpenChemistry/avogadrolibs",
+      "release_url": "https://github.com/OpenChemistry/avogadrolibs/releases/tag/2.1.0",
+      "topics": [
+        "avogadro",
+        "chemistry",
+        "compchem",
+        "computational-chemistry",
+        "cross-platform",
+        "desktop",
+        "hacktoberfest",
+        "open-science",
+        "open-source",
+        "openchemistry",
+        "opengl",
+        "qt6",
+        "scientific-computing",
+        "visualization"
+      ],
+      "category": "Developer",
+      "score": 36.795,
+      "trends": [],
+      "selected_date": "2026-12-12",
+      "discovery_source": "Homebrew Casks",
+      "default_branch": "master"
     }
   ],
   "published": [
@@ -5230,7 +5806,15 @@
     "knovum",
     "pi-agent-desktop",
     "codex-account-switcher",
-    "look"
+    "look",
+    "raven-reader",
+    "agenticx",
+    "kerminal",
+    "muxy",
+    "webcodex",
+    "euro-office",
+    "opentodolist",
+    "railway"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -5271,7 +5855,12 @@
     "otel-desktop-viewer": "No verified app logo in publisher README or repository",
     "mnemo": "No verified app logo in publisher README or repository",
     "phosphene": "No verified app logo in publisher README or repository",
-    "kiri": "No verified app logo in publisher README or repository"
+    "kiri": "No verified app logo in publisher README or repository",
+    "wgcf": "No verified app logo in publisher README or repository",
+    "codeaf": "No verified app logo in publisher README or repository",
+    "itsypin-macos": "No verified app logo in publisher README or repository",
+    "yapa-2": "No verified app logo in publisher README or repository",
+    "screenrecorder": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "rclone": 1,
@@ -5328,14 +5917,27 @@
     "phosphene": 1,
     "codex-account-switcher": 1,
     "kiri": 1,
-    "look": 1
+    "look": 1,
+    "raven-reader": 1,
+    "agenticx": 1,
+    "wgcf": 1,
+    "codeaf": 1,
+    "kerminal": 1,
+    "muxy": 1,
+    "itsypin-macos": 1,
+    "webcodex": 1,
+    "yapa-2": 1,
+    "screenrecorder": 1,
+    "euro-office": 1,
+    "opentodolist": 1,
+    "railway": 1
   },
   "target_per_category": 10,
   "available_by_category": {
-    "Security": 11,
-    "Productivity": 30,
+    "Security": 13,
+    "Productivity": 31,
     "Creative": 42,
-    "Utilities": 12,
-    "Developer": 54
+    "Utilities": 13,
+    "Developer": 59
   }
 }

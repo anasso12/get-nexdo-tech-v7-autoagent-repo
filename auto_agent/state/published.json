@@ -42125,5 +42125,531 @@
         "limitations": "تقتصر إصدارات Linux الحالية على معماريات x86_64 فقط. قد تتطلب اختصارات لوحة المفاتيح الافتراضية تعديلات يدوية لتجنب التعارضات."
       }
     }
+  },
+  {
+    "id": "mrgodhani/raven-reader",
+    "slug": "raven-reader",
+    "name": "raven-reader",
+    "description": "📖 All your articles in one place. Beautiful.",
+    "stars": 2804,
+    "last_release": "2026-12-12T19:43:47Z",
+    "last_push": "2026-12-12T19:43:46Z",
+    "license": "MIT",
+    "assets": [
+      "raven-reader-2.0.6-arm64.AppImage",
+      "raven-reader-2.0.6-arm64.dmg",
+      "raven-reader-2.0.6-x64.dmg",
+      "raven-reader-2.0.6-x86_64.AppImage",
+      "raven-reader_2.0.6_amd64.deb",
+      "raven-reader_2.0.6_arm64.deb"
+    ],
+    "repo_url": "https://github.com/mrgodhani/raven-reader",
+    "release_url": "https://github.com/mrgodhani/raven-reader/releases/tag/v2.0.6",
+    "topics": [
+      "desktop-app",
+      "desktop-application",
+      "electron",
+      "electron-app",
+      "electron-application",
+      "feed-reader",
+      "hacktoberfest",
+      "javascript",
+      "linux",
+      "macos",
+      "newsfeed",
+      "newsreader",
+      "offline-app",
+      "offline-reader",
+      "reader",
+      "rss-feed",
+      "rss-reader",
+      "vue",
+      "vuejs",
+      "windows"
+    ],
+    "category": "Utilities",
+    "score": 77.423,
+    "trends": [],
+    "selected_date": "2026-12-12",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/mrgodhani/raven-reader/master/build/icon.png",
+    "copy": {
+      "en": {
+        "title": "raven-reader Download & Desktop Guide | NEXDO",
+        "meta_description": "Download raven-reader desktop app to manage RSS feeds, podcasts, and YouTube channels locally on your machine with SQLite storage.",
+        "keyword": "raven-reader desktop app",
+        "summary": "Raven Reader is a local-first desktop reader designed for managing RSS feeds, podcasts, and YouTube channels in a single interface. Subscriptions, reading states, and favorites are stored locally using SQLite without requiring a proprietary account or server. Users can optionally bring their own sync accounts like Feedbin or Miniflux, or configure optional AI keys.",
+        "benefits": "Stores all reading data locally on your computer with optional two-way sync for supported services. Supports high-volume reading workflows designed to handle large article counts efficiently.",
+        "install": "Download the official installer package or disk image directly from the GitHub releases repository at https://github.com/mrgodhani/raven-reader/releases/latest. Choose the asset matching your operating system architecture and follow standard desktop installation steps.",
+        "limitations": "Self-hosted sync servers must use HTTPS connections. AI features require providing your own third-party API keys."
+      },
+      "fr": {
+        "title": "Télécharger raven-reader | Guide Bureau NEXDO",
+        "meta_description": "Téléchargez l'application de bureau raven-reader pour gérer vos flux RSS, podcasts et chaînes YouTube localement.",
+        "keyword": "raven-reader application bureau",
+        "summary": "Raven Reader est un lecteur de bureau local conçu pour regrouper des flux RSS, des podcasts et des vidéos YouTube. Les abonnements et les états de lecture sont enregistrés localement dans une base de données SQLite sans nécessiter de compte tiers. L'application prend également en charge la synchronisation facultative avec des services externes et des fonctionnalités d'IA optionnelles.",
+        "benefits": "Permet de stocker toutes vos données de lecture sur votre machine avec une prise en charge de la synchronisation optionnelle. Intègre un lecteur multimédia pour les podcasts et des options de recherche globale.",
+        "install": "Téléchargez le paquet d'installation ou l'image disque officielle depuis le dépôt GitHub à l'adresse https://github.com/mrgodhani/raven-reader/releases/latest. Sélectionnez le fichier correspondant à votre système d'exploitation et procédez à l'installation.",
+        "limitations": "Les serveurs de synchronisation auto-hébergés doivent obligatoirement utiliser HTTPS. Les fonctions d'intelligence artificielle nécessitent vos propres clés d'API."
+      },
+      "ar": {
+        "title": "تحميل برنامج raven-reader | دليل سطح المكتب NEXDO",
+        "meta_description": "قم بتنزيل تطبيق سطح المكتب raven-reader لإدارة خلاصات RSS والبودكاست وقنوات يوتيوب محلياً باستخدام تخزين SQLite.",
+        "keyword": "تطبيق raven-reader للكمبيوتر",
+        "summary": "برنامج Raven Reader هو قارئ سطح مكتب يعتمد على التخزين المحلي لإدارة خلاصات RSS والبودكاست ومقاطع فيديو يوتيوب في واجهة واحدة. يتم تخزين الاشتراكات وحالة القراءة محلياً على جهازك باستخدام SQLite دون الحاجة لحساب خارجي. يدعم البرنامج أيضاً خيارات المزامنة الاختيارية وربط مفاتيح الذكاء الاصطناعي بشكل يدوي.",
+        "benefits": "يخزن كافة بيانات القراءة والاشتراكات محلياً على جهاز الكمبيوتر الخاص بك. يدعم استيراد وتصدير ملفات OPML مع أدوات بحث متقدمة.",
+        "install": "قم بتنزيل حزمة التثبيت الرسمية أو ملف التشغيل مباشرة من مستودع GitHub عبر الرابط https://github.com/mrgodhani/raven-reader/releases/latest. اختر الملف المناسب لنظام تشغيل جهازك واتبع خطوات التثبيت المعتادة.",
+        "limitations": "تتطلب خوادم المزامنة المستضافة ذاتياً استخدام بروتوكول HTTPS حصراً. ميزات الذكاء الاصطناعي معطلة افتراضياً وتتطلب إدخال مفتاح API خاص بك."
+      }
+    }
+  },
+  {
+    "id": "DemonDamon/AgenticX",
+    "slug": "agenticx",
+    "name": "AgenticX",
+    "description": "A unified, production-ready agent stack spanning the Python Agent Runtime, Near Desktop, and Enterprise. SDK + agx CLI + Studio, Meta-Agent orchestration, 15+ LLM providers, MCP Hub, memory, avatars & group chat, skills, sandbox, and IM gateway (Feishu/WeChat).",
+    "stars": 1378,
+    "last_release": "2026-12-06T07:13:54Z",
+    "last_push": "2026-12-12T17:46:28Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "Near-0.6.5-arm64.dmg",
+      "Near-0.6.5-win-x64.exe"
+    ],
+    "repo_url": "https://github.com/DemonDamon/AgenticX",
+    "release_url": "https://github.com/DemonDamon/AgenticX/releases/tag/v0.7.0",
+    "topics": [
+      "agent-framework",
+      "agentic-workflows",
+      "ai-agent",
+      "ai-orchestration",
+      "chatbot",
+      "desktop-app",
+      "electron",
+      "fastapi",
+      "graphrag",
+      "llm",
+      "mcp",
+      "multi-agent-system",
+      "python",
+      "rag",
+      "tool-use"
+    ],
+    "category": "Security",
+    "score": 66.521,
+    "trends": [],
+    "selected_date": "2026-12-12",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/DemonDamon/AgenticX/main/assets/near-app-icon.png",
+    "copy": {
+      "en": {
+        "title": "AgenticX Download & Desktop Guide | NEXDO",
+        "meta_description": "Explore AgenticX, a unified desktop agent runtime and workspace stack. Review technical features, platform architecture, and secure download steps.",
+        "keyword": "AgenticX desktop application",
+        "summary": "AgenticX is a unified, production-ready agent technology stack featuring the Near Desktop local-first workspace alongside a Python Agent Runtime and enterprise components. The software provides an Electron and React interface with multi-pane chat, terminal integration, and an optional remote backend connection. It operates under the Apache-2.0 license, offering developers tools for multi-agent orchestration and local execution.",
+        "benefits": "Provides a local-first workspace featuring multi-pane chat and terminal integration via an Electron and React architecture. Integrates Python SDK orchestration capabilities with support for multiple LLM providers and sandbox tools.",
+        "install": "Retrieve the official installer assets such as Near-0.6.5-win-x64.exe or Near-0.6.5-arm64.dmg directly from the verified GitHub repository releases. Verify all downloaded binary files and check local environment dependencies before launching the desktop workspace.",
+        "limitations": "Upstream security advisories recommend auditing dependency environments, such as checking LiteLLM versions via pip show, to mitigate past supply-chain risks. Near Desktop and Enterprise deployment paths remain independent, requiring users to configure appropriate local-first or remote backend servers manually."
+      },
+      "fr": {
+        "title": "AgenticX Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Découvrez AgenticX, une pile logicielle unifiée pour agents avec un espace de travail de bureau. Consultez les fonctionnalités et l'installation.",
+        "keyword": "application de bureau AgenticX",
+        "summary": "AgenticX est une pile technologique d'agents unifiée et prête pour la production comprenant l'espace de travail local Near Desktop et un moteur d'exécution Python. Le logiciel propose une interface Electron et React avec discussion multipanneau et intégration de terminal. Distribué sous licence Apache-2.0, il offre aux développeurs des outils d'orchestration multi-agents.",
+        "benefits": "Fournit un espace de travail local doté d'une interface multipanneau et d'un terminal intégré reposant sur Electron et React. Intègre des capacités d'orchestration via un kit de développement Python prenant en charge divers fournisseurs de modèles.",
+        "install": "Téléchargez les fichiers d'installation officiels, tels que Near-0.6.5-win-x64.exe ou Near-0.6.5-arm64.dmg, depuis le dépôt GitHub officiel vérifié. Vérifiez l'intégrité des binaires téléchargés et configurez votre environnement local avant d'exécuter l'application.",
+        "limitations": "Des avis de sécurité antérieurs recommandent de vérifier les environnements de dépendance, notamment les versions de LiteLLM, pour écarter tout risque. Les chemins de déploiement de Near Desktop et d'Enterprise fonctionnent de manière indépendante."
+      },
+      "ar": {
+        "title": "AgenticX Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل واستكشاف AgenticX، بيئة عمل سطح المكتب للعملاء الذكيين. تعرف على الميزات الفنية وخطوات التثبيت الآمن من المصدر الرسمي.",
+        "keyword": "تطبيق سطح المكتب AgenticX",
+        "summary": "AgenticX هو حزمة تقنية موحدة للعملاء الذكيين جاهزة للإنتاج تتضمن مساحة عمل محلية للمكتب تسمى Near Desktop ومحرك تشغيل بايثون. يوفر البرنامج واجهة تعتمد على Electron وReact مع دردشة متعددة اللوحات وتكامل مع طرفية الأوامر. يأتي البرنامج برخصة Apache-2.0، مما يوفر للمطورين أدوات لتنسيق العملاء المتعددين والتشغيل المحلي.",
+        "benefits": "يوفر مساحة عمل محلية تتميز بدردشة متعددة اللوحات وتكامل طرفي باستخدام تقنيات Electron وReact. يدمج إمكانيات التنسيق عبر حزمة تطوير برمجيات بايثون مع دعم مزودي نماذج متعددين وأدوات حماية.",
+        "install": "قم بتحميل ملفات التثبيت الرسمية مثل Near-0.6.5-win-x64.exe أو Near-0.6.5-arm64.dmg مباشرة من مستودع جيت هاب الرسمي والتمثيليات المعتمدة. تحقق من سلامة الملفات الثنائية المحملة وتأكد من تبعيات البيئة المحلية قبل تشغيل مساحة العمل.",
+        "limitations": "توصي إرشادات الأمان السابقة بمراجعة بيئات التبعيات، مثل إصدارات LiteLLM، لتقليل المخاطر المحتملة. مسارات نشر Near Desktop وEnterprise منفصلة وتتطلب إعداداً يدوياً مناسباً."
+      }
+    }
+  },
+  {
+    "id": "klpod221/kerminal",
+    "slug": "kerminal",
+    "name": "kerminal",
+    "description": "// Modern Terminal Emulator & SSH Manager",
+    "stars": 469,
+    "last_release": "2026-12-12T18:48:22Z",
+    "last_push": "2026-12-12T18:48:14Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "Kerminal-3.0.4-1.aarch64.rpm",
+      "Kerminal-3.0.4-1.x86_64.rpm",
+      "Kerminal_3.0.4_aarch64.dmg",
+      "Kerminal_3.0.4_amd64.AppImage",
+      "Kerminal_3.0.4_amd64.deb",
+      "Kerminal_3.0.4_arm64.AppImage",
+      "Kerminal_3.0.4_arm64.deb",
+      "Kerminal_3.0.4_x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/klpod221/kerminal",
+    "release_url": "https://github.com/klpod221/kerminal/releases/tag/v3.0.4",
+    "topics": [
+      "command-automation",
+      "connection-manager",
+      "cross-platform",
+      "developer-tools",
+      "gpui",
+      "productivity",
+      "remote-access",
+      "rust",
+      "sftp",
+      "ssh",
+      "ssh-client",
+      "ssh-tunnel",
+      "system-administration",
+      "terminal",
+      "terminal-emulator"
+    ],
+    "category": "Developer",
+    "score": 68.054,
+    "trends": [],
+    "selected_date": "2026-12-12",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/klpod221/kerminal/main/app-icon.png",
+    "copy": {
+      "en": {
+        "title": "Kerminal Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Kerminal, a GPU-accelerated terminal emulator and SSH manager built in Rust. Access dual-pane SFTP, port forwarding, and multi-device sync.",
+        "keyword": "Kerminal desktop download",
+        "summary": "Kerminal is a GPU-accelerated terminal emulator and SSH manager built in pure Rust using GPUI and alacritty terminal. It provides multi-pane local shells, encrypted SSH profiles, port forwarding, and a dual-pane SFTP browser with an integrated code editor. Designed for developers and system administrators, the application supports multi-device synchronization and selective-tab broadcast input.",
+        "benefits": "Enables efficient management of remote servers through encrypted SSH profiles, port forwarding, and jump host chains. Features a dual-pane SFTP browser with a built-in code editor for handling remote and local files seamlessly.",
+        "install": "Visit the official GitHub releases page to select the appropriate installation package for your operating system. Download the specific installer asset such as the AppImage, DEB, RPM, executable, or disk image for your environment.",
+        "limitations": "Multi-device synchronization requires an external database backend like MySQL, PostgreSQL, or MongoDB. Configuration depends on supported operating systems and available hardware architectures."
+      },
+      "fr": {
+        "title": "Télécharger Kerminal & Guide | NEXDO",
+        "meta_description": "Téléchargez Kerminal, un émulateur de terminal accéléré par GPU et gestionnaire SSH en Rust. Profitez du SFTP à double volet et de la synchronisation.",
+        "keyword": "télécharger Kerminal bureau",
+        "summary": "Kerminal est un émulateur de terminal accéléré par GPU et gestionnaire de connexions SSH développé en Rust avec GPUI et alacritty terminal. Il combine des shells locaux multi-panneaux, des profils SSH chiffrés, le transfert de port et un navigateur SFTP à double volet doté d'un éditeur de code intégré. L'outil s'adresse aux administrateurs système et développeurs recherchant l'organisation et la sécurité.",
+        "benefits": "Facilite l'administration de serveurs distants grâce à la gestion des clés SSH, aux tunnels et au navigateur SFTP intégré. Permet d'exécuter des commandes groupées sur des onglets sélectionnés tout en bénéficiant d'un rendu accéléré par GPU.",
+        "install": "Rendez-vous sur la page officielle des versions GitHub pour obtenir le paquet d'installation correspondant à votre système d'exploitation. Téléchargez le fichier d'installation approprié tel que AppImage, DEB, RPM, exécutable ou image disque.",
+        "limitations": "La synchronisation multi-appareils nécessite une base de données externe configurée telle que MySQL, PostgreSQL ou MongoDB. Les options d'installation varient selon la plateforme cible et l'architecture matérielle."
+      },
+      "ar": {
+        "title": "تحميل برنامج Kerminal ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Kerminal، محاكي طرفية معالج بالرسوميات ومرخص برخصة GPL-3.0. يتميز بإدارة SSH المتطورة، متصفح SFTP ثنائي اللوحة، ومزامنة بين الأجهزة.",
+        "keyword": "تحميل Kerminal للكمبيوتر",
+        "summary": "Kerminal هو محاكي طرفية حديث معالج بالرسوميات ومرتبط بإدارة اتصال SSH قوية، مبني بلغة Rust باستخدام GPUI. يوفر أصداف محلية متعددة اللوحات، وملفات تعريف SSH مشفرة، وتوجيه المنافذ، ومتصفح SFTP ثنائي اللوحة مع محرر أكواد مدمج. تم تصميم التطبيق خصيصاً للمطورين ومسؤولي الأنظمة الذين يحتاجون إلى الأمان والكفاءة في بيئة عمل موحدة.",
+        "benefits": "يسهل إدارة الخوادم البعيدة عبر ميزات تشفير AES-256-GCM، وتوجيه المنافذ، وسلاسل خوادم القفز. يتيح متصفح SFTP ثنائي اللوحة تعديل الملفات المحلية والبعيدة مع فحص تعارض المراجعات.",
+        "install": "قم بزيارة صفحة الإصدارات الرسمية على GitHub لتحديد وتنزيل حزمة التثبيت الملائمة لنظام التشغيل الخاص بك. اختر الملف التنفيذي أو حزمة التثبيت المطابقة لبيئة عملك لتنزيل التطبيق.",
+        "limitations": "تتطلب ميزة المزامنة المتعددة للأجهزة إعداد قاعدة بيانات خارجية مثل MySQL أو PostgreSQL أو MongoDB. تختلف متطلبات التشغيل وفقاً لأنظمة التشغيل والبنى المعمارية المدعومة."
+      }
+    }
+  },
+  {
+    "id": "muxy-app/muxy",
+    "slug": "muxy",
+    "name": "muxy",
+    "description": "Lightweight and Memory efficient terminal multiplexer",
+    "stars": 2408,
+    "last_release": "2026-11-29T13:42:43Z",
+    "last_push": "2026-12-12T20:20:00Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "Muxy-2.6.0-arm64.dmg",
+      "Muxy-2.6.0-linux-arm64.AppImage",
+      "Muxy-2.6.0-linux-x86_64.AppImage",
+      "Muxy-2.6.0-x86_64.dmg",
+      "muxy-desktop_2.6.0_amd64.deb",
+      "muxy-desktop_2.6.0_arm64.deb"
+    ],
+    "repo_url": "https://github.com/muxy-app/muxy",
+    "release_url": "https://github.com/muxy-app/muxy/releases/tag/v2.6.0",
+    "topics": [
+      "amp",
+      "claude",
+      "codex",
+      "gemini",
+      "ghostty",
+      "macos",
+      "multiplexer",
+      "opencode",
+      "temux",
+      "terminal"
+    ],
+    "category": "Developer",
+    "score": 61.68,
+    "trends": [],
+    "selected_date": "2026-12-12",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/muxy-app/muxy/main/packaging/macos/AppIcon.png",
+    "copy": {
+      "en": {
+        "title": "muxy Download & Desktop Guide | NEXDO",
+        "meta_description": "Download muxy for desktop. Lightweight terminal multiplexer built with Rust, GPUI, and libghostty. Check installation steps and formats.",
+        "keyword": "muxy terminal multiplexer desktop",
+        "summary": "muxy is a lightweight and memory efficient terminal multiplexer built using Rust, GPUI, and libghostty. It includes features such as background sessions, remote sessions, split panes, Git worktrees, extensions, and AI coding agent integrations. The software also provides 41 themes tuned for readable contrast and supports terminal user interfaces.",
+        "benefits": "Provides split panes, background sessions, and remote session handling for developer workflows. Features 41 readable contrast themes and AI coding agent integrations.",
+        "install": "On macOS, run brew install --cask muxy-app/tap/muxy or download the DMG from the official release page. Linux and Windows installation options include format-specific packages and binaries from the repository.",
+        "limitations": "Linux support is currently experimental and targets x86_64 and ARM64 architectures."
+      },
+      "fr": {
+        "title": "muxy Guide de Téléchargement & Bureau | NEXDO",
+        "meta_description": "Téléchargez muxy pour le bureau. Multiplexeur de terminal léger en Rust, GPUI et libghostty. Consultez les étapes d'installation.",
+        "keyword": "muxy multiplexeur terminal bureau",
+        "summary": "muxy est un multiplexeur de terminal léger et économe en mémoire développé avec Rust, GPUI et libghostty. Il offre des sessions d'arrière-plan et distantes, des volets partagés, des arborescences de travail Git ainsi que des intégrations d'agents de codage IA. L'application propose également 41 thèmes optimisés pour le contraste et des interfaces textuelles.",
+        "benefits": "Prend en charge la gestion des sessions distantes et les volets partagés pour optimiser l'organisation du terminal. Intègre des extensions et de multiples thèmes contrastés.",
+        "install": "Sur macOS, exécutez brew install --cask muxy-app/tap/muxy ou téléchargez le fichier DMG depuis la page des versions. Des formats de packages pour Linux et des archives pour Windows sont également fournis via le dépôt officiel.",
+        "limitations": "La prise en charge de Linux est actuellement expérimentale et cible les architectures x86_64 et ARM64."
+      },
+      "ar": {
+        "title": "muxy دليل التنزيل وسطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل muxy لسطح المكتب. مُموِّع طرفية خفيف الوزن مبني بلغة Rust و GPUI و libghostty. تعرف على خطوات التنزيل والصيغ.",
+        "keyword": "muxy مُموِّع طرفية سطح المكتب",
+        "summary": "برنامج muxy هو مُموِّع طرفية خفيف الوزن وفعال في استخدام الذاكرة، تم بناؤه باستخدام Rust و GPUI و libghostty. يتضمن ميزات مثل الجلسات في الخلفية، والجلسات البعيدة، واللوحات المقسمة، ومساحات عمل Git، والإضافات، وتكاملات وكلاء الترميز بالذكاء الاصطناعي. كما توفر الأداة 41 سمة مصممة بعناية لقراءة أفضل ودعم واجهات المستخدم الطرفية.",
+        "benefits": "يتيح تقسيم اللوحات وإدارة الجلسات الخلفية والبعيدة لتحسين سير عمل المطورين. يضم سمات متعددة مصممة لتباين قابل للقراءة.",
+        "install": "على نظام macOS، قم بتنفيذ الأمر brew install --cask muxy-app/tap/muxy أو قم بتنزيل ملف DMG من صفحة الإصدارات الرسمية. تتوفر حزم تثبيت إضافية لأنظمة Linux و Windows عبر مستودع التطبيق الرسمي.",
+        "limitations": "دعم نظام Linux يعد تجريبياً حالياً ويستهدف بنيات x86_64 و ARM64."
+      }
+    }
+  },
+  {
+    "id": "yyjeqhc/webcodex",
+    "slug": "webcodex",
+    "name": "webcodex",
+    "description": "Give cloud AI agents a real development environment on your own machines.",
+    "stars": 2613,
+    "last_release": "2026-11-23T15:06:40Z",
+    "last_push": "2026-12-12T06:43:38Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "webcodex-desktop-v0.5.1-darwin-arm64.dmg",
+      "webcodex-desktop-v0.5.1-darwin-x64.dmg",
+      "webcodex-desktop-v0.5.1-win32-arm64-setup.exe",
+      "webcodex-desktop-v0.5.1-win32-x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/yyjeqhc/webcodex",
+    "release_url": "https://github.com/yyjeqhc/webcodex/releases/tag/v0.5.1",
+    "topics": [
+      "agent",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "gemini",
+      "gpt-actions",
+      "grok",
+      "mcp",
+      "rust",
+      "self-hosted"
+    ],
+    "category": "Developer",
+    "score": 57.856,
+    "trends": [],
+    "selected_date": "2026-12-12",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/yyjeqhc/webcodex/main/docs/assets/brand/webcodex-app-icon.png",
+    "copy": {
+      "en": {
+        "title": "webcodex Download & Desktop Guide | NEXDO",
+        "meta_description": "Download webcodex for desktop to connect cloud AI agents to your local repositories, Git workflows, and tools securely. Apache-2.0 release guide.",
+        "keyword": "webcodex desktop download",
+        "summary": "WebCodex is a self-hosted runtime tool that connects cloud AI assistants like ChatGPT and Claude directly to development environments on your own machine. It routes authenticated requests to local repositories, allowing AI models to inspect code, run tests, and use Git tools without moving projects into hosted workspaces. The architecture divides operations between a Server and a Runner to execute commands locally.",
+        "benefits": "Enables AI clients to inspect and modify code directly within your existing local directory structure. Utilizes native project toolchains such as compilers, formatters, and test suites on the machine hosting the repository.",
+        "install": "Retrieve the appropriate desktop binary for your operating system from the official GitHub releases page. Follow the unified installation documentation provided in the repository to complete setup.",
+        "limitations": "Real-machine installation, reboot persistence, GUI behavior, and upgrades have not been uniformly accepted across all supported platforms. The unified installer workflow is under active development and requires careful validation before use."
+      },
+      "fr": {
+        "title": "webcodex Guide de Téléchargement & Bureau | NEXDO",
+        "meta_description": "Téléchargez webcodex pour connecter des agents IA cloud à vos environnements de développement locaux et outils Git. Licence Apache-2.0.",
+        "keyword": "webcodex telecharger bureau",
+        "summary": "WebCodex est un outil auto-hébergé qui relie des assistants IA cloud tels que ChatGPT et Claude à des environnements de développement sur vos propres machines. Il achemine les requêtes authentifiées vers des référentiels locaux, permettant aux modèles d'inspecter le code, d'exécuter des tests et d'utiliser des outils Git sans déplacer les projets. L'architecture sépare les rôles entre un serveur et un exécuteur local.",
+        "benefits": "Permet aux clients IA d'inspecter et de modifier du code directement dans la structure de répertoires locale existante. Utilise les chaînes d'outils natives du projet, telles que les compilateurs et les suites de tests, sur la machine propriétaire.",
+        "install": "Récupérez le binaire de bureau approprié pour votre système d'exploitation depuis la page officielle des versions GitHub. Suivez la documentation d'installation unifiée fournie dans le dépôt pour finaliser la configuration.",
+        "limitations": "L'installation sur machine réelle, la persistance au redémarrage, le comportement de l'interface graphique et les mises à niveau ne sont pas uniformément validés sur toutes les plateformes. Le flux d'installation unifié est en cours de développement."
+      },
+      "ar": {
+        "title": "webcodex دليل التنزيل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل webcodex لربط وكلاء الذكاء الاصطناعي السحابي بيئات التطوير المحلية ومستودعات Git بأمان. ترخيص Apache-2.0.",
+        "keyword": "تنزيل webcodex سطح المكتب",
+        "summary": "WebCodex هي أداة تشغيل ذاتية الاستضافة تربط مساعدي الذكاء الاصطناعي السحابي مثل ChatGPT و Claude ببيئات التطوير على أجهزتك الخاصة. تقوم بتوجيه الطلبات المصادق عليها إلى المستودعات المحلية، مما يسمح للنماذج بفحص الكود، وتشغيل الاختبارات، واستخدام أدوات Git دون نقل المشاريع إلى مساحات عمل استضافية. تقسم البنية العمليات بين الخادم والمشغل على الجهاز المحلي.",
+        "benefits": "تمكن عملاء الذكاء الاصطناعي من فحص وتعديل التعليمات البرمجية مباشرة داخل هيكل الدليل المحلي الحالي لديك. تستخدم سلاسل أدوات المشروع الأصلية مثل المترجمين ومجموعات الاختبار على الجهاز الذي يمتلك المستودع.",
+        "install": "احصل على ملف ثنائي سطح المكتب المناسب لنظام تشغيلك من صفحة الإصدارات الرسمية على GitHub. اتبع وثائق التثبيت الموحدة المتوفرة في المستودع لإكمال الإعداد.",
+        "limitations": "التثبيت على الجهاز الحقيقي، واستمرارية إعادة التشغيل، وسلوك واجهة المستخدم، والتحديثات لم يتم قبولها بشكل موحد عبر جميع المنصات. لا يزال سير عمل المثبت الموحد قيد التطوير."
+      }
+    }
+  },
+  {
+    "id": "nl.euro_office.desktopeditors",
+    "slug": "euro-office",
+    "name": "Euro-Office",
+    "description": "Edit documents, spreadsheets, presentations and PDFs",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "AGPL-3.0-only AND CC-BY-SA-4.0",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/nl.euro_office.desktopeditors",
+    "release_url": "https://flathub.org/apps/nl.euro_office.desktopeditors",
+    "topics": [
+      "Office"
+    ],
+    "category": "Productivity",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-12",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/nl/euro_office/desktopeditors/0a93e97d398358ed623a79be66753ed4/icons/128x128/nl.euro_office.desktopeditors.png",
+    "source_readme": "Edit documents, spreadsheets, presentations and PDFs Euro-Office is a free office suite for text documents, spreadsheets, presentations and PDFs.\n      It opens and writes Office Open XML (.docx, .xlsx, .pptx) and OpenDocument files, and it edits\n      documents stored on the computer without an Internet connection. The editors can access Documents and Downloads directly. Open a file from your file manager\n      to share it through the document portal. Settings and the document cache stay in the application's\n      private directory. Printing uses CUPS. Offline help requires a separate upstream download, which this package does not include. Optional permissions: Connect to a document server: flatpak override --user --share=network nl.euro_office.desktopeditors Give the editors direct access to an additional folder by replacing /path/to/folder with\n        its path: flatpak override --user --filesystem=/path/to/folder nl.euro_office.desktopeditors Reset user overrides: flatpak override --user --reset nl.euro_office.desktopeditors",
+    "copy": {
+      "en": {
+        "title": "Euro-Office Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Euro-Office for desktop. Edit documents, spreadsheets, presentations and PDFs offline using this AGPL-3.0-only suite via Flathub.",
+        "keyword": "Euro-Office desktop editors",
+        "summary": "Euro-Office is a free office suite designed to edit text documents, spreadsheets, presentations, and PDFs on your computer without an internet connection. It supports Office Open XML and OpenDocument formats, keeping your settings and cache within a private application directory. The software can access your Documents and Downloads directories directly while utilizing CUPS for printing tasks.",
+        "benefits": "Users can open and write standard office document formats locally without requiring an active internet connection. Optional permissions allow configuration for network server connections or access to custom local folders.",
+        "install": "Obtain the Flatpak application package from the official Flathub catalog repository. Follow standard Flatpak installation procedures to set up the software on your desktop system.",
+        "limitations": "Offline help is not included in this package and requires a separate upstream download. Network access and additional folder access require manual command-line overrides."
+      },
+      "fr": {
+        "title": "Euro-Office Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez Euro-Office pour le bureau. Modifiez documents, tableurs, présentations et PDF hors ligne via Flathub sous licence AGPL-3.0-only.",
+        "keyword": "Euro-Office éditeurs de bureau",
+        "summary": "Euro-Office est une suite bureautique gratuite permettant d'éditer des documents texte, des tableurs, des présentations et des PDF sur votre ordinateur sans connexion Internet. Elle prend en charge les formats Office Open XML et OpenDocument, tout en conservant les paramètres et le cache dans un répertoire privé. Les éditeurs accèdent directement aux dossiers Documents et Téléchargements, et l'impression passe par CUPS.",
+        "benefits": "Il est possible d'ouvrir et de modifier des fichiers bureautiques standards localement sur le poste de travail. Des permissions optionnelles permettent d'activer la connexion réseau ou d'accorder l'accès à des dossiers supplémentaires.",
+        "install": "Récupérez l'application au format Flatpak depuis le catalogue officiel Flathub. Appliquez les procédures d'installation Flatpak habituelles pour déployer le logiciel.",
+        "limitations": "L'aide hors ligne n'est pas incluse dans ce paquet et nécessite un téléchargement séparé en amont. Les permissions réseau ou l'accès à des dossiers spécifiques requièrent des commandes de contournement."
+      },
+      "ar": {
+        "title": "Euro-Office تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Euro-Office لسطح المكتب. قم بتحرير المستندات والجداول والعروض التقديمية وملفات PDF بدون إنترنت عبر Flathub.",
+        "keyword": "محرر سطح المكتب Euro-Office",
+        "summary": "Euro-Office هو حزمة مكتبية مجانية لتحرير المستندات النصية وجداول البيانات والعروض التقديمية وملفات PDF على جهاز الكمبيوتر الخاص بك دون الحاجة إلى اتصال بالإنترنت. يدعم التطبيق تنسيقات Office Open XML وOpenDocument، مع الاحتفاظ بالإعدادات وذاكرة التخزين المؤقت في دليل تطبيق خاص. تستطيع أداة التحرير الوصول مباشرة إلى مجلدات المستندات والتنزيلات، وتستخدم CUPS للطباعة.",
+        "benefits": "يمكن للمستخدمين فتح وتعديل تنسيقات المستندات المكتبية القياسية محلياً دون اتصال بالإنترنت. تتيح الأذونات الاختيارية إعداد الاتصال بخادم شبكة أو الوصول إلى مجلدات محلية إضافية.",
+        "install": "احصل على حزمة تطبيق Flatpak من مستودع كتالوج Flathub الرسمي. اتبع خطوات تثبيت Flatpak القياسية لإعداد البرنامج على جهازك.",
+        "limitations": "مساعدة الاستخدام دون اتصال غير متضمنة في هذه الحزمة وتتطلب تنزيلًا منفصلاً. يتطلب الوصول إلى الشبكة أو المجلدات الإضافية أوامر تجاوز يدوية."
+      }
+    }
+  },
+  {
+    "id": "net.rpdev.OpenTodoList",
+    "slug": "opentodolist",
+    "name": "OpenTodoList",
+    "description": "Todo list and note taking application",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0+",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/net.rpdev.OpenTodoList",
+    "release_url": "https://flathub.org/apps/net.rpdev.OpenTodoList",
+    "topics": [
+      "Utility"
+    ],
+    "category": "Productivity",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-12",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/net/rpdev/OpenTodoList/9ac3310e5c222b1dcf01feca4192cfe8/icons/128x128/net.rpdev.OpenTodoList.png",
+    "source_readme": "Todo list and note taking application OpenTodoList is a todo list and note taking application. It is\n        available for Linux, macOS and Windows as well as on Android.\n        Your information can be shared across devices to keep everything\n        up date date, where ever you go. Organize todo lists, notes and other items in libraries Synchronize out-of-the-box with NextCloud, ownCloud and other WebDAV\n            servers Use sync clients of your choice to synchronize with arbitrary\n            services Schedule items by setting due dates on them Use Markdown in item titles and descriptions to format text\n            as you like",
+    "copy": {
+      "en": {
+        "title": "OpenTodoList Download & Desktop Guide | NEXDO",
+        "meta_description": "Download OpenTodoList for desktop to manage notes and todo lists. Review verified installation steps via Flathub and system constraints.",
+        "keyword": "OpenTodoList desktop",
+        "summary": "OpenTodoList is a productivity application designed for managing todo lists and taking notes on your desktop. It allows users to organize items in libraries and format text using Markdown in titles and descriptions. The software supports synchronizing data across devices using WebDAV servers, NextCloud, ownCloud, or custom sync clients.",
+        "benefits": "Organize notes and todo lists within structured libraries with built-in Markdown formatting. Synchronize your data across multiple devices and storage services out of the box.",
+        "install": "Acquire the Flatpak application package from the official Flathub repository. Install the downloaded package through your desktop environment's package manager or command line.",
+        "limitations": "Specific hardware requirements and precise operating system version compatibilities are not detailed in the publisher data. License terms fall under GPL-3.0+."
+      },
+      "fr": {
+        "title": "Télécharger OpenTodoList : Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez OpenTodoList sur bureau pour gérer vos notes et listes de tâches. Consultez les étapes d'installation officielles et les limites.",
+        "keyword": "OpenTodoList bureau",
+        "summary": "OpenTodoList est une application de productivité pour la gestion de listes de tâches et la prise de notes sur le bureau. Elle permet d'organiser les éléments dans des bibliothèques et d'utiliser Markdown pour formater le texte. Le logiciel prend en charge la synchronisation des données via des serveurs WebDAV, NextCloud, ownCloud ou des clients de synchronisation tiers.",
+        "benefits": "Organisez des notes et des tâches dans des bibliothèques structurées avec un formatage Markdown intégré. Synchronisez vos données sur plusieurs appareils grâce à des serveurs WebDAV compatibles.",
+        "install": "Obtenez le paquet d'application Flatpak depuis le dépôt officiel Flathub. Installez le paquet téléchargé en utilisant le gestionnaire de paquets de votre système.",
+        "limitations": "Les exigences matérielles spécifiques et les versions exactes du système d'exploitation ne sont pas précisées par l'éditeur. Le logiciel est régi par la licence GPL-3.0+."
+      },
+      "ar": {
+        "title": "تنزيل OpenTodoList ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل OpenTodoList لسطح المكتب لإدارة الملاحظات وقوائم المهام. راجع خطوات التثبيت الرسمية والقيود التقنية.",
+        "keyword": "OpenTodoList سطح المكتب",
+        "summary": "برنامج OpenTodoList هو تطبيق إنتاجي مصمم لإدارة قوائم المهام وتدوين الملاحظات على سطح المكتب. يتيح للمستخدمين تنظيم العناصر في مكتبات وتنسيق النصوص باستخدام Markdown في العناوين والوصف. يدعم التطبيق مزامنة البيانات عبر أجهزة متعددة باستخدام خوادم WebDAV أو NextCloud أو ownCloud.",
+        "benefits": "تنظيم الملاحظات وقوائم المهام داخل مكتبات منظمة مع دعم تنسيق النصوص بلغة Markdown. مزامنة البيانات عبر الأجهزة وخوادم التخزين المدعومة خارج框 الصندوق.",
+        "install": "احصل على حزمة تطبيق Flatpak من مستودع Flathub الرسمي. قم بتثبيت الحزمة التي تم تنزيلها عبر مدير الحزم في نظام التشغيل الخاص بك.",
+        "limitations": "متطلبات الأجهزة المحددة وإصدارات نظم التشغيل المتوافقة غير موثقة بالتفصيل من قبل الناشر. يخضع البرنامج لرخصة GPL-3.0+."
+      }
+    }
+  },
+  {
+    "id": "de.schmidhuberj.DieBahn",
+    "slug": "railway",
+    "name": "Railway",
+    "description": "Find all your travel information",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/de.schmidhuberj.DieBahn",
+    "release_url": "https://flathub.org/apps/de.schmidhuberj.DieBahn",
+    "topics": [
+      "Maps",
+      "Utility",
+      "GNOME",
+      "GTK"
+    ],
+    "category": "Creative",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-12",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/de/schmidhuberj/DieBahn/dc866136b68563e197919d5612a84e1a/icons/128x128/de.schmidhuberj.DieBahn.png",
+    "source_readme": "Find all your travel information Railway lets you look up travel information across networks and borders\n      without having to navigate through different websites. Due to the adaptive\n      design, it is suitable to plan your trip in advance or mobile on the go: View your tripsʼ details including platforms and delays Bookmark current and future trips as well as frequent search Make use of advance search options like filtering by mode of transport And all that for networks from all around the world, but mostly from Europe.",
+    "copy": {
+      "en": {
+        "title": "Railway Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Railway desktop software to find international travel information and view trip details across networks. Get safe installation steps via Flathub.",
+        "keyword": "Railway desktop software",
+        "summary": "Railway is a creative category desktop application designed to help users look up travel information across multiple networks and borders without using multiple websites. It features an adaptive design suitable for planning trips in advance, viewing trip details such as platforms and delays, and bookmarking frequent searches. The software supports global transport networks, with a primary focus on Europe.",
+        "benefits": "Users can filter search results by specific modes of transport and save current or future trips for quick access. The adaptive interface functions effectively for both advance planning and on-the-go reference.",
+        "install": "Obtain the Flatpak application package directly from the official Flathub repository. Follow the platform prompts on the official repository page to complete the setup on your desktop system.",
+        "limitations": "Network coverage is primarily focused on Europe, and specific release version data is currently unknown."
+      },
+      "fr": {
+        "title": "Railway Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez le logiciel Railway pour consulter les informations de voyage et les détails de trajets sur plusieurs réseaux. Guide d'installation officiel.",
+        "keyword": "logiciel de bureau Railway",
+        "summary": "Railway est une application de bureau de la catégorie création conçue pour rechercher des informations de voyage à travers différents réseaux et frontières sans naviguer sur plusieurs sites web. Son design adaptatif permet de planifier des déplacements à l'avance, d'afficher les détails des trajets incluant les quais et les retards, et d'enregistrer des recherches fréquentes. L'outil prend en charge des réseaux mondiaux, avec une concentration particulière sur l'Europe.",
+        "benefits": "Il est possible de filtrer les recherches par mode de transport et de marquer d'un signet les voyages actuels ou futurs. L'interface s'adapte aux besoins de planification et d'utilisation mobile.",
+        "install": "Téléchargez le paquet d'application Flatpak depuis le dépôt officiel Flathub. Suivez les instructions indiquées sur la page du catalogue officiel pour installer le logiciel.",
+        "limitations": "La couverture des réseaux se concentre principalement sur l'Europe et les informations sur la dernière version ne sont pas spécifiées."
+      },
+      "ar": {
+        "title": "تحميل برنامج Railway ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب Railway للعثور على معلومات السفر وعرض تفاصيل الرحلات عبر الشبكات. خطوات التثبيت الآمنة من المصدر الرسمى.",
+        "keyword": "برنامج Railway لسطح المكتب",
+        "summary": "Railway هو تطبيق سطح مكتب في فئة الإبداع مصمم للبحث عن معلومات السفر عبر شبكات وحدود متعددة دون الحاجة لتصفح مواقع ويب مختلفة. يتميز بتصميم متكيف يناسب التخطيط للرحلات مسبقاً، وعرض تفاصيل الرحلات بما في ذلك الأرصفة والتأخيرات، وحفظ عمليات البحث المتكررة. يدعم البرنامج شبكات من جميع أنحاء العالم، مع تركيز أساسي على أوروبا.",
+        "benefits": "يمكن للمستخدمين تصفية نتائج البحث حسب وسيلة النقل وحفظ الرحلات الحالية والمستقبلية للوصول إليها سريعاً. الواجهة المتكيفة ملائمة للتخطيط المسبق والمتابعة أثناء التنقل.",
+        "install": "احصل على حزمة تطبيق Flatpak مباشرة من مستودع Flathub الرسمي. اتبع الإرشادات الموجودة على صفحة المستودع الرسمي لإتمام الإعداد على نظام سطح المكتب لديك.",
+        "limitations": "تقتصر تغطية الشبكات في الغالب على أوروبا، وبيانات الإصدار الأخير غير متوفرة حالياً."
+      }
+    }
   }
 ]
