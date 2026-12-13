@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138124,
+      "stars": 138137,
       "last_release": "2026-12-12T21:59:07Z",
-      "last_push": "2026-12-13T02:56:09Z",
+      "last_push": "2026-12-13T06:18:10Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -29,7 +29,7 @@
       "release_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
       "topics": [],
       "category": "Developer",
-      "score": 100.183,
+      "score": 100.184,
       "trends": [],
       "selected_date": "2026-12-13",
       "discovery_source": "Homebrew Casks",
@@ -40,7 +40,7 @@
       "slug": "rclone",
       "name": "rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 61730,
+      "stars": 61731,
       "last_release": "2026-12-09T20:24:19Z",
       "last_push": "2026-12-11T11:32:58Z",
       "license": "MIT",
@@ -90,7 +90,7 @@
       "slug": "officecli",
       "name": "OfficeCLI",
       "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
-      "stars": 33999,
+      "stars": 34001,
       "last_release": "2026-12-07T08:00:12Z",
       "last_push": "2026-12-08T08:29:42Z",
       "license": "Apache-2.0",
@@ -235,9 +235,9 @@
       "slug": "gortex",
       "name": "gortex",
       "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
-      "stars": 2922,
+      "stars": 2923,
       "last_release": "2026-12-09T00:48:08Z",
-      "last_push": "2026-12-13T05:14:35Z",
+      "last_push": "2026-12-13T05:25:04Z",
       "license": "Apache-2.0",
       "assets": [
         "gortex_linux_amd64.deb",
@@ -266,7 +266,7 @@
         "tokens"
       ],
       "category": "Developer",
-      "score": 75.288,
+      "score": 75.29,
       "trends": [],
       "selected_date": "2026-12-13",
       "discovery_source": "GitHub",
@@ -278,7 +278,7 @@
       "name": "simutil",
       "description": "Utilities for Android emulators, iOS simulators and real devices: launch, stream, control, record and automate them from a desktop app, TUI and CLI",
       "stars": 1238,
-      "last_release": "2026-12-13T05:07:40Z",
+      "last_release": "2026-12-13T05:17:53Z",
       "last_push": "2026-12-13T05:08:22Z",
       "license": "MIT",
       "assets": [
@@ -287,7 +287,7 @@
         "SimUtil-windows-x64-setup.exe"
       ],
       "repo_url": "https://github.com/dungngminh/simutil",
-      "release_url": "https://github.com/dungngminh/simutil/releases/tag/app-v0.7.0",
+      "release_url": "https://github.com/dungngminh/simutil/releases/tag/app-v0.7.1",
       "topics": [
         "adb",
         "ai-agents",
@@ -315,7 +315,37 @@
       "trends": [],
       "selected_date": "2026-12-13",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/dungngminh/simutil/main/app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png",
+      "copy": {
+        "en": {
+          "title": "simutil Download & Desktop Guide | NEXDO",
+          "meta_description": "Download simutil desktop app and CLI utilities to launch, stream, control, record, and automate Android emulators, iOS simulators, and real mobile devices.",
+          "keyword": "simutil desktop",
+          "summary": "Simutil provides everyday utilities for managing Android emulators, iOS simulators, and real mobile devices from a desktop application, terminal TUI, or CLI. Developers can launch, stream, control, record, test, and clean up multiple devices side by side without opening heavy IDEs. It includes a built-in scrcpy server, wireless ADB connection options, and an MCP server for AI tool integration.",
+          "benefits": "Enables side-by-side streaming and control of multiple emulators, simulators, and physical devices in a grid or spotlight layout. Integrates a scenario studio for running YAML test steps and clearing Xcode DerivedData.",
+          "install": "Download the official SimUtil-windows-x64-setup.exe, SimUtil-macos.dmg, or SimUtil-linux-x86_64.AppImage from the GitHub releases page. Alternatively, macOS users can install it via Homebrew using the repository tap command.",
+          "limitations": "iOS features require macOS and a local installation of Xcode. Some advanced functionalities depend on external tools and system configurations."
+        },
+        "fr": {
+          "title": "Guide de téléchargement et bureau simutil | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau simutil et ses utilitaires CLI pour lancer, diffuser, contrôler et automatiser les émulateurs et appareils mobiles.",
+          "keyword": "simutil desktop",
+          "summary": "Simutil propose des utilitaires pour gérer les émulateurs Android, les simulateurs iOS et les appareils réels depuis une application de bureau ou une interface en ligne de commande. Les développeurs peuvent lancer, diffuser, contrôler, enregistrer et tester plusieurs appareils simultanément sans ouvrir d'IDE complet. L'outil intègre un serveur scrcpy natif, des connexions ADB sans fil et un serveur MCP pour les agents IA.",
+          "benefits": "Permet la diffusion simultanée et le contrôle de plusieurs appareils et émulateurs dans une disposition en grille. Intègre un studio de scénarios pour exécuter des étapes de test en YAML et nettoyer les données Xcode.",
+          "install": "Téléchargez l'installateur officiel SimUtil-windows-x64-setup.exe, SimUtil-macos.dmg ou SimUtil-linux-x86_64.AppImage depuis la page des versions GitHub. Les utilisateurs macOS peuvent également l'installer via Homebrew.",
+          "limitations": "Les fonctionnalités iOS nécessitent macOS et Xcode. Certaines options avancées dépendent d'outils externes et de configurations système spécifiques."
+        },
+        "ar": {
+          "title": "دليل سطح المكتب والتنزيل simutil | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب simutil وأدوات سطر الأوامر لتشغيل، وبث، والتحكم، وأتمتة محاكيات أندرويد وآي أو إس والأجهزة الحقيقية.",
+          "keyword": "simutil desktop",
+          "summary": "يوفر simutil أدوات يومية لإدارة محاكيات أندرويد ومحاكيات آي أو إس والأجهزة الحقيقية من تطبيق سطح المكتب أو واجهة سطر الأوامر. يمكن للمطورين تشغيل، وبث، والتحكم، وتسجيل، واختبار عدة أجهزة جنباً إلى جنب دون فتح بيئات تطوير ضخمة. يتضمن خادم scrcpy مدمج وخيارات اتصال ADB لاسلكية ودعم لأدوات الذكاء الاصطناعي.",
+          "benefits": "يتيح البث والتحكم المتزامن في عدة أجهزة ومحاكيات عبر تخطيط شبكي أو مركزي. يتضمن استوديو سيناريو لتشغيل خطوات اختبار بتنسيق YAML وتفريغ بيانات Xcode المؤقتة.",
+          "install": "قم بتنزيل الملفات الرسمية مثل SimUtil-windows-x64-setup.exe أو SimUtil-macos.dmg أو SimUtil-linux-x86_64.AppImage من صفحة إصدارات GitHub. بدلاً من ذلك، يمكن لمستخدمي macOS التثبيت عبر مدير الحزم Homebrew.",
+          "limitations": "تتطلب ميزات نظام iOS وجود جهاز macOS وتثبيت Xcode محلياً. تعتمد بعض الوظائف المتقدمة على أدوات خارجية وإعدادات النظام."
+        }
+      }
     },
     {
       "id": "officecli/officedex",
@@ -352,7 +382,37 @@
       "trends": [],
       "selected_date": "2026-12-13",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/officecli/officedex/main/build/appicon.png",
+      "copy": {
+        "en": {
+          "title": "officedex Download & Desktop Guide | NEXDO",
+          "meta_description": "Download officedex desktop software for macOS. Review AI-native VibeOfficing features, GPL-3.0 license details, and official repository steps.",
+          "keyword": "officedex desktop",
+          "summary": "OfficeDex is an AI-native VibeOfficing desktop platform designed to generate documents, slides, and spreadsheets directly from natural language prompts. It natively handles OOXML formats such as .docx, .pptx, and .xlsx without relying on intermediate HTML exports. The application features multi-agent collaboration to plan structure, write content, and apply formatting while maintaining style memory across sessions.",
+          "benefits": "Enables direct generation of native office files using multi-agent AI workflows. Retains user formatting preferences and style memory across multiple document sessions.",
+          "install": "Obtain the appropriate installation asset, such as OfficeDex-1.1.0-mac-arm64.dmg or OfficeDex-1.1.0-mac-x64.dmg, directly from the official GitHub releases page. Follow standard operating system procedures to complete the application setup.",
+          "limitations": "Specific hardware requirements and compatibility details for Windows and Linux editions are not fully documented in the source repository. Relies entirely on available GitHub assets for macOS installation."
+        },
+        "fr": {
+          "title": "Télécharger officedex et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez le logiciel de bureau officedex pour macOS. Découvrez les fonctionnalités de VibeOfficing, la licence GPL-3.0 et les étapes officielles.",
+          "keyword": "officedex bureau",
+          "summary": "OfficeDex est une plateforme de bureau VibeOfficing native en IA conçue pour générer des documents, des diaporamas et des feuilles de calcul à partir de consignes en langage naturel. Elle gère nativement les formats OOXML tels que .docx, .pptx et .xlsx sans passer par des exportations HTML intermédiaires. L'application intègre une collaboration multi-agents pour structurer, rédiger et formater tout en mémorisant les préférences de style.",
+          "benefits": "Permet la création directe de fichiers bureautiques natifs grâce à des flux de travail IA multi-agents. Conserve la mémoire du style et des préférences de mise en forme d'une session à l'autre.",
+          "install": "Téléchargez le fichier d'installation compatible, tel que OfficeDex-1.1.0-mac-arm64.dmg ou OfficeDex-1.1.0-mac-x64.dmg, depuis la page officielle des versions sur GitHub. Suivez ensuite les procédures habituelles du système d'exploitation pour finaliser l'installation.",
+          "limitations": "Les configurations requises exactes ainsi que les détails pour les versions Windows et Linux ne sont pas documentés en détail. L'installation dépend des éléments fournis sur le dépôt officiel."
+        },
+        "ar": {
+          "title": "تنزيل officedex ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب officedex لنظام macOS. اطلع على ميزات المنصة وتفاصيل ترخيص GPL-3.0 الخطوات الرسمية من المستودع.",
+          "keyword": "officedex سطح المكتب",
+          "summary": "أوفيص ديكس هي منصة مكتبية تعتمد على الذكاء الاصطناعي لإنشاء المستندات، والعروض التقديمية، والجداول الحسابية مباشرة من الأوامر النصية الطبيعية. يتعامل التطبيق أصلياً مع تنسيقات OOXML مثل .docx و .pptx و .xlsx دون الحاجة إلى تحويلات HTML وسيطة. يشتمل النظام على عملاء ذكاء اصطناعي متعددين لتخطيط الهيكل وكتابة المحتوى وتطبيق التنسيق مع تذكر تفضيلات النمط.",
+          "benefits": "يسهل إنشاء ملفات مكتبية اصلية باستخدام مهام عمل ذكية متعددة الوكلاء. يحافظ على ذاكرة النمط وتفضيلات التصميم الخاصة بالمستخدم عبر جلسات العمل المختلفة.",
+          "install": "احصل على حزمة التثبيت الملائمة مثل OfficeDex-1.1.0-mac-arm64.dmg أو OfficeDex-1.1.0-mac-x64.dmg مباشرة من صفحة الإصدارات الرسمية على جيت هب. اتبع الخطوات المعتادة لنظام التشغيل لإتمام إعداد البرنامج.",
+          "limitations": "متطلبات الأجهزة الدقيقة وتفاصيل التوافق لإصدارات ويندوز ولينكس غير موثقة بالكامل في المصدر. يقتصر التثبيت الموثوق حالياً على الملفات المتوفرة لنظام macOS."
+        }
+      }
     },
     {
       "id": "docker/docker-credential-helpers",
@@ -432,7 +492,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 1934,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-13T05:11:08Z",
+      "last_push": "2026-12-13T05:41:13Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -523,9 +583,9 @@
       "slug": "patina",
       "name": "patina",
       "description": "An elegant local-first time tracker. Step back into your day, from the first page you opened to the last line you wrote.",
-      "stars": 653,
+      "stars": 655,
       "last_release": "2026-12-12T10:37:51Z",
-      "last_push": "2026-12-12T13:27:35Z",
+      "last_push": "2026-12-13T05:58:09Z",
       "license": "MIT",
       "assets": [
         "Patina_2.1.5_arm64-setup.exe",
@@ -539,7 +599,7 @@
         "time-tracking"
       ],
       "category": "Utilities",
-      "score": 70.129,
+      "score": 70.145,
       "trends": [],
       "selected_date": "2026-12-13",
       "discovery_source": "GitHub Productivity",
@@ -579,7 +639,7 @@
       "slug": "snowair",
       "name": "SnowAir",
       "description": "SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。",
-      "stars": 1417,
+      "stars": 1419,
       "last_release": "2026-12-09T01:15:46Z",
       "last_push": "2026-12-12T01:09:53Z",
       "license": "Apache-2.0",
@@ -608,7 +668,7 @@
         "whiteboard"
       ],
       "category": "Creative",
-      "score": 69.416,
+      "score": 69.424,
       "trends": [],
       "selected_date": "2026-12-13",
       "discovery_source": "GitHub",
@@ -683,7 +743,7 @@
         "vt100"
       ],
       "category": "Developer",
-      "score": 68.446,
+      "score": 67.246,
       "trends": [],
       "selected_date": "2026-12-13",
       "discovery_source": "GitHub",
@@ -777,7 +837,37 @@
       "trends": [],
       "selected_date": "2026-12-13",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/unixwin/niubash/master/assets/niubash-icon.png",
+      "copy": {
+        "en": {
+          "title": "niubash Download & Desktop Guide | NEXDO",
+          "meta_description": "Download niubash for Windows, Linux, and macOS. Review system installation steps, native shell features, and platform requirements from official sources.",
+          "keyword": "niubash download",
+          "summary": "Niubash is an AI-native bash shell designed for humans and AI agents, providing real bash syntax and Unix commands natively across Windows, Linux, Android, and macOS without requiring WSL or a fork. It features real git integration via niu-git and winuxcmd, allowing users to run familiar shell commands without MSYS layer overhead. The application handles configuration through a single plain Bash syntax file named ~/.niubashrc on Windows.",
+          "benefits": "Provides a native shell experience across multiple operating systems without the need for virtual machines or WSL. Integrates real git and Unix command structures to maintain compatibility with existing terminal workflows.",
+          "install": "Download the official installer or package assets directly from the GitHub releases page or repository. Windows users can also install the software via winget using the official package ID.",
+          "limitations": "Linux environments require glibc version 2.35 or higher. On Linux and macOS login shells, ~/.bashrc is never sourced directly as they follow the GNU profile chain."
+        },
+        "fr": {
+          "title": "niubash Télécharger et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez niubash pour Windows, Linux et macOS. Consultez les étapes d'installation, les fonctionnalités natives et les sources officielles.",
+          "keyword": "niubash télécharger",
+          "summary": "Niubash est un shell bash natif conçu pour les humains et les agents IA, offrant une syntaxe bash réelle et des commandes Unix sur Windows, Linux, Android et macOS sans nécessiter de WSL. Il intègre de vraies commandes git via niu-git et winuxcmd, permettant aux utilisateurs d'exécuter des flux de travail de terminal familiers. La configuration sous Windows s'effectue via un fichier unique en syntaxe Bash simple nommé ~/.niubashrc.",
+          "benefits": "Offre une expérience de shell native sur plusieurs systèmes d'exploitation sans recourir à des machines virtuelles. Intègre de vraies structures de commandes git et Unix pour maintenir la compatibilité avec les flux de travail existants.",
+          "install": "Téléchargez les programmes d'installation ou les paquets officiels directement depuis la page des versions GitHub. Les utilisateurs de Windows peuvent également installer le logiciel via winget avec l'identifiant de paquet officiel.",
+          "limitations": "Les environnements Linux nécessitent la version 2.35 ou supérieure de glibc. Sur Linux et macOS, le fichier ~/.bashrc n'est jamais chargé directement car ces systèmes suivent la chaîne de profils GNU."
+        },
+        "ar": {
+          "title": "تحميل برنامج niubash ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل niubash لنظام التشغيل Windows وLinux وmacOS. راجع خطوات التثبيت والميزات واستند إلى المصادر الرسمية.",
+          "keyword": "تحميل niubash",
+          "summary": "Niubash هو غلاف باش أصلي مصمم للبشر وكلاء الذكاء الاصطناعي، ويوفر بناء جملة باش حقيقي وأوامر يونكس على أنظمة ويندوز ولينكس وأندرويد وماك بدون الحاجة إلى نظام WSL. يتضمن تكامل جيت حقيقي عبر niu-git وwinuxcmd لتشغيل أوامر المحطة الطرفية المألوفة. تتم إدارة التكوينات على ويندوز من خلال ملف واحد بنحو بناء جملة باش بسيط يسمى ~/.niubashrc.",
+          "benefits": "يوفر تجربة غلاف أصلية عبر أنظمة التشغيل المتعددة دون الحاجة إلى آلات افتراضية. يدمج هياكل أوامر جيت ويونكس الحقيقية للحفاظ على التوافق مع سير عمل المحطة الطرفية الحالي.",
+          "install": "قم بتنزيل المثبت الرسمي أو حزم الأصول مباشرة من صفحة إصدارات جيت هب. يمكن لمستخدمي ويندوز أيضًا تثبيت البرنامج عبر winget باستخدام معرف الحزمة الرسمي.",
+          "limitations": "تتطلب بيئات لينكس إصدار glibc 2.35 أو أعلى. في قذائف تسجيل الدخول لنظامي لينكس وماك، لا يتم تحميل الملف ~/.bashrc مباشرة حيث تتبع هذه الأنظمة سلسلة ملفات تعريف GNU."
+        }
+      }
     },
     {
       "id": "oipoistar/tinta",
@@ -944,9 +1034,9 @@
       "id": "choco:avastfreeantivirus",
       "slug": "avast-free-antivirus-install",
       "name": "Avast Free Antivirus (Install)",
-      "description": "Free antivirus software from Avast.\n\n## Notes\n\n- The software and package do not support Server operating systems.\n- The vendor releases one installer and if they update it, the checksum changes and it then becomes invalid for any existing packages. Until the next version is released, please use the",
+      "description": "Free antivirus software from Avast.\n\n**NOTE:** This package can take upwards of 10 minutes to complete the install (depending on your computer specs and internet bandwidth).\n**NOTE:** The uninstall for this package **is not silent**.\n\n**NOTE**: This is an automatically updated package. If you find i",
       "stars": 0,
-      "last_release": "2025-08-20",
+      "last_release": "2021-07-28",
       "last_push": "",
       "license": "https://www.avast.com/eula-avast-consumer-products",
       "assets": [
@@ -964,7 +1054,7 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://cdn.jsdelivr.net/gh/pauby/ChocoPackages@6cf2f9f5/icons/avastfreeantivirus.png",
-      "source_readme": "Free antivirus software from Avast.\n\n## Notes\n\n- The software and package do not support Server operating systems.\n- The vendor releases one installer and if they update it, the checksum changes and it then becomes invalid for any existing packages. Until the next version is released, please use the `--ignore-checksums` switch with Chocolatey CLI.\n- This package can take upwards of 10 minutes to complete the install (depending on your computer specs, internet bandwidth etc.).\n- The uninstall for this package **is not silent**.\n- This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly."
+      "source_readme": "Free antivirus software from Avast.\n\n**NOTE:** This package can take upwards of 10 minutes to complete the install (depending on your computer specs and internet bandwidth).\n**NOTE:** The uninstall for this package **is not silent**.\n\n**NOTE**: This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly."
     },
     {
       "id": "CtrlSpice/otel-desktop-viewer",
@@ -973,7 +1063,7 @@
       "description": "A friendly OpenTelemetry desktop app for traces, metrics, and logs, built for humans and coding agents.",
       "stars": 1379,
       "last_release": "2026-12-04T18:46:45Z",
-      "last_push": "2026-12-13T05:03:44Z",
+      "last_push": "2026-12-13T05:29:37Z",
       "license": "Apache-2.0",
       "assets": [
         "OTel-Desktop-Viewer-0.9.1-linux-arm64.AppImage",
@@ -1046,7 +1136,37 @@
       "trends": [],
       "selected_date": "2026-12-13",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/thejacedev/Noteriv/main/extension/icon.png",
+      "copy": {
+        "en": {
+          "title": "Noteriv Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Noteriv for desktop. Open-source Tauri 2 markdown editor featuring graph view, Git or WebDAV sync, themes, and plugin support under the MIT license.",
+          "keyword": "Noteriv download",
+          "summary": "Noteriv is a fast, open-source markdown editor built on Tauri 2, designed for local note management. It features a graph view, plugin API, custom themes, and Git or WebDAV synchronization. Users can open existing directories like Obsidian vaults directly without conversion or proprietary formats.",
+          "benefits": "Supports plain markdown files stored locally on your device for complete data ownership. Includes advanced workspace tools such as live preview, split views, vim keybindings, and an MCP server for AI integration.",
+          "install": "Visit the official GitHub releases page at https://github.com/thejacedev/Noteriv/releases to obtain the appropriate desktop installer for your operating system. Download the setup file matching your environment, such as the .exe or .msi for Windows, .dmg for macOS, or .AppImage, .deb, and .rpm for Linux.",
+          "limitations": "Mobile applications for Android and iOS remain works in progress, meaning all initial feature releases target the desktop environment first."
+        },
+        "fr": {
+          "title": "Télécharger Noteriv - Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez Noteriv pour ordinateur. Éditeur Markdown open-source avec vue graphique, synchronisation Git/WebDAV et thèmes sous licence MIT.",
+          "keyword": "télécharger Noteriv",
+          "summary": "Noteriv est un éditeur de balisage léger et open-source développé sur Tauri 2 pour la gestion locale de notes. Il intègre une vue graphique, une API de plugins, des thèmes personnalisables ainsi qu'une synchronisation via Git ou WebDAV. L'application permet d'ouvrir directement des dossiers existants, y compris des coffres Obsidian, sans format propriétaire.",
+          "benefits": "Conserve l'intégralité des données localement sous forme de fichiers texte brut pour une autonomie totale. Offre des modes d'affichage flexibles, un aperçu en direct, un mode concentration et une intégration de serveur MCP.",
+          "install": "Accédez à la page officielle des versions sur GitHub à l'adresse https://github.com/thejacedev/Noteriv/releases pour récupérer le programme d'installation de bureau. Téléchargez le fichier compatible avec votre système d'exploitation, tel que le programme d'installation Windows, l'image DMG pour macOS ou les paquets AppImage, deb et rpm pour Linux.",
+          "limitations": "Les applications mobiles pour Android et iOS sont actuellement en cours de développement et les fonctionnalités sont d'abord publiées sur ordinateur."
+        },
+        "ar": {
+          "title": "تحميل Noteriv ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Noteriv لسطح المكتب. محرر تخفيضات مفتوح المصدر يتضمن عرض رسومي، مزامنة Git أو WebDAV، ودعم المكونات الإضافية برخصة MIT.",
+          "keyword": "تحميل Noteriv",
+          "summary": "برنامج Noteriv هو محرر ملاحظات نصية مفتوح المصدر وسريع مبني على تقنية Tauri 2 لإدارة الملاحظات محلياً. يتضمن واجهة عرض رسومية، واجهة برمجة تطبيقات للمكونات الإضافية، سمات مخصصة، وإمكانية المزامنة عبر Git أو WebDAV. يتيح للمستخدمين فتح المجلدات المحلية الحالية مثل خزائن أوبسيديان مباشرة دون الحاجة لأي تحويل أو صيغ احتكارية.",
+          "benefits": "يحفظ الملاحظات كملفات نصية عادية على جهازك لضمان الملكية التكاملية للبيانات. يتيح أدوات تحرير متقدمة تشمل المعاينة الحية، والعرض المقسم، وأوضاع التركيز، وخيارات دمج الذكاء الاصطناعي عبر خادم MCP.",
+          "install": "تفضل بزيارة صفحة الإصدارات الرسمية على جيت هب عبر الرابط https://github.com/thejacedev/Noteriv/releases للحصول على المثبت المناسب لنظام تشغيلك. قم بتنزيل الملف الملائم لبيئتك مثل ملف الإعداد لويندوز، أو ملف التثبيت لأجهزة ماك أو الحزم المخصصة لتوزيعات لينكس.",
+          "limitations": "تطبيقات الهواتف المحمولة لنظامي أندرويد وآي أو إس لا تزال قيد التطوير، حيث يتم إصدار كافة الميزات الجديدة لسطح المكتب أولاً."
+        }
+      }
     },
     {
       "id": "onemnemo/mnemo",
@@ -1131,14 +1251,44 @@
       "trends": [],
       "selected_date": "2026-12-13",
       "discovery_source": "GitHub",
-      "default_branch": "dev"
+      "default_branch": "dev",
+      "logo_url": "https://raw.githubusercontent.com/vlinx-io/VelaTerm/dev/src-tauri/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "VelaTerm Download & Desktop Guide | NEXDO",
+          "meta_description": "Download VelaTerm for desktop to manage agent coding sessions and split terminals. Review setup steps, open-source MIT license details, and system constraints.",
+          "keyword": "VelaTerm download",
+          "summary": "VelaTerm is an agentic development environment combining coding agent session management with split terminal capabilities. It allows developers to run, monitor, and coordinate multiple AI coding tools and background pseudo-terminals within a single desktop application workspace.",
+          "benefits": "Enables multi-session management for various coding agents with live status updates and background execution. Features hierarchical project trees, split terminal views, command suggestions, and cross-session communication commands.",
+          "install": "Obtain the installation package from the official GitHub repository releases page at https://github.com/vlinx-io/VelaTerm/releases/tag/v0.3.9. Download the appropriate asset for your operating system setup and run the installer locally.",
+          "limitations": "Availability of specific features may depend on the operating system and installed agent binaries. Unknown hardware performance benchmarks and resource consumption thresholds apply."
+        },
+        "fr": {
+          "title": "Télécharger VelaTerm : Guide et Bureau | NEXDO",
+          "meta_description": "Téléchargez VelaTerm pour gérer vos sessions de code d'agents et terminaux divisés. Consultez les étapes d'installation et les contraintes logicielles.",
+          "keyword": "télécharger VelaTerm",
+          "summary": "VelaTerm est un environnement de développement agentique combinant la gestion de sessions de code et des fonctionnalités de terminal partagé. Il permet aux développeurs d'exécuter, de suivre et de coordonner plusieurs outils d'IA et terminaux en arrière-plan depuis une interface unique.",
+          "benefits": "Permet la gestion multi-session de divers agents de codage avec des mises à jour d'état en direct et une exécution en arrière-plan. Propose des arbres de projets hiérarchiques, des vues de terminaux partagés et des commandes de communication croisée.",
+          "install": "Téléchargez le paquet d'installation depuis la page officielle des versions sur GitHub à l'adresse https://github.com/vlinx-io/VelaTerm/releases/tag/v0.3.9. Récupérez l'élément adapté à votre système d'exploitation et exécutez le programme d'installation.",
+          "limitations": "La disponibilité de certaines fonctions peut varier selon le système d'exploitation et les binaires des agents installés. Les repères de performance matériels précis sont inconnus."
+        },
+        "ar": {
+          "title": "تحميل برنامج VelaTerm للسطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل VelaTerm لإدارة جلسات وكلاء البرمجة ومحطات العمل المقسمة. اطلع على خطوات التثبيت الآمنة وقيود البرمجيات المتاحة.",
+          "keyword": "تحميل VelaTerm",
+          "summary": "فيلا تيرم هو بيئة تطوير وكيلة تجمع بين إدارة جلسات وكلاء البرمجة وقدرات المحطة الطرفية المقسمة. يتيح للمطورين تشغيل ومراقبة وتنسيق جلسات متعددة لأدوات البرمجة ومحطات طرفية خلفية ضمن مساحة عمل واحدة لسطح المكتب.",
+          "benefits": "يسهل إدارة الجلسات المتعددة لوكلاء البرمجة مع تحديثات الحالة المباشرة والتشغيل في الخلفية. يتضمن أشجار مشاريع هرمية، وعروض محطات طرفية مقسمة، وأوامر اتصال بين الجلسات المختلفة.",
+          "install": "احصل على حزمة التثبيت من صفحة الإصدارات الرسمية على جيت هب عبر الرابط https://github.com/vlinx-io/VelaTerm/releases/tag/v0.3.9. قم بتنزيل الملف المناسب لنظام تشغيلك وتشغيل برنامج التثبيت محلياً.",
+          "limitations": "قد تعتمد توافر بعض الميزات على نظام التشغيل وملفات الوكلاء المثبتة. معايير أداء الأجهزة واستهلاك الموارد الدقيقة غير متوفرة."
+        }
+      }
     },
     {
       "id": "ActivityWatch/activitywatch",
       "slug": "activitywatch",
       "name": "activitywatch",
       "description": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
-      "stars": 20052,
+      "stars": 20053,
       "last_release": "2026-11-15T18:37:58Z",
       "last_push": "2026-12-11T15:32:07Z",
       "license": "MPL-2.0",
@@ -1240,7 +1390,7 @@
         "time-management"
       ],
       "category": "Productivity",
-      "score": 57.198,
+      "score": 55.998,
       "trends": [],
       "selected_date": "2026-12-13",
       "discovery_source": "GitHub Productivity",
@@ -1282,7 +1432,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20176,
+      "stars": 20179,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-11T03:37:02Z",
       "license": "GPL-3.0",
@@ -1305,7 +1455,7 @@
         "windows-app"
       ],
       "category": "Utilities",
-      "score": 54.158,
+      "score": 54.159,
       "trends": [],
       "selected_date": "2026-12-13",
       "discovery_source": "GitHub",
@@ -1335,7 +1485,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/org/openrgb/OpenRGB/24f61561827f19003c930ac7261ea1ee/icons/128x128/org.openrgb.OpenRGB.png",
-      "source_readme": "Open source RGB lighting control that doesn't depend on manufacturer software One of the biggest complaints about RGB is the software ecosystem\n      surrounding it.  Every manufacturer has their own app, their own brand,\n      their own style.  If you want to mix and match devices, you end up with a\n      ton of conflicting, functionally identical apps competing for your\n      background resources.  On top of that, these apps are proprietary and\n      Windows-only.  Some even require online accounts.  What if there was a way\n      to control all of your RGB devices from a single app, on both Windows and\n      Linux, without any nonsense?  That is what OpenRGB sets out to achieve.\n      One app to rule them all. Features Set colors and select effect modes for a wide variety of RGB\n      hardware Save and load profiles Control lighting from third party software using the OpenRGB SDK Command line interface Connect multiple instances of OpenRGB to synchronize lighting\n      across multiple PCs Can operate standalone or in a client/headless server configuration View device information No official/manufacturer software required Graphical view of device LEDs makes creating custom patterns easy"
+      "source_readme": "Open source RGB lighting control that doesn't depend on manufacturer software One of the biggest complaints about RGB is the software ecosystem\n      surrounding it.  Every manufacturer has their own app, their own brand,\n      their own style.  If you want to mix and match devices, you end up with a\n      ton of conflicting, functionally identical apps competing for your\n      background resources.  On top of that, these apps are proprietary and\n      Windows-only.  Some even require online accounts.  What if there was a way\n      to control all of your RGB devices from a single app, on both Windows and\n      Linux, without any nonsense?  That is what OpenRGB sets out to achieve.\n      One app to rule them all. Features Set colors and select effect modes for a wide variety of RGB\n      hardware Save and load profiles Control lighting from third party software using the OpenRGB SDK Command line interface Connect multiple instances of OpenRGB to synchronize lighting\n      across multiple PCs Can operate standalone or in a client/headless server configuration View device information No official/manufacturer software required Graphical view of device LEDs makes creating custom patterns easy",
+      "copy": {
+        "en": {
+          "title": "OpenRGB Download & Desktop Guide | NEXDO",
+          "meta_description": "Download OpenRGB to control PC lighting across multiple manufacturers. Read desktop setup steps, open source software details, and system constraints.",
+          "keyword": "OpenRGB desktop download",
+          "summary": "OpenRGB is an open-source utility designed to control RGB lighting hardware without relying on proprietary manufacturer applications. It aims to consolidate various lighting ecosystems into a single interface for Windows and Linux users. The software supports setting colors, selecting effect modes, saving profiles, and integrating with third-party tools via an SDK.",
+          "benefits": "Eliminates the need for multiple conflicting manufacturer background apps by consolidating RGB control. Offers an SDK and command line interface alongside a graphical view for creating custom LED patterns.",
+          "install": "Acquire the software from the verified Flathub repository. Follow the platform-specific instructions provided on the official application catalog page to complete setup.",
+          "limitations": "Operates without official manufacturer software support, which may affect compatibility with certain hardware configurations. Unspecified release schedules and unknown exact system dependencies require careful local verification."
+        },
+        "fr": {
+          "title": "Télécharger OpenRGB et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez OpenRGB pour gérer l'éclairage RGB de divers fabricants. Consultez les étapes d'installation, les fonctions et les limites.",
+          "keyword": "télécharger OpenRGB bureau",
+          "summary": "OpenRGB est un utilitaire open source de contrôle de l'éclairage RGB conçu pour s'affranchir des logiciels propriétaires des fabricants. Il permet de regrouper la gestion de divers matériels au sein d'une interface unique compatible Windows et Linux. L'application gère les couleurs, les modes d'effets, les profils et propose un kit de développement SDK.",
+          "benefits": "Remplace les applications concurrentes des fabricants par une interface unique pour libérer des ressources système. Permet la synchronisation multi-PC et l'intégration via une interface en ligne de commande ou un SDK.",
+          "install": "Obtenez l'application depuis le dépôt officiel vérifié sur Flathub. Suivez les indications fournies sur la page du catalogue pour finaliser l'installation.",
+          "limitations": "Fonctionne sans le support des logiciels officiels des fabricants, ce qui peut limiter la compatibilité matérielle. Les versions exactes et les dépendances requises ne sont pas détaillées dans la source."
+        },
+        "ar": {
+          "title": "تحميل برنامج OpenRGB ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتحميل OpenRGB للتحكم في إضاءة الحاسوب من مصنعين مختلفين. اقرأ خطوات التثبيت والميزات والقيود التقنية المتوفرة.",
+          "keyword": "تحميل OpenRGB سطح المكتب",
+          "summary": "برنامج OpenRGB هو أداة مفتوحة المصدر للتحكم في إضاءة RGB دون الاعتماد على برمجيات الشركات المصنعة الاحتكارية. يهدف البرنامج إلى دمج أنظمة الإضاءة المختلفة في واجهة واحدة لأنظمة التشغيل المدعومة. تتيح الأداة ضبط الألوان، وتحديد أوضاع التأثيرات، وحفظ الملفات الشخصية، والتحكم عبر حزمة تطوير البرمجيات SDK.",
+          "benefits": "يغني عن استخدام تطبيقات الشركات المصنعة المتعددة والمتعارضة في خلفية النظام. يوفر واجهة سطر أوامر ودعم للتحكم عبر تطبيقات الطرف الثالث باستخدام حزمة SDK.",
+          "install": "احصل على التطبيق من مستودع Flathub الموثق الرسمي. اتبع الخطوات المتاحة على صفحة كتالوج التطبيقات الرسمي لإكمال التثبيت.",
+          "limitations": "يعمل دون دعم البرامج الرسمية للشركات المصنعة، مما قد يؤثر على توافق بعض الأجهزة. تفاصيل الإصدارات الدقيقة ومتطلبات النظام المحددة غير مفصلة في المصدر."
+        }
+      }
     },
     {
       "id": "org.gnome.Weather",
@@ -1362,7 +1541,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/org/gnome/Weather/e718a6da7f664cb622c882e538821ae6/icons/128x128/org.gnome.Weather.png",
-      "source_readme": "Show weather conditions and forecast A small application that allows you to monitor the current weather\n      conditions for your city, or anywhere in the world. It provides access to detailed forecasts, up to 7 days, with hourly\n      details for the current and next day, using various internet services. It also optionally integrates with the GNOME Shell, allowing you to see\n      the current conditions of the most recently searched cities by just\n      typing the name in the Activities Overview."
+      "source_readme": "Show weather conditions and forecast A small application that allows you to monitor the current weather\n      conditions for your city, or anywhere in the world. It provides access to detailed forecasts, up to 7 days, with hourly\n      details for the current and next day, using various internet services. It also optionally integrates with the GNOME Shell, allowing you to see\n      the current conditions of the most recently searched cities by just\n      typing the name in the Activities Overview.",
+      "copy": {
+        "en": {
+          "title": "Weather Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Weather for desktop to monitor current conditions and up to 7-day forecasts globally. Get installation steps and system integration details.",
+          "keyword": "Weather desktop application",
+          "summary": "Weather is a desktop utility designed to monitor current weather conditions and forecasts for cities worldwide. It utilizes various internet services to provide detailed 7-day forecasts, along with hourly breakdowns for the current and following day. Additionally, it offers optional integration with the GNOME Shell Activities Overview.",
+          "benefits": "Access detailed weather forecasts up to 7 days in advance with hourly breakdowns for immediate planning. Integrate the software with GNOME Shell to check recent city conditions directly from the Activities Overview.",
+          "install": "Obtain the Flatpak application package directly from the official Flathub repository. Follow the repository guidelines to complete the desktop setup safely.",
+          "limitations": "Relies on external internet services to fetch weather data, meaning connectivity is required for updates. Feature availability may depend on GNOME Shell compatibility for desktop integration."
+        },
+        "fr": {
+          "title": "Weather Download & Desktop Guide | NEXDO",
+          "meta_description": "Téléchargez Weather sur bureau pour consulter les conditions météo et prévisions à 7 jours dans le monde. Guide d'installation et détails.",
+          "keyword": "application météo bureau",
+          "summary": "Weather est un utilitaire de bureau conçu pour suivre les conditions météorologiques actuelles et les prévisions pour des villes du monde entier. L'application accède à divers services Internet pour fournir des prévisions détaillées sur 7 jours, incluant des données horaires pour le jour même et le lendemain. Elle propose également une intégration optionnelle avec la vue d'ensemble des activités de GNOME Shell.",
+          "benefits": "Consultez des prévisions météo détaillées jusqu'à 7 jours à l'avance avec des détails horaires pour vos plannings. Intégrez l'application à GNOME Shell pour afficher les conditions des villes récentes directement depuis la recherche.",
+          "install": "Téléchargez le paquet d'application Flatpak directement depuis le catalogue officiel Flathub. Suivez les instructions de la source pour installer le logiciel sur votre système.",
+          "limitations": "Nécessite une connexion Internet et divers services en ligne pour récupérer les données météorologiques actualisées. L'intégration du bureau dépend de la compatibilité avec l'environnement GNOME Shell."
+        },
+        "ar": {
+          "title": "Weather Download & Desktop Guide | NEXDO",
+          "meta_description": "قم بتنزيل Weather لسطح المكتب لمتابعة حالة الطقس والتنبؤات لمدة 7 أيام عالمياً. تعرف على خطوات التثبيت والمتطلبات.",
+          "keyword": "تطبيق الطقس لسطح المكتب",
+          "summary": "تطبيق Weather هو أداة سطح مكتب مصممة لمراقبة أحوال الطقس الحالية وتوقعاته لمدينتك أو لأي مكان في العالم. يوفر وصولاً إلى تنبؤات مفصلة تصل إلى 7 أيام مع تفاصيل كل ساعة لليوم الحالي واليوم التالي باستخدام خدمات إنترنت متنوعة. كما يتيح التكامل الاختياري مع واجهة GNOME Shell لعرض حالة المدن التي تم البحث عنها مؤخراً.",
+          "benefits": "الوصول إلى توقعات طقس مفصلة لمدة تصل إلى 7 أيام مع تفاصيل بالساعة لليوم الحالي والقادم. التكامل الاختياري مع واجهة GNOME Shell للاطلاع على أحوال المدن عبر البحث المباشر.",
+          "install": "احصل على حزمة تطبيق Flatpak مباشرة من مستودع Flathub الرسمي. اتبع الإرشادات الخاصة بالمصدر لإتمام التثبيت بأمان.",
+          "limitations": "يعتمد على خدمات إنترنت خارجية لجلب بيانات الطقس مما يتطلب اتصالاً مستمراً. قد تقتصر بعض ميزات التكامل على بيئة سطح مكتب GNOME Shell فقط."
+        }
+      }
     },
     {
       "id": "com.bilingify.readest",
@@ -1390,7 +1598,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/com/bilingify/readest/f72510c1db8cddbf467fd6f9110a7aee/icons/128x128/com.bilingify.readest.png",
-      "source_readme": "Modern, feature-rich ebook reader Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform\n      access, powerful tools, and an intuitive interface to elevate your reading experience. Built as a modern rewrite of Foliate, Readest leverages Next.js 15 and Tauri v2 to deliver a\n      smooth, cross-platform experience across macOS, Windows, Linux, Android, iOS, and the Web. Whether you're analyzing complex texts, immersing yourself in stories, or exploring new ideas,\n      Readest adapts to your needs with powerful features for deep, thoughtful reading. Key features include: Multi-format support for EPUB, MOBI, KF8 (AZW3), FB2, CBZ, TXT, and PDF (experimental). Switch between scrolling or paginated reading modes for your preferred reading style. Full-text search across the entire book to find relevant sections quickly. Add highlights, bookmarks, and notes to enhance your reading experience and learning. Easily excerpt text from books for detailed notes and analysis. Instantly look up words and terms with built-in dictionary and Wikipedia integration. Translate selected text instantly using DeepL for accurate translations. Parallel Reading: Read two books or documents simultaneously in a split-screen view, perfect\n        for researchers, language learners, and multitaskers. Customize fonts, layout, theme mode, and theme colors for a personalized reading experience. Cross-platform synchronization of book files, reading progress, notes, and bookmarks across\n        all supported platforms. Text-to-Speech functionality for a more accessible reading experience. Organize, sort, and manage your entire ebook library with advanced library management tools. One-click file association to quickly open files in Readest from your file browser. Readest also includes custom CSS support for personalized styling, and code syntax highlighting\n      for technical books. The application is designed to honor the legacy of deep reading while embracing\n      modern technology for an enhanced experience."
+      "source_readme": "Modern, feature-rich ebook reader Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform\n      access, powerful tools, and an intuitive interface to elevate your reading experience. Built as a modern rewrite of Foliate, Readest leverages Next.js 15 and Tauri v2 to deliver a\n      smooth, cross-platform experience across macOS, Windows, Linux, Android, iOS, and the Web. Whether you're analyzing complex texts, immersing yourself in stories, or exploring new ideas,\n      Readest adapts to your needs with powerful features for deep, thoughtful reading. Key features include: Multi-format support for EPUB, MOBI, KF8 (AZW3), FB2, CBZ, TXT, and PDF (experimental). Switch between scrolling or paginated reading modes for your preferred reading style. Full-text search across the entire book to find relevant sections quickly. Add highlights, bookmarks, and notes to enhance your reading experience and learning. Easily excerpt text from books for detailed notes and analysis. Instantly look up words and terms with built-in dictionary and Wikipedia integration. Translate selected text instantly using DeepL for accurate translations. Parallel Reading: Read two books or documents simultaneously in a split-screen view, perfect\n        for researchers, language learners, and multitaskers. Customize fonts, layout, theme mode, and theme colors for a personalized reading experience. Cross-platform synchronization of book files, reading progress, notes, and bookmarks across\n        all supported platforms. Text-to-Speech functionality for a more accessible reading experience. Organize, sort, and manage your entire ebook library with advanced library management tools. One-click file association to quickly open files in Readest from your file browser. Readest also includes custom CSS support for personalized styling, and code syntax highlighting\n      for technical books. The application is designed to honor the legacy of deep reading while embracing\n      modern technology for an enhanced experience.",
+      "copy": {
+        "en": {
+          "title": "Readest Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Readest for desktop via Flathub. Read EPUB, MOBI, PDF and more with this open-source ebook reader built on Tauri and Next.js.",
+          "keyword": "Readest desktop",
+          "summary": "Readest is a feature-rich desktop ebook reader that supports multi-format documents including EPUB, MOBI, and experimental PDF files. Built as a rewrite of Foliate using Next.js and Tauri, it provides tools for annotation, parallel reading, and translation. Users can organize personal libraries, synchronize progress, and customize reading layouts.",
+          "benefits": "Supports multiple ebook formats with full-text search, highlights, bookmarks, and notes. Includes built-in dictionary, Wikipedia integration, and text-to-speech functionality.",
+          "install": "Obtain the Flatpak application directly from the official Flathub repository linked in the application catalog. Follow the standard installation steps provided by your Linux package manager for Flathub apps.",
+          "limitations": "PDF support is currently experimental and may have functional constraints. Specific release dates and license fees are not provided by the publisher source."
+        },
+        "fr": {
+          "title": "Télécharger Readest pour Bureau | NEXDO",
+          "meta_description": "Téléchargez Readest sur le bureau via Flathub. Lisez des livres électroniques EPUB, MOBI et PDF grâce à ce lecteur open-source.",
+          "keyword": "télécharger Readest",
+          "summary": "Readest est un lecteur de livres électroniques de bureau complet qui prend en charge plusieurs formats de documents tels que EPUB, MOBI et des fichiers PDF expérimentaux. Conçu avec Next.js et Tauri, il offre des outils d'annotation, de lecture parallèle et de traduction. Les utilisateurs peuvent organiser leur bibliothèque, synchroniser leur progression et personnaliser l'affichage.",
+          "benefits": "Prend en charge divers formats de livres avec recherche textuelle, notes et dictionnaires intégrés. Permet la lecture parallèle et la synthèse vocale pour une meilleure accessibilité.",
+          "install": "Récupérez l'application Flatpak directement depuis le dépôt officiel Flathub indiqué dans le catalogue d'applications. Appliquez les instructions d'installation habituelles de votre environnement pour les paquets Flathub.",
+          "limitations": "La prise en charge des PDF demeure expérimentale. Les dates de dernière version et les détails tarifaires ne sont pas précisés."
+        },
+        "ar": {
+          "title": "تنزيل تطبيق Readest للデスクトップ | NEXDO",
+          "meta_description": "قم بتنزيل قارئ الكتب الإلكترونية Readest عبر Flathub. يدعم تنسيق EPUB وMobi وPDF مع أدوات متقدمة للتعليقات والترجمة.",
+          "keyword": "تنزيل Readest",
+          "summary": "تطبيق Readest هو قارئ كتب إلكترونية مكتبي غني بالميزات يدعم تنسيقات متعددة تشمل EPUB وMobi وملفات PDF التجريبية. تم بناؤه باستخدام تقنيات حديثة لتوفير أدوات التعليقات والبحث النصي والقراءة المتوازية. يمكن للمستخدمين تنظيم المكتبات الشخصية ومزامنة التقدم وتخصيص المظهر.",
+          "benefits": "يدعم تنسيقات كتب متعددة مع البحث النصي والتمييز والقاموس المدمج ووظيفة تحويل النص إلى كلام. يتيح القراءة المتوازية والترجمة الفورية للنصوص المحددة.",
+          "install": "احصل على حزمة Flatpak الخاصة بالتطبيق مباشرة من مستودع Flathub الرسمي المذكور في الكتالوج. اتبع خطوات التثبيت القياسية الخاصة بمدير الحزم لديك لنظام لينكس.",
+          "limitations": "دعم ملفات PDF لا يزال تجريبياً وقد يحتوي على قيود. تفاصيل التراخيص الدقيقة وتواريخ الإصدار غير مدرجة في المصدر."
+        }
+      }
     },
     {
       "id": "com.indomitusgroup.indipdf",
@@ -2266,7 +2503,7 @@
       "name": "Google Workspace Sync for Microsoft Outlook® (GWSMO) (Install)",
       "description": "---\n\n### [choco://google-workspace-sync](choco://google-workspace-sync)\nTo use choco:// protocol URLs, install [(unofficial) choco:// Protocol support ](https://chocolatey.org/packages/choco-protocol-support)\n\n---\n\n## What is GWSMO?\n\nIf your organization has switched to a Google Account but you'd li",
       "stars": 0,
-      "last_release": "2022-05-23",
+      "last_release": "2021-07-28",
       "last_push": "",
       "license": "https://workspace.google.com/terms/premier_terms.html",
       "assets": [
@@ -2283,7 +2520,7 @@
       "selected_date": "2026-12-13",
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
-      "logo_url": "https://cdn.statically.io/gh/lansalot/google-workspace-sync/main/google.png",
+      "logo_url": "https://4.bp.blogspot.com/-Pp8TROoyTwc/VeXXFhKQwWI/AAAAAAAACPo/b2g71CJ_Hj8/s1600/inline-googles-new-logo.png",
       "source_readme": "---\n\n### [choco://google-workspace-sync](choco://google-workspace-sync)\nTo use choco:// protocol URLs, install [(unofficial) choco:// Protocol support ](https://chocolatey.org/packages/choco-protocol-support)\n\n---\n\n## What is GWSMO?\n\nIf your organization has switched to a Google Account but you'd like to keep using Microsoft Outlook, you can use GWSMO. GWSMO is a plugin that synchronizes your mail, calendar events, contacts, notes, and tasks between your new Google Account and Outlook.\n\n\n#### System requirements: \n* Requires G Suite, G Suite for Education, or G Suite for Government\n* Windows Vista (32 bit) SP1 \n* Windows Vista (64 bit) SP1 \n* Windows 7 (32 and 64 bit) \n* Windows 8 (32 and 64 bit) \n* Windows 10 (32 and 64 bit)\n* Microsoft Outlook 2003® SP3 \n* Microsoft Outlook 2007® SP2 (or SP1 with hotfix) \n* Microsoft Outlook 2010® (32 and 64 bit) \n* Microsoft Outlook 2013® (32 and 64 bit) \n* Microsoft Outlook 2016® (32 and 64 bit)\t\n* Microsoft Outlook 2019® (32 and 64 bit)\t\n---"
     },
     {
@@ -2999,7 +3236,7 @@
       "selected_date": "2026-12-13",
       "source_type": "kde",
       "discovery_source": "KDE Apps",
-      "logo_url": "https://apps.kde.org/app-icons/planetkde.svg",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.basket.png",
       "source_readme": "This app is still in development and isn't released yet by the KDE community. This application provides as many baskets as you wish, and you can drag and drop. Objects can be edited, copied, dragged... So, you can arrange them as you want ! It allows to arrange notes, track to-dos and much more. Basket nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/basket-nightly/org.kde.basket.flatpakref"
     },
     {
@@ -3678,17 +3915,362 @@
       "selected_date": "2026-12-13",
       "discovery_source": "GitHub Productivity",
       "default_branch": "main"
+    },
+    {
+      "id": "gnome:1514",
+      "slug": "gnome-system-monitor",
+      "name": "gnome-system-monitor",
+      "description": "View current processes and monitor system state",
+      "stars": 33,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-3.0-or-later",
+      "assets": [
+        "GNOME desktop application"
+      ],
+      "repo_url": "https://gitlab.gnome.org/GNOME/gnome-system-monitor",
+      "release_url": "https://gitlab.gnome.org/GNOME/gnome-system-monitor",
+      "topics": [
+        "gnome",
+        "monitor"
+      ],
+      "category": "Developer",
+      "score": 49,
+      "trends": [],
+      "selected_date": "2026-12-13",
+      "source_type": "gnome",
+      "discovery_source": "GNOME",
+      "logo_url": "https://gitlab.gnome.org/uploads/-/system/project/avatar/1514/utilities-system-monitor.png?v=1796863978",
+      "source_readme": "View current processes and monitor system state # System Monitor\nGNOME System Monitor is a GNOME process viewer and system monitor with an attractive, \neasy-to-use interface, It has features, such as a tree view for process dependencies,\nicons for processes, the ability to hide processes that you don't want to see,\ngraphical time histories of CPU/memory/swap usage,\nthe ability to kill/renice processes needing root access,\nas well as the standard features that you might expect from a process viewer.\n\n## License\nThis project is licensed under the **GNU General Public License v2.0**. [Learn more](https://choosealicense.com/licenses/gpl-2.0/)\n\n## Building\nThe steps described below show how to compile and install _GNOME System Monitor_ from its source.\n\n### Install required dependencies\nTo build the application, the following dependencies are required:\n\n#### Apt (Debian/Ubuntu/Derivatives - Debian-Based Package Management)\nUse the following command to install dependencies:\n`sudo apt install meson gettext appstream-util catch2 itstool libglibmm-2.68-dev libgtkmm-4.0-dev libgtop2-dev librsvg2-dev libadwaita-1-dev libsystemd-dev uncrustify`\n\n#### DNF (Fedora/Centos/Derivatives - RPM-Based Package Management)\nUse the following command to install dependencies:\n`sudo dnf install meson gettext appstream itstool glibmm2.68-devel gtkmm4.0-devel libgtop2-devel librsvg2-devel libadwaita-devel systemd-devel catch catch-devel uncrustify`\n\n#### Optional dependencies:\n- polkit - recommended\n- gksu2\n- libgnomesu\n- libselinux\n- lsb_release in PATH - recommended on linux\n- libwnck\n\n\n### Building and installing\nBefore following the steps below, clone the repository and change to its working directory.\n\n##### Configure and create the build directory with Meson.\n`meson setup build`\n\nWhere `build` is just a directory name, and is up to your choosing.\n##### Build the application - this compiles the source.\n`ninja -C build`\n \n##### Install the application on your system - required to run _GNOME System Monitor_.\n`ninja -C build install`\n\n### Cleanup\n\n##### Use the following command to clean up the build directory and remove old build files.\n`ninja -C build -t clean`\n\n##### Remove the build directory to rebuild from scratch.\n`rm -rf build`\n\n## Bugs\n\nPlease file System-Monitor bugs at:\nhttps://gitlab.gnome.org/GNOME/gnome-system-monitor/issues"
+    },
+    {
+      "id": "sheeki03/tirith",
+      "slug": "tirith",
+      "name": "tirith",
+      "description": "Terminal security for developers and AI agents. Intercepts homograph URLs, pipe-to-shell, ANSI injection, obfuscated payloads, data exfiltration, and malicious AI skills/configs before they execute.",
+      "stars": 2792,
+      "last_release": "2026-11-02T23:11:25Z",
+      "last_push": "2026-12-13T04:30:29Z",
+      "license": "AGPL-3.0",
+      "assets": [
+        "tirith-0.5.0-1.el9.x86_64.rpm",
+        "tirith_0.5.0_amd64.deb"
+      ],
+      "repo_url": "https://github.com/sheeki03/tirith",
+      "release_url": "https://github.com/sheeki03/tirith/releases/tag/v0.5.0",
+      "topics": [
+        "cli",
+        "devtools",
+        "homograph-attack",
+        "rust",
+        "security",
+        "shell",
+        "supply-chain-security",
+        "terminal",
+        "unicode",
+        "url-security"
+      ],
+      "category": "Security",
+      "score": 42.451,
+      "trends": [],
+      "selected_date": "2026-12-13",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
+    },
+    {
+      "id": "gnome:1663",
+      "slug": "gnome-utility-library",
+      "name": "GNOME Utility Library",
+      "description": "libgnome-desktop is an unstable backend library for sharing code between GNOME desktop components.",
+      "stars": 15,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-3.0-or-later",
+      "assets": [
+        "GNOME desktop application"
+      ],
+      "repo_url": "https://gitlab.gnome.org/GNOME/gnome-desktop",
+      "release_url": "https://gitlab.gnome.org/GNOME/gnome-desktop",
+      "topics": [
+        "gnome",
+        "utility"
+      ],
+      "category": "Developer",
+      "score": 49,
+      "trends": [],
+      "selected_date": "2026-12-13",
+      "source_type": "gnome",
+      "discovery_source": "GNOME",
+      "logo_url": "https://gitlab.gnome.org/uploads/-/system/project/avatar/1663/240px-Gnomelogo-footprint.svg.png?v=1796410043",
+      "source_readme": "libgnome-desktop is an unstable backend library for sharing code between GNOME desktop components. gnome-desktop\n=============\n\ngnome-desktop contains the libgnome-desktop library as well as a data\nfile that exports the \"GNOME\" version to the Settings Details panel.\n\nThe libgnome-desktop library provides API shared by several applications\non the desktop, but that cannot live in the platform for various\nreasons. There is no API or ABI guarantee, although we are doing our\nbest to provide stability. Documentation for the API is available with\ngtk-doc.\n\nYou may download updates to the package from [download.gnome.org](https://download.gnome.org/sources/gnome-desktop/).\n\nTo discuss gnome-desktop, you may use the Platform group of [GNOME's\nDiscourse instance](https://discourse.gnome.org/c/platform/5).\n\n\nAPI Reference\n============\n\nYou can find the API reference for gnome-desktop3 (GTK 3) [here](https://gnome.pages.gitlab.gnome.org/gnome-desktop/html/gnome-desktop3/index.html)\n\nInstallation\n============\n\ngnome-desktop uses [meson](https://mesonbuild.com/Quick-guide.html#compiling-a-meson-project) to build its sources.\n\n[Bubblewrap](https://github.com/containers/bubblewrap), installed as the\nbwrap binary, is a non-optional dependency on platforms where it is\nsupported and thumbnailing will silently fail when it is not installed\nat runtime.\n\n[flatpak-xdg-utils](https://github.com/flatpak/flatpak-xdg-utils/)'s `flatpak-spawn`\nhelper is a non-optional dependency for using gnome-desktop's thumbnailer\nwhen the app is being run within Flatpak >= 1.5.1.\n\nHow to report bugs\n==================\n\nBugs should be reported to the [Issues section of gnome-desktop repository](https://gitlab.gnome.org/GNOME/gnome-desktop/-/issues).\n\nThumbnailing sandboxing\n=======================\n\nThe thumbnailer sandboxing was built to prevent a number of different\npotential attack vectors.\n\n- The attacker wants to steal arbitrary secrets from your machine (a\n  confidentiality failure), or overwrite arbitrary files (an integrity\n  failure).\n- The attacker is assumed to be capable of inducing you to download a\n  crafted thumbnailable object (picture, video, ROM) that will crash a\n  thumbnailer and get arbitrary code execution.\n- Stealing your secrets is prevented by:\n  - only giving the thumbnailer access to the file it's thumbnailing,\n    plus public files from `/usr`-equivalent places, so that it can't\n    leak the content of a secret file into the thumbnail of a less-secret\n    file.\n  - not giving it internet access, so that it can't upload the file it's\n    thumbnailing to Wikileaks.\n- Overwriting arbitrary files is prevented by making the output of the\n  thumbnailer the only thing that can be written from inside the sandbox.\n- Subverting other programs to do one of those is (hopefully) prevented by only\n  allowing it to output PNG thumbnails, because we hope PNG reader libraries are\n  a lot more secure than libraries to read exotic image formats."
+    },
+    {
+      "id": "gnome:1839",
+      "slug": "gupnp-dlna",
+      "name": "gupnp-dlna",
+      "description": "GUPnP DLNA is a small utility library that aims to ease the DLNA-related tasks\r\nsuch as media profile guessing, transcoding to a given profile, etc.",
+      "stars": 1,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-3.0-or-later",
+      "assets": [
+        "GNOME desktop application"
+      ],
+      "repo_url": "https://gitlab.gnome.org/GNOME/gupnp-dlna",
+      "release_url": "https://gitlab.gnome.org/GNOME/gupnp-dlna",
+      "topics": [
+        "gnome",
+        "utility"
+      ],
+      "category": "Developer",
+      "score": 49,
+      "trends": [],
+      "selected_date": "2026-12-13",
+      "source_type": "gnome",
+      "discovery_source": "GNOME",
+      "logo_url": "https://gitlab.gnome.org/uploads/-/system/project/avatar/1839/rect5352.png?v=1776875660",
+      "source_readme": "GUPnP DLNA is a small utility library that aims to ease the DLNA-related tasks\r\nsuch as media profile guessing, transcoding to a given profile, etc. # GUPnP DLNA\n\nGUPnP is an object-oriented open source framework for creating UPnP devices and\ncontrol points, written in C using GObject and libsoup. The GUPnP API is\nintended to be easy to use, efficient and flexible.\n\nGUPnP DLNA is a small utility library that aims to ease the DLNA-related tasks\nsuch as media profile guessing, transcoding to a given profile, etc.\n\nGUPnP DLNA is free software released under the GNU LGPL."
+    },
+    {
+      "id": "repoprompt/repoprompt-ce",
+      "slug": "repoprompt-ce",
+      "name": "repoprompt-ce",
+      "description": "Community edition of RepoPrompt: a native macOS context engineering app for AI coding agents, with an MCP CLI.",
+      "stars": 1007,
+      "last_release": "2026-11-21T02:35:07Z",
+      "last_push": "2026-12-13T05:50:13Z",
+      "license": "Apache-2.0",
+      "assets": [
+        "RepoPrompt-1.10.0-44.pkg"
+      ],
+      "repo_url": "https://github.com/repoprompt/repoprompt-ce",
+      "release_url": "https://github.com/repoprompt/repoprompt-ce/releases/tag/v1.10.0",
+      "topics": [
+        "ai-agents",
+        "coding-agents",
+        "context-engineering",
+        "developer-tools",
+        "macos",
+        "mcp",
+        "model-context-protocol",
+        "prompt-engineering",
+        "swift"
+      ],
+      "category": "Developer",
+      "score": 48.136,
+      "trends": [],
+      "selected_date": "2026-12-13",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
+    },
+    {
+      "id": "nomacs/nomacs",
+      "slug": "nomacs",
+      "name": "nomacs",
+      "description": "nomacs is a free image viewer for windows, linux, and mac systems.",
+      "stars": 3415,
+      "last_release": "2026-11-05T10:44:15Z",
+      "last_push": "2026-12-12T16:31:42Z",
+      "license": "GPL-3.0",
+      "assets": [
+        "nomacs-linux-x86_64.AppImage",
+        "nomacs-macOS-arm64.dmg",
+        "nomacs-macOS-x86_64.dmg",
+        "nomacs-setup-x64.msi"
+      ],
+      "repo_url": "https://github.com/nomacs/nomacs",
+      "release_url": "https://github.com/nomacs/nomacs/releases/tag/3.22.5",
+      "topics": [
+        "avif",
+        "image-viewer",
+        "jpeg-xl",
+        "jpegxl",
+        "nomacs",
+        "opencv",
+        "photo-editor",
+        "picture-viewer"
+      ],
+      "category": "Creative",
+      "score": 44.901,
+      "trends": [],
+      "selected_date": "2026-12-13",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
+    },
+    {
+      "id": "vifm/vifm",
+      "slug": "vifm",
+      "name": "vifm",
+      "description": "Vifm is a file manager with curses interface, which provides Vim-like environment for managing objects within file systems, extended with some useful ideas from mutt.",
+      "stars": 3302,
+      "last_release": "2026-10-20T17:55:48Z",
+      "last_push": "2026-12-12T19:24:33Z",
+      "license": "GPL-2.0",
+      "assets": [
+        "vifm-v0.14.5-x86_64.AppImage"
+      ],
+      "repo_url": "https://github.com/vifm/vifm",
+      "release_url": "https://github.com/vifm/vifm/releases/tag/v0.14.5",
+      "topics": [
+        "c",
+        "console-application",
+        "cross-platform",
+        "curses",
+        "file-management",
+        "file-manager",
+        "gpl",
+        "ncurses",
+        "terminal-based",
+        "vi-like",
+        "vifm",
+        "vim-like"
+      ],
+      "category": "Developer",
+      "score": 44.725,
+      "trends": [],
+      "selected_date": "2026-12-13",
+      "discovery_source": "GitHub",
+      "default_branch": "master"
+    },
+    {
+      "id": "getagentseal/codeburn",
+      "slug": "codeburn",
+      "name": "codeburn",
+      "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
+      "stars": 12089,
+      "last_release": "2026-11-08T02:28:10Z",
+      "last_push": "2026-12-13T05:13:46Z",
+      "license": "MIT",
+      "assets": [
+        "CodeBurn-0.9.28-arm64.dmg",
+        "CodeBurn-0.9.28.AppImage",
+        "CodeBurn-0.9.28.dmg",
+        "codeburn-desktop-0.9.28.x86_64.rpm",
+        "codeburn-desktop_0.9.28_amd64.deb",
+        "CodeBurn-Setup-0.9.28.exe"
+      ],
+      "repo_url": "https://github.com/getagentseal/codeburn",
+      "release_url": "https://github.com/getagentseal/codeburn/releases/tag/desktop-v0.9.28",
+      "topics": [
+        "ai-coding",
+        "claude-code",
+        "cli",
+        "codex",
+        "cost-tracking",
+        "cursor-ide",
+        "developer-tools",
+        "menubar",
+        "observability",
+        "terminal-ui",
+        "token-usage",
+        "web-dashboard"
+      ],
+      "category": "Developer",
+      "score": 51.489,
+      "trends": [],
+      "selected_date": "2026-12-13",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
-  "published": [],
-  "failures": {},
-  "attempts": {},
+  "published": [
+    "simutil",
+    "officedex",
+    "niubash",
+    "noteriv",
+    "velaterm",
+    "openrgb",
+    "weather",
+    "readest"
+  ],
+  "failures": {
+    "rclone": "No verified app logo in publisher README or repository",
+    "syncthing-macos": "No verified app logo in publisher README or repository",
+    "docker-credential-helpers": "No verified app logo in publisher README or repository",
+    "vykar": "No verified app logo in publisher README or repository",
+    "patina": "No verified app logo in publisher README or repository",
+    "simplenote-electron": "No verified app logo in publisher README or repository",
+    "slackdump": "No verified app logo in publisher README or repository",
+    "snx-rs": "No verified app logo in publisher README or repository",
+    "urbackup-client-install": "App name missing in en title",
+    "avast-free-antivirus-install": "App name missing in en title",
+    "activitywatch": "No verified app logo in publisher README or repository",
+    "moonlight-qt": "No verified app logo in publisher README or repository",
+    "wgcf": "No verified app logo in publisher README or repository",
+    "i2pd": "No verified app logo in publisher README or repository",
+    "webman-mod": "No verified app logo in publisher README or repository",
+    "codex": "No verified app logo in publisher README or repository",
+    "officecli": "No verified app logo in publisher README or repository",
+    "vnote": "No verified app logo in publisher README or repository",
+    "doublecmd": "No verified app logo in publisher README or repository",
+    "gortex": "No verified app logo in publisher README or repository",
+    "tirith": "No verified app logo in publisher README or repository",
+    "diy-layout-creator": "No verified app logo in publisher README or repository",
+    "neomacs": "No verified app logo in publisher README or repository",
+    "sleek": "No verified app logo in publisher README or repository",
+    "snowair": "No verified app logo in publisher README or repository",
+    "kitty": "No verified app logo in publisher README or repository",
+    "windshift": "No verified app logo in publisher README or repository",
+    "tinta": "No verified app logo in publisher README or repository",
+    "nomo": "No verified app logo in publisher README or repository",
+    "epiq": "No verified app logo in publisher README or repository",
+    "otel-desktop-viewer": "No verified app logo in publisher README or repository",
+    "mnemo": "No verified app logo in publisher README or repository",
+    "kiri": "No verified app logo in publisher README or repository",
+    "yapa-2": "No verified app logo in publisher README or repository",
+    "screenrecorder": "No verified app logo in publisher README or repository"
+  },
+  "attempts": {
+    "rclone": 1,
+    "syncthing-macos": 1,
+    "docker-credential-helpers": 1,
+    "vykar": 1,
+    "patina": 1,
+    "simplenote-electron": 1,
+    "slackdump": 1,
+    "snx-rs": 1,
+    "urbackup-client-install": 1,
+    "avast-free-antivirus-install": 1,
+    "activitywatch": 1,
+    "moonlight-qt": 1,
+    "wgcf": 1,
+    "i2pd": 1,
+    "webman-mod": 1,
+    "codex": 1,
+    "officecli": 1,
+    "vnote": 1,
+    "doublecmd": 1,
+    "gortex": 1,
+    "simutil": 1,
+    "tirith": 1,
+    "officedex": 1,
+    "diy-layout-creator": 1,
+    "neomacs": 1,
+    "sleek": 1,
+    "snowair": 1,
+    "kitty": 1,
+    "windshift": 1,
+    "niubash": 1,
+    "tinta": 1,
+    "nomo": 1,
+    "epiq": 1,
+    "otel-desktop-viewer": 1,
+    "noteriv": 1,
+    "mnemo": 1,
+    "velaterm": 1,
+    "kiri": 1,
+    "yapa-2": 1,
+    "screenrecorder": 1,
+    "openrgb": 1,
+    "weather": 1,
+    "readest": 1
+  },
   "target_per_category": 10,
   "available_by_category": {
-    "Security": 6,
+    "Security": 7,
     "Productivity": 25,
-    "Creative": 40,
+    "Creative": 41,
     "Utilities": 9,
-    "Developer": 40
+    "Developer": 46
   }
 }

@@ -42651,5 +42651,539 @@
         "limitations": "تقتصر تغطية الشبكات في الغالب على أوروبا، وبيانات الإصدار الأخير غير متوفرة حالياً."
       }
     }
+  },
+  {
+    "id": "dungngminh/simutil",
+    "slug": "simutil",
+    "name": "simutil",
+    "description": "Utilities for Android emulators, iOS simulators and real devices: launch, stream, control, record and automate them from a desktop app, TUI and CLI",
+    "stars": 1238,
+    "last_release": "2026-12-13T05:17:53Z",
+    "last_push": "2026-12-13T05:08:22Z",
+    "license": "MIT",
+    "assets": [
+      "SimUtil-linux-x86_64.AppImage",
+      "SimUtil-macos.dmg",
+      "SimUtil-windows-x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/dungngminh/simutil",
+    "release_url": "https://github.com/dungngminh/simutil/releases/tag/app-v0.7.1",
+    "topics": [
+      "adb",
+      "ai-agents",
+      "android",
+      "android-emulator",
+      "cli",
+      "dart",
+      "desktop-app",
+      "developer-tools",
+      "device-streaming",
+      "e2e",
+      "flutter",
+      "ios",
+      "ios-device",
+      "ios-simulator",
+      "mcp",
+      "mcp-server",
+      "mobile-testing",
+      "scrcpy",
+      "screen-mirroring",
+      "xcode"
+    ],
+    "category": "Developer",
+    "score": 74.113,
+    "trends": [],
+    "selected_date": "2026-12-13",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/dungngminh/simutil/main/app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png",
+    "copy": {
+      "en": {
+        "title": "simutil Download & Desktop Guide | NEXDO",
+        "meta_description": "Download simutil desktop app and CLI utilities to launch, stream, control, record, and automate Android emulators, iOS simulators, and real mobile devices.",
+        "keyword": "simutil desktop",
+        "summary": "Simutil provides everyday utilities for managing Android emulators, iOS simulators, and real mobile devices from a desktop application, terminal TUI, or CLI. Developers can launch, stream, control, record, test, and clean up multiple devices side by side without opening heavy IDEs. It includes a built-in scrcpy server, wireless ADB connection options, and an MCP server for AI tool integration.",
+        "benefits": "Enables side-by-side streaming and control of multiple emulators, simulators, and physical devices in a grid or spotlight layout. Integrates a scenario studio for running YAML test steps and clearing Xcode DerivedData.",
+        "install": "Download the official SimUtil-windows-x64-setup.exe, SimUtil-macos.dmg, or SimUtil-linux-x86_64.AppImage from the GitHub releases page. Alternatively, macOS users can install it via Homebrew using the repository tap command.",
+        "limitations": "iOS features require macOS and a local installation of Xcode. Some advanced functionalities depend on external tools and system configurations."
+      },
+      "fr": {
+        "title": "Guide de téléchargement et bureau simutil | NEXDO",
+        "meta_description": "Téléchargez l'application de bureau simutil et ses utilitaires CLI pour lancer, diffuser, contrôler et automatiser les émulateurs et appareils mobiles.",
+        "keyword": "simutil desktop",
+        "summary": "Simutil propose des utilitaires pour gérer les émulateurs Android, les simulateurs iOS et les appareils réels depuis une application de bureau ou une interface en ligne de commande. Les développeurs peuvent lancer, diffuser, contrôler, enregistrer et tester plusieurs appareils simultanément sans ouvrir d'IDE complet. L'outil intègre un serveur scrcpy natif, des connexions ADB sans fil et un serveur MCP pour les agents IA.",
+        "benefits": "Permet la diffusion simultanée et le contrôle de plusieurs appareils et émulateurs dans une disposition en grille. Intègre un studio de scénarios pour exécuter des étapes de test en YAML et nettoyer les données Xcode.",
+        "install": "Téléchargez l'installateur officiel SimUtil-windows-x64-setup.exe, SimUtil-macos.dmg ou SimUtil-linux-x86_64.AppImage depuis la page des versions GitHub. Les utilisateurs macOS peuvent également l'installer via Homebrew.",
+        "limitations": "Les fonctionnalités iOS nécessitent macOS et Xcode. Certaines options avancées dépendent d'outils externes et de configurations système spécifiques."
+      },
+      "ar": {
+        "title": "دليل سطح المكتب والتنزيل simutil | NEXDO",
+        "meta_description": "قم بتنزيل تطبيق سطح المكتب simutil وأدوات سطر الأوامر لتشغيل، وبث، والتحكم، وأتمتة محاكيات أندرويد وآي أو إس والأجهزة الحقيقية.",
+        "keyword": "simutil desktop",
+        "summary": "يوفر simutil أدوات يومية لإدارة محاكيات أندرويد ومحاكيات آي أو إس والأجهزة الحقيقية من تطبيق سطح المكتب أو واجهة سطر الأوامر. يمكن للمطورين تشغيل، وبث، والتحكم، وتسجيل، واختبار عدة أجهزة جنباً إلى جنب دون فتح بيئات تطوير ضخمة. يتضمن خادم scrcpy مدمج وخيارات اتصال ADB لاسلكية ودعم لأدوات الذكاء الاصطناعي.",
+        "benefits": "يتيح البث والتحكم المتزامن في عدة أجهزة ومحاكيات عبر تخطيط شبكي أو مركزي. يتضمن استوديو سيناريو لتشغيل خطوات اختبار بتنسيق YAML وتفريغ بيانات Xcode المؤقتة.",
+        "install": "قم بتنزيل الملفات الرسمية مثل SimUtil-windows-x64-setup.exe أو SimUtil-macos.dmg أو SimUtil-linux-x86_64.AppImage من صفحة إصدارات GitHub. بدلاً من ذلك، يمكن لمستخدمي macOS التثبيت عبر مدير الحزم Homebrew.",
+        "limitations": "تتطلب ميزات نظام iOS وجود جهاز macOS وتثبيت Xcode محلياً. تعتمد بعض الوظائف المتقدمة على أدوات خارجية وإعدادات النظام."
+      }
+    }
+  },
+  {
+    "id": "officecli/officedex",
+    "slug": "officedex",
+    "name": "officedex",
+    "description": "OfficeDex is the first Al-Native VibeOfficing platform  for documents, slides, and spreadsheets",
+    "stars": 1067,
+    "last_release": "2026-12-13T00:34:18Z",
+    "last_push": "2026-12-13T00:35:00Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "OfficeDex-1.1.0-mac-arm64.dmg",
+      "OfficeDex-1.1.0-mac-x64.dmg"
+    ],
+    "repo_url": "https://github.com/officecli/officedex",
+    "release_url": "https://github.com/officecli/officedex/releases/tag/v1.1.0",
+    "topics": [
+      "ai",
+      "desktop-app",
+      "document-generation",
+      "docx",
+      "golang",
+      "notion",
+      "office",
+      "officedex",
+      "pptx",
+      "react",
+      "typescript",
+      "wails",
+      "xlsx"
+    ],
+    "category": "Developer",
+    "score": 72.688,
+    "trends": [],
+    "selected_date": "2026-12-13",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/officecli/officedex/main/build/appicon.png",
+    "copy": {
+      "en": {
+        "title": "officedex Download & Desktop Guide | NEXDO",
+        "meta_description": "Download officedex desktop software for macOS. Review AI-native VibeOfficing features, GPL-3.0 license details, and official repository steps.",
+        "keyword": "officedex desktop",
+        "summary": "OfficeDex is an AI-native VibeOfficing desktop platform designed to generate documents, slides, and spreadsheets directly from natural language prompts. It natively handles OOXML formats such as .docx, .pptx, and .xlsx without relying on intermediate HTML exports. The application features multi-agent collaboration to plan structure, write content, and apply formatting while maintaining style memory across sessions.",
+        "benefits": "Enables direct generation of native office files using multi-agent AI workflows. Retains user formatting preferences and style memory across multiple document sessions.",
+        "install": "Obtain the appropriate installation asset, such as OfficeDex-1.1.0-mac-arm64.dmg or OfficeDex-1.1.0-mac-x64.dmg, directly from the official GitHub releases page. Follow standard operating system procedures to complete the application setup.",
+        "limitations": "Specific hardware requirements and compatibility details for Windows and Linux editions are not fully documented in the source repository. Relies entirely on available GitHub assets for macOS installation."
+      },
+      "fr": {
+        "title": "Télécharger officedex et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez le logiciel de bureau officedex pour macOS. Découvrez les fonctionnalités de VibeOfficing, la licence GPL-3.0 et les étapes officielles.",
+        "keyword": "officedex bureau",
+        "summary": "OfficeDex est une plateforme de bureau VibeOfficing native en IA conçue pour générer des documents, des diaporamas et des feuilles de calcul à partir de consignes en langage naturel. Elle gère nativement les formats OOXML tels que .docx, .pptx et .xlsx sans passer par des exportations HTML intermédiaires. L'application intègre une collaboration multi-agents pour structurer, rédiger et formater tout en mémorisant les préférences de style.",
+        "benefits": "Permet la création directe de fichiers bureautiques natifs grâce à des flux de travail IA multi-agents. Conserve la mémoire du style et des préférences de mise en forme d'une session à l'autre.",
+        "install": "Téléchargez le fichier d'installation compatible, tel que OfficeDex-1.1.0-mac-arm64.dmg ou OfficeDex-1.1.0-mac-x64.dmg, depuis la page officielle des versions sur GitHub. Suivez ensuite les procédures habituelles du système d'exploitation pour finaliser l'installation.",
+        "limitations": "Les configurations requises exactes ainsi que les détails pour les versions Windows et Linux ne sont pas documentés en détail. L'installation dépend des éléments fournis sur le dépôt officiel."
+      },
+      "ar": {
+        "title": "تنزيل officedex ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب officedex لنظام macOS. اطلع على ميزات المنصة وتفاصيل ترخيص GPL-3.0 الخطوات الرسمية من المستودع.",
+        "keyword": "officedex سطح المكتب",
+        "summary": "أوفيص ديكس هي منصة مكتبية تعتمد على الذكاء الاصطناعي لإنشاء المستندات، والعروض التقديمية، والجداول الحسابية مباشرة من الأوامر النصية الطبيعية. يتعامل التطبيق أصلياً مع تنسيقات OOXML مثل .docx و .pptx و .xlsx دون الحاجة إلى تحويلات HTML وسيطة. يشتمل النظام على عملاء ذكاء اصطناعي متعددين لتخطيط الهيكل وكتابة المحتوى وتطبيق التنسيق مع تذكر تفضيلات النمط.",
+        "benefits": "يسهل إنشاء ملفات مكتبية اصلية باستخدام مهام عمل ذكية متعددة الوكلاء. يحافظ على ذاكرة النمط وتفضيلات التصميم الخاصة بالمستخدم عبر جلسات العمل المختلفة.",
+        "install": "احصل على حزمة التثبيت الملائمة مثل OfficeDex-1.1.0-mac-arm64.dmg أو OfficeDex-1.1.0-mac-x64.dmg مباشرة من صفحة الإصدارات الرسمية على جيت هب. اتبع الخطوات المعتادة لنظام التشغيل لإتمام إعداد البرنامج.",
+        "limitations": "متطلبات الأجهزة الدقيقة وتفاصيل التوافق لإصدارات ويندوز ولينكس غير موثقة بالكامل في المصدر. يقتصر التثبيت الموثوق حالياً على الملفات المتوفرة لنظام macOS."
+      }
+    }
+  },
+  {
+    "id": "unixwin/niubash",
+    "slug": "niubash",
+    "name": "niubash",
+    "description": "AI-native bash for humans and AI agents: real bash syntax, real Unix commands (winuxcmd), real git via niu-git. Native Windows/Linux/Android/macOS/harmony - no WSL, no MSYS, no fork().",
+    "stars": 353,
+    "last_release": "2026-12-12T07:02:57Z",
+    "last_push": "2026-12-13T01:39:33Z",
+    "license": "MIT",
+    "assets": [
+      "niubash-v1.5.7-win-arm64-setup.exe",
+      "niubash-v1.5.7-win-x64-setup.exe",
+      "niubash-win-arm64-setup.exe",
+      "niubash-win-x64-setup.exe",
+      "Niubash_1.5.7.0_x64.msix"
+    ],
+    "repo_url": "https://github.com/unixwin/niubash",
+    "release_url": "https://github.com/unixwin/niubash/releases/tag/v1.5.7",
+    "topics": [
+      "agent",
+      "ai-native",
+      "android",
+      "bash",
+      "cli",
+      "command-line",
+      "coreutils",
+      "cross-platform",
+      "developer-tools",
+      "gnubash",
+      "linux",
+      "macos",
+      "openharmony",
+      "repl",
+      "rust",
+      "shell",
+      "terminal",
+      "unix",
+      "windows",
+      "windows-terminal"
+    ],
+    "category": "Developer",
+    "score": 68.123,
+    "trends": [],
+    "selected_date": "2026-12-13",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/unixwin/niubash/master/assets/niubash-icon.png",
+    "copy": {
+      "en": {
+        "title": "niubash Download & Desktop Guide | NEXDO",
+        "meta_description": "Download niubash for Windows, Linux, and macOS. Review system installation steps, native shell features, and platform requirements from official sources.",
+        "keyword": "niubash download",
+        "summary": "Niubash is an AI-native bash shell designed for humans and AI agents, providing real bash syntax and Unix commands natively across Windows, Linux, Android, and macOS without requiring WSL or a fork. It features real git integration via niu-git and winuxcmd, allowing users to run familiar shell commands without MSYS layer overhead. The application handles configuration through a single plain Bash syntax file named ~/.niubashrc on Windows.",
+        "benefits": "Provides a native shell experience across multiple operating systems without the need for virtual machines or WSL. Integrates real git and Unix command structures to maintain compatibility with existing terminal workflows.",
+        "install": "Download the official installer or package assets directly from the GitHub releases page or repository. Windows users can also install the software via winget using the official package ID.",
+        "limitations": "Linux environments require glibc version 2.35 or higher. On Linux and macOS login shells, ~/.bashrc is never sourced directly as they follow the GNU profile chain."
+      },
+      "fr": {
+        "title": "niubash Télécharger et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez niubash pour Windows, Linux et macOS. Consultez les étapes d'installation, les fonctionnalités natives et les sources officielles.",
+        "keyword": "niubash télécharger",
+        "summary": "Niubash est un shell bash natif conçu pour les humains et les agents IA, offrant une syntaxe bash réelle et des commandes Unix sur Windows, Linux, Android et macOS sans nécessiter de WSL. Il intègre de vraies commandes git via niu-git et winuxcmd, permettant aux utilisateurs d'exécuter des flux de travail de terminal familiers. La configuration sous Windows s'effectue via un fichier unique en syntaxe Bash simple nommé ~/.niubashrc.",
+        "benefits": "Offre une expérience de shell native sur plusieurs systèmes d'exploitation sans recourir à des machines virtuelles. Intègre de vraies structures de commandes git et Unix pour maintenir la compatibilité avec les flux de travail existants.",
+        "install": "Téléchargez les programmes d'installation ou les paquets officiels directement depuis la page des versions GitHub. Les utilisateurs de Windows peuvent également installer le logiciel via winget avec l'identifiant de paquet officiel.",
+        "limitations": "Les environnements Linux nécessitent la version 2.35 ou supérieure de glibc. Sur Linux et macOS, le fichier ~/.bashrc n'est jamais chargé directement car ces systèmes suivent la chaîne de profils GNU."
+      },
+      "ar": {
+        "title": "تحميل برنامج niubash ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل niubash لنظام التشغيل Windows وLinux وmacOS. راجع خطوات التثبيت والميزات واستند إلى المصادر الرسمية.",
+        "keyword": "تحميل niubash",
+        "summary": "Niubash هو غلاف باش أصلي مصمم للبشر وكلاء الذكاء الاصطناعي، ويوفر بناء جملة باش حقيقي وأوامر يونكس على أنظمة ويندوز ولينكس وأندرويد وماك بدون الحاجة إلى نظام WSL. يتضمن تكامل جيت حقيقي عبر niu-git وwinuxcmd لتشغيل أوامر المحطة الطرفية المألوفة. تتم إدارة التكوينات على ويندوز من خلال ملف واحد بنحو بناء جملة باش بسيط يسمى ~/.niubashrc.",
+        "benefits": "يوفر تجربة غلاف أصلية عبر أنظمة التشغيل المتعددة دون الحاجة إلى آلات افتراضية. يدمج هياكل أوامر جيت ويونكس الحقيقية للحفاظ على التوافق مع سير عمل المحطة الطرفية الحالي.",
+        "install": "قم بتنزيل المثبت الرسمي أو حزم الأصول مباشرة من صفحة إصدارات جيت هب. يمكن لمستخدمي ويندوز أيضًا تثبيت البرنامج عبر winget باستخدام معرف الحزمة الرسمي.",
+        "limitations": "تتطلب بيئات لينكس إصدار glibc 2.35 أو أعلى. في قذائف تسجيل الدخول لنظامي لينكس وماك، لا يتم تحميل الملف ~/.bashrc مباشرة حيث تتبع هذه الأنظمة سلسلة ملفات تعريف GNU."
+      }
+    }
+  },
+  {
+    "id": "thejacedev/Noteriv",
+    "slug": "noteriv",
+    "name": "Noteriv",
+    "description": "A fast, open-source markdown editor. Graph view, plugin API, themes, Git/WebDAV sync, AI MCP — built on Tauri 2.",
+    "stars": 155,
+    "last_release": "2026-12-13T00:25:59Z",
+    "last_push": "2026-12-13T00:29:33Z",
+    "license": "MIT",
+    "assets": [
+      "Noteriv-3.0.8-1.x86_64.rpm",
+      "Noteriv_3.0.8_amd64.AppImage",
+      "Noteriv_3.0.8_amd64.deb",
+      "Noteriv_3.0.8_universal.dmg",
+      "Noteriv_3.0.8_x64-setup.exe",
+      "Noteriv_3.0.8_x64_en-US.msi"
+    ],
+    "repo_url": "https://github.com/thejacedev/Noteriv",
+    "release_url": "https://github.com/thejacedev/Noteriv/releases/tag/v3.0.8",
+    "topics": [
+      "daily-notes",
+      "knowledge-base",
+      "knowledge-management",
+      "markdown",
+      "markdown-editor",
+      "mcp",
+      "nextjs",
+      "note-taking",
+      "notes",
+      "obsidian-alternative",
+      "pkm",
+      "react",
+      "rust",
+      "second-brain",
+      "tauri",
+      "vault",
+      "wikilinks"
+    ],
+    "category": "Productivity",
+    "score": 62.334,
+    "trends": [],
+    "selected_date": "2026-12-13",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/thejacedev/Noteriv/main/extension/icon.png",
+    "copy": {
+      "en": {
+        "title": "Noteriv Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Noteriv for desktop. Open-source Tauri 2 markdown editor featuring graph view, Git or WebDAV sync, themes, and plugin support under the MIT license.",
+        "keyword": "Noteriv download",
+        "summary": "Noteriv is a fast, open-source markdown editor built on Tauri 2, designed for local note management. It features a graph view, plugin API, custom themes, and Git or WebDAV synchronization. Users can open existing directories like Obsidian vaults directly without conversion or proprietary formats.",
+        "benefits": "Supports plain markdown files stored locally on your device for complete data ownership. Includes advanced workspace tools such as live preview, split views, vim keybindings, and an MCP server for AI integration.",
+        "install": "Visit the official GitHub releases page at https://github.com/thejacedev/Noteriv/releases to obtain the appropriate desktop installer for your operating system. Download the setup file matching your environment, such as the .exe or .msi for Windows, .dmg for macOS, or .AppImage, .deb, and .rpm for Linux.",
+        "limitations": "Mobile applications for Android and iOS remain works in progress, meaning all initial feature releases target the desktop environment first."
+      },
+      "fr": {
+        "title": "Télécharger Noteriv - Guide de bureau | NEXDO",
+        "meta_description": "Téléchargez Noteriv pour ordinateur. Éditeur Markdown open-source avec vue graphique, synchronisation Git/WebDAV et thèmes sous licence MIT.",
+        "keyword": "télécharger Noteriv",
+        "summary": "Noteriv est un éditeur de balisage léger et open-source développé sur Tauri 2 pour la gestion locale de notes. Il intègre une vue graphique, une API de plugins, des thèmes personnalisables ainsi qu'une synchronisation via Git ou WebDAV. L'application permet d'ouvrir directement des dossiers existants, y compris des coffres Obsidian, sans format propriétaire.",
+        "benefits": "Conserve l'intégralité des données localement sous forme de fichiers texte brut pour une autonomie totale. Offre des modes d'affichage flexibles, un aperçu en direct, un mode concentration et une intégration de serveur MCP.",
+        "install": "Accédez à la page officielle des versions sur GitHub à l'adresse https://github.com/thejacedev/Noteriv/releases pour récupérer le programme d'installation de bureau. Téléchargez le fichier compatible avec votre système d'exploitation, tel que le programme d'installation Windows, l'image DMG pour macOS ou les paquets AppImage, deb et rpm pour Linux.",
+        "limitations": "Les applications mobiles pour Android et iOS sont actuellement en cours de développement et les fonctionnalités sont d'abord publiées sur ordinateur."
+      },
+      "ar": {
+        "title": "تحميل Noteriv ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Noteriv لسطح المكتب. محرر تخفيضات مفتوح المصدر يتضمن عرض رسومي، مزامنة Git أو WebDAV، ودعم المكونات الإضافية برخصة MIT.",
+        "keyword": "تحميل Noteriv",
+        "summary": "برنامج Noteriv هو محرر ملاحظات نصية مفتوح المصدر وسريع مبني على تقنية Tauri 2 لإدارة الملاحظات محلياً. يتضمن واجهة عرض رسومية، واجهة برمجة تطبيقات للمكونات الإضافية، سمات مخصصة، وإمكانية المزامنة عبر Git أو WebDAV. يتيح للمستخدمين فتح المجلدات المحلية الحالية مثل خزائن أوبسيديان مباشرة دون الحاجة لأي تحويل أو صيغ احتكارية.",
+        "benefits": "يحفظ الملاحظات كملفات نصية عادية على جهازك لضمان الملكية التكاملية للبيانات. يتيح أدوات تحرير متقدمة تشمل المعاينة الحية، والعرض المقسم، وأوضاع التركيز، وخيارات دمج الذكاء الاصطناعي عبر خادم MCP.",
+        "install": "تفضل بزيارة صفحة الإصدارات الرسمية على جيت هب عبر الرابط https://github.com/thejacedev/Noteriv/releases للحصول على المثبت المناسب لنظام تشغيلك. قم بتنزيل الملف الملائم لبيئتك مثل ملف الإعداد لويندوز، أو ملف التثبيت لأجهزة ماك أو الحزم المخصصة لتوزيعات لينكس.",
+        "limitations": "تطبيقات الهواتف المحمولة لنظامي أندرويد وآي أو إس لا تزال قيد التطوير، حيث يتم إصدار كافة الميزات الجديدة لسطح المكتب أولاً."
+      }
+    }
+  },
+  {
+    "id": "vlinx-io/VelaTerm",
+    "slug": "velaterm",
+    "name": "VelaTerm",
+    "description": "VelaTerm = Codex + iTerm2, The Best ADE for AI Coding",
+    "stars": 378,
+    "last_release": "2026-12-04T17:15:08Z",
+    "last_push": "2026-12-13T01:40:29Z",
+    "license": "MIT",
+    "assets": [
+      "velaterm-x64-full-setup.exe",
+      "velaterm-x64-min-setup.exe",
+      "VelaTerm_0.3.9_aarch64.AppImage",
+      "VelaTerm_0.3.9_aarch64.dmg",
+      "VelaTerm_0.3.9_amd64.AppImage",
+      "VelaTerm_0.3.9_x86_64.dmg"
+    ],
+    "repo_url": "https://github.com/vlinx-io/VelaTerm",
+    "release_url": "https://github.com/vlinx-io/VelaTerm/releases/tag/v0.3.9",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "claude",
+      "claude-code",
+      "codex",
+      "coding",
+      "developer-tools",
+      "react",
+      "rust",
+      "tauri",
+      "tauri2",
+      "terminal",
+      "terminal-emulator",
+      "tmux"
+    ],
+    "category": "Developer",
+    "score": 58.28,
+    "trends": [],
+    "selected_date": "2026-12-13",
+    "discovery_source": "GitHub",
+    "default_branch": "dev",
+    "logo_url": "https://raw.githubusercontent.com/vlinx-io/VelaTerm/dev/src-tauri/icons/icon.png",
+    "copy": {
+      "en": {
+        "title": "VelaTerm Download & Desktop Guide | NEXDO",
+        "meta_description": "Download VelaTerm for desktop to manage agent coding sessions and split terminals. Review setup steps, open-source MIT license details, and system constraints.",
+        "keyword": "VelaTerm download",
+        "summary": "VelaTerm is an agentic development environment combining coding agent session management with split terminal capabilities. It allows developers to run, monitor, and coordinate multiple AI coding tools and background pseudo-terminals within a single desktop application workspace.",
+        "benefits": "Enables multi-session management for various coding agents with live status updates and background execution. Features hierarchical project trees, split terminal views, command suggestions, and cross-session communication commands.",
+        "install": "Obtain the installation package from the official GitHub repository releases page at https://github.com/vlinx-io/VelaTerm/releases/tag/v0.3.9. Download the appropriate asset for your operating system setup and run the installer locally.",
+        "limitations": "Availability of specific features may depend on the operating system and installed agent binaries. Unknown hardware performance benchmarks and resource consumption thresholds apply."
+      },
+      "fr": {
+        "title": "Télécharger VelaTerm : Guide et Bureau | NEXDO",
+        "meta_description": "Téléchargez VelaTerm pour gérer vos sessions de code d'agents et terminaux divisés. Consultez les étapes d'installation et les contraintes logicielles.",
+        "keyword": "télécharger VelaTerm",
+        "summary": "VelaTerm est un environnement de développement agentique combinant la gestion de sessions de code et des fonctionnalités de terminal partagé. Il permet aux développeurs d'exécuter, de suivre et de coordonner plusieurs outils d'IA et terminaux en arrière-plan depuis une interface unique.",
+        "benefits": "Permet la gestion multi-session de divers agents de codage avec des mises à jour d'état en direct et une exécution en arrière-plan. Propose des arbres de projets hiérarchiques, des vues de terminaux partagés et des commandes de communication croisée.",
+        "install": "Téléchargez le paquet d'installation depuis la page officielle des versions sur GitHub à l'adresse https://github.com/vlinx-io/VelaTerm/releases/tag/v0.3.9. Récupérez l'élément adapté à votre système d'exploitation et exécutez le programme d'installation.",
+        "limitations": "La disponibilité de certaines fonctions peut varier selon le système d'exploitation et les binaires des agents installés. Les repères de performance matériels précis sont inconnus."
+      },
+      "ar": {
+        "title": "تحميل برنامج VelaTerm للسطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل VelaTerm لإدارة جلسات وكلاء البرمجة ومحطات العمل المقسمة. اطلع على خطوات التثبيت الآمنة وقيود البرمجيات المتاحة.",
+        "keyword": "تحميل VelaTerm",
+        "summary": "فيلا تيرم هو بيئة تطوير وكيلة تجمع بين إدارة جلسات وكلاء البرمجة وقدرات المحطة الطرفية المقسمة. يتيح للمطورين تشغيل ومراقبة وتنسيق جلسات متعددة لأدوات البرمجة ومحطات طرفية خلفية ضمن مساحة عمل واحدة لسطح المكتب.",
+        "benefits": "يسهل إدارة الجلسات المتعددة لوكلاء البرمجة مع تحديثات الحالة المباشرة والتشغيل في الخلفية. يتضمن أشجار مشاريع هرمية، وعروض محطات طرفية مقسمة، وأوامر اتصال بين الجلسات المختلفة.",
+        "install": "احصل على حزمة التثبيت من صفحة الإصدارات الرسمية على جيت هب عبر الرابط https://github.com/vlinx-io/VelaTerm/releases/tag/v0.3.9. قم بتنزيل الملف المناسب لنظام تشغيلك وتشغيل برنامج التثبيت محلياً.",
+        "limitations": "قد تعتمد توافر بعض الميزات على نظام التشغيل وملفات الوكلاء المثبتة. معايير أداء الأجهزة واستهلاك الموارد الدقيقة غير متوفرة."
+      }
+    }
+  },
+  {
+    "id": "org.openrgb.OpenRGB",
+    "slug": "openrgb",
+    "name": "OpenRGB",
+    "description": "Open source RGB lighting control that doesn't depend on manufacturer software",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-2.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/org.openrgb.OpenRGB",
+    "release_url": "https://flathub.org/apps/org.openrgb.OpenRGB",
+    "topics": [
+      "Utility"
+    ],
+    "category": "Developer",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-13",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/org/openrgb/OpenRGB/24f61561827f19003c930ac7261ea1ee/icons/128x128/org.openrgb.OpenRGB.png",
+    "source_readme": "Open source RGB lighting control that doesn't depend on manufacturer software One of the biggest complaints about RGB is the software ecosystem\n      surrounding it.  Every manufacturer has their own app, their own brand,\n      their own style.  If you want to mix and match devices, you end up with a\n      ton of conflicting, functionally identical apps competing for your\n      background resources.  On top of that, these apps are proprietary and\n      Windows-only.  Some even require online accounts.  What if there was a way\n      to control all of your RGB devices from a single app, on both Windows and\n      Linux, without any nonsense?  That is what OpenRGB sets out to achieve.\n      One app to rule them all. Features Set colors and select effect modes for a wide variety of RGB\n      hardware Save and load profiles Control lighting from third party software using the OpenRGB SDK Command line interface Connect multiple instances of OpenRGB to synchronize lighting\n      across multiple PCs Can operate standalone or in a client/headless server configuration View device information No official/manufacturer software required Graphical view of device LEDs makes creating custom patterns easy",
+    "copy": {
+      "en": {
+        "title": "OpenRGB Download & Desktop Guide | NEXDO",
+        "meta_description": "Download OpenRGB to control PC lighting across multiple manufacturers. Read desktop setup steps, open source software details, and system constraints.",
+        "keyword": "OpenRGB desktop download",
+        "summary": "OpenRGB is an open-source utility designed to control RGB lighting hardware without relying on proprietary manufacturer applications. It aims to consolidate various lighting ecosystems into a single interface for Windows and Linux users. The software supports setting colors, selecting effect modes, saving profiles, and integrating with third-party tools via an SDK.",
+        "benefits": "Eliminates the need for multiple conflicting manufacturer background apps by consolidating RGB control. Offers an SDK and command line interface alongside a graphical view for creating custom LED patterns.",
+        "install": "Acquire the software from the verified Flathub repository. Follow the platform-specific instructions provided on the official application catalog page to complete setup.",
+        "limitations": "Operates without official manufacturer software support, which may affect compatibility with certain hardware configurations. Unspecified release schedules and unknown exact system dependencies require careful local verification."
+      },
+      "fr": {
+        "title": "Télécharger OpenRGB et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez OpenRGB pour gérer l'éclairage RGB de divers fabricants. Consultez les étapes d'installation, les fonctions et les limites.",
+        "keyword": "télécharger OpenRGB bureau",
+        "summary": "OpenRGB est un utilitaire open source de contrôle de l'éclairage RGB conçu pour s'affranchir des logiciels propriétaires des fabricants. Il permet de regrouper la gestion de divers matériels au sein d'une interface unique compatible Windows et Linux. L'application gère les couleurs, les modes d'effets, les profils et propose un kit de développement SDK.",
+        "benefits": "Remplace les applications concurrentes des fabricants par une interface unique pour libérer des ressources système. Permet la synchronisation multi-PC et l'intégration via une interface en ligne de commande ou un SDK.",
+        "install": "Obtenez l'application depuis le dépôt officiel vérifié sur Flathub. Suivez les indications fournies sur la page du catalogue pour finaliser l'installation.",
+        "limitations": "Fonctionne sans le support des logiciels officiels des fabricants, ce qui peut limiter la compatibilité matérielle. Les versions exactes et les dépendances requises ne sont pas détaillées dans la source."
+      },
+      "ar": {
+        "title": "تحميل برنامج OpenRGB ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتحميل OpenRGB للتحكم في إضاءة الحاسوب من مصنعين مختلفين. اقرأ خطوات التثبيت والميزات والقيود التقنية المتوفرة.",
+        "keyword": "تحميل OpenRGB سطح المكتب",
+        "summary": "برنامج OpenRGB هو أداة مفتوحة المصدر للتحكم في إضاءة RGB دون الاعتماد على برمجيات الشركات المصنعة الاحتكارية. يهدف البرنامج إلى دمج أنظمة الإضاءة المختلفة في واجهة واحدة لأنظمة التشغيل المدعومة. تتيح الأداة ضبط الألوان، وتحديد أوضاع التأثيرات، وحفظ الملفات الشخصية، والتحكم عبر حزمة تطوير البرمجيات SDK.",
+        "benefits": "يغني عن استخدام تطبيقات الشركات المصنعة المتعددة والمتعارضة في خلفية النظام. يوفر واجهة سطر أوامر ودعم للتحكم عبر تطبيقات الطرف الثالث باستخدام حزمة SDK.",
+        "install": "احصل على التطبيق من مستودع Flathub الموثق الرسمي. اتبع الخطوات المتاحة على صفحة كتالوج التطبيقات الرسمي لإكمال التثبيت.",
+        "limitations": "يعمل دون دعم البرامج الرسمية للشركات المصنعة، مما قد يؤثر على توافق بعض الأجهزة. تفاصيل الإصدارات الدقيقة ومتطلبات النظام المحددة غير مفصلة في المصدر."
+      }
+    }
+  },
+  {
+    "id": "org.gnome.Weather",
+    "slug": "weather",
+    "name": "Weather",
+    "description": "Show weather conditions and forecast",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-2.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/org.gnome.Weather",
+    "release_url": "https://flathub.org/apps/org.gnome.Weather",
+    "topics": [
+      "Utility",
+      "Core"
+    ],
+    "category": "Developer",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-13",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/org/gnome/Weather/e718a6da7f664cb622c882e538821ae6/icons/128x128/org.gnome.Weather.png",
+    "source_readme": "Show weather conditions and forecast A small application that allows you to monitor the current weather\n      conditions for your city, or anywhere in the world. It provides access to detailed forecasts, up to 7 days, with hourly\n      details for the current and next day, using various internet services. It also optionally integrates with the GNOME Shell, allowing you to see\n      the current conditions of the most recently searched cities by just\n      typing the name in the Activities Overview.",
+    "copy": {
+      "en": {
+        "title": "Weather Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Weather for desktop to monitor current conditions and up to 7-day forecasts globally. Get installation steps and system integration details.",
+        "keyword": "Weather desktop application",
+        "summary": "Weather is a desktop utility designed to monitor current weather conditions and forecasts for cities worldwide. It utilizes various internet services to provide detailed 7-day forecasts, along with hourly breakdowns for the current and following day. Additionally, it offers optional integration with the GNOME Shell Activities Overview.",
+        "benefits": "Access detailed weather forecasts up to 7 days in advance with hourly breakdowns for immediate planning. Integrate the software with GNOME Shell to check recent city conditions directly from the Activities Overview.",
+        "install": "Obtain the Flatpak application package directly from the official Flathub repository. Follow the repository guidelines to complete the desktop setup safely.",
+        "limitations": "Relies on external internet services to fetch weather data, meaning connectivity is required for updates. Feature availability may depend on GNOME Shell compatibility for desktop integration."
+      },
+      "fr": {
+        "title": "Weather Download & Desktop Guide | NEXDO",
+        "meta_description": "Téléchargez Weather sur bureau pour consulter les conditions météo et prévisions à 7 jours dans le monde. Guide d'installation et détails.",
+        "keyword": "application météo bureau",
+        "summary": "Weather est un utilitaire de bureau conçu pour suivre les conditions météorologiques actuelles et les prévisions pour des villes du monde entier. L'application accède à divers services Internet pour fournir des prévisions détaillées sur 7 jours, incluant des données horaires pour le jour même et le lendemain. Elle propose également une intégration optionnelle avec la vue d'ensemble des activités de GNOME Shell.",
+        "benefits": "Consultez des prévisions météo détaillées jusqu'à 7 jours à l'avance avec des détails horaires pour vos plannings. Intégrez l'application à GNOME Shell pour afficher les conditions des villes récentes directement depuis la recherche.",
+        "install": "Téléchargez le paquet d'application Flatpak directement depuis le catalogue officiel Flathub. Suivez les instructions de la source pour installer le logiciel sur votre système.",
+        "limitations": "Nécessite une connexion Internet et divers services en ligne pour récupérer les données météorologiques actualisées. L'intégration du bureau dépend de la compatibilité avec l'environnement GNOME Shell."
+      },
+      "ar": {
+        "title": "Weather Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل Weather لسطح المكتب لمتابعة حالة الطقس والتنبؤات لمدة 7 أيام عالمياً. تعرف على خطوات التثبيت والمتطلبات.",
+        "keyword": "تطبيق الطقس لسطح المكتب",
+        "summary": "تطبيق Weather هو أداة سطح مكتب مصممة لمراقبة أحوال الطقس الحالية وتوقعاته لمدينتك أو لأي مكان في العالم. يوفر وصولاً إلى تنبؤات مفصلة تصل إلى 7 أيام مع تفاصيل كل ساعة لليوم الحالي واليوم التالي باستخدام خدمات إنترنت متنوعة. كما يتيح التكامل الاختياري مع واجهة GNOME Shell لعرض حالة المدن التي تم البحث عنها مؤخراً.",
+        "benefits": "الوصول إلى توقعات طقس مفصلة لمدة تصل إلى 7 أيام مع تفاصيل بالساعة لليوم الحالي والقادم. التكامل الاختياري مع واجهة GNOME Shell للاطلاع على أحوال المدن عبر البحث المباشر.",
+        "install": "احصل على حزمة تطبيق Flatpak مباشرة من مستودع Flathub الرسمي. اتبع الإرشادات الخاصة بالمصدر لإتمام التثبيت بأمان.",
+        "limitations": "يعتمد على خدمات إنترنت خارجية لجلب بيانات الطقس مما يتطلب اتصالاً مستمراً. قد تقتصر بعض ميزات التكامل على بيئة سطح مكتب GNOME Shell فقط."
+      }
+    }
+  },
+  {
+    "id": "com.bilingify.readest",
+    "slug": "readest",
+    "name": "Readest",
+    "description": "Modern, feature-rich ebook reader",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "AGPL-3.0-or-later",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/com.bilingify.readest",
+    "release_url": "https://flathub.org/apps/com.bilingify.readest",
+    "topics": [
+      "Office",
+      "Education",
+      "Literature"
+    ],
+    "category": "Creative",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-13",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/com/bilingify/readest/f72510c1db8cddbf467fd6f9110a7aee/icons/128x128/com.bilingify.readest.png",
+    "source_readme": "Modern, feature-rich ebook reader Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform\n      access, powerful tools, and an intuitive interface to elevate your reading experience. Built as a modern rewrite of Foliate, Readest leverages Next.js 15 and Tauri v2 to deliver a\n      smooth, cross-platform experience across macOS, Windows, Linux, Android, iOS, and the Web. Whether you're analyzing complex texts, immersing yourself in stories, or exploring new ideas,\n      Readest adapts to your needs with powerful features for deep, thoughtful reading. Key features include: Multi-format support for EPUB, MOBI, KF8 (AZW3), FB2, CBZ, TXT, and PDF (experimental). Switch between scrolling or paginated reading modes for your preferred reading style. Full-text search across the entire book to find relevant sections quickly. Add highlights, bookmarks, and notes to enhance your reading experience and learning. Easily excerpt text from books for detailed notes and analysis. Instantly look up words and terms with built-in dictionary and Wikipedia integration. Translate selected text instantly using DeepL for accurate translations. Parallel Reading: Read two books or documents simultaneously in a split-screen view, perfect\n        for researchers, language learners, and multitaskers. Customize fonts, layout, theme mode, and theme colors for a personalized reading experience. Cross-platform synchronization of book files, reading progress, notes, and bookmarks across\n        all supported platforms. Text-to-Speech functionality for a more accessible reading experience. Organize, sort, and manage your entire ebook library with advanced library management tools. One-click file association to quickly open files in Readest from your file browser. Readest also includes custom CSS support for personalized styling, and code syntax highlighting\n      for technical books. The application is designed to honor the legacy of deep reading while embracing\n      modern technology for an enhanced experience.",
+    "copy": {
+      "en": {
+        "title": "Readest Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Readest for desktop via Flathub. Read EPUB, MOBI, PDF and more with this open-source ebook reader built on Tauri and Next.js.",
+        "keyword": "Readest desktop",
+        "summary": "Readest is a feature-rich desktop ebook reader that supports multi-format documents including EPUB, MOBI, and experimental PDF files. Built as a rewrite of Foliate using Next.js and Tauri, it provides tools for annotation, parallel reading, and translation. Users can organize personal libraries, synchronize progress, and customize reading layouts.",
+        "benefits": "Supports multiple ebook formats with full-text search, highlights, bookmarks, and notes. Includes built-in dictionary, Wikipedia integration, and text-to-speech functionality.",
+        "install": "Obtain the Flatpak application directly from the official Flathub repository linked in the application catalog. Follow the standard installation steps provided by your Linux package manager for Flathub apps.",
+        "limitations": "PDF support is currently experimental and may have functional constraints. Specific release dates and license fees are not provided by the publisher source."
+      },
+      "fr": {
+        "title": "Télécharger Readest pour Bureau | NEXDO",
+        "meta_description": "Téléchargez Readest sur le bureau via Flathub. Lisez des livres électroniques EPUB, MOBI et PDF grâce à ce lecteur open-source.",
+        "keyword": "télécharger Readest",
+        "summary": "Readest est un lecteur de livres électroniques de bureau complet qui prend en charge plusieurs formats de documents tels que EPUB, MOBI et des fichiers PDF expérimentaux. Conçu avec Next.js et Tauri, il offre des outils d'annotation, de lecture parallèle et de traduction. Les utilisateurs peuvent organiser leur bibliothèque, synchroniser leur progression et personnaliser l'affichage.",
+        "benefits": "Prend en charge divers formats de livres avec recherche textuelle, notes et dictionnaires intégrés. Permet la lecture parallèle et la synthèse vocale pour une meilleure accessibilité.",
+        "install": "Récupérez l'application Flatpak directement depuis le dépôt officiel Flathub indiqué dans le catalogue d'applications. Appliquez les instructions d'installation habituelles de votre environnement pour les paquets Flathub.",
+        "limitations": "La prise en charge des PDF demeure expérimentale. Les dates de dernière version et les détails tarifaires ne sont pas précisés."
+      },
+      "ar": {
+        "title": "تنزيل تطبيق Readest للデスクトップ | NEXDO",
+        "meta_description": "قم بتنزيل قارئ الكتب الإلكترونية Readest عبر Flathub. يدعم تنسيق EPUB وMobi وPDF مع أدوات متقدمة للتعليقات والترجمة.",
+        "keyword": "تنزيل Readest",
+        "summary": "تطبيق Readest هو قارئ كتب إلكترونية مكتبي غني بالميزات يدعم تنسيقات متعددة تشمل EPUB وMobi وملفات PDF التجريبية. تم بناؤه باستخدام تقنيات حديثة لتوفير أدوات التعليقات والبحث النصي والقراءة المتوازية. يمكن للمستخدمين تنظيم المكتبات الشخصية ومزامنة التقدم وتخصيص المظهر.",
+        "benefits": "يدعم تنسيقات كتب متعددة مع البحث النصي والتمييز والقاموس المدمج ووظيفة تحويل النص إلى كلام. يتيح القراءة المتوازية والترجمة الفورية للنصوص المحددة.",
+        "install": "احصل على حزمة Flatpak الخاصة بالتطبيق مباشرة من مستودع Flathub الرسمي المذكور في الكتالوج. اتبع خطوات التثبيت القياسية الخاصة بمدير الحزم لديك لنظام لينكس.",
+        "limitations": "دعم ملفات PDF لا يزال تجريبياً وقد يحتوي على قيود. تفاصيل التراخيص الدقيقة وتواريخ الإصدار غير مدرجة في المصدر."
+      }
+    }
   }
 ]
