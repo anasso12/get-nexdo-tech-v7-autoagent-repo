@@ -6388,5 +6388,445 @@
         "caution": "بما أن هذا المشروع متاح عبر GitHub، يجب أن يمتلك المستخدمون الخبرة التقنية اللازمة لإعداد الخادم واستضافته محلياً. تأكد من مراجعة متطلبات النظام وإعدادات عميل MCP الخاص بك للاتصال بالمستودع بشكل صحيح."
       }
     }
+  },
+  {
+    "id": "github-1017550802",
+    "slug": "0x4m4-hexstrike-ai-1017550802",
+    "name": "hexstrike-ai",
+    "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+    "publisher": "0x4m4",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/0x4m4/hexstrike-ai",
+    "url": "https://github.com/0x4m4/hexstrike-ai",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/127080303?v=4",
+    "homepage": "https://www.hexstrike.com/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-13",
+    "kind": "mcp",
+    "stars": 14428,
+    "score": 4.159236233412904,
+    "copy": {
+      "en": {
+        "title": "hexstrike-ai",
+        "meta_description": "Discover hexstrike-ai, an MCP server bridging AI assistants with over 150 cybersecurity tools for automated penetration testing and research.",
+        "summary": "Hexstrike-ai is an MCP server designed to connect AI assistants like Claude and GPT with more than 150 cybersecurity utilities. It provides an interface for running automated penetration testing, vulnerability discovery, and security research tasks.",
+        "why": "It integrates AI models directly with real-world offensive security capabilities via the MCP protocol. Developers and security researchers can leverage it to automate complex workflows and tool execution.",
+        "caution": "Requires proper setup and configuration of an MCP-compatible environment, and running automated security tools carries inherent operational and safety risks."
+      },
+      "fr": {
+        "title": "hexstrike-ai",
+        "meta_description": "Découvrez hexstrike-ai, un serveur MCP connectant des assistants IA à plus de 150 outils de cybersécurité pour les tests d'intrusion.",
+        "summary": "Hexstrike-ai est un serveur MCP conçu pour relier des assistants IA tels que Claude et GPT à plus de 150 utilitaires de cybersécurité. Il fournit une interface permettant d'exécuter des tâches automatisées de tests d'intrusion et de recherche en sécurité.",
+        "why": "Il intègre directement des modèles d'IA avec des capacités de sécurité offensive via le protocole MCP. Les développeurs et chercheurs en sécurité peuvent l'utiliser pour automatiser des flux de travail complexes.",
+        "caution": "Nécessite une configuration minutieuse d'un environnement compatible MCP, et l'utilisation d'outils de sécurité automatisés comporte des risques inhérents."
+      },
+      "ar": {
+        "title": "hexstrike-ai",
+        "meta_description": "تعرف على hexstrike-ai، خادم MCP يربط مساعدي الذكاء الاصطناعي بأكثر من 150 أداة للأمن السيبراني لاختبار الاختراق.",
+        "summary": "يُعد hexstrike-ai خادماً مصمماً لربط مساعدي الذكاء الاصطناعي مثل Claude و GPT بأكثر من 150 أداة للأمن السيبراني. توفر هذه الأداة واجهة لتنفيذ المهام الآلية لاختبار الاختراق واكتشاف الثغرات الأمنية وأبحاث الأمان.",
+        "why": "فهو يدمج نماذج الذكاء الاصطناعي مباشرة مع قدرات الأمن الهجومي عبر بروتوكول MCP. يمكن للمطورين والباحثين الأمنيين الاستفادة منه لأتمتة سير العمل المعقد وتنفيذ الأدوات.",
+        "caution": "يتطلب إعداداً وتكويناً دقيقاً لبيئة متوافقة مع MCP، كما أن تشغيل أدوات الأمان الآلية ينطوي على مخاطر تشغيلية وأمنية كامنة."
+      }
+    }
+  },
+  {
+    "id": "github-988488798",
+    "slug": "openclaw-peekaboo-988488798",
+    "name": "Peekaboo",
+    "description": "Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.",
+    "publisher": "openclaw",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/openclaw/Peekaboo",
+    "url": "https://github.com/openclaw/Peekaboo",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/252820863?v=4",
+    "homepage": "http://www.peekaboo.boo",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-13",
+    "kind": "mcp",
+    "stars": 5608,
+    "score": 3.748885440009517,
+    "copy": {
+      "en": {
+        "title": "Peekaboo",
+        "meta_description": "Peekaboo is a macOS CLI and MCP server for AI agents to capture system screenshots and perform visual analysis using local or remote AI models.",
+        "summary": "Peekaboo is a command-line interface and MCP server designed for macOS environments. It allows AI agents to capture screenshots of specific applications or the entire desktop for visual analysis.",
+        "why": "It provides a technical bridge for AI agents to interpret visual data from your macOS desktop. The tool supports integration with both local and remote AI models for visual question answering.",
+        "caution": "This tool requires manual configuration as an MCP server and involves granting screen recording permissions to your terminal or AI agent, which may pose privacy risks."
+      },
+      "fr": {
+        "title": "Peekaboo",
+        "meta_description": "Peekaboo est un outil CLI et serveur MCP pour macOS permettant aux agents IA de capturer des écrans et d'analyser les images via des modèles IA.",
+        "summary": "Peekaboo est une interface en ligne de commande et un serveur MCP conçu pour les systèmes macOS. Il permet aux agents IA de capturer des captures d'écran d'applications ou du système complet pour une analyse visuelle.",
+        "why": "Il offre une passerelle technique permettant aux agents IA d'interpréter des données visuelles provenant de votre bureau macOS. L'outil prend en charge l'intégration avec des modèles IA locaux ou distants pour répondre à des questions visuelles.",
+        "caution": "Cet outil nécessite une configuration manuelle en tant que serveur MCP et implique l'octroi d'autorisations d'enregistrement d'écran à votre terminal, ce qui peut présenter des risques pour la confidentialité."
+      },
+      "ar": {
+        "title": "Peekaboo",
+        "meta_description": "أداة Peekaboo هي واجهة سطر أوامر وخادم MCP لنظام macOS تتيح لوكلاء الذكاء الاصطناعي التقاط الشاشة وتحليل الصور عبر نماذج الذكاء الاصطناعي.",
+        "summary": "تعد Peekaboo واجهة سطر أوامر وخادم MCP مصمم لأنظمة macOS. تتيح هذه الأداة لوكلاء الذكاء الاصطناعي التقاط صور للشاشة للتطبيقات أو للنظام بالكامل بهدف إجراء تحليل بصري.",
+        "why": "توفر الأداة جسراً تقنياً يسمح لوكلاء الذكاء الاصطناعي بتفسير البيانات المرئية من سطح مكتب macOS الخاص بك. كما تدعم التكامل مع نماذج الذكاء الاصطناعي المحلية أو البعيدة للإجابة على الاستفسارات البصرية.",
+        "caution": "تتطلب هذه الأداة إعداداً يدوياً كخادم MCP وتتضمن منح أذونات تسجيل الشاشة لجهاز الطرفية الخاص بك، مما قد يشكل مخاطر على الخصوصية."
+      }
+    }
+  },
+  {
+    "id": "github-908539519",
+    "slug": "doobidoo-mcp-memory-service-908539519",
+    "name": "mcp-memory-service",
+    "description": "Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.",
+    "publisher": "doobidoo",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/doobidoo/mcp-memory-service",
+    "url": "https://github.com/doobidoo/mcp-memory-service",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/5000709?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-13",
+    "kind": "mcp",
+    "stars": 2207,
+    "score": 3.3439990690571615,
+    "copy": {
+      "en": {
+        "title": "mcp-memory-service",
+        "meta_description": "An open-source persistent memory solution for AI agent pipelines including LangGraph, CrewAI, and AutoGen via REST API and knowledge graph.",
+        "summary": "mcp-memory-service provides a persistent memory layer designed for AI agent frameworks. It utilizes a REST API and knowledge graph to facilitate autonomous data consolidation.",
+        "why": "It integrates with popular agentic workflows like LangGraph and CrewAI to maintain state across sessions. The architecture supports structured knowledge storage for improved agent context retrieval.",
+        "caution": "This is a developer-focused repository requiring manual setup and environment configuration; ensure you review the source code for security implications regarding data persistence and API access."
+      },
+      "fr": {
+        "title": "mcp-memory-service",
+        "meta_description": "Solution de mémoire persistante open-source pour agents IA, compatible avec LangGraph, CrewAI et AutoGen via API REST et graphe de connaissances.",
+        "summary": "mcp-memory-service offre une couche de mémoire persistante conçue pour les frameworks d'agents IA. Il utilise une API REST et un graphe de connaissances pour permettre la consolidation autonome des données.",
+        "why": "Il s'intègre aux flux de travail d'agents comme LangGraph et CrewAI pour maintenir l'état entre les sessions. L'architecture prend en charge le stockage structuré des connaissances pour améliorer la récupération du contexte.",
+        "caution": "Il s'agit d'un projet destiné aux développeurs nécessitant une installation manuelle ; veuillez examiner le code source pour les implications de sécurité liées à la persistance des données et aux accès API."
+      },
+      "ar": {
+        "title": "mcp-memory-service",
+        "meta_description": "حل ذاكرة دائم مفتوح المصدر لوكلاء الذكاء الاصطناعي، متوافق مع LangGraph وCrewAI وAutoGen عبر واجهة برمجة تطبيقات REST.",
+        "summary": "يوفر mcp-memory-service طبقة ذاكرة دائمة مصممة لأطر عمل وكلاء الذكاء الاصطناعي. يستخدم واجهة برمجة تطبيقات REST ورسمًا بيانيًا للمعرفة لتسهيل دمج البيانات بشكل مستقل.",
+        "why": "يتكامل مع سير عمل الوكلاء الشائعة مثل LangGraph وCrewAI للحفاظ على الحالة عبر الجلسات. تدعم البنية تخزين المعرفة المنظمة لتحسين استرجاع سياق الوكيل.",
+        "caution": "هذا المشروع مخصص للمطورين ويتطلب إعدادًا يدويًا؛ يرجى مراجعة الكود المصدري لفهم الآثار الأمنية المتعلقة بخصوصية البيانات والوصول إلى واجهة برمجة التطبيقات."
+      }
+    }
+  },
+  {
+    "id": "github-931366703",
+    "slug": "datalayer-jupyter-mcp-server-931366703",
+    "name": "jupyter-mcp-server",
+    "description": "🪐 🔧 Model Context Protocol (MCP) Server for Jupyter.",
+    "publisher": "datalayer",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/datalayer/jupyter-mcp-server",
+    "url": "https://github.com/datalayer/jupyter-mcp-server",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/5007189?v=4",
+    "homepage": "https://jupyter-mcp-server.datalayer.tech",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-13",
+    "kind": "mcp",
+    "stars": 1340,
+    "score": 3.127428777851599,
+    "copy": {
+      "en": {
+        "title": "jupyter-mcp-server",
+        "meta_description": "Explore the jupyter-mcp-server by Datalayer. A technical tool designed to integrate Jupyter environments with the Model Context Protocol.",
+        "summary": "The jupyter-mcp-server is a technical utility developed by Datalayer to facilitate communication between Jupyter environments and the Model Context Protocol (MCP). It serves as a bridge for developers looking to integrate notebook data within MCP-compliant systems.",
+        "why": "It provides a structured way to expose Jupyter functionality to AI agents via the MCP standard. The project is open-source and hosted on GitHub for transparency and community review.",
+        "caution": "This is a technical server-side component requiring manual configuration and environment setup; users should review the repository documentation for specific system dependencies and security implications before deployment."
+      },
+      "fr": {
+        "title": "jupyter-mcp-server",
+        "meta_description": "Découvrez jupyter-mcp-server par Datalayer. Un outil technique conçu pour intégrer les environnements Jupyter au protocole Model Context Protocol.",
+        "summary": "Le jupyter-mcp-server est un utilitaire technique développé par Datalayer pour faciliter la communication entre les environnements Jupyter et le protocole MCP (Model Context Protocol). Il sert de passerelle pour les développeurs souhaitant intégrer des données de notebooks dans des systèmes compatibles MCP.",
+        "why": "Il offre une méthode structurée pour exposer les fonctionnalités de Jupyter aux agents d'IA via le standard MCP. Le projet est open-source et disponible sur GitHub pour permettre une vérification transparente par la communauté.",
+        "caution": "Il s'agit d'un composant technique côté serveur nécessitant une configuration manuelle ; veuillez consulter la documentation du dépôt pour connaître les dépendances système et les implications de sécurité avant toute installation."
+      },
+      "ar": {
+        "title": "jupyter-mcp-server",
+        "meta_description": "استكشف jupyter-mcp-server من Datalayer. أداة تقنية مصممة لربط بيئات Jupyter ببروتوكول سياق النموذج (MCP).",
+        "summary": "يعد jupyter-mcp-server أداة تقنية طورتها Datalayer لتسهيل الاتصال بين بيئات Jupyter وبروتوكول سياق النموذج (MCP). يعمل هذا الخادم كجسر للمطورين الذين يسعون لدمج بيانات دفاتر الملاحظات ضمن الأنظمة المتوافقة مع معيار MCP.",
+        "why": "يوفر طريقة منظمة لعرض وظائف Jupyter لوكلاء الذكاء الاصطناعي عبر معيار MCP. المشروع مفتوح المصدر ومتاح على GitHub لضمان الشفافية والمراجعة من قبل المجتمع.",
+        "caution": "هذا المكون تقني ويعمل من جانب الخادم ويتطلب إعداداً يدوياً؛ يجب على المستخدمين مراجعة وثائق المستودع لفهم متطلبات النظام والآثار الأمنية قبل البدء في عملية التثبيت."
+      }
+    }
+  },
+  {
+    "id": "github-1142857237",
+    "slug": "alisaitteke-photoshop-mcp-1142857237",
+    "name": "photoshop-mcp",
+    "description": "MCP for Adobe Photoshop. 118 tools. Control from Cursor, Claude or custom LLMs.",
+    "publisher": "alisaitteke",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/alisaitteke/photoshop-mcp",
+    "url": "https://github.com/alisaitteke/photoshop-mcp",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/24229735?v=4",
+    "homepage": "https://photoshop-mcp.com",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-13",
+    "kind": "mcp",
+    "stars": 1085,
+    "score": 3.035829825252828,
+    "copy": {
+      "en": {
+        "title": "photoshop-mcp",
+        "meta_description": "Explore the photoshop-mcp integration for Adobe Photoshop, enabling tool control via LLMs like Claude or Cursor. View technical requirements on GitHub.",
+        "summary": "photoshop-mcp is a Model Context Protocol server designed to interface with Adobe Photoshop. It provides a bridge for LLMs to access and utilize 118 specific Photoshop tools.",
+        "why": "This project allows users to automate or control Photoshop functions through supported LLM environments. It serves as a technical utility for developers looking to integrate AI agents with image editing workflows.",
+        "caution": "This is a technical implementation requiring MCP-compatible software; ensure you review the GitHub documentation for system dependencies and potential security implications of granting LLM access to your local software."
+      },
+      "fr": {
+        "title": "photoshop-mcp",
+        "meta_description": "Découvrez photoshop-mcp, une intégration pour Adobe Photoshop permettant le contrôle d'outils via des LLM comme Claude ou Cursor. Voir les détails sur GitHub.",
+        "summary": "photoshop-mcp est un serveur de protocole de contexte de modèle (MCP) conçu pour interagir avec Adobe Photoshop. Il offre une interface permettant aux LLM d'accéder à 118 outils spécifiques du logiciel.",
+        "why": "Ce projet permet aux utilisateurs d'automatiser ou de piloter des fonctions de Photoshop via des environnements LLM compatibles. Il constitue un utilitaire technique pour intégrer des agents IA aux flux de travail de retouche.",
+        "caution": "Il s'agit d'une implémentation technique nécessitant un logiciel compatible MCP ; consultez la documentation GitHub pour les dépendances système et les risques liés à l'accès des LLM à vos logiciels locaux."
+      },
+      "ar": {
+        "title": "photoshop-mcp",
+        "meta_description": "استكشف photoshop-mcp لربط Adobe Photoshop بنماذج اللغة الكبيرة مثل Claude أو Cursor. راجع المتطلبات التقنية عبر GitHub.",
+        "summary": "يعد photoshop-mcp خادم بروتوكول سياق النموذج (MCP) المصمم للربط مع برنامج Adobe Photoshop. يوفر هذا المشروع جسراً تقنياً يتيح لنماذج اللغة الكبيرة الوصول إلى 118 أداة داخل البرنامج.",
+        "why": "يسمح هذا المشروع للمستخدمين بأتمتة أو التحكم في وظائف Photoshop من خلال بيئات LLM المدعومة. يعد أداة تقنية للمطورين الذين يسعون لدمج وكلاء الذكاء الاصطناعي في سير عمل تحرير الصور.",
+        "caution": "هذا تطبيق تقني يتطلب برمجيات متوافقة مع MCP؛ يرجى مراجعة وثائق GitHub لمعرفة المتطلبات التقنية والمخاطر الأمنية المحتملة عند منح نماذج الذكاء الاصطناعي صلاحية الوصول إلى برامجك المحلية."
+      }
+    }
+  },
+  {
+    "id": "github-956668631",
+    "slug": "soxoj-awesome-osint-mcp-servers-956668631",
+    "name": "awesome-osint-mcp-servers",
+    "description": "🔌 A curated list of OSINT MCP servers. Pull requests are welcomed!",
+    "publisher": "soxoj",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/soxoj/awesome-osint-mcp-servers",
+    "url": "https://github.com/soxoj/awesome-osint-mcp-servers",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/31013580?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-13",
+    "kind": "mcp",
+    "stars": 571,
+    "score": 2.7573960287930244,
+    "copy": {
+      "en": {
+        "title": "awesome-osint-mcp-servers",
+        "meta_description": "Explore a curated directory of OSINT MCP servers hosted on GitHub. Access technical resources for Model Context Protocol integrations.",
+        "summary": "awesome-osint-mcp-servers is a community-maintained repository providing a collection of OSINT-focused Model Context Protocol (MCP) servers. It serves as a central reference point for developers looking to integrate open-source intelligence tools into MCP-compatible environments.",
+        "why": "This repository offers a structured list of available servers, facilitating easier discovery for developers working with OSINT data. It encourages community collaboration through open-source contributions and pull requests.",
+        "caution": "This is a technical repository requiring manual setup and configuration; ensure you review the source code and documentation for specific system dependencies and security implications before deployment."
+      },
+      "fr": {
+        "title": "awesome-osint-mcp-servers",
+        "meta_description": "Découvrez une liste organisée de serveurs OSINT MCP hébergée sur GitHub. Accédez à des ressources techniques pour les intégrations MCP.",
+        "summary": "awesome-osint-mcp-servers est un répertoire maintenu par la communauté proposant une collection de serveurs MCP axés sur l'OSINT. Il sert de point de référence central pour les développeurs souhaitant intégrer des outils de renseignement en sources ouvertes dans des environnements compatibles MCP.",
+        "why": "Ce dépôt offre une liste structurée des serveurs disponibles, facilitant la découverte pour les développeurs travaillant avec des données OSINT. Il favorise la collaboration communautaire via des contributions et des demandes de fusion.",
+        "caution": "Il s'agit d'un dépôt technique nécessitant une installation et une configuration manuelles ; examinez le code source et la documentation pour connaître les dépendances système et les implications de sécurité avant tout déploiement."
+      },
+      "ar": {
+        "title": "awesome-osint-mcp-servers",
+        "meta_description": "استكشف قائمة منسقة لخوادم OSINT MCP المستضافة على GitHub. احصل على موارد تقنية لعمليات تكامل بروتوكول سياق النموذج.",
+        "summary": "يعد awesome-osint-mcp-servers مستودعاً يديره المجتمع يوفر مجموعة من خوادم بروتوكول سياق النموذج (MCP) الموجهة نحو استخبارات المصادر المفتوحة (OSINT). يعمل هذا المستودع كنقطة مرجعية مركزية للمطورين الذين يتطلعون إلى دمج أدوات الاستخبارات مفتوحة المصدر في البيئات المتوافقة مع MCP.",
+        "why": "يوفر هذا المستودع قائمة منظمة للخوادم المتاحة، مما يسهل عملية الاكتشاف للمطورين الذين يعملون مع بيانات OSINT. كما يشجع على التعاون المجتمعي من خلال المساهمات المفتوحة وطلبات السحب.",
+        "caution": "هذا مستودع تقني يتطلب إعداداً وتكويناً يدوياً؛ تأكد من مراجعة الكود المصدري والوثائق لمعرفة متطلبات النظام والآثار الأمنية قبل البدء في النشر."
+      }
+    }
+  },
+  {
+    "id": "github-1172129536",
+    "slug": "sagargupta16-awesome-mcp-servers-1172129536",
+    "name": "awesome-mcp-servers",
+    "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+    "publisher": "Sagargupta16",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/Sagargupta16/awesome-mcp-servers",
+    "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/92421383?v=4",
+    "homepage": "http://sagargupta.online/awesome-mcp-servers/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-13",
+    "kind": "mcp",
+    "stars": 496,
+    "score": 2.6963563887333324,
+    "copy": {
+      "en": {
+        "title": "awesome-mcp-servers",
+        "meta_description": "Explore a curated directory of Model Context Protocol (MCP) servers, frameworks, and developer resources hosted on GitHub.",
+        "summary": "awesome-mcp-servers is a community-maintained repository that aggregates various Model Context Protocol implementations and supporting tools. It serves as a reference point for developers looking to integrate MCP into their local environments.",
+        "why": "The list provides organized access to diverse MCP servers and frameworks in one location. It helps developers identify available resources for building context-aware AI applications.",
+        "caution": "This is a technical repository requiring manual setup and configuration; users should review the source code and documentation for compatibility and security implications before deployment."
+      },
+      "fr": {
+        "title": "awesome-mcp-servers",
+        "meta_description": "Découvrez un répertoire organisé de serveurs, frameworks et ressources pour le protocole MCP (Model Context Protocol) hébergé sur GitHub.",
+        "summary": "awesome-mcp-servers est un répertoire maintenu par la communauté qui regroupe diverses implémentations du protocole MCP et des outils associés. Il sert de point de référence pour les développeurs souhaitant intégrer MCP dans leurs environnements locaux.",
+        "why": "La liste offre un accès structuré à divers serveurs et frameworks MCP centralisés en un seul endroit. Elle aide les développeurs à identifier les ressources disponibles pour créer des applications IA sensibles au contexte.",
+        "caution": "Il s'agit d'un dépôt technique nécessitant une configuration manuelle ; les utilisateurs doivent examiner le code source et la documentation pour vérifier la compatibilité et les implications de sécurité avant tout déploiement."
+      },
+      "ar": {
+        "title": "awesome-mcp-servers",
+        "meta_description": "استكشف دليلاً منسقاً لخوادم وأطر عمل وموارد بروتوكول سياق النموذج (MCP) المستضافة على منصة GitHub.",
+        "summary": "يعد awesome-mcp-servers مستودعاً تتم صيانته من قبل المجتمع ويجمع تطبيقات متنوعة لبروتوكول سياق النموذج (MCP) والأدوات الداعمة له. يعمل هذا الدليل كنقطة مرجعية للمطورين الذين يتطلعون إلى دمج MCP في بيئاتهم المحلية.",
+        "why": "توفر القائمة وصولاً منظماً إلى خوادم وأطر عمل MCP متنوعة في مكان واحد. كما تساعد المطورين على تحديد الموارد المتاحة لبناء تطبيقات ذكاء اصطناعي مدركة للسياق.",
+        "caution": "هذا المستودع تقني ويتطلب إعداداً وتكويناً يدوياً؛ يجب على المستخدمين مراجعة الكود المصدري والوثائق للتأكد من التوافق والآثار الأمنية قبل البدء في الاستخدام."
+      }
+    }
+  },
+  {
+    "id": "github-738571595",
+    "slug": "falkordb-auryn-738571595",
+    "name": "Auryn",
+    "description": "Auryn turns your codebases into one codegraph in FalkorDB. Your coding agent queries it over MCP and traces calls across repos and languages, with file and line citations. 16 languages, runs locally, no server needed to start.",
+    "publisher": "FalkorDB",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/FalkorDB/Auryn",
+    "url": "https://github.com/FalkorDB/Auryn",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/140048192?v=4",
+    "homepage": "https://falkordb.com/products/codegraph-auryn",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-13",
+    "kind": "mcp",
+    "stars": 475,
+    "score": 2.677606952720493,
+    "copy": {
+      "en": {
+        "title": "Auryn",
+        "meta_description": "Auryn is an MCP-compliant tool that maps codebases into a codegraph within FalkorDB for local querying and cross-repository call tracing.",
+        "summary": "Auryn functions as a local tool designed to transform software codebases into a structured codegraph using FalkorDB. It enables coding agents to query repository data and trace function calls across multiple programming languages.",
+        "why": "It supports 16 programming languages and provides specific file and line citations for code analysis. The tool operates locally without requiring an external server to initiate the indexing process.",
+        "caution": "As an MCP-based developer tool, users must ensure their environment meets specific configuration requirements and verify that local data access permissions are managed securely."
+      },
+      "fr": {
+        "title": "Auryn",
+        "meta_description": "Auryn est un outil compatible MCP qui transforme vos bases de code en un graphe consultable localement via FalkorDB pour le suivi des appels.",
+        "summary": "Auryn est un outil local conçu pour convertir des bases de code en un graphe structuré au sein de FalkorDB. Il permet aux agents de programmation d'interroger le code et de suivre les appels entre différents fichiers et langages.",
+        "why": "L'outil prend en charge 16 langages de programmation et fournit des citations précises de fichiers et de lignes. Il fonctionne localement, éliminant ainsi le besoin d'un serveur externe pour le démarrage.",
+        "caution": "En tant qu'outil de développement basé sur MCP, assurez-vous que votre environnement est correctement configuré et gérez avec prudence les autorisations d'accès aux données locales."
+      },
+      "ar": {
+        "title": "Auryn",
+        "meta_description": "Auryn هي أداة متوافقة مع MCP لتحويل قواعد الأكواد إلى رسم بياني داخل FalkorDB للاستعلام المحلي وتتبع استدعاءات الكود.",
+        "summary": "تعمل أداة Auryn على تحويل قواعد الأكواد البرمجية إلى رسم بياني منظم داخل قاعدة بيانات FalkorDB. تتيح هذه الأداة للوكلاء البرمجيين الاستعلام عن المستودعات وتتبع استدعاءات الدوال عبر لغات برمجة متعددة.",
+        "why": "تدعم الأداة 16 لغة برمجة وتوفر مراجع دقيقة لأسماء الملفات وأسطر الكود. تعمل الأداة محلياً ولا تتطلب خادماً خارجياً لبدء عملية الفهرسة.",
+        "caution": "باعتبارها أداة تطوير تعتمد على بروتوكول MCP، يجب على المستخدمين التأكد من توافق بيئة العمل وإدارة أذونات الوصول إلى البيانات المحلية بحذر."
+      }
+    }
+  },
+  {
+    "id": "github-70809374",
+    "slug": "labsai-eddi-70809374",
+    "name": "EDDI",
+    "description": "Open-source AI agent management: run agents on your own servers, limit what they may do, require human approval, audit every step. Works with Claude, Codex, Cursor or any MCP client, A2A peers and OpenAI-compatible apps. 19 LLM providers, RAG, memory, multi-agent groups. Java/Quarkus, Apache-2.0.",
+    "publisher": "labsai",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/labsai/EDDI",
+    "url": "https://github.com/labsai/EDDI",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/22817083?v=4",
+    "homepage": "https://eddi.technology",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-13",
+    "kind": "mcp",
+    "stars": 421,
+    "score": 2.625312450961674,
+    "copy": {
+      "en": {
+        "title": "EDDI",
+        "meta_description": "Explore EDDI, an open-source framework for managing AI agents on your own infrastructure with human-in-the-loop oversight and audit capabilities.",
+        "summary": "EDDI is an open-source platform designed for the management and orchestration of AI agents on self-hosted servers. It supports integration with various LLM providers and MCP clients to facilitate multi-agent workflows.",
+        "why": "The software provides granular control over agent actions, requiring human approval for specific tasks. It includes built-in auditing features to track agent activity and supports RAG and memory functions.",
+        "caution": "As a self-hosted Java/Quarkus project, users must manage their own server infrastructure and security configurations; verify system requirements before deployment."
+      },
+      "fr": {
+        "title": "EDDI",
+        "meta_description": "Découvrez EDDI, une plateforme open-source pour gérer vos agents IA sur vos propres serveurs avec supervision humaine et audit des actions.",
+        "summary": "EDDI est une solution open-source conçue pour la gestion et l'orchestration d'agents d'intelligence artificielle sur des serveurs auto-hébergés. Elle permet l'intégration avec divers fournisseurs LLM et clients MCP pour structurer des flux de travail multi-agents.",
+        "why": "L'outil offre un contrôle précis sur les actions des agents en exigeant une approbation humaine pour certaines tâches. Il intègre des fonctionnalités d'audit pour suivre l'activité des agents ainsi que la prise en charge de la RAG et de la mémoire.",
+        "caution": "En tant que projet Java/Quarkus auto-hébergé, les utilisateurs doivent gérer leur propre infrastructure serveur et leurs configurations de sécurité ; vérifiez les prérequis système avant toute installation."
+      },
+      "ar": {
+        "title": "EDDI",
+        "meta_description": "اكتشف EDDI، إطار عمل مفتوح المصدر لإدارة وكلاء الذكاء الاصطناعي على خوادمك الخاصة مع ميزات الرقابة البشرية والتدقيق.",
+        "summary": "EDDI هو منصة مفتوحة المصدر مصممة لإدارة وتنسيق وكلاء الذكاء الاصطناعي على خوادم ذاتية الاستضافة. يدعم النظام التكامل مع العديد من مزودي نماذج اللغة الكبيرة وعملاء MCP لتسهيل سير عمل الوكلاء المتعددين.",
+        "why": "يوفر البرنامج تحكماً دقيقاً في إجراءات الوكلاء من خلال طلب موافقة بشرية على مهام محددة. كما يتضمن ميزات تدقيق مدمجة لمراقبة نشاط الوكلاء ويدعم تقنيات استرجاع المعلومات المعزز (RAG) والذاكرة.",
+        "caution": "باعتباره مشروعاً يعتمد على Java/Quarkus ويتم استضافته ذاتياً، يجب على المستخدمين إدارة البنية التحتية للخادم وتكوينات الأمان الخاصة بهم؛ يرجى التحقق من متطلبات النظام قبل البدء في التثبيت."
+      }
+    }
+  },
+  {
+    "id": "github-1026640764",
+    "slug": "brycewang-stanford-statspai-1026640764",
+    "name": "StatsPAI",
+    "description": "StatsPAI is an Agent-native Python library for causal inference and applied econometrics — unified API, broad cross-method coverage, structured result objects, machine-readable schemas, Skills, an MCP server, and R/Stata parity validation.",
+    "publisher": "brycewang-stanford",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/brycewang-stanford/StatsPAI",
+    "url": "https://github.com/brycewang-stanford/StatsPAI",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/199214463?v=4",
+    "homepage": "https://brycewang-stanford.github.io/StatsPAI/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-13",
+    "kind": "mcp",
+    "stars": 396,
+    "score": 2.598790506763115,
+    "copy": {
+      "en": {
+        "title": "StatsPAI",
+        "meta_description": "StatsPAI is a Python library for causal inference and econometrics, featuring an MCP server for structured data analysis and model validation.",
+        "summary": "StatsPAI is a Python library designed for causal inference and applied econometrics tasks. It provides a unified API and includes an MCP server to facilitate structured data interactions.",
+        "why": "The library offers broad coverage of econometric methods with built-in validation against R and Stata standards. It is structured to support machine-readable schemas and agent-native workflows.",
+        "caution": "As this is a specialized Python library, users must possess technical proficiency in environment configuration and dependency management to ensure secure integration."
+      },
+      "fr": {
+        "title": "StatsPAI",
+        "meta_description": "StatsPAI est une bibliothèque Python pour l'inférence causale et l'économétrie, incluant un serveur MCP pour l'analyse de données structurées.",
+        "summary": "StatsPAI est une bibliothèque Python conçue pour les tâches d'inférence causale et d'économétrie appliquée. Elle propose une API unifiée et intègre un serveur MCP pour faciliter les interactions de données structurées.",
+        "why": "La bibliothèque offre une large couverture de méthodes économétriques avec une validation intégrée par rapport aux normes R et Stata. Elle est conçue pour prendre en charge des schémas lisibles par machine et des flux de travail natifs pour les agents.",
+        "caution": "S'agissant d'une bibliothèque Python spécialisée, les utilisateurs doivent disposer de compétences techniques en configuration d'environnement pour garantir une intégration sécurisée."
+      },
+      "ar": {
+        "title": "StatsPAI",
+        "meta_description": "StatsPAI هي مكتبة بايثون للاستدلال السببي والاقتصاد القياسي، تتضمن خادم MCP لتحليل البيانات المهيكلة.",
+        "summary": "StatsPAI هي مكتبة برمجية بلغة بايثون مخصصة لمهام الاستدلال السببي والاقتصاد القياسي التطبيقي. توفر المكتبة واجهة برمجة تطبيقات موحدة وتتضمن خادم MCP لتسهيل التعامل مع البيانات المهيكلة.",
+        "why": "توفر المكتبة تغطية واسعة للطرق الاقتصادية القياسية مع التحقق من النتائج مقابل معايير R و Stata. تم تصميمها لدعم المخططات القابلة للقراءة آلياً وسير عمل الوكلاء البرمجيين.",
+        "caution": "بما أن هذه المكتبة متخصصة، يجب على المستخدمين امتلاك مهارات تقنية في إعداد بيئة البرمجة وإدارة التبعيات لضمان التكامل الآمن."
+      }
+    }
   }
 ]
