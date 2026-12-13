@@ -222,7 +222,11 @@ jobs:
           git add site/ auto_agent/state/
           if git diff --cached --quiet; then
             echo 'No changes to publish'
-            echo 'changed=false' >> "$GITHUB_OUTPUT"
+            if [ '${{ steps.publish.outputs.added }}' != '0' ] && [ -n '${{ steps.publish.outputs.added }}' ] && [ '${{ steps.choose.outputs.mode }}' != 'discover' ]; then
+              echo 'changed=true' >> "$GITHUB_OUTPUT"
+            else
+              echo 'changed=false' >> "$GITHUB_OUTPUT"
+            fi
           else
             git commit -m "auto: ${{ steps.choose.outputs.mode }} apps $(date -u +%F)"
             git pull --rebase origin "${GITHUB_REF_NAME}"
