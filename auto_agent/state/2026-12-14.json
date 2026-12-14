@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138331,
+      "stars": 138332,
       "last_release": "2026-12-12T21:59:07Z",
       "last_push": "2026-12-14T03:17:53Z",
       "license": "Apache-2.0",
@@ -124,7 +124,7 @@
       "slug": "officecli",
       "name": "OfficeCLI",
       "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
-      "stars": 34027,
+      "stars": 34028,
       "last_release": "2026-12-07T08:00:12Z",
       "last_push": "2026-12-08T08:29:42Z",
       "license": "Apache-2.0",
@@ -280,7 +280,7 @@
       "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
       "stars": 2929,
       "last_release": "2026-12-09T00:48:08Z",
-      "last_push": "2026-12-14T05:14:36Z",
+      "last_push": "2026-12-14T05:31:46Z",
       "license": "Apache-2.0",
       "assets": [
         "gortex_linux_amd64.deb",
@@ -908,7 +908,7 @@
       "slug": "kitty",
       "name": "kitty",
       "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
-      "stars": 36153,
+      "stars": 36154,
       "last_release": "2026-11-23T06:15:27Z",
       "last_push": "2026-12-14T03:56:33Z",
       "license": "GPL-3.0",
@@ -1104,7 +1104,7 @@
         "wysiwyg"
       ],
       "category": "Creative",
-      "score": 66.352,
+      "score": 66.402,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -1478,7 +1478,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20195,
+      "stars": 20196,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-11T03:37:02Z",
       "license": "GPL-3.0",
@@ -1930,7 +1930,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/net/epson/epsonscan2/e9fce28a9c9e74c1f631b0a6dc246014/icons/128x128/net.epson.epsonscan2.png",
-      "source_readme": "Software for Epson scanners & multifunction printer Epson Scan 2 is a scanning application for Epson scanner. It\n    allows to set various scanner settings with graphical user\n    interface and save the scanned images to the various file\n    type. It supports USB, and network connection for the network capable\n    scanners. Scanners can also be controlled with the command line. While the application is Free Software, the scanner drivers\n    contains Proprietary components. This build is not supported by Epson Seiko Corporation, and is provided as is."
+      "source_readme": "Software for Epson scanners & multifunction printer Epson Scan 2 is a scanning application for Epson scanner. It\n    allows to set various scanner settings with graphical user\n    interface and save the scanned images to the various file\n    type. It supports USB, and network connection for the network capable\n    scanners. Scanners can also be controlled with the command line. While the application is Free Software, the scanner drivers\n    contains Proprietary components. This build is not supported by Epson Seiko Corporation, and is provided as is.",
+      "copy": {
+        "en": {
+          "title": "Epson Scan 2 Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Epson Scan 2 from Flathub. Manage Epson scanners via GUI or CLI, save images in various formats, and connect via USB or network.",
+          "keyword": "Epson Scan 2 desktop guide",
+          "summary": "Epson Scan 2 is a desktop scanning application designed for Epson scanners and multifunction printers. It provides a graphical user interface and command line controls to configure scanner settings and save documents in multiple file formats. The software supports both USB and network connections for compatible devices.",
+          "benefits": "Users can configure scan settings using either a graphical interface or command-line tools. It supports flexible device connectivity through USB and network protocols.",
+          "install": "Obtain the Flatpak application package directly from the Flathub repository. Follow standard desktop installation procedures to set up the software.",
+          "limitations": "The application includes proprietary scanner driver components alongside free software. This community or third-party build is not supported by Epson Seiko Corporation and is provided as is."
+        },
+        "fr": {
+          "title": "Télécharger Epson Scan 2 | Guide de Bureau NEXDO",
+          "meta_description": "Téléchargez Epson Scan 2 depuis Flathub. Gérez les scanners Epson via interface graphique ou ligne de commande sur votre bureau Linux.",
+          "keyword": "télécharger Epson Scan 2",
+          "summary": "Epson Scan 2 est une application de numérisation conçue pour les scanners et imprimantes multifonctions Epson. Elle permet de configurer divers paramètres via une interface graphique ou en ligne de commande et d'enregistrer les images numérisées dans différents formats. Le logiciel prend en charge les connexions USB et réseau pour les appareils compatibles.",
+          "benefits": "Permet de contrôler les scanners à l'aide d'une interface graphique ou de commandes textuelles. Prend en charge les connexions par câble USB ainsi que via le réseau.",
+          "install": "Récupérez le paquet d'application Flatpak directement depuis le catalogue Flathub. Procédez à l'installation en suivant les étapes standard de votre environnement de bureau.",
+          "limitations": "Le pilote du scanner contient des composants propriétaires malgré la nature libre du logiciel. Cette version n'est pas prise en charge par Epson Seiko Corporation et est fournie en l'état."
+        },
+        "ar": {
+          "title": "تحميل Epson Scan 2 ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Epson Scan 2 من متجر Flathub. إدارة ماسحات إبسون الضوئية عبر واجهة رسومية أو سطر الأوامر.",
+          "keyword": "تحميل Epson Scan 2",
+          "summary": "برنامج Epson Scan 2 هو تطبيق مسح ضوئي مخصص لماسحات إبسون وطابعاتها متعددة الوظائف. يتيح ضبط إعدادات الماسح الضوئي عبر واجهة رسومية وحفظ الصور الممسوحة بعدة صيغ مختلفة. يدعم التطبيق التوصيل عبر الناقل التسلسلي العام USB والشبكة للماسحات الداعمة للشبكات.",
+          "benefits": "يسهل ضبط إعدادات الماسح الضوئي باستخدام واجهة مستخدم رسومية أو عبر سطر الأوامر. يدعم خيارات اتصال مرنة تشمل الاتصال المباشر عبر USB أو شبكة الاتصال.",
+          "install": "احصل على حزمة تطبيق Flatpak مباشرة من مستودع Flathub الرسمي. اتبع الخطوات القياسية لتثبيت التطبيقات على سطح المكتب.",
+          "limitations": "تتضمن برامج تشغيل الماسح الضوئي مكونات احتكارية إلى جانب البرمجيات الحرة. هذا البناء غير مدعوم من قبل شركة Epson Seiko Corporation ويتم توفيره كما هو بدون ضمانات دعم."
+        }
+      }
     },
     {
       "id": "info.febvre.Komikku",
@@ -3742,7 +3771,7 @@
       "slug": "tuxmanager",
       "name": "TuxManager",
       "description": "It's like Windows Task Manager, but for GNU/Linux",
-      "stars": 721,
+      "stars": 722,
       "last_release": "2026-11-14T09:57:40Z",
       "last_push": "2026-11-18T16:58:10Z",
       "license": "GPL-3.0",
@@ -3764,7 +3793,7 @@
         "task-manager"
       ],
       "category": "Productivity",
-      "score": 36.445,
+      "score": 36.452,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub Productivity",
@@ -4491,6 +4520,40 @@
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
       "default_branch": "dev"
+    },
+    {
+      "id": "sheeki03/tirith",
+      "slug": "tirith",
+      "name": "tirith",
+      "description": "Terminal security for developers and AI agents. Intercepts homograph URLs, pipe-to-shell, ANSI injection, obfuscated payloads, data exfiltration, and malicious AI skills/configs before they execute.",
+      "stars": 2792,
+      "last_release": "2026-11-02T23:11:25Z",
+      "last_push": "2026-12-14T04:34:16Z",
+      "license": "AGPL-3.0",
+      "assets": [
+        "tirith-0.5.0-1.el9.x86_64.rpm",
+        "tirith_0.5.0_amd64.deb"
+      ],
+      "repo_url": "https://github.com/sheeki03/tirith",
+      "release_url": "https://github.com/sheeki03/tirith/releases/tag/v0.5.0",
+      "topics": [
+        "cli",
+        "devtools",
+        "homograph-attack",
+        "rust",
+        "security",
+        "shell",
+        "supply-chain-security",
+        "terminal",
+        "unicode",
+        "url-security"
+      ],
+      "category": "Security",
+      "score": 42.451,
+      "trends": [],
+      "selected_date": "2026-12-14",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -4508,7 +4571,8 @@
     "qwen-audio-agent",
     "agentpet",
     "xnview-mp",
-    "drawing"
+    "drawing",
+    "epson-scan-2"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -4548,7 +4612,8 @@
     "kiri": "No verified app logo in publisher README or repository",
     "codeaf": "No verified app logo in publisher README or repository",
     "harnesskit": "No verified app logo in publisher README or repository",
-    "mnemo": "No verified app logo in publisher README or repository"
+    "mnemo": "No verified app logo in publisher README or repository",
+    "tirith": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "rclone": 1,
@@ -4603,11 +4668,13 @@
     "agentpet": 1,
     "mnemo": 1,
     "xnview-mp": 1,
-    "drawing": 1
+    "drawing": 1,
+    "tirith": 1,
+    "epson-scan-2": 1
   },
   "target_per_category": 10,
   "available_by_category": {
-    "Security": 7,
+    "Security": 8,
     "Productivity": 24,
     "Creative": 38,
     "Utilities": 10,
