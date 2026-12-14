@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138332,
+      "stars": 138333,
       "last_release": "2026-12-12T21:59:07Z",
       "last_push": "2026-12-14T03:17:53Z",
       "license": "Apache-2.0",
@@ -280,7 +280,7 @@
       "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
       "stars": 2929,
       "last_release": "2026-12-09T00:48:08Z",
-      "last_push": "2026-12-14T05:31:46Z",
+      "last_push": "2026-12-14T05:37:14Z",
       "license": "Apache-2.0",
       "assets": [
         "gortex_linux_amd64.deb",
@@ -668,7 +668,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 1942,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-14T05:15:57Z",
+      "last_push": "2026-12-14T05:32:39Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -710,14 +710,14 @@
       "name": "SnowAir",
       "description": "SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。",
       "stars": 1444,
-      "last_release": "2026-12-09T01:15:46Z",
-      "last_push": "2026-12-13T13:23:44Z",
+      "last_release": "2026-12-14T05:38:31Z",
+      "last_push": "2026-12-14T05:38:25Z",
       "license": "Apache-2.0",
       "assets": [
         "SnowAir-Lite.exe"
       ],
       "repo_url": "https://github.com/CM-idea/SnowAir",
-      "release_url": "https://github.com/CM-idea/SnowAir/releases/tag/v0.1.32-lite",
+      "release_url": "https://github.com/CM-idea/SnowAir/releases/tag/v0.1.33-lite",
       "topics": [
         "annotation",
         "canvas",
@@ -739,7 +739,7 @@
         "windows"
       ],
       "category": "Creative",
-      "score": 68.115,
+      "score": 74.015,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -910,7 +910,7 @@
       "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
       "stars": 36154,
       "last_release": "2026-11-23T06:15:27Z",
-      "last_push": "2026-12-14T03:56:33Z",
+      "last_push": "2026-12-14T05:43:09Z",
       "license": "GPL-3.0",
       "assets": [
         "kitty-0.51.1.dmg"
@@ -932,7 +932,7 @@
         "vt100"
       ],
       "category": "Developer",
-      "score": 67.348,
+      "score": 67.298,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -1987,7 +1987,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/info/febvre/Komikku/713d01542f4a5cd484b6362f42604fbf/icons/128x128/info.febvre.Komikku.png",
-      "source_readme": "Discover and read manga & comics With its simple, elegant and adaptive interface, this reader lets you search, sort and read\n      your series with ease. Why you will love Komikku? Online and offline reading from dozens of servers Support for locally stored series (in CBZ/CBR/CBT, EPUB and PDF formats) RTL, LTR, Vertical and Webtoon reading modes Double page view Support several types of navigation: keyboard arrow keys, right and left navigation layout\n        via mouse click or tapping (touchpad/touch screen), mouse wheel, 2-fingers swipe gesture (touchpad),\n        swipe gesture (touch screen) Categories to organize your library OCR Translator Automatic tracking of series with AniList, MangaUpdates and MyAnimeList Automatic update of series Automatic download of new chapters Reading history Light and dark themes"
+      "source_readme": "Discover and read manga & comics With its simple, elegant and adaptive interface, this reader lets you search, sort and read\n      your series with ease. Why you will love Komikku? Online and offline reading from dozens of servers Support for locally stored series (in CBZ/CBR/CBT, EPUB and PDF formats) RTL, LTR, Vertical and Webtoon reading modes Double page view Support several types of navigation: keyboard arrow keys, right and left navigation layout\n        via mouse click or tapping (touchpad/touch screen), mouse wheel, 2-fingers swipe gesture (touchpad),\n        swipe gesture (touch screen) Categories to organize your library OCR Translator Automatic tracking of series with AniList, MangaUpdates and MyAnimeList Automatic update of series Automatic download of new chapters Reading history Light and dark themes",
+      "copy": {
+        "en": {
+          "title": "Komikku Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Komikku desktop manga and comic reader. Discover features, Flatpak installation steps, and system constraints for offline reading.",
+          "keyword": "Komikku desktop reader",
+          "summary": "Komikku is a desktop application designed for discovering and reading manga and comics through a simple, adaptive interface. It supports both online and offline reading from numerous servers, alongside locally stored formats like CBZ, CBR, CBT, EPUB, and PDF. Users can organize libraries using categories, track series automatically, and view reading history in light or dark themes.",
+          "benefits": "Enables online and offline reading across dozens of servers with support for local archives and popular comic formats. Includes automated series tracking, OCR translation, and multiple reading navigation modes such as vertical, webtoon, and double-page views.",
+          "install": "Obtain the official Flatpak application package directly from the Flathub catalog repository. Follow the platform instructions on the source page to complete the installation safely on your system.",
+          "limitations": "Specific hardware requirements, release dates, and performance benchmarks are unknown based on current publisher documentation."
+        },
+        "fr": {
+          "title": "Télécharger Komikku : Guide et Bureau | NEXDO",
+          "meta_description": "Téléchargez le lecteur de manga Komikku pour bureau. Découvrez les fonctionnalités, l'installation via Flatpak et les contraintes.",
+          "keyword": "Komikku lecteur pc",
+          "summary": "Komikku est une application de bureau conçue pour découvrir et lire des mangas et des bandes dessinées via une interface simple et adaptative. Elle prend en charge la lecture en ligne et hors ligne à partir de nombreux serveurs, ainsi que les fichiers locaux aux formats CBZ, CBR, CBT, EPUB et PDF. Les utilisateurs peuvent organiser leurs bibliothèques par catégories, suivre automatiquement leurs séries et consulter l'historique de lecture.",
+          "benefits": "Permet la lecture en ligne et hors ligne à partir de multiples serveurs avec un support pour les archives locales et les formats de bandes dessinées courants. Intègre le suivi automatique des séries, la traduction OCR et plusieurs modes de navigation de lecture.",
+          "install": "Obtenez le paquet d'application Flatpak officiel directement depuis le catalogue du dépôt Flathub. Suivez les instructions de la plateforme sur la page source pour installer l'application sur votre système.",
+          "limitations": "Les exigences matérielles spécifiques, les dates de sortie et les benchmarks de performance ne sont pas précisés dans la documentation."
+        },
+        "ar": {
+          "title": "تحميل برنامج Komikku للكمبيوتر والدليل | NEXDO",
+          "meta_description": "قم بتنزيل قارئ المانجا والقصص المصورة Komikku لسطح المكتب. تعرف على الميزات، خطوات تثبيت Flatpak، والقيود التقنية.",
+          "keyword": "برنامج Komikku للكمبيوتر",
+          "summary": "كوميكو هو تطبيق لسطح المكتب مخصص لاستكشاف وقراءة المانجا والقصص المصورة من خلال واجهة بسيطة وتكيفية. يدعم القراءة عبر الإنترنت وفي وضع عدم الاتصال من عشرات الخوادم، بجانب الملفات المحلية بتشكيلات CBZ وCBR وCBT وEPUB وPDF. يتيح للمستخدمين تنظيم المكتبات باستخدام الفئات، وتتبع السلسلات تلقائياً، والاحتفاظ بسجل القراءة.",
+          "benefits": "يسهل القراءة عبر الإنترنت وفي وضع عدم الاتصال من خوادم متعددة مع دعم الأرشيف المحلي وتنسيقات القصص المصورة الشائعة. يتضمن تتبعا آليا للسلسلة، وترجمة OCR، وأوضاع تنقل متعددة للقراءة مثل العرض العمودي وثنائي الصفحة.",
+          "install": "احصل على حزمة تطبيق Flatpak الرسمية مباشرة من مستودع كتالوج Flathub. اتبع إرشادات النظام الموجودة على صفحة المصدر لإكمال التثبيت على جهازك بأمان.",
+          "limitations": "متطلبات الأجهزة المحددة، تواريخ الإصدار، ومعايير الأداء غير معروفة بناءً على توثيق الناشر الحالي."
+        }
+      }
     },
     {
       "id": "io.github.CyberTimon.RapidRAW",
@@ -2617,7 +2646,7 @@
       "description": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
       "stars": 10592,
       "last_release": "2026-10-01T21:00:56Z",
-      "last_push": "2026-12-14T04:46:33Z",
+      "last_push": "2026-12-14T05:33:37Z",
       "license": "MIT",
       "assets": [
         "Munder-Difflin-0.5.5-linux-x86_64.AppImage",
@@ -4572,7 +4601,8 @@
     "agentpet",
     "xnview-mp",
     "drawing",
-    "epson-scan-2"
+    "epson-scan-2",
+    "komikku"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -4670,7 +4700,8 @@
     "xnview-mp": 1,
     "drawing": 1,
     "tirith": 1,
-    "epson-scan-2": 1
+    "epson-scan-2": 1,
+    "komikku": 1
   },
   "target_per_category": 10,
   "available_by_category": {
