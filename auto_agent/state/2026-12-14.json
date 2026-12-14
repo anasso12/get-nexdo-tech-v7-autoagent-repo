@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138333,
+      "stars": 138336,
       "last_release": "2026-12-12T21:59:07Z",
       "last_push": "2026-12-14T03:17:53Z",
       "license": "Apache-2.0",
@@ -910,7 +910,7 @@
       "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
       "stars": 36154,
       "last_release": "2026-11-23T06:15:27Z",
-      "last_push": "2026-12-14T05:43:09Z",
+      "last_push": "2026-12-14T05:49:16Z",
       "license": "GPL-3.0",
       "assets": [
         "kitty-0.51.1.dmg"
@@ -932,7 +932,7 @@
         "vt100"
       ],
       "category": "Developer",
-      "score": 67.298,
+      "score": 67.248,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -1086,7 +1086,7 @@
       "slug": "nomo",
       "name": "nomo",
       "description": "Nomo 是一款所见即所得、即时渲染、无干扰的 Markdown 编辑器，支持 macOS 与 Windows。Nomo is a WYSIWYG, real-time rendering, and distraction-free Markdown editor that supports macOS and Windows.",
-      "stars": 526,
+      "stars": 527,
       "last_release": "2026-12-10T07:33:12Z",
       "last_push": "2026-12-14T03:05:30Z",
       "license": "AGPL-3.0",
@@ -1104,7 +1104,7 @@
         "wysiwyg"
       ],
       "category": "Creative",
-      "score": 66.402,
+      "score": 66.412,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -2098,7 +2098,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/cc/arduino/IDE2/df1a683eb169923719d432ed89c58ff4/icons/128x128/cc.arduino.IDE2.png",
-      "source_readme": "Open-source electronics prototyping platform Arduino do not offer official support for the Flatpak wrapper, and so to offer the best support\n      and experience for the Flatpak wrapper please report ALL issues at the Flathub issue tracker (linked\n      by the issue button/link on this page). This allows with issues to be dealt with correctly. For\n      more info press the issues button/link on this page. If you would like to limit the app's filesystem access and avoid cluttered configuration files,\n      please see limit-filesystem-access.md in the Flathub repo. Arduino is an open-source electronics prototyping platform based on flexible, easy-to-use hardware\n      and software. It's intended for artists, designers, hobbyists, and anyone interested in creating\n      interactive objects or environments. Included is an integrated development environment that can be used to develop and upload code\n      to compatible microcontrollers. The new major release of the Arduino IDE is faster and even more powerful! In addition to a\n      more modern editor and a more responsive interface it features autocompletion, code navigation,\n      and even a live debugger. The Flatpak build of Arduino IDE 2.x requires the user to have USB permissions to upload a sketch,\n      see our readme for instructions (https://github.com/flathub/cc.arduino.IDE2/blob/master/README.md)."
+      "source_readme": "Open-source electronics prototyping platform Arduino do not offer official support for the Flatpak wrapper, and so to offer the best support\n      and experience for the Flatpak wrapper please report ALL issues at the Flathub issue tracker (linked\n      by the issue button/link on this page). This allows with issues to be dealt with correctly. For\n      more info press the issues button/link on this page. If you would like to limit the app's filesystem access and avoid cluttered configuration files,\n      please see limit-filesystem-access.md in the Flathub repo. Arduino is an open-source electronics prototyping platform based on flexible, easy-to-use hardware\n      and software. It's intended for artists, designers, hobbyists, and anyone interested in creating\n      interactive objects or environments. Included is an integrated development environment that can be used to develop and upload code\n      to compatible microcontrollers. The new major release of the Arduino IDE is faster and even more powerful! In addition to a\n      more modern editor and a more responsive interface it features autocompletion, code navigation,\n      and even a live debugger. The Flatpak build of Arduino IDE 2.x requires the user to have USB permissions to upload a sketch,\n      see our readme for instructions (https://github.com/flathub/cc.arduino.IDE2/blob/master/README.md).",
+      "copy": {
+        "en": {
+          "title": "Arduino IDE v2 Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Arduino IDE v2 open-source prototyping platform for desktop. Read official installation steps, filesystem cautions, and USB setup details.",
+          "keyword": "Arduino IDE v2 desktop",
+          "summary": "Arduino IDE v2 is an open-source electronics prototyping platform featuring an integrated development environment to write and upload code to microcontrollers. This major release includes a modern editor, responsive interface, autocompletion, code navigation, and a live debugger. It is designed for artists, designers, hobbyists, and anyone creating interactive objects or environments.",
+          "benefits": "Provides a faster, more powerful workspace with modern editing tools like autocompletion and code navigation. Includes an integrated live debugger to troubleshoot microcontroller projects efficiently.",
+          "install": "Download the Flatpak application package from Flathub using the official repository link. Ensure you configure necessary USB permissions to successfully upload sketches to your hardware.",
+          "limitations": "Arduino does not offer official support for this Flatpak wrapper, so all issues must be reported directly to the Flathub issue tracker. Users may also need to limit filesystem access manually to avoid cluttered configuration files."
+        },
+        "fr": {
+          "title": "Télécharger Arduino IDE v2 | Guide Desktop NEXDO",
+          "meta_description": "Téléchargez Arduino IDE v2 pour le prototypage électronique. Consultez les instructions d'installation, les limites de fichiers et les accès USB.",
+          "keyword": "Arduino IDE v2 bureau",
+          "summary": "Arduino IDE v2 est une plateforme open-source de prototypage électronique comprenant un environnement de développement intégré pour créer et transférer du code vers des microcontrôleurs. Cette version majeure intègre un éditeur moderne, une interface réactive, l'autocomplétion, la navigation dans le code et un débogueur en direct. Elle s'adresse aux créateurs, concepteurs et passionnés d'objets interactifs.",
+          "benefits": "Offre un espace de travail plus rapide et performant doté d'outils d'édition modernes tels que l'autocomplétion. Intègre un débogueur en direct pour faciliter le développement de projets sur microcontrôleurs.",
+          "install": "Téléchargez l'application au format Flatpak depuis le catalogue officiel Flathub via la page de l'application. Configurez les autorisations USB requises afin de pouvoir téléverser vos programmes.",
+          "limitations": "Arduino ne fournit pas de support officiel pour cet empaquetage Flatpak, les problèmes doivent donc être signalés sur le suivi de bogues de Flathub. Un ajustement manuel des accès au système de fichiers peut s'avérer nécessaire."
+        },
+        "ar": {
+          "title": "تحميل Arduino IDE v2 ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل منصة النماذج الأولية للإلكترونيات Arduino IDE v2 لسطح المكتب. اقرأ خطوات التثبيت الرسمية وإعدادات USB.",
+          "keyword": "تحميل Arduino IDE v2",
+          "summary": "أردوينو آي دي إي الإصدار الثاني (Arduino IDE v2) هو منصة مفتوحة المصدر للنماذج الأولية للإلكترونيات تتضمن بيئة تطوير متكاملة لكتابة وتحميل الرموز البرمجية إلى المتحكمات الدقيقة. يتضمن هذا الإصدار الرئيسي محرراً حديثاً، وواجهة أكثر استجابة، وإكمالاً تلقائياً للكود، وتننقلاً بين التعليمات البرمجية، ومصحح أخطاء مباشراً. تم تصميم المنصة للفنانين والمصممين والهواة وكل المهتمين بتصميم الكائنات أو البيئات التفاعلية.",
+          "benefits": "يوفر مساحة عمل أسرع وأكثر قوة مع أدوات تحرير حديثة مثل الإكمال التلقائي والتنقل في الكود. يتضمن مصحح أخطاء مباشر لتطوير مشاريع المتحكمات الدقيقة بكفاءة.",
+          "install": "قم بتنزيل حزمة تطبيق Flatpak من خلال مصدر Flathub الرسمي المتاح في مستودع التطبيق. تأكد من إعداد أذونات USB المطلوبة بنجاح لتحميل التعليمات البرمجية على الأجهزة.",
+          "limitations": "لا توفر شركة أردوينو دعماً رسمياً لنسخة Flatpak هذه، لذا يجب الإبلاغ عن جميع المشكلات حصرياً عبر متتبع مشكلات Flathub. قد تحتاج أيضاً إلى تقييد الوصول إلى نظام الملفات لتجنب تراكم ملفات التكوين."
+        }
+      }
     },
     {
       "id": "io.podman_desktop.PodmanDesktop",
@@ -4583,6 +4612,44 @@
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "af-desktop/AF-Media-Bar",
+      "slug": "af-media-bar",
+      "name": "AF-Media-Bar",
+      "description": "Windows 10/11 桌面上的媒体控制与轻度美化软件。     Media control and minor beautification software for Windows 10/11 desktops.",
+      "stars": 1216,
+      "last_release": "2026-11-30T07:09:17Z",
+      "last_push": "2026-12-14T05:03:40Z",
+      "license": "MIT",
+      "assets": [
+        "AFMediaBar-Setup-v1.8.0-win-x64.exe"
+      ],
+      "repo_url": "https://github.com/af-desktop/AF-Media-Bar",
+      "release_url": "https://github.com/af-desktop/AF-Media-Bar/releases/tag/v1.8.0",
+      "topics": [
+        "audio-visualizer",
+        "csharp",
+        "csharp-app",
+        "desktop-app",
+        "desktop-customization",
+        "media-controls",
+        "media-player",
+        "media-players",
+        "taskbar",
+        "taskbar-tools",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-desktop",
+        "wpf"
+      ],
+      "category": "Creative",
+      "score": 58.919,
+      "trends": [],
+      "selected_date": "2026-12-14",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -4602,7 +4669,8 @@
     "xnview-mp",
     "drawing",
     "epson-scan-2",
-    "komikku"
+    "komikku",
+    "arduino-ide-v2"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -4701,13 +4769,14 @@
     "drawing": 1,
     "tirith": 1,
     "epson-scan-2": 1,
-    "komikku": 1
+    "komikku": 1,
+    "arduino-ide-v2": 1
   },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 8,
     "Productivity": 24,
-    "Creative": 38,
+    "Creative": 39,
     "Utilities": 10,
     "Developer": 49
   }
