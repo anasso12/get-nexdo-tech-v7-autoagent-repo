@@ -43839,5 +43839,81 @@
         "limitations": "يتطلب تشغيل التطبيق نظام macOS 15 أو أحدث ومعالج Apple Silicon حصراً. قد يؤثر تشغيل الخلفيات المعقدة على موارد النظام المتاحة."
       }
     }
+  },
+  {
+    "id": "mainplane-ai/mainplane",
+    "slug": "mainplane",
+    "name": "mainplane",
+    "description": "Open-source AI agent harness: Mainplane lets you orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices.",
+    "stars": 1042,
+    "last_release": "2026-12-11T20:58:22Z",
+    "last_push": "2026-12-13T21:36:41Z",
+    "license": "MIT",
+    "assets": [
+      "mainplane-server-windows-amd64.exe",
+      "mainplane-server-windows-arm64.exe",
+      "mainplane-windows-amd64.exe",
+      "mainplane-windows-arm64.exe"
+    ],
+    "repo_url": "https://github.com/mainplane-ai/mainplane",
+    "release_url": "https://github.com/mainplane-ai/mainplane/releases/tag/v0.6.9",
+    "topics": [
+      "agent-harness",
+      "agent-orchestration",
+      "agentic-ai",
+      "ai-agent",
+      "ai-agents",
+      "browser-automation",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "codex",
+      "computer-use",
+      "developer-tools",
+      "golang",
+      "homelab",
+      "llm",
+      "local-first",
+      "multi-agent",
+      "open-source",
+      "opencode",
+      "self-hosted"
+    ],
+    "category": "Developer",
+    "score": 69.864,
+    "trends": [],
+    "selected_date": "2026-12-14",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/mainplane-ai/mainplane/main/pkg/web/pwa/icon-512.png",
+    "copy": {
+      "en": {
+        "title": "mainplane Download & Desktop Guide | NEXDO",
+        "meta_description": "Download mainplane, an open-source AI agent harness and multi-machine workspace. Orchestrate bots using your own subscriptions and local machines.",
+        "keyword": "mainplane desktop guide",
+        "summary": "Mainplane is an open-source AI agent harness and multi-machine workspace designed to orchestrate bots using your own subscriptions. Users can bring their own Claude, Codex, or OpenCode Go subscriptions to run bots across local and remote machines. The platform enables messaging via terminal, browser, or mobile devices with synchronized states.",
+        "benefits": "Organize work into projects where a main bot maintains a dashboard and notifies you when needed. Hand off entire projects to an orchestrator bot that splits work and manages subagents.",
+        "install": "To install on Windows, run the official PowerShell script provided in the publisher repository. Alternatively, visit the official GitHub release page to access specific binary assets.",
+        "limitations": "Requires your own AI service subscriptions and compatible hardware machines to operate the agent harness."
+      },
+      "fr": {
+        "title": "Télécharger mainplane et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez mainplane, un harness d'agents IA open-source. Orchestrez des bots sur vos propres machines avec vos abonnements.",
+        "keyword": "guide bureau mainplane",
+        "summary": "Mainplane est un espace de travail multi-machines et un harness d'agents IA open-source permettant d'orchestrer des bots avec vos propres abonnements. Vous pouvez utiliser vos propres abonnements Claude, Codex ou OpenCode Go pour exécuter des bots sur vos appareils. La plateforme permet d'interagir via le terminal, un navigateur ou un téléphone portable avec une synchronisation complète.",
+        "benefits": "Organisez votre travail en projets gérés par un bot principal qui maintient un tableau de bord. Déléguez des projets entiers à un bot orchestrateur qui répartit les tâches entre sous-agents.",
+        "install": "Pour installer sur Windows, exécutez le script PowerShell officiel indiqué dans le dépôt de l'éditeur. Vous pouvez également récupérer les binaires directement depuis la page des versions officielles sur GitHub.",
+        "limitations": "Nécessite vos propres abonnements de services IA et des machines compatibles pour faire fonctionner les agents."
+      },
+      "ar": {
+        "title": "تحميل برنامج mainplane ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل mainplane، وهو نظام وكلاء ذكاء اصطناعي مفتوح المصدر. قم بتوجيه الروبوتات باستخدام اشتراكاتك وأجهزتك الخاصة.",
+        "keyword": "تحميل mainplane",
+        "summary": "Mainplane هو عبارة عن نظام لتوجيه وكلاء الذكاء الاصطناعي ومساحة عمل متعددة الأجهزة مفتوحة المصدر تتيح تنظيم الروبوتات باستخدام اشتراكاتك الخاصة. يمكنك جلب اشتراكات Claude أو Codex أو OpenCode Go الخاصة بك لتشغيل الروبوتات عبر الأجهزة المحلية والخارجية. تتيح المنصة إمكانية التواصل مع الروبوتات عبر الطرفية أو المتصفح أو الأجهزة المحمولة مع مزامنة كاملة.",
+        "benefits": "تنظيم العمل في مشاريع حيث يحتفظ روبوت رئيسي لوحة تحكم ويرسل إشعارات عند الحاجة. تسليم مشروع كامل إلى روبوت موجه يقوم بتقسيم العمل وإدارة الوكلاء الفرعيين لإنجازه.",
+        "install": "للتثبيت على نظام ويندوز، قم بتشغيل سكريبت باورشل الرسمي المتوفر في مستودع الناشر. بدلاً من ذلك، يمكن الوصول إلى ملفات الثنائيات المحددة عبر صفحة الإصدارات الرسمية على جيت هب.",
+        "limitations": "يتطلب وجود اشتراكات خاصة بخدمات الذكاء الاصطناعي وأجهزة متوافقة لتشغيل الوكلاء."
+      }
+    }
   }
 ]

@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138269,
+      "stars": 138268,
       "last_release": "2026-12-12T21:59:07Z",
       "last_push": "2026-12-13T19:28:18Z",
       "license": "Apache-2.0",
@@ -607,7 +607,37 @@
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/mainplane-ai/mainplane/main/pkg/web/pwa/icon-512.png",
+      "copy": {
+        "en": {
+          "title": "mainplane Download & Desktop Guide | NEXDO",
+          "meta_description": "Download mainplane, an open-source AI agent harness and multi-machine workspace. Orchestrate bots using your own subscriptions and local machines.",
+          "keyword": "mainplane desktop guide",
+          "summary": "Mainplane is an open-source AI agent harness and multi-machine workspace designed to orchestrate bots using your own subscriptions. Users can bring their own Claude, Codex, or OpenCode Go subscriptions to run bots across local and remote machines. The platform enables messaging via terminal, browser, or mobile devices with synchronized states.",
+          "benefits": "Organize work into projects where a main bot maintains a dashboard and notifies you when needed. Hand off entire projects to an orchestrator bot that splits work and manages subagents.",
+          "install": "To install on Windows, run the official PowerShell script provided in the publisher repository. Alternatively, visit the official GitHub release page to access specific binary assets.",
+          "limitations": "Requires your own AI service subscriptions and compatible hardware machines to operate the agent harness."
+        },
+        "fr": {
+          "title": "Télécharger mainplane et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez mainplane, un harness d'agents IA open-source. Orchestrez des bots sur vos propres machines avec vos abonnements.",
+          "keyword": "guide bureau mainplane",
+          "summary": "Mainplane est un espace de travail multi-machines et un harness d'agents IA open-source permettant d'orchestrer des bots avec vos propres abonnements. Vous pouvez utiliser vos propres abonnements Claude, Codex ou OpenCode Go pour exécuter des bots sur vos appareils. La plateforme permet d'interagir via le terminal, un navigateur ou un téléphone portable avec une synchronisation complète.",
+          "benefits": "Organisez votre travail en projets gérés par un bot principal qui maintient un tableau de bord. Déléguez des projets entiers à un bot orchestrateur qui répartit les tâches entre sous-agents.",
+          "install": "Pour installer sur Windows, exécutez le script PowerShell officiel indiqué dans le dépôt de l'éditeur. Vous pouvez également récupérer les binaires directement depuis la page des versions officielles sur GitHub.",
+          "limitations": "Nécessite vos propres abonnements de services IA et des machines compatibles pour faire fonctionner les agents."
+        },
+        "ar": {
+          "title": "تحميل برنامج mainplane ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل mainplane، وهو نظام وكلاء ذكاء اصطناعي مفتوح المصدر. قم بتوجيه الروبوتات باستخدام اشتراكاتك وأجهزتك الخاصة.",
+          "keyword": "تحميل mainplane",
+          "summary": "Mainplane هو عبارة عن نظام لتوجيه وكلاء الذكاء الاصطناعي ومساحة عمل متعددة الأجهزة مفتوحة المصدر تتيح تنظيم الروبوتات باستخدام اشتراكاتك الخاصة. يمكنك جلب اشتراكات Claude أو Codex أو OpenCode Go الخاصة بك لتشغيل الروبوتات عبر الأجهزة المحلية والخارجية. تتيح المنصة إمكانية التواصل مع الروبوتات عبر الطرفية أو المتصفح أو الأجهزة المحمولة مع مزامنة كاملة.",
+          "benefits": "تنظيم العمل في مشاريع حيث يحتفظ روبوت رئيسي لوحة تحكم ويرسل إشعارات عند الحاجة. تسليم مشروع كامل إلى روبوت موجه يقوم بتقسيم العمل وإدارة الوكلاء الفرعيين لإنجازه.",
+          "install": "للتثبيت على نظام ويندوز، قم بتشغيل سكريبت باورشل الرسمي المتوفر في مستودع الناشر. بدلاً من ذلك، يمكن الوصول إلى ملفات الثنائيات المحددة عبر صفحة الإصدارات الرسمية على جيت هب.",
+          "limitations": "يتطلب وجود اشتراكات خاصة بخدمات الذكاء الاصطناعي وأجهزة متوافقة لتشغيل الوكلاء."
+        }
+      }
     },
     {
       "id": "bancika/diy-layout-creator",
@@ -995,7 +1025,7 @@
       "slug": "openxplorer",
       "name": "openxplorer",
       "description": "Windows File Explorer-inspired file manager for Linux, plus its companion website. AGPL-3.0-only.",
-      "stars": 355,
+      "stars": 356,
       "last_release": "2026-12-12T06:50:41Z",
       "last_push": "2026-12-12T17:14:11Z",
       "license": "AGPL-3.0",
@@ -1015,7 +1045,7 @@
         "zorin-os"
       ],
       "category": "Utilities",
-      "score": 66.053,
+      "score": 66.067,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -1302,7 +1332,7 @@
       "slug": "activitywatch",
       "name": "activitywatch",
       "description": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
-      "stars": 20067,
+      "stars": 20069,
       "last_release": "2026-11-15T18:37:58Z",
       "last_push": "2026-12-11T15:32:07Z",
       "license": "MPL-2.0",
@@ -2285,7 +2315,7 @@
       "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
       "stars": 12095,
       "last_release": "2026-11-08T02:28:10Z",
-      "last_push": "2026-12-13T23:57:14Z",
+      "last_push": "2026-12-14T00:39:00Z",
       "license": "MIT",
       "assets": [
         "CodeBurn-0.9.28-arm64.dmg",
@@ -3679,7 +3709,8 @@
   ],
   "published": [
     "patina",
-    "wallpapermachine"
+    "wallpapermachine",
+    "mainplane"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -3702,7 +3733,8 @@
     "rtk": "No verified app logo in publisher README or repository",
     "doublecmd": "No verified app logo in publisher README or repository",
     "gortex": "No verified app logo in publisher README or repository",
-    "macpacker": "No verified app logo in publisher README or repository"
+    "macpacker": "No verified app logo in publisher README or repository",
+    "yapa-2": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "rclone": 1,
@@ -3727,7 +3759,9 @@
     "doublecmd": 1,
     "gortex": 1,
     "macpacker": 1,
-    "wallpapermachine": 1
+    "wallpapermachine": 1,
+    "yapa-2": 1,
+    "mainplane": 1
   },
   "target_per_category": 10,
   "available_by_category": {
