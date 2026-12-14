@@ -45152,5 +45152,74 @@
         "limitations": "يتطلب إدارة عملاء الذكاء الاصطناعي المتصلين المتعددين وإعدادات الربط المحلية الخاصة بهم. يعتمد على بيئات التنفيذ المحلية وتكوينات الإعداد المناسبة للتكامل."
       }
     }
+  },
+  {
+    "id": "octasoft-ltd/wsl-ui",
+    "slug": "wsl-ui",
+    "name": "wsl-ui",
+    "description": "WSL2 Manager desktop application built with Tauri, Vite, React, and TypeScript",
+    "stars": 467,
+    "last_release": "2026-10-13T14:25:32Z",
+    "last_push": "2026-12-14T09:28:21Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "WSL.UI_0.21.0.0_arm64.msix",
+      "WSL.UI_0.21.0.0_arm64_store.msix",
+      "WSL.UI_0.21.0.0_x64.msix",
+      "WSL.UI_0.21.0.0_x64_store.msix",
+      "WSL.UI_0.21.0_arm64-setup.exe",
+      "WSL.UI_0.21.0_arm64_en-US.msi",
+      "WSL.UI_0.21.0_arm64_portable.exe",
+      "WSL.UI_0.21.0_x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/octasoft-ltd/wsl-ui",
+    "release_url": "https://github.com/octasoft-ltd/wsl-ui/releases/tag/v0.21.0",
+    "topics": [
+      "desktop-app",
+      "react",
+      "rust",
+      "tauri",
+      "typescript",
+      "vite",
+      "windows",
+      "wsl",
+      "wsl2"
+    ],
+    "category": "Utilities",
+    "score": 33.232,
+    "trends": [],
+    "selected_date": "2026-12-14",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/octasoft-ltd/wsl-ui/main/public/logo.svg",
+    "copy": {
+      "en": {
+        "title": "wsl-ui Download & Desktop Guide | NEXDO",
+        "meta_description": "Download wsl-ui, a lightweight desktop manager for Windows Subsystem for Linux distributions. Review features, open-source GPL-3.0 license, and install steps.",
+        "keyword": "wsl-ui desktop manager",
+        "summary": "wsl-ui is a lightweight desktop utility designed to manage Windows Subsystem for Linux distributions from a unified interface. Built using Tauri and React, it provides a dashboard to monitor real-time resource utilization such as CPU, memory, and disk usage. Users can perform quick actions like opening terminals, launching file explorers, managing settings, and executing backups.",
+        "benefits": "Includes a visual interface for editing WSL configuration files and supports custom commands with variable substitution. Offers multiple themes and system tray integration for quick access.",
+        "install": "Download the latest installer or package directly from the official GitHub releases page. Alternatively, install the application via the Microsoft Store.",
+        "limitations": "Installing signed MSIX packages outside the Microsoft Store requires a one-time certificate trust step. Unsigned packages ending in store.msix are intended exclusively for Store submission."
+      },
+      "fr": {
+        "title": "wsl-ui Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez wsl-ui, un gestionnaire de bureau léger pour les distributions WSL. Consultez les fonctionnalités, la licence GPL-3.0 et les étapes d'installation.",
+        "keyword": "gestionnaire wsl-ui bureau",
+        "summary": "wsl-ui est une application de bureau légère conçue pour gérer les distributions du sous-système Windows pour Linux. Développée avec Tauri et React, elle intègre un tableau de bord affichant en temps réel l'utilisation du processeur, de la mémoire et du disque. Elle permet également d'effectuer des sauvegardes, des restaurations et de configurer des actions personnalisées.",
+        "benefits": "Permet de modifier visuellement les fichiers de configuration wsl.conf et .wslconfig depuis une interface dédiée. Propose dix-sept thèmes différents et une minoterie avec accès rapide via la barre d'état système.",
+        "install": "Téléchargez le programme d'installation depuis la page officielle des versions sur GitHub. Vous pouvez également obtenir l'application directement par le biais du Microsoft Store.",
+        "limitations": "L'installation de paquets MSIX signés en dehors du Microsoft Store nécessite une étape unique d'approbation de certificat. Les paquets non signés se terminant par store.msix sont réservés à la soumission sur le Store."
+      },
+      "ar": {
+        "title": "تحميل wsl-ui ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل wsl-ui، وهو تطبيق سطح مكتب خفيف الوزن لإدارة توزيعات نظام فرعي لـ Windows لنظام Linux. مراجعة الميزات وخطوات التثبيت برخصة GPL-3.0.",
+        "keyword": "wsl-ui مدير سطح المكتب",
+        "summary": "تطبيق wsl-ui هو أداة سطح مكتب خفيفة الوزن مصممة لإدارة توزيعات نظام التشغيل الفرعي Windows Subsystem for Linux من واجهة موحدة. يوفر لوحة معلومات لمراقبة استهلاك الموارد في الوقت الفعلي مثل وحدة المعالجة المركزية والذاكرة ومساحة القرص. كما يدعم إجراء النسخ الاحتياطي والاستعادة والتحكم في الإعدادات الرسومية بسهولة.",
+        "benefits": "يتيح تحرير ملفات التكوين بصرياً ويقدم إجراءات مخصصة مع دعم استبدال المتغيرات. يدعم عدة سمات مختلفة وتصغير التطبيق إلى علبة النظام لسرعة الوصول.",
+        "install": "قم بتنزيل أحدث مثبت أو حزمة مباشرة من صفحة الإصدارات الرسمية على GitHub. بدلاً من ذلك، يمكن تثبيت التطبيق عبر متجر Microsoft.",
+        "limitations": "يتطلب تثبيت حزم MSIX الموقعّة خارج متجر Microsoft إجراء خطوة لمرة واحدة للوثوق بالشهادة. الحزم غير الموقعّة التي تنتهي بـ store.msix مخصصة حصرياً لمتجر التطبيقات."
+      }
+    }
   }
 ]

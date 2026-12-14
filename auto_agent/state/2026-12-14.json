@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138395,
+      "stars": 138398,
       "last_release": "2026-12-12T21:59:07Z",
-      "last_push": "2026-12-14T09:17:43Z",
+      "last_push": "2026-12-14T10:30:12Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -29,7 +29,7 @@
       "release_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
       "topics": [],
       "category": "Developer",
-      "score": 98.993,
+      "score": 98.994,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "Homebrew Casks",
@@ -40,7 +40,7 @@
       "slug": "rclone",
       "name": "rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 61754,
+      "stars": 61755,
       "last_release": "2026-12-09T20:24:19Z",
       "last_push": "2026-12-11T11:32:58Z",
       "license": "MIT",
@@ -90,7 +90,7 @@
       "slug": "vnote",
       "name": "vnote",
       "description": "A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, and plain text.",
-      "stars": 13101,
+      "stars": 13102,
       "last_release": "2026-12-13T14:24:29Z",
       "last_push": "2026-12-14T09:58:47Z",
       "license": "LGPL-3.0",
@@ -278,9 +278,9 @@
       "slug": "gortex",
       "name": "gortex",
       "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
-      "stars": 2929,
+      "stars": 2931,
       "last_release": "2026-12-09T00:48:08Z",
-      "last_push": "2026-12-14T06:15:44Z",
+      "last_push": "2026-12-14T10:17:22Z",
       "license": "Apache-2.0",
       "assets": [
         "gortex_linux_amd64.deb",
@@ -309,7 +309,7 @@
         "tokens"
       ],
       "category": "Developer",
-      "score": 74.101,
+      "score": 74.104,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -1140,9 +1140,9 @@
       "id": "choco:avastfreeantivirus",
       "slug": "avast-free-antivirus-install",
       "name": "Avast Free Antivirus (Install)",
-      "description": "Free antivirus software from Avast.\n\n## Notes\n\n- The software and package do not support Server operating systems.\n- The vendor releases one installer and if they update it, the checksum changes and it then becomes invalid for any existing packages. Until the next version is released, please use the",
+      "description": "Free antivirus software from Avast.\n\n**NOTE:** This package can take upwards of 10 minutes to complete the install (depending on your computer specs and internet bandwidth).\n**NOTE:** The uninstall for this package **is not silent**.\n\n**NOTE**: This is an automatically updated package. If you find i",
       "stars": 0,
-      "last_release": "2025-08-20",
+      "last_release": "2021-07-28",
       "last_push": "",
       "license": "https://www.avast.com/eula-avast-consumer-products",
       "assets": [
@@ -1160,7 +1160,7 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://cdn.jsdelivr.net/gh/pauby/ChocoPackages@6cf2f9f5/icons/avastfreeantivirus.png",
-      "source_readme": "Free antivirus software from Avast.\n\n## Notes\n\n- The software and package do not support Server operating systems.\n- The vendor releases one installer and if they update it, the checksum changes and it then becomes invalid for any existing packages. Until the next version is released, please use the `--ignore-checksums` switch with Chocolatey CLI.\n- This package can take upwards of 10 minutes to complete the install (depending on your computer specs, internet bandwidth etc.).\n- The uninstall for this package **is not silent**.\n- This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly."
+      "source_readme": "Free antivirus software from Avast.\n\n**NOTE:** This package can take upwards of 10 minutes to complete the install (depending on your computer specs and internet bandwidth).\n**NOTE:** The uninstall for this package **is not silent**.\n\n**NOTE**: This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly."
     },
     {
       "id": "ancwrd1/snx-rs",
@@ -2691,9 +2691,9 @@
       "slug": "codeburn",
       "name": "codeburn",
       "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
-      "stars": 12097,
+      "stars": 12101,
       "last_release": "2026-11-08T02:28:10Z",
-      "last_push": "2026-12-14T04:15:57Z",
+      "last_push": "2026-12-14T09:59:19Z",
       "license": "MIT",
       "assets": [
         "CodeBurn-0.9.28-arm64.dmg",
@@ -2720,7 +2720,7 @@
         "web-dashboard"
       ],
       "category": "Developer",
-      "score": 51.492,
+      "score": 51.494,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -2731,7 +2731,7 @@
       "slug": "munder-difflin",
       "name": "munder-difflin",
       "description": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
-      "stars": 10603,
+      "stars": 10605,
       "last_release": "2026-10-01T21:00:56Z",
       "last_push": "2026-12-14T05:33:37Z",
       "license": "MIT",
@@ -2766,7 +2766,7 @@
         "self-hosted"
       ],
       "category": "Developer",
-      "score": 50.805,
+      "score": 50.806,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -5225,6 +5225,75 @@
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
       "default_branch": "develop"
+    },
+    {
+      "id": "octasoft-ltd/wsl-ui",
+      "slug": "wsl-ui",
+      "name": "wsl-ui",
+      "description": "WSL2 Manager desktop application built with Tauri, Vite, React, and TypeScript",
+      "stars": 467,
+      "last_release": "2026-10-13T14:25:32Z",
+      "last_push": "2026-12-14T09:28:21Z",
+      "license": "GPL-3.0",
+      "assets": [
+        "WSL.UI_0.21.0.0_arm64.msix",
+        "WSL.UI_0.21.0.0_arm64_store.msix",
+        "WSL.UI_0.21.0.0_x64.msix",
+        "WSL.UI_0.21.0.0_x64_store.msix",
+        "WSL.UI_0.21.0_arm64-setup.exe",
+        "WSL.UI_0.21.0_arm64_en-US.msi",
+        "WSL.UI_0.21.0_arm64_portable.exe",
+        "WSL.UI_0.21.0_x64-setup.exe"
+      ],
+      "repo_url": "https://github.com/octasoft-ltd/wsl-ui",
+      "release_url": "https://github.com/octasoft-ltd/wsl-ui/releases/tag/v0.21.0",
+      "topics": [
+        "desktop-app",
+        "react",
+        "rust",
+        "tauri",
+        "typescript",
+        "vite",
+        "windows",
+        "wsl",
+        "wsl2"
+      ],
+      "category": "Utilities",
+      "score": 33.232,
+      "trends": [],
+      "selected_date": "2026-12-14",
+      "discovery_source": "GitHub",
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/octasoft-ltd/wsl-ui/main/public/logo.svg",
+      "copy": {
+        "en": {
+          "title": "wsl-ui Download & Desktop Guide | NEXDO",
+          "meta_description": "Download wsl-ui, a lightweight desktop manager for Windows Subsystem for Linux distributions. Review features, open-source GPL-3.0 license, and install steps.",
+          "keyword": "wsl-ui desktop manager",
+          "summary": "wsl-ui is a lightweight desktop utility designed to manage Windows Subsystem for Linux distributions from a unified interface. Built using Tauri and React, it provides a dashboard to monitor real-time resource utilization such as CPU, memory, and disk usage. Users can perform quick actions like opening terminals, launching file explorers, managing settings, and executing backups.",
+          "benefits": "Includes a visual interface for editing WSL configuration files and supports custom commands with variable substitution. Offers multiple themes and system tray integration for quick access.",
+          "install": "Download the latest installer or package directly from the official GitHub releases page. Alternatively, install the application via the Microsoft Store.",
+          "limitations": "Installing signed MSIX packages outside the Microsoft Store requires a one-time certificate trust step. Unsigned packages ending in store.msix are intended exclusively for Store submission."
+        },
+        "fr": {
+          "title": "wsl-ui Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez wsl-ui, un gestionnaire de bureau léger pour les distributions WSL. Consultez les fonctionnalités, la licence GPL-3.0 et les étapes d'installation.",
+          "keyword": "gestionnaire wsl-ui bureau",
+          "summary": "wsl-ui est une application de bureau légère conçue pour gérer les distributions du sous-système Windows pour Linux. Développée avec Tauri et React, elle intègre un tableau de bord affichant en temps réel l'utilisation du processeur, de la mémoire et du disque. Elle permet également d'effectuer des sauvegardes, des restaurations et de configurer des actions personnalisées.",
+          "benefits": "Permet de modifier visuellement les fichiers de configuration wsl.conf et .wslconfig depuis une interface dédiée. Propose dix-sept thèmes différents et une minoterie avec accès rapide via la barre d'état système.",
+          "install": "Téléchargez le programme d'installation depuis la page officielle des versions sur GitHub. Vous pouvez également obtenir l'application directement par le biais du Microsoft Store.",
+          "limitations": "L'installation de paquets MSIX signés en dehors du Microsoft Store nécessite une étape unique d'approbation de certificat. Les paquets non signés se terminant par store.msix sont réservés à la soumission sur le Store."
+        },
+        "ar": {
+          "title": "تحميل wsl-ui ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل wsl-ui، وهو تطبيق سطح مكتب خفيف الوزن لإدارة توزيعات نظام فرعي لـ Windows لنظام Linux. مراجعة الميزات وخطوات التثبيت برخصة GPL-3.0.",
+          "keyword": "wsl-ui مدير سطح المكتب",
+          "summary": "تطبيق wsl-ui هو أداة سطح مكتب خفيفة الوزن مصممة لإدارة توزيعات نظام التشغيل الفرعي Windows Subsystem for Linux من واجهة موحدة. يوفر لوحة معلومات لمراقبة استهلاك الموارد في الوقت الفعلي مثل وحدة المعالجة المركزية والذاكرة ومساحة القرص. كما يدعم إجراء النسخ الاحتياطي والاستعادة والتحكم في الإعدادات الرسومية بسهولة.",
+          "benefits": "يتيح تحرير ملفات التكوين بصرياً ويقدم إجراءات مخصصة مع دعم استبدال المتغيرات. يدعم عدة سمات مختلفة وتصغير التطبيق إلى علبة النظام لسرعة الوصول.",
+          "install": "قم بتنزيل أحدث مثبت أو حزمة مباشرة من صفحة الإصدارات الرسمية على GitHub. بدلاً من ذلك، يمكن تثبيت التطبيق عبر متجر Microsoft.",
+          "limitations": "يتطلب تثبيت حزم MSIX الموقعّة خارج متجر Microsoft إجراء خطوة لمرة واحدة للوثوق بالشهادة. الحزم غير الموقعّة التي تنتهي بـ store.msix مخصصة حصرياً لمتجر التطبيقات."
+        }
+      }
     }
   ],
   "published": [
@@ -5250,7 +5319,8 @@
     "godot-engine",
     "abacusai-bot",
     "dev-proxy",
-    "hivedock"
+    "hivedock",
+    "wsl-ui"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -5359,14 +5429,15 @@
     "witr": 1,
     "pdd": 1,
     "dev-proxy": 1,
-    "hivedock": 1
+    "hivedock": 1,
+    "wsl-ui": 1
   },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 9,
     "Productivity": 24,
     "Creative": 41,
-    "Utilities": 10,
+    "Utilities": 11,
     "Developer": 57
   }
 }
