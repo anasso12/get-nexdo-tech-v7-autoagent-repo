@@ -104,7 +104,7 @@ jobs:
           git add auto_agent/state/d1-sync-checkpoint.json auto_agent/state/d1-sync-status.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -m "auto: sync blog batch to D1 [skip ci]"
-            git pull --rebase origin "$GITHUB_REF_NAME"
+            git pull --rebase --autostash origin "$GITHUB_REF_NAME"
             git push origin "HEAD:$GITHUB_REF_NAME"
           fi
       - name: Verify live article links
