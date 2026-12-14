@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138394,
+      "stars": 138395,
       "last_release": "2026-12-12T21:59:07Z",
       "last_push": "2026-12-14T09:17:43Z",
       "license": "Apache-2.0",
@@ -40,7 +40,7 @@
       "slug": "rclone",
       "name": "rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 61753,
+      "stars": 61754,
       "last_release": "2026-12-09T20:24:19Z",
       "last_push": "2026-12-11T11:32:58Z",
       "license": "MIT",
@@ -124,7 +124,7 @@
       "slug": "officecli",
       "name": "OfficeCLI",
       "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
-      "stars": 34034,
+      "stars": 34035,
       "last_release": "2026-12-07T08:00:12Z",
       "last_push": "2026-12-08T08:29:42Z",
       "license": "Apache-2.0",
@@ -451,7 +451,7 @@
         "time-management"
       ],
       "category": "Productivity",
-      "score": 71.607,
+      "score": 70.407,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub Productivity",
@@ -666,9 +666,9 @@
       "slug": "neomacs",
       "name": "neomacs",
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
-      "stars": 1945,
+      "stars": 1946,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-14T09:11:05Z",
+      "last_push": "2026-12-14T10:08:47Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -698,7 +698,7 @@
         "winit"
       ],
       "category": "Creative",
-      "score": 69.567,
+      "score": 69.57,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub Productivity",
@@ -1362,7 +1362,7 @@
       "slug": "activitywatch",
       "name": "activitywatch",
       "description": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
-      "stars": 20073,
+      "stars": 20072,
       "last_release": "2026-11-15T18:37:58Z",
       "last_push": "2026-12-11T15:32:07Z",
       "license": "MPL-2.0",
@@ -2731,7 +2731,7 @@
       "slug": "munder-difflin",
       "name": "munder-difflin",
       "description": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
-      "stars": 10602,
+      "stars": 10603,
       "last_release": "2026-10-01T21:00:56Z",
       "last_push": "2026-12-14T05:33:37Z",
       "license": "MIT",
@@ -5087,7 +5087,37 @@
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Zafer-Liu/hivedock/main/Logo/Banner.png",
+      "copy": {
+        "en": {
+          "title": "hivedock Download & Desktop Guide | NEXDO",
+          "meta_description": "Download hivedock to sync memory, skills, and MCP configurations across multiple local AI coding agents using a unified desktop application interface.",
+          "keyword": "hivedock desktop app",
+          "summary": "hivedock is a local-first desktop application built for developers utilizing multiple AI coding agents simultaneously. It provides a shared brain and loadout by synchronizing memory, skills, and Model Context Protocol configurations across 11 or more different clients. The software features event-driven memory topologies, a skill library with content-hash drift detection, and a unified MCP center to manage development tools locally.",
+          "benefits": "Enables synchronized memory and skill sharing across multiple AI clients without manual configuration copying. Includes local developer utilities such as token usage analytics, a port killer, and AES-256-GCM encrypted cloud memory sync.",
+          "install": "Obtain the official installer assets from the verified GitHub repository releases page at https://github.com/Zafer-Liu/hivedock/releases/tag/v2.1.2. Select the appropriate package for your operating system such as the setup executable, AppImage, deb, or dmg files.",
+          "limitations": "Requires managing multiple connected AI clients and their corresponding local hooks. Relies on local execution environments and specific configuration setups for proper tool integration."
+        },
+        "fr": {
+          "title": "hivedock Guide de Téléchargement et Bureau | NEXDO",
+          "meta_description": "Téléchargez hivedock pour synchroniser la mémoire, les compétences et les configurations MCP entre plusieurs agents de codage IA locaux.",
+          "keyword": "application de bureau hivedock",
+          "summary": "hivedock est une application de bureau locale conçue pour les développeurs utilisant simultanément plusieurs agents de codage IA. Elle centralise la gestion de la mémoire, des compétences et des configurations du protocole de contexte de modèle sur plus de 11 clients. Le logiciel propose des topologies de mémoire événementielles, une bibliothèque de compétences avec détection de dérive et un centre MCP unifié.",
+          "benefits": "Permet le partage synchronisé de la mémoire et des compétences entre plusieurs clients IA sans duplication manuelle. Intègre des utilitaires de développement locaux incluant des analyses d'utilisation des jetons et un gestionnaire de ports.",
+          "install": "Récupérez les fichiers d'installation officiels depuis la page des versions du dépôt GitHub vérifié à l'adresse https://github.com/Zafer-Liu/hivedock/releases/tag/v2.1.2. Sélectionnez le paquet adapté à votre système d'exploitation parmi les formats exécutable, AppImage, deb ou dmg.",
+          "limitations": "Nécessite la gestion de plusieurs clients IA connectés et de leurs hooks locaux associés. Dépend d'environnements d'exécution locaux et de configurations spécifiques."
+        },
+        "ar": {
+          "title": "تنزيل تطبيق hivedock ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق hivedock لمزامنة الذاكرة والمهارات وإعدادات بروتوكول سياق النموذج عبر وكلاء ترميز الذكاء الاصطناعي المحليين المتعددين.",
+          "keyword": "تطبيق سطح المكتب hivedock",
+          "summary": "تطبيق hivedock هو برنامج مكتبي يعمل محلياً ومصمم للمطورين الذين يستخدمون وكلاء ترميز ذكاء اصطناعي متعددين في نفس الوقت. يوفر واجهة موحدة لمزامنة الذاكرة والمهارات وإعدادات بروتوكول سياق النموذج عبر أكثر من 11 عميلاً مختلفاً. يتضمن البرنامج هياكل ذاكرة تعتمد على الأحداث ومكتبة مهارات مركزية لإدارة الأدوات محلياً.",
+          "benefits": "يتيح مشاركة الذاكرة والمهارات المتزامنة عبر عملاء ذكاء اصطناعي متعددين بدون نسخ يدوي للإعدادات. يتضمن أدوات مساعدة للمطورين محلياً مثل تحليل استخدام الرموز وأداة إنهاء المنافذ.",
+          "install": "احصل على حزم التثبيت الرسمية من صفحة الإصدارات في مستودع جيثب المُحقق منه عبر الرابط https://github.com/Zafer-Liu/hivedock/releases/tag/v2.1.2. اختر الحزمة المناسبة لنظام تشغيلك من ملفات التثبيت أو الحزم المتاحة.",
+          "limitations": "يتطلب إدارة عملاء الذكاء الاصطناعي المتصلين المتعددين وإعدادات الربط المحلية الخاصة بهم. يعتمد على بيئات التنفيذ المحلية وتكوينات الإعداد المناسبة للتكامل."
+        }
+      }
     },
     {
       "id": "ai.jan.Jan",
@@ -5161,6 +5191,40 @@
       "selected_date": "2026-12-14",
       "discovery_source": "Homebrew Casks",
       "default_branch": "master"
+    },
+    {
+      "id": "mexirica/aptui",
+      "slug": "aptui",
+      "name": "aptui",
+      "description": "TUI package manager for APT-based Linux distributions",
+      "stars": 451,
+      "last_release": "2026-11-25T18:21:01Z",
+      "last_push": "2026-12-14T09:08:58Z",
+      "license": "MIT",
+      "assets": [
+        "aptui_1.0.0_linux_amd64.deb",
+        "aptui_1.0.0_linux_arm64.deb"
+      ],
+      "repo_url": "https://github.com/mexirica/aptui",
+      "release_url": "https://github.com/mexirica/aptui/releases/tag/v1.0.0",
+      "topics": [
+        "apt",
+        "debian",
+        "go",
+        "golang",
+        "linux",
+        "linux-mint",
+        "popos",
+        "terminal",
+        "tui",
+        "ubuntu"
+      ],
+      "category": "Developer",
+      "score": 46.25,
+      "trends": [],
+      "selected_date": "2026-12-14",
+      "discovery_source": "GitHub",
+      "default_branch": "develop"
     }
   ],
   "published": [
@@ -5185,7 +5249,8 @@
     "podman-desktop",
     "godot-engine",
     "abacusai-bot",
-    "dev-proxy"
+    "dev-proxy",
+    "hivedock"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -5293,7 +5358,8 @@
     "abacusai-bot": 1,
     "witr": 1,
     "pdd": 1,
-    "dev-proxy": 1
+    "dev-proxy": 1,
+    "hivedock": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -5301,6 +5367,6 @@
     "Productivity": 24,
     "Creative": 41,
     "Utilities": 10,
-    "Developer": 56
+    "Developer": 57
   }
 }
