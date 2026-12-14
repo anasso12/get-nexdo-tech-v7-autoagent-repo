@@ -18,7 +18,30 @@
       "category": "MCP server",
       "kind": "mcp",
       "discovered_at": "2026-12-14",
-      "score": 90
+      "score": 90,
+      "copy": {
+        "en": {
+          "title": "com.globaldatabase/mcp",
+          "meta_description": "Access company data from over 400 official registries including profiles, financials, and KYB checks via the global database MCP server setup.",
+          "summary": "This Model Context Protocol server connects environments to official company data from over 400 global registries. It enables retrieval of profiles, financials, ownership details, directors, and KYB checks.",
+          "why": "It allows compatible client applications to query structured business intelligence directly from official sources. This streamlines compliance workflows and organizational research within supported setups.",
+          "caution": "Platform compatibility depends on your specific Model Context Protocol setup and integration requirements, and access may require valid credentials or account subscriptions."
+        },
+        "fr": {
+          "title": "com.globaldatabase/mcp",
+          "meta_description": "Accédez aux données d'entreprises de plus de 400 registres officiels, incluant profils, finances et vérifications KYB via le serveur MCP.",
+          "summary": "Ce serveur Model Context Protocol connecte vos environnements aux données officielles de plus de 400 registres mondiaux. Il permet de récupérer des profils, des données financières, des informations sur la direction et des contrôles KYB.",
+          "why": "Il permet aux applications clientes compatibles d'interroger des informations commerciales structurées directement depuis des sources officielles. Cela simplifie les flux de travail de conformité et la recherche organisationnelle.",
+          "caution": "La compatibilité de la plateforme dépend de votre configuration Model Context Protocol spécifique et des exigences d'intégration, nécessitant potentiellement des identifiants valides."
+        },
+        "ar": {
+          "title": "com.globaldatabase/mcp",
+          "meta_description": "الوصول إلى بيانات الشركات من أكثر من 400 سجل رسمي بما في ذلك الملفات الشخصية والمالية وع عمليات التحقق.",
+          "summary": "يوفر خادم بروتوكول سياق النموذج هذا اتصالاً ببيانات الشركات الرسمية من أكثر من 400 سجل عالمي. يتيح استرجاع الملفات الشخصية والبيانات المالية وهياكل الملكية وتفاصيل المديرين.",
+          "why": "يمكن التطبيقات المتوافقة من الاستعلام عن معلومات الأعمال المهيكلة مباشرة من المصادر الرسمية. يساعد ذلك في تبسيط سير عمل الامتثال والأبحاث التنظيمية ضمن الإعدادات المدعومة.",
+          "caution": "تعتمد توافقية المنصة على إعدادات بروتوكول سياق النموذج الخاصة بك ومتطلبات التكامل، وقد يتطلب الوصول بيانات اعتماد صالحة أو اشتراكات حساب."
+        }
+      }
     },
     {
       "id": "mcp-registry-dev.finatic/developer",
@@ -36,7 +59,30 @@
       "category": "MCP server",
       "kind": "mcp",
       "discovered_at": "2026-12-14",
-      "score": 90
+      "score": 90,
+      "copy": {
+        "en": {
+          "title": "dev.finatic/developer",
+          "meta_description": "Explore the dev.finatic/developer MCP server for documentation, API references, and broker data integration with AI agents.",
+          "summary": "dev.finatic/developer is an MCP server providing Finatic documentation, API references, and broker data. It is designed to assist AI agents built on the Finatic brokerage API.",
+          "why": "This tool helps developers connect AI agents directly to broker data and API references. It streamlines integration tasks by leveraging the official MCP registry resources.",
+          "caution": "Android compatibility and specific system requirements are not verified, and users must follow standard setup guidelines for MCP servers."
+        },
+        "fr": {
+          "title": "dev.finatic/developer",
+          "meta_description": "Découvrez le serveur MCP dev.finatic/developer pour la documentation, les références d'API et les données de courtage.",
+          "summary": "dev.finatic/developer est un serveur MCP qui fournit de la documentation, des références d'API et des données de courtage. Il est conçu pour assister les agents IA développés sur l'API de courtage Finatic.",
+          "why": "Cet outil aide les développeurs à connecter des agents IA directement aux données de courtage et aux références d'API. Il simplifie les tâches d'intégration en utilisant les ressources officielles du registre MCP.",
+          "caution": "La compatibilité Android et les exigences système spécifiques ne sont pas vérifiées, et les utilisateurs doivent suivre les directives de configuration standard pour les serveurs MCP."
+        },
+        "ar": {
+          "title": "dev.finatic/developer",
+          "meta_description": "استكشف خادم MCP لتطبيق dev.finatic/developer للحصول على التوثيق ومراجع واجهة برمجة التطبيقات.",
+          "summary": "تطبيق dev.finatic/developer هو خادم MCP يوفر وثائق Finatic ومراجع واجهة برمجة التطبيقات وبيانات الوساطة. تم تصميم الخادم لمساعدة وكلاء الذكاء الاصطناعي الذين يتم بناؤهم على واجهة برمجة تطبيقات الوساطة Finatic.",
+          "why": "يساعد هذا الخادم المطورين على ربط وكلاء الذكاء الاصطناعي مباشرة ببيانات الوساطة ومراجع واجهة برمجة التطبيقات. كما أنه يسهل مهام التكامل من خلال الاستفادة من موارد سجل MCP الرسمي.",
+          "caution": "توافق النظام ومتطلبات التشغيل المحددة غير مؤكدة، ويجب على المستخدمين اتباع إرشادات الإعداد القياسية لخوادم MCP."
+        }
+      }
     },
     {
       "id": "github-1119542383",
@@ -57,7 +103,30 @@
       "discovered_at": "2026-12-14",
       "kind": "mcp",
       "stars": 10549,
-      "score": 4.023252459633712
+      "score": 4.023252459633712,
+      "copy": {
+        "en": {
+          "title": "openshorts",
+          "meta_description": "Discover openshorts, an open-source AI clip generator for turning long videos into 9:16 shorts via Docker or cloud hosting.",
+          "summary": "Openshorts is an open-source tool designed to transform long videos into 9:16 vertical shorts using AI moment detection and face tracking. It includes subtitle and dubbing capabilities, and provides an MCP server and API for AI agents.",
+          "why": "It offers flexible deployment options, allowing users to self-host for free using Docker under the MIT license or opt for paid cloud GPU hosting. The inclusion of an MCP server and API makes it adaptable for integration with AI agent workflows.",
+          "caution": "Platform availability and setup requirements vary since it depends on self-hosting via Docker or utilizing a paid cloud service starting at $12 per month."
+        },
+        "fr": {
+          "title": "openshorts",
+          "meta_description": "Découvrez openshorts, un générateur de clips vidéo open-source avec IA pour créer des shorts 9:16 via Docker ou cloud.",
+          "summary": "Openshorts est un outil open-source conçu pour convertir de longues vidéos en clips verticaux 9:16 grâce à une détection de moments par IA et au suivi des visages. Il intègre des fonctions de sous-titrage, de doublage ainsi qu'un serveur MCP et une API pour les agents IA.",
+          "why": "Il offre des options de déploiement flexibles permettant l'auto-hébergement gratuit via Docker sous licence MIT ou l'utilisation d'un cloud payant. La présence d'un serveur MCP et d'une API facilite son intégration dans des flux de travail automatisés.",
+          "caution": "La configuration exacte et la compatibilité dépendent de votre choix entre l'auto-hébergement technique et l'abonnement cloud payant débutant à 12 $ par mois."
+        },
+        "ar": {
+          "title": "openshorts",
+          "meta_description": "تعرف على openshorts، أداة مفتوحة المصدر لإنشاء مقاطع فيديو قصيرة بنظام الذكاء الاصطناعي مع خيارات الاستضافة الذاتية.",
+          "summary": "يُعد openshorts أداة مفتوحة المصدر تهدف إلى تحويل مقاطع الفيديو الطويلة إلى مقاطع قصيرة عمودية بنسبة 9:16 باستخدام الذكاء الاصطناعي لاكتشاف اللحظات وتتبع الوجوه. يتضمن البرنامج ميزات الترجمة والدبلجة، بالإضافة إلى توفير خادم MCP واجهة برمجة تطبيقات لوكلاء الذكاء الاصطناعي.",
+          "why": "يوفر خيارات نشر مرنة تتيح للمستخدمين استضافته ذاتياً مجاناً باستخدام Docker بموجب ترخيص MIT أو الاعتماد على خدمة سحابية مدفوعة. كما يتيح خادم MCP المدمج إمكانية التكامل مع سير عمل وكلاء الذكاء الاصطناعي بسهولة نسبية.",
+          "caution": "تعتمد متطلبات التثبيت والتشغيل على إعدادات الاستضافة الذاتية عبر Docker أو الاشتراك في الخدمة السحابية المدفوعة التي تبدأ تكلفتها من 12 دولاراً شهرياً."
+        }
+      }
     },
     {
       "id": "github-116817549",
@@ -78,7 +147,30 @@
       "discovered_at": "2026-12-14",
       "kind": "mcp",
       "stars": 8058,
-      "score": 3.9062811557721533
+      "score": 3.9062811557721533,
+      "copy": {
+        "en": {
+          "title": "Webiny-js",
+          "meta_description": "Explore Webiny-js, an open-source, self-hosted CMS framework built for AWS serverless infrastructure and developer-focused workflows.",
+          "summary": "Webiny-js is an open-source content management system designed for deployment on AWS serverless architecture. It utilizes a TypeScript framework to provide developers with tools like GraphQL APIs and multi-tenancy support.",
+          "why": "It offers a self-hosted environment leveraging AWS services such as Lambda, DynamoDB, and S3 for scalable content management. The platform includes AI-assisted development capabilities via an MCP server integration.",
+          "caution": "Deployment requires significant AWS infrastructure knowledge and management; users should review permissions and potential cloud service costs before implementation."
+        },
+        "fr": {
+          "title": "Webiny-js",
+          "meta_description": "Découvrez Webiny-js, un framework CMS open-source auto-hébergé conçu pour l'infrastructure serverless AWS et les développeurs.",
+          "summary": "Webiny-js est un système de gestion de contenu open-source conçu pour être déployé sur l'architecture serverless d'AWS. Il utilise un framework TypeScript pour offrir aux développeurs des outils tels que des API GraphQL et la prise en charge du multi-tenancy.",
+          "why": "Il propose un environnement auto-hébergé exploitant les services AWS comme Lambda, DynamoDB et S3 pour une gestion de contenu évolutive. La plateforme inclut des capacités de développement assisté par IA via une intégration serveur MCP.",
+          "caution": "Le déploiement nécessite des connaissances approfondies en infrastructure AWS ; veuillez vérifier les autorisations et les coûts potentiels des services cloud avant toute mise en œuvre."
+        },
+        "ar": {
+          "title": "Webiny-js",
+          "meta_description": "اكتشف Webiny-js، وهو إطار عمل CMS مفتوح المصدر ومستضاف ذاتياً مصمم للبنية التحتية بدون خادم من AWS وللمطورين.",
+          "summary": "Webiny-js هو نظام إدارة محتوى مفتوح المصدر مصمم للنشر على بنية AWS بدون خادم (serverless). يستخدم إطار عمل TypeScript لتزويد المطورين بأدوات مثل واجهات برمجة تطبيقات GraphQL ودعم تعدد المستأجرين.",
+          "why": "يوفر بيئة مستضافة ذاتياً تستفيد من خدمات AWS مثل Lambda وDynamoDB وS3 لإدارة محتوى قابلة للتوسع. تتضمن المنصة إمكانيات تطوير بمساعدة الذكاء الاصطناعي عبر تكامل خادم MCP.",
+          "caution": "يتطلب النشر معرفة واسعة ببنية AWS التحتية؛ يجب على المستخدمين مراجعة الأذونات وتكاليف خدمات السحابة المحتملة قبل البدء في التنفيذ."
+        }
+      }
     },
     {
       "id": "github-953089294",
@@ -141,7 +233,30 @@
       "discovered_at": "2026-12-14",
       "kind": "mcp",
       "stars": 3009,
-      "score": 3.4785664955938436
+      "score": 3.4785664955938436,
+      "copy": {
+        "en": {
+          "title": "Moltis",
+          "meta_description": "Explore Moltis, a Rust-based personal agent server supporting multi-provider LLMs and various messaging integrations for self-hosted environments.",
+          "summary": "Moltis is a self-hosted personal agent server written in Rust designed for secure, sandboxed execution. It provides a unified interface to connect LLMs with messaging platforms and MCP tools.",
+          "why": "The software allows users to maintain control over their data by running the agent directly on their own hardware. It supports a wide range of integrations including Telegram, WhatsApp, Discord, and Teams.",
+          "caution": "As a self-hosted Rust binary, this requires technical proficiency for setup and maintenance; ensure you review the repository for specific hardware requirements and security configurations."
+        },
+        "fr": {
+          "title": "Moltis",
+          "meta_description": "Découvrez Moltis, un serveur d'agent personnel en Rust prenant en charge les LLM multi-fournisseurs et diverses intégrations de messagerie.",
+          "summary": "Moltis est un serveur d'agent personnel auto-hébergé écrit en Rust, conçu pour une exécution sécurisée et isolée. Il offre une interface unifiée pour connecter des modèles de langage avec des outils MCP et des plateformes de messagerie.",
+          "why": "Ce logiciel permet aux utilisateurs de conserver le contrôle de leurs données en exécutant l'agent sur leur propre matériel. Il prend en charge plusieurs intégrations, notamment Telegram, WhatsApp, Discord et Teams.",
+          "caution": "En tant que binaire Rust auto-hébergé, ce projet nécessite des compétences techniques pour l'installation et la maintenance ; veuillez consulter le dépôt pour les prérequis matériels et la configuration."
+        },
+        "ar": {
+          "title": "Moltis",
+          "meta_description": "استكشف Moltis، خادم وكيل شخصي مبني بلغة Rust يدعم نماذج لغوية متعددة وتكاملات متنوعة لمنصات المراسلة.",
+          "summary": "Moltis هو خادم وكيل شخصي ذاتي الاستضافة مكتوب بلغة Rust ومصمم للتنفيذ الآمن والمعزول. يوفر واجهة موحدة لربط النماذج اللغوية الكبيرة بأدوات MCP ومنصات المراسلة المختلفة.",
+          "why": "يسمح البرنامج للمستخدمين بالحفاظ على سيطرتهم على بياناتهم من خلال تشغيل الوكيل مباشرة على أجهزتهم الخاصة. كما يدعم مجموعة واسعة من التكاملات بما في ذلك Telegram وWhatsApp وDiscord وTeams.",
+          "caution": "باعتباره برنامجاً ذاتي الاستضافة، يتطلب Moltis خبرة تقنية في الإعداد والصيانة؛ تأكد من مراجعة مستودع المشروع لمعرفة المتطلبات التقنية وإعدادات الأمان اللازمة."
+        }
+      }
     },
     {
       "id": "github-951958279",
@@ -162,7 +277,30 @@
       "discovered_at": "2026-12-14",
       "kind": "mcp",
       "stars": 2240,
-      "score": 3.350441856535061
+      "score": 3.350441856535061,
+      "copy": {
+        "en": {
+          "title": "telegram-mcp",
+          "meta_description": "A GitHub-hosted MCP server implementation for Telegram, utilizing the Telethon library to facilitate chat management and message operations.",
+          "summary": "telegram-mcp is a server implementation designed to integrate Telegram functionality into Model Context Protocol (MCP) clients. It utilizes the Telethon library to enable programmatic interaction with Telegram chats and messages.",
+          "why": "This tool allows developers to connect MCP-compatible AI agents to their Telegram accounts for automated message and group management. It provides a structured interface for reading, sending, and modifying Telegram data through the MCP standard.",
+          "caution": "This is a technical project requiring manual configuration and API credentials; users should be aware of potential security risks when granting third-party tools access to private messaging data."
+        },
+        "fr": {
+          "title": "telegram-mcp",
+          "meta_description": "Un serveur MCP pour Telegram basé sur Telethon, permettant aux clients MCP de gérer les discussions et les messages via une interface technique.",
+          "summary": "telegram-mcp est une implémentation de serveur conçue pour intégrer les fonctionnalités de Telegram aux clients utilisant le protocole MCP. Il s'appuie sur la bibliothèque Telethon pour permettre des interactions programmatiques avec les messages et les groupes.",
+          "why": "Cet outil permet aux développeurs de connecter des agents IA compatibles MCP à leur compte Telegram pour automatiser la gestion des messages. Il offre une interface structurée pour lire, envoyer et modifier des données Telegram via le standard MCP.",
+          "caution": "Il s'agit d'un projet technique nécessitant une configuration manuelle et des identifiants API ; soyez vigilant quant aux risques de sécurité lors de l'octroi d'accès à vos données de messagerie privées."
+        },
+        "ar": {
+          "title": "telegram-mcp",
+          "meta_description": "خادم MCP لـ Telegram يعتمد على مكتبة Telethon، يتيح لعملاء MCP إدارة المحادثات والرسائل برمجياً.",
+          "summary": "يعد telegram-mcp خادماً مصمماً لدمج وظائف Telegram مع عملاء بروتوكول سياق النموذج (MCP). يعتمد المشروع على مكتبة Telethon لتمكين التفاعل البرمجي مع محادثات ورسائل Telegram.",
+          "why": "يسمح هذا المشروع للمطورين بربط وكلاء الذكاء الاصطناعي المتوافقين مع MCP بحساباتهم في Telegram لأتمتة إدارة الرسائل والمجموعات. يوفر واجهة منظمة لقراءة وإرسال وتعديل بيانات Telegram عبر معيار MCP.",
+          "caution": "هذا المشروع تقني ويتطلب إعداداً يدوياً ورموز وصول API؛ يجب على المستخدمين توخي الحذر بشأن مخاطر الأمان عند منح أدوات خارجية صلاحية الوصول إلى بيانات المراسلة الخاصة."
+        }
+      }
     },
     {
       "id": "github-1467769720",
@@ -183,7 +321,30 @@
       "discovered_at": "2026-12-14",
       "kind": "mcp",
       "stars": 1168,
-      "score": 3.0678145111618402
+      "score": 3.0678145111618402,
+      "copy": {
+        "en": {
+          "title": "safe-anything",
+          "meta_description": "A security review tool for code and AI agents, supporting 110 rules across 9 languages and 15 lockfile formats as an MCP server.",
+          "summary": "safe-anything is a security analysis tool designed to audit code and AI agent configurations. It functions as an MCP server, a Claude Code plugin, and a GitHub Action to identify potential vulnerabilities.",
+          "why": "It supports 110 security rules across nine programming languages and 15 lockfile formats. The tool is written entirely in Rust and integrates into existing development workflows.",
+          "caution": "As an MCP server and developer tool, ensure you review the repository's documentation for specific installation requirements and system compatibility before implementation."
+        },
+        "fr": {
+          "title": "safe-anything",
+          "meta_description": "Un outil d'analyse de sécurité pour le code et les agents IA, compatible avec 110 règles et 15 formats de fichiers de verrouillage via MCP.",
+          "summary": "safe-anything est un outil d'analyse de sécurité conçu pour auditer le code et les configurations d'agents IA. Il fonctionne comme un serveur MCP, un plugin Claude Code et une action GitHub pour identifier les vulnérabilités.",
+          "why": "Il prend en charge 110 règles de sécurité sur neuf langages de programmation et 15 formats de fichiers de verrouillage. L'outil est entièrement développé en Rust pour une intégration directe dans les flux de travail.",
+          "caution": "En tant qu'outil de développement et serveur MCP, veuillez consulter la documentation du dépôt pour les exigences d'installation et la compatibilité système avant toute utilisation."
+        },
+        "ar": {
+          "title": "safe-anything",
+          "meta_description": "أداة لمراجعة أمان الكود ووكلاء الذكاء الاصطناعي، تدعم 110 قواعد عبر 9 لغات برمجية وتعمل كخادم MCP.",
+          "summary": "تعد safe-anything أداة لتحليل الأمان مصممة لتدقيق الكود وإعدادات وكلاء الذكاء الاصطناعي. تعمل الأداة كخادم MCP وإضافة لـ Claude Code وإجراء GitHub لاكتشاف الثغرات المحتملة.",
+          "why": "تدعم الأداة 110 قواعد أمنية عبر تسع لغات برمجية و15 تنسيقاً لملفات القفل. تم تطوير الأداة بالكامل باستخدام لغة Rust لضمان دمجها في سير عمل المطورين.",
+          "caution": "باعتبارها أداة للمطورين وخادم MCP، يرجى مراجعة وثائق المستودع بدقة لمعرفة متطلبات التثبيت والتوافق مع النظام قبل البدء في الاستخدام."
+        }
+      }
     },
     {
       "id": "github-1169252093",
@@ -204,7 +365,30 @@
       "discovered_at": "2026-12-14",
       "kind": "mcp",
       "stars": 867,
-      "score": 2.938519725176492
+      "score": 2.938519725176492,
+      "copy": {
+        "en": {
+          "title": "anythingmcp",
+          "meta_description": "Connect enterprise APIs, databases, and over 600 connectors to AI agents like Claude and ChatGPT using the anythingmcp gateway.",
+          "summary": "anythingmcp is an enterprise-focused gateway designed to integrate various data sources and APIs with AI agent platforms. It provides a centralized infrastructure for connecting systems like SAP, Odoo, and Etsy to models such as Claude and Microsoft Copilot.",
+          "why": "It offers built-in governance features including audit logs, SSO, and RBAC for enterprise environments. The platform supports a wide range of connectors to facilitate data access for AI-driven workflows.",
+          "caution": "This is a technical integration tool hosted on GitHub; ensure your organization has the necessary infrastructure and security expertise to manage self-hosted MCP gateways and API credentials."
+        },
+        "fr": {
+          "title": "anythingmcp",
+          "meta_description": "Connectez vos API d'entreprise, bases de données et plus de 600 connecteurs aux agents IA via la passerelle anythingmcp.",
+          "summary": "anythingmcp est une passerelle conçue pour intégrer diverses sources de données et API aux plateformes d'agents IA. Elle permet de connecter des systèmes comme SAP, Odoo ou Etsy à des modèles tels que Claude et Microsoft Copilot.",
+          "why": "L'outil intègre des fonctionnalités de gouvernance essentielles comme les journaux d'audit, le SSO et le contrôle d'accès basé sur les rôles (RBAC). Il propose une large bibliothèque de connecteurs pour faciliter l'accès aux données dans les flux de travail IA.",
+          "caution": "Il s'agit d'un outil d'intégration technique hébergé sur GitHub ; assurez-vous que votre organisation dispose de l'expertise technique nécessaire pour gérer les passerelles MCP auto-hébergées et les identifiants d'API."
+        },
+        "ar": {
+          "title": "anythingmcp",
+          "meta_description": "قم بربط واجهات برمجة التطبيقات وقواعد البيانات بأكثر من 600 موصل مع وكلاء الذكاء الاصطناعي عبر بوابة anythingmcp.",
+          "summary": "تعد anythingmcp بوابة مخصصة للمؤسسات تهدف إلى دمج مصادر البيانات وواجهات برمجة التطبيقات المختلفة مع منصات وكلاء الذكاء الاصطناعي. توفر المنصة بنية تحتية مركزية لربط أنظمة مثل SAP وOdoo وEtsy بنماذج الذكاء الاصطناعي مثل Claude وMicrosoft Copilot.",
+          "why": "توفر الأداة ميزات حوكمة مدمجة بما في ذلك سجلات التدقيق، وتسجيل الدخول الموحد (SSO)، والتحكم في الوصول المستند إلى الأدوار (RBAC). كما تدعم مجموعة واسعة من الموصلات لتسهيل الوصول إلى البيانات لسير عمل الذكاء الاصطناعي.",
+          "caution": "هذه أداة تكامل تقنية مستضافة على GitHub؛ تأكد من أن مؤسستك تمتلك البنية التحتية والخبرة الأمنية اللازمة لإدارة بوابات MCP المستضافة ذاتياً وبيانات اعتماد واجهات برمجة التطبيقات."
+        }
+      }
     },
     {
       "id": "github-1260411304",
@@ -225,7 +409,30 @@
       "discovered_at": "2026-12-14",
       "kind": "mcp",
       "stars": 735,
-      "score": 2.866877814337499
+      "score": 2.866877814337499,
+      "copy": {
+        "en": {
+          "title": "HiveDock",
+          "meta_description": "Manage AI coding agent configurations, memory, and MCP servers locally with HiveDock. A desktop utility for syncing agent settings across clients.",
+          "summary": "HiveDock is a desktop application designed to centralize the management of memory, skills, and Model Context Protocol (MCP) configurations. It aims to synchronize these settings across multiple AI coding clients locally.",
+          "why": "It provides a unified interface for maintaining consistent agent states and configurations. Users can manage their MCP server integrations from a single local source.",
+          "caution": "As a local desktop utility, ensure your system meets the specific environment requirements for MCP integration and review all permissions granted to the application."
+        },
+        "fr": {
+          "title": "HiveDock",
+          "meta_description": "Gérez localement les configurations, la mémoire et les serveurs MCP de vos agents de codage IA avec HiveDock. Un utilitaire de bureau pour la synchronisation.",
+          "summary": "HiveDock est une application de bureau conçue pour centraliser la gestion de la mémoire, des compétences et des configurations du protocole MCP (Model Context Protocol). Elle permet de synchroniser ces paramètres entre plusieurs clients de codage IA en local.",
+          "why": "L'outil offre une interface unifiée pour maintenir la cohérence des états et des configurations des agents. Il facilite la gestion des intégrations de serveurs MCP à partir d'une source locale unique.",
+          "caution": "En tant qu'utilitaire de bureau local, vérifiez que votre système répond aux exigences spécifiques pour l'intégration MCP et examinez les autorisations accordées à l'application."
+        },
+        "ar": {
+          "title": "HiveDock",
+          "meta_description": "إدارة إعدادات وذاكرة وخوادم MCP لوكلاء البرمجة بالذكاء الاصطناعي محلياً باستخدام HiveDock. أداة سطح مكتب لمزامنة إعدادات الوكلاء.",
+          "summary": "HiveDock هو تطبيق سطح مكتب مصمم لمركزية إدارة الذاكرة والمهارات وإعدادات بروتوكول سياق النموذج (MCP). يهدف التطبيق إلى مزامنة هذه الإعدادات عبر العديد من عملاء البرمجة بالذكاء الاصطناعي محلياً.",
+          "why": "يوفر واجهة موحدة للحفاظ على اتساق حالات وإعدادات الوكلاء. يمكن للمستخدمين إدارة تكامل خوادم MCP الخاصة بهم من مصدر محلي واحد.",
+          "caution": "باعتباره أداة سطح مكتب محلية، تأكد من أن نظامك يلبي المتطلبات المحددة لتكامل MCP وراجع جميع الأذونات الممنوحة للتطبيق."
+        }
+      }
     },
     {
       "id": "github-1459122623",
@@ -246,7 +453,30 @@
       "discovered_at": "2026-12-14",
       "kind": "mcp",
       "stars": 700,
-      "score": 2.8457180179666586
+      "score": 2.8457180179666586,
+      "copy": {
+        "en": {
+          "title": "poo",
+          "meta_description": "A macOS utility for managing development disk space, including builds, caches, and MCP server functionality.",
+          "summary": "poo is a macOS menu bar application designed to help developers identify and remove unnecessary files from their local environments. It targets common storage clutter such as build artifacts, cache directories, and simulator data.",
+          "why": "The tool provides a centralized interface for cleaning up disk space consumed by development workflows. It includes a command-line interface and an MCP server component for integration with compatible development tools.",
+          "caution": "As a developer-focused utility, ensure you understand which directories are being targeted for deletion to avoid removing active project data; verify system compatibility and permissions before execution."
+        },
+        "fr": {
+          "title": "poo",
+          "meta_description": "Utilitaire macOS pour gérer l'espace disque de développement, incluant builds, caches et serveur MCP.",
+          "summary": "poo est une application pour la barre de menus macOS conçue pour aider les développeurs à identifier et supprimer les fichiers inutiles de leurs environnements locaux. Elle cible l'encombrement du stockage comme les artefacts de build, les répertoires de cache et les données de simulateurs.",
+          "why": "L'outil offre une interface centralisée pour libérer l'espace disque consommé par les flux de travail de développement. Il intègre une interface en ligne de commande et un serveur MCP pour une interopérabilité avec des outils de développement compatibles.",
+          "caution": "En tant qu'utilitaire technique, assurez-vous de bien comprendre quels répertoires sont ciblés pour la suppression afin d'éviter de perdre des données de projet actives ; vérifiez la compatibilité système et les autorisations avant toute exécution."
+        },
+        "ar": {
+          "title": "poo",
+          "meta_description": "أداة لنظام macOS لإدارة مساحة القرص الخاصة بالمطورين، تشمل الملفات المؤقتة وخادم MCP.",
+          "summary": "تعد poo أداة مخصصة لشريط القوائم في نظام macOS لمساعدة المطورين في تحديد وحذف الملفات غير الضرورية من بيئات العمل المحلية. تستهدف الأداة تنظيف مساحة التخزين من مخلفات البناء، وذاكرة التخزين المؤقت، وبيانات المحاكيات.",
+          "why": "توفر الأداة واجهة مركزية لإدارة مساحة القرص التي تستهلكها سير عمل التطوير. كما تتضمن واجهة سطر أوامر وخادم MCP لتمكين التكامل مع أدوات التطوير المتوافقة.",
+          "caution": "بما أنها أداة موجهة للمطورين، يرجى التأكد من فهم المجلدات التي يتم استهدافها للحذف لتجنب فقدان بيانات المشاريع النشطة، والتحقق من توافق النظام والأذونات المطلوبة قبل التشغيل."
+        }
+      }
     },
     {
       "id": "github-818499635",
@@ -837,7 +1067,21 @@
       "score": 2.05307844348342
     }
   ],
-  "published": [],
-  "failures": {},
+  "published": [
+    "github-1119542383",
+    "github-1145420469",
+    "github-116817549",
+    "github-1169252093",
+    "github-1260411304",
+    "github-1459122623",
+    "github-1467769720",
+    "github-951958279",
+    "mcp-registry-com.globaldatabase/mcp",
+    "mcp-registry-dev.finatic/developer"
+  ],
+  "failures": {
+    "github-953089294": "Thin or incorrect localized copy en",
+    "github-723307046": "Thin or incorrect localized copy en"
+  },
   "source_note": "Multiple public catalogs; canonical publisher verification required; see SOURCE logs"
 }
