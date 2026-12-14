@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138328,
+      "stars": 138329,
       "last_release": "2026-12-12T21:59:07Z",
       "last_push": "2026-12-14T03:17:53Z",
       "license": "Apache-2.0",
@@ -278,7 +278,7 @@
       "slug": "gortex",
       "name": "gortex",
       "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
-      "stars": 2928,
+      "stars": 2929,
       "last_release": "2026-12-09T00:48:08Z",
       "last_push": "2026-12-14T04:37:04Z",
       "license": "Apache-2.0",
@@ -309,7 +309,7 @@
         "tokens"
       ],
       "category": "Developer",
-      "score": 74.099,
+      "score": 74.101,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -857,7 +857,7 @@
         "windows-app"
       ],
       "category": "Creative",
-      "score": 68.551,
+      "score": 68.601,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -2530,7 +2530,7 @@
       "description": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
       "stars": 10592,
       "last_release": "2026-10-01T21:00:56Z",
-      "last_push": "2026-12-14T03:53:36Z",
+      "last_push": "2026-12-14T04:46:33Z",
       "license": "MIT",
       "assets": [
         "Munder-Difflin-0.5.5-linux-x86_64.AppImage",
@@ -4111,7 +4111,37 @@
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/QwenAudio/qwen-audio-agent/main/desktop/build/icon.png",
+      "copy": {
+        "en": {
+          "title": "qwen-audio-agent Download & Desktop Guide | NEXDO",
+          "meta_description": "Download qwen-audio-agent to manage realtime voice runtimes for AI agents on your desktop. Access official macOS and Windows assets safely.",
+          "keyword": "qwen-audio-agent desktop download",
+          "summary": "qwen-audio-agent is a realtime voice runtime designed to keep AI agents talking and working concurrently without interrupting ongoing conversations. It features a desktop conversation panel, voice-frontends, task progress tracking, and integration with backend agents via ACP and A2A architectures. The software supports continuous dialogue while background tasks, tool calls, or lookups are processed.",
+          "benefits": "Enables uninterrupted voice interactions while background tasks or tool calls are executed. Integrates frontend voice options and desktop conversation panels for managing agent workflows.",
+          "install": "Obtain the installation files from the official GitHub release repository. Execute the appropriate installer package for your operating system.",
+          "limitations": "Specific hardware requirements and performance benchmarks are unknown based on available evidence."
+        },
+        "fr": {
+          "title": "qwen-audio-agent : Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez qwen-audio-agent pour gérer un environnement d'exécution vocal en temps réel pour agents IA sur bureau. Accédez aux fichiers officiels.",
+          "keyword": "qwen-audio-agent application bureau",
+          "summary": "qwen-audio-agent est un environnement d'exécution vocal en temps réel conçu pour maintenir la communication et le travail des agents IA sans interrompre les conversations en cours. Il intègre un panneau de discussion de bureau, des interfaces vocales et un suivi de la progression des tâches via des architectures backend. Le logiciel permet de poursuivre les échanges pendant que des tâches d'arrière-plan ou des appels d'outils sont exécutés.",
+          "benefits": "Permet des interactions vocales continues pendant l'exécution de tâches en arrière-plan. Intègre des options vocales frontales et un panneau de conversation pour le suivi des flux de travail.",
+          "install": "Récupérez les fichiers d'installation depuis le répertoire officiel des versions sur GitHub. Exécutez ensuite le paquet correspondant à votre système d'exploitation.",
+          "limitations": "Les exigences matérielles spécifiques et les repères de performance ne sont pas spécifiés dans les données fournies."
+        },
+        "ar": {
+          "title": "تحميل qwen-audio-agent ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل qwen-audio-agent لإدارة بيئة تشغيل الصوت الفورية لوكلاء الذكاء الاصطناعي على سطح المكتب. احصل على الملفات الرسمية بأمان.",
+          "keyword": "تنزيل qwen-audio-agent سطح المكتب",
+          "summary": "برنامج qwen-audio-agent هو محرك تشغيل صوتي في الوقت الفعلي مصمم للحفاظ على استمرار المحادثات وعمل وكلاء الذكاء الاصطناعي دون انقطاع. يتضمن البرنامج لوحة محادثة على سطح المكتب، وواجهات أمامية صوتية، وتتبع تقدم المهام المتكاملة مع بنيات الواجهة الخلفية. يتيح التطبيق استمرار الحوار أثناء معالجة المهام الخلفية أو استدعاء الأدوات.",
+          "benefits": "يتيح تفاعلات صوتية متواصلة أثناء تنفيذ المهام الخلفية أو استدعاء الأدوات. يدمج خيارات الواجهة الأمامية الصوتية ولوحة محادثة لسطح المكتب لإدارة سير عمل الوكلاء.",
+          "install": "قم بتنزيل ملفات التثبيت من مستودع الإصدارات الرسمي على جيت هب. ثم قم بتشغيل الحزمة المناسبة لنظام تشغيل جهازك.",
+          "limitations": "متطلبات الأجهزة المحددة ومعايير الأداء غير معروفة استناداً إلى الأدلة المتاحة."
+        }
+      }
     },
     {
       "id": "RealZST/HarnessKit",
@@ -4320,6 +4350,50 @@
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "Agent-Field/CodeAF",
+      "slug": "codeaf",
+      "name": "CodeAF",
+      "description": "Open-Source Software factory for Open Models",
+      "stars": 943,
+      "last_release": "2026-12-12T03:40:44Z",
+      "last_push": "2026-12-14T04:02:25Z",
+      "license": "Apache-2.0",
+      "assets": [
+        "codeaf-windows-amd64.exe",
+        "codeaf-windows-arm64.exe"
+      ],
+      "repo_url": "https://github.com/Agent-Field/CodeAF",
+      "release_url": "https://github.com/Agent-Field/CodeAF/releases/tag/v0.9.0",
+      "topics": [
+        "agent-fleet",
+        "agent-harness",
+        "agentfield",
+        "agentic-coding",
+        "ai",
+        "ai-coding",
+        "ai-coding-agents",
+        "cli-agent",
+        "coding-agent",
+        "coding-agents",
+        "coding-assistant",
+        "coding-harness",
+        "developer-tools",
+        "harness-engineering",
+        "llm",
+        "open-models",
+        "open-source-models",
+        "openai-compatible",
+        "software-factory",
+        "terminal-agent"
+      ],
+      "category": "Developer",
+      "score": 71.794,
+      "trends": [],
+      "selected_date": "2026-12-14",
+      "discovery_source": "GitHub",
+      "default_branch": "dev"
     }
   ],
   "published": [
@@ -4333,7 +4407,8 @@
     "prusaslicer",
     "gradia",
     "dontbemichael",
-    "iosbackup"
+    "iosbackup",
+    "qwen-audio-agent"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -4370,7 +4445,8 @@
     "rocket-chat-electron": "No verified app logo in publisher README or repository",
     "otel-desktop-viewer": "No verified app logo in publisher README or repository",
     "adb-device-manager-2": "No verified app logo in publisher README or repository",
-    "kiri": "No verified app logo in publisher README or repository"
+    "kiri": "No verified app logo in publisher README or repository",
+    "codeaf": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "rclone": 1,
@@ -4418,7 +4494,9 @@
     "prusaslicer": 1,
     "gradia": 1,
     "dontbemichael": 1,
-    "iosbackup": 1
+    "iosbackup": 1,
+    "codeaf": 1,
+    "qwen-audio-agent": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -4426,6 +4504,6 @@
     "Productivity": 24,
     "Creative": 38,
     "Utilities": 10,
-    "Developer": 48
+    "Developer": 49
   }
 }
