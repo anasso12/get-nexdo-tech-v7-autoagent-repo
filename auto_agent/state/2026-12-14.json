@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138402,
+      "stars": 138404,
       "last_release": "2026-12-12T21:59:07Z",
-      "last_push": "2026-12-14T10:30:12Z",
+      "last_push": "2026-12-14T11:24:52Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -278,7 +278,7 @@
       "slug": "gortex",
       "name": "gortex",
       "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
-      "stars": 2932,
+      "stars": 2933,
       "last_release": "2026-12-09T00:48:08Z",
       "last_push": "2026-12-14T10:17:22Z",
       "license": "Apache-2.0",
@@ -309,7 +309,7 @@
         "tokens"
       ],
       "category": "Developer",
-      "score": 74.106,
+      "score": 74.108,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -709,7 +709,7 @@
       "slug": "snowair",
       "name": "SnowAir",
       "description": "SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。",
-      "stars": 1453,
+      "stars": 1452,
       "last_release": "2026-12-14T05:38:31Z",
       "last_push": "2026-12-14T05:38:25Z",
       "license": "Apache-2.0",
@@ -739,7 +739,7 @@
         "windows"
       ],
       "category": "Creative",
-      "score": 74.047,
+      "score": 74.044,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -945,7 +945,7 @@
       "description": "Self-hosted, open-source work management platform and Jira alternative (AGPL v3).",
       "stars": 615,
       "last_release": "2026-12-09T13:05:18Z",
-      "last_push": "2026-12-14T11:13:23Z",
+      "last_push": "2026-12-14T11:23:58Z",
       "license": "AGPL-3.0",
       "assets": [
         "Windshift-v1.0.0-rc2-macos-arm64.dmg"
@@ -1478,7 +1478,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20207,
+      "stars": 20209,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-11T03:37:02Z",
       "license": "GPL-3.0",
@@ -1501,7 +1501,7 @@
         "windows-app"
       ],
       "category": "Utilities",
-      "score": 54.166,
+      "score": 54.167,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -2771,7 +2771,36 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://rawcdn.githack.com/sitiom/chocolatey-packages/main/icons/taskbarx.png",
-      "source_readme": "![rsz_hero2](https://user-images.githubusercontent.com/50437199/90984468-6c5a1a00-e575-11ea-9af0-a874115e07e7.png)\n  \nTaskbarX gives you control over the position of your taskbar icons.\nTaskbarX will give you an original Windows dock like feel. The icons will move to the center or user given position when an icon gets added or removed from the taskbar. You will be given the option to choose between a variety of different animations and change their speeds. The animations can be disabled if you don't like animations and want them to move in an instant. The center position can also be changed to bring your icons more to the left or right based on the center position. Currently all taskbar settings are supported including the vertical taskbar and unlimited taskbars.\nTaskbarX has been in development since 6 may 2018. Also known as FalconX and Falcon10.\n   \n  \n![aa4](https://user-images.githubusercontent.com/50437199/79305152-1c968280-7ef3-11ea-9eda-c97f61b758bd.png)\n \n\n## Features\n\n- 42 different Animations including \"none\"\n- Great performance (Very optimized and lightweight looping)\n- Change animation speed\n- Change custom offset position based on center\n- Center between startbutton, search, taskview etc... and left tray icons, clock etc...\n- All taskbar settings supported\n- Vertical taskbar supported\n- Unlimited monitors supported\n- Change taskbar style to Transparent, Blur and Acrylic\n- Change taskbar color and transparency\n- Hide Start button and more...\n  \n \n\n## Commandline Arguments\n\n_**-stop** will stop TaskbarX, puts all icons back to the left and resets the taskbar style.  \n**-tbs=1** will make the taskbar transparent. 2 blur, 3 acrylic, 4 transparent (with gradient), 5 opaque and 0 is disabled.  \n**-ptbo=0** will set the offset of the primary taskbar based on the center.  \n**-stbo=0** will set the offset of the secondary taskbar based on the center.  \n**-cpo=1** will only center the primary taskbar. 0 is disabled.  \n**-cso=1** will only center the secondary taskbar(s). 0 is disabled.  \n**-as=backeaseout** will set the animation style to BackEaseOut. \"none\" is instant.  \n**-asp=500** will set the speed of the animation.  \n**-lr=400** will set the refresh rate of the looper/taskbar checker.  \n**-cib=1** will set the primary taskbar position in between start, search etc.. and the tray.  \n**-ftotc=1** will update any toolbar when a tray icon gets added or removed.  \n**-sr=1920** will put the icons to the left when screen width becomes 1920px.  \n**-sr2=1920** will put the icons to the left when screen width becomes 1920px.  \n**-sr3=1920** will put the icons to the left when screen width becomes 1920px.  \n**-cfsa=1** will pause TaskbarX if a fullscreen app is running.  \n**-obas=backeaseout** will set the animation style to BackEaseOut when on battery mode.  \n**-oblr=400** will set the refresh rate of the looper/taskbar checker when on battery mode.  \n**-dct=1** will stop TaskbarX from centering the taskbar icons.  \n**-hps=1** will hide the start button on the primary monitor.  \n**-hss=1** will hide the start button on the secondary monitor.  \n**-hpt=1** will hide the tray area on the primary monitor.  \n**-hst=1** will hide the tray area on the secondary monitor.  \n**-sti=1** will show a tray icon to quickly restart and stop TaskbarX.  \n**-dtbsowm=1** will revert to the default taskbar on maximized window.  \n**-tpop=100** will set the total opacity of the primary taskbar.  \n**-tsop=100** will set the total opacity of the secondary taskbar.  \n**-rzbt=1** will revert the taskbar back to the left when the icons start overlapping with the Tray area.  \n**-color=0;0;0;1** will set the color of the taskbar when using taskbar styling. RGBA._\n  \n> **Example:** _C:\\Program Files (x86)\\TaskbarX\\TaskbarX.exe -tbs=1 -as=backeaseout_"
+      "source_readme": "![rsz_hero2](https://user-images.githubusercontent.com/50437199/90984468-6c5a1a00-e575-11ea-9af0-a874115e07e7.png)\n  \nTaskbarX gives you control over the position of your taskbar icons.\nTaskbarX will give you an original Windows dock like feel. The icons will move to the center or user given position when an icon gets added or removed from the taskbar. You will be given the option to choose between a variety of different animations and change their speeds. The animations can be disabled if you don't like animations and want them to move in an instant. The center position can also be changed to bring your icons more to the left or right based on the center position. Currently all taskbar settings are supported including the vertical taskbar and unlimited taskbars.\nTaskbarX has been in development since 6 may 2018. Also known as FalconX and Falcon10.\n   \n  \n![aa4](https://user-images.githubusercontent.com/50437199/79305152-1c968280-7ef3-11ea-9eda-c97f61b758bd.png)\n \n\n## Features\n\n- 42 different Animations including \"none\"\n- Great performance (Very optimized and lightweight looping)\n- Change animation speed\n- Change custom offset position based on center\n- Center between startbutton, search, taskview etc... and left tray icons, clock etc...\n- All taskbar settings supported\n- Vertical taskbar supported\n- Unlimited monitors supported\n- Change taskbar style to Transparent, Blur and Acrylic\n- Change taskbar color and transparency\n- Hide Start button and more...\n  \n \n\n## Commandline Arguments\n\n_**-stop** will stop TaskbarX, puts all icons back to the left and resets the taskbar style.  \n**-tbs=1** will make the taskbar transparent. 2 blur, 3 acrylic, 4 transparent (with gradient), 5 opaque and 0 is disabled.  \n**-ptbo=0** will set the offset of the primary taskbar based on the center.  \n**-stbo=0** will set the offset of the secondary taskbar based on the center.  \n**-cpo=1** will only center the primary taskbar. 0 is disabled.  \n**-cso=1** will only center the secondary taskbar(s). 0 is disabled.  \n**-as=backeaseout** will set the animation style to BackEaseOut. \"none\" is instant.  \n**-asp=500** will set the speed of the animation.  \n**-lr=400** will set the refresh rate of the looper/taskbar checker.  \n**-cib=1** will set the primary taskbar position in between start, search etc.. and the tray.  \n**-ftotc=1** will update any toolbar when a tray icon gets added or removed.  \n**-sr=1920** will put the icons to the left when screen width becomes 1920px.  \n**-sr2=1920** will put the icons to the left when screen width becomes 1920px.  \n**-sr3=1920** will put the icons to the left when screen width becomes 1920px.  \n**-cfsa=1** will pause TaskbarX if a fullscreen app is running.  \n**-obas=backeaseout** will set the animation style to BackEaseOut when on battery mode.  \n**-oblr=400** will set the refresh rate of the looper/taskbar checker when on battery mode.  \n**-dct=1** will stop TaskbarX from centering the taskbar icons.  \n**-hps=1** will hide the start button on the primary monitor.  \n**-hss=1** will hide the start button on the secondary monitor.  \n**-hpt=1** will hide the tray area on the primary monitor.  \n**-hst=1** will hide the tray area on the secondary monitor.  \n**-sti=1** will show a tray icon to quickly restart and stop TaskbarX.  \n**-dtbsowm=1** will revert to the default taskbar on maximized window.  \n**-tpop=100** will set the total opacity of the primary taskbar.  \n**-tsop=100** will set the total opacity of the secondary taskbar.  \n**-rzbt=1** will revert the taskbar back to the left when the icons start overlapping with the Tray area.  \n**-color=0;0;0;1** will set the color of the taskbar when using taskbar styling. RGBA._\n  \n> **Example:** _C:\\Program Files (x86)\\TaskbarX\\TaskbarX.exe -tbs=1 -as=backeaseout_",
+      "copy": {
+        "en": {
+          "title": "TaskbarX Download & Desktop Guide | NEXDO",
+          "meta_description": "Download TaskbarX to center Windows taskbar icons and customize styles with transparent, blur, and acrylic visual effects using Chocolatey packages.",
+          "keyword": "TaskbarX download",
+          "summary": "TaskbarX provides control over Windows taskbar icon positioning, creating a dock-like layout that centers icons dynamically when items are added or removed. It supports multiple monitors, vertical taskbars, and includes options for custom animations, speeds, and styling effects such as transparency, blur, and acrylic. Users can also configure command-line arguments to adjust offsets, hide specific elements, or manage battery mode performance.",
+          "benefits": "Offers 42 distinct animation styles with adjustable speeds or instant movement options. Includes taskbar styling features to modify color, transparency, blur, and acrylic effects.",
+          "install": "Acquire the software via the official Chocolatey Windows package from the designated release URL. Ensure compatibility with your system environment before deployment.",
+          "limitations": "Icons may require adjustment or revert to default positions if they overlap with the tray area or when specific screen resolutions are reached."
+        },
+        "fr": {
+          "title": "TaskbarX Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez TaskbarX pour centrer les icônes de la barre des tâches Windows et personnaliser les styles avec des effets de transparence et de flou.",
+          "keyword": "TaskbarX télécharger",
+          "summary": "TaskbarX permet de contrôler la position des icônes de la barre des tâches Windows pour offrir un aspect de type dock d'origine. Les icônes se déplacent vers le centre ou vers une position définie par l'utilisateur lors de l'ajout ou de la suppression d'éléments. L'application prend en charge les moniteurs multiples, les barres verticales et propose diverses animations ainsi que des modifications de style comme l'acrylique, le flou et la transparence.",
+          "benefits": "Prend en charge un grand nombre d'animations configurables avec des vitesses ajustables ou un déplacement instantané. Permet de modifier le style de la barre des tâches en mode transparent, flou ou acrylique.",
+          "install": "Obtenez le logiciel via le package Windows Chocolatey officiel disponible sur la page de publication désignée. Vérifiez la compatibilité de votre environnement avant l'installation.",
+          "limitations": "Les icônes peuvent revenir à gauche si elles commencent à chevaucher la zone de la barre d'état système ou selon la résolution d'écran configurée."
+        },
+        "ar": {
+          "title": "تحميل برنامج TaskbarX ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل TaskbarX للتحكم في موضع أيقونات شريط مهام ويندوز وتخصيص الأنماط بتأثيرات الشفافية والضبابية عبر حزم شوكليتي.",
+          "keyword": "تحميل TaskbarX",
+          "summary": "يوفر TaskbarX إمكانية التحكم في وضع أيقونات شريط المهام في نظام ويندوز، ممامنح شعوراً مشابهاً لمنصة التطبيقات الأصلية عبر تحريك الأيقونات إلى المركز أو إلى موضع محدد. يدعم التطبيق الشاشات المتعددة وشريط المهام العمودي، ويحتوي على خيارات للرسوم المتحركة والسرعات وتغيير الأنماط مثل الشفافية والتأثير الضبابي والأكريليك. كما يمكن للمستخدمين ضبط الإعدادات باستخدام وسائط سطر الأوامر.",
+          "benefits": "يتيح الاختيار من بين العديد من الرسوم المتحركة مع سرعات قابلة للتعديل أو الحركة الفورية. يدعم تعديل نمط شريط المهام ليشمل الشفافية والضبابية وتأثيرات الأكريليك المخصصة.",
+          "install": "احصل على البرنامج عبر حزمة ويندوز شوكليتي الرسمية من رابط الإصدار المخصص. تأكد من متطلبات التوافق مع نظام التشغيل لديك قبل البدء في التثبيت.",
+          "limitations": "قد تعود الأيقونات إلى الجانب الأيسر إذا بدأت في التداخل مع منطقة الصينية أو عند الوصول إلى دقة شاشة محددة."
+        }
+      }
     },
     {
       "id": "getagentseal/codeburn",
@@ -3943,7 +3972,7 @@
       "slug": "note-bridge-desktop",
       "name": "note-bridge-desktop",
       "description": "Windows 笔记导出与迁移工具：七平台适配、四格式导出、离线阅读，明确验证范围与失败状态。",
-      "stars": 1069,
+      "stars": 1070,
       "last_release": "2026-09-08T01:46:58Z",
       "last_push": "2026-12-10T10:43:08Z",
       "license": "MIT",
@@ -3963,7 +3992,7 @@
         "windows"
       ],
       "category": "Productivity",
-      "score": 36.548,
+      "score": 36.553,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -3974,7 +4003,7 @@
       "slug": "tuxmanager",
       "name": "TuxManager",
       "description": "It's like Windows Task Manager, but for GNU/Linux",
-      "stars": 723,
+      "stars": 724,
       "last_release": "2026-11-14T09:57:40Z",
       "last_push": "2026-11-18T16:58:10Z",
       "license": "GPL-3.0",
@@ -3996,7 +4025,7 @@
         "task-manager"
       ],
       "category": "Productivity",
-      "score": 35.26,
+      "score": 35.267,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub Productivity",
@@ -5477,6 +5506,43 @@
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "kageroumado/adrafinil",
+      "slug": "adrafinil",
+      "name": "adrafinil",
+      "description": "Keep your Mac awake only while AI coding agents are working",
+      "stars": 541,
+      "last_release": "2026-12-01T18:53:07Z",
+      "last_push": "2026-12-14T11:20:05Z",
+      "license": "MIT",
+      "assets": [
+        "Adrafinil-1.15.0.dmg"
+      ],
+      "repo_url": "https://github.com/kageroumado/adrafinil",
+      "release_url": "https://github.com/kageroumado/adrafinil/releases/tag/v1.15.0",
+      "topics": [
+        "ai-agents",
+        "amphetamine",
+        "caffeinate",
+        "caffeine",
+        "clamshell",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "keep-awake",
+        "macos",
+        "macos-app",
+        "menu-bar-app",
+        "sleep-prevention",
+        "swift"
+      ],
+      "category": "Developer",
+      "score": 54.398,
+      "trends": [],
+      "selected_date": "2026-12-14",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -5507,7 +5573,8 @@
     "pier",
     "simple-sticky-notes",
     "stremio",
-    "docfx"
+    "docfx",
+    "taskbarx"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -5629,7 +5696,8 @@
     "outlook-caldav-synchronizer-install": 1,
     "stremio": 1,
     "t-clock-redux-portable": 1,
-    "docfx": 1
+    "docfx": 1,
+    "taskbarx": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -5637,6 +5705,6 @@
     "Productivity": 24,
     "Creative": 41,
     "Utilities": 11,
-    "Developer": 59
+    "Developer": 60
   }
 }
