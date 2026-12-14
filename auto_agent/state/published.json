@@ -43648,5 +43648,68 @@
         "limitations": "تفاصيل توافق الأجهزة وتاريخ آخر إصدار غير متوفرة في بيانات الناشر الحالية."
       }
     }
+  },
+  {
+    "id": "Kc1t/alethe-agents",
+    "slug": "alethe-agents",
+    "name": "alethe-agents",
+    "description": "Local-first desktop workspace for running Claude Code, Codex, Copilot and shells side by side, with real PTYs, split panes, persistent layouts and session history.",
+    "stars": 1277,
+    "last_release": "2026-12-13T18:12:44Z",
+    "last_push": "2026-12-13T21:18:04Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "Alethe-1.7.9-1.x86_64.rpm",
+      "Alethe_1.7.9_amd64.AppImage",
+      "Alethe_1.7.9_amd64.deb",
+      "Alethe_1.7.9_x64-setup.exe",
+      "Alethe_1.7.9_x64_en-US.msi"
+    ],
+    "repo_url": "https://github.com/Kc1t/alethe-agents",
+    "release_url": "https://github.com/Kc1t/alethe-agents/releases/tag/v1.7.9",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "mcp",
+      "tauri",
+      "terminal"
+    ],
+    "category": "Developer",
+    "score": 75.774,
+    "trends": [],
+    "selected_date": "2026-12-13",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/Kc1t/alethe-agents/main/src/assets/theme-icons/elite-indigo.png",
+    "copy": {
+      "en": {
+        "title": "alethe-agents Download & Desktop Guide | NEXDO",
+        "meta_description": "Download aletle-agents, a local-first desktop workspace for managing Claude Code, Codex, Copilot, and shells side by side with real PTYs and split panes.",
+        "keyword": "alethe-agents desktop workspace",
+        "summary": "Alethe-agents is a local-first desktop workspace designed to run Claude Code, Codex, Copilot, and regular shells side by side. It provides real PTYs, persistent project layouts, split panes, and individual session histories. The application manages shared components like CLIs, Model Context Protocol servers, and skills.",
+        "benefits": "Enables side-by-side orchestration of multiple AI coding agents and shells within a single persistent interface. Preserves individual session histories and project layouts even when rearranging the user interface.",
+        "install": "Download the appropriate setup asset such as the .exe, .msi, .AppImage, or .rpm file from the official GitHub repository releases page. Execute the downloaded installer or binary package to set up the workspace on your system.",
+        "limitations": "This is an early public release with local-first architecture that performs default update checks and provider usage polling over the network. macOS users require a separate native SwiftUI application repository."
+      },
+      "fr": {
+        "title": "Télécharger alethe-agents | Guide de Bureau NEXDO",
+        "meta_description": "Téléchargez alethe-agents, un espace de travail local pour exécuter Claude Code, Codex, Copilot et des shells côte à côte avec des PTY réels.",
+        "keyword": "espace de travail alethe-agents",
+        "summary": "Alethe-agents est un espace de travail de bureau orienté local permettant d'exécuter Claude Code, Codex, Copilot et divers shells côte à côte. Il intègre de vrais PTY, des dispositions de projets persistantes, des volets divisés et un historique de session individuel. L'application gère les composants partagés tels que les interfaces en ligne de commande et les serveurs MCP.",
+        "benefits": "Permet l'orchestration simultanée de plusieurs agents de codage IA et de shells dans une interface persistante unique. Conserve les historiques de session et les agencements de projets lors de la réorganisation de l'interface.",
+        "install": "Téléchargez l'installateur ou le paquet binaire correspondant, tel que le fichier .exe, .msi, .AppImage ou .rpm, depuis la page officielle des versions GitHub. Exécutez ensuite le fichier téléchargé pour installer l'application sur votre système.",
+        "limitations": "Il s'agit d'une version publique préliminaire dont l'architecture locale effectue par défaut des vérifications de mise à jour et un sondage d'utilisation via le réseau. Les utilisateurs de macOS doivent utiliser un dépôt d'application natif séparé."
+      },
+      "ar": {
+        "title": "تنزيل alethe-agents ومدينة سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل alethe-agents، مساحة عمل لسطح المكتب لتشغيل Claude Code وCodex وCopilot والأوامر الطرفية جنباً إلى جنب.",
+        "keyword": "مساحة عمل alethe-agents",
+        "summary": "أليثي إيجنتس هو مساحة عمل لسطح المكتب مصممة لتشغيل أدوات الذكاء الاصطناعي مثل Claude Code وCodex وCopilot والأوامر الطرفية جنباً إلى جنب. يوفر مساحات منفصلة وتخطيطات مشاريع دائم وتاريخ جلسات فردي. يدير التطبيق المكونات المشتركة مثل واجهات سطر الأوامر وخوادم بروتوكول سياق النموذج.",
+        "benefits": "يتيح التنسيق المتزامن لوكلاء ترميز متعددين ومحطات طرفية داخل واجهة مستمرة واحدة. يحافظ على تاريخ الجلسات وتخطيطات المشاريع أثناء إعادة ترتيب عناصر واجهة المستخدم.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة مثل ملف .exe أو .msi أو .AppImage أو .rpm من صفحة الإصدارات الرسمية على مستودع جيثب. شغل الملف الذي قمت بتنزيله لإتمام إعداد مساحة العمل على جهازك.",
+        "limitations": "هذا إصدار عام مبكر يعتمد على بنية محلية أولاً تقوم بإجراء فحوصات التحديث واستطلاعات الاستخدام عبر الشبكة افتراضياً. يحتاج مستخدمو ماك إلى مستودع تطبيق منفصل مصمم بلغة سوئيفت."
+      }
+    }
   }
 ]
