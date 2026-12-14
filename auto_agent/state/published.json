@@ -44341,5 +44341,64 @@
         "limitations": "يتطلب اشتراك Claude Code الحالي ليعمل بشكل صحيح. تم تصنيف الإصدار الحالي كإصدار مبكر."
       }
     }
+  },
+  {
+    "id": "razeencheng/iosbackup",
+    "slug": "iosbackup",
+    "name": "iosbackup",
+    "description": "A self-hosted iPhone/iPad backup tool for NAS/Linux, with USB/Wi-Fi support, scheduled backups, encryption, and notifications. 丨 自托管的 iPhone/iPad 备份工具，通过 USB 或 Wi-Fi 备份到 NAS/Linux，支持定时备份、加密和通知。",
+    "stars": 429,
+    "last_release": "2026-12-14T02:45:11Z",
+    "last_push": "2026-12-14T01:55:46Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "iosbk-connector-windows-amd64.exe"
+    ],
+    "repo_url": "https://github.com/razeencheng/iosbackup",
+    "release_url": "https://github.com/razeencheng/iosbackup/releases/tag/v1.6.0",
+    "topics": [
+      "backup",
+      "ios",
+      "nas",
+      "security",
+      "synology",
+      "wifi"
+    ],
+    "category": "Security",
+    "score": 67.789,
+    "trends": [],
+    "selected_date": "2026-12-14",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/razeencheng/iosbackup/main/docs/images/readme/logo.png",
+    "copy": {
+      "en": {
+        "title": "iosbackup Download & Desktop Guide | NEXDO",
+        "meta_description": "Download and set up iosbackup to back up your iPhone or iPad to Linux or NAS hosts via USB or Wi-Fi using this verified desktop guide.",
+        "keyword": "iosbackup download",
+        "summary": "iosbackup is a self-hosted tool designed to back up iOS and iPadOS devices to a Linux host or NAS storage via browser interface. It requires Docker and Docker Compose for deployment, supporting scheduled operations, encryption, and optional notifications. Administration handles single-user access, device pairing records, and persistent configuration directories.",
+        "benefits": "Enables automated wireless and wired backups directly to local infrastructure without third-party cloud services. Provides administrative visibility into backup history and device status through a self-hosted web console.",
+        "install": "Retrieve the deployment file using curl from the official repository and deploy via Docker Compose. Connect the iOS device via USB to complete initial setup and trusted pairing before configuring wireless transfers.",
+        "limitations": "Whole-device restore, local unpacking, and backup deletion features are experimental and disabled by default. Native installation on Windows or macOS desktop operating systems is not supported."
+      },
+      "fr": {
+        "title": "iosbackup Télécharger et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez et configurez iosbackup pour sauvegarder votre iPhone ou iPad sur Linux ou NAS via USB ou Wi-Fi grâce à ce guide vérifié.",
+        "keyword": "télécharger iosbackup",
+        "summary": "iosbackup est un outil auto-hébergé permettant de sauvegarder des appareils iPhone ou iPad vers un hôte Linux ou un NAS via un navigateur. Il nécessite Docker et Docker Compose pour le déploiement, prenant en charge les sauvegardes planifiées, le chiffrement et des notifications optionnelles. L'administration gère l'accès d'un utilisateur unique et les répertoires de configuration persistants.",
+        "benefits": "Permet des sauvegardes locales automatisées par liaison filaire ou sans fil sans recourir à des services cloud tiers. Offre un suivi de l'historique des sauvegardes et de l'état des appareils via une interface Web dédiée.",
+        "install": "Récupérez le fichier de déploiement à l'aide de curl depuis le dépôt officiel et exécutez le conteneur via Docker Compose. Connectez l'appareil iOS par USB pour achever l'association initiale de confiance avant d'activer le réseau sans fil.",
+        "limitations": "La restauration complète des appareils, le décompactage local et la suppression des sauvegardes sont expérimentaux et désactivés par défaut. L'installation native sur les systèmes Windows ou macOS n'est pas prise en charge."
+      },
+      "ar": {
+        "title": "iosbackup تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل وإعداد iosbackup لنسخ جهاز iPhone أو iPad احتياطيًا إلى نظام Linux أو خوادم NAS عبر USB أو Wi-Fi باستخدام هذا الدليل.",
+        "keyword": "تنزيل iosbackup",
+        "summary": "أداة iosbackup هي أداة ذاتية الاستضافة لنسخ أجهزة آيفون أو آباد احتياطيًا إلى مضيف لينكس أو وحدة تخزين متصلة بالشبكة عبر المتصفح. تتطلب حزم Docker و Docker Compose للتشغيل، وتدعم الجدولة والتشفير والإشعارات الاختيارية. تقتصر الإدارة على مستخدم واحد وتعتمد على مجلدات إعدادات دائمة.",
+        "benefits": "يتيح إجراء نسخ احتياطي محلي سلكي ولاسلكي بشكل تلقائي بعيدًا عن خدمات التخزين السحابية الخارجية. يوفر لوحة تحكم لإدارة سجل النسخ الاحتياطي وحالة الأجهزة الموصلة.",
+        "install": "قم بتنزيل ملف النشر باستخدام أداة curl من مستودع المصدر الرسمي ثم شغل الحاوية عبر Docker Compose. قم بتوصيل جهاز iOS عبر USB لإتمام التوثيق المبدئي الموثوق قبل تكوين النقل اللاسلكي.",
+        "limitations": "ميزات استعادة الجهاز بالكامل، والفك المحلي، وحذف النسخ الاحتياطي هي ميزات تجريبية ومعطلة افتراضيًا. لا توجد وعود بتشغيل التطبيق بشكل أصلي على أنظمة التشغيل ويندوز أو ماك."
+      }
+    }
   }
 ]
