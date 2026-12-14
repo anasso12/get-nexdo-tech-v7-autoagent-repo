@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138336,
+      "stars": 138339,
       "last_release": "2026-12-12T21:59:07Z",
       "last_push": "2026-12-14T03:17:53Z",
       "license": "Apache-2.0",
@@ -124,7 +124,7 @@
       "slug": "officecli",
       "name": "OfficeCLI",
       "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
-      "stars": 34028,
+      "stars": 34029,
       "last_release": "2026-12-07T08:00:12Z",
       "last_push": "2026-12-08T08:29:42Z",
       "license": "Apache-2.0",
@@ -709,7 +709,7 @@
       "slug": "snowair",
       "name": "SnowAir",
       "description": "SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。",
-      "stars": 1444,
+      "stars": 1447,
       "last_release": "2026-12-14T05:38:31Z",
       "last_push": "2026-12-14T05:38:25Z",
       "license": "Apache-2.0",
@@ -739,10 +739,10 @@
         "windows"
       ],
       "category": "Creative",
-      "score": 74.015,
+      "score": 73.976,
       "trends": [],
       "selected_date": "2026-12-14",
-      "discovery_source": "GitHub",
+      "discovery_source": "GitHub Productivity",
       "default_branch": "main"
     },
     {
@@ -908,7 +908,7 @@
       "slug": "kitty",
       "name": "kitty",
       "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
-      "stars": 36154,
+      "stars": 36155,
       "last_release": "2026-11-23T06:15:27Z",
       "last_push": "2026-12-14T05:49:16Z",
       "license": "GPL-3.0",
@@ -1140,9 +1140,9 @@
       "id": "choco:avastfreeantivirus",
       "slug": "avast-free-antivirus-install",
       "name": "Avast Free Antivirus (Install)",
-      "description": "Free antivirus software from Avast.\n\n**NOTE:** This package can take upwards of 10 minutes to complete the install (depending on your computer specs and internet bandwidth).\n**NOTE:** The uninstall for this package **is not silent**.\n\n**NOTE**: This is an automatically updated package. If you find i",
+      "description": "Free antivirus software from Avast.\n\n## Notes\n\n- The software and package do not support Server operating systems.\n- The vendor releases one installer and if they update it, the checksum changes and it then becomes invalid for any existing packages. Until the next version is released, please use the",
       "stars": 0,
-      "last_release": "2021-07-28",
+      "last_release": "2025-08-20",
       "last_push": "",
       "license": "https://www.avast.com/eula-avast-consumer-products",
       "assets": [
@@ -1160,7 +1160,7 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://cdn.jsdelivr.net/gh/pauby/ChocoPackages@6cf2f9f5/icons/avastfreeantivirus.png",
-      "source_readme": "Free antivirus software from Avast.\n\n**NOTE:** This package can take upwards of 10 minutes to complete the install (depending on your computer specs and internet bandwidth).\n**NOTE:** The uninstall for this package **is not silent**.\n\n**NOTE**: This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly."
+      "source_readme": "Free antivirus software from Avast.\n\n## Notes\n\n- The software and package do not support Server operating systems.\n- The vendor releases one installer and if they update it, the checksum changes and it then becomes invalid for any existing packages. Until the next version is released, please use the `--ignore-checksums` switch with Chocolatey CLI.\n- This package can take upwards of 10 minutes to complete the install (depending on your computer specs, internet bandwidth etc.).\n- The uninstall for this package **is not silent**.\n- This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly."
     },
     {
       "id": "ancwrd1/snx-rs",
@@ -2153,7 +2153,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/io/podman_desktop/PodmanDesktop/4f9e57cb887db42e408e9508f2ab7383/icons/128x128/io.podman_desktop.PodmanDesktop.png",
-      "source_readme": "Manage Podman and other container engines from a single UI Podman Desktop is an open source graphical tool enabling you to seamlessly work with containers\n      and Kubernetes from your local environment. Build, run and manage containers: Build images from Containerfile or Dockerfile. Pull images from remote registries. Start, Stop, Restart containers and pods. Easily get a terminal in your container. Inspect container logs. Push images to OCI registries. Deploy and test images on Kubernetes. Multiple configuration options Manage OCI registries; add, edit, or delete registries. Configure your proxy settings (work in progress.) Configure CPU, memory, and disk of Podman machines (work in progress.) Handle multiple container engines at the same time (Podman, Docker, Lima...) You can also bring new features with Podman Desktop plug-ins or Docker Desktop extensions."
+      "source_readme": "Manage Podman and other container engines from a single UI Podman Desktop is an open source graphical tool enabling you to seamlessly work with containers\n      and Kubernetes from your local environment. Build, run and manage containers: Build images from Containerfile or Dockerfile. Pull images from remote registries. Start, Stop, Restart containers and pods. Easily get a terminal in your container. Inspect container logs. Push images to OCI registries. Deploy and test images on Kubernetes. Multiple configuration options Manage OCI registries; add, edit, or delete registries. Configure your proxy settings (work in progress.) Configure CPU, memory, and disk of Podman machines (work in progress.) Handle multiple container engines at the same time (Podman, Docker, Lima...) You can also bring new features with Podman Desktop plug-ins or Docker Desktop extensions.",
+      "copy": {
+        "en": {
+          "title": "Podman Desktop Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Podman Desktop via Flathub to manage Podman, Docker, and Lima containers from a single graphical interface on your local machine.",
+          "keyword": "Podman Desktop download",
+          "summary": "Podman Desktop is an open source graphical tool designed to help developers manage Podman and other container engines from a unified local environment interface. Users can build, run, and manage containers and pods, inspect logs, and deploy images to Kubernetes. It supports handling multiple container engines simultaneously including Docker and Lima.",
+          "benefits": "Builds and manages container images directly from Containerfiles or Dockerfiles while interacting with remote registries. Enables deployment and testing of images on Kubernetes with support for extensibility via plug-ins.",
+          "install": "Obtain the Flatpak application package directly from the official Flathub repository catalog. Follow standard local environment installation procedures for Flatpak apps on your desktop system.",
+          "limitations": "Certain configuration features such as proxy settings and CPU, memory, and disk adjustments for Podman machines are marked as work in progress."
+        },
+        "fr": {
+          "title": "Podman Desktop Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez Podman Desktop via Flathub pour gérer Podman et d'autres moteurs de conteneurs depuis une interface graphique unique.",
+          "keyword": "télécharger Podman Desktop",
+          "summary": "Podman Desktop est un outil graphique open source permettant de travailler avec des conteneurs et Kubernetes depuis votre environnement local. Il permet de construire, exécuter et gérer des conteneurs, de consulter les journaux et de déployer des images sur Kubernetes. L'application gère également plusieurs moteurs de conteneurs en même temps, tels que Docker et Lima.",
+          "benefits": "Permet de créer des images à partir de fichiers Containerfile ou Dockerfile et de gérer des registres OCI. Offre la prise en charge d'extensions et de plug-ins pour étendre les fonctionnalités de l'outil.",
+          "install": "Récupérez l'application Flatpak directement depuis le catalogue du dépôt officiel Flathub. Procédez à l'installation en suivant les étapes standard de votre système.",
+          "limitations": "Certaines options de configuration, comme les paramètres de proxy et le réglage des ressources matérielles, sont actuellement en cours de développement."
+        },
+        "ar": {
+          "title": "تحميل Podman Desktop ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Podman Desktop عبر Flathub لإدارة حاويات Podman ومحركات الحاويات الأخرى من واجهة رسومية واحدة على جهازك المحلي.",
+          "keyword": "تحميل Podman Desktop",
+          "summary": "برنامج Podman Desktop هو أداة رسومية مفتوحة المصدر تمكنك من العمل بسلاسة مع الحاويات وKubernetes من بيئتك المحلية. يتيح لك بناء وتشغيل وإدارة الحاويات والكبسولات، وفحص سجلات الحاويات، ونشر الصور على Kubernetes. كما يدعم التعامل مع محركات حاويات متعددة في نفس الوقت مثل Docker وLima.",
+          "benefits": "يمكنك من بناء صور الحاويات من ملفات Containerfile أو Dockerfile وإدارتها مع السجلات البعيدة. يدعم نشر الاختبارات على Kubernetes وإضافة ميزات جديدة عبر المكونات الإضافية.",
+          "install": "احصل على حزمة تطبيق Flatpak مباشرة من مستودع Flathub الرسمي المعتمد. اتبع خطوات التثبيت المحلية القياسية لتطبيقات Flatpak على جهازك.",
+          "limitations": "بعض خيارات التكوينات مثل إعدادات الوكيل وتعديل وحدة المعالجة المركزية والذاكرة لا تزال قيد التطوير."
+        }
+      }
     },
     {
       "id": "io.github.db_mobile.resonance",
@@ -2478,7 +2507,7 @@
       "name": "Google Workspace Sync for Microsoft Outlook® (GWSMO) (Install)",
       "description": "---\n\n### [choco://google-workspace-sync](choco://google-workspace-sync)\nTo use choco:// protocol URLs, install [(unofficial) choco:// Protocol support ](https://chocolatey.org/packages/choco-protocol-support)\n\n---\n\n## What is GWSMO?\n\nIf your organization has switched to a Google Account but you'd li",
       "stars": 0,
-      "last_release": "2021-07-28",
+      "last_release": "2022-05-23",
       "last_push": "",
       "license": "https://workspace.google.com/terms/premier_terms.html",
       "assets": [
@@ -2495,7 +2524,7 @@
       "selected_date": "2026-12-14",
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
-      "logo_url": "https://4.bp.blogspot.com/-Pp8TROoyTwc/VeXXFhKQwWI/AAAAAAAACPo/b2g71CJ_Hj8/s1600/inline-googles-new-logo.png",
+      "logo_url": "https://cdn.statically.io/gh/lansalot/google-workspace-sync/main/google.png",
       "source_readme": "---\n\n### [choco://google-workspace-sync](choco://google-workspace-sync)\nTo use choco:// protocol URLs, install [(unofficial) choco:// Protocol support ](https://chocolatey.org/packages/choco-protocol-support)\n\n---\n\n## What is GWSMO?\n\nIf your organization has switched to a Google Account but you'd like to keep using Microsoft Outlook, you can use GWSMO. GWSMO is a plugin that synchronizes your mail, calendar events, contacts, notes, and tasks between your new Google Account and Outlook.\n\n\n#### System requirements: \n* Requires G Suite, G Suite for Education, or G Suite for Government\n* Windows Vista (32 bit) SP1 \n* Windows Vista (64 bit) SP1 \n* Windows 7 (32 and 64 bit) \n* Windows 8 (32 and 64 bit) \n* Windows 10 (32 and 64 bit)\n* Microsoft Outlook 2003® SP3 \n* Microsoft Outlook 2007® SP2 (or SP1 with hotfix) \n* Microsoft Outlook 2010® (32 and 64 bit) \n* Microsoft Outlook 2013® (32 and 64 bit) \n* Microsoft Outlook 2016® (32 and 64 bit)\t\n* Microsoft Outlook 2019® (32 and 64 bit)\t\n---"
     },
     {
@@ -2673,7 +2702,7 @@
       "slug": "munder-difflin",
       "name": "munder-difflin",
       "description": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
-      "stars": 10592,
+      "stars": 10593,
       "last_release": "2026-10-01T21:00:56Z",
       "last_push": "2026-12-14T05:33:37Z",
       "license": "MIT",
@@ -4058,9 +4087,9 @@
       "slug": "repoprompt-ce",
       "name": "repoprompt-ce",
       "description": "Community edition of RepoPrompt: a native macOS context engineering app for AI coding agents, with an MCP CLI.",
-      "stars": 1008,
+      "stars": 1009,
       "last_release": "2026-11-21T02:35:07Z",
-      "last_push": "2026-12-14T01:45:42Z",
+      "last_push": "2026-12-14T05:34:09Z",
       "license": "Apache-2.0",
       "assets": [
         "RepoPrompt-1.10.0-44.pkg"
@@ -4079,7 +4108,7 @@
         "swift"
       ],
       "category": "Developer",
-      "score": 48.142,
+      "score": 46.947,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -4092,7 +4121,7 @@
       "description": "A fast, native terminal for Windows. Formerly winghostty. 🌙",
       "stars": 613,
       "last_release": "2026-11-25T07:59:14Z",
-      "last_push": "2026-12-14T05:17:07Z",
+      "last_push": "2026-12-14T05:58:15Z",
       "license": "MIT",
       "assets": [
         "noctty-1.3.139-windows-arm64-setup.exe",
@@ -4106,7 +4135,7 @@
         "windows"
       ],
       "category": "Developer",
-      "score": 48.0,
+      "score": 47.9,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -4650,6 +4679,51 @@
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "Agions/sielmi",
+      "slug": "sielmi",
+      "name": "sielmi",
+      "description": "sielmi 剧枢 — Rust Native + 6-Agent AI 影视叙事与剪映工程自动化创作桌面工作台 (Tauri 2 + React 19)",
+      "stars": 476,
+      "last_release": "2026-12-11T08:29:15Z",
+      "last_push": "2026-12-14T06:04:53Z",
+      "license": "MIT",
+      "assets": [
+        "soli-lume_1.3.0_aarch64.dmg",
+        "soli-lume_1.3.0_amd64.AppImage",
+        "soli-lume_1.3.0_amd64.deb",
+        "soli-lume_1.3.0_x64-setup.exe"
+      ],
+      "repo_url": "https://github.com/Agions/sielmi",
+      "release_url": "https://github.com/Agions/sielmi/releases/tag/v1.3.0",
+      "topics": [
+        "ai-video",
+        "capcut",
+        "capcut-draft",
+        "desktop-app",
+        "dramaxis",
+        "ffmpeg",
+        "first-person-narrator",
+        "local-first",
+        "multi-agent",
+        "react",
+        "rust",
+        "short-drama",
+        "subtitle-generator",
+        "tauri",
+        "text-to-speech",
+        "tts",
+        "typescript",
+        "video-editing",
+        "video-narration"
+      ],
+      "category": "Creative",
+      "score": 65.731,
+      "trends": [],
+      "selected_date": "2026-12-14",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -4670,7 +4744,8 @@
     "drawing",
     "epson-scan-2",
     "komikku",
-    "arduino-ide-v2"
+    "arduino-ide-v2",
+    "podman-desktop"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -4770,13 +4845,14 @@
     "tirith": 1,
     "epson-scan-2": 1,
     "komikku": 1,
-    "arduino-ide-v2": 1
+    "arduino-ide-v2": 1,
+    "podman-desktop": 1
   },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 8,
     "Productivity": 24,
-    "Creative": 39,
+    "Creative": 40,
     "Utilities": 10,
     "Developer": 49
   }
