@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138391,
+      "stars": 138394,
       "last_release": "2026-12-12T21:59:07Z",
       "last_push": "2026-12-14T09:17:43Z",
       "license": "Apache-2.0",
@@ -92,7 +92,7 @@
       "description": "A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, and plain text.",
       "stars": 13101,
       "last_release": "2026-12-13T14:24:29Z",
-      "last_push": "2026-12-14T07:22:22Z",
+      "last_push": "2026-12-14T09:58:47Z",
       "license": "LGPL-3.0",
       "assets": [
         "VNote-4.18.0-linux-arm64.AppImage",
@@ -908,7 +908,7 @@
       "slug": "kitty",
       "name": "kitty",
       "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
-      "stars": 36160,
+      "stars": 36162,
       "last_release": "2026-11-23T06:15:27Z",
       "last_push": "2026-12-14T06:59:57Z",
       "license": "GPL-3.0",
@@ -945,7 +945,7 @@
       "description": "Self-hosted, open-source work management platform and Jira alternative (AGPL v3).",
       "stars": 614,
       "last_release": "2026-12-09T13:05:18Z",
-      "last_push": "2026-12-14T09:37:54Z",
+      "last_push": "2026-12-14T10:01:22Z",
       "license": "AGPL-3.0",
       "assets": [
         "Windshift-v1.0.0-rc2-macos-arm64.dmg"
@@ -3909,7 +3909,7 @@
         "task-manager"
       ],
       "category": "Productivity",
-      "score": 36.46,
+      "score": 35.26,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub Productivity",
@@ -4942,7 +4942,37 @@
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/dotnet/dev-proxy/main/media/icon.png",
+      "copy": {
+        "en": {
+          "title": "dev-proxy Download & Desktop Guide | NEXDO",
+          "meta_description": "Download dev-proxy to simulate API failures, throttling, and network chaos from your command line. Read installation steps and desktop use cases.",
+          "keyword": "dev-proxy",
+          "summary": "Dev Proxy is a command-line API simulator designed to help developers test how applications handle network errors, throttling, and slow responses. It intercepts network traffic for any language or framework without requiring code modifications. The open-source tool also allows users to quickly stand up mock APIs and route OpenAI-compatible requests for resilience testing.",
+          "benefits": "Test your software against simulated API failures and rate limits without altering your production codebase. Stand up mock APIs rapidly to focus entirely on core application development.",
+          "install": "Download the official installer for Windows x64 or x86 from the GitHub releases page. Alternatively, use the winget command-line utility as specified in the publisher repository.",
+          "limitations": "Requires trusting a local certificate to properly intercept HTTPS traffic during testing sessions."
+        },
+        "fr": {
+          "title": "dev-proxy Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez dev-proxy pour simuler des pannes d'API et la limitation du débit depuis votre terminal. Consultez le guide d'installation.",
+          "keyword": "dev-proxy",
+          "summary": "Dev Proxy est un simulateur d'API en ligne de commande qui permet de tester la réaction des applications face aux erreurs réseau, au bridage et aux réponses lentes. Il intercepte le trafic réseau de n'importe quel langage ou framework sans modifier le code source. Cet outil open source facilite également la création rapide d'API fictives pour valider la robustesse logicielle.",
+          "benefits": "Vérifiez le comportement de votre application face aux limites de taux d'API et aux pannes sans toucher au code existant. Configurez rapidement des API factices pour accélérer votre cycle de développement.",
+          "install": "Téléchargez l'installateur officiel pour Windows x64 ou x86 depuis le dépôt GitHub officiel. Vous pouvez également utiliser l'outil en ligne de commande winget indiqué par l'éditeur.",
+          "limitations": "Nécessite d'approuver un certificat local pour intercepter correctement les requêtes HTTPS."
+        },
+        "ar": {
+          "title": "dev-proxy دليل التحميل والتطبيق | NEXDO",
+          "meta_description": "قم بتحميل dev-proxy لمحاكاة اخفاقات واجهات برمجة التطبيقات والقيود من سطر الأوامر. تعرف على خطوات التثبيت.",
+          "keyword": "dev-proxy",
+          "summary": "Dev Proxy هو محاذاة واجهة برمجة تطبيقات يعمل عبر سطر الأوامر لمساعدة المطورين على اختبار كيفية تعامل التطبيقات مع أخطاء الشبكة والتباطؤ. يقوم أداة اعتراض حركة المرور للشبكة لأي لغة دون الحاجة لتعديل الشفرة البرمجية. كما يتيح هذا المشروع مفتوح المصدر إعداد واجهات وهمية بسرعة لاختبار المرونة.",
+          "benefits": "اختبر كيفية استجابة تطبيقك لأخطاء واجهات برمجة التطبيقات وحدود المعدل دون تغيير الشفرة البرمجية الحالية. قم بإنشاء واجهات وهمية سريعة للتركيز على بناء التطبيق بدلاً من كتابة كود إضافي.",
+          "install": "قم بتنزيل المثبت الرسمي لنظام ويندوز x64 أو x86 من مستودع GitHub الخاص بالناشر. بدلاً من ذلك، استخدِم أداة تثبيت الأوامر المذكورة في وثائق الناشر.",
+          "limitations": "يتطلب الوثوق بشهادة محلية لاعتراض طلبات HTTPS بشكل صحيح أثناء جلسات الاختبار."
+        }
+      }
     },
     {
       "id": "abacusai/abacusai-bot",
@@ -5154,7 +5184,8 @@
     "arduino-ide-v2",
     "podman-desktop",
     "godot-engine",
-    "abacusai-bot"
+    "abacusai-bot",
+    "dev-proxy"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -5195,7 +5226,9 @@
     "codeaf": "No verified app logo in publisher README or repository",
     "harnesskit": "No verified app logo in publisher README or repository",
     "mnemo": "No verified app logo in publisher README or repository",
-    "tirith": "No verified app logo in publisher README or repository"
+    "tirith": "No verified app logo in publisher README or repository",
+    "witr": "No verified app logo in publisher README or repository",
+    "pdd": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "rclone": 1,
@@ -5257,7 +5290,10 @@
     "arduino-ide-v2": 1,
     "podman-desktop": 1,
     "godot-engine": 1,
-    "abacusai-bot": 1
+    "abacusai-bot": 1,
+    "witr": 1,
+    "pdd": 1,
+    "dev-proxy": 1
   },
   "target_per_category": 10,
   "available_by_category": {
