@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138268,
+      "stars": 138271,
       "last_release": "2026-12-12T21:59:07Z",
       "last_push": "2026-12-13T19:28:18Z",
       "license": "Apache-2.0",
@@ -162,7 +162,7 @@
       "slug": "rtk",
       "name": "rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 89788,
+      "stars": 89789,
       "last_release": "2026-11-30T08:01:25Z",
       "last_push": "2026-12-13T20:47:24Z",
       "license": "Apache-2.0",
@@ -309,7 +309,7 @@
         "tokens"
       ],
       "category": "Developer",
-      "score": 75.299,
+      "score": 74.099,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -908,7 +908,7 @@
       "slug": "kitty",
       "name": "kitty",
       "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
-      "stars": 36149,
+      "stars": 36150,
       "last_release": "2026-11-23T06:15:27Z",
       "last_push": "2026-12-13T21:31:59Z",
       "license": "GPL-3.0",
@@ -1018,7 +1018,37 @@
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/darksworm/argonaut/main/assets/argonaut_logo_light.svg",
+      "copy": {
+        "en": {
+          "title": "argonaut Download & Desktop Guide | NEXDO",
+          "meta_description": "Download argonaut, a keyboard-first terminal UI for Argo CD. Browse apps, stream status, sync, and roll back safely from your terminal.",
+          "keyword": "argonaut terminal UI",
+          "summary": "Argonaut is a keyboard-first terminal user interface designed for interacting with Argo CD directly from the command line. Users can browse applications, scope views by clusters, namespaces, or projects, and stream live resource statuses. Additional capabilities include triggering syncs, inspecting diffs, and executing rollbacks without switching contexts.",
+          "benefits": "Enables efficient cluster management through keyboard shortcuts and hierarchical drill-down navigation. Supports safe rollbacks and live resource status streaming within a unified terminal workflow.",
+          "install": "Retrieve packages directly from the official GitHub releases page or use the automated install script via curl. Verify compatibility with your specific Linux architecture before manual package execution.",
+          "limitations": "Requires a pre-configured Argo CD CLI session and access to local configuration files for proper authentication. Optional external dependencies like git-delta are needed for enhanced side-by-side diff visualization."
+        },
+        "fr": {
+          "title": "argonaut Télécharger et Guide | NEXDO",
+          "meta_description": "Téléchargez argonaut, une interface terminal pour Argo CD. Parcourez les applications, surveillez les statuts et effectuez des synchronisations.",
+          "keyword": "argonaut terminal UI",
+          "summary": "Argonaut est une interface utilisateur en terminal axée sur le clavier conçue pour gérer Argo CD. Elle permet de parcourir les applications, de filtrer par clusters ou espaces de noms, et de suivre l'état des ressources en direct. Les utilisateurs peuvent également déclencher des synchronisations, inspecter les différences et effectuer des retours arrière.",
+          "benefits": "Permet une navigation hiérarchique rapide au clavier pour surveiller l'état des ressources en temps réel. Facilite le déclenchement de synchronisations et d'opérations de retour arrière directement depuis l'environnement de commande.",
+          "install": "Téléchargez les packages depuis la page officielle des versions GitHub ou utilisez le script d'installation via curl. Assurez-vous d'obtenir l'architecture Linux appropriée pour votre système cible.",
+          "limitations": "Nécessite une session CLI Argo CD préconfigurée et l'accès aux fichiers de configuration locaux pour l'authentification. Des dépendances externes comme git-delta peuvent s'avérer nécessaires pour afficher correctement les différences."
+        },
+        "ar": {
+          "title": "argonaut تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل argonaut، واجهة مستخدم طرفية تعتمد على لوحة المفاتيح لـ Argo CD. استعرض التطبيقات وراقب الحالة وقم بالتزامن بأمان.",
+          "keyword": "argonaut terminal UI",
+          "summary": "ارجونوت هي واجهة مستخدم طرفية تعتمد بشكل أساسي على لوحة المفاتيح مخصصة للتفاعل مع أرجو سي دي. تتيح للمستخدمين استعراض التطبيقات، وتصفية النطاقات حسب المجموعات أو المساحات أو المشاريع، ومراقبة حالة الموارد الحية. تتضمن الميزات أيضاً تشغيل عمليات المزامنة، وفحص الاختلافات، وإجراء التراجع بأمان داخل واجهة الأوامر.",
+          "benefits": "تسهل إدارة الموارد وعرض حالتها الحية بكفاءة عالية باستخدام اختصارات لوحة المفاتيح. تدعم عمليات المزامنة والتراجع بطريقة منظمة ضمن بيئة الطرفية المعتادة.",
+          "install": "قم بتنزيل الحزم مباشرة من صفحة الإصدارات الرسمية على جيثب أو استخدم سكريبت التثبيت عبر الأوامر. تحقق من توافق المعماريات قبل الشروع في التثبيت اليدوي للحزم.",
+          "limitations": "تتطلب وجود جلسة مصادقة مُعدّة مسبقاً لأداة سطر الأوامر الخاصة بـ Argo CD لكي تعمل بشكل صحيح. قد تكون هناك حاجة لأدوات إضافية مثل git-delta لعرض فروق النصوص بشكل أوضح."
+        }
+      }
     },
     {
       "id": "AKolenda/openxplorer",
@@ -1448,7 +1478,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20188,
+      "stars": 20189,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-11T03:37:02Z",
       "license": "GPL-3.0",
@@ -2315,7 +2345,7 @@
       "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
       "stars": 12095,
       "last_release": "2026-11-08T02:28:10Z",
-      "last_push": "2026-12-14T00:39:00Z",
+      "last_push": "2026-12-14T00:50:03Z",
       "license": "MIT",
       "assets": [
         "CodeBurn-0.9.28-arm64.dmg",
@@ -3705,12 +3735,40 @@
       "discovery_source": "GNOME",
       "logo_url": "https://gitlab.gnome.org/uploads/-/system/project/avatar/1839/rect5352.png?v=1776875660",
       "source_readme": "GUPnP DLNA is a small utility library that aims to ease the DLNA-related tasks\r\nsuch as media profile guessing, transcoding to a given profile, etc. # GUPnP DLNA\n\nGUPnP is an object-oriented open source framework for creating UPnP devices and\ncontrol points, written in C using GObject and libsoup. The GUPnP API is\nintended to be easy to use, efficient and flexible.\n\nGUPnP DLNA is a small utility library that aims to ease the DLNA-related tasks\nsuch as media profile guessing, transcoding to a given profile, etc.\n\nGUPnP DLNA is free software released under the GNU LGPL."
+    },
+    {
+      "id": "com.naps2.Naps2",
+      "slug": "naps2",
+      "name": "NAPS2",
+      "description": "Scan documents to PDF and more",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "Flatpak application"
+      ],
+      "repo_url": "https://flathub.org/apps/com.naps2.Naps2",
+      "release_url": "https://flathub.org/apps/com.naps2.Naps2",
+      "topics": [
+        "Graphics",
+        "Office"
+      ],
+      "category": "Creative",
+      "score": 54,
+      "trends": [],
+      "selected_date": "2026-12-14",
+      "source_type": "flathub",
+      "discovery_source": "Flathub",
+      "logo_url": "https://dl.flathub.org/media/com/naps2/Naps2/5a71037c273832c0fa151e41005fa959/icons/128x128/com.naps2.Naps2.png",
+      "source_readme": "Scan documents to PDF and more NAPS2 on Linux allows you to scan from USB (using SANE) and network scanners. Use your chosen\n      settings, or set up multiple profiles for different devices and configurations. Once you've finished\n      scanning, you can save, email, or print with only a couple clicks. Save to PDF, TIFF, JPEG, PNG,\n      or other file types. Easily rotate, crop, and rearrange scanned pages. Adjust brightness, contrast, and apply automatic\n      document corrections to make your scanned pages look great. Use OCR to add searchable text to your\n      PDFs in any of over 100 languages. Use batch scanning, advanced profile settings, and an optional\n      CLI to automate tedious tasks. NAPS2 is available on Windows, Mac, and Linux. Share your scanners over the network so you can\n      use them across devices and operating systems."
     }
   ],
   "published": [
     "patina",
     "wallpapermachine",
-    "mainplane"
+    "mainplane",
+    "argonaut"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -3734,7 +3792,14 @@
     "doublecmd": "No verified app logo in publisher README or repository",
     "gortex": "No verified app logo in publisher README or repository",
     "macpacker": "No verified app logo in publisher README or repository",
-    "yapa-2": "No verified app logo in publisher README or repository"
+    "yapa-2": "No verified app logo in publisher README or repository",
+    "diy-layout-creator": "No verified app logo in publisher README or repository",
+    "neomacs": "No verified app logo in publisher README or repository",
+    "snowair": "No verified app logo in publisher README or repository",
+    "sleek": "No verified app logo in publisher README or repository",
+    "tinta": "No verified app logo in publisher README or repository",
+    "kitty": "No verified app logo in publisher README or repository",
+    "windshift": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "rclone": 1,
@@ -3761,13 +3826,21 @@
     "macpacker": 1,
     "wallpapermachine": 1,
     "yapa-2": 1,
-    "mainplane": 1
+    "mainplane": 1,
+    "diy-layout-creator": 1,
+    "neomacs": 1,
+    "snowair": 1,
+    "sleek": 1,
+    "tinta": 1,
+    "kitty": 1,
+    "windshift": 1,
+    "argonaut": 1
   },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 5,
     "Productivity": 23,
-    "Creative": 37,
+    "Creative": 38,
     "Utilities": 10,
     "Developer": 41
   }

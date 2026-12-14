@@ -43915,5 +43915,74 @@
         "limitations": "يتطلب وجود اشتراكات خاصة بخدمات الذكاء الاصطناعي وأجهزة متوافقة لتشغيل الوكلاء."
       }
     }
+  },
+  {
+    "id": "darksworm/argonaut",
+    "slug": "argonaut",
+    "name": "argonaut",
+    "description": "Keyboard-first terminal UI for Argo CD. Browse apps, scope by clusters/namespaces/projects, stream live resource status, trigger syncs, inspect diffs, and roll back safely — all without leaving your terminal.",
+    "stars": 479,
+    "last_release": "2026-12-11T19:08:19Z",
+    "last_push": "2026-12-13T21:32:57Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "argonaut_2.20.1_linux_amd64.deb",
+      "argonaut_2.20.1_linux_amd64.rpm",
+      "argonaut_2.20.1_linux_arm64.deb",
+      "argonaut_2.20.1_linux_arm64.rpm"
+    ],
+    "repo_url": "https://github.com/darksworm/argonaut",
+    "release_url": "https://github.com/darksworm/argonaut/releases/tag/v2.20.1",
+    "topics": [
+      "argo-cd",
+      "argocd",
+      "cd",
+      "cli",
+      "continuous-delivery",
+      "devops",
+      "gitops",
+      "helm",
+      "infrastructure-as-code",
+      "k8s",
+      "k9s-like",
+      "terminal",
+      "tui"
+    ],
+    "category": "Developer",
+    "score": 66.214,
+    "trends": [],
+    "selected_date": "2026-12-14",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/darksworm/argonaut/main/assets/argonaut_logo_light.svg",
+    "copy": {
+      "en": {
+        "title": "argonaut Download & Desktop Guide | NEXDO",
+        "meta_description": "Download argonaut, a keyboard-first terminal UI for Argo CD. Browse apps, stream status, sync, and roll back safely from your terminal.",
+        "keyword": "argonaut terminal UI",
+        "summary": "Argonaut is a keyboard-first terminal user interface designed for interacting with Argo CD directly from the command line. Users can browse applications, scope views by clusters, namespaces, or projects, and stream live resource statuses. Additional capabilities include triggering syncs, inspecting diffs, and executing rollbacks without switching contexts.",
+        "benefits": "Enables efficient cluster management through keyboard shortcuts and hierarchical drill-down navigation. Supports safe rollbacks and live resource status streaming within a unified terminal workflow.",
+        "install": "Retrieve packages directly from the official GitHub releases page or use the automated install script via curl. Verify compatibility with your specific Linux architecture before manual package execution.",
+        "limitations": "Requires a pre-configured Argo CD CLI session and access to local configuration files for proper authentication. Optional external dependencies like git-delta are needed for enhanced side-by-side diff visualization."
+      },
+      "fr": {
+        "title": "argonaut Télécharger et Guide | NEXDO",
+        "meta_description": "Téléchargez argonaut, une interface terminal pour Argo CD. Parcourez les applications, surveillez les statuts et effectuez des synchronisations.",
+        "keyword": "argonaut terminal UI",
+        "summary": "Argonaut est une interface utilisateur en terminal axée sur le clavier conçue pour gérer Argo CD. Elle permet de parcourir les applications, de filtrer par clusters ou espaces de noms, et de suivre l'état des ressources en direct. Les utilisateurs peuvent également déclencher des synchronisations, inspecter les différences et effectuer des retours arrière.",
+        "benefits": "Permet une navigation hiérarchique rapide au clavier pour surveiller l'état des ressources en temps réel. Facilite le déclenchement de synchronisations et d'opérations de retour arrière directement depuis l'environnement de commande.",
+        "install": "Téléchargez les packages depuis la page officielle des versions GitHub ou utilisez le script d'installation via curl. Assurez-vous d'obtenir l'architecture Linux appropriée pour votre système cible.",
+        "limitations": "Nécessite une session CLI Argo CD préconfigurée et l'accès aux fichiers de configuration locaux pour l'authentification. Des dépendances externes comme git-delta peuvent s'avérer nécessaires pour afficher correctement les différences."
+      },
+      "ar": {
+        "title": "argonaut تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل argonaut، واجهة مستخدم طرفية تعتمد على لوحة المفاتيح لـ Argo CD. استعرض التطبيقات وراقب الحالة وقم بالتزامن بأمان.",
+        "keyword": "argonaut terminal UI",
+        "summary": "ارجونوت هي واجهة مستخدم طرفية تعتمد بشكل أساسي على لوحة المفاتيح مخصصة للتفاعل مع أرجو سي دي. تتيح للمستخدمين استعراض التطبيقات، وتصفية النطاقات حسب المجموعات أو المساحات أو المشاريع، ومراقبة حالة الموارد الحية. تتضمن الميزات أيضاً تشغيل عمليات المزامنة، وفحص الاختلافات، وإجراء التراجع بأمان داخل واجهة الأوامر.",
+        "benefits": "تسهل إدارة الموارد وعرض حالتها الحية بكفاءة عالية باستخدام اختصارات لوحة المفاتيح. تدعم عمليات المزامنة والتراجع بطريقة منظمة ضمن بيئة الطرفية المعتادة.",
+        "install": "قم بتنزيل الحزم مباشرة من صفحة الإصدارات الرسمية على جيثب أو استخدم سكريبت التثبيت عبر الأوامر. تحقق من توافق المعماريات قبل الشروع في التثبيت اليدوي للحزم.",
+        "limitations": "تتطلب وجود جلسة مصادقة مُعدّة مسبقاً لأداة سطر الأوامر الخاصة بـ Argo CD لكي تعمل بشكل صحيح. قد تكون هناك حاجة لأدوات إضافية مثل git-delta لعرض فروق النصوص بشكل أوضح."
+      }
+    }
   }
 ]
