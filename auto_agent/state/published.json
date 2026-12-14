@@ -44935,5 +44935,80 @@
         "limitations": "لا يتضمن إصدار Flatpak القياسي هذا دعم C#/Mono، ويتطلب تثبيت حزمة GodotSharp بدلاً من ذلك. يلزم إجراء إضافات للنظام لتشغيل محررات النصوص الخارجية أو ميزة الاستيراد من Blender."
       }
     }
+  },
+  {
+    "id": "abacusai/abacusai-bot",
+    "slug": "abacusai-bot",
+    "name": "abacusai-bot",
+    "description": "100% free, open-source personal agents for your messaging apps, tools, and services",
+    "stars": 680,
+    "last_release": "2026-12-07T17:36:04Z",
+    "last_push": "2026-12-14T09:32:35Z",
+    "license": "MIT",
+    "assets": [
+      "AbacusAI-Bot-1.1.22-amd64.deb",
+      "AbacusAI-Bot-1.1.22-arm64-setup.exe",
+      "AbacusAI-Bot-1.1.22-arm64.AppImage",
+      "AbacusAI-Bot-1.1.22-arm64.deb",
+      "AbacusAI-Bot-1.1.22-arm64.dmg",
+      "AbacusAI-Bot-1.1.22-x64-setup.exe",
+      "AbacusAI-Bot-1.1.22-x64.dmg",
+      "AbacusAI-Bot-1.1.22-x86_64.AppImage"
+    ],
+    "repo_url": "https://github.com/abacusai/abacusai-bot",
+    "release_url": "https://github.com/abacusai/abacusai-bot/releases/tag/v1.1.22",
+    "topics": [
+      "agent",
+      "ai",
+      "ai-agents",
+      "android",
+      "cli",
+      "coding-agent",
+      "developer-tools",
+      "electron",
+      "ios",
+      "llm",
+      "local-llm",
+      "mcp",
+      "openrouter",
+      "sandbox",
+      "typescript"
+    ],
+    "category": "Security",
+    "score": 63.34,
+    "trends": [],
+    "selected_date": "2026-12-14",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/abacusai/abacusai-bot/main/apps/desktop/build/icon.png",
+    "copy": {
+      "en": {
+        "title": "abacusai-bot Download & Desktop Guide | NEXDO",
+        "meta_description": "Download abacusai-bot, a free open-source desktop personal agent for messaging apps and tools. Read installation steps and security cautions.",
+        "keyword": "abacusai-bot desktop download",
+        "summary": "AbacusAI Bot is a free, open-source personal agent application designed to integrate with messaging apps, tools, and services. Users can configure bots with specific names, instructions, and models to handle recurring tasks, communicate across platforms, and interact with connected services on a schedule. The software is distributed under the MIT license and provides integration options for various model providers.",
+        "benefits": "Provides standing personal agents that maintain individual chat histories, memory, and custom instructions for automated routines. Integrates with multiple messaging networks and external service connectors to manage tasks across various platforms.",
+        "install": "Download the appropriate installer package directly from the official GitHub releases repository or the project download page. Choose the correct asset for your operating system architecture, such as Debian packages, AppImages, macOS disk images, or Windows setup executables.",
+        "limitations": "Bots and routines execute with full tool permissions, meaning they can edit files, execute commands, and send messages through connected accounts without intermediate approval prompts. Review the security and permissions documentation before configuring recurring or remote tasks."
+      },
+      "fr": {
+        "title": "Télécharger abacusai-bot - Guide du Logiciel de Bureau",
+        "meta_description": "Téléchargez abacusai-bot, un agent personnel open-source pour applications de messagerie. Consultez les instructions d'installation et les avertissements.",
+        "keyword": "abacusai-bot télécharger bureau",
+        "summary": "AbacusAI Bot est une application d'agent personnel gratuite et open-source conçue pour s'interfacer avec des applications de messagerie, des outils et des services. Les utilisateurs peuvent configurer des bots dotés de missions, de instructions et de modèles spécifiques pour exécuter des tâches récurrentes et interagir avec des services connectés. Le logiciel est distribué sous licence MIT et prend en charge divers fournisseurs de modèles.",
+        "benefits": "Offre des agents personnels persistants qui conservent leur propre historique de discussion, leur mémoire et leurs instructions personnalisées pour des routines automatisées. S'intègre à plusieurs réseaux de messagerie et connecteurs de services externes pour gérer le travail sur différentes plateformes.",
+        "install": "Téléchargez le paquet d'installation approprié directement depuis le dépôt officiel des versions GitHub ou la page de téléchargement du projet. Sélectionnez l'exécutable correspondant à votre architecture et à votre système d'exploitation, qu'il s'agisse de paquets Debian, d'AppImage, de fichiers DMG pour macOS ou d'installateurs Windows.",
+        "limitations": "Les bots et les routines s'exécutent avec des autorisations d'outils complètes, ce qui leur permet de modifier des fichiers et d'envoyer des messages via des comptes connectés sans validation intermédiaire. Consultez la documentation de sécurité avant de configurer des tâches récurrentes ou distantes."
+      },
+      "ar": {
+        "title": "تحميل برنامج abacusai-bot - دليل سطح المكتب",
+        "meta_description": "قم بتنزيل abacusai-bot، وهو وكيل شخصي مفتوح المصدر للتطبيقات وأدوات المراسلة. اقرأ خطوات التثبيت والتحذيرات الأمنية.",
+        "keyword": "تحميل abacusai-bot سطح المكتب",
+        "summary": "تطبيق AbacusAI Bot هو وكيل شخصي مجاني ومفتوح المصدر مصمم للعمل مع تطبيقات المراسلة والأدوات والخدمات المختلفة. يتيح للمستخدمين تكوين روبوتات بأسماء وتعليمات ونماذج مخصصة لمعالجة المهام المتكررة، والتواصل عبر المنصات، والتفاعل مع الخدمات المتصلة وفق جدول زمني محدد. البرنامج مرخص بموجب رخصة إم آي تي (MIT) ويتيح خيارات تكامل متعددة.",
+        "benefits": "يوفر وكلاء شخصيين يحافظون على سجلات الدردشة والذاكرة والتعليمات المخصصة للروتين الآلي. يتكامل مع شبكات المراسلة المتعددة وموصلات الخدمات الخارجية لإدارة المهام عبر منصات مختلفة.",
+        "install": "قم بتنزيل حزمة المثبت المناسبة مباشرة من مستودع الإصدارات الرسمي على جيت هب أو صفحة تنزيل المشروع. اختر الملف الملائم لبنية نظام التشغيل لديك، مثل حزم دبيان أو ملفات AppImage أو صور أقراص ماك أو ملفات إعداد ويندوز.",
+        "limitations": "تعمل الروبوتات والروتينات بصلاحيات أدوات كاملة، مما يعني قدرتها على تعديل الملفات وتنفيذ الأوامر وإرسال الرسائل عبر الحسابات المتصلة بدون وضع موافقة مسبقة. راجع وثائق الأمان والصلاحيات قبل إعداد مهام متكررة أو عن بعد."
+      }
+    }
   }
 ]
