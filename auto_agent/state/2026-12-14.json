@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138400,
+      "stars": 138402,
       "last_release": "2026-12-12T21:59:07Z",
       "last_push": "2026-12-14T10:30:12Z",
       "license": "Apache-2.0",
@@ -205,7 +205,7 @@
       "slug": "doublecmd",
       "name": "doublecmd",
       "description": "Double Commander is a free cross platform open source file manager with two panels side by side.",
-      "stars": 4935,
+      "stars": 4936,
       "last_release": "2026-12-12T09:37:10Z",
       "last_push": "2026-12-13T23:35:31Z",
       "license": "GPL-2.0",
@@ -225,7 +225,7 @@
         "file-manager"
       ],
       "category": "Developer",
-      "score": 80.419,
+      "score": 80.421,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -945,7 +945,7 @@
       "description": "Self-hosted, open-source work management platform and Jira alternative (AGPL v3).",
       "stars": 615,
       "last_release": "2026-12-09T13:05:18Z",
-      "last_push": "2026-12-14T10:57:22Z",
+      "last_push": "2026-12-14T11:13:23Z",
       "license": "AGPL-3.0",
       "assets": [
         "Windshift-v1.0.0-rc2-macos-arm64.dmg"
@@ -2716,7 +2716,36 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://cdn.rawgit.com/ferventcoder/chocolatey-packages/3d0ce42525e12ad5b9cd528e8cbab011d8db4737/icons/docfx.svg",
-      "source_readme": "DocFx is a documentation generation tool for API reference and Markdown files!\n\n*DocFX* is an API documentation generator for .NET, and currently it supports C# and VB.\nIt generates API reference documentation from triple-slash comments in your source code.\nIt also allows you to use Markdown files to create additional topics such as tutorials and how-tos, and to customize the generated reference documentation.\n*DocFX* builds a static HTML website from your source code and Markdown files, which can be easily hosted on any web servers (for example, *github.io*).\nAlso, *DocFX* provides you the flexibility to customize the layout and style of your website through templates.\nIf you are interested in creating your own website with your own styles, you can follow [how to create custom template](howto_create_custom_template.md) to create custom templates.\n\n### Features\n\n* Website from Source Code and Markdown - DocFX generates Documentation directly from source code (.NET, RESTful API, JavaScript, Java, etc...) and Markdown files.\n* Run Everywhere - DocFX runs on Linux, macOS, and Windows. The generated website can be deployed to any web host with no additional configurations, e.g. Github Pages, Azure Websites...\n* Easy Customization - DocFX provides a flexible way to customize templates and themes easily."
+      "source_readme": "DocFx is a documentation generation tool for API reference and Markdown files!\n\n*DocFX* is an API documentation generator for .NET, and currently it supports C# and VB.\nIt generates API reference documentation from triple-slash comments in your source code.\nIt also allows you to use Markdown files to create additional topics such as tutorials and how-tos, and to customize the generated reference documentation.\n*DocFX* builds a static HTML website from your source code and Markdown files, which can be easily hosted on any web servers (for example, *github.io*).\nAlso, *DocFX* provides you the flexibility to customize the layout and style of your website through templates.\nIf you are interested in creating your own website with your own styles, you can follow [how to create custom template](howto_create_custom_template.md) to create custom templates.\n\n### Features\n\n* Website from Source Code and Markdown - DocFX generates Documentation directly from source code (.NET, RESTful API, JavaScript, Java, etc...) and Markdown files.\n* Run Everywhere - DocFX runs on Linux, macOS, and Windows. The generated website can be deployed to any web host with no additional configurations, e.g. Github Pages, Azure Websites...\n* Easy Customization - DocFX provides a flexible way to customize templates and themes easily.",
+      "copy": {
+        "en": {
+          "title": "DocFX Download & Desktop Guide | NEXDO",
+          "meta_description": "Download DocFX via Chocolatey to generate static HTML documentation websites from .NET source code comments and Markdown files.",
+          "keyword": "DocFX download",
+          "summary": "DocFX is a static site generation tool designed for creating API reference documentation and Markdown-based guides for .NET projects. It processes triple-slash comments from C# and VB source code alongside standalone Markdown files to build deployable HTML websites. The resulting output can be hosted on standard web servers without complex server configurations.",
+          "benefits": "Generates structured API references directly from source code comments to maintain up-to-date developer documentation. Supports custom layouts and styling through flexible templates to match specific project branding.",
+          "install": "Obtain the Chocolatey Windows package from the official community repository. Follow standard package manager commands to install the software on your local machine.",
+          "limitations": "Source code API reference generation is currently limited to C# and VB for .NET."
+        },
+        "fr": {
+          "title": "Télécharger DocFX et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez DocFX via Chocolatey pour générer des sites web de documentation statique à partir de code .NET et de fichiers Markdown.",
+          "keyword": "télécharger DocFX",
+          "summary": "DocFX est un outil de génération de documentation destiné à créer des références d'API et des fichiers Markdown pour .NET. Il analyse les commentaires de code source en C# et VB ainsi que des fichiers Markdown pour produire des sites web HTML statiques. Le contenu généré peut ensuite être hébergé sur n'importe quel serveur web standard.",
+          "benefits": "Automatise la création de documentation technique directement à partir des commentaires du code source. Permet de personnaliser l'apparence du site web généré à l'aide de thèmes et de modèles modulables.",
+          "install": "Récupérez le paquet Chocolatey Windows depuis le dépôt officiel de la communauté. Exécutez la commande d'installation appropriée sur votre poste de travail.",
+          "limitations": "La génération de références d'API à partir du code source se limite aux langages C# et VB."
+        },
+        "ar": {
+          "title": "تحميل برنامج DocFX ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتحميل برنامج DocFX عبر حزمة Chocolatey لإنشاء مواقع وثائق ثابتة من تعليقات الشيفرات البرمجية وملفات ماركداون.",
+          "keyword": "تحميل DocFX",
+          "summary": "DocFX هو أداة لتوليد الوثائق مصممة لإنشاء مرجع واجهات برمجة التطبيقات وملفات ماركداون لمشاريع دوت نت. يقوم بمعالجة التعليقات من شيفرات لغتي سي شارب وفبي بجانب ملفات ماركداون لبناء مواقع إلكترونية ثابتة بلغة إتش تي إم إل. يمكن استضافة المخرجات الناتجة على أي خادم ويب قياسي دون الحاجة لإعدادات معقدة.",
+          "benefits": "يولد مراجع منظمة لواجهات برمجة التطبيقات مباشرة من تعليقات الشيفرة المصدرية لتحديث الوثائق. يوفر المرونة لتخصيص تخطيط ومظهر الموقع الإلكتروني من خلال القوالب.",
+          "install": "احصل على حزمة Chocolatey لنظام ويندوز من مستودع المجتمع الرسمي. اتبع خطوات إدارة الحزم القياسية لتثبيت التطبيق على جهازك.",
+          "limitations": "يقتصر توليد مرجع واجهات برمجة التطبيقات من الشيفرة المصدرية حالياً على لغتي سي شارب وفبي."
+        }
+      }
     },
     {
       "id": "choco:taskbarx",
@@ -2751,7 +2780,7 @@
       "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
       "stars": 12102,
       "last_release": "2026-11-08T02:28:10Z",
-      "last_push": "2026-12-14T10:55:59Z",
+      "last_push": "2026-12-14T11:11:18Z",
       "license": "MIT",
       "assets": [
         "CodeBurn-0.9.28-arm64.dmg",
@@ -3801,7 +3830,7 @@
       "slug": "nomacs",
       "name": "nomacs",
       "description": "nomacs is a free image viewer for windows, linux, and mac systems.",
-      "stars": 3418,
+      "stars": 3419,
       "last_release": "2026-11-05T10:44:15Z",
       "last_push": "2026-12-13T14:29:32Z",
       "license": "GPL-3.0",
@@ -3824,7 +3853,7 @@
         "picture-viewer"
       ],
       "category": "Creative",
-      "score": 44.905,
+      "score": 44.907,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -5477,7 +5506,8 @@
     "wsl-ui",
     "pier",
     "simple-sticky-notes",
-    "stremio"
+    "stremio",
+    "docfx"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -5523,7 +5553,8 @@
     "pdd": "No verified app logo in publisher README or repository",
     "g-suite-sync-for-microsoft-outlook-gssmo-install": "App name missing in en title",
     "google-workspace-sync-for-microsoft-outlook-gwsmo-install": "App name missing in en title",
-    "outlook-caldav-synchronizer-install": "App name missing in en title"
+    "outlook-caldav-synchronizer-install": "App name missing in en title",
+    "t-clock-redux-portable": "App name missing in en title"
   },
   "attempts": {
     "rclone": 1,
@@ -5596,7 +5627,9 @@
     "g-suite-sync-for-microsoft-outlook-gssmo-install": 1,
     "google-workspace-sync-for-microsoft-outlook-gwsmo-install": 1,
     "outlook-caldav-synchronizer-install": 1,
-    "stremio": 1
+    "stremio": 1,
+    "t-clock-redux-portable": 1,
+    "docfx": 1
   },
   "target_per_category": 10,
   "available_by_category": {
