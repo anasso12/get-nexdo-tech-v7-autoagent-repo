@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138330,
+      "stars": 138331,
       "last_release": "2026-12-12T21:59:07Z",
       "last_push": "2026-12-14T03:17:53Z",
       "license": "Apache-2.0",
@@ -280,7 +280,7 @@
       "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
       "stars": 2929,
       "last_release": "2026-12-09T00:48:08Z",
-      "last_push": "2026-12-14T04:37:04Z",
+      "last_push": "2026-12-14T05:14:36Z",
       "license": "Apache-2.0",
       "assets": [
         "gortex_linux_amd64.deb",
@@ -668,7 +668,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 1942,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-14T05:01:30Z",
+      "last_push": "2026-12-14T05:15:57Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -709,7 +709,7 @@
       "slug": "snowair",
       "name": "SnowAir",
       "description": "SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。",
-      "stars": 1443,
+      "stars": 1444,
       "last_release": "2026-12-09T01:15:46Z",
       "last_push": "2026-12-13T13:23:44Z",
       "license": "Apache-2.0",
@@ -739,7 +739,7 @@
         "windows"
       ],
       "category": "Creative",
-      "score": 68.111,
+      "score": 68.115,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -1873,7 +1873,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/com/github/maoschanz.drawing/5bc03ee79bd05cb9ea7e121403f7c743/icons/128x128/com.github.maoschanz.drawing.png",
-      "source_readme": "Edit screenshots or memes This basic image editor can resize, crop, or rotate an image, apply simple filters, insert or\n      censor text, and manipulate a selected portion of the picture (cut/copy/paste/drag/…) And of course, you can draw! Using tools such as the pencil, the straight line, the curve tool,\n      many shapes, several brushes, and their various colors and options. Supported file types include PNG, JPEG and BMP."
+      "source_readme": "Edit screenshots or memes This basic image editor can resize, crop, or rotate an image, apply simple filters, insert or\n      censor text, and manipulate a selected portion of the picture (cut/copy/paste/drag/…) And of course, you can draw! Using tools such as the pencil, the straight line, the curve tool,\n      many shapes, several brushes, and their various colors and options. Supported file types include PNG, JPEG and BMP.",
+      "copy": {
+        "en": {
+          "title": "Drawing Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Drawing desktop software for creative editing. Review supported file types, key features, and installation steps.",
+          "keyword": "Drawing desktop software",
+          "summary": "Drawing is a creative desktop application designed to edit screenshots and memes. It allows users to resize, crop, rotate images, apply simple filters, insert or censor text, and manipulate selected picture portions. Additionally, users can draw using pencils, straight lines, curves, shapes, and brushes in PNG, JPEG, and BMP formats.",
+          "benefits": "Enables precise editing tasks such as cropping, rotating, and censoring text on images. Provides standard drawing tools including brushes, shapes, and customizable colors.",
+          "install": "Obtain the Flatpak application package from the official Flathub repository. Follow standard Flatpak installation steps to set up the software on a compatible desktop system.",
+          "limitations": "File type support is limited to PNG, JPEG, and BMP formats. Publisher documentation does not specify precise hardware benchmarks or compatibility details."
+        },
+        "fr": {
+          "title": "Téléchargement et Guide de Drawing | NEXDO",
+          "meta_description": "Téléchargez le logiciel de bureau Drawing pour l'édition d'images. Consultez les fonctionnalités, formats pris en charge et l'installation.",
+          "keyword": "logiciel de bureau Drawing",
+          "summary": "Drawing est une application de bureau créative conçue pour éditer des captures d'écran ou des mèmes. Elle permet de redimensionner, rogner ou pivoter des images, d'appliquer des filtres simples, d'insérer ou de censurer du texte, et de manipuler des portions sélectionnées. Les utilisateurs peuvent également dessiner à l'aide de crayons, de lignes droites, de courbes, de formes et de pinceaux pour des fichiers PNG, JPEG et BMP.",
+          "benefits": "Permet des tâches d'édition essentielles comme le rognage, la rotation et l'insertion de texte. Offre une gamme d'outils de dessin comprenant des pinceaux, des formes et des couleurs variées.",
+          "install": "Téléchargez le paquet d'application Flatpak depuis le dépôt officiel Flathub. Suivez les instructions d'installation Flatpak standard pour installer le logiciel.",
+          "limitations": "La prise en charge des fichiers se limite aux formats PNG, JPEG et BMP. La documentation de l'éditeur ne précise pas les configurations matérielles requises."
+        },
+        "ar": {
+          "title": "تحميل برنامج Drawing ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب Drawing لتحرير الصور. اطلع على الميزات المدعومة وخطوات التثبيت من المصدر الرسمي.",
+          "keyword": "برنامج سطح المكتب Drawing",
+          "summary": "تطبيق Drawing هو برنامج مكتب إبداعي مصمم لتحرير لقطات الشاشة أو الميمز. يتيح للمستخدمين تغيير الحجم، أو القص، أو التدوير، وتطبيق مرشحات بسيطة، وإدراج أو رقابة النص، ومعالجة أجزاء محددة من الصورة. كما يدعم الرسم باستخدام أدوات مثل قلم الرصاص، والخطوط المستقيم، والأشكال، والفرش لأنواع ملفات PNG وJPEG وBMP.",
+          "benefits": "يسهل مهام التحرير الأساسية مثل القص والتدوير وإضافة النص. يوفر أدوات رسم قياسية تتضمن فرشاة وأشكال وألوان متعددة.",
+          "install": "احصل على حزمة تطبيق Flatpak من مستودع Flathub الرسمي. اتبع خطوات تثبيت Flatpak القياسية لإعداد البرنامج على نظام سطح المكتب المتوافق.",
+          "limitations": "دعم أنواع الملفات يقتصر على تنسيقات PNG وJPEG وBMP. لا توضح وثائق الناشر مواصفات الأجهزة المطلوبة بالتفصيل."
+        }
+      }
     },
     {
       "id": "net.epson.epsonscan2",
@@ -3976,7 +4005,7 @@
       "description": "A fast, native terminal for Windows. Formerly winghostty. 🌙",
       "stars": 613,
       "last_release": "2026-11-25T07:59:14Z",
-      "last_push": "2026-12-14T05:10:48Z",
+      "last_push": "2026-12-14T05:17:07Z",
       "license": "MIT",
       "assets": [
         "noctty-1.3.139-windows-arm64-setup.exe",
@@ -3990,7 +4019,7 @@
         "windows"
       ],
       "category": "Developer",
-      "score": 47.95,
+      "score": 48.0,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -4478,7 +4507,8 @@
     "iosbackup",
     "qwen-audio-agent",
     "agentpet",
-    "xnview-mp"
+    "xnview-mp",
+    "drawing"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -4572,7 +4602,8 @@
     "harnesskit": 1,
     "agentpet": 1,
     "mnemo": 1,
-    "xnview-mp": 1
+    "xnview-mp": 1,
+    "drawing": 1
   },
   "target_per_category": 10,
   "available_by_category": {
