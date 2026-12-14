@@ -487,7 +487,7 @@
       "description": "Fast, resource-efficient, deduplicated backups in Rust — with YAML config, built-in scheduling, desktop GUI, and multi-backend storage.",
       "stars": 749,
       "last_release": "2026-12-12T09:32:28Z",
-      "last_push": "2026-12-14T09:43:13Z",
+      "last_push": "2026-12-14T10:37:15Z",
       "license": "GPL-3.0",
       "assets": [
         "vykar-gui-v0.30.0-x86_64.AppImage"
@@ -943,9 +943,9 @@
       "slug": "windshift",
       "name": "windshift",
       "description": "Self-hosted, open-source work management platform and Jira alternative (AGPL v3).",
-      "stars": 614,
+      "stars": 615,
       "last_release": "2026-12-09T13:05:18Z",
-      "last_push": "2026-12-14T10:01:22Z",
+      "last_push": "2026-12-14T10:29:30Z",
       "license": "AGPL-3.0",
       "assets": [
         "Windshift-v1.0.0-rc2-macos-arm64.dmg"
@@ -975,7 +975,7 @@
         "work-management"
       ],
       "category": "Productivity",
-      "score": 67.158,
+      "score": 67.167,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub Productivity",
@@ -4149,22 +4149,22 @@
       "name": "noctty",
       "description": "A fast, native terminal for Windows. Formerly winghostty. 🌙",
       "stars": 613,
-      "last_release": "2026-11-25T07:59:14Z",
-      "last_push": "2026-12-14T07:38:55Z",
+      "last_release": "2026-12-14T10:30:49Z",
+      "last_push": "2026-12-14T10:30:48Z",
       "license": "MIT",
       "assets": [
-        "noctty-1.3.139-windows-arm64-setup.exe",
-        "noctty-1.3.139-windows-x64-setup.exe"
+        "noctty-1.4.101-windows-arm64-setup.exe",
+        "noctty-1.4.101-windows-x64-setup.exe"
       ],
       "repo_url": "https://github.com/amanthanvi/noctty",
-      "release_url": "https://github.com/amanthanvi/noctty/releases/tag/v1.3.139",
+      "release_url": "https://github.com/amanthanvi/noctty/releases/tag/v1.4.101",
       "topics": [
         "terminal",
         "terminal-emulator",
         "windows"
       ],
       "category": "Developer",
-      "score": 46.65,
+      "score": 69.45,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -5294,6 +5294,70 @@
           "limitations": "يتطلب تثبيت حزم MSIX الموقعّة خارج متجر Microsoft إجراء خطوة لمرة واحدة للوثوق بالشهادة. الحزم غير الموقعّة التي تنتهي بـ store.msix مخصصة حصرياً لمتجر التطبيقات."
         }
       }
+    },
+    {
+      "id": "runloom/pier",
+      "slug": "pier",
+      "name": "pier",
+      "description": "几个 AI 终端开着，谁在等你一眼能看见。Claude Code、Codex 还在原来的终端里，旁边就能改文件、看 Git。macOS 本地工作台。",
+      "stars": 927,
+      "last_release": "2026-12-14T10:29:07Z",
+      "last_push": "2026-12-14T09:58:29Z",
+      "license": "AGPL-3.0",
+      "assets": [
+        "Pier-0.1.69-arm64.dmg",
+        "Pier-0.1.69.dmg"
+      ],
+      "repo_url": "https://github.com/runloom/pier",
+      "release_url": "https://github.com/runloom/pier/releases/tag/v0.1.69",
+      "topics": [
+        "ai",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "electron",
+        "ghostty",
+        "git",
+        "macos",
+        "runloom",
+        "terminal"
+      ],
+      "category": "Developer",
+      "score": 71.605,
+      "trends": [],
+      "selected_date": "2026-12-14",
+      "discovery_source": "GitHub",
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/runloom/pier/main/build/icon.png",
+      "copy": {
+        "en": {
+          "title": "Pier Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Pier for macOS to manage AI coding terminals, edit files, and review Git diffs from a single desktop workspace. Read system requirements.",
+          "keyword": "Pier macOS download",
+          "summary": "Pier is a macOS desktop workspace designed to monitor and manage multiple AI coding terminal sessions, such as Claude Code and Codex, alongside file editing and Git workflows. Instead of acting as another chat window, it keeps original terminals running while allowing users to track session states, stage changes, and navigate projects. The application integrates terminal control, file previews, and workspace layouts into a native interface.",
+          "benefits": "Centralizes active, waiting, and error states of terminal sessions into a single view for quicker navigation. Provides integrated file editing and Git staging capabilities without requiring a separate editor window.",
+          "install": "Download the current macOS release for Apple Silicon or Intel from the official GitHub releases page. Open Pier and select a project folder to begin running agents and reviewing changes.",
+          "limitations": "The application does not include built-in task ledgers or automated scheduling tools. Canvas features for combining terminals and states into dashboards are still in development."
+        },
+        "fr": {
+          "title": "Télécharger Pier : Guide et Bureau | NEXDO",
+          "meta_description": "Téléchargez Pier pour macOS pour gérer vos terminaux de code IA, éditer des fichiers et suivre Git depuis un espace de travail unique. Guide d'installation.",
+          "keyword": "télécharger Pier macOS",
+          "summary": "Pier est un espace de travail de bureau pour macOS conçu pour surveiller et gérer plusieurs sessions de terminaux de code IA, comme Claude Code ou Codex, tout en gérant l'édition de fichiers et Git. Plutôt que de fonctionner comme une simple fenêtre de chat, l'application maintient les terminaux d'origine actifs tout en centralisant les états des sessions. Elle intègre également des outils de prévisualisation de fichiers, de gestion des modifications et de disposition de l'espace de travail.",
+          "benefits": "Permet de visualiser centralement les états actifs, en attente ou en erreur des différentes sessions de terminal. Intègre l'édition de fichiers et les commandes Git de base directement dans l'interface de l'application.",
+          "install": "Téléchargez la version macOS actuelle pour Apple Silicon ou Intel depuis la page officielle des versions sur GitHub. Ouvrez Pier et sélectionnez un dossier de projet pour lancer vos agents et parcourir les modifications.",
+          "limitations": "L'application ne propose pas de registre de tâches intégré ni d'outils de planification automatique. Les fonctionnalités de tableaux de bord visuels sont encore en cours de développement."
+        },
+        "ar": {
+          "title": "تحميل برنامج Pier ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج Pier لنظام macOS لإدارة محطات طرفية للذكاء الاصطناعي، وتحرير الملفات، ومراجعة تغييرات Git من مساحة عمل واحدة. تعرف على متطلبات التثبيت.",
+          "keyword": "تحميل Pier لنظام macOS",
+          "summary": "يعتبر Pier مساحة عمل لسطح مكتب macOS مخصصة لمراقبة وإدارة جلسات الأوامر الطرفية لأكواد الذذكاء الاصطناعي مثل Claude Code وCodex، إلى جانب تحرير الملفات ومهام Git. لا يعمل التطبيق لنافذة محادثة مستقلة، بل يحافظ على تشغيل المحطات الطرفية الأصلية مع تركيز متابعة حالات الجلسات ومراجعة التغييرات. يجمع التطبيق بين التحكم في الطرفيات معاينة الملفات وتخطيطات العمل في واجهة واحدة.",
+          "benefits": "يجمع حالات الجلسات النشطة أو التي تنتظر إجراءً أو التي تحتوي على أخطاء في عرض مركزي واحد لسهولة التنقل. يوفر قدرات تحرير الملفات ومتابعة تغييرات Git دون الحاجة لفتح محرر إضافي منفصل.",
+          "install": "قم بتنزيل إصدار macOS الحالي لأجهزة Apple Silicon أو Intel من صفحة الإصدارات الرسمية على GitHub. افتح التطبيق وحدد مجلد المشروع لبدء تشغيل وكلاء الأوامر واستعراض التغييرات.",
+          "limitations": "لا يحتوي التطبيق على سجل مهام مدمج أو أدوات جدولة آلية. ميزات لوحات المعلومات الرسومية لا تزال قيد التطوير."
+        }
+      }
     }
   ],
   "published": [
@@ -5320,7 +5384,8 @@
     "abacusai-bot",
     "dev-proxy",
     "hivedock",
-    "wsl-ui"
+    "wsl-ui",
+    "pier"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -5430,7 +5495,8 @@
     "pdd": 1,
     "dev-proxy": 1,
     "hivedock": 1,
-    "wsl-ui": 1
+    "wsl-ui": 1,
+    "pier": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -5438,6 +5504,6 @@
     "Productivity": 24,
     "Creative": 41,
     "Utilities": 11,
-    "Developer": 57
+    "Developer": 58
   }
 }
