@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138404,
+      "stars": 138406,
       "last_release": "2026-12-12T21:59:07Z",
-      "last_push": "2026-12-14T11:24:52Z",
+      "last_push": "2026-12-14T11:37:54Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -40,7 +40,7 @@
       "slug": "rclone",
       "name": "rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 61756,
+      "stars": 61758,
       "last_release": "2026-12-09T20:24:19Z",
       "last_push": "2026-12-11T11:32:58Z",
       "license": "MIT",
@@ -1104,7 +1104,7 @@
         "wysiwyg"
       ],
       "category": "Creative",
-      "score": 65.272,
+      "score": 65.322,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -1140,9 +1140,9 @@
       "id": "choco:avastfreeantivirus",
       "slug": "avast-free-antivirus-install",
       "name": "Avast Free Antivirus (Install)",
-      "description": "Free antivirus software from Avast.\n\n## Notes\n\n- The software and package do not support Server operating systems.\n- The vendor releases one installer and if they update it, the checksum changes and it then becomes invalid for any existing packages. Until the next version is released, please use the",
+      "description": "Free antivirus software from Avast.\n\n**NOTE:** This package can take upwards of 10 minutes to complete the install (depending on your computer specs and internet bandwidth).\n**NOTE:** The uninstall for this package **is not silent**.\n\n**NOTE**: This is an automatically updated package. If you find i",
       "stars": 0,
-      "last_release": "2025-08-20",
+      "last_release": "2021-07-28",
       "last_push": "",
       "license": "https://www.avast.com/eula-avast-consumer-products",
       "assets": [
@@ -1160,7 +1160,7 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://cdn.jsdelivr.net/gh/pauby/ChocoPackages@6cf2f9f5/icons/avastfreeantivirus.png",
-      "source_readme": "Free antivirus software from Avast.\n\n## Notes\n\n- The software and package do not support Server operating systems.\n- The vendor releases one installer and if they update it, the checksum changes and it then becomes invalid for any existing packages. Until the next version is released, please use the `--ignore-checksums` switch with Chocolatey CLI.\n- This package can take upwards of 10 minutes to complete the install (depending on your computer specs, internet bandwidth etc.).\n- The uninstall for this package **is not silent**.\n- This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly."
+      "source_readme": "Free antivirus software from Avast.\n\n**NOTE:** This package can take upwards of 10 minutes to complete the install (depending on your computer specs and internet bandwidth).\n**NOTE:** The uninstall for this package **is not silent**.\n\n**NOTE**: This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly."
     },
     {
       "id": "ancwrd1/snx-rs",
@@ -2565,7 +2565,7 @@
       "name": "Google Workspace Sync for Microsoft Outlook® (GWSMO) (Install)",
       "description": "---\n\n### [choco://google-workspace-sync](choco://google-workspace-sync)\nTo use choco:// protocol URLs, install [(unofficial) choco:// Protocol support ](https://chocolatey.org/packages/choco-protocol-support)\n\n---\n\n## What is GWSMO?\n\nIf your organization has switched to a Google Account but you'd li",
       "stars": 0,
-      "last_release": "2022-05-23",
+      "last_release": "2021-07-28",
       "last_push": "",
       "license": "https://workspace.google.com/terms/premier_terms.html",
       "assets": [
@@ -2582,7 +2582,7 @@
       "selected_date": "2026-12-14",
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
-      "logo_url": "https://cdn.statically.io/gh/lansalot/google-workspace-sync/main/google.png",
+      "logo_url": "https://4.bp.blogspot.com/-Pp8TROoyTwc/VeXXFhKQwWI/AAAAAAAACPo/b2g71CJ_Hj8/s1600/inline-googles-new-logo.png",
       "source_readme": "---\n\n### [choco://google-workspace-sync](choco://google-workspace-sync)\nTo use choco:// protocol URLs, install [(unofficial) choco:// Protocol support ](https://chocolatey.org/packages/choco-protocol-support)\n\n---\n\n## What is GWSMO?\n\nIf your organization has switched to a Google Account but you'd like to keep using Microsoft Outlook, you can use GWSMO. GWSMO is a plugin that synchronizes your mail, calendar events, contacts, notes, and tasks between your new Google Account and Outlook.\n\n\n#### System requirements: \n* Requires G Suite, G Suite for Education, or G Suite for Government\n* Windows Vista (32 bit) SP1 \n* Windows Vista (64 bit) SP1 \n* Windows 7 (32 and 64 bit) \n* Windows 8 (32 and 64 bit) \n* Windows 10 (32 and 64 bit)\n* Microsoft Outlook 2003® SP3 \n* Microsoft Outlook 2007® SP2 (or SP1 with hotfix) \n* Microsoft Outlook 2010® (32 and 64 bit) \n* Microsoft Outlook 2013® (32 and 64 bit) \n* Microsoft Outlook 2016® (32 and 64 bit)\t\n* Microsoft Outlook 2019® (32 and 64 bit)\t\n---"
     },
     {
@@ -2809,7 +2809,7 @@
       "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
       "stars": 12102,
       "last_release": "2026-11-08T02:28:10Z",
-      "last_push": "2026-12-14T11:11:18Z",
+      "last_push": "2026-12-14T11:34:00Z",
       "license": "MIT",
       "assets": [
         "CodeBurn-0.9.28-arm64.dmg",
@@ -3210,7 +3210,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.komodo.svg",
-      "source_readme": "KomoDo is a todo manager that uses todo.txt specification. It parses any compliant todo.txt files and turns them into easy to use list of tasks. KomoDo has built-in help for the todo.txt specification, so it's suitable for newcomers too! KomoDo nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/komodo-nightly/org.kde.komodo.flatpakref"
+      "source_readme": "KomoDo is a todo manager that uses todo.txt specification. It parses any compliant todo.txt files and turns them into easy to use list of tasks. KomoDo has built-in help for the todo.txt specification, so it's suitable for newcomers too! KomoDo nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/komodo-nightly/org.kde.komodo.flatpakref",
+      "copy": {
+        "en": {
+          "title": "KomoDo Download & Desktop Guide | NEXDO",
+          "meta_description": "Download KomoDo for desktop. Manage todo.txt files with this KDE productivity tool. View install steps, license details, and usage constraints.",
+          "keyword": "KomoDo desktop download",
+          "summary": "KomoDo is a desktop task manager that relies on the todo.txt specification to parse compliant files into structured task lists. Designed as a KDE desktop application, it includes built-in help for the todo.txt standard to assist new users. Nightly installers are distributed via the KDE CDN for testing purposes.",
+          "benefits": "Parses compliant todo.txt files into an easy-to-use task list interface. Features built-in help explaining the todo.txt specification for beginners.",
+          "install": "Download the flatpakref file from the official KDE source and open it using your software center. Alternatively, run the flatpak install command in your terminal to complete setup.",
+          "limitations": "Nightly installers from the KDE CDN are intended for testing purposes and may lack stability. Last release version and specific device compatibility details are unknown."
+        },
+        "fr": {
+          "title": "Télécharger KomoDo | Guide Bureau NEXDO",
+          "meta_description": "Téléchargez KomoDo sur bureau. Gérez vos fichiers todo.txt avec cet outil KDE. Consultez les étapes d'installation, la licence et les limites.",
+          "keyword": "télécharger KomoDo bureau",
+          "summary": "KomoDo est un gestionnaire de tâches de bureau qui utilise la spécification todo.txt pour analyser les fichiers compatibles et les transformer en listes de tâches. Conçu comme une application de bureau KDE, il intègre une aide sur le format todo.txt pour les nouveaux utilisateurs. Des installateurs nocturnes sont disponibles sur le CDN KDE pour des tests.",
+          "benefits": "Analyse les fichiers todo.txt conformes pour afficher une liste de tâches claire. Intègre une aide sur la spécification pour faciliter la prise en main.",
+          "install": "Téléchargez le fichier flatpakref depuis la source officielle KDE et ouvrez-le avec votre logithèque. Vous pouvez aussi exécuter la commande flatpak install dans votre terminal.",
+          "limitations": "Les versions nocturnes du CDN KDE servent uniquement aux tests et peuvent présenter des instabilités. La dernière version stable et la compatibilité matérielle exacte sont inconnues."
+        },
+        "ar": {
+          "title": "تحميل KomoDo ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل KomoDo لسطح المكتب. إدارة ملفات todo.txt باستخدام أداة الإنتاجية هذه من كدي. اطلع على خطوات التثبيت والترخيص والقيود.",
+          "keyword": "تحميل برنامج KomoDo",
+          "summary": "برنامج KomoDo هو مدير مهام لسطح المكتب يعتمد على مواصفات todo.txt لتحويل الملفات المتوافقة إلى قوائم مهام منظمة. تم تطويره كبرنامج لبيئة سطح المكتب كدي، ويتضمن مساعدة مدمجة لمعيار todo.txt لتسهيل الاستخدام على المبتدئين. تتوفر إصدارات ليلية عبر شبكة CDN الخاصة بـ KDE لأغراض الاختبار.",
+          "benefits": "يقوم بتحليل ملفات todo.txt المتوافقة وتحويلها إلى واجهة قائمة مهام سهلة الاستخدام. يحتوي على مساعدة مدمجة توضح مواصفات todo.txt للمستخدمين الجدد.",
+          "install": "قم بتنزيل ملف flatpakref من مصدر KDE الرسمي وافتحه باستخدام مركز البرمجيات الخاص بك. بدلاً من ذلك، قم بتشغيل أمر تثبيت flatpak في جهاز الطرفية.",
+          "limitations": "الإصدارات الليلية موجهة لأغراض الاختبار فقط وقد تفتقر للاستقرار. تاريخ اخر إصدار وتفاصيل توافق الجهاز غير معروفة."
+        }
+      }
     },
     {
       "id": "kde:krename",
@@ -4995,7 +5024,7 @@
       "slug": "excalidrawz",
       "name": "ExcalidrawZ",
       "description": "【Unofficial】Excalidraw app for mac. Powered by pure SwiftUI.",
-      "stars": 2045,
+      "stars": 2046,
       "last_release": "2026-12-05T06:03:59Z",
       "last_push": "2026-12-14T08:46:42Z",
       "license": "MIT",
@@ -5012,7 +5041,7 @@
         "swiftui"
       ],
       "category": "Creative",
-      "score": 67.428,
+      "score": 67.431,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub Productivity",
@@ -5574,7 +5603,8 @@
     "simple-sticky-notes",
     "stremio",
     "docfx",
-    "taskbarx"
+    "taskbarx",
+    "komodo"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -5697,7 +5727,8 @@
     "stremio": 1,
     "t-clock-redux-portable": 1,
     "docfx": 1,
-    "taskbarx": 1
+    "taskbarx": 1,
+    "komodo": 1
   },
   "target_per_category": 10,
   "available_by_category": {
