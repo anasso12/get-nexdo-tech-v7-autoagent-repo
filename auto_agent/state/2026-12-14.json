@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138339,
+      "stars": 138342,
       "last_release": "2026-12-12T21:59:07Z",
       "last_push": "2026-12-14T03:17:53Z",
       "license": "Apache-2.0",
@@ -280,7 +280,7 @@
       "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
       "stars": 2929,
       "last_release": "2026-12-09T00:48:08Z",
-      "last_push": "2026-12-14T05:37:14Z",
+      "last_push": "2026-12-14T06:15:44Z",
       "license": "Apache-2.0",
       "assets": [
         "gortex_linux_amd64.deb",
@@ -668,7 +668,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 1942,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-14T05:32:39Z",
+      "last_push": "2026-12-14T06:06:41Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -709,7 +709,7 @@
       "slug": "snowair",
       "name": "SnowAir",
       "description": "SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。",
-      "stars": 1447,
+      "stars": 1448,
       "last_release": "2026-12-14T05:38:31Z",
       "last_push": "2026-12-14T05:38:25Z",
       "license": "Apache-2.0",
@@ -739,7 +739,7 @@
         "windows"
       ],
       "category": "Creative",
-      "score": 73.976,
+      "score": 73.979,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub Productivity",
@@ -829,7 +829,7 @@
       "slug": "tinta",
       "name": "tinta",
       "description": "Fast, lightweight markdown viewer & reader for Windows. Native C++ with Direct2D — <5MB binary, <100ms startup, no Electron. 10 themes, TOC, search, edit mode.",
-      "stars": 511,
+      "stars": 512,
       "last_release": "2026-12-13T13:35:13Z",
       "last_push": "2026-12-13T22:32:27Z",
       "license": "MIT",
@@ -857,7 +857,7 @@
         "windows-app"
       ],
       "category": "Creative",
-      "score": 68.601,
+      "score": 68.611,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -932,7 +932,7 @@
         "vt100"
       ],
       "category": "Developer",
-      "score": 67.248,
+      "score": 66.048,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -1478,7 +1478,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20196,
+      "stars": 20197,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-11T03:37:02Z",
       "license": "GPL-3.0",
@@ -2236,7 +2236,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/org/godotengine/Godot.desktop/7d0473583b3a7a60927f7e289669a20c/icons/128x128/org.godotengine.Godot.desktop.png",
-      "source_readme": "Easily create 2D and 3D games The feature-packed, cross-platform game engine to create 2D and 3D games from a unified interface. Godot Engine provides a comprehensive set of common tools, so that you can focus on making games without having to reinvent the wheel. Games can be exported in one click to a number of platforms, including the major desktop platforms (Linux, macOS, Windows) as well as mobile (Android, iOS), web-based (HTML5) platforms and consoles (Switch, PS4 and Xbox One - via thirdparty publishers). Completely free and open source under the very permissive MIT license. No strings attached, no royalties, nothing. Your game is yours down to the last line of engine code. Godot's development is fully independent and community-driven, empowering you to help shape the engine to match your expectations. It is supported by the non-profit Godot Foundation. Create games with ease, using Godot's unique approach to game development: Nodes for all your needs. Godot comes with hundreds of built-in nodes that make game design a breeze. You can also create your own for custom behaviors, editors and much more. Flexible scene system. Create node compositions with support for instancing and inheritance. Visual editor with all the tools you need packed into a beautiful and uncluttered context-sensitive UI. Friendly content creation pipeline for artists, level designers, animators and everything in between. Persistent live editing where changes are not lost after stopping the game. It even works on mobile devices! Create your own custom tools with ease using the incredible tool system. Current limitations of this Flatpak version: For C#/Mono support, install org.godotengine.GodotSharp instead: https://flathub.org/apps/org.godotengine.GodotSharp External script editors are supported, but you need to follow the steps described here: https://github.com/flathub/org.godotengine.Godot#using-an-external-script-editor Godot 4's Blender importer is supported, but Blender needs to be installed on your system and you need to follow the steps described here: https://github.com/flathub/org.godotengine.Godot#using-blender For projects using text-to-speech, make sure speech-dispatcher is installed on your system, so that this Flatpak can access it."
+      "source_readme": "Easily create 2D and 3D games The feature-packed, cross-platform game engine to create 2D and 3D games from a unified interface. Godot Engine provides a comprehensive set of common tools, so that you can focus on making games without having to reinvent the wheel. Games can be exported in one click to a number of platforms, including the major desktop platforms (Linux, macOS, Windows) as well as mobile (Android, iOS), web-based (HTML5) platforms and consoles (Switch, PS4 and Xbox One - via thirdparty publishers). Completely free and open source under the very permissive MIT license. No strings attached, no royalties, nothing. Your game is yours down to the last line of engine code. Godot's development is fully independent and community-driven, empowering you to help shape the engine to match your expectations. It is supported by the non-profit Godot Foundation. Create games with ease, using Godot's unique approach to game development: Nodes for all your needs. Godot comes with hundreds of built-in nodes that make game design a breeze. You can also create your own for custom behaviors, editors and much more. Flexible scene system. Create node compositions with support for instancing and inheritance. Visual editor with all the tools you need packed into a beautiful and uncluttered context-sensitive UI. Friendly content creation pipeline for artists, level designers, animators and everything in between. Persistent live editing where changes are not lost after stopping the game. It even works on mobile devices! Create your own custom tools with ease using the incredible tool system. Current limitations of this Flatpak version: For C#/Mono support, install org.godotengine.GodotSharp instead: https://flathub.org/apps/org.godotengine.GodotSharp External script editors are supported, but you need to follow the steps described here: https://github.com/flathub/org.godotengine.Godot#using-an-external-script-editor Godot 4's Blender importer is supported, but Blender needs to be installed on your system and you need to follow the steps described here: https://github.com/flathub/org.godotengine.Godot#using-blender For projects using text-to-speech, make sure speech-dispatcher is installed on your system, so that this Flatpak can access it.",
+      "copy": {
+        "en": {
+          "title": "Godot Engine Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Godot Engine via Flatpak to build 2D and 3D games. Review MIT license details, official installation steps, and system constraints.",
+          "keyword": "Godot Engine desktop guide",
+          "summary": "Godot Engine is a cross-platform development environment designed for creating 2D and 3D games from a unified interface. It features a node-based architecture, a flexible scene system, and a visual editor with live editing capabilities. Distributed under the MIT license, the software provides a comprehensive toolset supported by the Godot Foundation.",
+          "benefits": "Developers can utilize hundreds of built-in nodes and a persistent live editing workflow that retains changes after stopping the game. The engine enables one-click exports to desktop, mobile, web, and console platforms.",
+          "install": "Obtain the Flatpak application package from the official Flathub repository at flathub.org/apps/org.godotengine.Godot. Follow standard Flatpak installation commands on your Linux system to set up the software.",
+          "limitations": "This standard Flatpak release lacks C#/Mono support, requiring the separate GodotSharp package instead. Additional system configuration is necessary to use external script editors, Blender import features, or text-to-speech functionality."
+        },
+        "fr": {
+          "title": "Godot Engine : Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez Godot Engine via Flatpak pour créer des jeux 2D et 3D. Consultez la licence MIT, les étapes d'installation et les contraintes.",
+          "keyword": "télécharger Godot Engine",
+          "summary": "Godot Engine est un moteur de jeu multiplateforme conçu pour créer des jeux 2D et 3D à partir d'une interface unifiée. Il comprend une architecture basée sur des nœuds, un système de scènes flexible et un éditeur visuel doté de capacités d'édition en direct. Distribué sous licence MIT, le logiciel offre un ensemble complet d'outils de développement.",
+          "benefits": "Les développeurs profitent de centaines de nœuds intégrés et d'un flux de travail d'édition en direct persistant qui conserve les modifications. Le moteur permet d'exporter les projets vers des plateformes de bureau, mobiles, web et de salon.",
+          "install": "Récupérez le paquet d'application Flatpak depuis le dépôt officiel Flathub sur flathub.org/apps/org.godotengine.Godot. Exécutez les commandes d'installation Flatpak appropriées sur votre système Linux.",
+          "limitations": "Cette version Flatpak standard ne prend pas en charge C#/Mono, ce qui nécessite l'installation du paquet GodotSharp distinct. Des configurations supplémentaires sont requises pour utiliser des éditeurs de scripts externes ou l'importateur Blender."
+        },
+        "ar": {
+          "title": "تحميل Godot Engine ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Godot Engine عبر Flatpak لإنشاء ألعاب ثنائية وثلاثية الأبعاد. اطلع على ترخيص MIT وخطوات التثبيت والقيود.",
+          "keyword": "تحميل Godot Engine",
+          "summary": "Godot Engine هو محرك ألعاب متعدد المنصات مصمم لإنشاء ألعاب ثنائية وثلاثية الأبعاد من واجهة موحدة. يتيح المحرك أدوات شائعة متعددة، ويحتوي على نظام عقد مرن ومحرر مرئي مزود بقدرات التحرير المباشر. البرنامج مرخص بموجب رخصة MIT المفتوحة المصدر ومدعوم من قبل مؤسسة Godot غير الربحية.",
+          "benefits": "يستفيد المطورون من مئات العقد المدمجة وسير عمل التحرير المباشر المستمر الذي يحافظ على التغييرات بعد إيقاف اللعبة. يتيح المحرك تصدير الألعاب بنقرة واحدة إلى منصات سطح المكتب والهواتف المحمولة والويب.",
+          "install": "احصل على حزمة تطبيقات Flatpak من مستودع Flathub الرسمي على flathub.org/apps/org.godotengine.Godot. اتبع خطوات تثبيت Flatpak القياسية على نظام التشغيل لديك لإتمام الإعداد.",
+          "limitations": "لا يتضمن إصدار Flatpak القياسي هذا دعم C#/Mono، ويتطلب تثبيت حزمة GodotSharp بدلاً من ذلك. يلزم إجراء إضافات للنظام لتشغيل محررات النصوص الخارجية أو ميزة الاستيراد من Blender."
+        }
+      }
     },
     {
       "id": "org.turbowarp.TurboWarp",
@@ -4089,7 +4118,7 @@
       "description": "Community edition of RepoPrompt: a native macOS context engineering app for AI coding agents, with an MCP CLI.",
       "stars": 1009,
       "last_release": "2026-11-21T02:35:07Z",
-      "last_push": "2026-12-14T05:34:09Z",
+      "last_push": "2026-12-14T06:10:40Z",
       "license": "Apache-2.0",
       "assets": [
         "RepoPrompt-1.10.0-44.pkg"
@@ -4686,14 +4715,14 @@
       "name": "sielmi",
       "description": "sielmi 剧枢 — Rust Native + 6-Agent AI 影视叙事与剪映工程自动化创作桌面工作台 (Tauri 2 + React 19)",
       "stars": 476,
-      "last_release": "2026-12-11T08:29:15Z",
-      "last_push": "2026-12-14T06:04:53Z",
+      "last_release": "2026-12-14T06:15:10Z",
+      "last_push": "2026-12-14T06:09:39Z",
       "license": "MIT",
       "assets": [
-        "soli-lume_1.3.0_aarch64.dmg",
-        "soli-lume_1.3.0_amd64.AppImage",
-        "soli-lume_1.3.0_amd64.deb",
-        "soli-lume_1.3.0_x64-setup.exe"
+        "sielmi_1.3.0_aarch64.dmg",
+        "sielmi_1.3.0_amd64.AppImage",
+        "sielmi_1.3.0_amd64.deb",
+        "sielmi_1.3.0_x64-setup.exe"
       ],
       "repo_url": "https://github.com/Agions/sielmi",
       "release_url": "https://github.com/Agions/sielmi/releases/tag/v1.3.0",
@@ -4719,7 +4748,45 @@
         "video-narration"
       ],
       "category": "Creative",
-      "score": 65.731,
+      "score": 68.131,
+      "trends": [],
+      "selected_date": "2026-12-14",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
+    },
+    {
+      "id": "flawiddsouza/Restfox",
+      "slug": "restfox",
+      "name": "Restfox",
+      "description": "Offline-First Minimalistic HTTP & Socket Testing Client for the Web & Desktop",
+      "stars": 2794,
+      "last_release": "2026-10-29T17:47:14Z",
+      "last_push": "2026-12-04T20:09:22Z",
+      "license": "MIT",
+      "assets": [
+        "Restfox-0.42.0-1.x86_64.rpm",
+        "Restfox-0.42.0.Setup.exe",
+        "restfox_0.42.0_amd64.deb"
+      ],
+      "repo_url": "https://github.com/flawiddsouza/Restfox",
+      "release_url": "https://github.com/flawiddsouza/Restfox/releases/tag/v0.42.0",
+      "topics": [
+        "api-client",
+        "api-testing",
+        "developer-tools",
+        "graphql-client",
+        "hacktoberfest",
+        "http",
+        "http-client",
+        "pwa",
+        "rest-api",
+        "rest-client",
+        "testing-tools",
+        "vue",
+        "websocket"
+      ],
+      "category": "Developer",
+      "score": 42.955,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -4745,7 +4812,8 @@
     "epson-scan-2",
     "komikku",
     "arduino-ide-v2",
-    "podman-desktop"
+    "podman-desktop",
+    "godot-engine"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -4846,7 +4914,8 @@
     "epson-scan-2": 1,
     "komikku": 1,
     "arduino-ide-v2": 1,
-    "podman-desktop": 1
+    "podman-desktop": 1,
+    "godot-engine": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -4854,6 +4923,6 @@
     "Productivity": 24,
     "Creative": 40,
     "Utilities": 10,
-    "Developer": 49
+    "Developer": 50
   }
 }
