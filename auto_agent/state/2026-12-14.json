@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138329,
+      "stars": 138330,
       "last_release": "2026-12-12T21:59:07Z",
       "last_push": "2026-12-14T03:17:53Z",
       "license": "Apache-2.0",
@@ -236,7 +236,7 @@
       "slug": "syncthing-macos",
       "name": "syncthing-macos",
       "description": "Official frugal and native macOS Syncthing application bundle",
-      "stars": 4089,
+      "stars": 4090,
       "last_release": "2026-12-10T21:46:10Z",
       "last_push": "2026-12-10T21:46:09Z",
       "license": "MIT",
@@ -267,7 +267,7 @@
         "syncthing"
       ],
       "category": "Utilities",
-      "score": 78.039,
+      "score": 78.041,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -666,7 +666,7 @@
       "slug": "neomacs",
       "name": "neomacs",
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
-      "stars": 1941,
+      "stars": 1942,
       "last_release": "2026-12-06T19:06:32Z",
       "last_push": "2026-12-14T04:23:47Z",
       "license": "GPL-3.0",
@@ -698,7 +698,7 @@
         "winit"
       ],
       "category": "Creative",
-      "score": 69.556,
+      "score": 69.559,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub Productivity",
@@ -1478,7 +1478,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20193,
+      "stars": 20194,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-11T03:37:02Z",
       "license": "GPL-3.0",
@@ -1501,7 +1501,7 @@
         "windows-app"
       ],
       "category": "Utilities",
-      "score": 54.162,
+      "score": 54.163,
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub",
@@ -4208,7 +4208,46 @@
       "trends": [],
       "selected_date": "2026-12-14",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/ntd4996/agentpet/main/windows/public/appicon.png",
+      "copy": {
+        "en": {
+          "title": "AgentPet Download & Desktop Guide | NEXDO",
+          "meta_description": "Download AgentPet to monitor AI coding agents like Claude Code and Cursor with a desktop pixel pet and menu-bar tracker. Read features and install steps.",
+          "keyword": "agentpet desktop pet",
+          "summary": "Agentpet is a desktop application designed to monitor real-time activity across various AI coding agents such as Claude Code, Codex, Cursor, and Gemini. It features an interactive pixel pet that grows and earns experience points based on your active coding sessions and token usage. Additionally, a menu-bar monitor provides a live overview of agent states, project details, and session timers.",
+          "benefits": "Tracks multiple AI coding assistants simultaneously to show active states and waiting prompts at a glance. Includes per-project token usage dashboards and leveling mechanics tied to your actual work.",
+          "install": "Download the latest release package directly from the official GitHub repository releases page. Follow standard installation procedures for your operating system to set up the application.",
+          "limitations": "Requires compatible AI coding tools to provide meaningful monitoring data. Some features rely on optional web connectivity for profile synchronization and leaderboards."
+        },
+        "fr": {
+          "title": "Télécharger AgentPet et Guide | NEXDO",
+          "meta_description": "Téléchargez AgentPet pour suivre vos agents de codage IA avec un animal de bureau et une barre de menus. Consultez les fonctionnalités et l'installation.",
+          "keyword": "agentpet application bureau",
+          "summary": "Agentpet est une application de bureau conçue pour surveiller en temps réel l'activité de divers agents de codage IA tels que Claude Code, Codex, Cursor et Gemini. Elle intègre un animal pixelisé interactif qui évolue et gagne des points d'expérience en fonction de vos sessions de programmation et de l'utilisation des jetons. De plus, un moniteur de barre de menus offre un aperçu direct des états des agents et des minuteurs de session.",
+          "benefits": "Permet de suivre simultanément plusieurs assistants de codage IA pour identifier rapidement les états actifs et en attente. Intègre des tableaux de bord de consommation de jetons par projet liés à votre travail réel.",
+          "install": "Téléchargez le dernier package de publication directement depuis la page des versions du dépôt GitHub officiel. Suivez les procédures d'installation habituelles pour votre système d'exploitation.",
+          "limitations": "Nécessite des outils de codage IA compatibles pour fournir des données de surveillance utiles. Certaines fonctionnalités dépendent d'une connexion Web optionnelle pour la synchronisation.",
+          "ar": {
+            "title": "تحميل برنامج AgentPet ودليل سطح المكتب | NEXDO",
+            "meta_description": "قم بتنزيل AgentPet لمراقبة وكلاء البرمجة بالذكاء الاصطناعي مع أليف سطح المكتب ومؤشر شريط القوائم. تعرف على الميزات وخطوات التثبيت.",
+            "keyword": "برنامج agentpet سطح المكتب",
+            "summary": "تطبيق Agentpet مصمم لمراقبة النشاط الفوري لمختلف وكلاء البرمجة بالذكاء الاصطناعي مثل Claude Code وCodex وCursor وGemini. يتضمن التطبيق حيواناً أليفاً تفاعلياً بكسلياً ينمو ويكسب نقاط خبرة بناءً على جلسات البرمجة واستهلاك الرموز الخاصة بك. بالإضافة إلى ذلك، توفر لوحة مراقبة في شريط القوائم نظرة عامة حية على حالات الوكلاء ومؤقتات الجلسات.",
+            "benefits": "يتابع مساعدي البرمجة المتعددين في نفس الوقت لعرض حالات التشغيل والانتظار بلمحة سريعة. يتضمن لوحات تحكم لاستخدام الرموز لكل مشروع مرتبطة بعملك الفعلي.",
+            "install": "قم بتنزيل حزمة الإصدار الأحدث مباشرة من صفحة الإصدارات في مستودع GitHub الرسمي. اتبع إجراءات التثبيت القياسية الخاصة بنظام التشغيل لديك لإعداد التطبيق.",
+            "limitations": "يتطلب وجود أدوات برمجة متوافقة بالذكاء الاصطناعي لتوفير بيانات مراقبة مفيدة. تعتمد بعض الميزات على الاتصال الاختياري بالإنترنت لمزامنة الملفات الشخصية."
+          }
+        },
+        "ar": {
+          "title": "تحميل برنامج AgentPet ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل AgentPet لمراقبة وكلاء البرمجة بالذكاء الاصطناعي مع أليف سطح المكتب ومؤشر شريط القوائم. تعرف على الميزات وخطوات التثبيت.",
+          "keyword": "برنامج agentpet سطح المكتب",
+          "summary": "تطبيق Agentpet مصمم لمراقبة النشاط الفوري لمختلف وكلاء البرمجة بالذكاء الاصطناعي مثل Claude Code وCodex وCursor وGemini. يتضمن التطبيق حيواناً أليفاً تفاعلياً بكسلياً ينمو ويكسب نقاط خبرة بناءً على جلسات البرمجة واستهلاك الرموز الخاصة بك. بالإضافة إلى ذلك، توفر لوحة مراقبة في شريط القوائم نظرة عامة حية على حالات الوكلاء ومؤقتات الجلسات.",
+          "benefits": "يتابع مساعدي البرمجة المتعددين في نفس الوقت لعرض حالات التشغيل والانتظار بلمحة سريعة. يتضمن لوحات تحكم لاستخدام الرموز لكل مشروع مرتبطة بعملك الفعلي.",
+          "install": "قم بتنزيل حزمة الإصدار الأحدث مباشرة من صفحة الإصدارات في مستودع GitHub الرسمي. اتبع إجراءات التثبيت القياسية الخاصة بنظام التشغيل لديك لإعداد التطبيق.",
+          "limitations": "يتطلب وجود أدوات برمجة متوافقة بالذكاء الاصطناعي لتوفير بيانات مراقبة مفيدة. تعتمد بعض الميزات على الاتصال الاختياري بالإنترنت لمزامنة الملفات الشخصية."
+        }
+      }
     },
     {
       "id": "razeencheng/iosbackup",
@@ -4408,7 +4447,8 @@
     "gradia",
     "dontbemichael",
     "iosbackup",
-    "qwen-audio-agent"
+    "qwen-audio-agent",
+    "agentpet"
   ],
   "failures": {
     "rclone": "No verified app logo in publisher README or repository",
@@ -4446,7 +4486,8 @@
     "otel-desktop-viewer": "No verified app logo in publisher README or repository",
     "adb-device-manager-2": "No verified app logo in publisher README or repository",
     "kiri": "No verified app logo in publisher README or repository",
-    "codeaf": "No verified app logo in publisher README or repository"
+    "codeaf": "No verified app logo in publisher README or repository",
+    "harnesskit": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "rclone": 1,
@@ -4496,7 +4537,9 @@
     "dontbemichael": 1,
     "iosbackup": 1,
     "codeaf": 1,
-    "qwen-audio-agent": 1
+    "qwen-audio-agent": 1,
+    "harnesskit": 1,
+    "agentpet": 1
   },
   "target_per_category": 10,
   "available_by_category": {
