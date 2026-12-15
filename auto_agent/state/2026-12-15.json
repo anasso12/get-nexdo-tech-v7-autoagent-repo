@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 138616,
+      "stars": 138618,
       "last_release": "2026-12-12T21:59:07Z",
-      "last_push": "2026-12-15T15:20:45Z",
+      "last_push": "2026-12-15T15:50:40Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -550,7 +550,7 @@
       "description": "Fast, resource-efficient encrypted backups in Rust with a native desktop app, CLI, and built-in scheduler.",
       "stars": 750,
       "last_release": "2026-12-12T09:32:28Z",
-      "last_push": "2026-12-14T17:47:04Z",
+      "last_push": "2026-12-15T15:50:31Z",
       "license": "GPL-3.0",
       "assets": [
         "vykar-gui-v0.30.0-x86_64.AppImage"
@@ -1082,7 +1082,7 @@
       "description": "Self-hosted, open-source work management platform and Jira alternative (AGPL v3).",
       "stars": 654,
       "last_release": "2026-12-09T13:05:18Z",
-      "last_push": "2026-12-15T15:31:44Z",
+      "last_push": "2026-12-15T15:47:14Z",
       "license": "AGPL-3.0",
       "assets": [
         "Windshift-v1.0.0-rc2-macos-arm64.dmg"
@@ -1270,7 +1270,7 @@
       "description": "Nomo 是一款所见即所得、即时渲染、无干扰的 Markdown 编辑器，支持 macOS 与 Windows。Nomo is a WYSIWYG, real-time rendering, and distraction-free Markdown editor that supports macOS and Windows.",
       "stars": 533,
       "last_release": "2026-12-10T07:33:12Z",
-      "last_push": "2026-12-15T15:36:30Z",
+      "last_push": "2026-12-15T15:45:58Z",
       "license": "AGPL-3.0",
       "assets": [
         "Nomo-0.7.8-1.x86_64.rpm",
@@ -1359,7 +1359,7 @@
       "description": "Open Source Client For Check Point VPN Tunnels",
       "stars": 562,
       "last_release": "2026-12-10T20:55:45Z",
-      "last_push": "2026-12-15T11:50:26Z",
+      "last_push": "2026-12-15T15:39:13Z",
       "license": "AGPL-3.0",
       "assets": [
         "snx-rs-6.7.2-x64.msi",
@@ -1519,7 +1519,7 @@
       "description": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
       "stars": 20088,
       "last_release": "2026-11-15T18:37:58Z",
-      "last_push": "2026-12-15T13:23:21Z",
+      "last_push": "2026-12-15T15:44:53Z",
       "license": "MPL-2.0",
       "assets": [
         "activitywatch-linux-x86_64-manylinux_2_28.AppImage",
@@ -3789,7 +3789,7 @@
       "selected_date": "2026-12-15",
       "source_type": "gnome",
       "discovery_source": "GNOME",
-      "logo_url": "https://gitlab.gnome.org/uploads/-/system/project/avatar/1514/utilities-system-monitor.png?v=1797343831",
+      "logo_url": "https://gitlab.gnome.org/uploads/-/system/project/avatar/1514/utilities-system-monitor.png?v=1797350145",
       "source_readme": "View current processes and monitor system state # System Monitor\nGNOME System Monitor is a GNOME process viewer and system monitor with an attractive, \neasy-to-use interface, It has features, such as a tree view for process dependencies,\nicons for processes, the ability to hide processes that you don't want to see,\ngraphical time histories of CPU/memory/swap usage,\nthe ability to kill/renice processes needing root access,\nas well as the standard features that you might expect from a process viewer.\n\n## License\nThis project is licensed under the **GNU General Public License v2.0**. [Learn more](https://choosealicense.com/licenses/gpl-2.0/)\n\n## Building\nThe steps described below show how to compile and install _GNOME System Monitor_ from its source.\n\n### Install required dependencies\nTo build the application, the following dependencies are required:\n\n#### Apt (Debian/Ubuntu/Derivatives - Debian-Based Package Management)\nUse the following command to install dependencies:\n`sudo apt install meson gettext appstream-util catch2 itstool libglibmm-2.68-dev libgtkmm-4.0-dev libgtop2-dev librsvg2-dev libadwaita-1-dev libsystemd-dev uncrustify`\n\n#### DNF (Fedora/Centos/Derivatives - RPM-Based Package Management)\nUse the following command to install dependencies:\n`sudo dnf install meson gettext appstream itstool glibmm2.68-devel gtkmm4.0-devel libgtop2-devel librsvg2-devel libadwaita-devel systemd-devel catch catch-devel uncrustify`\n\n#### Optional dependencies:\n- polkit - recommended\n- gksu2\n- libgnomesu\n- libselinux\n- lsb_release in PATH - recommended on linux\n- libwnck\n\n\n### Building and installing\nBefore following the steps below, clone the repository and change to its working directory.\n\n##### Configure and create the build directory with Meson.\n`meson setup build`\n\nWhere `build` is just a directory name, and is up to your choosing.\n##### Build the application - this compiles the source.\n`ninja -C build`\n \n##### Install the application on your system - required to run _GNOME System Monitor_.\n`ninja -C build install`\n\n### Cleanup\n\n##### Use the following command to clean up the build directory and remove old build files.\n`ninja -C build -t clean`\n\n##### Remove the build directory to rebuild from scratch.\n`rm -rf build`\n\n## Bugs\n\nPlease file System-Monitor bugs at:\nhttps://gitlab.gnome.org/GNOME/gnome-system-monitor/issues"
     },
     {
@@ -4955,7 +4955,7 @@
       "description": "Open-Source Software factory for Open Models",
       "stars": 951,
       "last_release": "2026-12-12T03:40:44Z",
-      "last_push": "2026-12-15T15:33:28Z",
+      "last_push": "2026-12-15T15:47:21Z",
       "license": "Apache-2.0",
       "assets": [
         "codeaf-windows-amd64.exe",
@@ -5428,7 +5428,7 @@
       "description": "Community edition of RepoPrompt: a native macOS context engineering app for AI coding agents, with an MCP CLI.",
       "stars": 1011,
       "last_release": "2026-11-21T02:35:07Z",
-      "last_push": "2026-12-15T14:32:46Z",
+      "last_push": "2026-12-15T15:49:56Z",
       "license": "Apache-2.0",
       "assets": [
         "RepoPrompt-1.10.0-44.pkg"
