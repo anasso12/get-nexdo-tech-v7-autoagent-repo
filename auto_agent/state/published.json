@@ -48027,5 +48027,66 @@
         "limitations": "قد تواجه أنظمة التشغيل أو بنيات الأجهزة غير المدعومة مشكلات في التوافق مع الحزم الثنائية المتوفرة."
       }
     }
+  },
+  {
+    "id": "aoiflux/mutant",
+    "slug": "mutant",
+    "name": "mutant",
+    "description": "Mutant is an open-source, garbage-collected programming language that tries to enable security by default.",
+    "stars": 359,
+    "last_release": "2026-10-12T19:14:06Z",
+    "last_push": "2026-12-14T08:02:11Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "mutant-windows-amd64.exe",
+      "mutant-windows-arm64.exe"
+    ],
+    "repo_url": "https://github.com/aoiflux/mutant",
+    "release_url": "https://github.com/aoiflux/mutant/releases/tag/v2.6.1",
+    "topics": [
+      "encryption",
+      "go",
+      "golang",
+      "hacktoberfest",
+      "metamorphism",
+      "programming-language",
+      "security"
+    ],
+    "category": "Security",
+    "score": 31.061,
+    "trends": [],
+    "selected_date": "2026-12-15",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/aoiflux/mutant/main/logo.png",
+    "copy": {
+      "en": {
+        "title": "Mutant Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Mutant, an open-source programming language for security research and digital forensics. Learn how to compile encrypted bytecode and run secure code.",
+        "keyword": "Mutant programming language, security research, digital forensics, encrypted bytecode",
+        "summary": "Mutant is an open-source programming language designed specifically for security research and digital forensics tasks. It compiles programs into encrypted bytecode that runs within the Mutant VM, ensuring protection for code both on disk and in memory.",
+        "benefits": "The language includes a comprehensive standard library with built-in support for networking, cryptography, and forensic data analysis. It supports cross-compilation into standalone binaries, allowing for flexible deployment across various platforms.",
+        "install": "Download the official Windows binaries directly from the Mutant GitHub releases page. Alternatively, clone the repository and execute the build.ps1 script in PowerShell to compile the software from source.",
+        "limitations": "The language requires a password for compiling and running bytecode, and it deliberately lacks support for environment-variable-based authentication for security reasons."
+      },
+      "fr": {
+        "title": "Télécharger Mutant et Guide Desktop | NEXDO",
+        "meta_description": "Téléchargez Mutant, un langage de programmation open-source pour la recherche en sécurité et la criminalistique numérique. Compilez du bytecode chiffré.",
+        "keyword": "langage de programmation Mutant, recherche en sécurité, criminalistique numérique, bytecode chiffré",
+        "summary": "Mutant est un langage de programmation open-source conçu pour la recherche en sécurité et l'analyse forensique numérique. Il compile le code source en bytecode chiffré, exécuté au sein d'une machine virtuelle dédiée pour protéger les données en mémoire et sur le disque.",
+        "benefits": "Il intègre une vaste bibliothèque standard incluant des outils de réseau, de cryptographie et d'analyse forensique. La possibilité de créer des binaires autonomes facilite le déploiement sur différentes architectures système.",
+        "install": "Téléchargez les binaires officiels pour Windows depuis la page des versions sur le dépôt GitHub. Vous pouvez également cloner le dépôt et utiliser le script build.ps1 dans PowerShell pour une compilation locale.",
+        "limitations": "L'exécution et la compilation nécessitent obligatoirement un mot de passe, et le langage ne permet pas l'utilisation de variables d'environnement pour la gestion des accès par mesure de sécurité."
+      },
+      "ar": {
+        "title": "تحميل برنامج Mutant ودليل الاستخدام | NEXDO",
+        "meta_description": "قم بتحميل لغة البرمجة مفتوحة المصدر Mutant المخصصة لأبحاث الأمن والتحقيقات الرقمية. تعلم كيفية تشغيل الكود المشفر وتأمين بياناتك.",
+        "keyword": "لغة برمجة Mutant, أبحاث الأمن, التحقيقات الرقمية, كود مشفر",
+        "summary": "Mutant هي لغة برمجة مفتوحة المصدر مصممة خصيصاً لأغراض أبحاث الأمن والتحقيقات الرقمية. تقوم اللغة بتحويل البرامج إلى كود مشفر (bytecode) يعمل داخل بيئة افتراضية خاصة، مما يوفر حماية للكود أثناء التخزين والتشغيل.",
+        "benefits": "تتضمن اللغة مكتبة قياسية غنية بالأدوات المدمجة للشبكات والتشفير وتحليل البيانات الجنائية. كما تدعم إنشاء ملفات تنفيذية مستقلة، مما يسهل تشغيل البرامج عبر منصات مختلفة.",
+        "install": "يمكنك تحميل الملفات التنفيذية الرسمية لنظام ويندوز من صفحة الإصدارات على موقع GitHub. بدلاً من ذلك، يمكنك استنساخ المستودع وتشغيل ملف build.ps1 عبر PowerShell لبناء البرنامج من المصدر.",
+        "limitations": "تتطلب عملية تجميع وتشغيل الكود إدخال كلمة مرور، ولا تدعم اللغة استخدام متغيرات البيئة (environment variables) لإدارة الاعتمادات لأسباب تتعلق بسياسة الأمان."
+      }
+    }
   }
 ]
