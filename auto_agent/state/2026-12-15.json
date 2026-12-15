@@ -2494,7 +2494,36 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://4.bp.blogspot.com/-Pp8TROoyTwc/VeXXFhKQwWI/AAAAAAAACPo/b2g71CJ_Hj8/s1600/inline-googles-new-logo.png",
-      "source_readme": "---\n\n### [choco://google-workspace-sync](choco://google-workspace-sync)\nTo use choco:// protocol URLs, install [(unofficial) choco:// Protocol support ](https://chocolatey.org/packages/choco-protocol-support)\n\n---\n\n## What is GWSMO?\n\nIf your organization has switched to a Google Account but you'd like to keep using Microsoft Outlook, you can use GWSMO. GWSMO is a plugin that synchronizes your mail, calendar events, contacts, notes, and tasks between your new Google Account and Outlook.\n\n\n#### System requirements: \n* Requires G Suite, G Suite for Education, or G Suite for Government\n* Windows Vista (32 bit) SP1 \n* Windows Vista (64 bit) SP1 \n* Windows 7 (32 and 64 bit) \n* Windows 8 (32 and 64 bit) \n* Windows 10 (32 and 64 bit)\n* Microsoft Outlook 2003® SP3 \n* Microsoft Outlook 2007® SP2 (or SP1 with hotfix) \n* Microsoft Outlook 2010® (32 and 64 bit) \n* Microsoft Outlook 2013® (32 and 64 bit) \n* Microsoft Outlook 2016® (32 and 64 bit)\t\n* Microsoft Outlook 2019® (32 and 64 bit)\t\n---"
+      "source_readme": "---\n\n### [choco://google-workspace-sync](choco://google-workspace-sync)\nTo use choco:// protocol URLs, install [(unofficial) choco:// Protocol support ](https://chocolatey.org/packages/choco-protocol-support)\n\n---\n\n## What is GWSMO?\n\nIf your organization has switched to a Google Account but you'd like to keep using Microsoft Outlook, you can use GWSMO. GWSMO is a plugin that synchronizes your mail, calendar events, contacts, notes, and tasks between your new Google Account and Outlook.\n\n\n#### System requirements: \n* Requires G Suite, G Suite for Education, or G Suite for Government\n* Windows Vista (32 bit) SP1 \n* Windows Vista (64 bit) SP1 \n* Windows 7 (32 and 64 bit) \n* Windows 8 (32 and 64 bit) \n* Windows 10 (32 and 64 bit)\n* Microsoft Outlook 2003® SP3 \n* Microsoft Outlook 2007® SP2 (or SP1 with hotfix) \n* Microsoft Outlook 2010® (32 and 64 bit) \n* Microsoft Outlook 2013® (32 and 64 bit) \n* Microsoft Outlook 2016® (32 and 64 bit)\t\n* Microsoft Outlook 2019® (32 and 64 bit)\t\n---",
+      "copy": {
+        "en": {
+          "title": "Google Workspace Sync for Microsoft Outlook® (GWSMO) (Install) | NEXDO",
+          "meta_description": "Download Google Workspace Sync for Microsoft Outlook via Chocolatey or official source. Synchronize email, calendar, and contacts on Windows.",
+          "keyword": "Google Workspace Sync for Microsoft Outlook",
+          "summary": "Google Workspace Sync for Microsoft Outlook (GWSMO) is an organizational plugin designed for users who have switched to a Google Account but prefer to continue using Microsoft Outlook. It synchronizes mail, calendar events, contacts, notes, and tasks between the Google Account and the desktop Outlook client. The software requires a qualifying Google enterprise edition and specific legacy or modern Windows and Outlook versions.",
+          "benefits": "Enables seamless synchronization of mail, calendar events, contacts, notes, and tasks between Google Accounts and Microsoft Outlook. Allows organizations using Google Workspace to retain the Microsoft Outlook desktop interface.",
+          "install": "Retrieve the package from the official Chocolatey repository or the official Google download page. Follow the provided setup prompts to complete the installation on a compatible Windows system.",
+          "limitations": "Requires G Suite, G Suite for Education, or G Suite for Government, and is limited to specific older Windows and Microsoft Outlook versions as outlined in the system requirements."
+        },
+        "fr": {
+          "title": "Google Workspace Sync for Microsoft Outlook® (GWSMO) (Install) | NEXDO",
+          "meta_description": "Téléchargez Google Workspace Sync pour Microsoft Outlook via Chocolatey. Synchronisez vos courriels et calendriers sur Windows.",
+          "keyword": "Google Workspace Sync pour Microsoft Outlook",
+          "summary": "Google Workspace Sync for Microsoft Outlook (GWSMO) est un module complémentaire permettant aux organisations utilisant un compte Google de continuer à utiliser Microsoft Outlook. Cet outil synchronise les courriels, les événements du calendrier, les contacts, les notes et les tâches entre le compte Google et Outlook. Il nécessite une édition Google prise en charge ainsi que des versions spécifiques de Windows et d'Outlook.",
+          "benefits": "Permet de synchroniser les courriels, les calendriers, les contacts, les notes et les tâches entre un compte Google et Microsoft Outlook. Offre la possibilité de conserver l'interface de bureau Microsoft Outlook tout en migrant vers Google.",
+          "install": "Téléchargez le paquet depuis le dépôt Chocolatey ou la page officielle de Google. Suivez les instructions de configuration pour installer le logiciel sur un système Windows compatible.",
+          "limitations": "Nécessite G Suite, G Suite for Education ou G Suite for Government, et se limite aux versions de Windows et de Microsoft Outlook spécifiées dans la documentation."
+        },
+        "ar": {
+          "title": "Google Workspace Sync for Microsoft Outlook® (GWSMO) (Install) | NEXDO",
+          "meta_description": "قم بتنزيل Google Workspace Sync لـ Microsoft Outlook عبر Chocolatey. مزامنة البريد والتقويم وجهات الاتصال على نظام Windows.",
+          "keyword": "Google Workspace Sync for Microsoft Outlook",
+          "summary": "تطبيق Google Workspace Sync for Microsoft Outlook (GWSMO) هو ملحق مخصص للمؤسسات التي انتقلت إلى حساب Google وتفضل الاستمرار في استخدام Microsoft Outlook. يقوم البرنامج بمزامنة البريد الإلكتروني، وأحداث التقويم، وجهات الاتصال، والملاحظات، والمهام بين حساب Google وجهاز سطح المكتب Outlook. يتطلب النظام إصدار Google مؤهلاً وأنظمة تشغيل Windows وإصدارات Outlook محددة.",
+          "benefits": "يتيح مزامنة سلسة للبريد الإلكتروني، وأحداث التقويم، وجهات الاتصال، والملاحظات، والمهام بين حسابات Google وMicrosoft Outlook. يمكن المؤسسات التي تستخدم Google Workspace من الاحتفاظ بواجهة سطح المكتب لـ Microsoft Outlook.",
+          "install": "احصل على الحزمة من مستودع Chocolatey الرسمي أو صفحة تنزيل Google الرسمية. اتبع إرشادات الإعداد لإكمال التثبيت على نظام Windows متوافق.",
+          "limitations": "يتطلب اشتراك G Suite أو G Suite for Education أو G Suite for Government، ويقتصر على إصدارات Windows وMicrosoft Outlook المحددة في متطلبات النظام."
+        }
+      }
     },
     {
       "id": "choco:Outlookcaldav",
@@ -4116,7 +4145,8 @@
     "aiopsterm",
     "synology-activebackup-for-business-agent",
     "nilesoft-shell",
-    "g-suite-sync-for-microsoft-outlook-gssmo-install"
+    "g-suite-sync-for-microsoft-outlook-gssmo-install",
+    "google-workspace-sync-for-microsoft-outlook-gwsmo-install"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -4211,7 +4241,8 @@
     "synology-activebackup-for-business-agent": 1,
     "nilesoft-shell": 1,
     "microsoft-onenote-install": 1,
-    "g-suite-sync-for-microsoft-outlook-gssmo-install": 1
+    "g-suite-sync-for-microsoft-outlook-gssmo-install": 1,
+    "google-workspace-sync-for-microsoft-outlook-gwsmo-install": 1
   },
   "target_per_category": 10,
   "available_by_category": {
