@@ -2,25 +2,25 @@
   "status": "synced",
   "binding_configured": true,
   "mode": "incremental",
-  "synced_rows_this_run": 37,
-  "last_successful_sync": "2026-12-15T04:32:58Z",
+  "synced_rows_this_run": 5118,
+  "last_successful_sync": "2026-12-15T05:51:55Z",
   "last_error": null,
   "record_counts": {
-    "local_apps": 7322,
-    "local_articles": 267,
-    "remote_apps": 8828,
-    "remote_articles": 267,
+    "local_apps": 7592,
+    "local_articles": 282,
+    "remote_apps": 9098,
+    "remote_articles": 282,
     "missing_apps": 0,
     "missing_articles": 0
   },
-  "database_size_bytes": 24850432,
+  "database_size_bytes": 25755648,
   "migrations_applied": [
     "0001_catalog.sql"
   ],
   "daily_usage": {
     "date": "2026-12-15",
-    "rows_read": 82000,
-    "rows_written": 706
+    "rows_read": 130354,
+    "rows_written": 21448
   },
   "free_limits": {
     "daily_writes_limit": 100000,
@@ -30,35 +30,35 @@
   "remote_details": {
     "database_name": "nexdo-catalog",
     "database_id": "8161d7f1-96de-4770-a583-40c1081200ff",
-    "apps_count": 8828,
-    "apps_unique_paths": 8828,
-    "articles_count": 267,
-    "articles_unique_paths": 267,
+    "apps_count": 9098,
+    "apps_unique_paths": 9098,
+    "articles_count": 282,
+    "articles_unique_paths": 282,
     "apps_by_locale_vertical": [
       {
         "locale": "ar",
         "vertical": "ai-tools",
-        "cnt": 160
+        "cnt": 170
       },
       {
         "locale": "ar",
         "vertical": "browser-extensions",
-        "cnt": 160
+        "cnt": 170
       },
       {
         "locale": "ar",
         "vertical": "games",
-        "cnt": 735
+        "cnt": 756
       },
       {
         "locale": "ar",
         "vertical": "mcp",
-        "cnt": 160
+        "cnt": 170
       },
       {
         "locale": "ar",
         "vertical": "mobile",
-        "cnt": 450
+        "cnt": 460
       },
       {
         "locale": "ar",
@@ -68,37 +68,37 @@
       {
         "locale": "ar",
         "vertical": "tv-apps",
-        "cnt": 288
+        "cnt": 307
       },
       {
         "locale": "ar",
         "vertical": "wordpress-plugins",
-        "cnt": 160
+        "cnt": 170
       },
       {
         "locale": "en",
         "vertical": "ai-tools",
-        "cnt": 160
+        "cnt": 170
       },
       {
         "locale": "en",
         "vertical": "browser-extensions",
-        "cnt": 160
+        "cnt": 170
       },
       {
         "locale": "en",
         "vertical": "games",
-        "cnt": 735
+        "cnt": 756
       },
       {
         "locale": "en",
         "vertical": "mcp",
-        "cnt": 160
+        "cnt": 170
       },
       {
         "locale": "en",
         "vertical": "mobile",
-        "cnt": 450
+        "cnt": 460
       },
       {
         "locale": "en",
@@ -108,37 +108,37 @@
       {
         "locale": "en",
         "vertical": "tv-apps",
-        "cnt": 288
+        "cnt": 307
       },
       {
         "locale": "en",
         "vertical": "wordpress-plugins",
-        "cnt": 160
+        "cnt": 170
       },
       {
         "locale": "fr",
         "vertical": "ai-tools",
-        "cnt": 160
+        "cnt": 170
       },
       {
         "locale": "fr",
         "vertical": "browser-extensions",
-        "cnt": 160
+        "cnt": 170
       },
       {
         "locale": "fr",
         "vertical": "games",
-        "cnt": 735
+        "cnt": 756
       },
       {
         "locale": "fr",
         "vertical": "mcp",
-        "cnt": 160
+        "cnt": 170
       },
       {
         "locale": "fr",
         "vertical": "mobile",
-        "cnt": 450
+        "cnt": 460
       },
       {
         "locale": "fr",
@@ -148,29 +148,29 @@
       {
         "locale": "fr",
         "vertical": "tv-apps",
-        "cnt": 288
+        "cnt": 307
       },
       {
         "locale": "fr",
         "vertical": "wordpress-plugins",
-        "cnt": 160
+        "cnt": 170
       }
     ],
     "articles_by_locale": [
       {
         "locale": "ar",
-        "cnt": 89
+        "cnt": 94
       },
       {
         "locale": "en",
-        "cnt": 89
+        "cnt": 94
       },
       {
         "locale": "fr",
-        "cnt": 89
+        "cnt": 94
       }
     ],
-    "database_size_bytes": 24850432,
+    "database_size_bytes": 25755648,
     "migrations_applied": [
       "0001_catalog.sql"
     ],
@@ -178,9 +178,9 @@
     "missing_article_count": 0,
     "missing_sample": [],
     "reconciled": true,
-    "verify_rows_read": 27297,
+    "verify_rows_read": 28152,
     "verify_rows_written": 0
   },
   "sample_verified": null,
-  "updated_at": "2026-12-15T04:32:58Z"
+  "updated_at": "2026-12-15T05:51:55Z"
 }
