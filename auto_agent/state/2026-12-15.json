@@ -3054,7 +3054,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/planetkde.svg",
-      "source_readme": "This app is still in development and isn't released yet by the KDE community. Codevis is a Large Scale software visualizer, focused on C++ codebases. it\ncan help you identify issues and smells in your codebase. It also has an\nextensive plugin interface and some preliminary scripting support. Codevis nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/codevis-nightly/org.kde.codevis.flatpakref"
+      "source_readme": "This app is still in development and isn't released yet by the KDE community. Codevis is a Large Scale software visualizer, focused on C++ codebases. it\ncan help you identify issues and smells in your codebase. It also has an\nextensive plugin interface and some preliminary scripting support. Codevis nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/codevis-nightly/org.kde.codevis.flatpakref",
+      "copy": {
+        "en": {
+          "title": "Codevis Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Codevis nightly builds for desktop software visualization. Review GPL-2.0-or-later license details, requirements, and installation steps.",
+          "keyword": "Codevis desktop download",
+          "summary": "Codevis is a large-scale software visualizer focused on C++ codebases to help identify issues and code smells. It includes an extensive plugin interface and preliminary scripting support. The application is currently in development by the KDE community and has not yet seen an official stable release.",
+          "benefits": "Provides visualization tools tailored for large C++ codebases to locate architectural problems. Features an extensible plugin interface and preliminary scripting support.",
+          "install": "Download the flatpakref file from the official KDE repository and open it using your desktop software center. Alternatively, run the flatpak install command in your terminal using the provided KDE CDN URL.",
+          "limitations": "The application is still in development, not yet officially released, and nightly builds are intended strictly for testing purposes."
+        },
+        "fr": {
+          "title": "Télécharger Codevis : Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez les versions de test de Codevis pour visualiser le code C++. Consultez les conditions de licence GPL-2.0-or-later et la méthode d'installation.",
+          "keyword": "télécharger Codevis bureau",
+          "summary": "Codevis est un visualiseur de logiciels à grande échelle axé sur les bases de code C++ pour aider à identifier les problèmes. Il intègre une interface de plugins étendue et un support de script préliminaire. Cette application est actuellement en cours de développement par la communauté KDE et ne dispose pas encore de version stable.",
+          "benefits": "Offre des outils de visualisation pour analyser les bases de code C++ et repérer les défauts structurels. Intègre une interface de plugins et des fonctionnalités de script préliminaires.",
+          "install": "Téléchargez le fichier flatpakref depuis le site officiel de KDE et ouvrez-le avec votre logithèque. Vous pouvez également exécuter la commande d'installation flatpak dans votre terminal avec l'URL du CDN KDE.",
+          "limitations": "L'application est encore en développement, non officiellement publiée, et les versions nocturnes sont réservées aux tests."
+        },
+        "ar": {
+          "title": "تحميل برنامج Codevis ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل الإصدارات التجريبية من برنامج Codevis لتصور شيفرات C++. اطلع على تفاصيل ترخيص GPL-2.0-or-later وخطوات التثبيت الآمنة.",
+          "keyword": "تحميل برنامج Codevis سطح المكتب",
+          "summary": "برنامج Codevis هو أداة لتصور البرمجيات واسعة النطاق تركز على قواعد بيانات C++ للمساعدة في تحديد المشكلات. يحتوي على واجهة إضافات واسعة النطاق ودعم برمجي أولي. التطبيق لا يزال قيد التطوير بواسطة مجتمع KDE ولم يتم إصداره رسمياً بعد.",
+          "benefits": "يوفر أدوات تصور مصممة خصيصاً لقواعد بيانات C++ الكبيرة لتحديد مشكلات الأكواد. يتضمن واجهة إضافات واسعة ودعمًا برمجيًا أوليًا للمطورين.",
+          "install": "قم بتنزيل ملف flatpakref من مستودع KDE الرسمي وافتحه باستخدام مركز برمجيات سطح المكتب لديك. بدلاً من ذلك، قم بتشغيل أمر تثبيت flatpak في جهاز الطرفية باستخدام رابط شبكة توزيع المحتوى الرسمي.",
+          "limitations": "التطبيق لا يزال قيد التطوير ولم يصدر بشكل رسمي بعد، وإصدارات الليلية مخصصة لأغراض الاختبار فقط."
+        }
+      }
     },
     {
       "id": "kde:francis",
@@ -4357,7 +4386,8 @@
     "kmag",
     "kcalc",
     "atelier",
-    "kalk"
+    "kalk",
+    "codevis"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -4462,7 +4492,8 @@
     "kmag": 1,
     "kcalc": 1,
     "atelier": 1,
-    "kalk": 1
+    "kalk": 1,
+    "codevis": 1
   },
   "target_per_category": 10,
   "available_by_category": {
