@@ -2998,7 +2998,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.kalk.svg",
-      "source_readme": "Calculator nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/kalk-nightly/org.kde.kalk.flatpakref"
+      "source_readme": "Calculator nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/kalk-nightly/org.kde.kalk.flatpakref",
+      "copy": {
+        "en": {
+          "title": "Calculator Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Calculator desktop software for KDE. Read about GPL-2.0-or-later licensing, nightly installation steps, and testing use cases.",
+          "keyword": "Calculator desktop software",
+          "summary": "Calculator is a KDE desktop application distributed under the GPL-2.0-or-later license. Nightly installers are provided directly from the KDE CDN for testing and community contribution purposes. Users can access development branch versions to help improve the software.",
+          "benefits": "Provides access to the latest development branch builds directly from the publisher. Enables users to participate in testing and software improvement efforts.",
+          "install": "Download the flatpakref file from the official source and open it using your software center. Alternatively, execute the provided flatpak install command in your terminal.",
+          "limitations": "Nightly installers are specifically intended for testing purposes and may lack stability. Last release date and general hardware compatibility specifics are unknown."
+        },
+        "fr": {
+          "title": "Télécharger Calculator : Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau Calculator pour KDE. Consultez la licence GPL-2.0-or-later, les étapes d'installation et les cas d'usage.",
+          "keyword": "logiciel bureau Calculator",
+          "summary": "Calculator est une application de bureau KDE distribuée sous licence GPL-2.0-or-later. Des installeurs nocturnes sont proposés sur le CDN de KDE à des fins de test et de contribution. Ces versions proviennent de la branche de développement pour aider à l'amélioration du projet.",
+          "benefits": "Permet d'obtenir les dernières constructions de la branche de développement directement auprès de l'éditeur. Offre une opportunité de participer aux tests et au développement.",
+          "install": "Téléchargez le fichier flatpakref depuis la source officielle et ouvrez-le avec votre logithèque. Vous pouvez également exécuter la commande d'installation flatpak dans un terminal.",
+          "limitations": "Les versions nocturnes sont destinées aux tests et peuvent présenter des instabilités. La date de dernière version et la compatibilité matérielle détaillée ne sont pas spécifiées."
+        },
+        "ar": {
+          "title": "تحميل برنامج Calculator ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب Calculator لنظام KDE. تعرف على ترخيص GPL-2.0-or-later، خطوات تثبيت النسخ الليلية، وحالات الاستخدام.",
+          "keyword": "برنامج Calculator لسطح المكتب",
+          "summary": "Calculator هو تطبيق لسطح المكتب لنظام KDE مرخص بموجب رخصة GPL-2.0-or-later. تتوافر مثبتات ليلية للتحميل مباشرة من شبكة KDE CDN لأغراض الاختبار والمساهمة المجتمعية. تم توليد هذه الإصدارات من أحدث فرع للتطوير للمساعدة في تحسين التطبيق.",
+          "benefits": "يوفر إمكانية الوصول إلى أحدث بناء لفرع التطوير مباشرة من الناشر. يتيح للمستخدمين المشاركة في اختبار البرنامج والمساهمة في تحسينه.",
+          "install": "قم بتنزيل ملف flatpakref من المصدر الرسمي وافتحه باستخدام مركز البرمجيات الخاص بك. بدلاً من ذلك، قم بتنفيذ أمر تثبيت flatpak المقدم في وحدة التوجيه الطرفية.",
+          "limitations": "المثبتات الليلية مخصصة لأغراض الاختبار فقط وقد تفتقر للاستقرار. تاريخ الإصدار الأخير وتفاصيل توافق الجهاز غير معروفة."
+        }
+      }
     },
     {
       "id": "kde:codevis",
@@ -4327,7 +4356,8 @@
     "munder-difflin",
     "kmag",
     "kcalc",
-    "atelier"
+    "atelier",
+    "kalk"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -4431,7 +4461,8 @@
     "munder-difflin": 1,
     "kmag": 1,
     "kcalc": 1,
-    "atelier": 1
+    "atelier": 1,
+    "kalk": 1
   },
   "target_per_category": 10,
   "available_by_category": {
