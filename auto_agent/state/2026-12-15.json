@@ -2049,7 +2049,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/edu/mit/Scratch/c3123c9b891a319d1aa4e2acaf6ab42c/icons/128x128/edu.mit.Scratch.png",
-      "source_readme": "Create stories, games, and animations, share with others around the world With Scratch, you can program your own interactive stories, games, and animations — and share\n      your creations with others in the online community. Scratch helps young people learn to think creatively, reason systematically, and work collaboratively\n      — essential skills for life in the 21st century. Scratch is a project of the Lifelong Kindergarten Group at the MIT Media Lab. It is provided\n      free of charge."
+      "source_readme": "Create stories, games, and animations, share with others around the world With Scratch, you can program your own interactive stories, games, and animations — and share\n      your creations with others in the online community. Scratch helps young people learn to think creatively, reason systematically, and work collaboratively\n      — essential skills for life in the 21st century. Scratch is a project of the Lifelong Kindergarten Group at the MIT Media Lab. It is provided\n      free of charge.",
+      "copy": {
+        "en": {
+          "title": "Scratch Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Scratch desktop software via Flathub to program interactive stories, games, and animations. Read the installation guide and licensing details.",
+          "keyword": "Scratch desktop download",
+          "summary": "Scratch is a creative desktop application developed by the Lifelong Kindergarten Group at the MIT Media Lab. It allows users to program interactive stories, games, and animations, and share creations globally. The project is designed to help young people build systematic reasoning and collaborative skills.",
+          "benefits": "Enables users to program custom interactive stories, games, and animations offline. Supports the development of creative thinking and systematic reasoning skills.",
+          "install": "Obtain the Flatpak application package directly from the official Flathub repository. Follow standard package manager instructions to complete the desktop setup.",
+          "limitations": "Distributed under the AGPL-3.0-only license. Specific system compatibility details and exact release versions are not provided in the publisher data."
+        },
+        "fr": {
+          "title": "Télécharger Scratch | Guide et Bureau | NEXDO",
+          "meta_description": "Téléchargez le logiciel Scratch via Flathub pour créer des histoires, des jeux et des animations. Consultez le guide d'installation et les licences.",
+          "keyword": "Télécharger Scratch bureau",
+          "summary": "Scratch est une application créative de bureau développée par le Lifelong Kindergarten Group du MIT Media Lab. Elle permet aux utilisateurs de programmer des histoires interactives, des jeux et des animations, puis de partager leurs créations en ligne. Ce projet aide les jeunes à acquérir des compétences en matière de raisonnement logique et de collaboration.",
+          "benefits": "Permet de concevoir des programmes d'histoires, de jeux et d'animations interactives. Favorise la pensée créative et la résolution méthodique de problèmes.",
+          "install": "Récupérez l'application Flatpak directement depuis le dépôt officiel Flathub. Procédez à l'installation en suivant les étapes standard de votre gestionnaire de paquets.",
+          "limitations": "Distribué sous licence AGPL-3.0-only. Les spécifications matérielles exactes et la date de dernière version ne sont pas précisées."
+        },
+        "ar": {
+          "title": "تحميل برنامج Scratch ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب Scratch عبر Flathub لإنشاء القصص والألعاب والرسوم المتحركة التفاعلية. اطلع على خطوات التثبيت.",
+          "keyword": "تحميل برنامج Scratch للكمبيوتر",
+          "summary": "تطبيق Scratch هو برنامج إبداعي لسطح المكتب تم تطويره بواسطة مجموعة Lifelong Kindergarten في مختبر MIT Media. يتيح البرنامج للمستخدمين برمجة قصص وألعاب رسوم متحركة تفاعلية ومشاركة الإبداعات عالمياً. يهدف المشروع إلى مساعد الشباب على تطوير التفكير الإبداعي والمنهجي ومهارات العمل الجماعي.",
+          "benefits": "يمكّن المستخدمين من برمجة قصص وألعاب ورسوم متحركة تفاعلية خاصة بهم. يدعم تنمية التفكير الإبداعي ومهارات التفكير المنظومي.",
+          "install": "احصل على حزمة تطبيق Flatpak مباشرة من مستودع Flathub الرسمي. اتبع الإرشادات القياسية لمدير الحزم لإكمال التثبيت على سطح المكتب.",
+          "limitations": "مرخص بموجب رخصة AGPL-3.0-only. تفاصيل التوافق مع الأجهزة وإصدار التطبيق الأخير غير متوفرة في البيانات المقدمة."
+        }
+      }
     },
     {
       "id": "org.ghidra_sre.Ghidra",
@@ -3935,7 +3964,8 @@
     "resonance",
     "turbowarp",
     "eclipse-ide-for-java-developers",
-    "db-browser-for-sqlite"
+    "db-browser-for-sqlite",
+    "scratch"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -4018,7 +4048,8 @@
     "resonance": 1,
     "turbowarp": 1,
     "eclipse-ide-for-java-developers": 1,
-    "db-browser-for-sqlite": 1
+    "db-browser-for-sqlite": 1,
+    "scratch": 1
   },
   "target_per_category": 10,
   "available_by_category": {
