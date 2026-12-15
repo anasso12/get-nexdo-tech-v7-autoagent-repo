@@ -45880,5 +45880,60 @@
         "limitations": "يتطلب التطوير المحلي بيانات اعتماد لحساب موجود بسبب قيود المصادقة الحالية. بعض ميزات واجهة برمجة التطبيقات مثل المشاركة والنشر لا تعمل مع نسخ التطوير المحلية."
       }
     }
+  },
+  {
+    "id": "choco:urbackup-client",
+    "slug": "urbackup-client-install",
+    "name": "UrBackup-Client (Install)",
+    "description": "UrBackup is an easy to setup Open Source client/server backup system, that through a combination of image and file backups accomplishes both data safety and a fast restoration time.\n\nFile and image backups are made while the system is running without interrupting current processes.\n\nUrBackup also co",
+    "stars": 0,
+    "last_release": "2023-10-10",
+    "last_push": "",
+    "license": "https://www.gnu.org/licenses/agpl-3.0",
+    "assets": [
+      "Chocolatey Windows package"
+    ],
+    "repo_url": "https://www.urbackup.org/",
+    "release_url": "https://community.chocolatey.org/packages/urbackup-client",
+    "topics": [
+      "backup"
+    ],
+    "category": "Utilities",
+    "score": 66,
+    "trends": [],
+    "selected_date": "2026-12-15",
+    "source_type": "chocolatey",
+    "discovery_source": "Chocolatey",
+    "logo_url": "https://rawcdn.githack.com/daerSeebaer/choco-urbackup-server/e60906ca1f204b7194c5efe541a5ad0c610f11a2/UrBackup_icon.png",
+    "source_readme": "UrBackup is an easy to setup Open Source client/server backup system, that through a combination of image and file backups accomplishes both data safety and a fast restoration time.\n\nFile and image backups are made while the system is running without interrupting current processes.\n\nUrBackup also continuously watches folders you want backed up in order to quickly find differences to previous backups. Because of that, incremental file backups are really fast.\n\nYour files can be restored through the web interface, via the client or the Windows Explorer while the backups of drive volumes can be restored with a bootable CD or USB-Stick (bare metal restore).\n\nA web interface makes setting up your own backup server really easy. For a quick impression please look at the [screenshots here](https://www.urbackup.org/impressions.html).\n\nCurrently there are over 21,000 running UrBackup server instances (with auto-update enabled) with some instances having hundreds of active clients.\n\n### Installation with Tray Icon\n\nBy default, the client version without tray icon will be installed. To choose the version with tray icon, pass the package parameter `/TrayIcon` during install:\n\n`choco install urbackup-client [other options] --params=\"'/TrayIcon'\"`\n\nTo have choco remember parameters on upgrade, be sure to set `choco feature enable -n=useRememberedArgumentsForUpgrades`.",
+    "copy": {
+      "en": {
+        "title": "UrBackup-Client (Install) | NEXDO",
+        "meta_description": "Download UrBackup-Client for Windows via Chocolatey. Open source client for image and file backups without interrupting current processes.",
+        "keyword": "UrBackup-Client download",
+        "summary": "UrBackup-Client is an open source client for setting up client and server backups on Windows systems. It performs both file and image backups while the operating system is running without interrupting current processes. The software continuously watches designated folders to enable fast incremental file backups.",
+        "benefits": "Performs background file and image backups without interrupting active processes. Enables fast incremental backups by continuously monitoring designated folder differences.",
+        "install": "Run the command choco install urbackup-client from the official Chocolatey repository. Pass the parameter --params=\"'/TrayIcon'\" if you need to install the version with the tray icon.",
+        "limitations": "The default installation installs the client version without a tray icon unless specific package parameters are provided. Requires a compatible UrBackup server infrastructure to function properly."
+      },
+      "fr": {
+        "title": "UrBackup-Client (Install) | NEXDO",
+        "meta_description": "Téléchargez UrBackup-Client pour Windows via Chocolatey. Client open source pour sauvegardes d'images et de fichiers sans interruption.",
+        "keyword": "UrBackup-Client télécharger",
+        "summary": "UrBackup-Client est un client open source pour configurer des sauvegardes client et serveur sur les systèmes Windows. Il effectue des sauvegardes de fichiers et d'images pendant que le système fonctionne sans interrompre les processus en cours. Le logiciel surveille en continu les dossiers désignés pour permettre des sauvegardes incrémentielles rapides.",
+        "benefits": "Exécute des sauvegardes de fichiers et d'images en arrière-plan sans interrompre les processus actifs. Permet des sauvegardes incrémentielles rapides grâce à la surveillance continue des dossiers.",
+        "install": "Exécutez la commande choco install urbackup-client depuis le dépôt officiel Chocolatey. Ajoutez le paramètre --params=\"'/TrayIcon'\" pour installer la version avec l'icône de barre des tâches.",
+        "limitations": "L'installation par défaut installe la version client sans icône de barre des tâches à moins de spécifier des paramètres de paquet. Nécessite une infrastructure de serveur UrBackup compatible pour fonctionner."
+      },
+      "ar": {
+        "title": "UrBackup-Client (Install) | NEXDO",
+        "meta_description": "قم بتنزيل UrBackup-Client لنظام ويندوز عبر تشوكليتي. عميل مفتوح المصدر للنسخ الاحتياطي للصور والملفات دون مقاطعة.",
+        "keyword": "تنزيل UrBackup-Client",
+        "summary": "برنامج UrBackup-Client هو عميل مفتوح المصدر لإعداد أنظمة النسخ الاحتياطي للخادم والعميل على أنظمة ويندوز. يقوم بعمل نسخ احتياطية للملفات والصور أثناء تشغيل النظام دون مقاطعة العمليات الحالية. يراقب البرنامج المجلدات المحددة باستمرار لإيجاد الاختلافات بسرعة وتمكين النسخ الاحتياطي التزايدي.",
+        "benefits": "يقوم بعمل نسخ احتياطية للملفات والصور في الخلفية دون مقاطعة العمليات النشطة. يتيح إجراء نسخ احتياطي تزايدي سريع عن طريق مراقبة اختلافات المجلدات المعينة باستمرار.",
+        "install": "قم بتنفيذ أمر تثبيت choco install urbackup-client من مستودع تشوكليتي الرسمي. مرر المعامل --params=\"'/TrayIcon'\" إذا كنت بحاجة لتثبيت النسخة مع أيقونة الشريط.",
+        "limitations": "يقوم التثبيت الافتراضي بتثبيت إصدار العميل بدون أيقونة الشريط ما لم يتم تمرير معاملات الحزمة المحددة. يتطلب بنية تحتية خادم UrBackup متوافقة لكي يعمل بشكل صحيح."
+      }
+    }
   }
 ]
