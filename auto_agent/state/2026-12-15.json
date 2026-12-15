@@ -2549,7 +2549,36 @@
       "source_type": "chocolatey",
       "discovery_source": "Chocolatey",
       "logo_url": "https://cdn.jsdelivr.net/gh/pauby/ChocoPackages@ea075a55/icons/outlookcaldav.png",
-      "source_readme": "Outlook Plugin, which synchronizes events, tasks and contacts between Outlook and Google, SOGo, Horde or any other CalDAV or CardDAV server. Supported Outlook versions are 2016, 2013, 2010 and 2007.\n\nThis project was initially developed as a master thesis project at the University of Applied Sciences Technikum Wien, Software Engineering Degree program. Outlook CalDav Synchronizer is Free and Open-Source Software (FOSS).\n\n# Tested CalDAV Servers\n\n- Baïkal - Cozy Cloud - cPanel - Cyrus Imap 2.5 - DAViCal - Fruux - GMX - Google Calendar - Group-Office - Horde Kronolith - iCloud - Kolab - Landmarks - Mac OS X Server - mail.ru - mailbox.org - Nextcloud - One.com - OpenX-change - Owncloud - Posteo - Radicale - SabreDAV - SOGo - Synology DSM - Tine 2.0 - Yahoo - Yandex - Zimbra 8.5 - Zoho Calendar\n\n# Features\n\n* open source AGPL, the only free Outlook CalDav plugin\n* two-way-sync\n* SSL/TLS support, support for self-signed certificates and client certificate authentication\n* Manual proxy configuration support for NTLM or basic auth proxies\n* Autodiscovery of calendars and addressbooks\n* configurable sync range\n* sync multiple calendars per profile\n* sync reminders, categories, recurrences with exceptions, importance, transparency\n* sync organizer and attendees and own response status\n* task support\n* Google native Contacts API support with mapping of Google contact groups to Outlook categories.\n* Google Tasklists support (sync via Google Task Api with Outlook task folders)\n* CardDAV support to sync contacts (distribution lists planned)\n* time-triggered-sync\n* change-triggered-sync\n* manual-triggered-sync\n* Category Filtering (sync CalDAV calendar/tasks to Outlook categories)\n* map CalDAV server colors to Outlook category colors\n* show reports of last sync runs and status\n* System TrayIcon with notifications\n* bulk creation of multiple profiles\n* Use server settings from Outlook IMAP/POP3 account profile\n* Map Windows to standard IANA/Olson timezones\n* Configurable mapping of Outlook custom properties\n* create DAV server calendars/addressbooks with MKCOL\n* Map Outlook formatted RTFBody to html description via X-ALT-DESC attribute\n\nNOTE: Requires .NET framework 4.6.1.\n\n# Installation\n\nYou can pass the following parameters:\n\n* Install for all users not just the current user: `/allusers`\n\nExample:\n\n`-params '\"/allusers\"'`\n\n**NOTE**: This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly."
+      "source_readme": "Outlook Plugin, which synchronizes events, tasks and contacts between Outlook and Google, SOGo, Horde or any other CalDAV or CardDAV server. Supported Outlook versions are 2016, 2013, 2010 and 2007.\n\nThis project was initially developed as a master thesis project at the University of Applied Sciences Technikum Wien, Software Engineering Degree program. Outlook CalDav Synchronizer is Free and Open-Source Software (FOSS).\n\n# Tested CalDAV Servers\n\n- Baïkal - Cozy Cloud - cPanel - Cyrus Imap 2.5 - DAViCal - Fruux - GMX - Google Calendar - Group-Office - Horde Kronolith - iCloud - Kolab - Landmarks - Mac OS X Server - mail.ru - mailbox.org - Nextcloud - One.com - OpenX-change - Owncloud - Posteo - Radicale - SabreDAV - SOGo - Synology DSM - Tine 2.0 - Yahoo - Yandex - Zimbra 8.5 - Zoho Calendar\n\n# Features\n\n* open source AGPL, the only free Outlook CalDav plugin\n* two-way-sync\n* SSL/TLS support, support for self-signed certificates and client certificate authentication\n* Manual proxy configuration support for NTLM or basic auth proxies\n* Autodiscovery of calendars and addressbooks\n* configurable sync range\n* sync multiple calendars per profile\n* sync reminders, categories, recurrences with exceptions, importance, transparency\n* sync organizer and attendees and own response status\n* task support\n* Google native Contacts API support with mapping of Google contact groups to Outlook categories.\n* Google Tasklists support (sync via Google Task Api with Outlook task folders)\n* CardDAV support to sync contacts (distribution lists planned)\n* time-triggered-sync\n* change-triggered-sync\n* manual-triggered-sync\n* Category Filtering (sync CalDAV calendar/tasks to Outlook categories)\n* map CalDAV server colors to Outlook category colors\n* show reports of last sync runs and status\n* System TrayIcon with notifications\n* bulk creation of multiple profiles\n* Use server settings from Outlook IMAP/POP3 account profile\n* Map Windows to standard IANA/Olson timezones\n* Configurable mapping of Outlook custom properties\n* create DAV server calendars/addressbooks with MKCOL\n* Map Outlook formatted RTFBody to html description via X-ALT-DESC attribute\n\nNOTE: Requires .NET framework 4.6.1.\n\n# Installation\n\nYou can pass the following parameters:\n\n* Install for all users not just the current user: `/allusers`\n\nExample:\n\n`-params '\"/allusers\"'`\n\n**NOTE**: This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly.",
+      "copy": {
+        "en": {
+          "title": "Outlook CalDav Synchronizer (Install) | NEXDO",
+          "meta_description": "Download Outlook CalDav Synchronizer via Chocolatey to sync events, tasks, and contacts between Outlook and CalDAV or CardDAV servers.",
+          "keyword": "Outlook CalDav Synchronizer download",
+          "summary": "Outlook CalDav Synchronizer is an open-source Outlook plugin designed to synchronize events, tasks, and contacts between Microsoft Outlook and various CalDAV or CardDAV servers such as Google, SOGo, and Horde. It supports two-way synchronization, SSL/TLS connections, proxy configurations, and autodiscovery for calendars and address books. The software originated as an academic project at the University of Applied Sciences Technikum Wien.",
+          "benefits": "Enables two-way synchronization of multiple calendars, tasks, and contacts across supported servers with automated or manual triggers. Provides advanced configuration options including category filtering, timezone mapping, and detailed sync status reports.",
+          "install": "Retrieve the installation package from the official community Chocolatey repository at community.chocolatey.org/packages/Outlookcaldav. Run the installer via the command line, optionally using the /allusers parameter to install for all system users.",
+          "limitations": "Compatibility is restricted to Microsoft Outlook versions 2016, 2013, 2010, and 2007. Requires .NET Framework 4.6.1 to function properly."
+        },
+        "fr": {
+          "title": "Outlook CalDav Synchronizer (Install) | NEXDO",
+          "meta_description": "Téléchargez Outlook CalDav Synchronizer via Chocolatey pour synchroniser vos e-mails, tâches et contacts Outlook avec des serveurs CalDAV ou CardDAV.",
+          "keyword": "télécharger Outlook CalDav Synchronizer",
+          "summary": "Outlook CalDav Synchronizer est un plugin open-source pour Outlook qui permet de synchroniser des événements, des tâches et des contacts entre Microsoft Outlook et divers serveurs CalDAV ou CardDAV comme Google ou Nextcloud. Il prend en charge la synchronisation bidirectionnelle, les connexions SSL/TLS et la découverte automatique des calendriers. Ce projet a initialement vu le jour dans le cadre d'une thèse universitaire.",
+          "benefits": "Offre une synchronisation bidirectionnelle avec des déclencheurs temporels ou manuels et la prise en charge de multiples profils. Intègre des rapports d'état et un filtrage par catégories pour affirmer le contrôle des données.",
+          "install": "Téléchargez le paquet officiel depuis le dépôt communautaire Chocolatey sur community.chocolatey.org/packages/Outlookcaldav. Exécutez l'installation en ligne de commande en ajoutant éventuellement le paramètre /allusers pour tous les utilisateurs.",
+          "limitations": "Fonctionne uniquement avec les versions 2016, 2013, 2010 et 2007 de Microsoft Outlook. Nécessite la présence du .NET Framework 4.6.1."
+        },
+        "ar": {
+          "title": "Outlook CalDav Synchronizer (Install) | NEXDO",
+          "meta_description": "قم بتنزيل Outlook CalDav Synchronizer عبر شوكليتي لمزامنة المواعيد والمهام وجهات الاتصال بين أوتلوك وخوادم CalDAV أو CardDAV.",
+          "keyword": "تحميل Outlook CalDav Synchronizer",
+          "summary": "برنامج Outlook CalDav Synchronizer هو ملحق مفتوح المصدر لبرنامج أوتلوك يتيح مزامنة المواعيد والمهام وجهات الاتصال بين مايكروسوفت أوتلوك ومختلف خوادم CalDAV أو CardDAV مثل جوجل وNextcloud. يدعم البرنامج المزامنة ثنائية الاتجاه واتصالات SSL/TLS والاكتشاف التلقائي للتقويمات. بدأ هذا المشروع في الأصل كمشروع أطروحة أكاديمية في جامعة العلوم التطبيقية فيينا.",
+          "benefits": "يوفر مزامنة ثنائية الاتجاه لعدة تقويمات ومهام عبر مشغلات يدوية أو زمنية وتصفية الفئات. يتضمن إعدادات وكيل يدوية وتقارير تفصيلية عن حالة عمليات المزامنة الأخيرة.",
+          "install": "احصل على حزمة التثبيت من مستودع شوكليتي الرسمي عبر community.chocolatey.org/packages/Outlookcaldav. قم بتشغيل التثبيت عبر سطر الأوامر مع استخدام معامل allusers/ اختياري لتثبيت البرنامج لجميع المستخدمين.",
+          "limitations": "يقتصر التوافق على إصدارات أوتلوك 2016 و2013 و2010 و2007. يتطلب تثبيت إطار عمل .NET Framework 4.6.1 للعمل بشكل سليم."
+        }
+      }
     },
     {
       "id": "choco:t-clock",
@@ -4146,7 +4175,8 @@
     "synology-activebackup-for-business-agent",
     "nilesoft-shell",
     "g-suite-sync-for-microsoft-outlook-gssmo-install",
-    "google-workspace-sync-for-microsoft-outlook-gwsmo-install"
+    "google-workspace-sync-for-microsoft-outlook-gwsmo-install",
+    "outlook-caldav-synchronizer-install"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -4242,7 +4272,8 @@
     "nilesoft-shell": 1,
     "microsoft-onenote-install": 1,
     "g-suite-sync-for-microsoft-outlook-gssmo-install": 1,
-    "google-workspace-sync-for-microsoft-outlook-gwsmo-install": 1
+    "google-workspace-sync-for-microsoft-outlook-gwsmo-install": 1,
+    "outlook-caldav-synchronizer-install": 1
   },
   "target_per_category": 10,
   "available_by_category": {
