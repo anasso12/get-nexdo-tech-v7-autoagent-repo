@@ -47096,5 +47096,60 @@
         "limitations": "تفاصيل توافق الأجهزة المحددة، وأسعار التراخيص، ووعود الأمان غير توثيقها في البيانات المقدمة من الناشر."
       }
     }
+  },
+  {
+    "id": "choco:gsuite-sync-outlook",
+    "slug": "g-suite-sync-for-microsoft-outlook-gssmo-install",
+    "name": "G Suite Sync for Microsoft Outlook® (GSSMO) (Install)",
+    "description": "---\n\n###[choco://gsuite-sync-outlook](choco://gsuite-sync-outlook)\nTo use choco:// protocol URLs, install [(unofficial) choco:// Protocol support ](https://chocolatey.org/packages/choco-protocol-support)\n\n---\n\n##What is GSSMO?\n\nG Suite Sync for Microsoft Outlook is a Microsoft Outlook plug-in that l",
+    "stars": 0,
+    "last_release": "2019-04-26",
+    "last_push": "",
+    "license": "https://gsuite.google.com/terms/standard_terms.html",
+    "assets": [
+      "Chocolatey Windows package"
+    ],
+    "repo_url": "https://tools.google.com/dlpage/gappssync",
+    "release_url": "https://community.chocolatey.org/packages/gsuite-sync-outlook",
+    "topics": [
+      "calendar"
+    ],
+    "category": "Productivity",
+    "score": 52,
+    "trends": [],
+    "selected_date": "2026-12-15",
+    "source_type": "chocolatey",
+    "discovery_source": "Chocolatey",
+    "logo_url": "https://4.bp.blogspot.com/-Pp8TROoyTwc/VeXXFhKQwWI/AAAAAAAACPo/b2g71CJ_Hj8/s1600/inline-googles-new-logo.png",
+    "source_readme": "---\n\n###[choco://gsuite-sync-outlook](choco://gsuite-sync-outlook)\nTo use choco:// protocol URLs, install [(unofficial) choco:// Protocol support ](https://chocolatey.org/packages/choco-protocol-support)\n\n---\n\n##What is GSSMO?\n\nG Suite Sync for Microsoft Outlook is a Microsoft Outlook plug-in that lets you use Microsoft Outlook as a client for G Suite email, calendar, and contacts. Email, calendar events (including recurring meetings), and contacts are all synchronized between G Suite and Microsoft Outlook. Outlook Notes are synced with Google Docs. Outlook Tasks are synced with your Gmail task gadget. And your organization's global address list is automatically synchronized, as well. This includes your G Suite users, groups, shared contacts, and conference rooms, and provides contact look-up as well as free/busy information for users and conference rooms.\n\nBeta feature: Synchronizing Outlook Notes and Tasks with G Suite are currently Beta release features.\n\nData synchronization occurs on the following schedule (and also each time you start Outlook):\n\n* Email: Every minute\n* Calendar: Immediately after you create or receive a meeting invitation, or every 10 minutes\n* Contacts: Every 20 minutes\n* Global address list: Every 24 hours\n* Notes:  Immediately after creating or changing a note, or every 60 minutes \n* Tasks: Every 2 hours\n\n####Importing: \nGSSMO also lets users import data from Outlook to G Suite—either when initially setting up their user profile in Outlook, or any time afterwards. When importing, people have the option to import directly from an Exchange account or from a PST file. Keep in mind that executables and attachments over 25 MB are not imported to Gmail, as per G Suite restrictions. See below for details.\n\nFor information about which Microsoft Outlook features are supported and how using this service differs from using Microsoft Outlook with other mail systems such as Microsoft Exchange, see the GSSMO user help.\n\n####System requirements: \n* Requires G Suite, G Suite for Education, or G Suite for Government\n* Windows XP (32 bit) SP3 \n* Windows Vista (32 bit) SP1 \n* Windows Vista (64 bit) SP1 \n* Windows 7 (32 and 64 bit) \n* Windows 8 (32 and 64 bit) \n* Windows 10 (32 and 64 bit)\n* Microsoft Outlook 2003® SP3 \n* Microsoft Outlook 2007® SP2 (or SP1 with hotfix) \n* Microsoft Outlook 2010® (32 and 64 bit) \n* Microsoft Outlook 2013® (32 and 64 bit) \n* Microsoft Outlook 2016® (32 and 64 bit)\n\n**[PACKAGE NOTES](https://github.com/bcurran3/ChocolateyPackages/blob/master/gsuite-sync-outlook/readme.md)**\n\n\t\n\n---\n\n**Click here to [Patreon-ize](https://www.patreon.com/bcurran3) the package maintainer.**\n\n---",
+    "copy": {
+      "en": {
+        "title": "G Suite Sync for Microsoft Outlook® (GSSMO) (Install) | NEXDO",
+        "meta_description": "Download G Suite Sync for Microsoft Outlook (GSSMO) via Chocolatey. Synchronize email, calendar, and contacts between G Suite and Outlook.",
+        "keyword": "G Suite Sync for Microsoft Outlook download",
+        "summary": "G Suite Sync for Microsoft Outlook (GSSMO) is a plug-in enabling users to utilize Microsoft Outlook as a client for G Suite email, calendar, and contacts. The software synchronizes email every minute, calendar events every 10 minutes, and contacts every 20 minutes. It also supports importing data from Exchange accounts or PST files into G Suite.",
+        "benefits": "Automatically synchronizes your organization's global address list along with users, groups, and conference rooms. Synchronizes Outlook Notes and Tasks with Google services on scheduled intervals.",
+        "install": "Install the package from the official Chocolatey repository using the provided release URL. You can use the choco:// protocol URL if you have unofficial protocol support installed.",
+        "limitations": "Executables and attachments exceeding 25 MB are not imported to Gmail due to G Suite restrictions. Notes and Tasks synchronization features are currently categorized as Beta releases."
+      },
+      "fr": {
+        "title": "G Suite Sync for Microsoft Outlook® (GSSMO) (Install) | NEXDO",
+        "meta_description": "Téléchargez G Suite Sync for Microsoft Outlook via Chocolatey. Synchronisez messagerie, calendrier et contacts entre G Suite et Outlook.",
+        "keyword": "G Suite Sync for Microsoft Outlook télécharger",
+        "summary": "G Suite Sync for Microsoft Outlook (GSSMO) est un module complémentaire permettant d'utiliser Microsoft Outlook comme client pour les e-mails, calendriers et contacts G Suite. Il synchronise les e-mails chaque minute, les calendriers toutes les 10 minutes et les contacts toutes les 20 minutes. Il permet également d'importer des données depuis des comptes Exchange ou des fichiers PST.",
+        "benefits": "Synchronise automatiquement la liste d'adresses globale de votre organisation, incluant les utilisateurs, les groupes et les salles de réunion. Prend en charge la synchronisation des notes et des tâches Outlook avec les services Google.",
+        "install": "Installez le paquet depuis le dépôt officiel Chocolatey en utilisant l'URL de publication fournie. L'utilisation du protocole choco:// nécessite l'installation préalable d'un support de protocole non officiel.",
+        "limitations": "Les pièces jointes et exécutables de plus de 25 Mo ne sont pas importés dans Gmail en raison des restrictions G Suite. La synchronisation des notes et des tâches est en version bêta."
+      },
+      "ar": {
+        "title": "G Suite Sync for Microsoft Outlook® (GSSMO) (Install) | NEXDO",
+        "meta_description": "قم بتنزيل G Suite Sync for Microsoft Outlook عبر Chocolatey لمزامنة البريد الإلكتروني والتقويم وجهات الاتصال بين G Suite و Outlook.",
+        "keyword": "تنزيل G Suite Sync for Microsoft Outlook",
+        "summary": "يعد G Suite Sync for Microsoft Outlook (GSSMO) ملحقاً يتيح استخدام Microsoft Outlook كعميل لبريد G Suite الإلكتروني والتقويم وجهات الاتصال. يقوم البرنامج بمزامنة البريد الإلكتروني كل دقيقة، وأحداث التقويم كل 10 دقائق، وجهات الاتصال كل 20 دقائق. كما يدعم استيراد البيانات من حسابات Exchange أو ملفات PST.",
+        "benefits": "يعمل على مزامنة قائمة العناوين العامة لمؤسستك تلقائياً بما في ذلك المستخدمون والمجموعات وغرف الاجتماعات. ويدعم مزامنة ملاحظات ومهام Outlook مع خدمات Google.",
+        "install": "قم بتثبيت الحزمة من مستودع Chocolatey الرسمي باستخدام رابط الإصدار المقدم. يمكنك استخدام عنوان بروتوكول choco:// إذا كان لديك دعم بروتوكول غير رسمي مثبت.",
+        "limitations": "لا يتم استيراد الملفات التنفيذية والمرفقات التي تزيد عن 25 ميجابايت إلى Gmail وفقاً لقيود G Suite. تعتبر ميزات مزامنة الملاحظات والمهام إصدارات تجريبية حالياً."
+      }
+    }
   }
 ]
