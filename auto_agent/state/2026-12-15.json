@@ -3253,7 +3253,37 @@
       "trends": [],
       "selected_date": "2026-12-15",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/aldostools/webMAN-MOD/master/_Projects_/updater/pkgfiles/USRDIR/icons/ICON0.PNG",
+      "copy": {
+        "en": {
+          "title": "webMAN-MOD Download & Desktop Guide | NEXDO",
+          "meta_description": "Download webMAN-MOD to manage PS3 homebrew services like FTP, web server, and netiso. Review system compatibility, constraints, and installation steps.",
+          "keyword": "webMAN-MOD download",
+          "summary": "webMAN-MOD is a PlayStation 3 homebrew plugin forked from webMAN/sMAN that delivers extended system utilities. It provides a built-in web server, FTP server, file manager, netiso, NTFS support, and gamepad emulation. The software integrates directly into the console environment to automate tasks and monitor hardware.",
+          "benefits": "Includes manual and dynamic fan control alongside in-game temperature monitoring. Features XMB integration, coverflow web-GUI, and a built-in online updater.",
+          "install": "Visit the official GitHub repository releases page to download the installer package. Transfer the package to storage and execute it on a compatible PlayStation 3 console setup.",
+          "limitations": "Compatibility depends heavily on specific custom firmwares, Cobra features, or Mamba payload configurations. Older firmware versions below 4.70 require manual project recompilation using specific flags."
+        },
+        "fr": {
+          "title": "webMAN-MOD : Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez webMAN-MOD pour gérer les services homebrew PS3 tels que FTP, serveur web et netiso. Consultez la compatibilité et l'installation.",
+          "keyword": "webMAN-MOD télécharger",
+          "summary": "webMAN-MOD est un plugin homebrew pour PlayStation 3 dérivé de webMAN/sMAN qui ajoute des services système étendus. Il intègre un serveur web, un serveur FTP, un gestionnaire de fichiers, netiso, la prise en charge NTFS et l'émulation de manette. L'application s'intègre à l'environnement de la console pour automatiser des tâches et surveiller les ressources.",
+          "benefits": "Offre un contrôle manuel et dynamique des ventilateurs ainsi qu'une surveillance de la température en jeu. Intègre un menu VSH, une interface web Coverflow et un module de mise à jour en ligne.",
+          "install": "Accédez à la page des versions du dépôt GitHub officiel pour récupérer le paquet d'installation. Transférez le fichier sur un support de stockage et lancez-le sur la console PlayStation 3 compatible.",
+          "limitations": "La prise en charge varie selon les firmwares personnalisés, les fonctionnalités Cobra ou les configurations Mamba. Les versions de firmware antérieures à 4.70 nécessitent une recompilation manuelle du projet."
+        },
+        "ar": {
+          "title": "تحميل webMAN-MOD ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل webMAN-MOD لإدارة خدمات بلايستيشن 3 مثل خادم الويب وFTP وnetiso. مراجعة توافق النظام وخطوات التثبيت.",
+          "keyword": "تحميل webMAN-MOD",
+          "summary": "برنامج webMAN-MOD هو ملحق ألعاب منزلية لجهاز بلايستيشن 3 مشتق من webMAN الأصلي ويوفر خدمات نظام موسعة. يتيح التطبيق خادم ويب، وخادم FTP، ومدير ملفات، ودعم netiso وNTFS، ومحاكاة وحدة التحكم. يتكامل البرنامج مع بيئة وحدة التحكم لأتمتة المهام ومراقبة الأداء.",
+          "benefits": "يتضمن تحكمًا يدويًا وديناميكيًا في مروحة التبريد مع مراقبة درجة الحرارة أثناء اللعب. يوفر تكاملاً مع واجهة XMB وتحديثًا مباشرًا عبر الإنترنت.",
+          "install": "تفضل بزيارة صفحة الإصدارات الرسمية على مستودع GitHub لتنزيل حزمة المثبت. انقل الحزمة إلى وحدة تخزين وقم بتثبيتها على جهاز بلايستيشن 3 المتوافق.",
+          "limitations": "يعتمد التوافق على إصدارات البرامج الثابتة المخصصة المحددة أو ميزات Cobra أو تكوينات Mamba. تتطلب الإصدارات الأقدم من 4.70 إعادة تجميع المشروع يدويًا."
+        }
+      }
     },
     {
       "id": "pa-jesusf/KikoFlu",
@@ -3539,13 +3569,21 @@
     "easyflatpak",
     "simplenote-electron",
     "urbackup-client-install",
-    "avast-free-antivirus-install"
+    "avast-free-antivirus-install",
+    "webman-mod"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
     "docker-credential-helpers": "No verified app logo in publisher README or repository",
     "vykar": "No verified app logo in publisher README or repository",
-    "slackdump": "No verified app logo in publisher README or repository"
+    "slackdump": "No verified app logo in publisher README or repository",
+    "openxplorer": "No verified app logo in publisher README or repository",
+    "snx-rs": "No verified app logo in publisher README or repository",
+    "activitywatch": "No verified app logo in publisher README or repository",
+    "moonlight-qt": "No verified app logo in publisher README or repository",
+    "wgcf": "No verified app logo in publisher README or repository",
+    "cli": "No verified app logo in publisher README or repository",
+    "i2pd": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "syncthing-macos": 1,
@@ -3557,7 +3595,15 @@
     "simplenote-electron": 1,
     "slackdump": 1,
     "urbackup-client-install": 1,
-    "avast-free-antivirus-install": 1
+    "avast-free-antivirus-install": 1,
+    "openxplorer": 1,
+    "snx-rs": 1,
+    "activitywatch": 1,
+    "moonlight-qt": 1,
+    "wgcf": 1,
+    "cli": 1,
+    "i2pd": 1,
+    "webman-mod": 1
   },
   "target_per_category": 10,
   "available_by_category": {
