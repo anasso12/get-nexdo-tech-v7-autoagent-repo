@@ -1714,7 +1714,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/com/naps2/Naps2/5a71037c273832c0fa151e41005fa959/icons/128x128/com.naps2.Naps2.png",
-      "source_readme": "Scan documents to PDF and more NAPS2 on Linux allows you to scan from USB (using SANE) and network scanners. Use your chosen\n      settings, or set up multiple profiles for different devices and configurations. Once you've finished\n      scanning, you can save, email, or print with only a couple clicks. Save to PDF, TIFF, JPEG, PNG,\n      or other file types. Easily rotate, crop, and rearrange scanned pages. Adjust brightness, contrast, and apply automatic\n      document corrections to make your scanned pages look great. Use OCR to add searchable text to your\n      PDFs in any of over 100 languages. Use batch scanning, advanced profile settings, and an optional\n      CLI to automate tedious tasks. NAPS2 is available on Windows, Mac, and Linux. Share your scanners over the network so you can\n      use them across devices and operating systems."
+      "source_readme": "Scan documents to PDF and more NAPS2 on Linux allows you to scan from USB (using SANE) and network scanners. Use your chosen\n      settings, or set up multiple profiles for different devices and configurations. Once you've finished\n      scanning, you can save, email, or print with only a couple clicks. Save to PDF, TIFF, JPEG, PNG,\n      or other file types. Easily rotate, crop, and rearrange scanned pages. Adjust brightness, contrast, and apply automatic\n      document corrections to make your scanned pages look great. Use OCR to add searchable text to your\n      PDFs in any of over 100 languages. Use batch scanning, advanced profile settings, and an optional\n      CLI to automate tedious tasks. NAPS2 is available on Windows, Mac, and Linux. Share your scanners over the network so you can\n      use them across devices and operating systems.",
+      "copy": {
+        "en": {
+          "title": "NAPS2 Download & Desktop Guide | NEXDO",
+          "meta_description": "Download NAPS2 desktop software to scan documents to PDF, TIFF, JPEG, and PNG. Review system install steps, features, and limitations.",
+          "keyword": "NAPS2 desktop software",
+          "summary": "NAPS2 is a desktop application designed to scan documents to PDF and other formats like TIFF, JPEG, and PNG. It allows users to scan from USB using SANE and network scanners, create multiple profiles for different devices, and share scanners over a network. Additional tools include image editing functions such as rotation, cropping, rearranging, and adjusting brightness or contrast, alongside OCR support for searchable PDFs.",
+          "benefits": "Users can apply automatic document corrections and use batch scanning with an optional CLI to automate tasks. It supports over 100 languages for OCR and enables saving, emailing, or printing scanned pages efficiently.",
+          "install": "Obtain the Flatpak application package from the official Flathub repository. Follow standard Flatpak installation procedures to set up the software on your desktop system.",
+          "limitations": "Specific release versions and hardware compatibility details are not provided in the publisher documentation."
+        },
+        "fr": {
+          "title": "Guide de téléchargement NAPS2 | NEXDO",
+          "meta_description": "Téléchargez le logiciel de bureau NAPS2 pour numériser des documents au format PDF, TIFF, JPEG et PNG. Consultez les étapes d'installation et limites.",
+          "keyword": "logiciel de bureau NAPS2",
+          "summary": "NAPS2 est une application de bureau conçue pour numériser des documents au format PDF, TIFF, JPEG et PNG. Elle permet d'utiliser des scanners USB via SANE ainsi que des scanners réseau, tout en gérant plusieurs profils pour différents appareils. Le logiciel inclut des fonctionnalités d'édition telles que la rotation, le rognage, l'ajustement de la luminosité et du contraste, ainsi que la reconnaissance optique de caractères (OCR).",
+          "benefits": "Les utilisateurs peuvent appliquer des corrections automatiques de documents et utiliser la numérisation par lots avec une interface en ligne de commande optionnelle. L'application prend en charge plus de 100 langues pour l'OCR et permet de partager des scanners sur le réseau.",
+          "install": "Obtenez le paquet d'application Flatpak depuis le catalogue officiel Flathub. Suivez les procédures d'installation Flatpak standard pour installer le logiciel.",
+          "limitations": "Les versions spécifiques des dernières publications et les détails complets de compatibilité matérielle ne sont pas fournis dans la documentation."
+        },
+        "ar": {
+          "title": "تحميل برنامج NAPS2 ونظام سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب NAPS2 لمسح المستندات ضوئياً إلى PDF وTIFF وJPEG وPNG. راجع خطوات التثبيت والميزات والقيود.",
+          "keyword": "برنامج سطح المكتب NAPS2",
+          "summary": "برنامج NAPS2 هو تطبيق لسطح المكتب مخصص لمسح المستندات ضوئياً إلى ملفات PDF وتنسيقات أخرى مثل TIFF وJPEG وPNG. يتيح للمستخدمين المسح الضوئي باستخدام الماسحات الموصلة عبر USB بواسطة SANE أو الماسحات الشبكية، وإعداد ملفات تعريف متعددة لأجهزة مختلفة. يتضمن أداة للتحرير تشمل التدوير، القص، إعادة ترتيب الصفحات، وتعديل السطوع والتباين، إلى جانب دعم التعرف الضوئي على الحروف (OCR).",
+          "benefits": "يمكن للمستخدمين تطبيق تصحيحات تلقائية للمستندات واستخدام المسح الضوئي على دفعات مع واجهة سطر أوامر اختيارية للأتمتة. يدعم التطبيق أكثر من 100 لغة للتعرف الضوئي على الحروف ويتيح مشاركة الماسحات الضوئية عبر الشبكة.",
+          "install": "احصل على حزمة تطبيق Flatpak من مستودع Flathub الرسمي. اتبع إجراءات تثبيت Flatpak القياسية لإعداد البرنامج على جهازك.",
+          "limitations": "إصدارات البرمجيات الأخيرة وتفاصيل توافق الأجهزة المحددة غير متوفرة في وثائق الناشر."
+        }
+      }
     },
     {
       "id": "io.github.CyberTimon.RapidRAW",
@@ -3755,7 +3784,8 @@
     "rclip",
     "diy-layout-creator",
     "sleek",
-    "jan"
+    "jan",
+    "naps2"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -3832,7 +3862,8 @@
     "otel-desktop-viewer": 1,
     "adb-device-manager-2": 1,
     "kiri": 1,
-    "jan": 1
+    "jan": 1,
+    "naps2": 1
   },
   "target_per_category": 10,
   "available_by_category": {
