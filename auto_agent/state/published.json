@@ -46986,5 +46986,60 @@
         "limitations": "تم تفعيل القياس عن بعد المجهول افتراضياً ويمكن إيقافه يدوياً في الإعدادات إذا رغبت في ذلك. تتطلب الخوادم البعيدة إعدادات صحيحة للاتصال والوصول الآمن."
       }
     }
+  },
+  {
+    "id": "choco:synology-activebackup-for-business-agent",
+    "slug": "synology-activebackup-for-business-agent",
+    "name": "Synology ActiveBackup for Business Agent",
+    "description": "Active Backup for Business is the all-in-one backup solution, designed for streamlining and enhancing data protection in businesses' diverse IT environments. Before protecting and backing up data stored on personal computers as well as physical Windows Servers, this Active Backup Agent is required t",
+    "stars": 0,
+    "last_release": "2025-05-28",
+    "last_push": "",
+    "license": "https://www.synology.com/en-global/company/legal/terms_EULA",
+    "assets": [
+      "Chocolatey Windows package"
+    ],
+    "repo_url": "https://www.synology.com/en-us/dsm/feature/active_backup_business",
+    "release_url": "https://community.chocolatey.org/packages/synology-activebackup-for-business-agent",
+    "topics": [
+      "backup"
+    ],
+    "category": "Creative",
+    "score": 52,
+    "trends": [],
+    "selected_date": "2026-12-15",
+    "source_type": "chocolatey",
+    "discovery_source": "Chocolatey",
+    "logo_url": "https://cdn.jsdelivr.net/gh/itigoag/chocolatey.synology-activebackup-for-business-agent@master/icon/synology-activebackup-for-business-agent.png",
+    "source_readme": "Active Backup for Business is the all-in-one backup solution, designed for streamlining and enhancing data protection in businesses' diverse IT environments. Before protecting and backing up data stored on personal computers as well as physical Windows Servers, this Active Backup Agent is required to be installed on the target device to carry out the designed backup tasks and store the backed up data. As the management is centralized on the server end, most of the actions require either DSM or device's administrative privilege.\n\n### Package Specific\n\n#### Package Parameters\n\n- `/Address:` The hostname or IP address of the Synology NAS.\n- `/Username:` The username for accessing the Synology NAS.\n- `/Password:` The password for accessing the Synology NAS.\n- `/RemoveShortcut` Removes shortcut from Synology ActiveBackup for Business Agent.\n- `/ProxyAddress:` Proxy address only when your Synology NAS is required to be accessed via proxy.\n- `/ProxyPort:` Proxy port only when your Synology NAS is required to be accessed via proxy.\n- `/ProxyUsername:` Proxy username only when your Synology NAS is required to be accessed via proxy.\n- `/ProxyPassword:` Proxy password only when your Synology NAS is required to be accessed via proxy.\n- `/AllowUntrust:` if you want to connect to the Synology NAS using an IP address instead of a domain or DDNS.\n\nExample installation with parameters:\n\n```powershell\n choco install synology-activebackup-for-business-agent --params=\"'/Address:192.168.1.1 /Username:Synology /Password:MyPassword /RemoveShortcut'\"\n```",
+    "copy": {
+      "en": {
+        "title": "Synology ActiveBackup for Business Agent Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Synology ActiveBackup for Business Agent for desktop. Review system integration requirements, package parameters, and safe installation steps.",
+        "keyword": "Synology ActiveBackup for Business Agent download",
+        "summary": "Synology ActiveBackup for Business Agent is a required desktop component designed to enable data protection and backup tasks from personal computers and physical Windows servers to a central Synology NAS environment. Management occurs entirely on the server side, requiring administrative privileges or DSM access to execute operations. It features configurable package parameters for handling host addresses, credentials, and proxy settings during deployment.",
+        "benefits": "Facilitates centralized data protection across diverse IT environments by connecting local machines to a Synology NAS. Supports command-line parameters for automated address configuration, credential management, and shortcut removal.",
+        "install": "Retrieve the package through the Chocolatey Windows package repository using the command line. Execute the installation command with your specific parameters such as NAS address, username, and password.",
+        "limitations": "Most management actions require administrative privileges on the device or DSM access. Connecting via IP address or managing proxies requires explicit configuration parameters."
+      },
+      "fr": {
+        "title": "Synology ActiveBackup for Business Agent : Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez Synology ActiveBackup for Business Agent sur bureau. Consultez les exigences d'intégration, les paramètres et les étapes d'installation.",
+        "keyword": "Synology ActiveBackup for Business Agent télécharger",
+        "summary": "Synology ActiveBackup for Business Agent est un composant de bureau requis pour activer la protection des données et les tâches de sauvegarde des ordinateurs et serveurs Windows vers un environnement Synology NAS central. La gestion s'effectue entièrement côté serveur, nécessitant des privilèges administratifs ou un accès DSM pour exécuter les opérations. L'outil prend en charge des paramètres de package configurables pour la gestion des adresses d'hôtes, des identifiants et des proxys lors du déploiement.",
+        "benefits": "Facilite la protection centralisée des données dans divers environnements informatiques en connectant les machines locales à un NAS Synology. Prend en charge des paramètres de ligne de commande pour configurer l'adresse, les identifiants et la suppression des raccourcis.",
+        "install": "Récupérez le package via le dépôt Chocolatey pour Windows en utilisant la ligne de commande. Exécutez la commande d'installation avec vos paramètres spécifiques tels que l'adresse du NAS, le nom d'utilisateur et le mot de passe.",
+        "limitations": "La plupart des actions de gestion nécessitent des privilèges administratifs sur l'appareil ou un accès DSM. La connexion par adresse IP ou la gestion des proxys nécessite des paramètres de configuration explicites."
+      },
+      "ar": {
+        "title": "Synology ActiveBackup for Business Agent تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Synology ActiveBackup for Business Agent لسطح المكتب. راجع متطلبات التكامل، معلمات الحزمة، خطوات التثبيت الآمنة.",
+        "keyword": "تنزيل Synology ActiveBackup for Business Agent",
+        "summary": "يعد Synology ActiveBackup for Business Agent مكون سطح مكتب مطلوباً تم تصميمه تمكين مهام حماية البيانات والنسخ الاحتياطي من أجهزة الكمبيوتر الشخصية وخوادم Windows الفعلية إلى بيئة Synology NAS مركزية. تتم الإدارة بالكامل من جانب الخادم، مما يتطلب امتيازات إدارية أو وصول DSM لتنفيذ العمليات. يتضمن معلمات حزمة قابلة للتكوين للتعامل مع عناوين المضيف وبيانات الاعتماد إعدادات الوكيل أثناء التثبيت.",
+        "benefits": "يسهل حماية البيانات المركزية عبر بيئات تكنولوجيا المعلومات المتنوعة عن طريق ربط الأجهزة المحلية بـ Synology NAS. يدعم معلمات سطر الأوامر لتكوين العنوان وإدارة بيانات الاعتماد وإزالة الاختصارات.",
+        "install": "احصل على الحزمة من مستودع حزم Chocolatey لـ Windows باستخدام سطر الأوامر. قم بتنفيذ أمر التثبيت مع المعلمات المحددة الخاصة بك مثل عنوان NAS واسم المستخدم وكلمة المرور.",
+        "limitations": "تتطلب معظم إجراءات الإدارة امتيازات إدارية على الجهاز أو الوصول إلى DSM. يتطلب الاتصال عبر عنوان IP أو إدارة الوكيل معلمات تكوين صريحة."
+      }
+    }
   }
 ]
