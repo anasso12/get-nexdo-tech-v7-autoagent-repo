@@ -352,10 +352,11 @@ def repository_brand_art(c):
             stem=re.sub(r'[^a-z0-9]','',name.rsplit('.',1)[0])
             standard=re.fullmatch(r'(?:app[-_]?icon|icon|logo|app[-_]?logo|application[-_]?icon)(?:[-_](?:16|32|48|64|128|256|512|1024|light|dark))?\.(?:png|jpe?g|webp|svg)',name)
             named=bool(brand and len(brand)>=4 and stem in (brand,brand+'logo',brand+'icon','logo'+brand,'icon'+brand) and re.fullmatch(r'.+\.(?:png|jpe?g|webp|svg)',name) and re.search(r'(?:^|/)(?:assets?|resources?|icons?|images?|branding|public|build|src-tauri/icons|data/icons|share/icons|packaging|desktop|res|img|static|artwork)(?:/|$)',p,re.I))
-            if not (standard or named):continue
+            packaged = bool(re.fullmatch(r'(?:icon|appicon|app-icon|application-icon|logo)[-_]?(?:\d+x\d+|\d+|@2x)?\.(?:png|svg|webp)',name) and re.search(r'(?:^|/)(?:icons?|resources?|assets?|packaging|desktop|hicolor|branding)(?:/|$)',p,re.I))
+            if not (standard or named or packaged):continue
             if re.search(r'(?:^|/)(?:node_modules|vendor|test[s]?|examples?|third.party|docs/examples|dependencies)(?:/|$)',p,re.I):continue
             options.append(p)
-        for p in sorted(options,key=lambda p:(not bool(re.search(r'app[-_]?icon|app[-_]?logo',p,re.I)),len(p)))[:5]:
+        for p in sorted(options,key=lambda p:(not bool(re.search(r'app[-_]?icon|app[-_]?logo',p,re.I)),len(p)))[:12]:
             url='https://raw.githubusercontent.com/'+c['id']+'/'+urllib.parse.quote(branch,safe='')+'/'+urllib.parse.quote(p,safe='/')
             if _probe_image(url):
                 return url
@@ -710,7 +711,7 @@ def main():
                 print('ERROR publishing '+c['slug']+': '+msg,file=sys.stderr,flush=True)
                 failed[c['slug']]=msg
                 state.write_text(json.dumps(document,ensure_ascii=False,indent=2),encoding='utf8')
-                if any(code in msg for code in ('429','401','403','quota','GEMINI_API_KEY')):
+                if msg.startswith(('Gemini HTTP 401', 'Gemini HTTP 403', 'GEMINI_API_KEY missing', 'No available Gemini Flash-Lite model')):
                     raise  # Retriable credential/quota blocker: stop batch safely.
                 continue # Skip an ineligible app and keep looking; never fabricate a screenshot.
             document['published'].append(c['slug'])
