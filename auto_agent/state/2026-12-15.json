@@ -460,7 +460,37 @@
       "trends": [],
       "selected_date": "2026-12-15",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/yurijmikhalevich/rclip/main/resources/icon-512.png",
+      "copy": {
+        "en": {
+          "title": "rclip Download & Desktop Guide | NEXDO",
+          "meta_description": "Download rclip for desktop to search local image directories via natural language or example images entirely offline using the terminal.",
+          "keyword": "rclip desktop tool",
+          "summary": "rclip is a command-line utility designed for local, offline image searching within specific folders on your machine. It allows users to query images using natural language descriptions, example image files, or a combination of both without needing to import files into a dedicated photo library. The software operates entirely locally, keeping your files and indexes on your computer while offering Unix pipeline integration.",
+          "benefits": "Searches existing directories directly without requiring file imports or cloud uploads. Runs locally and supports SSH access as well as script piping for terminal automation.",
+          "install": "To install rclip on Windows, download and run the installer for rclip-x64.msi or rclip-arm64.msi from the official repository. Alternatively, Windows users can utilize the Scoop package manager with the command scoop install rclip.",
+          "limitations": "The interactive user interface requires specific terminal applications like Kitty, Ghostty, or latest iTerm2. On macOS, support is restricted to Apple Silicon arm64 devices."
+        },
+        "fr": {
+          "title": "rclip Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez rclip pour rechercher des images locales par langage naturel ou par image d'exemple directement depuis le terminal.",
+          "keyword": "rclip outil terminal",
+          "summary": "rclip est un utilitaire en ligne de commande permettant d'effectuer des recherches d'images locales et hors ligne dans les dossiers de votre choix. Il permet d'interroger le contenu des images via du texte en langage naturel ou un fichier d'exemple sans nécessiter d'importation préalable. Le modèle s'exécute entièrement sur votre machine pour préserver la confidentialité des index.",
+          "benefits": "Permet de chercher directement dans les dossiers existants sans importer de fichiers ni utiliser le cloud. S'intègre aux outils Unix et fonctionne via SSH sur des serveurs distants.",
+          "install": "Pour installer rclip sur Windows, téléchargez et exécutez le programme d'installation rclip-x64.msi ou rclip-arm64.msi depuis le dépôt officiel. Vous pouvez également utiliser le gestionnaire de paquets Scoop avec la commande scoop install rclip.",
+          "limitations": "L'interface utilisateur interactive nécessite des terminaux compatibles tels que Kitty, Ghostty ou iTerm2. Sur macOS, seuls les ordinateurs équipés d'une puce Apple Silicon arm64 sont pris en charge."
+        },
+        "ar": {
+          "title": "rclip تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل أداة rclip للبحث المحلي عن الصور عبر سطر الأوامر باستخدام اللغة الطبيعية أو صور أمثلة دون اتصال بالإنترنت.",
+          "keyword": "rclip أداة طرفية",
+          "summary": "تعتبر أداة rclip برنامجا سطر أوامر مخصصا للبحث المحلي وغير المتصل بالإنترنت عن الصور داخل المجلدات الموجودة على جهازك. تتيح للمستخدمين الاستعلام عن محتوى الصور باستخدام وصف باللغة الطبيعية أو صورة مثال أو كليهما دون الحاجة لاستيراد الملفات إلى مكتبة صور مخصصة. تعمل الأداة بالكامل على جهازك المحلي مع إمكانية دمج النتائج في أدوات يونكس.",
+          "benefits": "تبحث في المجلدات الحالية مباشرة دون الحاجة لاستيراد الصور أو رفعها إلى السحابة. تعمل محليا وتدعم استخدامها عبر اتصال SSH أو ربطها بالنصوص البرمجية.",
+          "install": "لتثبيت rclip على نظام ويندوز، قم بتنزيل وتشغيل مثبت rclip-x64.msi أو rclip-arm64.msi من المستودع الرسمي. بدلاً من ذلك، يمكن لمستخدمي ويندوز استخدام مدير الحزم Scoop عبر الأمر scoop install rclip.",
+          "limitations": "تتطلب واجهة المستخدم التفاعلية تطبيقات طرفية محددة مثل Kitty أو Ghostty أو الإصدار الأحدث من iTerm2. وعلى نظام ماك، يقتصر الدعم على أجهزة Apple Silicon بمعالجات arm64."
+        }
+      }
     },
     {
       "id": "YetAnotherPomodoroApp/YAPA-2",
@@ -3632,7 +3662,8 @@
     "avast-free-antivirus-install",
     "webman-mod",
     "kikoflu",
-    "antares"
+    "antares",
+    "rclip"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -3650,7 +3681,10 @@
     "officecli": "No verified app logo in publisher README or repository",
     "vnote": "No verified app logo in publisher README or repository",
     "rtk": "No verified app logo in publisher README or repository",
-    "doublecmd": "No verified app logo in publisher README or repository"
+    "doublecmd": "No verified app logo in publisher README or repository",
+    "pdd": "No verified app logo in publisher README or repository",
+    "gortex": "No verified app logo in publisher README or repository",
+    "snowair": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "syncthing-macos": 1,
@@ -3677,7 +3711,11 @@
     "vnote": 1,
     "rtk": 1,
     "doublecmd": 1,
-    "antares": 1
+    "antares": 1,
+    "pdd": 1,
+    "gortex": 1,
+    "snowair": 1,
+    "rclip": 1
   },
   "target_per_category": 10,
   "available_by_category": {
