@@ -4488,7 +4488,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.ktimetracker.svg",
-      "source_readme": "KTimeTracker helps you track your personal time spent on various tasks and projects. It is useful for tracking billable hours and can report the hours logged by task and day. With KTimeTracker, you can organize a broken-down project as subtasks with unlimited nesting. The standard keyboard and mouse shortcuts are simple and make the tool really comfortable and intuitive to use. KTimeTracker nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/ktimetracker-nightly/org.kde.ktimetracker.flatpakref"
+      "source_readme": "KTimeTracker helps you track your personal time spent on various tasks and projects. It is useful for tracking billable hours and can report the hours logged by task and day. With KTimeTracker, you can organize a broken-down project as subtasks with unlimited nesting. The standard keyboard and mouse shortcuts are simple and make the tool really comfortable and intuitive to use. KTimeTracker nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/ktimetracker-nightly/org.kde.ktimetracker.flatpakref",
+      "copy": {
+        "en": {
+          "title": "KTimeTracker Download & Desktop Guide | NEXDO",
+          "meta_description": "Download KTimeTracker desktop software to monitor tasks, manage billable hours, and organize nested projects. Read the setup guide and limitations.",
+          "keyword": "KTimeTracker desktop software",
+          "summary": "KTimeTracker is a productivity application designed to help individuals monitor personal time spent on multiple tasks and projects. It assists users with tracking billable hours and generating reports organized by task and day. Additionally, projects can be structured with unlimited subtask nesting for detailed organization.",
+          "benefits": "Supports tracking billable hours with daily and task-based reporting. Organizes projects using subtasks with unlimited nesting for detailed tracking.",
+          "install": "Download the flatpakref file from the official KDE repository and open it using your desktop software center. Alternatively, install it via terminal by running the provided Flatpak user command.",
+          "limitations": "Nightly installers available from the KDE CDN are intended strictly for testing purposes. Unreleased or nightly development builds may contain bugs."
+        },
+        "fr": {
+          "title": "Télécharger KTimeTracker | Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez le logiciel KTimeTracker pour suivre vos tâches, gérer les heures facturables et organiser vos projets imbriqués. Guide d'installation.",
+          "keyword": "KTimeTracker logiciel de bureau",
+          "summary": "KTimeTracker est une application de productivité conçue pour suivre le temps personnel consacré à diverses tâches et projets. Elle aide les utilisateurs à suivre les heures facturables et à générer des rapports par tâche et par jour. Les projets peuvent également être structurés avec une imbrication illimitée de sous-tâches.",
+          "benefits": "Permet le suivi des heures facturables avec des rapports détaillés par jour et par tâche. Offre une organisation des projets grâce à des sous-tâches à imbrication illimitée.",
+          "install": "Téléchargez le fichier flatpakref depuis la source officielle de KDE et ouvrez-le avec votre logithèque. Vous pouvez aussi l'installer via le terminal en exécutant la commande Flatpak appropriée.",
+          "limitations": "Les installateurs de nuit disponibles sur le CDN de KDE sont destinés exclusivement à des fins de test. Ces versions de développement peuvent comporter des instabilités."
+        },
+        "ar": {
+          "title": "تحميل KTimeTracker ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب KTimeTracker لمتابعة المهام وإدارة ساعات العمل القابلة للفوترة وتنظيم المشاريع المتداخلة. اقرأ دليل التثبيت والقيود.",
+          "keyword": "KTimeTracker برنامج سطح المكتب",
+          "summary": "برنامج KTimeTracker هو تطبيق إنتاجي يساعدك على تتبع وقتك الشخصي المستغرق في المهام والمشاريع المختلفة. يساعدك هذا البرنامج في تتبع ساعات العمل القابلة للفوترة وإصدار تقارير بالساعات المسجلة حسب المهمة واليوم. كما يتيح لك تنظيم المشاريع المعقدة عبر مهام فرعية ذات مستويات تداخل غير محدودة.",
+          "benefits": "يساعد في تتبع ساعات العمل القابلة للفوترة مع تقديم تقارير مفصلة حسب المهمة واليوم. يتيح تنظيم المشاريع المقسمة باستخدام مهام فرعية ذات تداخل غير محدود.",
+          "install": "قم بتنزيل ملف flatpakref من المستودع الرسمي لـ KDE وافتحه باستخدام مركز البرمجيات الخاص بك. بدلاً من ذلك، يمكنك تشغيل أمر تثبيت Flatpak المخصص للمستخدم في وحدة الطرفية.",
+          "limitations": "إصدارات التثبيت الليلية المتوفرة عبر شبكة CDN الخاصة بـ KDE مخصصة لأغراض الاختبار فقط. قد تحتوي إصدارات التطوير على أخطاء غير معالجة."
+        }
+      }
     },
     {
       "id": "kde:lokalize",
@@ -4786,7 +4815,8 @@
     "kalk",
     "codevis",
     "google-workspace-sync-for-microsoft-outlook-gwsmo-gssmo-install",
-    "korganizer"
+    "korganizer",
+    "ktimetracker"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -4908,7 +4938,8 @@
     "mindolph": 1,
     "borg-calendar": 1,
     "google-workspace-sync-for-microsoft-outlook-gwsmo-gssmo-install": 1,
-    "korganizer": 1
+    "korganizer": 1,
+    "ktimetracker": 1
   },
   "target_per_category": 10,
   "available_by_category": {
