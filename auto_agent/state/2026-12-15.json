@@ -546,7 +546,37 @@
       "trends": [],
       "selected_date": "2026-12-15",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/madarco/agentbox/main/docs/readme/icon.png",
+      "copy": {
+        "en": {
+          "title": "AgentBox Download & Desktop Guide | NEXDO",
+          "meta_description": "Download AgentBox for macOS and Linux to run parallel agents in isolated sandboxed VMs locally or in the cloud using a single command.",
+          "keyword": "AgentBox desktop software",
+          "summary": "AgentBox is a developer utility designed to run multiple parallel agents in isolated sandboxed virtual machines locally or in the cloud with a single command. It integrates into the macOS menu bar and provides terminal-based CLI execution for macOS and Linux operating systems. The software allows developers to utilize existing IDEs and terminal applications while managing tasks across multiple boxes.",
+          "benefits": "Enables parallel task execution across local and cloud environments while retaining your preferred terminal tools and IDEs. Integrates directly into the desktop menu bar for quick access to running agent sessions.",
+          "install": "Download the software by obtaining the official AgentBox.dmg file directly from the publisher release repository. Follow standard installation procedures for macOS or utilize the documented CLI installation methods.",
+          "limitations": "Requires familiarity with command-line interfaces and supported VM or cloud providers. Specific hardware compatibility details beyond general platform support are not provided in the source."
+        },
+        "fr": {
+          "title": "Télécharger AgentBox et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez AgentBox pour macOS et Linux afin d'exécuter des agents parallèles dans des machines virtuelles isolées en local ou sur le cloud.",
+          "keyword": "logiciel de bureau AgentBox",
+          "summary": "AgentBox est un utilitaire de développement permettant d'exécuter plusieurs agents en parallèle dans des machines virtuelles isolées, en local ou dans le cloud, à l'aide d'une seule commande. Il s'intègre dans la barre des menus de macOS et propose une exécution en ligne de commande pour les systèmes macOS et Linux. Le logiciel permet aux développeurs de conserver leurs environnements de développement et terminaux habituels tout en gérant les tâches.",
+          "benefits": "Permet l'exécution de tâches en parallèle sur des environnements locaux et cloud tout en conservant vos outils de terminal et IDE préférés. S'intègre directement dans la barre de menu du bureau pour un accès rapide aux sessions.",
+          "install": "Téléchargez le logiciel en récupérant le fichier officiel AgentBox.dmg directement depuis le dépôt des versions de l'éditeur. Suivez les procédures d'installation standard pour macOS ou utilisez les méthodes de ligne de commande documentées.",
+          "limitations": "Nécessite une familiarité avec les interfaces en ligne de commande et les fournisseurs de cloud pris en charge. Les détails spécifiques sur la compatibilité matérielle au-delà du support de plateforme ne sont pas fournis."
+        },
+        "ar": {
+          "title": "تنزيل برنامج AgentBox ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل AgentBox لنظامي التشغيل macOS وLinux لتشغيل وكلاء متوازيين في أجهزة افتراضية معزولة محلياً أو على السحابة.",
+          "keyword": "برنامج سطح المكتب AgentBox",
+          "summary": "AgentBox هو أداة للمطورين مصممة لتشغيل عدة وكلاء بالتوازي داخل أجهزة افتراضية معزولة محلياً أو في السحابة باستخدام أمر واحد. يتكامل التطبيق مع شريط القوائم في نظام macOS ويوفر إمكانية تنفيذ الأوامر عبر سطر الأوامر لأنظمة macOS وLinux. يتيح البرنامج للمطورين استخدام بيئات التطوير وبرامج الطرفية الحالية لديهم أثناء إدارة المهام عبر صناديق متعددة.",
+          "benefits": "يمكن من تنفيذ المهام بشكل متوازٍ عبر البيئات المحلية والسحابية مع الاحتفاظ بأدوات الطرفية وبيئات التطوير المفضلة لديك. يتكامل مباشرة مع شريط قائمة سطح المكتب للوصول السريع إلى جلسات الوكلاء النشطة.",
+          "install": "قم بتنزيل البرنامج عبر الحصول على ملف AgentBox.dmg الرسمي مباشرة من مستودع الإصدارات الخاص الناشر. اتبع إجراءات التثبيت القياسية لنظام macOS أو استخدم طرق التثبيت الموثقة لسطر الأوامر.",
+          "limitations": "يتطلب الإلمام بواجهات سطر الأوامر ومزودي الحوسبة السحابية المدعومين. لا توفر المصادر تفاصيل محددة حول توافق الأجهزة بما يتجاوز الدعم العام للمنصات."
+        }
+      }
     },
     {
       "id": "xibe-ai/xibe",
@@ -3356,9 +3386,20 @@
       "default_branch": "2_0_master"
     }
   ],
-  "published": [],
-  "failures": {},
-  "attempts": {},
+  "published": [
+    "agentbox"
+  ],
+  "failures": {
+    "syncthing-macos": "No verified app logo in publisher README or repository",
+    "docker-credential-helpers": "No verified app logo in publisher README or repository",
+    "vykar": "No verified app logo in publisher README or repository"
+  },
+  "attempts": {
+    "syncthing-macos": 1,
+    "docker-credential-helpers": 1,
+    "vykar": 1,
+    "agentbox": 1
+  },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 9,
