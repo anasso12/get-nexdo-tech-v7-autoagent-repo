@@ -1881,7 +1881,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/org/turbowarp/TurboWarp/800be880ff57ef9aa75e3b927db01e4e/icons/128x128/org.turbowarp.TurboWarp.png",
-      "source_readme": "Make games, animations, and stories A mod of Scratch with a compiler to run projects faster, dark mode for your eyes, a bunch of addons to improve the editor, and more. Features: Runs projects up to 100x faster than Scratch Uses significantly less memory and energy than Scratch when idle Dark mode Developer tools, searchable dropdowns, onion skinning Many more addons and customizability options Native filesystem and file explorer integration Less lag when editing large projects Optional support for interpolation, 60 FPS, high quality pen, infinite clones Backpack and more You can also use TurboWarp in your browser at https://turbowarp.org/editor Project shown in screenshots is https://scratch.mit.edu/projects/425020125/"
+      "source_readme": "Make games, animations, and stories A mod of Scratch with a compiler to run projects faster, dark mode for your eyes, a bunch of addons to improve the editor, and more. Features: Runs projects up to 100x faster than Scratch Uses significantly less memory and energy than Scratch when idle Dark mode Developer tools, searchable dropdowns, onion skinning Many more addons and customizability options Native filesystem and file explorer integration Less lag when editing large projects Optional support for interpolation, 60 FPS, high quality pen, infinite clones Backpack and more You can also use TurboWarp in your browser at https://turbowarp.org/editor Project shown in screenshots is https://scratch.mit.edu/projects/425020125/",
+      "copy": {
+        "en": {
+          "title": "TurboWarp Download & Desktop Guide | NEXDO",
+          "meta_description": "Download TurboWarp desktop software for creative projects. Read verified installation steps, system constraints, and use cases from official sources.",
+          "keyword": "TurboWarp desktop software",
+          "summary": "TurboWarp is a modification of the Scratch platform featuring an internal compiler designed to execute projects at higher speeds. It includes interface adjustments like a dark mode, developer tools, and native filesystem integration for local file management. The software aims to reduce lag and memory usage during the creation of complex games, animations, and stories.",
+          "benefits": "Executes projects faster than standard Scratch while consuming less idle memory and energy. Provides customizable editor features such as searchable dropdowns, onion skinning, and optional 60 FPS support.",
+          "install": "Obtain the Flatpak application package from the official Flathub repository link provided. Complete the installation through your system's compatible package manager interface.",
+          "limitations": "Performance outcomes may vary based on project complexity and hardware capabilities. Requires familiarity with the underlying Scratch ecosystem for effective use."
+        },
+        "fr": {
+          "title": "TurboWarp Téléchargement & Guide | NEXDO",
+          "meta_description": "Téléchargez le logiciel de bureau TurboWarp pour la création. Consultez les étapes d'installation, les limites et les usages basés sur les sources.",
+          "keyword": "logiciel de bureau TurboWarp",
+          "summary": "TurboWarp est une modification de Scratch intégrant un compilateur pour exécuter des projets plus rapidement et un mode sombre. L'application offre des outils de développement, une intégration du système de fichiers natif et des options de personnalisation de l'éditeur. Elle est conçue pour atténuer le ralentissement lors de l'édition de projets de grande envergure.",
+          "benefits": "Exécute les projets plus rapidement que Scratch tout en réduisant la consommation de mémoire au repos. Intègre des options pour l'interpollation, une fréquence d'images élevée et des modules complémentaires.",
+          "install": "Récupérez le paquet d'application Flatpak depuis le dépôt officiel Flathub indiqué. Installez le logiciel en utilisant le gestionnaire de paquets compatible de votre système.",
+          "limitations": "Les résultats de performance dépendent de la complexité du projet et du matériel. Nécessite une connaissance préalable de l'environnement Scratch."
+        },
+        "ar": {
+          "title": "تحميل برنامج TurboWarp ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب TurboWarp لإنشاء الألعاب والقصص. اقرأ خطوات التثبيت والقيود واستخدامات البرامج من المصادر الرسمية المعتمدة.",
+          "keyword": "برنامج TurboWarp لسطح المكتب",
+          "summary": "توربو وارب هو تعديل لبرنامج سكراتش يتضمن مبرمجاً لتشغيل المشاريع بسرعة أكبر ووضعاً مظلماً للواجهة. يوفر البرنامج أدوات للمطورين وتكاملًا مع نظام الملفات المحلي للتعامل مع المشاريع الكبيرة. يهدف التطبيق إلى تقليل التأخير وتقليل استهلاك الذاكرة أثناء تحرير الألعاب والرسوم المتحركة.",
+          "benefits": "يشغل المشاريع بشكل أسرع من الإصدار القياسي مع استخدام طاقة وذاكرة أقل في وضع الخمول. يوفر أدوات تحرير إضافية مثل القوائم القابلة للبحث وخيارات التخصيص المتعددة.",
+          "install": "احصل على حزمة تطبيق فلاتباك من رابط مستودع فلاتهب الرسمي المذكور. أتمم عملية التثبيت من خلال واجهة مدير الحزم المتوافق مع نظام التشغيل لديك.",
+          "limitations": "قد تختلف نتائج الأداء وفقاً لتعقيد المشروع وقدرات العتاد. يتطلب استخدام البرنامج الإلمام ببيئة العمل الأساسية لسكراتش."
+        }
+      }
     },
     {
       "id": "org.eclipse.Java",
@@ -3845,7 +3874,8 @@
     "jan",
     "naps2",
     "rapidraw",
-    "resonance"
+    "resonance",
+    "turbowarp"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -3925,7 +3955,8 @@
     "jan": 1,
     "naps2": 1,
     "rapidraw": 1,
-    "resonance": 1
+    "resonance": 1,
+    "turbowarp": 1
   },
   "target_per_category": 10,
   "available_by_category": {
