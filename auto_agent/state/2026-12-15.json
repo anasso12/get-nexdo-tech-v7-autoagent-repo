@@ -944,7 +944,37 @@
       "trends": [],
       "selected_date": "2026-12-15",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/ransome1/sleek/main/resources/icon.iconset/icon_16x16.png",
+      "copy": {
+        "en": {
+          "title": "sleek Download & Desktop Guide | NEXDO",
+          "meta_description": "Download sleek, a free and open-source todo.txt manager for Linux, Windows, and macOS. Read installation instructions and software features.",
+          "keyword": "sleek todo.txt manager",
+          "summary": "sleek is a free and open-source todo manager built on the todo.txt syntax, designed for Linux, Windows, and macOS. It features a clean and simple interface that supports classic todo.txt attributes, tag-based filtering, customisable grouping, and full-text search. The application continuously scans todo.txt files for changes to integrate smoothly with other compatible apps.",
+          "benefits": "Supports tag-based filtering and customisable grouping for rapid task retrieval. Completed items can be hidden or automatically archived into separate done.txt files.",
+          "install": "Download sleek directly from the official GitHub releases page or use your preferred platform package manager. For Linux, Windows, and macOS, verified installation options include Snap, Flathub, Homebrew, and the official repository assets.",
+          "limitations": "The application relies strictly on the todo.txt syntax format. Additional platform storefront distribution may involve external hosting constraints."
+        },
+        "fr": {
+          "title": "Télécharger sleek - Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez sleek, un gestionnaire todo.txt libre et open-source pour Linux, Windows et macOS. Consultez le guide d'installation et les fonctionnalités.",
+          "keyword": "sleek gestionnaire todo.txt",
+          "summary": "sleek est un gestionnaire de tâches libre et open-source basé sur la syntaxe todo.txt, disponible pour Linux, Windows et macOS. Il propose une interface épurée prenant en charge les attributs todo.txt classiques, le filtrage par tags, le regroupement personnalisable et la recherche textuelle. L'application analyse en continu les fichiers todo.txt pour faciliter l'intégration avec d'autres outils compatibles.",
+          "benefits": "Permet un filtrage par tags et un regroupement personnalisable pour une recherche rapide des informations. Les tâches terminées peuvent être masquées ou archivées dans des fichiers done.txt distincts.",
+          "install": "Téléchargez sleek depuis la page officielle des versions sur GitHub ou via le gestionnaire de paquets de votre plateforme. Les sources officielles incluent des options pour Linux, Windows et macOS telles que Snap, Flathub ou Homebrew.",
+          "limitations": "L'application se limite strictement à l'utilisation de la syntaxe todo.txt. Le support et les canaux de distribution dépendent des configurations des différentes plateformes."
+        },
+        "ar": {
+          "title": "تحميل برنامج sleek لسطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل sleek، وهو مدير مهام مجاني ومفتوح المصدر يعتمد على صيغة todo.txt لأنظمة لينكس ويندوز وماك. تعرف على طرق التثبيت.",
+          "keyword": "برنامج sleek لإدارة المهام",
+          "summary": "برنامج sleek هو مدير مهام مجاني ومفتوح المصدر يعتمد على صيغة todo.txt لأنظمة لينكس ووندوز وماك. يتميز بواجهة نظيفة وبسيطة تدعم سمات todo.txt الكلاسيكية، وتصفية المهام بناءً على العلامات، والتجميع القابل للتخصيص، والبحث الشامل في النص. يقوم التطبيق بفحص ملفات todo.txt باستمرار لتوفير التكامل السلس مع التطبيقات الأخرى.",
+          "benefits": "يدعم تصفية المهام حسب العلامات والتجميع المخصص للوصول السريع للمعلومات. يمكن إخفاء المهام المكتملة أو أفرشتها في ملفات done.txt منفصلة.",
+          "install": "قم بتنزيل sleek من صفحة الإصدارات الرسمية على GitHub أو عبر مدير الحزم الخاص بمنصتك المفضلة. تشمل خيارات التثبيت المتاحة مستودعات Snap وFlathub وHomebrew وحزم الرسمية لأنظمة لينكس وماك ووندوز.",
+          "limitations": "يعتمد التطبيق بشكل صارم على بنية صيغة todo.txt. قد تختلف خيارات التوزيع والتخزين باختلاف المتاجر والمنصات المدعومة."
+        }
+      }
     },
     {
       "id": "Automattic/simplenote-electron",
@@ -3694,7 +3724,8 @@
     "kikoflu",
     "antares",
     "rclip",
-    "diy-layout-creator"
+    "diy-layout-creator",
+    "sleek"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -3716,7 +3747,9 @@
     "pdd": "No verified app logo in publisher README or repository",
     "gortex": "No verified app logo in publisher README or repository",
     "snowair": "No verified app logo in publisher README or repository",
-    "yapa-2": "No verified app logo in publisher README or repository"
+    "yapa-2": "No verified app logo in publisher README or repository",
+    "kache": "No verified app logo in publisher README or repository",
+    "tinta": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "syncthing-macos": 1,
@@ -3749,7 +3782,10 @@
     "snowair": 1,
     "rclip": 1,
     "yapa-2": 1,
-    "diy-layout-creator": 1
+    "diy-layout-creator": 1,
+    "kache": 1,
+    "tinta": 1,
+    "sleek": 1
   },
   "target_per_category": 10,
   "available_by_category": {
