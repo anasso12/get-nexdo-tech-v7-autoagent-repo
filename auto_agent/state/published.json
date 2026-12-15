@@ -45765,5 +45765,61 @@
         "limitations": "يتطلب الإلمام بالتعامل مع واجهة سطر الأوامر وإعداد مفاتيح واجهة برمجة التطبيقات أو اشتراكات النماذج الخارجية يدوياً."
       }
     }
+  },
+  {
+    "id": "org.dupot.easyflatpak",
+    "slug": "easyflatpak",
+    "name": "Easyflatpak",
+    "description": "Manage your flatpaks with a simple GUI.",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "LGPL-2.1-only",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/org.dupot.easyflatpak",
+    "release_url": "https://flathub.org/apps/org.dupot.easyflatpak",
+    "topics": [
+      "System",
+      "PackageManager"
+    ],
+    "category": "Utilities",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-15",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/org/dupot/easyflatpak/677f0dd259e79794efb78b21516a1fec/icons/128x128/org.dupot.easyflatpak.png",
+    "source_readme": "Manage your flatpaks with a simple GUI. It will help you install Flatpak apps in a user-friendly way. We have recipes for some of them\n      to install them even better. For example, for Steam, it asks the user to choose a folder where they store their games before\n      installation. And you can setup this games path in the settings page for all applications which need it (steam,lutris,\n      heroic games launcher, bottles) Bundles are available to install multiple applications in same time You can install your local .flatpak files stored in Downloads directory (application is not\n      allowed to access your other directories) You can downgrade an application version You can click on install button directly on grid list to install directly You can install many applications in parallel You can add other flatpak repositories Available in many languages: - English - Spanish - French - Italian - Brazilian - Arabic - Romanian - German",
+    "copy": {
+      "en": {
+        "title": "Easyflatpak Download & Desktop Guide | NEXDO",
+        "meta_description": "Get Easyflatpak desktop software to manage flatpak applications with a GUI, setup game paths, and handle bundles. Access official download details.",
+        "keyword": "Easyflatpak desktop utility",
+        "summary": "Easyflatpak is a desktop utility designed to manage flatpak applications through a simple graphical user interface. It provides recipes for specific app installations, allows you to configure a games path for tools like Steam and Lutris, and supports bundle installations. Users can also downgrade application versions, add other flatpak repositories, and install local .flatpak files found in the Downloads folder.",
+        "benefits": "Enables parallel and direct grid list installation of multiple flatpak applications alongside local file support. Includes multi-language availability and custom configuration paths for compatible gaming launchers.",
+        "install": "Acquire the Easyflatpak desktop application directly from the verified Flathub repository catalog. Follow the standard flatpak installation procedures provided on the official source platform.",
+        "limitations": "The application is restricted and not allowed to access directories outside of the Downloads folder for local files."
+      },
+      "fr": {
+        "title": "Télécharger Easyflatpak : Guide du Logiciel | NEXDO",
+        "meta_description": "Téléchargez Easyflatpak pour gérer vos applications flatpak via une interface graphique, configurer des chemins de jeux et installer des lots.",
+        "keyword": "utilitaire Easyflatpak bureau",
+        "summary": "Easyflatpak est un utilitaire de bureau conçu pour gérer vos applications flatpak à l'aide d'une interface graphique simple. Il propose des recettes d'installation spécifiques pour des applications telles que Steam, permet de configurer les chemins de dossiers de jeux et gère l'installation de lots multiples. L'outil prend également en charge le downgrade de versions, l'ajout de dépôts et l'installation de fichiers .flatpak locaux depuis le dossier Téléchargements.",
+        "benefits": "Permet l'installation en parallèle de plusieurs applications et la configuration de chemins de jeux personnalisés pour divers lanceurs. Offre une prise en charge multilingue et une gestion simplifiée des paquets.",
+        "install": "Obtenez l'application de bureau Easyflatpak directement depuis le catalogue officiel et vérifié de Flathub. Suivez les instructions d'installation de la source officielle.",
+        "limitations": "L'application n'est pas autorisée à accéder aux répertoires situés en dehors du dossier des téléchargements pour les fichiers locaux."
+      },
+      "ar": {
+        "title": "تنزيل تطبيق Easyflatpak ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب Easyflatpak لإدارة تطبيقات فلاتباك عبر واجهة رسومية، وتكوين مسارات الألعاب، وتثبيت الحزم.",
+        "keyword": "أداة سطح المكتب Easyflatpak",
+        "summary": "Easyflatpak هي أداة لسطح المكتب تهدف إلى إدارة تطبيقات فلاتباك الخاصة بك من خلال واجهة رسومية بسيطة. توفر الأداة وصفات تثبيت مخصصة لبعض التطبيقات مثل ستيم، وتتيح لك إعداد مسارات الألعاب للتطبيقات المتوافقة، بالإضافة إلى دعم حزم التثبيت المتعددة. كما يمكن للمستخدمين تثبيت ملفات فلاتباك المحلية من مجلد التنزيلات، وتثبيت تطبيقات متعددة بالتوازي، وإضافة مستودعات أخرى.",
+        "benefits": "يتيح التثبيت المباشر والمتوازي لتطبيقات فلاتباك المتعددة مع دعم لغة متعددة ومسارات مخصصة لمنصات الألعاب. يسهل إدارة الإصدارات وتثبيت الحزم المحلية من مجلد التنزيلات.",
+        "install": "احصل على تطبيق سطح المكتب Easyflatpak مباشرة من مستودع Flathub الرسمي والتحقق منه. اتبع خطوات التثبيت القياسية المتاحة على المصدر الرسمي.",
+        "limitations": "لا يمتلك التطبيق صلاحية الوصول إلى المجلدات الأخرى باستثناء مجلد التنزيلات لملفات فلاتباك المحلية."
+      }
+    }
   }
 ]
