@@ -1770,7 +1770,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/io/github/CyberTimon.RapidRAW/d4a9e437d07c3b215e1cb0d60e51cbb1/icons/128x128/io.github.CyberTimon.RapidRAW.png",
-      "source_readme": "A non-destructive, and GPU-accelerated RAW image editor built with performance in mind RapidRAW is a modern, high-performance alternative to Adobe Lightroom®. It delivers a simple,\n      beautiful editing experience in a lightweight package (under 20MB) for Windows, macOS, and Linux. I started developing this project as a personal challenge when I was 18. My goal was to create\n      a high-performance tool for my own photography workflow while deepening my understanding of React,\n      WGSL and Rust, with the support from Google Gemini."
+      "source_readme": "A non-destructive, and GPU-accelerated RAW image editor built with performance in mind RapidRAW is a modern, high-performance alternative to Adobe Lightroom®. It delivers a simple,\n      beautiful editing experience in a lightweight package (under 20MB) for Windows, macOS, and Linux. I started developing this project as a personal challenge when I was 18. My goal was to create\n      a high-performance tool for my own photography workflow while deepening my understanding of React,\n      WGSL and Rust, with the support from Google Gemini.",
+      "copy": {
+        "en": {
+          "title": "RapidRAW Download & Desktop Guide | NEXDO",
+          "meta_description": "Download RapidRAW on desktop to edit photos using this non-destructive, GPU-accelerated RAW image editor. Get safe setup steps and system constraints.",
+          "keyword": "RapidRAW desktop download",
+          "summary": "RapidRAW is a non-destructive, GPU-accelerated RAW image editor built for performance and designed as a lightweight alternative to Adobe Lightroom. Developed with Rust and WGSL, it provides a streamlined photography editing workflow in a small package under 20MB. Users can manage image edits efficiently on supported desktop operating systems.",
+          "benefits": "Provides a non-destructive editing workflow to preserve original image data. Features GPU acceleration and a lightweight package size under 20MB.",
+          "install": "Obtain the Flatpak application package directly from the official Flathub repository. Follow the repository prompts to complete the desktop setup safely.",
+          "limitations": "Specific hardware compatibility for GPU acceleration is unknown. Advanced feature parity compared to commercial editors is not guaranteed."
+        },
+        "fr": {
+          "title": "Téléchargement RapidRAW et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez RapidRAW sur bureau pour retoucher vos photos avec cet éditeur RAW non destructif et accéléré par GPU. Instructions et limites.",
+          "keyword": "RapidRAW télécharger bureau",
+          "summary": "RapidRAW est un éditeur d'images RAW non destructif et accéléré par GPU, conçu pour offrir des performances élevées et une alternative légère. Construit avec Rust et WGSL, il propose un flux de travail photographique simplifié dans un format de moins de 20 Mo. Cet outil s'adresse aux photographes recherchant rapidité et efficacité sur leur station de travail.",
+          "benefits": "Permet une modification non destructive des fichiers pour conserver l'intégrité des originaux. Offre une accélération matérielle GPU et un format compact de moins de 20 Mo.",
+          "install": "Téléchargez le paquet d'application Flatpak depuis le catalogue officiel Flathub. Suivez les instructions indiquées sur la source pour procéder à l'installation.",
+          "limitations": "Les exigences matérielles exactes pour l'accélération GPU ne sont pas spécifiées. La couverture complète des fonctionnalités avancées reste inconnue."
+        },
+        "ar": {
+          "title": "تنزيل RapidRAW ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل RapidRAW على سطح المكتب لتحرير الصور باستخدام محرر صور RAW غير المدمر والمسرع بواسطة وحدة معالجة الرسوميات. تعرف على خطوات التثبيت.",
+          "keyword": "تنزيل برنامج RapidRAW سطح المكتب",
+          "summary": "برنامج RapidRAW هو محرر صور RAW غير مدمر ومسرع بواسطة وحدة معالجة الرسوميات، تم بناؤه مع وضع الأداء في الاعتبار كبديل خفيف الوزن. يعتمد على تقنيات Rust وWGSL لتقديم تجربة تحرير سلسة ضمن حجم صغير لا يتجاوز 20 ميغابايت. يتيح للمستخدمين إدارة تدفق عمل التصوير الفوتوغرافي بكفاءة على أجهزة سطح المكتب.",
+          "benefits": "يوفر مسار عمل تحرير غير مدمر للحفاظ على ملفات الصور الأصلية. يدعم التسريع باستخدام وحدة معالجة الرسوميات ويأتي بحجم خفيف أقل من 20 ميغابايت.",
+          "install": "احصل على حزمة تطبيق Flatpak مباشرة من مستودع Flathub الرسمي. اتبع الخطوات المتاحة في المصدر لإتمام التثبيت بأمان.",
+          "limitations": "متطلبات الأجهزة الدقيقة لتشغيل التسريع الرسومي غير معروفة. القيود الوظيفية الشاملة مقارنة بالبرامج التجارية غير موثقة بالكامل."
+        }
+      }
     },
     {
       "id": "io.github.db_mobile.resonance",
@@ -3785,7 +3814,8 @@
     "diy-layout-creator",
     "sleek",
     "jan",
-    "naps2"
+    "naps2",
+    "rapidraw"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -3863,7 +3893,8 @@
     "adb-device-manager-2": 1,
     "kiri": 1,
     "jan": 1,
-    "naps2": 1
+    "naps2": 1,
+    "rapidraw": 1
   },
   "target_per_category": 10,
   "available_by_category": {
