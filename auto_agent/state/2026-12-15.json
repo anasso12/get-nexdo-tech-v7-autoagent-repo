@@ -883,7 +883,37 @@
       "trends": [],
       "selected_date": "2026-12-15",
       "discovery_source": "Arch AUR",
-      "default_branch": "trunk"
+      "default_branch": "trunk",
+      "logo_url": "https://raw.githubusercontent.com/Automattic/simplenote-electron/trunk/lib/icons/app-icon/icon_16x16.png",
+      "copy": {
+        "en": {
+          "title": "simplenote-electron Download & Desktop Guide | NEXDO",
+          "meta_description": "Download simplenote-electron for Windows and Linux. Read setup notes, GPL-2.0 license info, and official release download steps.",
+          "keyword": "simplenote-electron desktop guide",
+          "summary": "simplenote-electron is an official desktop wrapper for the Simplenote service, built using Electron and React. It provides native desktop access for users managing notes on Windows and Linux platforms. The application synchronizes notes using the Simperium backend architecture.",
+          "benefits": "Enables dedicated desktop management of Simplenote data on supported operating systems. Leverages open-source frameworks like Electron and React for cross-platform utility.",
+          "install": "Visit the official release repository on GitHub to access installation assets. Download the appropriate package for your Windows or Linux environment from the release page.",
+          "limitations": "Local development requires existing account credentials due to authentication constraints. Certain features like sharing and publishing are unavailable in local development builds."
+        },
+        "fr": {
+          "title": "Guide de téléchargement simplenote-electron | NEXDO",
+          "meta_description": "Téléchargez simplenote-electron pour Windows et Linux. Consultez les notes d'installation, la licence GPL-2.0 et les liens officiels.",
+          "keyword": "simplenote-electron guide bureau",
+          "summary": "simplenote-electron est un client de bureau officiel pour le service Simplenote, empaqueté à l'aide d'Electron et de React. Il offre un accès bureautique natif pour la gestion des notes sous Windows et Linux. L'application synchronise les données via l'infrastructure Simperium.",
+          "benefits": "Permet une gestion dédiée des notes Simplenote sur les systèmes d'exploitation pris en charge. Utilise des infrastructures open source pour une interface basée sur React.",
+          "install": "Accédez au dépôt des versions officielles sur GitHub pour obtenir les fichiers d'installation. Téléchargez le paquet approprié pour votre environnement Windows ou Linux depuis la page des versions.",
+          "limitations": "Le développement local nécessite des identifiants de compte existants en raison des contraintes d'authentification. Certaines fonctionnalités telles que le partage et la publication ne fonctionnent pas dans les versions de développement."
+        },
+        "ar": {
+          "title": "simplenote-electron تحميل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل simplenote-electron لأنظمة ويندوز ولينكس. Read setup notes, GPL-2.0 license info, and official release download steps.",
+          "keyword": "simplenote-electron دليل سطح المكتب",
+          "summary": "تطبيق simplenote-electron هو العميل الرسمي لسطح المكتب لخدمة Simplenote، وتم تصميمه باستخدام Electron وReact. يوفر التطبيق وصولاً محلياً لإدارة الملاحظات على أنظمة ويندوز ولينكس. تتم مزامنة الملاحظات باستخدام بنية Simperium الخلفية.",
+          "benefits": "يتيح إدارة مخصصة لملاحظات Simplenote على أنظمة التشغيل المدعومة. يستفيد من أطر العمل مفتوحة المصدر لتوفير تجربة سطح مكتب متكاملة.",
+          "install": "تفضل بزيارة مستودع الإصدارات الرسمي على جيت هب للوصول إلى حزم التثبيت. قم بتنزيل الحزمة المناسبة لنظام ويندوز أو لينكس من صفحة الإصدارات الرسمية.",
+          "limitations": "يتطلب التطوير المحلي بيانات اعتماد لحساب موجود بسبب قيود المصادقة الحالية. بعض ميزات واجهة برمجة التطبيقات مثل المشاركة والنشر لا تعمل مع نسخ التطوير المحلية."
+        }
+      }
     },
     {
       "id": "rusq/slackdump",
@@ -3448,7 +3478,8 @@
   "published": [
     "agentbox",
     "xibe",
-    "easyflatpak"
+    "easyflatpak",
+    "simplenote-electron"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -3461,7 +3492,8 @@
     "vykar": 1,
     "agentbox": 1,
     "xibe": 1,
-    "easyflatpak": 1
+    "easyflatpak": 1,
+    "simplenote-electron": 1
   },
   "target_per_category": 10,
   "available_by_category": {
