@@ -114,7 +114,7 @@ jobs:
           QUEUE="auto_agent/state/${TODAY}.json"
           if [ ! -f "$QUEUE" ] || python -c 'import json,sys; q=json.load(open(sys.argv[1])); sys.exit(0 if len(q.get("published",[]))<50 and len(q.get("queue",[]))<60 else 1)' "$QUEUE"; then
             echo "Discovering or refilling queue for ${TODAY}"
-            python auto_agent/agent.py --mode discover
+            python auto_agent/agent.py --mode discover --date "$TODAY"
           fi
           test -s "$QUEUE" || { echo 'No validated discovery queue' >&2; exit 1; }
       - name: Commit discovery queue for safe retry
@@ -154,7 +154,7 @@ jobs:
               fi
               echo "::group::Publish attempt ${i}/35"
               out_log="/tmp/nexdo-publish-${i}.log"
-              if timeout --kill-after=15s 12m python -u auto_agent/agent.py --mode publish >"$out_log" 2>&1; then
+              if timeout --kill-after=15s 12m python -u auto_agent/agent.py --mode publish --date "$TODAY" >"$out_log" 2>&1; then
                 cat "$out_log"
                 if grep -q "No remaining eligible candidates for today" "$out_log"; then
                   git add "$QUEUE"
@@ -181,7 +181,7 @@ jobs:
                 fi
                 git clean -fd -- site/apps/ site/fr/apps/ site/ar/apps/
                 echo "::endgroup::"
-                if grep -Eq "GEMINI_API_KEY|401|403|429" "$out_log"; then
+                if grep -Eq "GEMINI_API_KEY missing|Gemini HTTP (401|403)|No available Gemini Flash-Lite model completed generation" "$out_log"; then
                   break
                 fi
                 continue
