@@ -40,7 +40,7 @@
       "slug": "officecli",
       "name": "OfficeCLI",
       "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
-      "stars": 34060,
+      "stars": 34061,
       "last_release": "2026-12-14T16:44:48Z",
       "last_push": "2026-12-14T16:30:11Z",
       "license": "Apache-2.0",
@@ -774,9 +774,9 @@
       "slug": "kache",
       "name": "kache",
       "description": "Zero-copy, content-addressed Rust build cache for Rust, C/C++ and more. No copies, no wasted disk",
-      "stars": 1956,
+      "stars": 1960,
       "last_release": "2026-12-07T00:18:56Z",
-      "last_push": "2026-12-15T10:57:07Z",
+      "last_push": "2026-12-15T15:39:57Z",
       "license": "Apache-2.0",
       "assets": [
         "kache_2.5.1_amd64.deb",
@@ -795,7 +795,7 @@
         "zero-copy"
       ],
       "category": "Developer",
-      "score": 68.396,
+      "score": 68.407,
       "trends": [],
       "selected_date": "2026-12-15",
       "discovery_source": "GitHub",
@@ -1082,7 +1082,7 @@
       "description": "Self-hosted, open-source work management platform and Jira alternative (AGPL v3).",
       "stars": 654,
       "last_release": "2026-12-09T13:05:18Z",
-      "last_push": "2026-12-15T15:47:14Z",
+      "last_push": "2026-12-15T15:51:54Z",
       "license": "AGPL-3.0",
       "assets": [
         "Windshift-v1.0.0-rc2-macos-arm64.dmg"
@@ -1299,7 +1299,7 @@
       "description": "Windows File Explorer-inspired file manager for Linux, plus its companion website. AGPL-3.0-only.",
       "stars": 377,
       "last_release": "2026-12-12T06:50:41Z",
-      "last_push": "2026-12-15T13:37:16Z",
+      "last_push": "2026-12-15T15:55:55Z",
       "license": "AGPL-3.0",
       "assets": [
         "openxplorer-2.1.3-1.fc45.x86_64.rpm",
@@ -1317,7 +1317,7 @@
         "zorin-os"
       ],
       "category": "Utilities",
-      "score": 63.416,
+      "score": 63.466,
       "trends": [],
       "selected_date": "2026-12-15",
       "discovery_source": "GitHub",
@@ -1330,7 +1330,7 @@
       "description": "Issue tracking as code - follow workflows in your repo. Distributed, local and Git-backed",
       "stars": 595,
       "last_release": "2026-12-10T13:09:22Z",
-      "last_push": "2026-12-11T23:38:32Z",
+      "last_push": "2026-12-15T15:58:00Z",
       "license": "MIT",
       "assets": [
         "epiq-windows-x64.exe"
@@ -1346,7 +1346,7 @@
         "tui"
       ],
       "category": "Productivity",
-      "score": 63.344,
+      "score": 63.394,
       "trends": [],
       "selected_date": "2026-12-15",
       "discovery_source": "GitHub Productivity",
@@ -1517,7 +1517,7 @@
       "slug": "activitywatch",
       "name": "activitywatch",
       "description": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
-      "stars": 20088,
+      "stars": 20089,
       "last_release": "2026-11-15T18:37:58Z",
       "last_push": "2026-12-15T15:44:53Z",
       "license": "MPL-2.0",
@@ -1602,7 +1602,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20242,
+      "stars": 20243,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-15T08:34:30Z",
       "license": "GPL-3.0",
@@ -5562,6 +5562,39 @@
           "limitations": "تتطلب عملية تجميع وتشغيل الكود إدخال كلمة مرور، ولا تدعم اللغة استخدام متغيرات البيئة (environment variables) لإدارة الاعتمادات لأسباب تتعلق بسياسة الأمان."
         }
       }
+    },
+    {
+      "id": "okteto/okteto",
+      "slug": "okteto",
+      "name": "okteto",
+      "description": "Develop your applications directly in your Kubernetes Cluster",
+      "stars": 3557,
+      "last_release": "2026-12-10T15:55:56Z",
+      "last_push": "2026-12-15T15:54:25Z",
+      "license": "Apache-2.0",
+      "assets": [
+        "okteto.exe"
+      ],
+      "repo_url": "https://github.com/okteto/okteto",
+      "release_url": "https://github.com/okteto/okteto/releases/tag/3.26.0",
+      "topics": [
+        "cloud-native",
+        "cloud-native-developers",
+        "debug",
+        "developer-tools",
+        "development",
+        "docker",
+        "hacktoberfest",
+        "helm",
+        "kubernetes",
+        "okteto"
+      ],
+      "category": "Developer",
+      "score": 74.813,
+      "trends": [],
+      "selected_date": "2026-12-15",
+      "discovery_source": "GitHub",
+      "default_branch": "master"
     }
   ],
   "published": [
@@ -5742,6 +5775,6 @@
     "Productivity": 24,
     "Creative": 30,
     "Utilities": 12,
-    "Developer": 56
+    "Developer": 57
   }
 }
