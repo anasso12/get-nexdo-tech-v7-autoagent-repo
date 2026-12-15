@@ -229,7 +229,37 @@
       "trends": [],
       "selected_date": "2026-12-15",
       "discovery_source": "GitHub",
-      "default_branch": "develop"
+      "default_branch": "develop",
+      "logo_url": "https://raw.githubusercontent.com/antares-sql/antares/develop/docs/logo.png",
+      "copy": {
+        "en": {
+          "title": "Antares Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Antares, a free, open-source SQL client built for developers. Manage MySQL, PostgreSQL, SQLite, and more across Windows, macOS, and Linux.",
+          "keyword": "Antares SQL client download",
+          "summary": "Antares is a free and open-source SQL client built with Electron and Vue, designed to assist developers with day-to-day database tasks. It currently provides support for MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL, and SQL Server databases. The software offers multi-connection workspaces, a query editor with autocompletion, and database structure management tools.",
+          "benefits": "Users can maintain multiple open database connections simultaneously in separate workspaces with custom folder organization. The application allows exporting query results into JSON, CSV, PHP array, or SQL INSERT formats.",
+          "install": "Retrieve the appropriate installer package directly from the official GitHub releases repository. Depending on your operating system, select the matching format such as .exe for Windows, .dmg for macOS, or .AppImage and .deb formats for Linux.",
+          "limitations": "The project lacks code-signing certificates and yearly developer licenses due to having no budget, which may trigger extra system security warnings during installation on certain platforms."
+        },
+        "fr": {
+          "title": "Antares : Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez Antares, un client SQL gratuit et open source pour MySQL, PostgreSQL et SQLite. Guide d'installation de bureau pour Windows, macOS et Linux.",
+          "keyword": "télécharger client SQL Antares",
+          "summary": "Antares est un client SQL gratuit et open source conçu avec Electron et Vue pour simplifier les tâches de base de données des développeurs. Il prend en charge MySQL, MariaDB, PostgreSQL, SQLite, Firebird SQL et SQL Server sur les systèmes d'exploitation Windows, Linux et macOS. L'outil intègre un éditeur de requêtes avec autocomplétion, une gestion des structures de bases de données et des espaces de travail à onglets.",
+          "benefits": "Il permet de gérer des connexions via SSL ou tunnel SSH, ainsi que d'organiser les connexions dans des dossiers avec des couleurs personnalisées. Les utilisateurs peuvent également générer de grandes quantités de données factices pour tester leurs tables.",
+          "install": "Récupérez le paquet d'installation correspondant à votre système d'exploitation depuis la page officielle des versions sur GitHub. Choisissez le format adapté comme le fichier .exe pour Windows, .dmg pour macOS, ou .AppImage et .deb pour Linux.",
+          "limitations": "En raison de l'absence de budget pour des certificats de signature de code, certaines plates-formes peuvent afficher des avertissements de sécurité supplémentaires lors de l'installation."
+        },
+        "ar": {
+          "title": "تحميل برنامج Antares ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Antares، وهو عميل SQL مجاني ومفتوح المصدر للأنظمة الأساسية. استعرض قواعد بيانات MySQL وPostgreSQL وغيرها مع دليل التثبيت.",
+          "keyword": "تحميل Antares عميل SQL",
+          "summary": "برنامج Antares هو عميل قواعد بيانات SQL مجاني ومفتوح المصدر تم إنشاؤه باستخدام تقنيات Electron وVue للمطورين. يدعم البرنامج قواعد بيانات MySQL وMariaDB وPostgreSQL وSQLite وFirebird SQL وSQL Server، ويعمل على أنظمة Windows وLinux وmacOS. يتضمن البرنامج مساحات عمل متعددة، ومحرر استعلامات مع إكمال تلقائي، وأدوات لإدارة هياكل قواعد البيانات.",
+          "benefits": "يوفر البرنامج إمكانية الاحتفاظ بالعديد من الاتصالات المفتوحة في نفس الوقت في مساحات عمل منفصلة مع تنظيمها في مجلدات مخصصة. يتيح التطبيق أيضاً تصدير نتائج الاستعلامات بصيغ JSON أو CSV أو مصفوفات PHP أو أوامر SQL.",
+          "install": "قم بتنزيل حزمة التثبيت المناسبة مباشرة من مستصفح الإصدارات الرسمي على GitHub. حدد التنسيق المطابق لنظام التشغيل الخاص بك، مثل ملفات .exe لنظام Windows أو .dmg لنظام macOS أو صيغ .AppImage و .deb لنظام Linux.",
+          "limitations": "لا يمتلك المشروع شهادات توقيع الكود أو تراخيص المطورين السنوية بسبب عدم وجود ميزانية، مما قد يتطلب خطوات أمان إضافية لتثبيت التطبيق على بعض الأنظمة."
+        }
+      }
     },
     {
       "id": "syncthing/syncthing-macos",
@@ -3601,7 +3631,8 @@
     "urbackup-client-install",
     "avast-free-antivirus-install",
     "webman-mod",
-    "kikoflu"
+    "kikoflu",
+    "antares"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -3614,7 +3645,12 @@
     "moonlight-qt": "No verified app logo in publisher README or repository",
     "wgcf": "No verified app logo in publisher README or repository",
     "cli": "No verified app logo in publisher README or repository",
-    "i2pd": "No verified app logo in publisher README or repository"
+    "i2pd": "No verified app logo in publisher README or repository",
+    "codex": "No verified app logo in publisher README or repository",
+    "officecli": "No verified app logo in publisher README or repository",
+    "vnote": "No verified app logo in publisher README or repository",
+    "rtk": "No verified app logo in publisher README or repository",
+    "doublecmd": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "syncthing-macos": 1,
@@ -3635,7 +3671,13 @@
     "cli": 1,
     "i2pd": 1,
     "webman-mod": 1,
-    "kikoflu": 1
+    "kikoflu": 1,
+    "codex": 1,
+    "officecli": 1,
+    "vnote": 1,
+    "rtk": 1,
+    "doublecmd": 1,
+    "antares": 1
   },
   "target_per_category": 10,
   "available_by_category": {
