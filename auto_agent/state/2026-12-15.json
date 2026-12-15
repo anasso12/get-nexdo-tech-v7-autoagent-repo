@@ -737,7 +737,37 @@
       "trends": [],
       "selected_date": "2026-12-15",
       "discovery_source": "Scoop",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/bancika/diy-layout-creator/master/diylc/diylc-swing/src/main/resources/icons/icon_16x16.png",
+      "copy": {
+        "en": {
+          "title": "diy-layout-creator Download & Desktop Guide | NEXDO",
+          "meta_description": "Download diy-layout-creator for desktop. Open-source circuit layout and schematic drawing tool for stripboard, perfboard, and PCB design.",
+          "keyword": "diy-layout-creator desktop",
+          "summary": "diy-layout-creator is a multi-platform circuit layout and schematic drawing tool intended for electronics hobbyists and enthusiasts. It offers an interface for creating layouts on stripboard, perfboard, PCB, and point-to-point wiring configurations. Users can arrange components and connections before physical assembly.",
+          "benefits": "Provides a built-in component library with customization options for precise planning. Enables creation of bills of materials and supports exporting layouts to images, PDFs, or printers.",
+          "install": "Download the official diylc-6.12.0-win64.exe installer asset directly from the GitHub repository releases page. Ensure your machine runs Java JRE/JDK 21 or newer to execute the application locally.",
+          "limitations": "Requires Java JRE/JDK 21 or newer to run. macOS users may encounter Gatekeeper blocks that require manual override via system settings."
+        },
+        "fr": {
+          "title": "Télécharger diy-layout-creator | Guide Bureau NEXDO",
+          "meta_description": "Téléchargez diy-layout-creator sur bureau. Outil multiplateforme de schémas et de disposition de circuits pour plaques à bande et PCB.",
+          "keyword": "diy-layout-creator bureau",
+          "summary": "diy-layout-creator est un outil de dessin de schémas et de circuits multiplateforme conçu pour les passionnés d'électronique. Il fournit une interface par glisser-déposer pour placer des composants sur des plaques à bandes, des plaques pastillées, des circuits imprimés et des câblages point à point. Les utilisateurs peuvent ainsi visualiser leurs conceptions avant l'assemblage physique.",
+          "benefits": "Intègre une bibliothèque de composants avec des options de personnalisation pour des projets précis. Permet de générer des nomenclatures et d'exporter les créations vers des images, des fichiers PDF ou une imprimante.",
+          "install": "Téléchargez l'installateur officiel diylc-6.12.0-win64.exe directement depuis la page des versions du dépôt GitHub. Assurez-vous que votre ordinateur dispose de Java JRE/JDK 21 ou version ultérieure.",
+          "limitations": "Nécessite Java JRE/JDK 21 ou une version plus récente pour fonctionner. Les utilisateurs de macOS peuvent nécessiter un déblocage manuel via les paramètres de sécurité du système."
+        },
+        "ar": {
+          "title": "تحميل diy-layout-creator ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل diy-layout-creator لسطح المكتب. أداة رسومات وتخطيط الدوائر الكهربائية لوحات التوصيل واللوحات المطبوعة.",
+          "keyword": "diy-layout-creator سطح المكتب",
+          "summary": "إن تطبيق diy-layout-creator هو أداة متعددة المنصات لتخطيط الدوائر ورسم المخططات التخطيطية مصممة لهواة الإلكترونيات. يوفر واجهة سحب وإفلات لترتيب المكونات والوصلات على اللوحات الشريطية واللوحات المثقبة واللوحات المطبوعة. يتيح للمستخدمين تصور تصميمات الدوائر وتخطيطها بدقة قبل التجميع الفعلي.",
+          "benefits": "يحتوي على مكتبة مكونات مدمجة مع خيارات تخصيص للتخطيط الدقيق. يتيح إنشاء قوائم المواد وتصدير التصميمات إلى صور أو ملفات PDF أو عبر الطابعة.",
+          "install": "قم بتنزيل ملف التثبيت الرسمي diylc-6.12.0-win64.exe مباشرة من صفحة الإصدارات في مستودع GitHub. تأكد من توفر بيئة تشغيل Java JRE/JDK 21 أو أحدث على جهازك.",
+          "limitations": "يتطلب تشغيل التطبيق توفر Java JRE/JDK 21 أو أحدث. قد يواجه مستخدمو نظام ماك قيود بوابة الأمان التي تتطلب السماح يدوياً عبر إعدادات النظام."
+        }
+      }
     },
     {
       "id": "kunobi-ninja/kache",
@@ -3663,7 +3693,8 @@
     "webman-mod",
     "kikoflu",
     "antares",
-    "rclip"
+    "rclip",
+    "diy-layout-creator"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -3684,7 +3715,8 @@
     "doublecmd": "No verified app logo in publisher README or repository",
     "pdd": "No verified app logo in publisher README or repository",
     "gortex": "No verified app logo in publisher README or repository",
-    "snowair": "No verified app logo in publisher README or repository"
+    "snowair": "No verified app logo in publisher README or repository",
+    "yapa-2": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "syncthing-macos": 1,
@@ -3715,7 +3747,9 @@
     "pdd": 1,
     "gortex": 1,
     "snowair": 1,
-    "rclip": 1
+    "rclip": 1,
+    "yapa-2": 1,
+    "diy-layout-creator": 1
   },
   "target_per_category": 10,
   "available_by_category": {
