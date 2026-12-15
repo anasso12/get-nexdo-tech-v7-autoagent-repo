@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138508,
+      "stars": 138515,
       "last_release": "2026-12-12T21:59:07Z",
-      "last_push": "2026-12-15T02:11:36Z",
+      "last_push": "2026-12-15T02:44:41Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -40,7 +40,7 @@
       "slug": "officecli",
       "name": "OfficeCLI",
       "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
-      "stars": 34048,
+      "stars": 34049,
       "last_release": "2026-12-14T16:44:48Z",
       "last_push": "2026-12-14T16:30:11Z",
       "license": "Apache-2.0",
@@ -310,7 +310,7 @@
       "description": " Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.",
       "stars": 1518,
       "last_release": "2026-12-14T08:25:06Z",
-      "last_push": "2026-12-15T02:35:22Z",
+      "last_push": "2026-12-15T02:47:17Z",
       "license": "MIT",
       "assets": [
         "pdd-win32-x64.exe"
@@ -1517,7 +1517,7 @@
       "slug": "activitywatch",
       "name": "activitywatch",
       "description": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
-      "stars": 20080,
+      "stars": 20081,
       "last_release": "2026-11-15T18:37:58Z",
       "last_push": "2026-12-14T23:52:19Z",
       "license": "MPL-2.0",
@@ -4277,7 +4277,7 @@
         "linting"
       ],
       "category": "Creative",
-      "score": 35.166,
+      "score": 35.216,
       "trends": [],
       "selected_date": "2026-12-15",
       "discovery_source": "Scoop",
@@ -4920,6 +4920,33 @@
       "selected_date": "2026-12-15",
       "discovery_source": "GitHub",
       "default_branch": "master"
+    },
+    {
+      "id": "amanthanvi/noctty",
+      "slug": "noctty",
+      "name": "noctty",
+      "description": "A fast, native terminal for Windows. Formerly winghostty. 🌙",
+      "stars": 616,
+      "last_release": "2026-12-14T17:45:28Z",
+      "last_push": "2026-12-15T02:45:50Z",
+      "license": "MIT",
+      "assets": [
+        "noctty-1.4.102-windows-arm64-setup.exe",
+        "noctty-1.4.102-windows-x64-setup.exe"
+      ],
+      "repo_url": "https://github.com/amanthanvi/noctty",
+      "release_url": "https://github.com/amanthanvi/noctty/releases/tag/v1.4.102",
+      "topics": [
+        "terminal",
+        "terminal-emulator",
+        "windows"
+      ],
+      "category": "Developer",
+      "score": 69.575,
+      "trends": [],
+      "selected_date": "2026-12-15",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -5092,6 +5119,6 @@
     "Productivity": 23,
     "Creative": 28,
     "Utilities": 10,
-    "Developer": 49
+    "Developer": 50
   }
 }
