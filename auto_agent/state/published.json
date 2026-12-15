@@ -47895,5 +47895,71 @@
         "limitations": "الإصدارات الليلية المتاحة عبر شبكة CDN مخصصة لأغراض الاختبار فقط. التفاصيل حول متطلبات النظام المحددة غير متوفرة في البيانات الحالية."
       }
     }
+  },
+  {
+    "id": "ayangweb/EcoPaste",
+    "slug": "ecopaste",
+    "name": "EcoPaste",
+    "description": "🎉跨平台的剪贴板管理工具 | Cross-platform clipboard management tool",
+    "stars": 7734,
+    "last_release": "2026-12-15T10:31:05Z",
+    "last_push": "2026-12-15T10:45:25Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "ecopaste-2.0.0-macos-arm64.dmg",
+      "ecopaste-2.0.0-macos-x64.dmg"
+    ],
+    "repo_url": "https://github.com/ayangweb/EcoPaste",
+    "release_url": "https://github.com/ayangweb/EcoPaste/releases/tag/v2.0.0",
+    "topics": [
+      "application",
+      "clipboard",
+      "clipboard-manager",
+      "cross-platform",
+      "desktop-app",
+      "desktop-application",
+      "linux",
+      "macos",
+      "rust",
+      "tauri",
+      "tauri-app",
+      "windows"
+    ],
+    "category": "Utilities",
+    "score": 85.161,
+    "trends": [],
+    "selected_date": "2026-12-15",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/ayangweb/EcoPaste/master/cmd/ecopaste/assets/Icon.png",
+    "copy": {
+      "en": {
+        "title": "EcoPaste Download & Desktop Guide | NEXDO",
+        "meta_description": "Download EcoPaste for macOS. Local-first clipboard manager storing data in SQLite with no account required. Supports Apple Silicon and Intel.",
+        "keyword": "EcoPaste macOS download",
+        "summary": "EcoPaste is a local-first clipboard manager for macOS that lives in the menu bar and remembers copied text, images, files, and folders. Everything is stored locally in an SQLite database without requiring accounts, sync services, or telemetry. It is built natively using Go, NSGo, and AppKit for macOS 13 or later.",
+        "benefits": "Captures multiple formats including plain text, HTML, images, and files with duplicate collapsing and source app tracking. Offers full-text search, native preview popovers, custom categories, and privacy protections for sensitive keys and tokens.",
+        "install": "Download the DMG for your architecture from the official GitHub releases page. Drag EcoPaste into Applications and launch it to run as a menu bar agent.",
+        "limitations": "Requires macOS 13 Ventura or later on Apple Silicon or Intel. Accessibility permission is required to paste into other apps, and Full Disk Access is needed to preview specific image files stored on disk."
+      },
+      "fr": {
+        "title": "Télécharger EcoPaste et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez EcoPaste pour macOS. Gestionnaire de presse-papiers local basé sur SQLite sans compte requis. Compatible Apple Silicon et Intel.",
+        "keyword": "EcoPaste macOS télécharger",
+        "summary": "EcoPaste est un gestionnaire de presse-papiers local pour macOS qui s'exécute dans la barre des menus pour mémoriser le texte, les images, les fichiers et les dossiers copiés. Toutes les données sont stockées dans une base de données SQLite locale sans compte ni service de synchronisation. L'application est développée nativement avec Go, NSGo et AppKit pour macOS 13 et versions ultérieures.",
+        "benefits": "Permet de capturer plusieurs formats de données tout en regroupant les doublons et en suivant l'application d'origine. Fournit une recherche textuelle complète, des aperçus natifs et des règles de confidentialité pour masquer les secrets et jetons.",
+        "install": "Téléchargez le fichier DMG correspondant à votre architecture depuis la page officielle des versions sur GitHub. Glissez EcoPaste dans le dossier Applications et lancez-le pour l'exécuter.",
+        "limitations": "Nécessite macOS 13 Ventura ou une version ultérieure sur Mac Apple Silicon ou Intel. L'autorisation d'accessibilité est nécessaire pour coller du contenu dans d'autres applications."
+      },
+      "ar": {
+        "title": "تحميل برنامج EcoPaste ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل EcoPaste لنظام ماك. مدير حافظة محلي يخزن البيانات في قاعدة بيانات SQLite بدون الحاجة لحساب. يدعم معالجات أبل سيليكون وإنتل.",
+        "keyword": "تحميل EcoPaste لنظام ماك",
+        "summary": "برنامج EcoPaste هو مدير حافظة محلي لنظام ماك يتموضع في شريط القوائم لتخزين النصوص والصور والملفات والمجلدات المنسوخة. يتم تخزين جميع البيانات محلياً في قاعدة بيانات SQLite بدون حساب أو خدمة مزامنة أو قياس telemetry. تم بناء التطبيق بشكل أصلي باستخدام لغة Go و NSGo و AppKit ليعمل على نظام ماك 13 أو الأحدث.",
+        "benefits": "يلتقط تنسيقات متعددة مع تجميع النسخ المتطابقة وتتبع التطبيق المصدر. يوفر بحثاً نصياً كاملاً وقوائم معاينة أصلية وحماية الخصوصية للمفاتيح والرموز الحساسة.",
+        "install": "قم بتنزيل ملف DMG المناسب لمعالج جهازك من صفحة الإصدارات الرسمية على جيت هب. اسحب تطبيق EcoPaste إلى مجلد التطبيقات وقم بتشغيله كعميل في شريط القوائم.",
+        "limitations": "يتطلب نظام ماك 13 فنتورا أو أحدث على أجهزة أبل سيليكون أو إنتل. يتطلب إذن الوصول لتتمكن من اللصق في التطبيقات الأخرى."
+      }
+    }
   }
 ]
