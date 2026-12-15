@@ -45686,5 +45686,84 @@
         "limitations": "يتطلب الإلمام بواجهات سطر الأوامر ومزودي الحوسبة السحابية المدعومين. لا توفر المصادر تفاصيل محددة حول توافق الأجهزة بما يتجاوز الدعم العام للمنصات."
       }
     }
+  },
+  {
+    "id": "xibe-ai/xibe",
+    "slug": "xibe",
+    "name": "xibe",
+    "description": "AI pair programming in your terminal — one static binary, sub-ms startup, any model",
+    "stars": 566,
+    "last_release": "2026-12-14T21:43:54Z",
+    "last_push": "2026-12-15T00:08:35Z",
+    "license": "MIT",
+    "assets": [
+      "agentty-windows-x86_64.exe",
+      "xibe-0.9.79-1.aarch64.rpm",
+      "xibe-0.9.79-1.x86_64.rpm",
+      "xibe-windows-x86_64.exe",
+      "xibe-windows-x86_64.msi",
+      "xibe_0.9.79_amd64.deb",
+      "xibe_0.9.79_arm64.deb"
+    ],
+    "repo_url": "https://github.com/xibe-ai/xibe",
+    "release_url": "https://github.com/xibe-ai/xibe/releases/tag/v0.9.79",
+    "topics": [
+      "agentic-coding",
+      "ai-agent",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-alternative",
+      "cli",
+      "coding-agent",
+      "cpp",
+      "developer-tools",
+      "llm",
+      "mcp",
+      "ollama",
+      "openai",
+      "rag",
+      "retrieval-augmented-generation",
+      "sandbox",
+      "static-binary",
+      "terminal",
+      "tui"
+    ],
+    "category": "Security",
+    "score": 69.184,
+    "trends": [],
+    "selected_date": "2026-12-15",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/xibe-ai/xibe/master/docs/acp-registry/icon.svg",
+    "copy": {
+      "en": {
+        "title": "xibe Download & Desktop Guide | NEXDO",
+        "meta_description": "Download xibe, an MIT-licensed terminal AI pair programming agent harness. Read requirements, features, and official release links.",
+        "keyword": "xibe terminal AI pair programming",
+        "summary": "xibe is an open-source terminal agent harness written in C++26 that provides AI pair programming capabilities. Distributed as a single static binary under the MIT license, it connects to various commercial or local AI models and operates within sandboxed environments.",
+        "benefits": "Executes shell commands behind operating system-enforced sandboxes that mask sensitive directories like ssh and aws keys. Utilizes a local retrieval engine to manage context efficiently without dumping entire files.",
+        "install": "Retrieve official builds via the release repository at https://github.com/xibe-ai/xibe/releases/tag/v0.9.79 or use the installation scripts provided on the official project page. Users can select platform-specific binaries such as Windows MSIs, RPMs, or Debian packages.",
+        "limitations": "Requires familiarity with command-line interfaces and manual configuration of external AI model subscriptions or API keys."
+      },
+      "fr": {
+        "title": "xibe Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez xibe, un harnais d'agent de programmation en pair IA pour terminal sous licence MIT. Consultez les options d'installation.",
+        "keyword": "xibe terminal ia programmation",
+        "summary": "xibe est un harnais d'agent pour terminal conçu en C++26 qui permet la programmation en pair assistée par IA. Distribué sous forme de binaire statique unique sous licence MIT, il se connecte à divers modèles d'intelligence artificielle tout en s'exécutant dans des environnements isolés.",
+        "benefits": "Exécute les commandes shell dans des environnements isolés par le système d'exploitation qui masquent les dossiers sensibles tels que les clés ssh et aws. Intègre un moteur de recherche local pour cibler le code pertinent sans surcharger le contexte.",
+        "install": "Téléchargez les paquets officiels depuis le dépôt de versions sur https://github.com/xibe-ai/xibe/releases/tag/v0.9.79 ou utilisez les scripts d'installation indiqués. Les utilisateurs peuvent choisir des binaires adaptés à leur système d'exploitation parmi les formats proposés.",
+        "limitations": "Nécessite une maîtrise de la ligne de commande ainsi qu'une configuration manuelle des clés d'API ou des abonnements aux modèles d'IA."
+      },
+      "ar": {
+        "title": "xibe تحميل الدليل | NEXDO",
+        "meta_description": "قم بتنزيل xibe، مساعد البرمجة الثنائية للذكاء الاصطناعي في الطرفية والمرخص برخصة MIT. تعرف على متطلبات التثبيت.",
+        "keyword": "xibe برمجة الذكاء الاصطناعي الطرفية",
+        "summary": "برنامج xibe هو إطار عمل لأعوان الطرفية مكتوب بلغة C++26 يوفر قدرات البرمجة الزوجية المدعومة بالذكاء الاصطناعي. يتم توزيعه كملف ثنائي ثابت منفرد تحت رخصة MIT، ويتصل بنماذج ذكاء اصطناعي مختلفة ضمن بيئات معزولة.",
+        "benefits": "ينفذ أوامر القشرة خلف جدران حماية تفرضها نظم التشغيل والتي تخفي المجلدات الحساسة مثل مفاتيح ssh وaws. يعتمد على محرك استرجاع محلي للعثور على الأجزاء البرمجية المطلوبة دون الحاجة لإرسال ملفات كاملة.",
+        "install": "احصل على الإصدارات الرسمية من مستودع الإصدارات عبر الرابط https://github.com/xibe-ai/xibe/releases/tag/v0.9.79 أو استخدم سكريبتات التثبيت المتوفرة في صفحة المشروع. يمكن للمستخدمين اختيار الحزم الثنائية الملائمة لأنظمتهم من الملفات المتاحة.",
+        "limitations": "يتطلب الإلمام بالتعامل مع واجهة سطر الأوامر وإعداد مفاتيح واجهة برمجة التطبيقات أو اشتراكات النماذج الخارجية يدوياً."
+      }
+    }
   }
 ]
