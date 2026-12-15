@@ -2179,7 +2179,37 @@
       "trends": [],
       "selected_date": "2026-12-15",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/TangGee/aiopsterm/master/resources/icons/icon.svg",
+      "copy": {
+        "en": {
+          "title": "aiopsterm Download & Desktop Guide | NEXDO",
+          "meta_description": "Download aiopsterm desktop ops terminal for SSH, Kubernetes, databases, and AI coding sessions. Access official releases and system requirements.",
+          "keyword": "aiopsterm desktop client",
+          "summary": "aiopsterm is an open-source desktop operations terminal designed for human and AI collaboration, integrating SSH, bastion hosts, multi-agent inboxes, Kubernetes, and database management into a unified workspace. It allows engineers to handle remote servers, execute Codex or Claude Code sessions, and run SQL queries within a single interface. The application features built-in controls and MCP integration for extended tool use across platforms.",
+          "benefits": "Provides a unified workspace featuring multi-tab terminal layouts, split screens, and direct JumpServer asset syncing. Integrates AI-assisted troubleshooting and database query translation directly into daily operations.",
+          "install": "Download the verified installation packages from the official GitHub Releases or the aiopsterm website. Verify package checksums or use the signed macOS package with Gatekeeper.",
+          "limitations": "Anonymous telemetry is enabled by default and must be manually disabled in settings if desired. Remote hosts require proper configuration for SSH, bastion access, or agentless management."
+        },
+        "fr": {
+          "title": "aiopsterm Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez aiopsterm, un terminal d'opérations de bureau pour SSH, Kubernetes et les sessions IA. Consultez les sources officielles.",
+          "keyword": "client bureau aiopsterm",
+          "summary": "aiopsterm est un terminal d'opérations de bureau open-source conçu pour les humains et l'IA, regroupant SSH, les hôtes bastions, les boîtes de réception multi-agents, Kubernetes et la gestion de bases de données dans un espace de travail unique. Il permet aux ingénieurs de gérer des serveurs distants, d'exécuter des sessions de codage et d'utiliser des outils de diagnostic SQL. L'application prend en charge l'intégration MCP bidirectionnelle pour étendre les capacités des agents externes.",
+          "benefits": "Offre un espace de travail partagé avec des terminaux multi-onglets, des options de division d'écran et la synchronisation des actifs JumpServer. Intègre un support pour le dépannage assisté par IA et la gestion des bases de données.",
+          "install": "Téléchargez les paquets signés depuis les pages de publication officielles de GitHub ou le site web d'aiopsterm. Vérifiez les sommes de contrôle SHA-256 fournies après le téléchargement.",
+          "limitations": "La télémétrie anonyme est activée par défaut mais peut être désactivée dans les paramètres. Nécessite une configuration valide pour les accès SSH et les serveurs relais."
+        },
+        "ar": {
+          "title": "aiopsterm تحميل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل طرفية عمليات سطح المكتب aiopsterm للإدارة والاتصال و جلسات الذكاء الاصطناعي. اطلع على روابط الإصدارات الرسمية.",
+          "keyword": "aiopsterm سطح المكتب",
+          "summary": "تعتبر aiopsterm طرفية عمليات سطح مكتب مفتوحة المصدر مصممة للتعاون البشري والذكاء الاصطناعي، حيث تجمع بين الاتصال الآمن SSH، والخوادم الوسيطة، وإدارة Kubernetes، وقواعد البيانات في مساحة عمل موحدة. تتيح للمهندسين إدارة الخوادم البعيدة، وتنفيذ جلسات البرمجة بمساعدة الذكاء الاصطناعي، وتشغيل استعلامات قواعد البيانات ضمن واجهة متكاملة. تتضمن المنصة تكعيلات مدعومة لتوسيع الأدوات عبر بروتوكولات متعددة.",
+          "benefits": "توفر مساحة عمل موحدة تضم نوافذ طرفية متعددة علامات التبويب وإمكانية مزامنة أصول خوادم الانتقال. تدمج أدوات مساعدة الذكاء الاصطناعي لاستكشاف الأخطاء وإصلاحها وإدارة قواعد البيانات.",
+          "install": "قم بتنزيل حزم التثبيت الموقعة من صفحة الإصدارات الرسمية على GitHub أو موقع aiopsterm. تحقق من قيم الاختبار للملفات أو است استخدم الحزمة الموقعة لنظام macOS عبر بوابة الأمان.",
+          "limitations": "تم تفعيل القياس عن بعد المجهول افتراضياً ويمكن إيقافه يدوياً في الإعدادات إذا رغبت في ذلك. تتطلب الخوادم البعيدة إعدادات صحيحة للاتصال والوصول الآمن."
+        }
+      }
     },
     {
       "id": "akon47/ScreenRecorder",
@@ -3995,7 +4025,8 @@
     "eclipse-ide-for-java-developers",
     "db-browser-for-sqlite",
     "scratch",
-    "ghidra"
+    "ghidra",
+    "aiopsterm"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -4080,7 +4111,8 @@
     "eclipse-ide-for-java-developers": 1,
     "db-browser-for-sqlite": 1,
     "scratch": 1,
-    "ghidra": 1
+    "ghidra": 1,
+    "aiopsterm": 1
   },
   "target_per_category": 10,
   "available_by_category": {
