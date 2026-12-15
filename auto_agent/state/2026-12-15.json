@@ -3315,7 +3315,37 @@
       "trends": [],
       "selected_date": "2026-12-15",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/pa-jesusf/KikoFlu/main/assets/icons/app_icon_opaque.png",
+      "copy": {
+        "en": {
+          "title": "KikoFlu Download & Desktop Guide | NEXDO",
+          "meta_description": "Download KikoFlu desktop client for Windows and macOS. Connect to Kikoeru self-hosted or online servers for cross-platform audio playback.",
+          "keyword": "KikoFlu desktop",
+          "summary": "KikoFlu is a cross-platform Flutter-based ASMR player designed to connect with Kikoeru self-hosted servers or online services. It offers media playback utilities including variable speeds, repeat modes, audio gain adjustment, and local caching. The software also includes subtitle management, multilingual translation features, advanced search filtering, and multi-account support.",
+          "benefits": "Provides comprehensive media and subtitle format support with persistent playback progress and caching. Features advanced search options, multi-account management, and global audio gain controls.",
+          "install": "Visit the official GitHub releases page to download the latest setup files for Windows or macOS. Choose the appropriate installer asset matching your operating system architecture.",
+          "limitations": "Requires a connection to a Kikoeru self-hosted server or compatible online service to function as an audio client. Specific desktop platforms may require manual dependency management if building from source."
+        },
+        "fr": {
+          "title": "Télécharger KikoFlu | Guide Bureau NEXDO",
+          "meta_description": "Téléchargez le client de bureau KikoFlu pour Windows et macOS. Connectez-vous aux serveurs Kikoeru pour la lecture audio.",
+          "keyword": "KikoFlu bureau",
+          "summary": "KikoFlu est un lecteur ASMR multiplateforme conçu pour se connecter aux serveurs auto-hébergés ou aux services en ligne Kikoeru. Il propose des fonctions de lecture multimédia telles que la vitesse variable, la mise en cache et le contrôle du gain audio. L'application intègre également la gestion des sous-titres, la traduction multilingue et des filtres de recherche avancés.",
+          "benefits": "Prend en charge de nombreux formats de médias et de sous-titres avec persistance de la progression de lecture. Permet la gestion multi-comptes et le réglage du gain audio global.",
+          "install": "Accédez à la page officielle des versions sur GitHub pour télécharger le fichier d'installation pour Windows ou macOS. Sélectionnez l'exécutable correspondant à votre système d'exploitation.",
+          "limitations": "Nécessite une connexion à un serveur Kikoeru auto-hébergé ou à un service en ligne compatible pour fonctionner."
+        },
+        "ar": {
+          "title": "تحميل برنامج KikoFlu | دليل سطح المكتب NEXDO",
+          "meta_description": "قم بتنزيل برنامج KikoFlu لسطح المكتب لنظامي التشغيل Windows و macOS. اتصل بخوادم Kikoeru لتشغيل الملفات الصوتية.",
+          "keyword": "KikoFlu سطح المكتب",
+          "summary": "برنامج KikoFlu هو مشغل صوتيات متعدد الأساسات مصمم للاتصال بخوادم Kikoeru المستضافة ذاتياً أو الخدمات عبر الإنترنت. يوفر أدوات تشغيل الوسائط بما في ذلك السرعات المتغيرة، التخزين المؤقت، والتحكم في الكسب الصوتي. يتضمن البرنامج أيضاً نظام ترجمة للترجمات المصاحبة، وفلاتر بحث متقدمة، ودعم لعدة حسابات.",
+          "benefits": "يدعم مجموعة واسعة من تنسيقات الوسائط والترجمة مع الحفاظ على تقدم التشغيل. يوفر إمكانية إدارة الحسابات المتعددة والتحكم الشامل في الصوت.",
+          "install": "توجّه إلى صفحة الإصدارات الرسمية على GitHub لتنزيل ملف الإعداد الأحدث لنظامي Windows أو macOS. اختر ملف التثبيت المناسب لجهازك.",
+          "limitations": "يتطلب الاتصال بخادم Kikoeru مستضاف ذاتياً أو خدمة عبر الإنترنت لكي يعمل كعميل صوتي."
+        }
+      }
     },
     {
       "id": "RoderickQiu/wnr",
@@ -3570,7 +3600,8 @@
     "simplenote-electron",
     "urbackup-client-install",
     "avast-free-antivirus-install",
-    "webman-mod"
+    "webman-mod",
+    "kikoflu"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -3603,7 +3634,8 @@
     "wgcf": 1,
     "cli": 1,
     "i2pd": 1,
-    "webman-mod": 1
+    "webman-mod": 1,
+    "kikoflu": 1
   },
   "target_per_category": 10,
   "available_by_category": {
