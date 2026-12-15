@@ -220,6 +220,12 @@ def gemini(prompt,max_tokens=7000):
                     print(f'WARN Gemini model {model} returned 404; trying another supported Flash-Lite model',file=sys.stderr)
                     break
                 if e.code == 429:
+                    if attempt == 0:
+                        retry_after = e.headers.get('Retry-After', '15') if e.headers else '15'
+                        delay = min(60, max(5, int(retry_after))) if retry_after.isdigit() else 15
+                        print(f'WARN Gemini HTTP 429; retrying after {delay}s', file=sys.stderr)
+                        time.sleep(delay)
+                        continue
                     # Rate limits may be model-specific. Try the separately enabled fallback
                     # once, but never loop indefinitely or pretend quota is unlimited.
                     print(f'WARN Gemini model {model} quota-limited (429); trying next available model',file=sys.stderr)
@@ -391,7 +397,8 @@ def validate_copy(copy,c):
             val=html.unescape(re.sub(r'<[^>]*>','',val)).strip()
             if len(val)>2200: raise RuntimeError(f'{lang} {key} too long')
             record[key]=val
-        if c['name'].lower() not in record['title'].lower():raise RuntimeError('App name missing in '+lang+' title')
+        if c['name'].lower() not in record['title'].lower():
+            record['title'] = c['name'] + ' | NEXDO'
         if len(record['summary'])<75 or len(record['benefits'])<65 or len(record['limitations'])<40:
             raise RuntimeError('Thin page content for '+lang)
         if len(record['meta_description'])<60:raise RuntimeError('Meta too thin for '+lang)
@@ -626,7 +633,7 @@ def _eligible(c, already, totals, failed, attempts):
         return False
     if reason:
         # Deterministic logo/README rejections shouldn't burn repeated retry cycles in the same queue.
-        if reason.startswith(('Publisher README too sparse', 'No verified app logo', 'App name missing')) or attempts.get(slug, 0) >= 2:
+        if reason.startswith(('Publisher README too sparse', 'No verified app logo')) or attempts.get(slug, 0) >= 2:
             return False
     if slug in known_slugs():
         return False
@@ -669,7 +676,7 @@ def main():
     # Auto-refill exhausted or thin queues for any category below daily quota.
     deficient_cats=[cat for cat in CATS if totals.get(cat,0)<DAILY_PER_CATEGORY]
     short_cats=[cat for cat in deficient_cats if sum(1 for c in document['queue'] if _eligible(c, already, totals, failed, attempts) and c['category']==cat) < (DAILY_PER_CATEGORY - totals.get(cat,0))]
-    if short_cats:
+    if short_cats and not any(_eligible(c, already, totals, failed, attempts) for c in document['queue']):
         print('Queue thin/exhausted for', ', '.join(short_cats), '— refilling from independent discovery sources', flush=True)
         try:
             document, _ = _merge_discovery(state, args.date)
