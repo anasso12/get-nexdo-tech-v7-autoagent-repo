@@ -47672,5 +47672,60 @@
         "limitations": "التطبيق لا يزال قيد التطوير ولم يصدر بشكل رسمي بعد، وإصدارات الليلية مخصصة لأغراض الاختبار فقط."
       }
     }
+  },
+  {
+    "id": "choco:gsuite-sync-outlook",
+    "slug": "google-workspace-sync-for-microsoft-outlook-gwsmo-gssmo-install",
+    "name": "Google Workspace Sync for Microsoft Outlook (GWSMO / GSSMO) (Install)",
+    "description": "---\n\n### [choco://gsuite-sync-outlook](choco://gsuite-sync-outlook)\nTo use choco:// protocol URLs, install [(unofficial) choco:// Protocol support ](https://chocolatey.org/packages/choco-protocol-support)\n\n---\n\nYou can set up Google Workspace Sync for Microsoft Outlook (GWSMO) for users in your orga",
+    "stars": 0,
+    "last_release": "2023-05-22",
+    "last_push": "",
+    "license": "https://workspace.google.com/terms/standard_terms.html",
+    "assets": [
+      "Chocolatey Windows package"
+    ],
+    "repo_url": "https://tools.google.com/dlpage/gssmo",
+    "release_url": "https://community.chocolatey.org/packages/gsuite-sync-outlook",
+    "topics": [
+      "calendar"
+    ],
+    "category": "Productivity",
+    "score": 52,
+    "trends": [],
+    "selected_date": "2026-12-15",
+    "source_type": "chocolatey",
+    "discovery_source": "Chocolatey",
+    "logo_url": "https://4.bp.blogspot.com/-Pp8TROoyTwc/VeXXFhKQwWI/AAAAAAAACPo/b2g71CJ_Hj8/s1600/inline-googles-new-logo.png",
+    "source_readme": "---\n\n### [choco://gsuite-sync-outlook](choco://gsuite-sync-outlook)\nTo use choco:// protocol URLs, install [(unofficial) choco:// Protocol support ](https://chocolatey.org/packages/choco-protocol-support)\n\n---\n\nYou can set up Google Workspace Sync for Microsoft Outlook (GWSMO) for users in your organization so they can synchronize their email, calendar, and contact data between Google Workspace and Microsoft Outlook. Before you begin, make sure you meet the system requirements.\n\n#### System requirements: \nFor Microsoft Windows:\n\n* Windows 8 and 10 (32 and 64-bit), and Windows 11 (64-bit).\n* Windows 7 and Vista (32 and 64-bit)—Microsoft no longer supports these versions. We recommend upgrading to a supported version of Windows.\nWe recommend that you update to the latest patches for your Windows version. \n\nFor Outlook:\n\n* Outlook 2003 SP or 2007 SP2 (or SP1 with hotfix)—Microsoft no longer supports Outlook 2003 and 2007. We recommend upgrading to a supported version of Outlook.\n* Outlook 2010, 2013, 2016, 2019, and 2021 (32 and 64-bit).\n* Outlook from Microsoft 365 desktop app (not web version)\n\n**[PACKAGE NOTES](https://github.com/bcurran3/ChocolateyPackages/blob/master/gsuite-sync-outlook/readme.md)**\n\n---\n\n**Click here to [Patreon-ize](https://www.patreon.com/bcurran3) the package maintainer.**\n\n---",
+    "copy": {
+      "en": {
+        "title": "Google Workspace Sync for Microsoft Outlook (GWSMO / GSSMO) (Install) | NEXDO",
+        "meta_description": "Download Google Workspace Sync for Microsoft Outlook via Chocolatey. Synchronize email, calendar, and contacts between Google Workspace and Outlook.",
+        "keyword": "Google Workspace Sync for Microsoft Outlook download",
+        "summary": "Google Workspace Sync for Microsoft Outlook (GWSMO) enables organizations to synchronize email, calendar, and contact data between Google Workspace and Microsoft Outlook desktop applications. The software is distributed as a Chocolatey Windows package from the official repository. Users must verify system and application prerequisites before installation.",
+        "benefits": "Allows synchronization of email, calendar, and contact data between Google Workspace and Microsoft Outlook. Supports various Windows and Outlook versions including Microsoft 365 desktop apps.",
+        "install": "Ensure you have an unofficial choco protocol support package installed if using choco:// URLs. Access the release URL on the community Chocolatey repository to retrieve the package.",
+        "limitations": "Older operating systems like Windows 7 and Vista, as well as Outlook 2003 and 2007, lack active Microsoft support. Certain older versions are mentioned as unsupported or requiring upgrades by the publisher."
+      },
+      "fr": {
+        "title": "Google Workspace Sync for Microsoft Outlook (GWSMO / GSSMO) (Install) | NEXDO",
+        "meta_description": "Téléchargez Google Workspace Sync pour Microsoft Outlook via Chocolatey. Synchronisez e-mails, calendriers et contacts entre Workspace et Outlook.",
+        "keyword": "télécharger Google Workspace Sync Outlook",
+        "summary": "Google Workspace Sync pour Microsoft Outlook (GWSMO) permet aux organisations de synchroniser les e-mails, les calendriers et les contacts entre Google Workspace et les applications de bureau Microsoft Outlook. Le logiciel est distribué sous forme de paquet Chocolatey Windows depuis le dépôt officiel. Les utilisateurs doivent vérifier les prérequis système avant l'installation.",
+        "benefits": "Permet la synchronisation des e-mails, calendriers et contacts entre Google Workspace et Microsoft Outlook. Prend en charge plusieurs versions de Windows et d'Outlook, y compris les applications de bureau Microsoft 365.",
+        "install": "Assurez-vous d'avoir installé le support de protocole choco non officiel si vous utilisez des URL choco://. Accédez à l'URL de publication sur le dépôt communautaire Chocolatey pour récupérer le paquet.",
+        "limitations": "Les systèmes d'exploitation plus anciens tels que Windows 7 et Vista, ainsi qu'Outlook 2003 et 2007, ne bénéficient plus du support de Microsoft. L'éditeur recommande de passer à des versions prises en charge."
+      },
+      "ar": {
+        "title": "Google Workspace Sync for Microsoft Outlook (GWSMO / GSSMO) (Install) | NEXDO",
+        "meta_description": "قم بتنزيل Google Workspace Sync لـ Microsoft Outlook عبر Chocolatey. مزامنة البريد الإلكتروني والتقويم وجهات الاتصال بين Workspace وOutlook.",
+        "keyword": "تنزيل Google Workspace Sync لـ Outlook",
+        "summary": "يتيح Google Workspace Sync لـ Microsoft Outlook للمؤسسات مزامنة بيانات البريد الإلكتروني والتقويم وجهات الاتصال بين Google Workspace وتطبيقات سطح المكتب من Microsoft Outlook. يتم توفير البرنامج حزمة ويندوز عبر مستودع Chocolatey الرسمي. يجب على المستخدمين التحقق من متطلبات النظام قبل البدء.",
+        "benefits": "يسمح بمزامنة البريد الإلكتروني والتقويم وجهات الاتصال بين Google Workspace وMicrosoft Outlook. يدعم إصدارات متعددة من ويندوز وأوتلوك بما في ذلك تطبيقات سطح المكتب Microsoft 365.",
+        "install": "تأكد من تثبيت حزمة دعم بروتوكول choco غير الرسمية إذا كنت تستخدم روابط choco://. قم بزيارة رابط الإصدار على مستودع Chocolatey المجتمعي للحصول على الحزمة.",
+        "limitations": "أنظمة التشغيل الأقدم مثل Windows 7 و Vista، بالإضافة إلى Outlook 2003 و 2007، لم تعد تحظى بدعم Microsoft النشط. يوصي الناشر بالترقية إلى الإصدارات المدعومة."
+      }
+    }
   }
 ]

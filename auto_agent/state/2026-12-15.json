@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 138494,
+      "stars": 138498,
       "last_release": "2026-12-12T21:59:07Z",
-      "last_push": "2026-12-15T00:39:02Z",
+      "last_push": "2026-12-15T01:09:06Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -40,7 +40,7 @@
       "slug": "officecli",
       "name": "OfficeCLI",
       "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
-      "stars": 34045,
+      "stars": 34046,
       "last_release": "2026-12-14T16:44:48Z",
       "last_push": "2026-12-14T16:30:11Z",
       "license": "Apache-2.0",
@@ -308,7 +308,7 @@
       "slug": "pdd",
       "name": "pdd",
       "description": " Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.",
-      "stars": 1514,
+      "stars": 1516,
       "last_release": "2026-12-14T08:25:06Z",
       "last_push": "2026-12-15T00:41:14Z",
       "license": "MIT",
@@ -331,7 +331,7 @@
         "prompts-template"
       ],
       "category": "Developer",
-      "score": 76.662,
+      "score": 76.668,
       "trends": [],
       "selected_date": "2026-12-15",
       "discovery_source": "GitHub",
@@ -344,7 +344,7 @@
       "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
       "stars": 2935,
       "last_release": "2026-12-09T00:48:08Z",
-      "last_push": "2026-12-15T00:25:05Z",
+      "last_push": "2026-12-15T00:49:45Z",
       "license": "Apache-2.0",
       "assets": [
         "gortex_linux_amd64.deb",
@@ -373,7 +373,7 @@
         "tokens"
       ],
       "category": "Developer",
-      "score": 74.111,
+      "score": 72.911,
       "trends": [],
       "selected_date": "2026-12-15",
       "discovery_source": "GitHub",
@@ -776,7 +776,7 @@
       "description": "Zero-copy, content-addressed Rust build cache for Rust, C/C++ and more. No copies, no wasted disk",
       "stars": 1953,
       "last_release": "2026-12-07T00:18:56Z",
-      "last_push": "2026-12-15T00:30:43Z",
+      "last_push": "2026-12-15T00:57:24Z",
       "license": "Apache-2.0",
       "assets": [
         "kache_2.5.1_amd64.deb",
@@ -1080,7 +1080,7 @@
       "slug": "windshift",
       "name": "windshift",
       "description": "Self-hosted, open-source work management platform and Jira alternative (AGPL v3).",
-      "stars": 650,
+      "stars": 649,
       "last_release": "2026-12-09T13:05:18Z",
       "last_push": "2026-12-14T21:09:55Z",
       "license": "AGPL-3.0",
@@ -1112,7 +1112,7 @@
         "work-management"
       ],
       "category": "Productivity",
-      "score": 66.255,
+      "score": 66.247,
       "trends": [],
       "selected_date": "2026-12-15",
       "discovery_source": "GitHub Productivity",
@@ -1440,7 +1440,7 @@
       "description": "A friendly OpenTelemetry desktop app for traces, metrics, and logs, built for humans and coding agents.",
       "stars": 1380,
       "last_release": "2026-12-04T18:46:45Z",
-      "last_push": "2026-12-14T23:58:07Z",
+      "last_push": "2026-12-15T01:03:10Z",
       "license": "Apache-2.0",
       "assets": [
         "OTel-Desktop-Viewer-0.9.1-linux-arm64.AppImage",
@@ -2236,7 +2236,7 @@
         "wpf-application"
       ],
       "category": "Creative",
-      "score": 53.36,
+      "score": 52.16,
       "trends": [],
       "selected_date": "2026-12-15",
       "discovery_source": "GitHub",
@@ -4351,6 +4351,374 @@
       "selected_date": "2026-12-15",
       "discovery_source": "GitHub Productivity",
       "default_branch": "2_0_master"
+    },
+    {
+      "id": "choco:gsuite-sync-outlook",
+      "slug": "google-workspace-sync-for-microsoft-outlook-gwsmo-gssmo-install",
+      "name": "Google Workspace Sync for Microsoft Outlook (GWSMO / GSSMO) (Install)",
+      "description": "---\n\n### [choco://gsuite-sync-outlook](choco://gsuite-sync-outlook)\nTo use choco:// protocol URLs, install [(unofficial) choco:// Protocol support ](https://chocolatey.org/packages/choco-protocol-support)\n\n---\n\nYou can set up Google Workspace Sync for Microsoft Outlook (GWSMO) for users in your orga",
+      "stars": 0,
+      "last_release": "2023-05-22",
+      "last_push": "",
+      "license": "https://workspace.google.com/terms/standard_terms.html",
+      "assets": [
+        "Chocolatey Windows package"
+      ],
+      "repo_url": "https://tools.google.com/dlpage/gssmo",
+      "release_url": "https://community.chocolatey.org/packages/gsuite-sync-outlook",
+      "topics": [
+        "calendar"
+      ],
+      "category": "Productivity",
+      "score": 52,
+      "trends": [],
+      "selected_date": "2026-12-15",
+      "source_type": "chocolatey",
+      "discovery_source": "Chocolatey",
+      "logo_url": "https://4.bp.blogspot.com/-Pp8TROoyTwc/VeXXFhKQwWI/AAAAAAAACPo/b2g71CJ_Hj8/s1600/inline-googles-new-logo.png",
+      "source_readme": "---\n\n### [choco://gsuite-sync-outlook](choco://gsuite-sync-outlook)\nTo use choco:// protocol URLs, install [(unofficial) choco:// Protocol support ](https://chocolatey.org/packages/choco-protocol-support)\n\n---\n\nYou can set up Google Workspace Sync for Microsoft Outlook (GWSMO) for users in your organization so they can synchronize their email, calendar, and contact data between Google Workspace and Microsoft Outlook. Before you begin, make sure you meet the system requirements.\n\n#### System requirements: \nFor Microsoft Windows:\n\n* Windows 8 and 10 (32 and 64-bit), and Windows 11 (64-bit).\n* Windows 7 and Vista (32 and 64-bit)—Microsoft no longer supports these versions. We recommend upgrading to a supported version of Windows.\nWe recommend that you update to the latest patches for your Windows version. \n\nFor Outlook:\n\n* Outlook 2003 SP or 2007 SP2 (or SP1 with hotfix)—Microsoft no longer supports Outlook 2003 and 2007. We recommend upgrading to a supported version of Outlook.\n* Outlook 2010, 2013, 2016, 2019, and 2021 (32 and 64-bit).\n* Outlook from Microsoft 365 desktop app (not web version)\n\n**[PACKAGE NOTES](https://github.com/bcurran3/ChocolateyPackages/blob/master/gsuite-sync-outlook/readme.md)**\n\n---\n\n**Click here to [Patreon-ize](https://www.patreon.com/bcurran3) the package maintainer.**\n\n---",
+      "copy": {
+        "en": {
+          "title": "Google Workspace Sync for Microsoft Outlook (GWSMO / GSSMO) (Install) | NEXDO",
+          "meta_description": "Download Google Workspace Sync for Microsoft Outlook via Chocolatey. Synchronize email, calendar, and contacts between Google Workspace and Outlook.",
+          "keyword": "Google Workspace Sync for Microsoft Outlook download",
+          "summary": "Google Workspace Sync for Microsoft Outlook (GWSMO) enables organizations to synchronize email, calendar, and contact data between Google Workspace and Microsoft Outlook desktop applications. The software is distributed as a Chocolatey Windows package from the official repository. Users must verify system and application prerequisites before installation.",
+          "benefits": "Allows synchronization of email, calendar, and contact data between Google Workspace and Microsoft Outlook. Supports various Windows and Outlook versions including Microsoft 365 desktop apps.",
+          "install": "Ensure you have an unofficial choco protocol support package installed if using choco:// URLs. Access the release URL on the community Chocolatey repository to retrieve the package.",
+          "limitations": "Older operating systems like Windows 7 and Vista, as well as Outlook 2003 and 2007, lack active Microsoft support. Certain older versions are mentioned as unsupported or requiring upgrades by the publisher."
+        },
+        "fr": {
+          "title": "Google Workspace Sync for Microsoft Outlook (GWSMO / GSSMO) (Install) | NEXDO",
+          "meta_description": "Téléchargez Google Workspace Sync pour Microsoft Outlook via Chocolatey. Synchronisez e-mails, calendriers et contacts entre Workspace et Outlook.",
+          "keyword": "télécharger Google Workspace Sync Outlook",
+          "summary": "Google Workspace Sync pour Microsoft Outlook (GWSMO) permet aux organisations de synchroniser les e-mails, les calendriers et les contacts entre Google Workspace et les applications de bureau Microsoft Outlook. Le logiciel est distribué sous forme de paquet Chocolatey Windows depuis le dépôt officiel. Les utilisateurs doivent vérifier les prérequis système avant l'installation.",
+          "benefits": "Permet la synchronisation des e-mails, calendriers et contacts entre Google Workspace et Microsoft Outlook. Prend en charge plusieurs versions de Windows et d'Outlook, y compris les applications de bureau Microsoft 365.",
+          "install": "Assurez-vous d'avoir installé le support de protocole choco non officiel si vous utilisez des URL choco://. Accédez à l'URL de publication sur le dépôt communautaire Chocolatey pour récupérer le paquet.",
+          "limitations": "Les systèmes d'exploitation plus anciens tels que Windows 7 et Vista, ainsi qu'Outlook 2003 et 2007, ne bénéficient plus du support de Microsoft. L'éditeur recommande de passer à des versions prises en charge."
+        },
+        "ar": {
+          "title": "Google Workspace Sync for Microsoft Outlook (GWSMO / GSSMO) (Install) | NEXDO",
+          "meta_description": "قم بتنزيل Google Workspace Sync لـ Microsoft Outlook عبر Chocolatey. مزامنة البريد الإلكتروني والتقويم وجهات الاتصال بين Workspace وOutlook.",
+          "keyword": "تنزيل Google Workspace Sync لـ Outlook",
+          "summary": "يتيح Google Workspace Sync لـ Microsoft Outlook للمؤسسات مزامنة بيانات البريد الإلكتروني والتقويم وجهات الاتصال بين Google Workspace وتطبيقات سطح المكتب من Microsoft Outlook. يتم توفير البرنامج حزمة ويندوز عبر مستودع Chocolatey الرسمي. يجب على المستخدمين التحقق من متطلبات النظام قبل البدء.",
+          "benefits": "يسمح بمزامنة البريد الإلكتروني والتقويم وجهات الاتصال بين Google Workspace وMicrosoft Outlook. يدعم إصدارات متعددة من ويندوز وأوتلوك بما في ذلك تطبيقات سطح المكتب Microsoft 365.",
+          "install": "تأكد من تثبيت حزمة دعم بروتوكول choco غير الرسمية إذا كنت تستخدم روابط choco://. قم بزيارة رابط الإصدار على مستودع Chocolatey المجتمعي للحصول على الحزمة.",
+          "limitations": "أنظمة التشغيل الأقدم مثل Windows 7 و Vista، بالإضافة إلى Outlook 2003 و 2007، لم تعد تحظى بدعم Microsoft النشط. يوصي الناشر بالترقية إلى الإصدارات المدعومة."
+        }
+      }
+    },
+    {
+      "id": "kde:korganizer",
+      "slug": "korganizer",
+      "name": "KOrganizer",
+      "description": "KOrganizer is the calendar and scheduling component of Kontact. It provides management of events and tasks, alarm notification, web export, network transparent handling of data, group scheduling, import and export of calendar files and more. It is able to work together with a wide variety of calendaring services, including NextCloud, Kolab, Google Calendar and others. KOrganizer is fully customiza",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/korganizer/",
+      "release_url": "https://apps.kde.org/korganizer/",
+      "topics": [
+        "kde",
+        "office"
+      ],
+      "category": "Productivity",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-15",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.korganizer.svg",
+      "source_readme": "KOrganizer is the calendar and scheduling component of Kontact. It provides management of events and tasks, alarm notification, web export, network transparent handling of data, group scheduling, import and export of calendar files and more. It is able to work together with a wide variety of calendaring services, including NextCloud, Kolab, Google Calendar and others. KOrganizer is fully customizable to your needs and is an integral part of the Kontact suite, which aims to be a complete solution for organizing your personal data. KOrganizer supports the two dominant standards for storing and exchanging calendar data, vCalendar and iCalendar."
+    },
+    {
+      "id": "kde:ktimetracker",
+      "slug": "ktimetracker",
+      "name": "KTimeTracker",
+      "description": "KTimeTracker helps you track your personal time spent on various tasks and projects.",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/ktimetracker/",
+      "release_url": "https://apps.kde.org/ktimetracker/",
+      "topics": [
+        "kde",
+        "office"
+      ],
+      "category": "Productivity",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-15",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.ktimetracker.svg",
+      "source_readme": "KTimeTracker helps you track your personal time spent on various tasks and projects. It is useful for tracking billable hours and can report the hours logged by task and day. With KTimeTracker, you can organize a broken-down project as subtasks with unlimited nesting. The standard keyboard and mouse shortcuts are simple and make the tool really comfortable and intuitive to use. KTimeTracker nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/ktimetracker-nightly/org.kde.ktimetracker.flatpakref"
+    },
+    {
+      "id": "kde:lokalize",
+      "slug": "lokalize",
+      "name": "Lokalize",
+      "description": "Lokalize nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better!",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/lokalize/",
+      "release_url": "https://apps.kde.org/lokalize/",
+      "topics": [
+        "kde",
+        "office"
+      ],
+      "category": "Developer",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-15",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.lokalize.svg",
+      "source_readme": "Lokalize nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/lokalize-nightly/org.kde.lokalize.flatpakref"
+    },
+    {
+      "id": "kde:marknote",
+      "slug": "marknote",
+      "name": "Marknote",
+      "description": "We now have a fully fletched block editor like you might know from applications like Notion. Each element is now its own block, allowing quick re-aranging of your notes, and more importantly gives us full control over the note rendering.",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/marknote/",
+      "release_url": "https://apps.kde.org/marknote/",
+      "topics": [
+        "kde",
+        "office"
+      ],
+      "category": "Creative",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-15",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.marknote.svg",
+      "source_readme": "We now have a fully fletched block editor like you might know from applications like Notion. Each element is now its own block, allowing quick re-aranging of your notes, and more importantly gives us full control over the note rendering. The new editor offers full Markdown nesting, meaning you can have lists in quotes, code in quotes, code in lists and every possible combination of elements you can think of. Code blocks now offer syntax highlighting for most languages and allow you to quickly copy their contents. This release contains a large number of bug fixes and small improvements. On small phone screens, you want as much space as possible to write and read\nyour notes. Marknote now lets you hide the editor toolbar on mobile, so you can\nfocus on the important stuff while having the formatting options just a tap\naway. On desktop, you can now adjust the width of the note list and editor by\ndragging the separator, just like in other desktop applications. You can now undo and redo changes using buttons in the UI, rather than relying\non keyboard shortcuts, which is especially helpful if you're using a virtual\nkeyboard that may not have a control key.\nThe application menu has been reorganized and simplified to make it\nless\ncluttered. We added implemented clickable links! You can now ctrl-click links to open them. To make it easier to switch from your current notes application to\nMarknote, Marknote now offers several import options. For now you\ncan import your notes from KNotes and maildir. Bug fixes release containing the following fixes: We improved the notes management with the ability to choose a custom\nfolder where to store your notes and made it possible to\nchange the sorting of notes from alphabetically to by date. The\nsidebar is now collapsible and we added a focus mode where\neverything but the text editor is displayed. If you prefer to just use Marknote as a Markdown editor, we made it\npossible to just open any markdown files directly from the file\nbrowser or the console. Additionally Marknote supports\nmarkdown files with a so called front matter, which is a\ncommon way to inject metadata to markdown in static website\ngenerators like Hugo and Jekyll. In term of edition support, the subset of markdown supported\nincreased again. Now it is possible to add and edit\ntables. Additionally we started transforming inline\nmarkdown directly to rich text as you type. Support is\nlimited to a few markdown constructs but is likely to\ngrow over time. You can now customize the font used by editor. Aside from being able to edit text, it's now possible to also create\nsketches directly from Marknote. Finally we took care of ensuring Marknote was fully usable when used\nwith Plasma Mobile. Marknote 1.1.0 is out! Marknote is the new WYSIWYG note-taking\napplication from KDE. Despite the latest release being just a few days\nago, we have been hard at work and added a few new features and, more\nimportantly, fixed some bugs. Marknote now boasts broader Markdown support, and can now display\nimages and task lists in the editor. And once you are done editing\nyour notes, you can export them to various formats, including PDF,\nHTML and ODT. Marknote's interface now seamlessly integrates the colors assigned to\nyour notebooks, enhancing its visual coherence and making it easier to\ndistinguish one notebook from another. Additionally, your notebooks\nremember the last opened note, automatically reopening it upon selection. We've also introduced a convenient command bar similar to the one in\nMerkuro. This provides quick access to essential actions within\nMarknote. Currently it only creates a new notebook and note, but we\nplan to make more actions available in the future. Finally we have\nreworked all the dialogs in Markdown to use the newly introduced\nFormCardDialog from KirigamiAddons. Marknote, KDE's WYSIWYG note-taking application, is finally ready for\nit's first release. Marknote lets you create rich text notes and\neasily organise them into notebooks. You can personalise your\nnotebooks by choosing an icon and accent color for each one, making it\neasy to distinguish between them and keep your notes at your\nfingertips. Your notes are saved as Markdown files"
+    },
+    {
+      "id": "kde:merkuro",
+      "slug": "merkuro",
+      "name": "Merkuro",
+      "description": "Merkuro is a calendar and contact application that allows you to manage your tasks, events and contacts. Merkuro supports both local calendars as well as a multitude of online calendars: Nextcloud, Google® Calendar, Outlook®, Caldav, and many more.",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-2.0-or-later",
+      "assets": [
+        "KDE desktop application"
+      ],
+      "repo_url": "https://apps.kde.org/merkuro/",
+      "release_url": "https://apps.kde.org/merkuro/",
+      "topics": [
+        "kde",
+        "office"
+      ],
+      "category": "Productivity",
+      "score": 50,
+      "trends": [],
+      "selected_date": "2026-12-15",
+      "source_type": "kde",
+      "discovery_source": "KDE Apps",
+      "logo_url": "https://apps.kde.org/app-icons/org.kde.merkuro.png",
+      "source_readme": "Merkuro is a calendar and contact application that allows you to manage your tasks, events and contacts. Merkuro supports both local calendars as well as a multitude of online calendars: Nextcloud, Google® Calendar, Outlook®, Caldav, and many more. Merkuro was built with the idea to be usable on desktop, on mobile and everything in between. Manage your tasks and events with speed and ease Manage your contacts with speed and ease Merkuro nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch."
+    },
+    {
+      "id": "gnome:1839",
+      "slug": "gupnp-dlna",
+      "name": "gupnp-dlna",
+      "description": "GUPnP DLNA is a small utility library that aims to ease the DLNA-related tasks\r\nsuch as media profile guessing, transcoding to a given profile, etc.",
+      "stars": 1,
+      "last_release": "",
+      "last_push": "",
+      "license": "GPL-3.0-or-later",
+      "assets": [
+        "GNOME desktop application"
+      ],
+      "repo_url": "https://gitlab.gnome.org/GNOME/gupnp-dlna",
+      "release_url": "https://gitlab.gnome.org/GNOME/gupnp-dlna",
+      "topics": [
+        "gnome",
+        "utility"
+      ],
+      "category": "Developer",
+      "score": 49,
+      "trends": [],
+      "selected_date": "2026-12-15",
+      "source_type": "gnome",
+      "discovery_source": "GNOME",
+      "logo_url": "https://gitlab.gnome.org/uploads/-/system/project/avatar/1839/rect5352.png?v=1776875660",
+      "source_readme": "GUPnP DLNA is a small utility library that aims to ease the DLNA-related tasks\r\nsuch as media profile guessing, transcoding to a given profile, etc. # GUPnP DLNA\n\nGUPnP is an object-oriented open source framework for creating UPnP devices and\ncontrol points, written in C using GObject and libsoup. The GUPnP API is\nintended to be easy to use, efficient and flexible.\n\nGUPnP DLNA is a small utility library that aims to ease the DLNA-related tasks\nsuch as media profile guessing, transcoding to a given profile, etc.\n\nGUPnP DLNA is free software released under the GNU LGPL."
+    },
+    {
+      "id": "mexirica/aptui",
+      "slug": "aptui",
+      "name": "aptui",
+      "description": "TUI package manager for APT-based Linux distributions",
+      "stars": 451,
+      "last_release": "2026-11-25T18:21:01Z",
+      "last_push": "2026-12-14T20:09:03Z",
+      "license": "MIT",
+      "assets": [
+        "aptui_1.0.0_linux_amd64.deb",
+        "aptui_1.0.0_linux_arm64.deb"
+      ],
+      "repo_url": "https://github.com/mexirica/aptui",
+      "release_url": "https://github.com/mexirica/aptui/releases/tag/v1.0.0",
+      "topics": [
+        "apt",
+        "debian",
+        "go",
+        "golang",
+        "linux",
+        "linux-mint",
+        "popos",
+        "terminal",
+        "tui",
+        "ubuntu"
+      ],
+      "category": "Developer",
+      "score": 45.05,
+      "trends": [],
+      "selected_date": "2026-12-15",
+      "discovery_source": "GitHub",
+      "default_branch": "develop"
+    },
+    {
+      "id": "vifm/vifm",
+      "slug": "vifm",
+      "name": "vifm",
+      "description": "Vifm is a file manager with curses interface, which provides Vim-like environment for managing objects within file systems, extended with some useful ideas from mutt.",
+      "stars": 3302,
+      "last_release": "2026-10-20T17:55:48Z",
+      "last_push": "2026-12-12T19:24:33Z",
+      "license": "GPL-2.0",
+      "assets": [
+        "vifm-v0.14.5-x86_64.AppImage"
+      ],
+      "repo_url": "https://github.com/vifm/vifm",
+      "release_url": "https://github.com/vifm/vifm/releases/tag/v0.14.5",
+      "topics": [
+        "c",
+        "console-application",
+        "cross-platform",
+        "curses",
+        "file-management",
+        "file-manager",
+        "gpl",
+        "ncurses",
+        "terminal-based",
+        "vi-like",
+        "vifm",
+        "vim-like"
+      ],
+      "category": "Developer",
+      "score": 44.725,
+      "trends": [],
+      "selected_date": "2026-12-15",
+      "discovery_source": "GitHub",
+      "default_branch": "master"
+    },
+    {
+      "id": "flawiddsouza/Restfox",
+      "slug": "restfox",
+      "name": "Restfox",
+      "description": "Offline-First Minimalistic HTTP & Socket Testing Client for the Web & Desktop",
+      "stars": 2794,
+      "last_release": "2026-10-29T17:47:14Z",
+      "last_push": "2026-12-04T20:09:22Z",
+      "license": "MIT",
+      "assets": [
+        "Restfox-0.42.0-1.x86_64.rpm",
+        "Restfox-0.42.0.Setup.exe",
+        "restfox_0.42.0_amd64.deb"
+      ],
+      "repo_url": "https://github.com/flawiddsouza/Restfox",
+      "release_url": "https://github.com/flawiddsouza/Restfox/releases/tag/v0.42.0",
+      "topics": [
+        "api-client",
+        "api-testing",
+        "developer-tools",
+        "graphql-client",
+        "hacktoberfest",
+        "http",
+        "http-client",
+        "pwa",
+        "rest-api",
+        "rest-client",
+        "testing-tools",
+        "vue",
+        "websocket"
+      ],
+      "category": "Developer",
+      "score": 42.955,
+      "trends": [],
+      "selected_date": "2026-12-15",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
+    },
+    {
+      "id": "OpenChemistry/avogadrolibs",
+      "slug": "avogadrolibs",
+      "name": "avogadrolibs",
+      "description": "Avogadro libraries provide 3D rendering, visualization, analysis and data processing useful in computational chemistry, molecular modeling, bioinformatics, materials science, and related areas.",
+      "stars": 721,
+      "last_release": "2026-10-23T14:38:01Z",
+      "last_push": "2026-12-15T00:43:04Z",
+      "license": "BSD-3-Clause",
+      "assets": [
+        "Avogadro2-2.1.0-Darwin-arm64.dmg",
+        "Avogadro2-2.1.0-Darwin.dmg",
+        "Avogadro2-2.1.0-win-arm.exe",
+        "Avogadro2-2.1.0-win64.exe",
+        "Avogadro2-aarch64.AppImage",
+        "Avogadro2-Diagnostic-2.1.0-win-arm.exe",
+        "Avogadro2-Diagnostic-2.1.0-win64.exe",
+        "Avogadro2-x86_64.AppImage"
+      ],
+      "repo_url": "https://github.com/OpenChemistry/avogadrolibs",
+      "release_url": "https://github.com/OpenChemistry/avogadrolibs/releases/tag/2.1.0",
+      "topics": [
+        "avogadro",
+        "chemistry",
+        "compchem",
+        "computational-chemistry",
+        "cross-platform",
+        "desktop",
+        "hacktoberfest",
+        "open-science",
+        "open-source",
+        "openchemistry",
+        "opengl",
+        "qt6",
+        "scientific-computing",
+        "visualization"
+      ],
+      "category": "Developer",
+      "score": 36.795,
+      "trends": [],
+      "selected_date": "2026-12-15",
+      "discovery_source": "Homebrew Casks",
+      "default_branch": "master"
     }
   ],
   "published": [
@@ -4387,7 +4755,8 @@
     "kcalc",
     "atelier",
     "kalk",
-    "codevis"
+    "codevis",
+    "google-workspace-sync-for-microsoft-outlook-gwsmo-gssmo-install"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -4423,7 +4792,14 @@
     "screenrecorder": "No verified app logo in publisher README or repository",
     "adrafinil": "No verified app logo in publisher README or repository",
     "microsoft-onenote-install": "Expecting property name enclosed in double quotes: line 3 column 5 (char 16)",
-    "zeal": "No verified app logo in publisher README or repository"
+    "zeal": "No verified app logo in publisher README or repository",
+    "kontact": "Expecting property name enclosed in double quotes: line 20 column 3 (char 2620)",
+    "meetingbar": "No verified app logo in publisher README or repository",
+    "wnr": "No verified app logo in publisher README or repository",
+    "note-bridge-desktop": "No verified app logo in publisher README or repository",
+    "tuxmanager": "No verified app logo in publisher README or repository",
+    "mindolph": "No verified app logo in publisher README or repository",
+    "borg-calendar": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "syncthing-macos": 1,
@@ -4493,14 +4869,22 @@
     "kcalc": 1,
     "atelier": 1,
     "kalk": 1,
-    "codevis": 1
+    "codevis": 1,
+    "kontact": 1,
+    "meetingbar": 1,
+    "wnr": 1,
+    "note-bridge-desktop": 1,
+    "tuxmanager": 1,
+    "mindolph": 1,
+    "borg-calendar": 1,
+    "google-workspace-sync-for-microsoft-outlook-gwsmo-gssmo-install": 1
   },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 9,
-    "Productivity": 19,
-    "Creative": 27,
+    "Productivity": 23,
+    "Creative": 28,
     "Utilities": 10,
-    "Developer": 40
+    "Developer": 46
   }
 }
