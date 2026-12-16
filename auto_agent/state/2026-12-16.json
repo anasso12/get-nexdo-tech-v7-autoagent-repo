@@ -1571,7 +1571,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.francis.svg",
-      "source_readme": "Francis nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/francis-nightly/org.kde.francis.flatpakref"
+      "source_readme": "Francis nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/francis-nightly/org.kde.francis.flatpakref",
+      "copy": {
+        "en": {
+          "title": "Francis Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Francis desktop software for testing purposes from the KDE CDN. Read official installation steps and licensing details.",
+          "keyword": "Francis desktop software",
+          "summary": "Francis is a KDE desktop application distributed under the GPL-2.0-or-later license. The available builds are nightly installers intended for testing purposes to help developers improve the software. Users can participate in testing and contribute to the development branch.",
+          "benefits": "Provides access to the latest development branch builds directly from the official KDE ecosystem. Enables users to actively test upcoming features and assist developers in improving the application.",
+          "install": "Download the flatpakref file from the official source and open it with your software center. Alternatively, run the flatpak install command in your terminal using the official KDE CDN URL.",
+          "limitations": "Nightly installers are specifically intended for testing and may not be stable. Unverified license prices, device compatibility details, and performance benchmarks are unknown."
+        },
+        "fr": {
+          "title": "Télécharger Francis : Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez le logiciel de bureau Francis pour les tests depuis le CDN KDE. Consultez les étapes d'installation officielles.",
+          "keyword": "logiciel de bureau Francis",
+          "summary": "Francis est une application de bureau KDE distribuée sous licence GPL-2.0-or-later. Les versions disponibles sont des installeurs nocturnes destinés aux tests pour aider à améliorer le logiciel. Les utilisateurs peuvent s'impliquer dans le processus de développement.",
+          "benefits": "Permet d'accéder aux dernières versions de la branche de développement directement depuis l'écosystème KDE. Offre l'opportunité de participer aux tests et d'aider les développeurs.",
+          "install": "Téléchargez le fichier flatpakref depuis la source officielle et ouvrez-le avec votre logithèque. Vous pouvez également exécuter la commande d'installation flatpak dans votre terminal.",
+          "limitations": "Les versions nocturnes sont destinées aux tests et peuvent présenter des instabilités. Les prix de licence, la compatibilité des appareils et les avis d'utilisateurs ne sont pas spécifiés."
+        },
+        "ar": {
+          "title": "تنزيل Francis ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب Francis لأغراض الاختبار من شبكة KDE CDN. اقرأ خطوات التثبيت الرسمية.",
+          "keyword": "برنامج سطح المكتب Francis",
+          "summary": "Francis هو تطبيق سطح مكتب KDE موزّع بموجب ترخيص GPL-2.0-or-later. الإصدارات المتوفرة هي مثبتات ليلية مخصصة لأغراض الاختبار للمساعدة في تحسين البرنامج. يمكن للمستخدمين المشاركة والمساهمة في فرع التطوير.",
+          "benefits": "يوفر الوصول إلى أحدث إصدارات فرع التطوير مباشرة من مستودع KDE الرسمي. يتيح للمستخدمين المشاركة في اختبار الميزات الجديدة ومساعدة المطورين.",
+          "install": "قم بتنزيل ملف flatpakref من المصدر الرسمي وافتحه باستخدام مركز البرامج الخاص بك. بدلاً من ذلك، قم بتشغيل أمر تثبيت flatpak في وحدة التخزين المؤقت باستخدام رابط KDE CDN الرسمي.",
+          "limitations": "المثبتات الليلية مخصصة حصرياً لأغراض الاختبار وقد تكون غير مستقرة. أسعار الترخيص وتوافق الأجهزة وتقييمات المستخدمين غير معروفة."
+        }
+      }
     },
     {
       "id": "kde:karp",
@@ -2846,7 +2875,8 @@
     "homebank",
     "scribus",
     "ark",
-    "okteta"
+    "okteta",
+    "francis"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -2927,7 +2957,8 @@
     "microsoft-onenote-install": 1,
     "screenrecorder": 1,
     "ark": 1,
-    "okteta": 1
+    "okteta": 1,
+    "francis": 1
   },
   "target_per_category": 10,
   "available_by_category": {
