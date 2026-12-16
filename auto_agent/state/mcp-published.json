@@ -7778,5 +7778,445 @@
     },
     "owner_avatar": "https://avatars.githubusercontent.com/u/317134556?v=4",
     "metadata_checked": true
+  },
+  {
+    "id": "github-1448515937",
+    "slug": "diygod-pinky-1448515937",
+    "name": "pinky",
+    "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
+    "publisher": "DIYgod",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/DIYgod/pinky",
+    "url": "https://github.com/DIYgod/pinky",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/8266075?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-16",
+    "kind": "mcp",
+    "stars": 3474,
+    "score": 3.540954808926133,
+    "copy": {
+      "en": {
+        "title": "pinky",
+        "meta_description": "Explore pinky, an open-source project designed to connect MCP agents to mobile devices. Learn about its functionality and technical requirements.",
+        "summary": "pinky is an open-source project intended to facilitate the use of Model Context Protocol (MCP) agents on mobile devices. It aims to bridge the gap between desktop-based AI agents and mobile hardware.",
+        "why": "It provides a technical framework for users to integrate MCP agents with their mobile devices. The project is hosted on GitHub, allowing for community transparency and code inspection.",
+        "caution": "This is a technical project requiring manual setup; ensure you understand the security implications of granting AI agents access to your device and review all permissions carefully."
+      },
+      "fr": {
+        "title": "pinky",
+        "meta_description": "Découvrez pinky, un projet open-source conçu pour connecter les agents MCP aux appareils mobiles. Consultez ses fonctionnalités et exigences techniques.",
+        "summary": "pinky est un projet open-source visant à faciliter l'utilisation des agents du protocole MCP (Model Context Protocol) sur les appareils mobiles. Il cherche à établir une passerelle entre les agents IA de bureau et le matériel mobile.",
+        "why": "Il offre un cadre technique permettant aux utilisateurs d'intégrer des agents MCP à leurs appareils mobiles. Le projet est hébergé sur GitHub, ce qui permet une transparence communautaire et une inspection du code.",
+        "caution": "Il s'agit d'un projet technique nécessitant une configuration manuelle ; assurez-vous de comprendre les implications de sécurité liées à l'accès des agents IA à votre appareil et examinez attentivement toutes les autorisations."
+      },
+      "ar": {
+        "title": "pinky",
+        "meta_description": "استكشف مشروع pinky مفتوح المصدر المصمم لربط وكلاء MCP بالأجهزة المحمولة. تعرف على وظائفه ومتطلباته التقنية.",
+        "summary": "يعد pinky مشروعاً مفتوح المصدر يهدف إلى تسهيل استخدام وكلاء بروتوكول سياق النموذج (MCP) على الأجهزة المحمولة. يسعى المشروع إلى الربط بين وكلاء الذكاء الاصطناعي المكتبيين والأجهزة المحمولة.",
+        "why": "يوفر المشروع إطاراً تقنياً للمستخدمين لدمج وكلاء MCP مع أجهزتهم المحمولة. المشروع متاح على منصة GitHub، مما يتيح الشفافية المجتمعية وإمكانية فحص الكود المصدري.",
+        "caution": "هذا المشروع تقني ويتطلب إعداداً يدوياً؛ تأكد من فهم الآثار الأمنية المترتبة على منح وكلاء الذكاء الاصطناعي حق الوصول إلى جهازك وراجع جميع الأذونات بعناية."
+      }
+    }
+  },
+  {
+    "id": "github-1106398326",
+    "slug": "thetahealth-mirobody-1106398326",
+    "name": "mirobody",
+    "description": "Mirror your body in data. One standard, every source, one complete picture of you: a self-hosted health record built from lab reports, wearables and genetics, with every number traced to its source and a built-in MCP server. Run it with Docker and one LLM key, or keep every model local on llama.cpp.",
+    "publisher": "thetahealth",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/thetahealth/mirobody",
+    "url": "https://github.com/thetahealth/mirobody",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/232740533?v=4",
+    "homepage": "https://mirobody.ai/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-16",
+    "kind": "mcp",
+    "stars": 1997,
+    "score": 3.3005954838899636,
+    "copy": {
+      "en": {
+        "title": "Mirobody",
+        "meta_description": "Mirobody is a self-hosted health data aggregation tool featuring an MCP server for integrating lab reports, wearables, and genetic data.",
+        "summary": "Mirobody acts as a self-hosted repository designed to consolidate health metrics from diverse sources into a single data record. It provides an integrated Model Context Protocol (MCP) server to facilitate data interaction.",
+        "why": "It allows users to maintain a comprehensive health record by tracing data points back to their original sources. The architecture supports local LLM integration via llama.cpp or Docker-based setups.",
+        "caution": "This software requires technical proficiency with Docker and local LLM configuration; users should carefully manage sensitive health data stored in self-hosted environments."
+      },
+      "fr": {
+        "title": "Mirobody",
+        "meta_description": "Mirobody est un outil d'agrégation de données de santé auto-hébergé avec un serveur MCP pour intégrer rapports de laboratoire et données génétiques.",
+        "summary": "Mirobody est un référentiel auto-hébergé conçu pour consolider les mesures de santé provenant de diverses sources en un seul dossier complet. Il intègre un serveur MCP pour faciliter l'interaction avec les données.",
+        "why": "Il permet aux utilisateurs de conserver un historique de santé détaillé en reliant chaque donnée à sa source d'origine. L'architecture prend en charge l'intégration LLM locale via llama.cpp ou Docker.",
+        "caution": "Ce logiciel nécessite des compétences techniques en Docker et en configuration LLM ; les utilisateurs doivent gérer avec prudence les données de santé sensibles stockées localement."
+      },
+      "ar": {
+        "title": "Mirobody",
+        "meta_description": "أداة Mirobody هي منصة ذاتية الاستضافة لتجميع بيانات الصحة، وتتضمن خادم MCP لربط تقارير المختبرات والبيانات الجينية.",
+        "summary": "تعمل Mirobody كمستودع ذاتي الاستضافة مصمم لتوحيد المقاييس الصحية من مصادر متنوعة في سجل بيانات واحد. توفر الأداة خادم بروتوكول سياق النموذج (MCP) المدمج لتسهيل التفاعل مع البيانات.",
+        "why": "تتيح للمستخدمين الاحتفاظ بسجل صحي شامل من خلال تتبع نقاط البيانات إلى مصادرها الأصلية. تدعم البنية التحتية دمج نماذج اللغة الكبيرة (LLM) محلياً عبر llama.cpp أو Docker.",
+        "caution": "يتطلب هذا البرنامج خبرة تقنية في Docker وإعدادات نماذج اللغة؛ يجب على المستخدمين توخي الحذر عند التعامل مع البيانات الصحية الحساسة المخزنة في بيئات ذاتية الاستضافة."
+      }
+    }
+  },
+  {
+    "id": "github-1099636778",
+    "slug": "study8677-repobrain-1099636778",
+    "name": "repobrain",
+    "description": "Local code context for AI coding agents. Trace HTTP, gRPC and event dependencies across Git repos in one query. Works with Codex, Claude Code and MCP.",
+    "publisher": "study8677",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/study8677/repobrain",
+    "url": "https://github.com/study8677/repobrain",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/106414602?v=4",
+    "homepage": "https://github.com/study8677/repobrain/blob/main/docs/en/AGENT_CONTEXT.md",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-16",
+    "kind": "mcp",
+    "stars": 1365,
+    "score": 3.1354506993455136,
+    "copy": {
+      "en": {
+        "title": "repobrain",
+        "meta_description": "Explore repobrain, a tool for mapping code dependencies across Git repositories for use with AI coding agents and MCP-compatible systems.",
+        "summary": "repobrain is a utility designed to analyze code context by tracing HTTP, gRPC, and event dependencies within Git repositories. It is intended for integration with AI coding agents and Model Context Protocol (MCP) environments.",
+        "why": "It provides a structured way to map complex repository relationships for AI-assisted development tasks. The tool supports interoperability with systems like Claude Code and Codex via the MCP standard.",
+        "caution": "As this is a technical repository-based tool, ensure you have the necessary environment dependencies installed and review the repository's documentation for specific configuration requirements before implementation."
+      },
+      "fr": {
+        "title": "repobrain",
+        "meta_description": "Découvrez repobrain, un outil pour cartographier les dépendances de code dans vos dépôts Git pour les agents de codage IA et le protocole MCP.",
+        "summary": "repobrain est un utilitaire conçu pour analyser le contexte du code en traçant les dépendances HTTP, gRPC et événementielles au sein des dépôts Git. Il est destiné à être utilisé avec des agents de codage IA et des environnements compatibles avec le protocole MCP.",
+        "why": "Il offre une méthode structurée pour cartographier les relations complexes au sein des dépôts pour le développement assisté par IA. L'outil prend en charge l'interopérabilité avec des systèmes comme Claude Code et Codex via le standard MCP.",
+        "caution": "S'agissant d'un outil technique basé sur un dépôt, assurez-vous d'avoir installé les dépendances nécessaires et consultez la documentation du projet pour les exigences de configuration spécifiques avant toute mise en œuvre."
+      },
+      "ar": {
+        "title": "repobrain",
+        "meta_description": "اكتشف repobrain، أداة لتعيين تبعيات الكود عبر مستودعات Git لاستخدامها مع وكلاء البرمجة المعتمدين على الذكاء الاصطناعي وبروتوكول MCP.",
+        "summary": "يعتبر repobrain أداة مساعدة مصممة لتحليل سياق الكود من خلال تتبع تبعيات HTTP و gRPC والأحداث داخل مستودعات Git. تم تصميم الأداة للتكامل مع وكلاء البرمجة المعتمدين على الذكاء الاصطناعي وبيئات بروتوكول سياق النموذج (MCP).",
+        "why": "يوفر طريقة منظمة لتعيين العلاقات المعقدة داخل المستودعات لمهام التطوير المدعومة بالذكاء الاصطناعي. تدعم الأداة التوافق مع أنظمة مثل Claude Code و Codex عبر معيار MCP.",
+        "caution": "بما أن هذه الأداة تقنية وتعتمد على المستودعات، تأكد من تثبيت التبعيات اللازمة وراجع وثائق المشروع للحصول على متطلبات الإعداد المحددة قبل البدء في الاستخدام."
+      }
+    }
+  },
+  {
+    "id": "github-1027933455",
+    "slug": "todo-for-ai-todo-for-ai-1027933455",
+    "name": "todo-for-ai",
+    "description": "🤖 A comprehensive task management system specifically designed for AI assistants. Supports project management, task tracking, team collaboration, and seamless AI integration through MCP (Model Context Protocol). Built with modern tech stack including React, Flask, and Docker. Try it now at https://todo4ai.org/",
+    "publisher": "todo-for-ai",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/todo-for-ai/todo-for-ai",
+    "url": "https://github.com/todo-for-ai/todo-for-ai",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/223360974?v=4",
+    "homepage": "https://todo4ai.org/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-16",
+    "kind": "mcp",
+    "stars": 1199,
+    "score": 3.0791812460476247,
+    "copy": {
+      "en": {
+        "title": "todo-for-ai",
+        "meta_description": "Explore todo-for-ai, a task management system built for AI assistants using the Model Context Protocol (MCP) and a React/Flask/Docker stack.",
+        "summary": "todo-for-ai is a task management system designed to integrate with AI assistants via the Model Context Protocol. It provides a framework for project tracking and collaboration using a React, Flask, and Docker architecture.",
+        "why": "The project facilitates task management specifically for AI-driven workflows. It utilizes the Model Context Protocol to enable structured interaction between AI models and task data.",
+        "caution": "This is a technical project requiring manual deployment via Docker; ensure you review the repository documentation for system requirements and configuration before installation."
+      },
+      "fr": {
+        "title": "todo-for-ai",
+        "meta_description": "Découvrez todo-for-ai, un système de gestion de tâches conçu pour les assistants IA via le protocole MCP, utilisant React, Flask et Docker.",
+        "summary": "todo-for-ai est un système de gestion de tâches conçu pour s'intégrer aux assistants IA via le protocole MCP (Model Context Protocol). Il propose une architecture basée sur React, Flask et Docker pour le suivi de projets.",
+        "why": "Ce projet permet d'organiser des tâches spécifiquement pour les flux de travail assistés par IA. Il utilise le protocole MCP pour structurer les échanges entre les modèles d'IA et les données de gestion.",
+        "caution": "Il s'agit d'un projet technique nécessitant un déploiement manuel via Docker ; veuillez consulter la documentation du dépôt pour les prérequis système avant toute installation."
+      },
+      "ar": {
+        "title": "todo-for-ai",
+        "meta_description": "استكشف todo-for-ai، نظام إدارة مهام مصمم لمساعدي الذكاء الاصطناعي عبر بروتوكول MCP، مبني باستخدام React وFlask وDocker.",
+        "summary": "يعد todo-for-ai نظاماً لإدارة المهام مصمماً للتكامل مع مساعدي الذكاء الاصطناعي عبر بروتوكول سياق النموذج (MCP). يوفر النظام هيكلاً لتتبع المشاريع والتعاون باستخدام تقنيات React وFlask وDocker.",
+        "why": "يسهل المشروع إدارة المهام المخصصة لسير عمل الذكاء الاصطناعي. يستخدم بروتوكول MCP لتمكين التفاعل المنظم بين نماذج الذكاء الاصطناعي وبيانات المهام.",
+        "caution": "هذا المشروع تقني ويتطلب تثبيتاً يدوياً عبر Docker؛ يرجى مراجعة وثائق المستودع لمعرفة متطلبات النظام وإعدادات التكوين قبل البدء في الاستخدام."
+      }
+    }
+  },
+  {
+    "id": "github-992799823",
+    "slug": "agentic-community-mcp-gateway-registry-992799823",
+    "name": "mcp-gateway-registry",
+    "description": "Enterprise-ready MCP Gateway & Registry that centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and unified access for both autonomous AI agents and AI coding assistants. Transform scattered MCP server chaos into governed, auditable tool access with Keycloak/Entra integration.",
+    "publisher": "agentic-community",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/agentic-community/mcp-gateway-registry",
+    "url": "https://github.com/agentic-community/mcp-gateway-registry",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/207105784?v=4",
+    "homepage": "https://agentic-community.github.io/mcp-gateway-registry/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-16",
+    "kind": "mcp",
+    "stars": 1097,
+    "score": 3.040602340114073,
+    "copy": {
+      "en": {
+        "title": "mcp-gateway-registry",
+        "meta_description": "A centralized gateway and registry for managing Model Context Protocol (MCP) tools with OAuth authentication and audit capabilities for AI agents.",
+        "summary": "The mcp-gateway-registry provides a centralized infrastructure for managing and governing Model Context Protocol tools within enterprise environments. It facilitates secure access for AI agents and coding assistants through integrated OAuth authentication.",
+        "why": "It enables organizations to consolidate disparate MCP servers into a single, auditable registry. The platform supports integration with identity providers like Keycloak and Entra to streamline secure tool discovery.",
+        "caution": "This is a technical infrastructure project requiring self-hosting and configuration; ensure your environment meets specific security and dependency requirements before deployment."
+      },
+      "fr": {
+        "title": "mcp-gateway-registry",
+        "meta_description": "Une passerelle et un registre centralisés pour gérer les outils MCP avec authentification OAuth et audit pour les agents IA.",
+        "summary": "Le mcp-gateway-registry offre une infrastructure centralisée pour gérer et gouverner les outils du protocole MCP dans les environnements d'entreprise. Il facilite l'accès sécurisé pour les agents IA et les assistants de codage via une authentification OAuth intégrée.",
+        "why": "Il permet aux organisations de consolider des serveurs MCP disparates en un registre unique et auditable. La plateforme prend en charge l'intégration avec des fournisseurs d'identité tels que Keycloak et Entra pour simplifier la découverte sécurisée des outils.",
+        "caution": "Il s'agit d'un projet d'infrastructure technique nécessitant un auto-hébergement et une configuration spécifique ; assurez-vous que votre environnement répond aux exigences de sécurité et de dépendances avant le déploiement."
+      },
+      "ar": {
+        "title": "mcp-gateway-registry",
+        "meta_description": "بوابة وسجل مركزي لإدارة أدوات بروتوكول سياق النموذج (MCP) مع مصادقة OAuth وقدرات التدقيق لوكلاء الذكاء الاصطناعي.",
+        "summary": "يوفر mcp-gateway-registry بنية تحتية مركزية لإدارة وحوكمة أدوات بروتوكول سياق النموذج (MCP) داخل بيئات المؤسسات. يسهل النظام الوصول الآمن لوكلاء الذكاء الاصطناعي ومساعدي البرمجة من خلال مصادقة OAuth المتكاملة.",
+        "why": "يسمح للمؤسسات بدمج خوادم MCP المتفرقة في سجل واحد قابل للتدقيق. يدعم النظام التكامل مع موفري الهوية مثل Keycloak و Entra لتبسيط اكتشاف الأدوات بشكل آمن.",
+        "caution": "هذا المشروع عبارة عن بنية تحتية تقنية تتطلب استضافة ذاتية وإعدادات مخصصة؛ تأكد من أن بيئتك تلبي متطلبات الأمان والاعتمادات البرمجية المحددة قبل البدء في النشر."
+      }
+    }
+  },
+  {
+    "id": "github-759950998",
+    "slug": "buoy-gg-buoy-759950998",
+    "name": "buoy",
+    "description": "Devtools that live in your React Native app. And answer to your agent. 25+ tools · desktop dashboard · MCP server for AI agents",
+    "publisher": "Buoy-gg",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/Buoy-gg/buoy",
+    "url": "https://github.com/Buoy-gg/buoy",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/249623048?v=4",
+    "homepage": "https://buoy.gg",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-16",
+    "kind": "mcp",
+    "stars": 697,
+    "score": 2.843855422623161,
+    "copy": {
+      "en": {
+        "title": "Buoy",
+        "meta_description": "Buoy provides devtools for React Native applications, featuring a desktop dashboard and an MCP server for AI agent integration.",
+        "summary": "Buoy is a development toolset designed to integrate directly into React Native applications. It provides a desktop dashboard and an MCP server interface to facilitate interaction with AI agents.",
+        "why": "It offers a centralized way to manage over 25 development tools within a React Native environment. The inclusion of an MCP server allows for programmatic access to app data by AI agents.",
+        "caution": "This is a developer-focused utility requiring manual integration into your codebase; ensure you review the repository documentation for compatibility and security implications regarding agent access."
+      },
+      "fr": {
+        "title": "Buoy",
+        "meta_description": "Buoy propose des outils de développement pour React Native, incluant un tableau de bord et un serveur MCP pour les agents IA.",
+        "summary": "Buoy est une suite d'outils de développement conçue pour s'intégrer directement dans les applications React Native. Elle fournit un tableau de bord sur ordinateur et une interface serveur MCP pour interagir avec des agents IA.",
+        "why": "Il permet de centraliser plus de 25 outils de développement au sein d'un environnement React Native. L'intégration d'un serveur MCP facilite l'accès aux données de l'application par des agents automatisés.",
+        "caution": "Il s'agit d'un utilitaire destiné aux développeurs nécessitant une intégration manuelle ; veuillez consulter la documentation pour vérifier la compatibilité et les risques de sécurité liés à l'accès par des agents."
+      },
+      "ar": {
+        "title": "Buoy",
+        "meta_description": "يوفر Buoy أدوات تطوير لتطبيقات React Native، مع لوحة تحكم وخادم MCP لربط وكلاء الذكاء الاصطناعي.",
+        "summary": "Buoy هي مجموعة أدوات تطوير مصممة للاندماج مباشرة داخل تطبيقات React Native. توفر الأداة لوحة تحكم سطح مكتب وخادم MCP لتسهيل التفاعل مع وكلاء الذكاء الاصطناعي.",
+        "why": "توفر الأداة طريقة مركزية لإدارة أكثر من 25 أداة تطوير ضمن بيئة React Native. يتيح خادم MCP المدمج إمكانية وصول وكلاء الذكاء الاصطناعي إلى بيانات التطبيق برمجياً.",
+        "caution": "هذه الأداة مخصصة للمطورين وتتطلب تكاملاً يدوياً في الكود المصدري؛ يرجى مراجعة التوثيق التقني للتأكد من التوافق وفهم الآثار الأمنية المترتبة على منح صلاحيات الوصول للوكلاء."
+      }
+    }
+  },
+  {
+    "id": "github-1178373327",
+    "slug": "nkarasiak-qgis-mcp-1178373327",
+    "name": "qgis-mcp",
+    "description": "Connect QGIS to AI agent through the Model Context Protocol (MCP)",
+    "publisher": "nkarasiak",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/nkarasiak/qgis-mcp",
+    "url": "https://github.com/nkarasiak/qgis-mcp",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/12277252?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-16",
+    "kind": "mcp",
+    "stars": 500,
+    "score": 2.699837725867246,
+    "copy": {
+      "en": {
+        "title": "qgis-mcp",
+        "meta_description": "Connect QGIS to AI agents using the Model Context Protocol. Explore this open-source integration tool for geospatial data workflows.",
+        "summary": "qgis-mcp is an open-source project designed to link the QGIS desktop application with AI agents via the Model Context Protocol. It facilitates data interaction between geospatial software and AI-driven workflows.",
+        "why": "This tool enables developers to expose QGIS functionality to AI agents for automated geospatial analysis. It serves as a bridge for users looking to integrate Model Context Protocol standards into their mapping projects.",
+        "caution": "This is a technical GitHub project requiring manual configuration and local environment setup; ensure you review the source code and dependencies before installation."
+      },
+      "fr": {
+        "title": "qgis-mcp",
+        "meta_description": "Connectez QGIS aux agents IA via le protocole MCP. Découvrez cet outil open-source pour vos flux de travail de données géospatiales.",
+        "summary": "qgis-mcp est un projet open-source conçu pour relier l'application de bureau QGIS aux agents d'IA via le protocole MCP (Model Context Protocol). Il facilite l'interaction des données entre les logiciels géospatiaux et les flux de travail assistés par IA.",
+        "why": "Cet outil permet aux développeurs d'exposer les fonctionnalités de QGIS aux agents IA pour l'analyse géospatiale automatisée. Il sert de passerelle pour les utilisateurs souhaitant intégrer les normes MCP dans leurs projets de cartographie.",
+        "caution": "Il s'agit d'un projet technique hébergé sur GitHub nécessitant une configuration manuelle ; veuillez examiner le code source et les dépendances avant toute installation."
+      },
+      "ar": {
+        "title": "qgis-mcp",
+        "meta_description": "اربط برنامج QGIS بوكلاء الذكاء الاصطناعي عبر بروتوكول MCP. استكشف هذه الأداة مفتوحة المصدر لسير عمل البيانات الجغرافية المكانية.",
+        "summary": "مشروع qgis-mcp هو أداة مفتوحة المصدر مصممة لربط تطبيق QGIS المكتبي بوكلاء الذكاء الاصطناعي عبر بروتوكول سياق النموذج (MCP). يسهل المشروع التفاعل بين البرمجيات الجغرافية المكانية وسير العمل المعتمد على الذكاء الاصطناعي.",
+        "why": "تتيح هذه الأداة للمطورين ربط وظائف QGIS بوكلاء الذكاء الاصطناعي لإجراء تحليلات جغرافية مكانية مؤتمتة. تعمل الأداة كجسر للمستخدمين الذين يتطلعون إلى دمج معايير MCP في مشاريع الخرائط الخاصة بهم.",
+        "caution": "هذا المشروع تقني ومتاح عبر GitHub ويتطلب إعداداً يدوياً للبيئة المحلية؛ يرجى مراجعة الكود المصدري والاعتمادات البرمجية قبل البدء في التثبيت."
+      }
+    }
+  },
+  {
+    "id": "github-1490733056",
+    "slug": "hyunseob-droidpod-1490733056",
+    "name": "droidpod",
+    "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+    "publisher": "HyunSeob",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/HyunSeob/droidpod",
+    "url": "https://github.com/HyunSeob/droidpod",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/6940487?v=4",
+    "homepage": "https://hyunseob.github.io/droidpod/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-16",
+    "kind": "mcp",
+    "stars": 390,
+    "score": 2.5921767573958667,
+    "copy": {
+      "en": {
+        "title": "droidpod",
+        "meta_description": "droidpod is an open-source project designed to interface Android devices as Model Context Protocol (MCP) servers for AI agents.",
+        "summary": "droidpod is a GitHub-hosted project that aims to enable Android devices to function as remote MCP servers. It is designed to operate directly on the mobile device without requiring a PC or root access.",
+        "why": "This tool provides a bridge for AI agents to interact with mobile hardware via the Model Context Protocol. It simplifies the integration process by allowing the device to act as a server node.",
+        "caution": "As this is a GitHub-hosted project, users must manually manage installation and security configurations. Ensure you understand the permissions required for MCP server access and verify compatibility with your specific Android version before deployment."
+      },
+      "fr": {
+        "title": "droidpod",
+        "meta_description": "droidpod est un projet open-source permettant d'utiliser des appareils Android comme serveurs MCP pour des agents d'IA.",
+        "summary": "droidpod est un projet disponible sur GitHub conçu pour transformer un appareil Android en serveur MCP distant. Il fonctionne directement sur le terminal mobile sans nécessiter de PC ni d'accès root.",
+        "why": "Cet outil facilite l'interaction entre les agents d'IA et le matériel mobile via le protocole MCP. Il permet une intégration directe en faisant du téléphone un nœud de serveur autonome.",
+        "caution": "Étant donné qu'il s'agit d'un projet GitHub, l'installation et la configuration sont manuelles. Vérifiez les autorisations nécessaires et la compatibilité avec votre version d'Android avant toute utilisation."
+      },
+      "ar": {
+        "title": "droidpod",
+        "meta_description": "مشروع مفتوح المصدر يهدف إلى تحويل أجهزة أندرويد إلى خوادم بروتوكول سياق النموذج (MCP) لوكلاء الذكاء الاصطناعي.",
+        "summary": "يعد droidpod مشروعاً مستضافاً على GitHub يهدف إلى تمكين أجهزة أندرويد من العمل كخوادم MCP عن بُعد. تم تصميم الأداة لتعمل مباشرة على الجهاز المحمول دون الحاجة إلى جهاز كمبيوتر أو صلاحيات الجذر.",
+        "why": "توفر هذه الأداة جسراً لوكلاء الذكاء الاصطناعي للتفاعل مع أجهزة الهاتف عبر بروتوكول MCP. كما أنها تبسط عملية التكامل من خلال السماح للجهاز بالعمل كعقدة خادم.",
+        "caution": "بما أن هذا المشروع مستضاف على GitHub، يجب على المستخدمين إدارة التثبيت وتكوينات الأمان يدوياً. تأكد من فهم الأذونات المطلوبة للوصول إلى خادم MCP وتحقق من التوافق مع إصدار أندرويد الخاص بك قبل البدء."
+      }
+    }
+  },
+  {
+    "id": "github-1472255682",
+    "slug": "lifan-builds-poe2brain-1472255682",
+    "name": "poe2brain",
+    "description": "Agent-native Path of Exile 2 (1.0) intelligence engine & live web workbench: headless LuaJIT PoB2 dewatering, 353 sleeper builds, Trade2 upgrades, crafting EV & 2AM filters (45 CLI+MCP tools, GPL-3.0)",
+    "publisher": "lifan-builds",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/lifan-builds/poe2brain",
+    "url": "https://github.com/lifan-builds/poe2brain",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/10275582?v=4",
+    "homepage": "https://poe2brain.clifan.com/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-16",
+    "kind": "mcp",
+    "stars": 340,
+    "score": 2.5327543789924976,
+    "copy": {
+      "en": {
+        "title": "poe2brain",
+        "meta_description": "Explore poe2brain, an open-source intelligence engine and workbench for Path of Exile 2 featuring CLI and MCP tools for build analysis.",
+        "summary": "poe2brain is an open-source intelligence engine designed for Path of Exile 2, providing a live web workbench and a suite of CLI tools. It includes various utilities for build management and crafting filters under a GPL-3.0 license.",
+        "why": "The project offers specialized tools for Path of Exile 2 players looking to integrate build analysis into their workflow. It provides a structured environment for managing complex game data through its headless LuaJIT and MCP-compatible interface.",
+        "caution": "This is a technical project requiring manual setup via GitHub; users should be comfortable with command-line interfaces and verify system compatibility before installation."
+      },
+      "fr": {
+        "title": "poe2brain",
+        "meta_description": "Découvrez poe2brain, un moteur d'intelligence open-source pour Path of Exile 2 incluant des outils CLI et MCP pour l'analyse de builds.",
+        "summary": "poe2brain est un moteur d'intelligence open-source conçu pour Path of Exile 2, offrant un atelier web et une suite d'outils en ligne de commande. Il propose diverses utilités pour la gestion de builds et le filtrage sous licence GPL-3.0.",
+        "why": "Ce projet fournit des outils spécialisés pour les joueurs de Path of Exile 2 souhaitant intégrer l'analyse de données à leur flux de travail. Il offre un environnement structuré pour manipuler les données du jeu via une interface compatible MCP.",
+        "caution": "Il s'agit d'un projet technique nécessitant une installation manuelle via GitHub ; assurez-vous d'être à l'aise avec les interfaces en ligne de commande et vérifiez la compatibilité système."
+      },
+      "ar": {
+        "title": "poe2brain",
+        "meta_description": "اكتشف poe2brain، محرك ذكاء مفتوح المصدر للعبة Path of Exile 2 يتضمن أدوات CLI و MCP لتحليل البناء.",
+        "summary": "يعد poe2brain محرك ذكاء مفتوح المصدر مصمم للعبة Path of Exile 2، ويوفر بيئة عمل ويب ومجموعة من أدوات سطر الأوامر. يتضمن المشروع أدوات متنوعة لإدارة البناء وتصفية البيانات بموجب ترخيص GPL-3.0.",
+        "why": "يوفر المشروع أدوات متخصصة للاعبي Path of Exile 2 الذين يتطلعون إلى دمج تحليل البيانات في سير عملهم. كما يوفر بيئة منظمة لمعالجة بيانات اللعبة المعقدة من خلال واجهة متوافقة مع MCP.",
+        "caution": "هذا المشروع تقني ويتطلب إعداداً يدوياً عبر GitHub؛ يجب على المستخدمين التأكد من إلمامهم بواجهات سطر الأوامر والتحقق من توافق النظام قبل البدء في التثبيت."
+      }
+    }
+  },
+  {
+    "id": "github-1150296802",
+    "slug": "dicklesworthstone-mcp-agent-mail-rust-1150296802",
+    "name": "mcp_agent_mail_rust",
+    "description": "Rust MCP server for coordinating AI coding agents: messaging, inboxes and threads, advisory file locks, a Git-backed archive with SQLite indexing, a TUI, a web UI, and an agent-first robot CLI.",
+    "publisher": "Dicklesworthstone",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/Dicklesworthstone/mcp_agent_mail_rust",
+    "url": "https://github.com/Dicklesworthstone/mcp_agent_mail_rust",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/35050222?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-16",
+    "kind": "mcp",
+    "stars": 322,
+    "score": 2.509202522331103,
+    "copy": {
+      "en": {
+        "title": "mcp_agent_mail_rust",
+        "meta_description": "A Rust-based MCP server for managing AI coding agent communications, file locking, and Git-backed storage with SQLite indexing.",
+        "summary": "mcp_agent_mail_rust is a server implementation designed to facilitate communication and task coordination for AI coding agents. It provides tools for managing inboxes, threads, and file-based state synchronization.",
+        "why": "The project integrates a Git-backed archive with SQLite indexing to maintain a structured history of agent interactions. It includes multiple interface options, such as a terminal user interface and a web-based dashboard, to assist in monitoring agent activities.",
+        "caution": "This is a technical server-side tool requiring manual configuration and Rust environment setup; users should review the repository for specific system dependencies and potential security implications of agent-based file access."
+      },
+      "fr": {
+        "title": "mcp_agent_mail_rust",
+        "meta_description": "Serveur MCP en Rust pour la coordination d'agents de codage IA, incluant la gestion des messages, le verrouillage de fichiers et l'indexation SQLite.",
+        "summary": "mcp_agent_mail_rust est une implémentation de serveur conçue pour faciliter la communication et la coordination entre les agents de codage IA. Il propose des outils pour gérer les boîtes de réception, les fils de discussion et la synchronisation des états basés sur des fichiers.",
+        "why": "Le projet intègre une archive basée sur Git avec une indexation SQLite pour maintenir un historique structuré des interactions des agents. Il inclut plusieurs options d'interface, telles qu'une interface en ligne de commande et un tableau de bord web, pour aider au suivi des activités.",
+        "caution": "Il s'agit d'un outil technique côté serveur nécessitant une configuration manuelle et un environnement Rust ; les utilisateurs doivent consulter le dépôt pour les dépendances système spécifiques et les implications de sécurité liées à l'accès aux fichiers par les agents."
+      },
+      "ar": {
+        "title": "mcp_agent_mail_rust",
+        "meta_description": "خادم MCP مبني بلغة Rust لتنسيق وكلاء البرمجة بالذكاء الاصطناعي، مع ميزات إدارة الرسائل وأرشفة Git وفهرسة SQLite.",
+        "summary": "يعد mcp_agent_mail_rust خادماً مصمماً لتسهيل التواصل وتنسيق المهام لوكلاء البرمجة المعتمدين على الذكاء الاصطناعي. يوفر أدوات لإدارة صناديق الوارد والمحادثات ومزامنة الحالة القائمة على الملفات.",
+        "why": "يدمج المشروع أرشيفاً مدعوماً بـ Git مع فهرسة SQLite للحفاظ على سجل منظم لتفاعلات الوكلاء. كما يتضمن خيارات واجهة متعددة، مثل واجهة سطر الأوامر وواجهة ويب، للمساعدة في مراقبة أنشطة الوكلاء.",
+        "caution": "هذه أداة تقنية من جانب الخادم تتطلب إعداداً يدوياً وبيئة Rust؛ يجب على المستخدمين مراجعة المستودع لمعرفة متطلبات النظام المحددة والآثار الأمنية المحتملة لوصول الوكلاء إلى الملفات."
+      }
+    }
   }
 ]
