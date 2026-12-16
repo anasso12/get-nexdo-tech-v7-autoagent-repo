@@ -2380,7 +2380,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.calligra.karbon.svg",
-      "source_readme": "Karbon is a vector drawing application with a user interface that is easy to use, highly customizable and extensible.\nThat makes Karbon a great application for users starting to explore the world of vector graphics as well as for artists\nwanting to create breathtaking vector art. The most significant changes are that Calligra has been fully transitioned to Qt6 and KF6, along with a major overhaul of its user interface. Karbon didn’t received much change outside of the one affecting the whole platform."
+      "source_readme": "Karbon is a vector drawing application with a user interface that is easy to use, highly customizable and extensible.\nThat makes Karbon a great application for users starting to explore the world of vector graphics as well as for artists\nwanting to create breathtaking vector art. The most significant changes are that Calligra has been fully transitioned to Qt6 and KF6, along with a major overhaul of its user interface. Karbon didn’t received much change outside of the one affecting the whole platform.",
+      "copy": {
+        "en": {
+          "title": "Karbon Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Karbon, a vector drawing application for desktop. Read verified use cases, platform details, and official installation steps.",
+          "keyword": "Karbon vector drawing application",
+          "summary": "Karbon is a desktop vector drawing application featuring a user interface that is easy to use, highly customizable, and extensible. It is designed to assist users exploring vector graphics and artists creating vector art. The software has been transitioned to Qt6 and KF6 alongside platform-wide interface updates.",
+          "benefits": "Provides an extensible and customizable workspace suitable for both beginners and experienced artists. Fully integrates with updated Qt6 and KF6 platform frameworks.",
+          "install": "Visit the official KDE applications catalog at https://apps.kde.org/calligra.karbon/ to access download options. Follow the repository instructions provided on the official release page to install the software.",
+          "limitations": "Specific device compatibility details, hardware benchmarks, and pricing information are not provided in the official documentation."
+        },
+        "fr": {
+          "title": "Télécharger Karbon : Guide du logiciel | NEXDO",
+          "meta_description": "Téléchargez Karbon, une application de dessin vectoriel. Consultez les cas d'usage, les détails de la plateforme et l'installation officielle.",
+          "keyword": "Karbon application dessin vectoriel",
+          "summary": "Karbon est une application de bureau de dessin vectoriel dotée d'une interface utilisateur facile à utiliser, hautement personnalisable et extensible. Elle s'adresse aux utilisateurs débutant dans les graphiques vectoriels ainsi qu'aux artistes. Le logiciel a été mis à jour vers Qt6 et KF6 avec une refonte de l'interface.",
+          "benefits": "Offre un espace de travail personnalisable adapté aux débutants comme aux artistes. Intègre les cadres de travail mis à jour Qt6 et KF6.",
+          "install": "Visitez le catalogue officiel des applications KDE sur https://apps.kde.org/calligra.karbon/ pour accéder aux options de téléchargement. Suivez les instructions du dépôt fournies sur la page officielle pour installer le logiciel.",
+          "limitations": "Les détails de compatibilité matérielle et les informations de licence spécifiques ne sont pas fournis dans la documentation."
+        },
+        "ar": {
+          "title": "تحميل برنامج Karbon ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Karbon، تطبيق الرسم المتجه لسطح المكتب. اقرأ حالات الاستخدام والبيانات الرسمية وخطوات التثبيت من المصدر.",
+          "keyword": "تطبيق الرسم Karbon",
+          "summary": "كاربون هو تطبيق رسم متجه لسطح المكتب واجهة مستخدَم فيه تتميز بالسهولة وقابلية التخصيص والتوسع العالية. تم تصميمه لمساعدة المبتدئين والفنانين على إنشاء رسومات متجهة. انتقل التطبيق بالكامل إلى إطار عمل Qt6 و KF6 مع تحديثات الواجهة الشاملة.",
+          "benefits": "يوفر بيئة عمل قابلة للتخصيص ومناسبة للمبتدئين والفنانين على حد سواء. يتوافق مع إطارات العمل المحدثة Qt6 و KF6.",
+          "install": "تفضل بزيارة كتالوج تطبيقات KDE الرسمي على الرابط https://apps.kde.org/calligra.karbon/ للوصول إلى خيارات التنزيل. اتبع إرشادات المستودع المقدمة على الصفحة الرسمية لتثبيت البرمجية.",
+          "limitations": "تفاصيل توافق الأجهزة المحددة ومعلومات الترخيص الدقيقة غير متوفرة في المصادر الرسمية."
+        }
+      }
     },
     {
       "id": "kde:kexi-3.3",
@@ -3236,7 +3265,8 @@
     "qmlkonsole",
     "calligra",
     "calligra-stage",
-    "calligra-words"
+    "calligra-words",
+    "calligra-karbon"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -3330,7 +3360,8 @@
     "qmlkonsole": 1,
     "calligra": 1,
     "calligra-stage": 1,
-    "calligra-words": 1
+    "calligra-words": 1,
+    "calligra-karbon": 1
   },
   "target_per_category": 10,
   "available_by_category": {
