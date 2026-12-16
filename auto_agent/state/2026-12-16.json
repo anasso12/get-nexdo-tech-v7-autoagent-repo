@@ -2600,7 +2600,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.kontact.svg",
-      "source_readme": "Handle your email, calendar, contacts and other personal data with Kontact. Kontact groups everything together in one place and helps you manage your communications, organize your day and work with your colleagues. Kontact unifies several personal information management applications into a single window to give you the best possible experience and boost your productivity. With Kontact you can use all the tools of our powerful suite in one place. Unlike proprietary web applications we value your privacy and support open standards, which is why Kontact gives you full control over your data. You can of course also access your data offline if you want to. Kontact consists of several well-integrated components: Kontact nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch."
+      "source_readme": "Handle your email, calendar, contacts and other personal data with Kontact. Kontact groups everything together in one place and helps you manage your communications, organize your day and work with your colleagues. Kontact unifies several personal information management applications into a single window to give you the best possible experience and boost your productivity. With Kontact you can use all the tools of our powerful suite in one place. Unlike proprietary web applications we value your privacy and support open standards, which is why Kontact gives you full control over your data. You can of course also access your data offline if you want to. Kontact consists of several well-integrated components: Kontact nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch.",
+      "copy": {
+        "en": {
+          "title": "Kontact Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Kontact to manage email, calendars, and contacts in one place. Read the desktop guide for open standards and offline data control.",
+          "keyword": "Kontact desktop download",
+          "summary": "Kontact is a KDE desktop application designed to handle email, calendars, contacts, and other personal data within a single window. It groups multiple personal information management tools together to help you manage communications, organize your schedule, and collaborate with colleagues. The software supports open standards and provides full control over your data with offline access capabilities.",
+          "benefits": "Unifies multiple personal information management tools into a single workspace for streamlined organization. Offers full control over your data with support for open standards and offline access.",
+          "install": "Download the software from the verified KDE application catalog or repository URL. Nightly installers for testing purposes are also available from the official KDE CDN.",
+          "limitations": "Nightly installer versions from the KDE CDN are intended strictly for testing purposes. Release date details and specific hardware compatibility benchmarks are not provided in the source."
+        },
+        "fr": {
+          "title": "Télécharger Kontact et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Kontact pour gérer e-mails, calendriers et contacts. Consultez le guide pour les standards ouverts et le contrôle des données.",
+          "keyword": "télécharger Kontact bureau",
+          "summary": "Kontact est une application de bureau KDE conçue pour gérer vos e-mails, calendriers, contacts et autres données personnelles dans une seule fenêtre. Cet outil regroupe plusieurs applications de gestion d'informations personnelles pour faciliter vos communications et l'organisation quotidienne. Le logiciel prend en charge les standards ouverts et permet un accès hors ligne à vos données.",
+          "benefits": "Rassemble plusieurs outils de gestion d'informations personnelles au sein d'une interface unique. Garantit le contrôle total de vos données personnelles grâce aux standards ouverts et à la prise en charge hors ligne.",
+          "install": "Téléchargez l'application depuis le catalogue officiel ou le dépôt KDE vérifié. Des installeurs nocturnes pour les tests sont également disponibles sur le CDN officiel de KDE.",
+          "limitations": "Les versions nocturnes issues du CDN KDE sont exclusivement destinées aux phases de test. Les détails sur la date de dernière version et la compatibilité matérielle ne sont pas spécifiés."
+        },
+        "ar": {
+          "title": "تحميل برنامج Kontact ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتحميل برنامج Kontact لإدارة البريد الإلكتروني والتقويمات وجهات الاتصال في مكان واحد. اقرأ دليل سطح المكتب للتعرف على معايير الأمان والتحكم بالبيانات.",
+          "keyword": "تحميل Kontact للكمبيوتر",
+          "summary": "كونتاكت هو تطبيق لسطح المكتب من كيدي مصمم لمعالجة البريد الإلكتروني والتقويمات وجهات الاتصال والبيانات الشخصية الأخرى داخل نافذة واحدة. يجمع التطبيق أدوات إدارة المعلومات الشخصية معًا لمساعدتك في تنظيم الاتصالات ويومك العملي. يدعم البرنامج المعايير المفتوحة ويمنحك تحكمًا كاملاً في بياناتك مع إمكانية الوصول إليها دون اتصال بالإنترنت.",
+          "benefits": "يوحد أدوات إدارة المعلومات الشخصية المتعددة في واجهة واحدة لتسهيل التنظيم. يوفر تحكمًا كاملاً في البيانات مع دعم المعايير المفتوحة وإمكانية الاستخدام دون اتصال.",
+          "install": "قم بتحميل البرنامج من مستودع تطبيقات كيدي الرسمي أو كتالوج التطبيقات التحقق منه. تتوفر أيضًا مثبتات ليلية لأغراض الاختبار من شبكة توزيع محتوى كيدي الرسمية.",
+          "limitations": "تخضع إصدارات التثبيت الليلية على شبكة كيدي لأغراض الاختبار فقط. لم يتم توفير تفاصيل حول تاريخ الإصدار الأخير أو متطلبات توافق الجهاز في المصدر."
+        }
+      }
     },
     {
       "id": "kde:lokalize",
@@ -3296,7 +3325,8 @@
     "calligra-stage",
     "calligra-words",
     "calligra-karbon",
-    "kexi-3-3"
+    "kexi-3-3",
+    "kontact"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -3392,7 +3422,8 @@
     "calligra-stage": 1,
     "calligra-words": 1,
     "calligra-karbon": 1,
-    "kexi-3-3": 1
+    "kexi-3-3": 1,
+    "kontact": 1
   },
   "target_per_category": 10,
   "available_by_category": {
