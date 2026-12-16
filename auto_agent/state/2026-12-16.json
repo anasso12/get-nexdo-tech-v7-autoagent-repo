@@ -1795,7 +1795,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.krename.svg",
-      "source_readme": "KRename nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/krename-nightly/org.kde.krename.flatpakref"
+      "source_readme": "KRename nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/krename-nightly/org.kde.krename.flatpakref",
+      "copy": {
+        "en": {
+          "title": "KRename Download & Desktop Guide | NEXDO",
+          "meta_description": "Download KRename for desktop using official KDE CDN sources and flatpak. Review installation steps, open-source license details, and testing notes.",
+          "keyword": "KRename desktop download",
+          "summary": "KRename is an open-source KDE desktop application distributed under the GPL-2.0-or-later license. Nightly installers are accessible via the KDE CDN for users interested in testing and contributing to the development branch.",
+          "benefits": "Provides access to the latest development branch builds directly from the official repository. Enables user involvement in testing and improving upcoming software iterations.",
+          "install": "Download the flatpakref file from the official source and open it with your software center. Alternatively, run the flatpak install terminal command provided by the publisher.",
+          "limitations": "Nightly installers are intended strictly for testing purposes and may lack stability. No stable release assets or additional device compatibility details are provided in the source."
+        },
+        "fr": {
+          "title": "KRename : Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez KRename sur bureau via le CDN KDE et Flatpak. Consultez les instructions d'installation, la licence et les notes de test.",
+          "keyword": "télécharger KRename bureau",
+          "summary": "KRename est une application de bureau KDE open-source publiée sous licence GPL-2.0-or-later. Des installateurs nocturnes sont accessibles via le CDN de KDE pour les utilisateurs souhaitant tester la branche de développement.",
+          "benefits": "Permet d'obtenir les derniers builds de la branche de développement directement depuis le dépôt officiel. Offre la possibilité de participer aux tests et d'aider à l'amélioration du logiciel.",
+          "install": "Téléchargez le fichier flatpakref depuis la source officielle et ouvrez-le avec votre logithèque. Vous pouvez également exécuter la commande d'installation flatpak dans un terminal.",
+          "limitations": "Les installateurs nocturnes sont destinés exclusivement aux tests et peuvent manquer de stabilité. Aucun détail sur les versions stables ou la compatibilité matérielle n'est fourni."
+        },
+        "ar": {
+          "title": "تحميل برنامج KRename ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل KRename لسطح المكتب باستخدام مصادر KDE CDN الرسمية و Flatpak. مراجعة خطوات التثبيت وتفاصيل الترخيص.",
+          "keyword": "تنزيل برنامج KRename سطح المكتب",
+          "summary": "برنامج KRename هو تطبيق سطح مكتب لبيئة كدي مفتوح المصدر مرخص بموجب رخصة GPL-2.0-or-later. تتتوفر مثبتات ليلية عبر شبكة توزيع المحتوى الخاصة بـ KDE للمستخدمين المهتمين بالأغراض الاختبارية.",
+          "benefits": "يوفر إمكانية الوصول إلى أحدث إصدارات فرع التطوير مباشرة من المستودع الرسمي. يتيح للمستخدمين المشاركة في اختبار وتحسين تكرارات البرمجيات القادمة.",
+          "install": "قم بتنزيل ملف flatpakref من المصدر الرسمي وافتحه باستخدام مركز البرمجيات الخاص بك. بدلاً من ذلك، قم بتنفيذ أمر تثبيت flatpak في سطر الأوامر.",
+          "limitations": "المثبتات الليلية مخصصة لأغراض الاختبار حصرياً وقد تكون عرضة لعدم الاستقرار. لا توجد تفاصيل إضافية حول توافق الأجهزة أو الإصدارات المستقرة في المصدر."
+        }
+      }
     },
     {
       "id": "kde:dolphin",
@@ -2966,7 +2995,8 @@
     "francis",
     "karp",
     "kfind",
-    "kitinerary-extractor"
+    "kitinerary-extractor",
+    "krename"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -3051,7 +3081,8 @@
     "francis": 1,
     "karp": 1,
     "kfind": 1,
-    "kitinerary-extractor": 1
+    "kitinerary-extractor": 1,
+    "krename": 1
   },
   "target_per_category": 10,
   "available_by_category": {
