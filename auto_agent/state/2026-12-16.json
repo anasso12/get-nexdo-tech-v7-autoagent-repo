@@ -13,7 +13,7 @@
       "description": "Coding agent that runs in your terminal",
       "stars": 138793,
       "last_release": "2026-12-15T22:13:51Z",
-      "last_push": "2026-12-16T18:52:15Z",
+      "last_push": "2026-12-16T18:52:57Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -695,7 +695,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 1978,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-16T18:44:26Z",
+      "last_push": "2026-12-16T18:56:08Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -915,7 +915,7 @@
       "description": "Open Source Client For Check Point VPN Tunnels",
       "stars": 562,
       "last_release": "2026-12-10T20:55:45Z",
-      "last_push": "2026-12-16T18:46:16Z",
+      "last_push": "2026-12-16T18:54:24Z",
       "license": "AGPL-3.0",
       "assets": [
         "snx-rs-6.7.2-x64.msi",
@@ -1104,7 +1104,7 @@
       "description": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
       "stars": 20107,
       "last_release": "2026-11-15T18:37:58Z",
-      "last_push": "2026-12-16T03:17:59Z",
+      "last_push": "2026-12-16T18:50:40Z",
       "license": "MPL-2.0",
       "assets": [
         "activitywatch-linux-x86_64-manylinux_2_28.AppImage",
@@ -1325,7 +1325,7 @@
         "swift"
       ],
       "category": "Developer",
-      "score": 51.998,
+      "score": 50.798,
       "trends": [],
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
@@ -3359,7 +3359,7 @@
       "description": "Open-Source Software factory for Open Models",
       "stars": 957,
       "last_release": "2026-12-12T03:40:44Z",
-      "last_push": "2026-12-16T18:11:23Z",
+      "last_push": "2026-12-16T18:53:56Z",
       "license": "Apache-2.0",
       "assets": [
         "codeaf-windows-amd64.exe",
@@ -4289,6 +4289,56 @@
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
       "default_branch": "master"
+    },
+    {
+      "id": "ovis-sh/ovis",
+      "slug": "ovis",
+      "name": "ovis",
+      "description": "Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex and other agents running on your computer, and answer them with a tap.",
+      "stars": 2423,
+      "last_release": "2026-12-16T10:23:31Z",
+      "last_push": "2026-12-16T18:56:06Z",
+      "license": "MIT",
+      "assets": [
+        "ovis-launcher-windows-x64.exe",
+        "Ovis-linux-arm64.AppImage",
+        "Ovis-linux-arm64.deb",
+        "Ovis-linux-x64.AppImage",
+        "Ovis-linux-x64.deb",
+        "Ovis-mac-arm64.dmg",
+        "Ovis-mac-x64.dmg",
+        "ovis-server-windows-x64.exe"
+      ],
+      "repo_url": "https://github.com/ovis-sh/ovis",
+      "release_url": "https://github.com/ovis-sh/ovis/releases/tag/v0.5.17",
+      "topics": [
+        "agentic-coding",
+        "ai-agents",
+        "bun",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "herdr",
+        "herdr-plugin",
+        "mobile",
+        "opencode",
+        "ovis",
+        "push-notifications",
+        "pwa",
+        "react",
+        "remote-access",
+        "self-hosted",
+        "tailscale",
+        "terminal",
+        "web-terminal",
+        "xterm"
+      ],
+      "category": "Developer",
+      "score": 79.112,
+      "trends": [],
+      "selected_date": "2026-12-16",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -4431,6 +4481,6 @@
     "Productivity": 12,
     "Creative": 27,
     "Utilities": 7,
-    "Developer": 52
+    "Developer": 53
   }
 }
