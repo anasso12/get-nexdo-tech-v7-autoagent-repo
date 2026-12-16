@@ -1515,7 +1515,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.okteta.svg",
-      "source_readme": "Okteta is a simple editor for the raw data of files. Okteta nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/okteta-nightly/org.kde.okteta.flatpakref"
+      "source_readme": "Okteta is a simple editor for the raw data of files. Okteta nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/okteta-nightly/org.kde.okteta.flatpakref",
+      "copy": {
+        "en": {
+          "title": "Okteta Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Okteta for desktop to edit raw file data. Follow official KDE instructions using the flatpakref installer or terminal command safely.",
+          "keyword": "Okteta desktop editor",
+          "summary": "Okteta is a desktop application designed as a simple editor for inspecting and modifying the raw data of files. It is released under the GPL-2.0-or-later license within the KDE ecosystem. Users can also access nightly development builds intended for testing purposes directly from the official KDE infrastructure.",
+          "benefits": "Provides a straightforward interface dedicated to raw file data editing. Includes access to nightly installers from the official KDE CDN for testing new developments.",
+          "install": "Download the official flatpakref file from the KDE repository and open it with your software center. Alternatively, run the flatpak install command in your terminal using the provided KDE CDN source URL.",
+          "limitations": "Nightly versions are strictly intended for testing purposes and may contain instability. No specific release date, pricing, or hardware compatibility data is provided."
+        },
+        "fr": {
+          "title": "Télécharger Okteta : Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez Okteta sur le bureau pour modifier les données brutes des fichiers. Suivez les instructions officielles KDE avec Flatpak.",
+          "keyword": "éditeur de données brutes Okteta",
+          "summary": "Okteta est une application de bureau conçue comme un éditeur simple pour les données brutes des fichiers. Distribué sous licence GPL-2.0-or-later, cet outil s'intègre dans l'écosystème KDE. Des versions nocturnes issues de la branche de développement sont également proposées par l'éditeur pour des phases de test.",
+          "benefits": "Offre un outil spécialisé pour l'examen et l'édition de données de fichiers au niveau brut. Permet de récupérer des versions de test récentes directement depuis le CDN officiel.",
+          "install": "Téléchargez le fichier flatpakref officiel depuis le site de l'application et ouvrez-le via votre logithèque. Vous pouvez aussi exécuter la commande d'installation Flatpak fournie dans votre terminal.",
+          "limitations": "Les versions nocturnes sont destinées exclusivement aux tests et peuvent présenter des instabilités. Aucune information sur la compatibilité matérielle précise n'est fournie."
+        },
+        "ar": {
+          "title": "تنزيل برنامج Okteta ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج Okteta لسطح المكتب لتعديل البيانات الخام للملفات. اتبع تعليمات التثبيت الرسمية لبيئة كدي بأمان.",
+          "keyword": "محرر البيانات الخام Okteta",
+          "summary": "برنامج Okteta هو تطبيق لسطح المكتب يعمل كمحرر بسيط للبيانات الخام للملفات. يتم توزيعه برخصة مفتوحة المصدر ضمن تطبيقات بيئة سطح المكتب كدي. كما توفر الجهة الناشرة نسخ تطويرية ليلية مخصصة لأغراض الاختبار حصرياً من شبكة توزيعهم.",
+          "benefits": "يوفر واجهة مخصصة وسهلة لتعديل البيانات الثنائية أو الخام للملفات على سطح المكتب. يتيح للمستخدمين تجربة أحدث التطورات عبر الإصدارات الليلية الرسمية.",
+          "install": "قم بتنزيل ملف flatpakref من المستودع الرسمي وافتحه عبر مركز البرمجيات الخاص بك. بدلاً من ذلك، يمكنك تشغيل أمر تثبيت فلاتباك المحدد باستخدام رابط شبكة كدي في الطرفية.",
+          "limitations": "الإصدارات الليلية مخصصة لأغراض الاختبار فقط وقد تكون غير مستقرة. لا توجد معلومات مؤكدة حول متطلبات الجهاز أو الأسعار."
+        }
+      }
     },
     {
       "id": "kde:francis",
@@ -2816,7 +2845,8 @@
     "openknowledge",
     "homebank",
     "scribus",
-    "ark"
+    "ark",
+    "okteta"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -2896,7 +2926,8 @@
     "adrafinil": 1,
     "microsoft-onenote-install": 1,
     "screenrecorder": 1,
-    "ark": 1
+    "ark": 1,
+    "okteta": 1
   },
   "target_per_category": 10,
   "available_by_category": {
