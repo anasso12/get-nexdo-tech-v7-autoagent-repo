@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 138750,
+      "stars": 138751,
       "last_release": "2026-12-15T22:13:51Z",
-      "last_push": "2026-12-16T07:46:27Z",
+      "last_push": "2026-12-16T09:56:30Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -693,7 +693,7 @@
       "slug": "neomacs",
       "name": "neomacs",
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
-      "stars": 1973,
+      "stars": 1974,
       "last_release": "2026-12-06T19:06:32Z",
       "last_push": "2026-12-16T09:39:40Z",
       "license": "GPL-3.0",
@@ -725,10 +725,10 @@
         "winit"
       ],
       "category": "Creative",
-      "score": 67.242,
+      "score": 67.244,
       "trends": [],
       "selected_date": "2026-12-16",
-      "discovery_source": "GitHub",
+      "discovery_source": "GitHub Productivity",
       "default_branch": "main"
     },
     {
@@ -3519,7 +3519,7 @@
       "slug": "rtk",
       "name": "rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 90049,
+      "stars": 90050,
       "last_release": "2026-12-16T08:26:32Z",
       "last_push": "2026-12-16T08:43:53Z",
       "license": "Apache-2.0",
@@ -3907,6 +3907,42 @@
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "httptoolkit/httptoolkit-desktop",
+      "slug": "httptoolkit-desktop",
+      "name": "httptoolkit-desktop",
+      "description": "Electron wrapper to build and distribute HTTP Toolkit for the desktop",
+      "stars": 745,
+      "last_release": "2026-10-28T21:12:48Z",
+      "last_push": "2026-12-16T08:52:37Z",
+      "license": "AGPL-3.0",
+      "assets": [
+        "HttpToolkit-1.27.4-arm64.AppImage",
+        "HttpToolkit-1.27.4-arm64.deb",
+        "HttpToolkit-1.27.4-arm64.dmg",
+        "HttpToolkit-1.27.4-arm64.rpm",
+        "HttpToolkit-1.27.4-x64.AppImage",
+        "HttpToolkit-1.27.4-x64.deb",
+        "HttpToolkit-1.27.4-x64.dmg",
+        "HttpToolkit-1.27.4-x64.rpm"
+      ],
+      "repo_url": "https://github.com/httptoolkit/httptoolkit-desktop",
+      "release_url": "https://github.com/httptoolkit/httptoolkit-desktop/releases/tag/v1.27.4",
+      "topics": [
+        "desktop-app",
+        "developer-tools",
+        "electron",
+        "electron-forge",
+        "http",
+        "tools"
+      ],
+      "category": "Developer",
+      "score": 35.316,
+      "trends": [],
+      "selected_date": "2026-12-16",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -4049,6 +4085,6 @@
     "Productivity": 12,
     "Creative": 25,
     "Utilities": 7,
-    "Developer": 44
+    "Developer": 45
   }
 }
