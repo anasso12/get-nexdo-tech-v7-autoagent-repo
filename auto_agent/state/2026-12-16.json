@@ -2436,7 +2436,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.kexi-3.3.svg",
-      "source_readme": "This app is still in development and isn't released yet by the KDE community. KEXI is a visual database applications builder. It can be used for designing database applications,\ninserting and editing data, performing queries, and processing data. Forms can be created\nto provide a custom interface to your data. All database objects - tables, queries, forms,\nreports, etc. - are stored in the database, making it easy to share data and design."
+      "source_readme": "This app is still in development and isn't released yet by the KDE community. KEXI is a visual database applications builder. It can be used for designing database applications,\ninserting and editing data, performing queries, and processing data. Forms can be created\nto provide a custom interface to your data. All database objects - tables, queries, forms,\nreports, etc. - are stored in the database, making it easy to share data and design.",
+      "copy": {
+        "en": {
+          "title": "KEXI Download & Desktop Guide | NEXDO",
+          "meta_description": "Explore the KEXI visual database builder for KDE. Read official availability details, system repository links, and deployment constraints.",
+          "keyword": "KEXI database builder",
+          "summary": "KEXI is a visual database application builder designed to help users create databases, design custom forms, and process data. It stores all database objects directly within the database for easier sharing and design management. The publisher notes that this version is still in development and has not been officially released yet.",
+          "benefits": "Enables creation of custom user interfaces through forms and tables. Facilitates straightforward data insertion, editing, and query processing.",
+          "install": "Review the official KDE repository page for release updates and availability details. Obtain the package directly from https://apps.kde.org/kexi-3.3/ when published.",
+          "limitations": "The application is currently in development and has not yet been released by the KDE community."
+        },
+        "fr": {
+          "title": "Télécharger KEXI : Guide de Bureau | NEXDO",
+          "meta_description": "Consultez les informations sur le créateur de bases de données KEXI pour KDE, ses fonctionnalités visuelles et ses restrictions de disponibilité.",
+          "keyword": "KEXI générateur de base de données",
+          "summary": "KEXI est un outil visuel de création d'applications de bases de données permettant de concevoir des structures, d'insérer des données et d'exécuter des requêtes. Il prend en charge la création de formulaires personnalisés et stocke tous les objets de base de données en un seul endroit. L'éditeur indique que cette application est toujours en cours de développement.",
+          "benefits": "Permet la conception d'interfaces personnalisées pour interagir avec les données. Centralise le stockage des tables, requêtes et formulaires.",
+          "install": "Consultez le dépôt officiel de KDE pour suivre l'état de publication. Téléchargez le logiciel depuis https://apps.kde.org/kexi-3.3/ dès sa sortie.",
+          "limitations": "L'application est toujours en phase de développement et n'est pas encore publiée par la communauté KDE."
+        },
+        "ar": {
+          "title": "تحميل KEXI ودليل سطح المكتب | NEXDO",
+          "meta_description": "تعرف على منشئ قواعد البيانات المرئي KEXI لنظام KDE، بما في ذلك تفاصيل التوفر الرسمية وقيود النشر من المصدر.",
+          "keyword": "منشئ قواعد البيانات KEXI",
+          "summary": "KEXI هو تطبيق مرئي لبناء قواعد البيانات يستخدم لتصميم التطبيقات، إدخال وتعديل البيانات، وتنفيذ الاستعلامات. يتيح إنشاء واجهات مخصصة باستخدام النماذج ويحزن كافة كائنات قاعدة البيانات بشكل مركز. تشير البيانات الرسمية إلى أن التطبيق لا يزال قيد التطوير ولم يتم إصداره بعد.",
+          "benefits": "يوفر إمكانية تصميم واجهات مخصصة للبيانات عبر النماذج والجداول. يسهل عمليات إدخال البيانات وتعديلها ومعالجة الاستعلامات.",
+          "install": "تحقق من صفحة مستودع KDE الرسمية لمعرفة مستجدات الإطلاق. احصل على البرنامج من الرابط https://apps.kde.org/kexi-3.3/ عند توفره رسمياً.",
+          "limitations": "التطبيق لا يزال قيد التطوير ولم تقم مجتمع KDE بإصداره بعد."
+        }
+      }
     },
     {
       "id": "kde:kile",
@@ -3266,7 +3295,8 @@
     "calligra",
     "calligra-stage",
     "calligra-words",
-    "calligra-karbon"
+    "calligra-karbon",
+    "kexi-3-3"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -3361,7 +3391,8 @@
     "calligra": 1,
     "calligra-stage": 1,
     "calligra-words": 1,
-    "calligra-karbon": 1
+    "calligra-karbon": 1,
+    "kexi-3-3": 1
   },
   "target_per_category": 10,
   "available_by_category": {
