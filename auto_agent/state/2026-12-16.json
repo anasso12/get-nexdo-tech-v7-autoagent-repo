@@ -1683,7 +1683,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.kfind.svg",
-      "source_readme": "KFind nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/kfind-nightly/org.kde.kfind.flatpakref"
+      "source_readme": "KFind nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/kfind-nightly/org.kde.kfind.flatpakref",
+      "copy": {
+        "en": {
+          "title": "KFind Download & Desktop Guide | NEXDO",
+          "meta_description": "Download KFind for KDE desktop environments. Follow this guide to install the latest nightly development builds via Flatpak for testing purposes.",
+          "keyword": "KFind download",
+          "summary": "KFind is a KDE desktop application designed for file searching within the KDE environment. This software is currently distributed as nightly builds, which are generated directly from the latest development branch.",
+          "benefits": "Users can access the most recent code changes and features before they reach stable releases. It provides an opportunity for developers and testers to contribute to the software's improvement.",
+          "install": "Download the flatpakref file from the official KDE CDN and open it with your system's software center. Alternatively, execute the command flatpak install --user --or-update https://cdn.kde.org/flatpak/kfind-nightly/org.kde.kfind.flatpakref in your terminal.",
+          "limitations": "These nightly versions are intended strictly for testing purposes and may contain bugs or instability."
+        },
+        "fr": {
+          "title": "Télécharger KFind et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez KFind pour les environnements KDE. Suivez ce guide pour installer les dernières versions de développement nightly via Flatpak pour vos tests.",
+          "keyword": "télécharger KFind",
+          "summary": "KFind est une application de bureau KDE conçue pour la recherche de fichiers au sein de l'environnement KDE. Ce logiciel est actuellement distribué sous forme de versions nightly, générées directement à partir de la branche de développement la plus récente.",
+          "benefits": "Les utilisateurs peuvent accéder aux derniers changements de code et fonctionnalités avant les versions stables. Cela permet aux développeurs et aux testeurs de contribuer à l'amélioration du logiciel.",
+          "install": "Téléchargez le fichier flatpakref depuis le CDN officiel de KDE et ouvrez-le avec votre centre de logiciels. Vous pouvez également exécuter la commande flatpak install --user --or-update https://cdn.kde.org/flatpak/kfind-nightly/org.kde.kfind.flatpakref dans votre terminal.",
+          "limitations": "Ces versions nightly sont destinées uniquement à des fins de test et peuvent présenter des instabilités."
+        },
+        "ar": {
+          "title": "تحميل KFind ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتحميل KFind لبيئات سطح مكتب KDE. اتبع هذا الدليل لتثبيت أحدث إصدارات التطوير الليلية عبر Flatpak لأغراض الاختبار.",
+          "keyword": "تحميل KFind",
+          "summary": "KFind هو تطبيق لسطح مكتب KDE مصمم للبحث عن الملفات داخل بيئة KDE. يتم توزيع هذا البرنامج حالياً كإصدارات ليلية يتم إنشاؤها مباشرة من أحدث فرع للتطوير.",
+          "benefits": "يمكن للمستخدمين الوصول إلى أحدث تغييرات الكود والميزات قبل وصولها إلى الإصدارات المستقرة. يوفر هذا فرصة للمطورين والمختبرين للمساهمة في تحسين البرنامج.",
+          "install": "قم بتحميل ملف flatpakref من شبكة توزيع محتوى KDE الرسمية وافتحه باستخدام مركز البرمجيات الخاص بنظامك. بدلاً من ذلك، قم بتنفيذ الأمر flatpak install --user --or-update https://cdn.kde.org/flatpak/kfind-nightly/org.kde.kfind.flatpakref في الجهاز الطرفي.",
+          "limitations": "هذه الإصدارات الليلية مخصصة لأغراض الاختبار فقط وقد تحتوي على أخطاء أو عدم استقرار."
+        }
+      }
     },
     {
       "id": "kde:kitinerary-extractor",
@@ -2906,7 +2935,8 @@
     "ark",
     "okteta",
     "francis",
-    "karp"
+    "karp",
+    "kfind"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -2989,7 +3019,8 @@
     "ark": 1,
     "okteta": 1,
     "francis": 1,
-    "karp": 1
+    "karp": 1,
+    "kfind": 1
   },
   "target_per_category": 10,
   "available_by_category": {
