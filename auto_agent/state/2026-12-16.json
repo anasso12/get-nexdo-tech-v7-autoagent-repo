@@ -13,7 +13,7 @@
       "description": "Coding agent that runs in your terminal",
       "stars": 138792,
       "last_release": "2026-12-15T22:13:51Z",
-      "last_push": "2026-12-16T16:51:38Z",
+      "last_push": "2026-12-16T18:26:13Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -304,7 +304,7 @@
       "description": "Official Rocket.Chat desktop app for Windows, macOS, and Linux. Connect to multiple workspaces, get native notifications, and deploy at scale with silent installs and centrally managed settings. Built with Electron and TypeScript.",
       "stars": 1704,
       "last_release": "2026-12-14T02:02:38Z",
-      "last_push": "2026-12-16T18:05:06Z",
+      "last_push": "2026-12-16T18:23:18Z",
       "license": "MIT",
       "assets": [
         "rocketchat-4.20.0-linux-amd64.deb",
@@ -695,7 +695,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 1978,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-16T18:08:06Z",
+      "last_push": "2026-12-16T18:14:43Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -4212,6 +4212,39 @@
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "satococoa/wtp",
+      "slug": "wtp",
+      "name": "wtp",
+      "description": "🌳 A powerful Git worktree CLI tool with automated setup, branch tracking, and smart navigation",
+      "stars": 637,
+      "last_release": "2026-12-11T15:12:19Z",
+      "last_push": "2026-12-16T17:14:29Z",
+      "license": "MIT",
+      "assets": [
+        "wtp_2.11.2_linux_arm64.deb",
+        "wtp_2.11.2_linux_arm64.rpm",
+        "wtp_2.11.2_linux_x86_64.deb",
+        "wtp_2.11.2_linux_x86_64.rpm"
+      ],
+      "repo_url": "https://github.com/satococoa/wtp",
+      "release_url": "https://github.com/satococoa/wtp/releases/tag/v2.11.2",
+      "topics": [
+        "cli",
+        "developer-tools",
+        "git",
+        "git-worktree",
+        "go",
+        "productivity",
+        "worktree"
+      ],
+      "category": "Developer",
+      "score": 65.0,
+      "trends": [],
+      "selected_date": "2026-12-16",
+      "discovery_source": "GitHub Productivity",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -4354,6 +4387,6 @@
     "Productivity": 12,
     "Creative": 27,
     "Utilities": 7,
-    "Developer": 50
+    "Developer": 51
   }
 }
