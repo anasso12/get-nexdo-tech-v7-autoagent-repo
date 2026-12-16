@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 138751,
+      "stars": 138752,
       "last_release": "2026-12-15T22:13:51Z",
-      "last_push": "2026-12-16T09:56:30Z",
+      "last_push": "2026-12-16T10:07:29Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -3519,7 +3519,7 @@
       "slug": "rtk",
       "name": "rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 90050,
+      "stars": 90052,
       "last_release": "2026-12-16T08:26:32Z",
       "last_push": "2026-12-16T08:43:53Z",
       "license": "Apache-2.0",
@@ -3943,6 +3943,38 @@
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "kunobi-ninja/kache",
+      "slug": "kache",
+      "name": "kache",
+      "description": "Zero-copy, content-addressed Rust build cache for Rust, C/C++ and more. No copies, no wasted disk",
+      "stars": 1964,
+      "last_release": "2026-12-07T00:18:56Z",
+      "last_push": "2026-12-16T09:03:52Z",
+      "license": "Apache-2.0",
+      "assets": [
+        "kache_2.5.1_amd64.deb",
+        "kache_2.5.1_arm64.deb"
+      ],
+      "repo_url": "https://github.com/kunobi-ninja/kache",
+      "release_url": "https://github.com/kunobi-ninja/kache/releases/tag/v2.5.1",
+      "topics": [
+        "build-cache",
+        "caching",
+        "ci",
+        "developer-tools",
+        "hardlinks",
+        "rust",
+        "s3",
+        "zero-copy"
+      ],
+      "category": "Developer",
+      "score": 67.018,
+      "trends": [],
+      "selected_date": "2026-12-16",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -4085,6 +4117,6 @@
     "Productivity": 12,
     "Creative": 25,
     "Utilities": 7,
-    "Developer": 45
+    "Developer": 46
   }
 }
