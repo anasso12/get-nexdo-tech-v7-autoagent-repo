@@ -1459,7 +1459,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.ark.svg",
-      "source_readme": "Ark is a graphical file compression/decompression utility with support for multiple formats,\nincluding tar, gzip, bzip2, rar and zip, as well as CD-ROM images.\nArk can be used to browse, extract, create, and modify archives. Qt Designer UI File Viewer in KParts-using software Rendered display of Markdown files in KParts-using software Rendered display of SVG files in KParts-using software Ark nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/ark-nightly/org.kde.ark.flatpakref"
+      "source_readme": "Ark is a graphical file compression/decompression utility with support for multiple formats,\nincluding tar, gzip, bzip2, rar and zip, as well as CD-ROM images.\nArk can be used to browse, extract, create, and modify archives. Qt Designer UI File Viewer in KParts-using software Rendered display of Markdown files in KParts-using software Rendered display of SVG files in KParts-using software Ark nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/ark-nightly/org.kde.ark.flatpakref",
+      "copy": {
+        "en": {
+          "title": "Ark Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Ark, a graphical file compression and decompression utility for desktop. Browse, extract, create, and modify multiple archive formats securely.",
+          "keyword": "Ark compression utility",
+          "summary": "Ark is a graphical file compression and decompression utility designed to manage multiple archive formats, including tar, gzip, bzip2, rar, zip, and CD-ROM images. The software allows users to browse, extract, create, and modify archives directly from a desktop interface. Additionally, it integrates with KParts-using software to support the rendered display of Markdown and SVG files.",
+          "benefits": "Users can seamlessly manage a wide variety of compressed archive formats and CD-ROM images within a single interface. The application also supports browsing and modifying archive contents without prior full extraction.",
+          "install": "Download the official flatpakref file from the KDE repository and open it with your software center. Alternatively, run the flatpak install command in your terminal to complete the user installation.",
+          "limitations": "Nightly installers from the KDE CDN are intended strictly for testing purposes and may contain unstable development code."
+        },
+        "fr": {
+          "title": "Télécharger Ark : Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez Ark, un utilitaire graphique de compression et de décompression de fichiers. Parcourez, extrayez, créez et modifiez des archives sur le bureau.",
+          "keyword": "utilitaire de compression Ark",
+          "summary": "Ark est un utilitaire graphique de compression et de décompression de fichiers prenant en charge plusieurs formats, notamment tar, gzip, bzip2, rar, zip et les images CD-ROM. Le logiciel permet aux utilisateurs de parcourir, d'extraire, de créer et de modifier des archives. Il offre également des fonctionnalités de visualisation intégrées pour les fichiers Markdown et SVG via les logiciels compatibles KParts.",
+          "benefits": "L'application prend en charge un large éventail de formats d'archives et permet de manipuler leur contenu de manière graphique. Elle s'intègre aux logiciels utilisant KParts pour afficher des formats de fichiers spécifiques.",
+          "install": "Téléchargez le fichier flatpakref officiel depuis le dépôt KDE et ouvrez-le avec votre logithèque. Vous pouvez également exécuter la commande d'installation flatpak correspondante dans votre terminal.",
+          "limitations": "Les versions nocturnes disponibles sur le CDN de KDE sont réservées aux tests et proviennent de la branche de développement."
+        },
+        "ar": {
+          "title": "تحميل برنامج Ark ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Ark، وهو أداة رسومية لضغط وفك ضغط الملفات. تصفح واستخرج وأنشئ وعدل الأرشيفات بسهولة على سطح المكتب لديك.",
+          "keyword": "أداة الضغط Ark",
+          "summary": "برنامج Ark هو أداة رسومية لضغط وفك ضغط الملفات يدعم تنسيقات متعددة تشمل tar، وgzip، وbzip2، وrar، وzip، بالإضافة إلى صور أقراص CD-ROM. يتيح البرنامج للمستخدمين تصفح، واستخراج، وإنشاء، وتعديل ملفات الأرشيف مباشرة. كما يوفر تكاملاً مع البرامج التي تستخدم KParts لعرض ملفات Markdown وSVG.",
+          "benefits": "يسهل البرنامج إدارة وفك أو إنشاء مجموعة واسعة من تنسيقات الأرشيف وصور الأقراص ضمن واجهة رسومية واحدة. يتيح للمستخدمين استعراض وتعديل محتويات الأرشيف بكفاءة.",
+          "install": "قم بتنزيل ملف flatpakref الرسمي من مستودع KDE وافتحه باستخدام مركز البرمجيات الخاص بك. بدلاً من ذلك، يمكنك تشغيل أمر تثبيت flatpak المناسب مباشرة في جهاز الطرفية.",
+          "limitations": "نسخت التطوير الليلية المتاحة على شبكة توزيع المحتوى مخصصة لأغراض الاختبار فقط وقد تكون عرضة للتغيير."
+        }
+      }
     },
     {
       "id": "kde:okteta",
@@ -2786,7 +2815,8 @@
   "published": [
     "openknowledge",
     "homebank",
-    "scribus"
+    "scribus",
+    "ark"
   ],
   "failures": {
     "syncthing-macos": "No verified app logo in publisher README or repository",
@@ -2821,7 +2851,10 @@
     "epiq": "No verified app logo in publisher README or repository",
     "mojito": "No verified app logo in publisher README or repository",
     "adb-device-manager-2": "No verified app logo in publisher README or repository",
-    "kiri": "No verified app logo in publisher README or repository"
+    "kiri": "No verified app logo in publisher README or repository",
+    "adrafinil": "No verified app logo in publisher README or repository",
+    "microsoft-onenote-install": "Expecting property name enclosed in double quotes: line 3 column 5 (char 16)",
+    "screenrecorder": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "syncthing-macos": 1,
@@ -2859,7 +2892,11 @@
     "adb-device-manager-2": 1,
     "kiri": 1,
     "homebank": 1,
-    "scribus": 1
+    "scribus": 1,
+    "adrafinil": 1,
+    "microsoft-onenote-install": 1,
+    "screenrecorder": 1,
+    "ark": 1
   },
   "target_per_category": 10,
   "available_by_category": {
