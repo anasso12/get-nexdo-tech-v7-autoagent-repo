@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 138729,
+      "stars": 138733,
       "last_release": "2026-12-15T22:13:51Z",
       "last_push": "2026-12-16T07:46:27Z",
       "license": "Apache-2.0",
@@ -643,7 +643,7 @@
         "sysadmin"
       ],
       "category": "Security",
-      "score": 68.308,
+      "score": 68.258,
       "trends": [],
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
@@ -1023,7 +1023,7 @@
       "description": "仍然可用！科学上网，公益节点(Alvin9999/dongtai-sub)，小而精合集。🪜v2ray，clash，codex，chatgpt，gemini，claude，grok，x，twitter，youtube，油管，discord，google，yandex，tor，github，代理，节点，梯子，翻墙，fanqiang",
       "stars": 350,
       "last_release": "2026-12-08T03:52:37Z",
-      "last_push": "2026-12-15T16:26:40Z",
+      "last_push": "2026-12-16T07:52:55Z",
       "license": "MIT",
       "assets": [
         "alvin9999-sub-aarch64-windows.exe",
@@ -1068,7 +1068,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20259,
+      "stars": 20260,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-16T02:10:57Z",
       "license": "GPL-3.0",
@@ -1091,7 +1091,7 @@
         "windows-app"
       ],
       "category": "Utilities",
-      "score": 54.179,
+      "score": 54.18,
       "trends": [],
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
@@ -3519,7 +3519,7 @@
       "slug": "rtk",
       "name": "rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 90038,
+      "stars": 90042,
       "last_release": "2026-11-30T08:01:25Z",
       "last_push": "2026-12-16T06:33:21Z",
       "license": "Apache-2.0",
@@ -3676,6 +3676,47 @@
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
       "default_branch": "master"
+    },
+    {
+      "id": "rssh-org/rssh",
+      "slug": "rssh",
+      "name": "rssh",
+      "description": "An SSH tool dedicated to addressing all pain points · (macOS/Windows/Linux/Android/iOS/ohos(mobile&pc))",
+      "stars": 540,
+      "last_release": "2026-12-07T10:23:21Z",
+      "last_push": "2026-12-16T07:53:05Z",
+      "license": "MIT",
+      "assets": [
+        "rssh-1.0.14-linux-x86_64.AppImage",
+        "rssh-1.0.14-linux-x86_64.deb",
+        "rssh-1.0.14-linux-x86_64.rpm",
+        "rssh-1.0.14-macos-aarch64.dmg",
+        "rssh-1.0.14-macos-x86_64.dmg",
+        "rssh-1.0.14-windows-x86_64-setup.exe",
+        "rssh-1.0.14-windows-x86_64.msi"
+      ],
+      "repo_url": "https://github.com/rssh-org/rssh",
+      "release_url": "https://github.com/rssh-org/rssh/releases/tag/v1.0.14",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "devops",
+        "mobile-app",
+        "multi-platform",
+        "rust",
+        "sftp",
+        "ssh",
+        "ssh-client",
+        "tauri",
+        "terminal",
+        "terminal-emulator"
+      ],
+      "category": "Developer",
+      "score": 59.839,
+      "trends": [],
+      "selected_date": "2026-12-16",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -3816,6 +3857,6 @@
     "Productivity": 12,
     "Creative": 25,
     "Utilities": 6,
-    "Developer": 40
+    "Developer": 41
   }
 }
