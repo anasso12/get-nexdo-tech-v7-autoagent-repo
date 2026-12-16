@@ -422,7 +422,7 @@
       "slug": "snowair",
       "name": "SnowAir",
       "description": "SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。",
-      "stars": 1502,
+      "stars": 1503,
       "last_release": "2026-12-14T05:38:31Z",
       "last_push": "2026-12-14T05:38:25Z",
       "license": "Apache-2.0",
@@ -452,7 +452,7 @@
         "windows"
       ],
       "category": "Creative",
-      "score": 72.07,
+      "score": 72.074,
       "trends": [],
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
@@ -506,7 +506,7 @@
       "slug": "nomo",
       "name": "nomo",
       "description": "Nomo 是一款所见即所得、即时渲染、无干扰的 Markdown 编辑器，支持 macOS 与 Windows。Nomo is a WYSIWYG, real-time rendering, and distraction-free Markdown editor that supports macOS and Windows.",
-      "stars": 539,
+      "stars": 540,
       "last_release": "2026-12-15T16:15:14Z",
       "last_push": "2026-12-16T06:25:11Z",
       "license": "AGPL-3.0",
@@ -524,7 +524,7 @@
         "wysiwyg"
       ],
       "category": "Creative",
-      "score": 69.979,
+      "score": 69.989,
       "trends": [],
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
@@ -3519,9 +3519,9 @@
       "slug": "rtk",
       "name": "rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 90043,
+      "stars": 90044,
       "last_release": "2026-11-30T08:01:25Z",
-      "last_push": "2026-12-16T06:33:21Z",
+      "last_push": "2026-12-16T08:10:57Z",
       "license": "Apache-2.0",
       "assets": [
         "rtk-1.3.0-1.aarch64.rpm",
@@ -3717,6 +3717,48 @@
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "giuliastro/harness-remote",
+      "slug": "harness-remote",
+      "name": "harness-remote",
+      "description": "Native-session control plane for Codex, Claude Code, OpenCode, Antigravity, PI and many others. Run, resume and hand off coding sessions across your machines.",
+      "stars": 467,
+      "last_release": "2026-12-12T17:50:39Z",
+      "last_push": "2026-12-16T07:18:06Z",
+      "license": "Apache-2.0",
+      "assets": [
+        "Harness-Remote-3.11.0-linux-amd64.deb",
+        "Harness-Remote-3.11.0-linux-x86_64.AppImage",
+        "Harness-Remote-3.11.0-mac-arm64-unsigned.dmg",
+        "Harness-Remote-3.11.0-mac-x64-unsigned.dmg",
+        "Harness-Remote-3.11.0-win-x64-unsigned.exe"
+      ],
+      "repo_url": "https://github.com/giuliastro/harness-remote",
+      "release_url": "https://github.com/giuliastro/harness-remote/releases/tag/v3.11.0",
+      "topics": [
+        "acp",
+        "agent-harness",
+        "agent-orchestration",
+        "ai-agents",
+        "android",
+        "claude-code",
+        "codex",
+        "codex-cli",
+        "coding-agent",
+        "coding-agents",
+        "developer-tools",
+        "local-first",
+        "native-sessions",
+        "opencode",
+        "remote-development"
+      ],
+      "category": "Developer",
+      "score": 64.882,
+      "trends": [],
+      "selected_date": "2026-12-16",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -3857,6 +3899,6 @@
     "Productivity": 12,
     "Creative": 25,
     "Utilities": 6,
-    "Developer": 41
+    "Developer": 42
   }
 }
