@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 138676,
+      "stars": 138679,
       "last_release": "2026-12-15T22:13:51Z",
-      "last_push": "2026-12-16T02:16:48Z",
+      "last_push": "2026-12-16T02:35:55Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -228,7 +228,7 @@
       "description": " Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.",
       "stars": 1538,
       "last_release": "2026-12-15T13:15:09Z",
-      "last_push": "2026-12-16T02:13:48Z",
+      "last_push": "2026-12-16T02:34:41Z",
       "license": "MIT",
       "assets": [
         "pdd-win32-x64.exe"
@@ -452,7 +452,7 @@
         "windows"
       ],
       "category": "Creative",
-      "score": 73.285,
+      "score": 73.185,
       "trends": [],
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
@@ -524,7 +524,7 @@
         "wysiwyg"
       ],
       "category": "Creative",
-      "score": 70.24,
+      "score": 70.29,
       "trends": [],
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
@@ -851,7 +851,7 @@
       "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
       "stars": 36101,
       "last_release": "2026-11-23T06:15:27Z",
-      "last_push": "2026-12-15T21:32:27Z",
+      "last_push": "2026-12-16T02:23:59Z",
       "license": "GPL-3.0",
       "assets": [
         "kitty-0.51.1.dmg"
@@ -873,7 +873,7 @@
         "vt100"
       ],
       "category": "Developer",
-      "score": 64.89,
+      "score": 64.84,
       "trends": [],
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
@@ -2825,22 +2825,22 @@
       "slug": "cli",
       "name": "cli",
       "description": "🧰  A zero trust swiss army knife for working with X509, OAuth, JWT, OATH OTP, etc.",
-      "stars": 4389,
-      "last_release": "2026-09-25T20:09:06Z",
+      "stars": 4390,
+      "last_release": "2026-12-16T02:30:19Z",
       "last_push": "2026-12-16T02:10:30Z",
       "license": "Apache-2.0",
       "assets": [
-        "step-cli-0.31.0-1.aarch64.rpm",
-        "step-cli-0.31.0-1.armv5tel.rpm",
-        "step-cli-0.31.0-1.armv6hl.rpm",
-        "step-cli-0.31.0-1.armv7hl.rpm",
-        "step-cli-0.31.0-1.i386.rpm",
-        "step-cli-0.31.0-1.mips.rpm",
-        "step-cli-0.31.0-1.mips64.rpm",
-        "step-cli-0.31.0-1.ppc64le.rpm"
+        "step-cli-0.31.1-1.aarch64.rpm",
+        "step-cli-0.31.1-1.armv5tel.rpm",
+        "step-cli-0.31.1-1.armv6hl.rpm",
+        "step-cli-0.31.1-1.armv7hl.rpm",
+        "step-cli-0.31.1-1.i386.rpm",
+        "step-cli-0.31.1-1.mips.rpm",
+        "step-cli-0.31.1-1.mips64.rpm",
+        "step-cli-0.31.1-1.ppc64le.rpm"
       ],
       "repo_url": "https://github.com/smallstep/cli",
-      "release_url": "https://github.com/smallstep/cli/releases/tag/v0.31.0",
+      "release_url": "https://github.com/smallstep/cli/releases/tag/v0.31.1",
       "topics": [
         "certificate",
         "cryptography",
@@ -2861,7 +2861,7 @@
         "x509"
       ],
       "category": "Security",
-      "score": 46.208,
+      "score": 82.21,
       "trends": [],
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
@@ -2874,7 +2874,7 @@
       "description": " 🛡 I2P: End-to-End encrypted and anonymous Internet",
       "stars": 4308,
       "last_release": "2026-10-20T19:06:15Z",
-      "last_push": "2026-12-16T02:05:16Z",
+      "last_push": "2026-12-16T02:28:16Z",
       "license": "BSD-3-Clause",
       "assets": [
         "i2pd-3.0.0-1.el10.aarch64.rpm",
@@ -3303,6 +3303,54 @@
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub Productivity",
       "default_branch": "2_0_master"
+    },
+    {
+      "id": "Licoy/Quosparr",
+      "slug": "quosparr",
+      "name": "Quosparr",
+      "description": "🐦 Native menu bar & tray app for macOS, Windows and Linux: track Codex, Claude, Gemini (Antigravity) and Grok quotas, resets, API-equivalent cost and local sessions, with multi-account and API relay switching | 原生 macOS、Windows、Linux 菜单栏与托盘应用，统一查看 Codex、Claude、Gemini（Antigravity）、Grok 额度、重置动态、API 等价成本与本机会话，支持多账号与中转 API 切换",
+      "stars": 351,
+      "last_release": "2026-12-08T07:06:19Z",
+      "last_push": "2026-12-16T02:28:45Z",
+      "license": "AGPL-3.0",
+      "assets": [
+        "Quosparr-macos-arm64.dmg",
+        "Quosparr-macos-x86_64.dmg",
+        "Quosparr.Setup.1.13.6.amd64.exe",
+        "Quosparr.Setup.1.13.6.arm64.exe",
+        "quosparr_1.13.6_amd64.deb",
+        "quosparr_1.13.6_arm64.deb"
+      ],
+      "repo_url": "https://github.com/Licoy/Quosparr",
+      "release_url": "https://github.com/Licoy/Quosparr/releases/tag/v1.13.6",
+      "topics": [
+        "anthropic",
+        "antigravity",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex-reset",
+        "developer-tools",
+        "gemini",
+        "grok",
+        "grok-build",
+        "linux",
+        "macos",
+        "menu-bar",
+        "openai",
+        "openai-codex",
+        "productivity",
+        "quota-monitor",
+        "statusbar",
+        "system-tray",
+        "windows"
+      ],
+      "category": "Developer",
+      "score": 58.194,
+      "trends": [],
+      "selected_date": "2026-12-16",
+      "discovery_source": "GitHub Productivity",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -3364,7 +3412,12 @@
     "kiri": "No verified app logo in publisher README or repository",
     "adrafinil": "No verified app logo in publisher README or repository",
     "microsoft-onenote-install": "Expecting property name enclosed in double quotes: line 3 column 5 (char 16)",
-    "screenrecorder": "No verified app logo in publisher README or repository"
+    "screenrecorder": "No verified app logo in publisher README or repository",
+    "wnr": "No verified app logo in publisher README or repository",
+    "note-bridge-desktop": "No verified app logo in publisher README or repository",
+    "tuxmanager": "No verified app logo in publisher README or repository",
+    "mindolph": "No verified app logo in publisher README or repository",
+    "borg-calendar": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "syncthing-macos": 1,
@@ -3423,7 +3476,12 @@
     "calligra-words": 1,
     "calligra-karbon": 1,
     "kexi-3-3": 1,
-    "kontact": 1
+    "kontact": 1,
+    "wnr": 1,
+    "note-bridge-desktop": 1,
+    "tuxmanager": 1,
+    "mindolph": 1,
+    "borg-calendar": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -3431,6 +3489,6 @@
     "Productivity": 12,
     "Creative": 22,
     "Utilities": 6,
-    "Developer": 35
+    "Developer": 36
   }
 }
