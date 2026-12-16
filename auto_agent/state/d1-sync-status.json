@@ -2,25 +2,25 @@
   "status": "synced",
   "binding_configured": true,
   "mode": "incremental",
-  "synced_rows_this_run": 5112,
-  "last_successful_sync": "2026-12-15T18:02:59Z",
+  "synced_rows_this_run": 63,
+  "last_successful_sync": "2026-12-16T03:23:40Z",
   "last_error": null,
   "record_counts": {
-    "local_apps": 7601,
+    "local_apps": 7664,
     "local_articles": 282,
-    "remote_apps": 9107,
+    "remote_apps": 9170,
     "remote_articles": 282,
     "missing_apps": 0,
     "missing_articles": 0
   },
-  "database_size_bytes": 25784320,
+  "database_size_bytes": 25927680,
   "migrations_applied": [
     "0001_catalog.sql"
   ],
   "daily_usage": {
-    "date": "2026-12-15",
-    "rows_read": 178972,
-    "rows_written": 41905
+    "date": "2026-12-16",
+    "rows_read": 28557,
+    "rows_written": 315
   },
   "free_limits": {
     "daily_writes_limit": 100000,
@@ -30,8 +30,8 @@
   "remote_details": {
     "database_name": "nexdo-catalog",
     "database_id": "8161d7f1-96de-4770-a583-40c1081200ff",
-    "apps_count": 9107,
-    "apps_unique_paths": 9107,
+    "apps_count": 9170,
+    "apps_unique_paths": 9170,
     "articles_count": 282,
     "articles_unique_paths": 282,
     "apps_by_locale_vertical": [
@@ -63,7 +63,7 @@
       {
         "locale": "ar",
         "vertical": "pc",
-        "cnt": 832
+        "cnt": 853
       },
       {
         "locale": "ar",
@@ -103,7 +103,7 @@
       {
         "locale": "en",
         "vertical": "pc",
-        "cnt": 834
+        "cnt": 855
       },
       {
         "locale": "en",
@@ -143,7 +143,7 @@
       {
         "locale": "fr",
         "vertical": "pc",
-        "cnt": 832
+        "cnt": 853
       },
       {
         "locale": "fr",
@@ -170,7 +170,7 @@
         "cnt": 94
       }
     ],
-    "database_size_bytes": 25784320,
+    "database_size_bytes": 25927680,
     "migrations_applied": [
       "0001_catalog.sql"
     ],
@@ -178,9 +178,9 @@
     "missing_article_count": 0,
     "missing_sample": [],
     "reconciled": true,
-    "verify_rows_read": 28179,
+    "verify_rows_read": 28368,
     "verify_rows_written": 0
   },
   "sample_verified": null,
-  "updated_at": "2026-12-15T18:02:59Z"
+  "updated_at": "2026-12-16T03:23:40Z"
 }
