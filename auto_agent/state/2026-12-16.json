@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 138807,
+      "stars": 138808,
       "last_release": "2026-12-15T22:13:51Z",
-      "last_push": "2026-12-16T22:55:13Z",
+      "last_push": "2026-12-16T23:09:03Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -228,7 +228,7 @@
       "description": " Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.",
       "stars": 1550,
       "last_release": "2026-12-16T08:15:30Z",
-      "last_push": "2026-12-16T22:00:21Z",
+      "last_push": "2026-12-16T23:07:56Z",
       "license": "MIT",
       "assets": [
         "pdd-win32-x64.exe"
@@ -3359,7 +3359,7 @@
       "description": "Open-Source Software factory for Open Models",
       "stars": 956,
       "last_release": "2026-12-12T03:40:44Z",
-      "last_push": "2026-12-16T22:49:37Z",
+      "last_push": "2026-12-16T23:08:22Z",
       "license": "Apache-2.0",
       "assets": [
         "codeaf-windows-amd64.exe",
@@ -4382,6 +4382,50 @@
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "noborus/ov",
+      "slug": "ov",
+      "name": "ov",
+      "description": "🎑Feature-rich terminal-based text viewer.  It is a so-called terminal pager.",
+      "stars": 2060,
+      "last_release": "2026-09-29T04:01:46Z",
+      "last_push": "2026-12-16T23:07:27Z",
+      "license": "MIT",
+      "assets": [
+        "ov-0.55.0-1.aarch64.rpm",
+        "ov-0.55.0-1.armv6hl.rpm",
+        "ov-0.55.0-1.i386.rpm",
+        "ov-0.55.0-1.x86_64.rpm",
+        "ov_0.55.0_amd64.deb",
+        "ov_0.55.0_arm64.deb",
+        "ov_0.55.0_armhf.deb",
+        "ov_0.55.0_i386.deb"
+      ],
+      "repo_url": "https://github.com/noborus/ov",
+      "release_url": "https://github.com/noborus/ov/releases/tag/v0.55.0",
+      "topics": [
+        "cli",
+        "command-line",
+        "command-line-tool",
+        "go",
+        "golang",
+        "incremental-search",
+        "less",
+        "more",
+        "pager",
+        "tail",
+        "tcell",
+        "terminal",
+        "terminal-pager",
+        "tui"
+      ],
+      "category": "Developer",
+      "score": 41.366,
+      "trends": [],
+      "selected_date": "2026-12-16",
+      "discovery_source": "GitHub",
+      "default_branch": "master"
     }
   ],
   "published": [
@@ -4524,6 +4568,6 @@
     "Productivity": 12,
     "Creative": 27,
     "Utilities": 7,
-    "Developer": 54
+    "Developer": 55
   }
 }
