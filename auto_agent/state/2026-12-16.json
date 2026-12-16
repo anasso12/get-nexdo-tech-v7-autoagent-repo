@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 138792,
+      "stars": 138793,
       "last_release": "2026-12-15T22:13:51Z",
-      "last_push": "2026-12-16T18:26:13Z",
+      "last_push": "2026-12-16T18:52:15Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -304,7 +304,7 @@
       "description": "Official Rocket.Chat desktop app for Windows, macOS, and Linux. Connect to multiple workspaces, get native notifications, and deploy at scale with silent installs and centrally managed settings. Built with Electron and TypeScript.",
       "stars": 1704,
       "last_release": "2026-12-14T02:02:38Z",
-      "last_push": "2026-12-16T18:24:42Z",
+      "last_push": "2026-12-16T18:41:37Z",
       "license": "MIT",
       "assets": [
         "rocketchat-4.20.0-linux-amd64.deb",
@@ -695,7 +695,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 1978,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-16T18:32:11Z",
+      "last_push": "2026-12-16T18:44:26Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -915,7 +915,7 @@
       "description": "Open Source Client For Check Point VPN Tunnels",
       "stars": 562,
       "last_release": "2026-12-10T20:55:45Z",
-      "last_push": "2026-12-16T09:40:48Z",
+      "last_push": "2026-12-16T18:46:16Z",
       "license": "AGPL-3.0",
       "assets": [
         "snx-rs-6.7.2-x64.msi",
@@ -1023,7 +1023,7 @@
       "description": "仍然可用！科学上网，公益节点(Alvin9999/dongtai-sub)，小而精合集。🪜v2ray，clash，codex，chatgpt，gemini，claude，grok，x，twitter，youtube，油管，discord，google，yandex，tor，github，代理，节点，梯子，翻墙，fanqiang",
       "stars": 351,
       "last_release": "2026-12-08T03:52:37Z",
-      "last_push": "2026-12-16T07:52:55Z",
+      "last_push": "2026-12-16T18:41:44Z",
       "license": "MIT",
       "assets": [
         "alvin9999-sub-aarch64-windows.exe",
@@ -1068,7 +1068,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20269,
+      "stars": 20270,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-16T02:10:57Z",
       "license": "GPL-3.0",
@@ -3682,7 +3682,7 @@
       "slug": "rssh",
       "name": "rssh",
       "description": "An SSH tool dedicated to addressing all pain points · (macOS/Windows/Linux/Android/iOS/ohos(mobile&pc))",
-      "stars": 540,
+      "stars": 541,
       "last_release": "2026-12-07T10:23:21Z",
       "last_push": "2026-12-16T16:42:07Z",
       "license": "MIT",
@@ -3712,7 +3712,7 @@
         "terminal-emulator"
       ],
       "category": "Developer",
-      "score": 58.639,
+      "score": 58.648,
       "trends": [],
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
@@ -4245,6 +4245,50 @@
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub Productivity",
       "default_branch": "main"
+    },
+    {
+      "id": "buggregator/server",
+      "slug": "server",
+      "name": "server",
+      "description": "One local debugging server, one binary: catches errors, dumps, emails, logs, profiles and HTTP from your app in development. Speaks Sentry, Ray, VarDumper, Monolog, SMTP, XHProf. Mock server, Xdebug in the browser, MCP for AI agents.",
+      "stars": 1088,
+      "last_release": "2026-12-10T16:20:47Z",
+      "last_push": "2026-12-16T17:47:34Z",
+      "license": "MIT",
+      "assets": [
+        "buggregator-windows-amd64.exe",
+        "buggregator-windows-arm64.exe"
+      ],
+      "repo_url": "https://github.com/buggregator/server",
+      "release_url": "https://github.com/buggregator/server/releases/tag/v2.21.0",
+      "topics": [
+        "debugging",
+        "developer-tools",
+        "email-testing",
+        "fake-smtp-server",
+        "golang",
+        "http-dump",
+        "laravel",
+        "local-development",
+        "mcp",
+        "mcp-server",
+        "mock-server",
+        "monolog",
+        "php",
+        "ray",
+        "sentry",
+        "smtp-server",
+        "symfony",
+        "var-dumper",
+        "xdebug",
+        "xhprof"
+      ],
+      "category": "Developer",
+      "score": 65.29,
+      "trends": [],
+      "selected_date": "2026-12-16",
+      "discovery_source": "GitHub",
+      "default_branch": "master"
     }
   ],
   "published": [
@@ -4387,6 +4431,6 @@
     "Productivity": 12,
     "Creative": 27,
     "Utilities": 7,
-    "Developer": 51
+    "Developer": 52
   }
 }
