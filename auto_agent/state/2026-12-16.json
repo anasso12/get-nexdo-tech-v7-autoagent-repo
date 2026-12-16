@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 138747,
+      "stars": 138750,
       "last_release": "2026-12-15T22:13:51Z",
       "last_push": "2026-12-16T07:46:27Z",
       "license": "Apache-2.0",
@@ -215,7 +215,7 @@
         "file-manager"
       ],
       "category": "Developer",
-      "score": 79.224,
+      "score": 78.024,
       "trends": [],
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
@@ -463,9 +463,9 @@
       "slug": "macpacker",
       "name": "MacPacker",
       "description": "Archive manager and 7zip replacement for macOS. Preview (nested) archives without extracting them. Extract single files.",
-      "stars": 1748,
+      "stars": 1749,
       "last_release": "2026-12-10T14:43:24Z",
-      "last_push": "2026-12-16T00:50:40Z",
+      "last_push": "2026-12-16T08:52:36Z",
       "license": "GPL-3.0",
       "assets": [
         "MacPacker_v1.4.0.dmg"
@@ -495,7 +495,7 @@
         "zip"
       ],
       "category": "Developer",
-      "score": 71.41,
+      "score": 71.413,
       "trends": [],
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
@@ -630,7 +630,7 @@
       "description": "Fast, resource-efficient encrypted backups in Rust with a native desktop app, CLI, and built-in scheduler.",
       "stars": 751,
       "last_release": "2026-12-12T09:32:28Z",
-      "last_push": "2026-12-15T21:23:52Z",
+      "last_push": "2026-12-16T09:42:57Z",
       "license": "GPL-3.0",
       "assets": [
         "vykar-gui-v0.30.0-x86_64.AppImage"
@@ -643,7 +643,7 @@
         "sysadmin"
       ],
       "category": "Security",
-      "score": 68.308,
+      "score": 67.108,
       "trends": [],
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
@@ -695,7 +695,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 1973,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-16T09:01:20Z",
+      "last_push": "2026-12-16T09:39:40Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -808,7 +808,7 @@
       "description": "Self-hosted, open-source work management platform and Jira alternative (AGPL v3).",
       "stars": 656,
       "last_release": "2026-12-09T13:05:18Z",
-      "last_push": "2026-12-16T09:11:21Z",
+      "last_push": "2026-12-16T09:31:11Z",
       "license": "AGPL-3.0",
       "assets": [
         "Windshift-v1.0.0-rc2-macos-arm64.dmg"
@@ -3401,7 +3401,7 @@
       "slug": "yovoice",
       "name": "yovoice",
       "description": "Open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees.",
-      "stars": 2574,
+      "stars": 2575,
       "last_release": "2026-12-01T13:46:35Z",
       "last_push": "2026-12-16T05:23:27Z",
       "license": "Apache-2.0",
@@ -3434,7 +3434,7 @@
         "windows"
       ],
       "category": "Creative",
-      "score": 60.477,
+      "score": 60.479,
       "trends": [],
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
@@ -3863,6 +3863,50 @@
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "shanggqm/codexU",
+      "slug": "codexu",
+      "name": "codexU",
+      "description": "macOS desktop widget for OpenAI Codex usage, quota tracking, token usage, and today task board",
+      "stars": 355,
+      "last_release": "2026-12-16T09:36:17Z",
+      "last_push": "2026-12-16T09:35:48Z",
+      "license": "MIT",
+      "assets": [
+        "codexU-1.5.0-mac-arm64.dmg",
+        "codexU-1.5.0-mac-x86_64.dmg",
+        "codexU-1.5.0-windows-x86_64-setup.exe",
+        "codexU-1.5.0-windows-x86_64.msi"
+      ],
+      "repo_url": "https://github.com/shanggqm/codexU",
+      "release_url": "https://github.com/shanggqm/codexU/releases/tag/v1.5.0",
+      "topics": [
+        "chatgpt",
+        "codex",
+        "codex-cli",
+        "dashboard",
+        "desktop-widget",
+        "developer-tools",
+        "local-first",
+        "macos",
+        "macos-app",
+        "menu-bar-app",
+        "openai",
+        "openai-codex",
+        "quota-tracker",
+        "rate-limit",
+        "swift",
+        "swiftui",
+        "token-usage",
+        "usage-tracker"
+      ],
+      "category": "Developer",
+      "score": 67.603,
+      "trends": [],
+      "selected_date": "2026-12-16",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -4005,6 +4049,6 @@
     "Productivity": 12,
     "Creative": 25,
     "Utilities": 7,
-    "Developer": 43
+    "Developer": 44
   }
 }
