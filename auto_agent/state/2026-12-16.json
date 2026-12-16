@@ -116,7 +116,37 @@
       "trends": [],
       "selected_date": "2026-12-16",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/inkeep/openknowledge/main/packages/app/public/app-icon-512.png",
+      "copy": {
+        "en": {
+          "title": "openknowledge Download & Desktop Guide | NEXDO",
+          "meta_description": "Download openknowledge desktop editor for macOS, Windows, and Linux. Read features, constraints, and verified release installation steps.",
+          "keyword": "openknowledge desktop app",
+          "summary": "Openknowledge is an AI-native markdown IDE and LLM wiki designed for editing notes, specifications, and knowledge bases. It features a true WYSIWYG interface along with a graph wiki link viewer, file navigator, and side-by-side AI editing integrations. Users can operate it locally for free or utilize cloud collaboration options.",
+          "benefits": "Provides integrated side-by-side AI editing capabilities supporting multiple tools like Claude, Codex, OpenCode, and Pi. Includes an out-of-the-box graph wiki link viewer and supports embeddable HTML and rich components for engineering specs.",
+          "install": "Download the v0 desktop installer package directly from openknowledge.ai/download or the official GitHub releases page. Follow platform-specific steps such as opening the DMG on macOS, running the user-level Setup executable on Windows, or installing deb and rpm packages on Linux.",
+          "limitations": "Stable desktop app downloads and the main website currently remain on version 0 while the repository transitions toward upcoming V1 documentation."
+        },
+        "fr": {
+          "title": "openknowledge Guide de Téléchargement et Bureau | NEXDO",
+          "meta_description": "Téléchargez l'éditeur de bureau openknowledge pour macOS, Windows et Linux. Consultez les fonctionnalités, contraintes et étapes d'installation.",
+          "keyword": "openknowledge application bureau",
+          "summary": "Openknowledge est un IDE markdown natif IA et un wiki LLM conçu pour éditer des notes, des spécifications et des bases de connaissances. Il propose une interface WYSIWYG complète ainsi qu'une visionneuse de liens de wiki graphiques, un navigateur de fichiers et des intégrations d'édition IA côte à côte. Les utilisateurs peuvent l'utiliser localement gratuitement ou opter pour des fonctions de collaboration dans le cloud.",
+          "benefits": "Intègre des fonctionnalités d'édition IA côte à côte prenant en charge divers outils tels que Claude, Codex, OpenCode et Pi. Fournit un visualiseur de liens graphiques prêt à l'emploi et prend en charge du HTML incorporé pour les rapports.",
+          "install": "Téléchargez le programme d'installation de bureau v0 depuis openknowledge.ai/download ou depuis la page des versions GitHub. Exécutez le fichier DMG sur macOS, le programme d'installation Setup sur Windows 10+, ou installez les paquets deb et rpm sur Linux.",
+          "limitations": "Les téléchargements de l'application de bureau stable et le site web officiel restent actuellement sur la version 0 pendant que le dépôt se prépare pour la version V1."
+        },
+        "ar": {
+          "title": "openknowledge تحميل وتطبيق سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل محرر سطح المكتب openknowledge لنظام التشغيل macOS وWindows وLinux. اطلع على الميزات والقيود وخطوات التثبيت الرسمية.",
+          "keyword": "تطبيق openknowledge لسطح المكتب",
+          "summary": "Openknowledge هو محرر ماركداون مدعوم بالذكاء الاصطناعي وويكي LLM مصمم لتحرير الملاحظات والمواصفات وقواعد المعرفة. يحتوي على واجهة WYSIWYG حقيقية إلى جانب عارض روابط ويفي، ومستعرض للملفات، وتكاملات تحرير جنباً إلى جنب بالذكاء الاصطناعي. يمكن تشغيله محلياً مجاناً أو استخدامه للتعاون السحابي.",
+          "benefits": "يوفر إمكانيات تحرير مدمجة جنباً إلى جنب بالذكاء الاصطناعي تدعم أدوات متعددة مثل Claude وCodex وOpenCode وPi. يتضمن عارض روابط رسومي جاهز للاستخدام ويدعم HTML المضمن ومكونات غنية.",
+          "install": "قم بتنزيل حثيث التثبيت لسطح المكتب v0 من openknowledge.ai/download أو من صفحة الإصدارات الرسمية على GitHub. اتبع الخطوات الخاصة بالمنصة مثل فتح ملف DMG على نظام macOS، أو تشغيل مثبت Setup على Windows، أو تثبيت حزم deb وrpm على Linux.",
+          "limitations": "تظل تنزيلات تطبيق سطح المكتب المستقر والموقع الإلكتروني حالياً في الإصدار 0 بينما ينتقل المستودع نحو إصدار V1 القادم."
+        }
+      }
     },
     {
       "id": "zzet/gortex",
@@ -2695,9 +2725,44 @@
       "default_branch": "2_0_master"
     }
   ],
-  "published": [],
-  "failures": {},
-  "attempts": {},
+  "published": [
+    "openknowledge"
+  ],
+  "failures": {
+    "syncthing-macos": "No verified app logo in publisher README or repository",
+    "urbackup-backend": "No verified app logo in publisher README or repository",
+    "docker-credential-helpers": "No verified app logo in publisher README or repository",
+    "vykar": "No verified app logo in publisher README or repository",
+    "openxplorer": "No verified app logo in publisher README or repository",
+    "slackdump": "No verified app logo in publisher README or repository",
+    "snx-rs": "No verified app logo in publisher README or repository",
+    "alvin9999-sub": "No verified app logo in publisher README or repository",
+    "moonlight-qt": "No verified app logo in publisher README or repository",
+    "activitywatch": "No verified app logo in publisher README or repository",
+    "compartment": "No verified app logo in publisher README or repository",
+    "cli": "No verified app logo in publisher README or repository",
+    "i2pd": "No verified app logo in publisher README or repository",
+    "codex": "No verified app logo in publisher README or repository",
+    "vnote": "No verified app logo in publisher README or repository"
+  },
+  "attempts": {
+    "syncthing-macos": 1,
+    "urbackup-backend": 1,
+    "docker-credential-helpers": 1,
+    "vykar": 1,
+    "openxplorer": 1,
+    "slackdump": 1,
+    "snx-rs": 1,
+    "alvin9999-sub": 1,
+    "moonlight-qt": 1,
+    "activitywatch": 1,
+    "compartment": 1,
+    "cli": 1,
+    "i2pd": 1,
+    "codex": 1,
+    "vnote": 1,
+    "openknowledge": 1
+  },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 7,

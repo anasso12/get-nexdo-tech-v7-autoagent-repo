@@ -48088,5 +48088,84 @@
         "limitations": "تتطلب عملية تجميع وتشغيل الكود إدخال كلمة مرور، ولا تدعم اللغة استخدام متغيرات البيئة (environment variables) لإدارة الاعتمادات لأسباب تتعلق بسياسة الأمان."
       }
     }
+  },
+  {
+    "id": "inkeep/openknowledge",
+    "slug": "openknowledge",
+    "name": "openknowledge",
+    "description": "Beautiful, AI-native markdown IDE and LLM wiki",
+    "stars": 5008,
+    "last_release": "2026-12-14T14:30:59Z",
+    "last_push": "2026-12-16T02:18:00Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "OpenKnowledge-aarch64.rpm",
+      "OpenKnowledge-amd64.deb",
+      "OpenKnowledge-arm64.deb",
+      "OpenKnowledge-arm64.dmg",
+      "OpenKnowledge-Setup-arm64.exe",
+      "OpenKnowledge-Setup-x64.exe",
+      "OpenKnowledge-x86_64.rpm"
+    ],
+    "repo_url": "https://github.com/inkeep/openknowledge",
+    "release_url": "https://github.com/inkeep/openknowledge/releases/tag/v0.89.23",
+    "topics": [
+      "2nd-brain",
+      "agent-skills",
+      "claude",
+      "codex",
+      "company-brain",
+      "docs",
+      "knowledge-",
+      "knowledge-base",
+      "knowledge-management",
+      "llm",
+      "llm-wiki",
+      "llm-wiki-karpathy",
+      "markdown",
+      "markdown-editor",
+      "md",
+      "mdx",
+      "notes",
+      "pkm",
+      "second-brain",
+      "skills"
+    ],
+    "category": "Creative",
+    "score": 81.696,
+    "trends": [],
+    "selected_date": "2026-12-16",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/inkeep/openknowledge/main/packages/app/public/app-icon-512.png",
+    "copy": {
+      "en": {
+        "title": "openknowledge Download & Desktop Guide | NEXDO",
+        "meta_description": "Download openknowledge desktop editor for macOS, Windows, and Linux. Read features, constraints, and verified release installation steps.",
+        "keyword": "openknowledge desktop app",
+        "summary": "Openknowledge is an AI-native markdown IDE and LLM wiki designed for editing notes, specifications, and knowledge bases. It features a true WYSIWYG interface along with a graph wiki link viewer, file navigator, and side-by-side AI editing integrations. Users can operate it locally for free or utilize cloud collaboration options.",
+        "benefits": "Provides integrated side-by-side AI editing capabilities supporting multiple tools like Claude, Codex, OpenCode, and Pi. Includes an out-of-the-box graph wiki link viewer and supports embeddable HTML and rich components for engineering specs.",
+        "install": "Download the v0 desktop installer package directly from openknowledge.ai/download or the official GitHub releases page. Follow platform-specific steps such as opening the DMG on macOS, running the user-level Setup executable on Windows, or installing deb and rpm packages on Linux.",
+        "limitations": "Stable desktop app downloads and the main website currently remain on version 0 while the repository transitions toward upcoming V1 documentation."
+      },
+      "fr": {
+        "title": "openknowledge Guide de Téléchargement et Bureau | NEXDO",
+        "meta_description": "Téléchargez l'éditeur de bureau openknowledge pour macOS, Windows et Linux. Consultez les fonctionnalités, contraintes et étapes d'installation.",
+        "keyword": "openknowledge application bureau",
+        "summary": "Openknowledge est un IDE markdown natif IA et un wiki LLM conçu pour éditer des notes, des spécifications et des bases de connaissances. Il propose une interface WYSIWYG complète ainsi qu'une visionneuse de liens de wiki graphiques, un navigateur de fichiers et des intégrations d'édition IA côte à côte. Les utilisateurs peuvent l'utiliser localement gratuitement ou opter pour des fonctions de collaboration dans le cloud.",
+        "benefits": "Intègre des fonctionnalités d'édition IA côte à côte prenant en charge divers outils tels que Claude, Codex, OpenCode et Pi. Fournit un visualiseur de liens graphiques prêt à l'emploi et prend en charge du HTML incorporé pour les rapports.",
+        "install": "Téléchargez le programme d'installation de bureau v0 depuis openknowledge.ai/download ou depuis la page des versions GitHub. Exécutez le fichier DMG sur macOS, le programme d'installation Setup sur Windows 10+, ou installez les paquets deb et rpm sur Linux.",
+        "limitations": "Les téléchargements de l'application de bureau stable et le site web officiel restent actuellement sur la version 0 pendant que le dépôt se prépare pour la version V1."
+      },
+      "ar": {
+        "title": "openknowledge تحميل وتطبيق سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل محرر سطح المكتب openknowledge لنظام التشغيل macOS وWindows وLinux. اطلع على الميزات والقيود وخطوات التثبيت الرسمية.",
+        "keyword": "تطبيق openknowledge لسطح المكتب",
+        "summary": "Openknowledge هو محرر ماركداون مدعوم بالذكاء الاصطناعي وويكي LLM مصمم لتحرير الملاحظات والمواصفات وقواعد المعرفة. يحتوي على واجهة WYSIWYG حقيقية إلى جانب عارض روابط ويفي، ومستعرض للملفات، وتكاملات تحرير جنباً إلى جنب بالذكاء الاصطناعي. يمكن تشغيله محلياً مجاناً أو استخدامه للتعاون السحابي.",
+        "benefits": "يوفر إمكانيات تحرير مدمجة جنباً إلى جنب بالذكاء الاصطناعي تدعم أدوات متعددة مثل Claude وCodex وOpenCode وPi. يتضمن عارض روابط رسومي جاهز للاستخدام ويدعم HTML المضمن ومكونات غنية.",
+        "install": "قم بتنزيل حثيث التثبيت لسطح المكتب v0 من openknowledge.ai/download أو من صفحة الإصدارات الرسمية على GitHub. اتبع الخطوات الخاصة بالمنصة مثل فتح ملف DMG على نظام macOS، أو تشغيل مثبت Setup على Windows، أو تثبيت حزم deb وrpm على Linux.",
+        "limitations": "تظل تنزيلات تطبيق سطح المكتب المستقر والموقع الإلكتروني حالياً في الإصدار 0 بينما ينتقل المستودع نحو إصدار V1 القادم."
+      }
+    }
   }
 ]
