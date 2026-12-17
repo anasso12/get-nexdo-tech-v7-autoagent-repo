@@ -3081,7 +3081,37 @@
       "trends": [],
       "selected_date": "2026-12-17",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/dorylab/dory/main/apps/web/public/images/logos/clickhouse.svg",
+      "copy": {
+        "en": {
+          "title": "Dory Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Dory desktop app to explore databases, run queries, and collaborate with AI agents. Review installation steps, open-source constraints, and features.",
+          "keyword": "Dory desktop app",
+          "summary": "Dory is a data analysis workspace designed for collaboration between human users and AI agents. It functions as an everyday SQL client for exploring databases, executing queries, charting results, and building reports based on specific team metric definitions.",
+          "benefits": "Users can manage multi-tab SQL queries, inspect execution history, and visualize database schemas through diagrams. AI integration allows operators to generate, explain, or fix queries and construct reports dynamically.",
+          "install": "Download the appropriate installer or package from the official GitHub releases page. Open the application, select Try Dory without an account on the sign-in screen, and configure your database connection.",
+          "limitations": "Requires manual configuration of database connections and relies on project knowledge bases for custom metric definitions. Hardware compatibility and exact self-hosting prerequisites depend on external publisher specifications."
+        },
+        "fr": {
+          "title": "Télécharger Dory et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau Dory pour explorer des bases de données et collaborer avec des agents IA. Consultez l'installation et les limites.",
+          "keyword": "application de bureau Dory",
+          "summary": "Dory est un espace de travail d'analyse de données où les utilisateurs et les agents IA travaillent ensemble. Il sert de client SQL quotidien pour explorer des bases de données, exécuter des requêtes, tracer des résultats et élaborer des rapports.",
+          "benefits": "Permet de gérer des requêtes SQL sur plusieurs onglets, d'inspecter l'historique d'exécution et de visualiser les schémas de bases de données. L'assistant IA aide à expliquer, réécrire ou corriger des requêtes en utilisant le schéma actuel.",
+          "install": "Téléchargez le fichier d'installation depuis la page officielle des versions GitHub. Ouvrez l'application, sélectionnez l'option d'utilisation sans compte sur l'écran de connexion et ajoutez une connexion de base de données.",
+          "limitations": "Nécessite la configuration manuelle des sources de données et dépend des définitions de métriques fournies pour l'analyse des agents."
+        },
+        "ar": {
+          "title": "dory | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب Dory لاستكشاف قواعد البيانات وتشغيل الاستعلامات والتعاون مع وكلاء الذكاء الاصطناعي. مراجعة خطوات التثبيت والقيود.",
+          "keyword": "تطبيق سطح المكتب Dory",
+          "summary": "Dory هو مساحة عمل لتحليل البيانات حيث يعمل البشر وكلاء الذكاء الاصطناعي معًا. يعمل كعميل SQL يومي لاستكشاف قواعد البيانات، وتنفيذ الاستعلامات، وتنسيق النتائج، وإنشاء التقارير بناءً على تعريفات المقاييس.",
+          "benefits": "يسهل إدارة استعلامات SQL عبر علامات تبويب متعددة، وفحص محفوظات التنفيذ، وعرض مخططات قواعد البيانات. يساعد مساعد الذكاء الاصطناعي في شرح أو إعادة كتابة أو إصلاح الاستعلامات بناءً على مخطط العمل الحالي.",
+          "install": "قم بتنزيل الحزمة المناسبة من صفحة الإصدارات الرسمية على GitHub. افتح التطبيق، وحدد خيار التجربة بدون حساب على شاشة تسجيل الدخول، ثم أضف اتصال قاعدة البيانات.",
+          "limitations": "يتطلب إعدادًا يدويًا لاتصالات قواعد البيانات ويعتمد على قواعد المعرفة المحددة مسبقًا لعمل الوكلاء."
+        }
+      }
     },
     {
       "id": "hzc073/memoflow",
@@ -3264,7 +3294,8 @@
     "cartcut",
     "editorconfig-checker",
     "kori",
-    "usage4claude"
+    "usage4claude",
+    "dory"
   ],
   "failures": {
     "cli": "No verified app logo in publisher README or repository",
@@ -3365,7 +3396,8 @@
     "rclone": 1,
     "1remote": 1,
     "kori": 1,
-    "usage4claude": 1
+    "usage4claude": 1,
+    "dory": 1
   },
   "target_per_category": 10,
   "available_by_category": {
