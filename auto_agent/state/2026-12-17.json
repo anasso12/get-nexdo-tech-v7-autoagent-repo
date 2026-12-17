@@ -1600,7 +1600,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.kmail2.svg",
-      "source_readme": "KMail is a state-of-the-art email client that integrates well with widely used email providers like GMail. It provides many tools and features to maximize your productivity and makes working with large email accounts easy and fast. KMail supports a large variety of email protocols - POP3, IMAP, Microsoft Exchange (EWS) and more. The KMail email viewer removes ads and tracking code from your emails using a more powerful ad blocker written in Rust. The email composer now directly shows the validity and the trust level of the OpenPGP keys of your recipients and warns you when one of their keys is almost expired or expired. In addition of a variety of pre-existing online services, KMail now supports a few offline and open source AI features. Translations can be configured to use the Bergamot translation model, also used by Firefox. It can also use the vosk-api engine to convert speech to text. Note that by default, all these AI features are disabled and you need to explicitly enable them in the KMail settings."
+      "source_readme": "KMail is a state-of-the-art email client that integrates well with widely used email providers like GMail. It provides many tools and features to maximize your productivity and makes working with large email accounts easy and fast. KMail supports a large variety of email protocols - POP3, IMAP, Microsoft Exchange (EWS) and more. The KMail email viewer removes ads and tracking code from your emails using a more powerful ad blocker written in Rust. The email composer now directly shows the validity and the trust level of the OpenPGP keys of your recipients and warns you when one of their keys is almost expired or expired. In addition of a variety of pre-existing online services, KMail now supports a few offline and open source AI features. Translations can be configured to use the Bergamot translation model, also used by Firefox. It can also use the vosk-api engine to convert speech to text. Note that by default, all these AI features are disabled and you need to explicitly enable them in the KMail settings.",
+      "copy": {
+        "en": {
+          "title": "KMail Download & Desktop Guide | NEXDO",
+          "meta_description": "Download KMail desktop software to manage large email accounts with POP3, IMAP, and Microsoft Exchange support. Read the complete installation guide.",
+          "keyword": "KMail desktop email client",
+          "summary": "KMail is a desktop email client that integrates with providers like Gmail and supports POP3, IMAP, and Microsoft Exchange EWS protocols. It includes an ad and tracking code blocker written in Rust, along with OpenPGP key trust level displays in the composer. Optional features include offline open-source AI tools for text translation via Bergamot and speech-to-text conversion using vosk-api.",
+          "benefits": "Handles large email accounts efficiently and includes built-in privacy tools that remove trackers and ads. Provides advanced security visibility by displaying OpenPGP key validity directly within the message composer.",
+          "install": "Review the application details and download the software directly from the official KDE applications catalog. Follow the standard installation instructions provided on the official repository website.",
+          "limitations": "AI features such as offline translation and speech-to-text are disabled by default and require manual activation in settings. Specific release version data and compatibility details are not provided by the publisher."
+        },
+        "fr": {
+          "title": "Télécharger KMail et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez le client de messagerie KMail pour gérer de grands comptes e-mail avec POP3, IMAP et Exchange. Consultez le guide d'installation officiel.",
+          "keyword": "client email KMail bureau",
+          "summary": "KMail est un client de messagerie de bureau qui s'intègre avec des fournisseurs comme Gmail et prend en charge les protocoles POP3, IMAP et Microsoft Exchange EWS. Il intègre un bloqueur de publicités et de traqueurs en Rust, ainsi qu'un affichage de la validité des clés OpenPGP dans le compositeur. Des fonctionnalités d'IA hors ligne facultatives sont disponibles pour la traduction et la conversion de la parole en texte.",
+          "benefits": "Gère efficacement les grands volumes de courrier tout en renforçant la confidentialité grâce à la suppression des traqueurs. Affiche directement le niveau de confiance des clés OpenPGP des destinataires lors de la rédaction.",
+          "install": "Consultez les informations de l'application et téléchargez le logiciel directement depuis le catalogue officiel des applications KDE. Suivez les instructions d'installation indiquées sur le site du dépôt officiel.",
+          "limitations": "Les fonctionnalités d'intelligence artificielle sont désactivées par défaut et nécessitent une activation manuelle dans les paramètres. Les données de version spécifique et les détails de compatibilité ne sont pas fournis."
+        },
+        "ar": {
+          "title": "تنزيل برنامج KMail ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل عميل البريد الإلكتروني KMail لإدارة الحسابات الكبيرة مع دعم POP3 وIMAP وExchange. اقرأ دليل التثبيت الرسمي.",
+          "keyword": "عميل البريد KMail سطح المكتب",
+          "summary": "برنامج KMail هو عميل بريد إلكتروني لسطح المكتب يتكامل مع مزودي الخدمة مثل جبار ويدعم بروتوكولات POP3 وIMAP وMicrosoft Exchange EWS. يتضمن مانعاً للإعلانات وأكواد التتبع مكتوباً بلغة Rust، بالإضافة إلى عرض مستوى موثوقية مفاتيح OpenPGP في محرر الرسائل. كما يتيح ميزات الذكاء الاصطناعي الاختيارية غير المتصلة بالإنترنت للترجمة وتحويل الكلام إلى نص.",
+          "benefits": "يتعامل مع حسابات البريد الإلكتروني الكبيرة بكفاءة ويحتوي على أدوات خصوصية مدمجة لإزالة المتعقباعات. يوفر وضوحاً أمنياً متقدماً من خلال عرض صلاحية مفاتيح OpenPGP مباشرة داخل محرر الرسائل.",
+          "install": "راجع تفاصيل التطبيق وقم بتنزيل البرمجيات مباشرة من كتالوج تطبيقات KDE الرسمي. اتبع إرشادات التثبيت القياسية المتوفرة على موقع المستودع الرسمي.",
+          "limitations": "ميزات الذكاء الاصطناعي معطلة افتراضياً وتتطلب تفعيلًا يدويًا في الإعدادات. بيانات إصدار البرنامج المحددة وتفاصيل توافق الأجهزة غير متوفرة من الناشر."
+        }
+      }
     },
     {
       "id": "kde:kmymoney",
@@ -2380,7 +2409,8 @@
     "meld",
     "basket",
     "chessament",
-    "kile"
+    "kile",
+    "kmail2"
   ],
   "failures": {
     "cli": "No verified app logo in publisher README or repository",
@@ -2455,7 +2485,8 @@
     "arianna": 1,
     "basket": 1,
     "chessament": 1,
-    "kile": 1
+    "kile": 1,
+    "kmail2": 1
   },
   "target_per_category": 10,
   "available_by_category": {
