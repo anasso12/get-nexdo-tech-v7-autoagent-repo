@@ -2974,7 +2974,37 @@
       "trends": [],
       "selected_date": "2026-12-17",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/f-is-h/Usage4Claude/main/docs/images/bar.icon@2x.png",
+      "copy": {
+        "en": {
+          "title": "Usage4Claude Download & Desktop Guide | NEXDO",
+          "meta_description": "Monitor your Claude and Codex subscription usage limits directly from your macOS menu bar with Usage4Claude. Track quotas in real-time with visual graphs.",
+          "keyword": "Usage4Claude macOS menu bar tracker",
+          "summary": "Usage4Claude is a macOS utility designed to track Claude and Codex subscription quotas directly from the system menu bar. It provides real-time monitoring for 5-hour, 7-day, and extra usage limits, supporting various account types including Pro, Team, and Enterprise.",
+          "benefits": "The application offers visual tracking through ring or pace graphs to help users manage their remaining model capacity. It automatically updates menu bar icons to reflect current usage levels for both Claude and Codex services.",
+          "install": "Download the latest .dmg file from the official GitHub releases page at https://github.com/f-is-h/Usage4Claude/releases. Open the downloaded disk image and drag the application to your Applications folder to complete the installation.",
+          "limitations": "Free accounts are not supported as they lack a usage dashboard. Team and Enterprise users must ensure their administrator has enabled the member usage dashboard for the tool to function."
+        },
+        "fr": {
+          "title": "Usage4Claude : Guide de téléchargement et bureau | NEXDO",
+          "meta_description": "Suivez vos limites d'utilisation Claude et Codex depuis la barre des menus macOS avec Usage4Claude. Visualisez vos quotas en temps réel.",
+          "keyword": "Usage4Claude suivi quota macOS",
+          "summary": "Usage4Claude est un utilitaire pour macOS permettant de surveiller les quotas d'abonnement Claude et Codex directement depuis la barre des menus. Il affiche en temps réel les limites de 5 heures, 7 jours et l'utilisation supplémentaire pour les comptes Pro, Team et Enterprise.",
+          "benefits": "L'outil propose des graphiques en anneau ou de rythme pour visualiser la consommation des modèles. Les icônes de la barre des menus changent dynamiquement pour refléter le niveau d'utilisation actuel.",
+          "install": "Téléchargez le fichier .dmg le plus récent depuis la page officielle des versions sur GitHub à l'adresse https://github.com/f-is-h/Usage4Claude/releases. Ouvrez l'image disque et déplacez l'application dans votre dossier Applications pour l'installer.",
+          "limitations": "Les comptes gratuits ne sont pas pris en charge car ils ne disposent pas de tableau de bord d'utilisation. Pour les comptes Team et Enterprise, l'administrateur doit activer le tableau de bord des membres."
+        },
+        "ar": {
+          "title": "تحميل Usage4Claude ودليل سطح المكتب | NEXDO",
+          "meta_description": "راقب حدود استخدام اشتراك Claude و Codex مباشرة من شريط القوائم في نظام macOS. تتبع الحصص في الوقت الفعلي باستخدام رسوم بيانية.",
+          "keyword": "Usage4Claude تتبع الاستخدام macOS",
+          "summary": "تطبيق Usage4Claude هو أداة لنظام macOS تتيح مراقبة حصص اشتراك Claude و Codex مباشرة من شريط القوائم. يوفر التطبيق تتبعاً لحظياً لحدود الـ 5 ساعات والـ 7 أيام والاستخدام الإضافي، مع دعم حسابات Pro و Team و Enterprise.",
+          "benefits": "يوفر التطبيق رسوماً بيانية دائرية أو خطية لمساعدة المستخدمين على إدارة سعة النماذج المتبقية لديهم. تقوم أيقونات شريط القوائم بالتحديث تلقائياً لتعكس مستويات الاستخدام الحالية لكل من خدمتي Claude و Codex.",
+          "install": "قم بتحميل أحدث ملف .dmg من صفحة الإصدارات الرسمية على GitHub عبر الرابط https://github.com/f-is-h/Usage4Claude/releases. افتح ملف القرص الذي تم تحميله واسحب التطبيق إلى مجلد التطبيقات لإتمام التثبيت.",
+          "limitations": "الحسابات المجانية غير مدعومة لعدم توفر لوحة تحكم للاستخدام. بالنسبة لحسابات Team و Enterprise، يجب على المسؤول تفعيل لوحة تحكم استخدام الأعضاء ليعمل التطبيق."
+        }
+      }
     },
     {
       "id": "tomasz-tomczyk/crit",
@@ -3233,7 +3263,8 @@
     "mindforger",
     "cartcut",
     "editorconfig-checker",
-    "kori"
+    "kori",
+    "usage4claude"
   ],
   "failures": {
     "cli": "No verified app logo in publisher README or repository",
@@ -3333,7 +3364,8 @@
     "borg-calendar": 1,
     "rclone": 1,
     "1remote": 1,
-    "kori": 1
+    "kori": 1,
+    "usage4claude": 1
   },
   "target_per_category": 10,
   "available_by_category": {
