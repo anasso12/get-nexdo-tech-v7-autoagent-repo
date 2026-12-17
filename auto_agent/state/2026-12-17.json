@@ -1064,7 +1064,37 @@
       "trends": [],
       "selected_date": "2026-12-17",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Shrey113/Adb-Device-Manager/main/images/ADB%20Device%20Manager.png",
+      "copy": {
+        "en": {
+          "title": "Adb-Device-Manager Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Adb-Device-Manager to mirror Android screens, transfer files, and control devices via ADB Mode or App Mode on Windows and Linux.",
+          "keyword": "Adb-Device-Manager desktop",
+          "summary": "Adb-Device-Manager is a desktop application for Windows and Linux providing dual-control Android management. It features ADB Mode for low-level system control via USB or wireless debugging and App Mode for Wi-Fi over LAN interactions. Users can mirror phone screens, handle calls, sync notifications, and run Android apps in resizable windows.",
+          "benefits": "Enables real-time screen mirroring, audio streaming, and remote input control using a PC keyboard and mouse. Supports simultaneous ADB Mode and App Mode operation for a complete Android-to-desktop experience.",
+          "install": "Obtain the ADB-Device-Manager-Setup.exe installer directly from the official GitHub repository releases page. Execute the downloaded setup file on a compatible Windows system to complete the installation.",
+          "limitations": "Requires proper configuration of ADB debugging or local network connectivity depending on the chosen operating mode. Feature availability may vary across different host platforms and Android device configurations."
+        },
+        "fr": {
+          "title": "Télécharger Adb-Device-Manager et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez Adb-Device-Manager pour refléter l'écran Android, transférer des fichiers et gérer vos appareils sous Windows et Linux.",
+          "keyword": "Adb-Device-Manager bureau",
+          "summary": "Adb-Device-Manager est une application de bureau pour Windows et Linux offrant une double gestion des appareils Android. Elle comprend le mode ADB pour un contrôle système de bas niveau via USB ou Wi-Fi et le mode application pour le réseau local. Les utilisateurs peuvent dupliquer des écrans, gérer des appels, synchroniser des notifications et exécuter des applications dans des fenêtres redimensionnables.",
+          "benefits": "Permet la mise en miroir d'écran en temps réel, la lecture audio et le contrôle d'entrée à distance avec le clavier et la souris. Prend en charge le fonctionnement simultané des deux modes de connexion.",
+          "install": "Téléchargez le programme d'installation ADB-Device-Manager-Setup.exe directement depuis la page des versions du dépôt GitHub officiel. Exécutez le fichier d'installation téléchargé sur un système Windows compatible.",
+          "limitations": "Nécessite une configuration appropriée du débogage ADB ou de la connectivité réseau selon le mode sélectionné. La disponibilité des fonctionnalités peut varier selon l'appareil Android."
+        },
+        "ar": {
+          "title": "تنزيل Adb-Device-Manager ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Adb-Device-Manager لعرض شاشات أندرويد، نقل الملفات، وإدارة الأجهزة عبر وضع ADB أو وضع التطبيق على ويندوز ولينكس.",
+          "keyword": "Adb-Device-Manager سطح المكتب",
+          "summary": "تطبيق Adb-Device-Manager هو برنامج لسطح المكتب لنظامي ويندوز ولينكس يوفر إدارة مزدوجة لأجهزة أندرويد. يتضمن وضع ADB للتحكم العالي عبر اتصال USB أو اللاسلكي ووضع التطبيق للتفاعل عبر الشبكة المحلية. يمكن للمستخدمين عكس الشاشات، إدارة المكالمات، مزامنة الإشعارات، وتشغيل التطبيقات في نوافذ قابلة لتغيير الحجم.",
+          "benefits": "يتيح انعكاس الشاشة في الوقت الفعلي، بث الصوت، والتحكم المدخلات عن طريق لوحة المفاتيح والفأرة. يدعم التشغيل المتزامن لكل من وضع ADB ووضع التطبيق للحصول على تجربة متكاملة.",
+          "install": "احصل على ملف التثبيت ADB-Device-Manager-Setup.exe مباشرة من صفحة الإصدارات في مستودع GitHub الرسمي. قم بتشغيل ملف الإعداد الذي تم تنزيله على نظام ويندوز المتوافق لإكمال التثبيت.",
+          "limitations": "يتطلب تكوينًا صحيحًا لتصحيح أخطاء ADB أو الاتصال بالشبكة المحلية وفقًا للوضع المختار. قد تختلف توفر الميزات باختلاف تكوينات أجهزة أندرويد."
+        }
+      }
     },
     {
       "id": "wenxig/alvin9999-sub",
@@ -2229,7 +2259,8 @@
   ],
   "published": [
     "codeburn",
-    "ovis"
+    "ovis",
+    "adb-device-manager"
   ],
   "failures": {
     "cli": "No verified app logo in publisher README or repository",
@@ -2246,7 +2277,20 @@
     "i2pd": "No verified app logo in publisher README or repository",
     "codex": "No verified app logo in publisher README or repository",
     "rtk": "No verified app logo in publisher README or repository",
-    "vnote": "No verified app logo in publisher README or repository"
+    "vnote": "No verified app logo in publisher README or repository",
+    "doublecmd": "No verified app logo in publisher README or repository",
+    "pdd": "No verified app logo in publisher README or repository",
+    "rocket-chat-electron": "No verified app logo in publisher README or repository",
+    "otel-desktop-viewer": "No verified app logo in publisher README or repository",
+    "snowair": "No verified app logo in publisher README or repository",
+    "codeaf": "No verified app logo in publisher README or repository",
+    "nomo": "No verified app logo in publisher README or repository",
+    "yapa-2": "No verified app logo in publisher README or repository",
+    "tinta": "No verified app logo in publisher README or repository",
+    "neomacs": "No verified app logo in publisher README or repository",
+    "windshift": "No verified app logo in publisher README or repository",
+    "kitty": "No verified app logo in publisher README or repository",
+    "epiq": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "cli": 1,
@@ -2265,7 +2309,21 @@
     "rtk": 1,
     "codeburn": 1,
     "vnote": 1,
-    "ovis": 1
+    "ovis": 1,
+    "doublecmd": 1,
+    "pdd": 1,
+    "rocket-chat-electron": 1,
+    "otel-desktop-viewer": 1,
+    "snowair": 1,
+    "codeaf": 1,
+    "nomo": 1,
+    "yapa-2": 1,
+    "tinta": 1,
+    "neomacs": 1,
+    "windshift": 1,
+    "kitty": 1,
+    "epiq": 1,
+    "adb-device-manager": 1
   },
   "target_per_category": 10,
   "available_by_category": {
