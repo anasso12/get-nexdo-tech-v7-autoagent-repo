@@ -1712,7 +1712,36 @@
       "source_type": "kde",
       "discovery_source": "KDE Apps",
       "logo_url": "https://apps.kde.org/app-icons/org.kde.kongress.svg",
-      "source_readme": "Kongress nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/kongress-nightly/org.kde.kongress.flatpakref"
+      "source_readme": "Kongress nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/kongress-nightly/org.kde.kongress.flatpakref",
+      "copy": {
+        "en": {
+          "title": "Kongress Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Kongress developer software for desktop. Access testing builds from the KDE CDN and install via flatpakref or terminal commands.",
+          "keyword": "Kongress desktop software",
+          "summary": "Kongress is a KDE desktop application categorized under developer tools and licensed under the GPL-2.0-or-later. Nightly installers are provided directly from the KDE CDN specifically for testing and feedback purposes. Users can participate in development by testing these unreleased builds generated from the latest development branch.",
+          "benefits": "Provides direct access to nightly development builds from the official KDE repository. Allows developers and testers to participate in the application's improvement process.",
+          "install": "Download the flatpakref file from the official source and open it with your desktop software center. Alternatively, run the flatpak install command in your terminal to complete the setup.",
+          "limitations": "Nightly installers are intended strictly for testing purposes and may contain unresolved issues. No stable release details, pricing, or device compatibility constraints are provided in the source."
+        },
+        "fr": {
+          "title": "Télécharger Kongress et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez le logiciel de développement Kongress pour bureau. Obtenez des versions de test depuis le CDN KDE via flatpakref ou terminal.",
+          "keyword": "logiciel bureau Kongress",
+          "summary": "Kongress est une application de bureau KDE classée dans la catégorie des outils de développement et sous licence GPL-2.0-or-later. Des installateurs nocturnes sont fournis directement depuis le CDN KDE spécifiquement pour des objectifs de test et d'évaluation. Les utilisateurs peuvent s'impliquer dans le processus de développement en testant ces versions générées à partir de la branche de développement.",
+          "benefits": "Fournit un accès direct aux versions de développement nocturnes depuis le dépôt officiel KDE. Permet aux testeurs de contribuer à l'amélioration continue du programme.",
+          "install": "Téléchargez le fichier flatpakref depuis la source officielle et ouvrez-le avec votre logithèque de bureau. Vous pouvez également exécuter la commande d'installation flatpak dans votre terminal.",
+          "limitations": "Les versions nocturnes sont strictement destinées aux tests et peuvent présenter des instabilités. Aucune information sur les tarifs, la compatibilité des appareils ou les versions stables n'est fournie."
+        },
+        "ar": {
+          "title": "تحميل برنامج Kongress ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برمجيات المطورين Kongress لسطح المكتب. احصل على إصدارات الاختبار من شبكة KDE CDN واستخدم أوامر الطرفية للتثبيت.",
+          "keyword": "برنامج سطح المكتب Kongress",
+          "summary": "كونغرس هو تطبيق سطح مكتب لبيئة كيدي مصنف ضمن أدوات المطورين ومرخص برخصة GPL-2.0-or-later. تتوفر مثبتات ليلية لتنزيلها مباشرة من شبكة KDE CDN خصيصاً لأغراض الاختبار والمساهمة في التحسين. يتم إنشاء هذه الإصدارات من أحدث فرع للتطوير لتتيح للمستخدمين المشاركة في تقييم البرمجيات.",
+          "benefits": "يوفر إمكانية الوصول المباشر إلى إصدارات التطوير الليلية من مستودع KDE الرسمي. يتيح للمطورين والمختبرين المشاركة في عملية تحسين التطبيق.",
+          "install": "قم بتنزيل ملف flatpakref من المصدر الرسمي وافتحه عبر مركز البرمجيات الخاص بسطح المكتب لديك. بدلاً من ذلك، قم بتشغيل أمر تثبيت flatpak في نافذة الطرفية.",
+          "limitations": "المثبتات الليلية مخصصة حصرياً لأغراض الاختبار وقد تحتوي على مشكلات غير محلولة. لا توجد تفاصيل متاحة حول الأسعار أو توافق الأجهزة أو الإصدارات المستقرة في المصدر."
+        }
+      }
     },
     {
       "id": "kde:lokalize",
@@ -2440,7 +2469,8 @@
     "chessament",
     "kile",
     "kmail2",
-    "kmymoney"
+    "kmymoney",
+    "kongress"
   ],
   "failures": {
     "cli": "No verified app logo in publisher README or repository",
@@ -2517,7 +2547,8 @@
     "chessament": 1,
     "kile": 1,
     "kmail2": 1,
-    "kmymoney": 1
+    "kmymoney": 1,
+    "kongress": 1
   },
   "target_per_category": 10,
   "available_by_category": {
