@@ -49847,5 +49847,61 @@
         "limitations": "ميزات الذكاء الاصطناعي معطلة افتراضياً وتتطلب تفعيلًا يدويًا في الإعدادات. بيانات إصدار البرنامج المحددة وتفاصيل توافق الأجهزة غير متوفرة من الناشر."
       }
     }
+  },
+  {
+    "id": "kde:kmymoney",
+    "slug": "kmymoney",
+    "name": "KMyMoney",
+    "description": "KMyMoney is a personal finance manager by KDE. It comes with a large set of features while being easy to use for the non-technical user.",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-2.0-or-later",
+    "assets": [
+      "KDE desktop application"
+    ],
+    "repo_url": "https://apps.kde.org/kmymoney/",
+    "release_url": "https://apps.kde.org/kmymoney/",
+    "topics": [
+      "kde",
+      "office"
+    ],
+    "category": "Developer",
+    "score": 50,
+    "trends": [],
+    "selected_date": "2026-12-17",
+    "source_type": "kde",
+    "discovery_source": "KDE Apps",
+    "logo_url": "https://apps.kde.org/app-icons/org.kde.kmymoney.svg",
+    "source_readme": "KMyMoney is a personal finance manager by KDE. It comes with a large set of features while being easy to use for the non-technical user. It supports different account types, categorisation of expenses and incomes, reconciliation of bank accounts and import/export to the “QIF” file format.\nDirect download using the OFX and HBCI formats is also possible via plugins.\nOnline banking support (statement download) is also provided for the OFX and HBCI protocols. KMyMoney nightly installers are also available to download from the KDE CDN. These versions are intended for testing purpose. Get involved and help us make them better! Generated from the latest version of the development branch. Download the flatpakref file and open it with your software center for installation or run the following in a terminal:flatpak install --user --or-update https://cdn.kde.org/flatpak/kmymoney-nightly/org.kde.kmymoney.flatpakref",
+    "copy": {
+      "en": {
+        "title": "KMyMoney Download & Desktop Guide | NEXDO",
+        "meta_description": "Download KMyMoney desktop software safely. Manage personal finances, track accounts, and import QIF files using official KDE installation steps.",
+        "keyword": "KMyMoney desktop",
+        "summary": "KMyMoney is a personal finance manager developed by KDE that provides account management, expense categorization, and bank statement reconciliation. It supports QIF import and export, alongside online banking integration via OFX and HBCI protocols. The software aims to offer extensive financial features while remaining accessible to non-technical users.",
+        "benefits": "Users can handle multiple account types and categorize incomes and expenses efficiently. Optional plugins enable direct online banking features and statement downloads using standard financial protocols.",
+        "install": "Download the flatpakref file from the official KDE repository and open it with your local software center. Alternatively, run the flatpak install command provided in the publisher documentation within your terminal.",
+        "limitations": "Nightly installers from the KDE CDN are intended strictly for testing purposes and may lack stability. Specific online banking functionalities depend on proper OFX and HBCI protocol plugin configuration."
+      },
+      "fr": {
+        "title": "KMyMoney Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez le logiciel de bureau KMyMoney en toute sécurité. Gérez vos finances personnelles et importez des fichiers QIF via les sources officielles.",
+        "keyword": "KMyMoney bureau",
+        "summary": "KMyMoney est un gestionnaire de finances personnelles créé par KDE qui permet de suivre les comptes, de catégoriser les dépenses et de rapprocher les relevés bancaires. Il prend en charge l'importation et l'exportation au format QIF ainsi que les protocoles OFX et HBCI. L'application combine des fonctionnalités financières variées avec une utilisation accessible aux non-techniciens.",
+        "benefits": "L'outil permet de gérer différents types de comptes et de structurer les revenus ainsi que les dépenses. Des greffons permettent d'ajouter la prise en charge des services bancaires en ligne et le téléchargement de relevés.",
+        "install": "Téléchargez le fichier flatpakref depuis le site officiel de KDE et ouvrez-le avec votre logithèque. Vous pouvez également exécuter la commande d'installation flatpak appropriée directement dans votre terminal.",
+        "limitations": "Les versions nocturnes issues du CDN de KDE sont destinées aux tests et peuvent présenter des instabilités. Les fonctionnalités bancaires en ligne nécessitent l'utilisation des protocoles OFX ou HBCI."
+      },
+      "ar": {
+        "title": "تنزيل برنامج KMyMoney ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب KMyMoney بطريقة آمنة. إدارة الشؤون المالية الشخصية وتتبع الحسابات واستيراد ملفات QIF باستخدام خطوات التثبيت الرسمية.",
+        "keyword": "KMyMoney لسطح المكتب",
+        "summary": "برنامج KMyMoney هو مدير للمال الشخصي تم تطويره بواسطة KDE، ويتميز بمجموعة واسعة من الميزات مع سهولة الاستخدام للمستخدمين غير التقنيين. يدعم أنواع الحسابات المختلفة، وتصنيف النفقات والإيرادات، ومطابقة الحسابات المصرفية، بالإضافة إلى استيراد وتصدير ملفات QIF. كما يتضمن البرنامج دعمًا للخدمات المصرفية عبر الإنترنت باستخدام بروتوكولات OFX و HBCI.",
+        "benefits": "يساعد المستخدمين على إدارة الحسابات المتعددة وتنظيم الإيرادات والمصروفات بدقة. تتوفر ميزات إضافية لدعم الخدمات المصرفية المباشرة وتنزيل كشوفات الحسابات عبر الملحقات.",
+        "install": "قم بتنزيل ملف flatpakref من المستودع الرسمي لـ KDE وافتحه باستخدام مركز البرمجيات الخاص بك. أو بدلاً من ذلك، قم بتنفيذ أمر التثبيت عبر الطرفية المذكور في وثائق الناشر.",
+        "limitations": "تعتبر النسخ الليلية من شبكة توزيع محتوى KDE مخصصة لأغراض الاختبار فقط وقد تكون غير مستقرار. تعتمد وظائف الخدمات المصرفية عبر الإنترنت على توافر إعدادات بروتوكولي OFX و HBCI."
+      }
+    }
   }
 ]
