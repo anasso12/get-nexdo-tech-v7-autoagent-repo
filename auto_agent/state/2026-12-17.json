@@ -2123,7 +2123,37 @@
       "trends": [],
       "selected_date": "2026-12-17",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/nomacs/nomacs/main/installer/img/nomacs.svg",
+      "copy": {
+        "en": {
+          "title": "nomacs Download & Desktop Guide | NEXDO",
+          "meta_description": "Download nomacs, a free open source image viewer supporting Windows, Linux, and macOS. Read about RAW file support and GPL-3.0 licensing.",
+          "keyword": "nomacs desktop guide",
+          "summary": "nomacs is a free, open source image viewer supporting Windows, Linux, and macOS systems under the GPL-3.0 license. It handles common graphic formats as well as RAW and PSD files, offering features like metadata viewing and thumbnail generation. The software requires Qt6 and supports optional dependencies such as OpenCV and Quazip for extended capabilities.",
+          "benefits": "Supports multiple operating systems and handles standard image formats alongside RAW files. Provides options for compiling from source or downloading pre-built assets for supported platforms.",
+          "install": "Visit the official GitHub repository at https://github.com/nomacs/nomacs/releases/latest to download pre-built assets like the Windows msi installer, Linux AppImage, or macOS dmg files. Alternatively, source code can be cloned and built using CMake with Qt6 dependencies.",
+          "limitations": "Qt5 is no longer supported; the application strictly requires Qt6 and specific third-party libraries for certain optional formats and features."
+        },
+        "fr": {
+          "title": "Télécharger nomacs et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez nomacs, visionneuse d'images libre et gratuite pour Windows, Linux et macOS. Formats RAW et PSD pris en charge sous licence GPL-3.0.",
+          "keyword": "guide bureau nomacs",
+          "summary": "nomacs est une visionneuse d'images gratuite et open source compatible avec Windows, Linux et macOS sous licence GPL-3.0. Elle permet de visualiser les formats d'image courants ainsi que les fichiers RAW et PSD, tout en gérant les métadonnées. Le logiciel repose sur Qt6 et prend en charge des bibliothèques optionnelles pour étendre ses fonctionnalités.",
+          "benefits": "Prend en charge plusieurs systèmes d'exploitation et lit les formats d'image standard ainsi que les fichiers RAW. Permet de choisir entre les binaires officiels et une compilation à partir du code source.",
+          "install": "Visitez le dépôt GitHub officiel sur https://github.com/nomacs/nomacs/releases/latest pour télécharger les paquets précompilés adaptés à votre système. Vous pouvez aussi cloner le code source pour le compiler via CMake et Qt6.",
+          "limitations": "Qt5 n'est plus pris en charge et l'application exige strictement Qt6 ainsi que des dépendances spécifiques pour certaines fonctionnalités."
+        },
+        "ar": {
+          "title": "تحميل برنامج nomacs ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل nomacs، عارض صور مجاني ومفتوح المصدر لنظام التشغيل ويندوز ولينكس وماك. يدعم ملفات RAW برخصة GPL-3.0.",
+          "keyword": "دليل سطح المكتب nomacs",
+          "summary": "برنامج nomacs هو عارض صور مجاني ومفتوح المصدر يدعم أنظمة ويندوز ولينكس وماك بموجب رخصة GPL-3.0. يتعامل البرنامج مع تنسيقات الصور الشائعة بالإضافة إلى ملفات RAW و PSD، ويقدم ميزات مثل عرض البيانات الوصفية وإنشاء الصور المصغرة. يتطلب البرنامج مكتبة Qt6 ويدعم تبعيات اختيارية مثل OpenCV و Quazip للحصول على قدرات إضافية.",
+          "benefits": "يدعم أنظمة تشغيل متعددة ويعرض تنسيقات الصور القياسية إلى جانب ملفات RAW. يوفر خيارات لتنزيل الملفات الجاهزة أو بناء التطبيق من الشيفرة المصدرية.",
+          "install": "قم بزيارة مستودع GitHub الرسمي على الرابط https://github.com/nomacs/nomacs/releases/latest لتنزيل الملفات الجاهزة مثل حزم التثبيت الخاصة بنظام ويندوز أو لينكس أو ماك. بدلاً من ذلك، يمكن استنساخ الشيفرة المصدرية وبناؤها باستخدام CMake مع تبعيات Qt6.",
+          "limitations": "لم يعد إصدار Qt5 مدعوماً؛ يتطلب التطبيق بشكل صارم إصدار Qt6 ومكتبات خارجية محددة لبعض التنسيقات والميزات الاختيارية."
+        }
+      }
     },
     {
       "id": "vifm/vifm",
@@ -2560,7 +2590,8 @@
     "kongress",
     "lokalize",
     "marknote",
-    "calligraplan"
+    "calligraplan",
+    "nomacs"
   ],
   "failures": {
     "cli": "No verified app logo in publisher README or repository",
@@ -2594,7 +2625,8 @@
     "kiri": "No verified app logo in publisher README or repository",
     "microsoft-onenote-install": "Expecting property name enclosed in double quotes: line 3 column 5 (char 16)",
     "adrafinil": "No verified app logo in publisher README or repository",
-    "arianna": "Expecting property name enclosed in double quotes: line 3 column 5 (char 16)"
+    "arianna": "Expecting property name enclosed in double quotes: line 3 column 5 (char 16)",
+    "screenrecorder": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "cli": 1,
@@ -2641,7 +2673,9 @@
     "kongress": 1,
     "lokalize": 1,
     "marknote": 1,
-    "calligraplan": 1
+    "calligraplan": 1,
+    "screenrecorder": 1,
+    "nomacs": 1
   },
   "target_per_category": 10,
   "available_by_category": {
