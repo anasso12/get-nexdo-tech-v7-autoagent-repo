@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 138813,
+      "stars": 138816,
       "last_release": "2026-12-15T22:13:51Z",
       "last_push": "2026-12-17T01:50:46Z",
       "license": "Apache-2.0",
@@ -40,9 +40,9 @@
       "slug": "rtk",
       "name": "rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 90126,
+      "stars": 90128,
       "last_release": "2026-12-16T08:26:32Z",
-      "last_push": "2026-12-17T02:08:27Z",
+      "last_push": "2026-12-17T02:22:03Z",
       "license": "Apache-2.0",
       "assets": [
         "rtk-1.4.0-1.aarch64.rpm",
@@ -155,7 +155,7 @@
       "description": "A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, and plain text.",
       "stars": 13108,
       "last_release": "2026-12-13T14:24:29Z",
-      "last_push": "2026-12-17T02:08:53Z",
+      "last_push": "2026-12-17T02:36:29Z",
       "license": "LGPL-3.0",
       "assets": [
         "VNote-4.18.0-linux-arm64.AppImage",
@@ -223,7 +223,7 @@
         "x509"
       ],
       "category": "Security",
-      "score": 82.21,
+      "score": 81.01,
       "trends": [],
       "selected_date": "2026-12-17",
       "discovery_source": "GitHub",
@@ -345,7 +345,7 @@
       "slug": "pdd",
       "name": "pdd",
       "description": " Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.",
-      "stars": 1557,
+      "stars": 1558,
       "last_release": "2026-12-16T08:15:30Z",
       "last_push": "2026-12-17T01:57:56Z",
       "license": "MIT",
@@ -368,7 +368,7 @@
         "prompts-template"
       ],
       "category": "Developer",
-      "score": 76.607,
+      "score": 76.611,
       "trends": [],
       "selected_date": "2026-12-17",
       "discovery_source": "GitHub",
@@ -541,7 +541,7 @@
       "slug": "snowair",
       "name": "SnowAir",
       "description": "SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。",
-      "stars": 1516,
+      "stars": 1517,
       "last_release": "2026-12-14T05:38:31Z",
       "last_push": "2026-12-14T05:38:25Z",
       "license": "Apache-2.0",
@@ -571,7 +571,7 @@
         "windows"
       ],
       "category": "Creative",
-      "score": 72.218,
+      "score": 72.222,
       "trends": [],
       "selected_date": "2026-12-17",
       "discovery_source": "GitHub",
@@ -666,7 +666,7 @@
       "description": "Nomo 是新一代高性能 Markdown 编辑器，免费、开源。我们用 Rust 重写了 Markdown 排版与渲染引擎，为习惯 Typora 的写作者带来熟悉的所见即所得体验，也让长文更快呈现在眼前。Nomo is a free, open-source, high-performance Markdown editor. Rewritten in Rust, our Markdown layout and rendering engine delivers a familiar WYSIWYG experience for Typora users and faster rendering for long documents.",
       "stars": 545,
       "last_release": "2026-12-15T16:15:14Z",
-      "last_push": "2026-12-16T06:25:11Z",
+      "last_push": "2026-12-17T02:29:25Z",
       "license": "AGPL-3.0",
       "assets": [
         "Nomo-0.7.9-1.x86_64.rpm",
@@ -965,7 +965,7 @@
       "slug": "kitty",
       "name": "kitty",
       "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
-      "stars": 36110,
+      "stars": 36111,
       "last_release": "2026-11-23T06:15:27Z",
       "last_push": "2026-12-17T00:14:54Z",
       "license": "GPL-3.0",
@@ -1148,7 +1148,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20271,
+      "stars": 20272,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-16T02:10:57Z",
       "license": "GPL-3.0",
@@ -2665,6 +2665,45 @@
       "selected_date": "2026-12-17",
       "discovery_source": "GitHub Productivity",
       "default_branch": "2_0_master"
+    },
+    {
+      "id": "ClementTsang/bottom",
+      "slug": "bottom",
+      "name": "bottom",
+      "description": "Yet another cross-platform graphical process/system monitor.",
+      "stars": 14416,
+      "last_release": "2026-11-01T01:51:14Z",
+      "last_push": "2026-12-16T23:38:03Z",
+      "license": "MIT",
+      "assets": [
+        "bottom-0.15.0-1.x86_64.rpm",
+        "bottom-musl-0.15.0-1.x86_64.rpm",
+        "bottom-musl_0.15.0-1_amd64.deb",
+        "bottom-musl_0.15.0-1_arm64.deb",
+        "bottom-musl_0.15.0-1_armhf.deb",
+        "bottom_0.15.0-1_amd64.deb",
+        "bottom_0.15.0-1_arm64.deb",
+        "bottom_0.15.0-1_armhf.deb"
+      ],
+      "repo_url": "https://github.com/ClementTsang/bottom",
+      "release_url": "https://github.com/ClementTsang/bottom/releases/tag/0.15.0",
+      "topics": [
+        "bottom",
+        "btm",
+        "cli",
+        "cross-platform",
+        "monitoring",
+        "rust",
+        "terminal",
+        "top",
+        "tui"
+      ],
+      "category": "Developer",
+      "score": 52.406,
+      "trends": [],
+      "selected_date": "2026-12-17",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -2721,7 +2760,9 @@
     "arianna": "Expecting property name enclosed in double quotes: line 3 column 5 (char 16)",
     "screenrecorder": "No verified app logo in publisher README or repository",
     "wnr": "No verified app logo in publisher README or repository",
-    "tuxmanager": "No verified app logo in publisher README or repository"
+    "tuxmanager": "No verified app logo in publisher README or repository",
+    "mindolph": "No verified app logo in publisher README or repository",
+    "borg-calendar": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "cli": 1,
@@ -2775,7 +2816,9 @@
     "wnr": 1,
     "cartcut": 1,
     "tuxmanager": 1,
-    "editorconfig-checker": 1
+    "editorconfig-checker": 1,
+    "mindolph": 1,
+    "borg-calendar": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -2783,6 +2826,6 @@
     "Productivity": 9,
     "Creative": 13,
     "Utilities": 6,
-    "Developer": 28
+    "Developer": 29
   }
 }
