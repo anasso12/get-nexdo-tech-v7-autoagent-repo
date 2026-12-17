@@ -50015,5 +50015,61 @@
         "limitations": "النسخ الليلية من شبكة KDE مخصصة لأغراض الاختبار حصرياً وقد تتضمن مشكلات في الاستقرار."
       }
     }
+  },
+  {
+    "id": "kde:marknote",
+    "slug": "marknote",
+    "name": "Marknote",
+    "description": "We now have a fully fletched block editor like you might know from applications like Notion. Each element is now its own block, allowing quick re-aranging of your notes, and more importantly gives us full control over the note rendering.",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-2.0-or-later",
+    "assets": [
+      "KDE desktop application"
+    ],
+    "repo_url": "https://apps.kde.org/marknote/",
+    "release_url": "https://apps.kde.org/marknote/",
+    "topics": [
+      "kde",
+      "office"
+    ],
+    "category": "Creative",
+    "score": 50,
+    "trends": [],
+    "selected_date": "2026-12-17",
+    "source_type": "kde",
+    "discovery_source": "KDE Apps",
+    "logo_url": "https://apps.kde.org/app-icons/org.kde.marknote.svg",
+    "source_readme": "We now have a fully fletched block editor like you might know from applications like Notion. Each element is now its own block, allowing quick re-aranging of your notes, and more importantly gives us full control over the note rendering. The new editor offers full Markdown nesting, meaning you can have lists in quotes, code in quotes, code in lists and every possible combination of elements you can think of. Code blocks now offer syntax highlighting for most languages and allow you to quickly copy their contents. This release contains a large number of bug fixes and small improvements. On small phone screens, you want as much space as possible to write and read\nyour notes. Marknote now lets you hide the editor toolbar on mobile, so you can\nfocus on the important stuff while having the formatting options just a tap\naway. On desktop, you can now adjust the width of the note list and editor by\ndragging the separator, just like in other desktop applications. You can now undo and redo changes using buttons in the UI, rather than relying\non keyboard shortcuts, which is especially helpful if you're using a virtual\nkeyboard that may not have a control key.\nThe application menu has been reorganized and simplified to make it\nless\ncluttered. We added implemented clickable links! You can now ctrl-click links to open them. To make it easier to switch from your current notes application to\nMarknote, Marknote now offers several import options. For now you\ncan import your notes from KNotes and maildir. Bug fixes release containing the following fixes: We improved the notes management with the ability to choose a custom\nfolder where to store your notes and made it possible to\nchange the sorting of notes from alphabetically to by date. The\nsidebar is now collapsible and we added a focus mode where\neverything but the text editor is displayed. If you prefer to just use Marknote as a Markdown editor, we made it\npossible to just open any markdown files directly from the file\nbrowser or the console. Additionally Marknote supports\nmarkdown files with a so called front matter, which is a\ncommon way to inject metadata to markdown in static website\ngenerators like Hugo and Jekyll. In term of edition support, the subset of markdown supported\nincreased again. Now it is possible to add and edit\ntables. Additionally we started transforming inline\nmarkdown directly to rich text as you type. Support is\nlimited to a few markdown constructs but is likely to\ngrow over time. You can now customize the font used by editor. Aside from being able to edit text, it's now possible to also create\nsketches directly from Marknote. Finally we took care of ensuring Marknote was fully usable when used\nwith Plasma Mobile. Marknote 1.1.0 is out! Marknote is the new WYSIWYG note-taking\napplication from KDE. Despite the latest release being just a few days\nago, we have been hard at work and added a few new features and, more\nimportantly, fixed some bugs. Marknote now boasts broader Markdown support, and can now display\nimages and task lists in the editor. And once you are done editing\nyour notes, you can export them to various formats, including PDF,\nHTML and ODT. Marknote's interface now seamlessly integrates the colors assigned to\nyour notebooks, enhancing its visual coherence and making it easier to\ndistinguish one notebook from another. Additionally, your notebooks\nremember the last opened note, automatically reopening it upon selection. We've also introduced a convenient command bar similar to the one in\nMerkuro. This provides quick access to essential actions within\nMarknote. Currently it only creates a new notebook and note, but we\nplan to make more actions available in the future. Finally we have\nreworked all the dialogs in Markdown to use the newly introduced\nFormCardDialog from KirigamiAddons. Marknote, KDE's WYSIWYG note-taking application, is finally ready for\nits first release. Marknote lets you create rich text notes and\neasily organise them into notebooks. You can personalise your\nnotebooks by choosing an icon and accent color for each one, making it\neasy to distinguish between them and keep your notes at your\nfingertips. Your notes are saved as Markdown files ",
+    "copy": {
+      "en": {
+        "title": "Marknote Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Marknote for KDE desktop. WYSIWYG block note-taking app with Markdown support, custom folders, and export options. Get the official guide.",
+        "keyword": "Marknote desktop",
+        "summary": "Marknote is a WYSIWYG note-taking application from KDE featuring a block editor where each element is an individual block for easy re-arrangement. It stores notes as Markdown files with support for nested structures, code syntax highlighting, tables, and inline rich text conversion. Users can organize notes into notebooks, customize fonts, create sketches, and export content to PDF, HTML, or ODT formats.",
+        "benefits": "Enables flexible note organization through custom storage folders, collapsible sidebars, and adjustable desktop layouts. Provides extensive Markdown capabilities including front matter support, image rendering, and task lists.",
+        "install": "Review the official KDE application catalog and repository to access the software. Follow the provided publisher download links to obtain Marknote for your KDE desktop environment.",
+        "limitations": "Inline markdown transformation to rich text is currently limited to a few specific constructs. Import options are restricted to KNotes and maildir formats."
+      },
+      "fr": {
+        "title": "Télécharger Marknote pour Bureau | Guide NEXDO",
+        "meta_description": "Téléchargez Marknote sur KDE. Application de notes WYSIWYG avec éditeur par blocs, support Markdown et options d'exportation. Guide officiel.",
+        "keyword": "Marknote bureau",
+        "summary": "Marknote est une application de prise de notes WYSIWYG développée par KDE, dotée d'un éditeur par blocs permettant de réorganiser rapidement les éléments. Elle enregistre les notes au format Markdown avec une prise en charge de l'imbrication, de la coloration syntaxique du code, des tableaux et du front matter. Les utilisateurs peuvent organiser les notes en carnets, créer des croquis et exporter les documents vers les formats PDF, HTML ou ODT.",
+        "benefits": "Permet une gestion personnalisée des dossiers de stockage, un mode focus et une disposition ajustable sur le bureau. Offre des fonctionnalités d'importation depuis KNotes et maildir ainsi que l'affichage d'images et de listes de tâches.",
+        "install": "Consultez le catalogue d'applications officiel de KDE pour accéder au logiciel. Suivez les liens de téléchargement fournis par l'éditeur pour installer Marknote.",
+        "limitations": "La transformation du code Markdown en texte riche en ligne se limite à quelques structures. Les options d'importation se restreignent à KNotes et maildir."
+      },
+      "ar": {
+        "title": "تحميل برنامج Marknote للسطح المكتب | دليل NEXDO",
+        "meta_description": "قم بتنزيل تطبيق Marknote المخصص لسطح المكتب من كدي. محرر ملاحظات يدعم لغة ماركداون وخيارات تصدير متعددة. دليل التحميل الرسمي.",
+        "keyword": "Marknote سطح المكتب",
+        "summary": "تطبيق Marknote هو برنامج تدوين ملاحظات مرئي من مشروع كدي يتميز بمحرر كتل يتيح إعادة ترتيب العناصر بسهولة ويحفظ الملاحظات كملفات ماركداون. يدعم التطبيق التداخل في تنسيق ماركداون، وتمييز رموز البرمجة، والجداول، وتحويل النصوص المباشرة إلى نصوص منسقة. يمكن للمستخدمين تنظيم الملاحظات في دفاتر، وإنشاء رسومات تخطيطية، وتصدير المحتوى إلى صيغ PDF و HTML و ODT.",
+        "benefits": "يوفر إمكانية اختيار مجلدات مخصصة لتخزين الملاحظات وتنظيمها بشريط جانبي قابل للطي واجهة قابلة للتعديل. يدعم استيراد الملاحظات من برامج أخرى وعرض الصور وقوائم المهام.",
+        "install": "راجع مستودع تطبيقات كدي الرسمي للوصول إلى البرنامج. اتبع روابط النشر الرسمية المتاحة للحصول على تطبيق Marknote.",
+        "limitations": "التحويل المباشر لنصوص ماركداون إلى نصوص منسقة محدود لبعض البنى فقط. خيارات الاستيراد تقتصر حالياً على صيغ KNotes و maildir."
+      }
+    }
   }
 ]
