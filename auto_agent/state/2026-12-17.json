@@ -2234,7 +2234,37 @@
       "trends": [],
       "selected_date": "2026-12-17",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/dvorka/mindforger/master/app/resources/icons/mindforger.png",
+      "copy": {
+        "en": {
+          "title": "mindforger Download & Desktop Guide | NEXDO",
+          "meta_description": "Download mindforger desktop software for knowledge management and Markdown editing. Review features, GPL-2.0 license, and installation steps.",
+          "keyword": "mindforger download",
+          "summary": "mindforger is a human mind-inspired personal knowledge management tool and Markdown editor. It is designed to help users organize private remarks, ideas, personal plans, and documents locally. The software operates under the GPL-2.0 license and includes support for multiple operating systems.",
+          "benefits": "Provides a dedicated thinking notebook and Markdown editor interface for local file organization. Respects user privacy by maintaining knowledge files on your personal system.",
+          "install": "Visit the official GitHub repository at https://github.com/dvorka/mindforger to access the release assets or installation documentation. Download the appropriate package for your operating system, such as the Windows installer or macOS disk image.",
+          "limitations": "Some feature requests or GitHub issues may not be implemented due to project scope constraints. Exact system requirements and compatibility details beyond available package types are unknown."
+        },
+        "fr": {
+          "title": "mindforger Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez le logiciel de bureau mindforger pour la gestion des connaissances et l'édition Markdown. Consultez les licences GPL-2.0 et l'installation.",
+          "keyword": "mindforger télécharger",
+          "summary": "mindforger est un outil de gestion des connaissances personnelles inspiré de l'esprit humain et un éditeur Markdown. Il est conçu pour aider les utilisateurs à organiser des notes privées, des idées et des documents en local. Le logiciel fonctionne sous licence GPL-2.0 et propose des paquets pour divers systèmes d'exploitation.",
+          "benefits": "Fournit un carnet de notes de réflexion et une interface d'édition Markdown pour l'organisation des fichiers locaux. Respecte la confidentialité des utilisateurs en conservant les fichiers de connaissances sur le système personnel.",
+          "install": "Visitez le dépôt GitHub officiel à l'adresse https://github.com/dvorka/mindforger pour accéder aux versions et à la documentation d'installation. Téléchargez le paquet approprié pour votre système d'exploitation, tel que l'installateur Windows ou l'image disque macOS.",
+          "limitations": "Certaines demandes de fonctionnalités ou rapports de bugs sur GitHub peuvent ne pas être mis en œuvre en raison des contraintes du projet. Les exigences système exactes au-delà des types de paquets fournis ne sont pas spécifiées."
+        },
+        "ar": {
+          "title": "mindforger تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب mindforger لإدارة المعرفة وتحرير ملفات Markdown. مراجعة الترخيص GPL-2.0 خطوات التثبيت.",
+          "keyword": "تنزيل mindforger",
+          "summary": "mindforger هو أداة لإدارة المعرفة الشخصية مستوحاة من العقل البشري ومحرر لملفات Markdown. تم تصميم البرنامج لمساعدة المستخدمين في تنظيم الملاحظات الخاصة والأفكار والخطط الشخصية محلياً. يعمل البرنامج تحت رخصة GPL-2.0 ويتضمن حزم دعم لأنظمة تشغيل متعددة.",
+          "benefits": "يوفر دفتر ملاحظات تفكيري مخصص واجهة تحرير Markdown لتنظيم الملفات المحلية. يحترم خصوصية المستخدم من خلال الاحتفاظ بملفات المعرفة على نظامك الشخصي.",
+          "install": "قم بزيارة مستودع GitHub الرسمي على الرابط https://github.com/dvorka/mindforger للوصول إلى ملفات الإصدار أو وثائق التثبيت. قم بتنزيل الحزمة المناسبة لنظام تشغيلك، مثل مثبت ويندوز أو صورة قرص ماك.",
+          "limitations": "قد لا يتم تنفيذ بعض طلبات الميزات أو تقارير الأخطاء على GitHub نظراً لقيود نطاق المشروع. متطلبات النظام الدقيقة بخلاف أنواع الحزم المتاحة غير معروفة."
+        }
+      }
     },
     {
       "id": "flawiddsouza/Restfox",
@@ -2591,7 +2621,8 @@
     "lokalize",
     "marknote",
     "calligraplan",
-    "nomacs"
+    "nomacs",
+    "mindforger"
   ],
   "failures": {
     "cli": "No verified app logo in publisher README or repository",
@@ -2675,7 +2706,8 @@
     "marknote": 1,
     "calligraplan": 1,
     "screenrecorder": 1,
-    "nomacs": 1
+    "nomacs": 1,
+    "mindforger": 1
   },
   "target_per_category": 10,
   "available_by_category": {
