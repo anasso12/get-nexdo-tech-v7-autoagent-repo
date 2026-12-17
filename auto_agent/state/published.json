@@ -50735,5 +50735,65 @@
         "limitations": "يتطلب تشغيل النظام إصدار ويندوز 10 أو 11. تتطلب ميزات الذكاء الاصطناعي المتقدمة من المستخدم توفير مفتاح API الخاص به."
       }
     }
+  },
+  {
+    "id": "rendyhd/Vicu",
+    "slug": "vicu",
+    "name": "Vicu",
+    "description": "A calm, fast task manager for Vikunja, on Windows, macOS, Linux and the web (Docker). Also for Android, iPhone and iPad.",
+    "stars": 100,
+    "last_release": "2026-11-29T20:08:40Z",
+    "last_push": "2026-12-17T12:31:31Z",
+    "license": "MIT",
+    "assets": [
+      "Vicu-3.0.0-arm64.AppImage",
+      "Vicu-3.0.0-arm64.dmg",
+      "Vicu-3.0.0-x86_64.AppImage",
+      "Vicu-Setup-3.0.0.exe"
+    ],
+    "repo_url": "https://github.com/rendyhd/Vicu",
+    "release_url": "https://github.com/rendyhd/Vicu/releases/tag/v3.0.0",
+    "topics": [
+      "self-hosted",
+      "task-manager",
+      "todo",
+      "vikunja"
+    ],
+    "category": "Productivity",
+    "score": 39.9,
+    "trends": [],
+    "selected_date": "2026-12-17",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/rendyhd/Vicu/main/build/icon.png",
+    "copy": {
+      "en": {
+        "title": "Vicu Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Vicu desktop client for Windows, macOS, and Linux to manage tasks using your self-hosted or cloud Vikunja server.",
+        "keyword": "Vicu desktop client",
+        "summary": "Vicu is a task manager designed to connect with a Vikunja server version 2.4.0 or newer. It allows you to capture tasks using floating hotkeys, organize your day in Today and Upcoming views, and synchronize changes with your connected server. The application features support for projects, sections, labels, and routines.",
+        "benefits": "Enables quick task entry from any active application using a shortcut. Synchronizes changes to your designated Vikunja server when connection is available.",
+        "install": "Download the appropriate installation package for your platform from the official GitHub releases page. Follow the platform-specific instructions to complete setup and connect your Vikunja server.",
+        "limitations": "The Windows executable is not code-signed, which may trigger SmartScreen warnings during installation. Application settings are stored within hidden completed tasks on your Vikunja server and should not be deleted."
+      },
+      "fr": {
+        "title": "Télécharger Vicu et Guide Bureau",
+        "meta_description": "Téléchargez l'application de bureau Vicu pour Windows, macOS et Linux afin de gérer vos tâches via un serveur Vikunja.",
+        "keyword": "client de bureau Vicu",
+        "summary": "Vicu est un gestionnaire de tâches conçu pour se connecter à un serveur Vikunja version 2.4.0 ou ultérieure. Il permet de capturer rapidement des tâches, de planifier votre journée et de synchroniser vos modifications. L'outil prend en charge les projets, les étiquettes et les sections personnalisées.",
+        "benefits": "Permet une saisie rapide des tâches depuis n'importe quelle application à l'aide de raccourcis dédiés. Synchronise uniquement les modifications apportées lorsque la connexion est rétablie.",
+        "install": "Téléchargez le paquet d'installation correspondant à votre système d'exploitation depuis la page officielle des versions sur GitHub. Exécutez le fichier téléchargé et connectez l'application à votre serveur Vikunja.",
+        "limitations": "L'exécutable Windows n'est pas signé, ce qui peut afficher un avertissement SmartScreen. Les paramètres de l'application sont enregistrés dans des tâches terminées masquées sur votre serveur et ne doivent pas être supprimés."
+      },
+      "ar": {
+        "title": "تحميل برنامج Vicu ودليل سطح المكتب",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب Vicu لنظام التشغيل لتنظيم المهام عبر خادم Vikunja الخاص بك.",
+        "keyword": "برنامج Vicu للكمبيوتر",
+        "summary": "فيكو هو مدير مهام مصمم للاتصال بخادم فيكونجا الإصدار 2.4.0 أو الأحدث. يتيح لك التقاط المهام، وتخطيط يومك، ومزامنة التغييرات مع الخادم الخاص بك. يدعم التطبيق المشاريع، والأقسام، والتصنيفات، والجداول الروتينية.",
+        "benefits": "يتيح إدخال المهام بسرعة من أي تطبيق باستخدام اختصارات لوحة المفاتيح. يقوم بمزامنة التغييرات التي أجريتها فقط عند توفر الاتصال بالخادم.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة لنظام التشغيل الخاص بك من صفحة الإصدارات الرسمية على جيثب. اتبع الخطوات الخاصة بمنصتك لإكمال التثبيت والاتصال بخادم فيكونجا.",
+        "limitations": "ملف التثبيت لنظام ويندوز غير موقع رقمياً، مما قد يؤدي إلى ظهور تحذير SmartScreen. يتم تخزين إعدادات التطبيق داخل مهام مكتملة مخفية على خادمك ويجب عدم حذفها."
+      }
+    }
   }
 ]
