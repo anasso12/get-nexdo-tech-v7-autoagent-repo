@@ -2565,7 +2565,37 @@
       "trends": [],
       "selected_date": "2026-12-17",
       "discovery_source": "Scoop",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/editorconfig-checker/editorconfig-checker/main/docs/logo.png",
+      "copy": {
+        "en": {
+          "title": "editorconfig-checker Download & Desktop Guide | NEXDO",
+          "meta_description": "Download editorconfig-checker to verify files match your .editorconfig rules. Read installation steps, supported features, and constraints.",
+          "keyword": "editorconfig-checker",
+          "summary": "editorconfig-checker is a desktop development utility designed to verify whether project files conform to specified .editorconfig rules. Unlike traditional linters that handle only single file types, this tool processes multiple formats using solely your existing configuration. It checks constraints such as end of line, trailing whitespace, and indentation settings.",
+          "benefits": "Enforces consistent file formatting across projects using a single configuration file. Handles multiple filetypes simultaneously without requiring individual linter setups.",
+          "install": "Obtain the official packages directly from the verified GitHub repository releases page. Choose the appropriate .deb or .rpm package matching your Linux architecture.",
+          "limitations": "Unsupported features include spelling language and tab width checks. An AI has not tested this software and performance details are unknown."
+        },
+        "fr": {
+          "title": "editorconfig-checker : Guide de Téléchargement | NEXDO",
+          "meta_description": "Téléchargez editorconfig-checker pour vérifier vos fichiers par rapport aux règles .editorconfig. Consultez l'installation et les limites.",
+          "keyword": "editorconfig-checker",
+          "summary": "editorconfig-checker est un utilitaire de développement conçu pour vérifier si les fichiers respectent les règles définies dans .editorconfig. Contrairement aux analyseurs traditionnels limités à un seul type de fichier, cet outil traite l'ensemble des formats à l'aide de la configuration existante. Il prend en charge des aspects tels que les fins de ligne et les espaces superflus.",
+          "benefits": "Garantit un formatage de code cohérent sur l'ensemble des projets à partir d'une source unique. Traite plusieurs types de fichiers sans nécessiter de configuration additionnelle pour chaque format.",
+          "install": "Téléchargez les paquets officiels directement depuis la page des versions du dépôt GitHub vérifié. Sélectionnez le paquet .deb ou .rpm correspondant à votre architecture Linux.",
+          "limitations": "Les fonctionnalités non prises en compte incluent la langue d'orthographe et la largeur des tabulations. Ce logiciel n'a pas été testé par une IA et les performances ne sont pas spécifiées."
+        },
+        "ar": {
+          "title": "editorconfig-checker تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل editorconfig-checker للتحقق من توافق الملفات مع قواعد .editorconfig. تعرف على خطوات التثبيت والقيود.",
+          "keyword": "editorconfig-checker",
+          "summary": "أداة editorconfig-checker هي أداة مساعدة لتطوير البرمجيات تهدف إلى التحقق مما إذا كانت الملفات مطابقة لقواعد .editorconfig الخاصة بك. على عكس أدوات التدقيق التقليدية التي تختصر على نوع ملف واحد، تتعامل هذه الأداة مع مختلف التنسيقات باستخدام ملف التكوين وحده. تتضمن الخصائص المدعومة التحقق من نهاية السطر والمسافات البادئة وإعدادات المسافات البيضاء.",
+          "benefits": "تضمن تنسيق ملفات موحد عبر المشاريع باستخدام ملف إعدادات واحد. تعالج أنواع ملفات متعددة دفعة واحدة دون الحاجة إلى أدوات تدقيق إضافية.",
+          "install": "احصل على الحزم الرسمية مباشرة من صفحة الإصدارات في مستودع GitHub التحقق منه. اختر حزمة .deb أو .rpm الملائمة لمعمارية لينكس لديك.",
+          "limitations": "الميزات غير المدعومة تتضمن لغة التدقيق الإملائي وعرض علامات التبويب. لم يتم اختبار هذا البرنامج بواسطة ذكاء اصطناعي وتفاصيل الأداء غير معروفة."
+        }
+      }
     },
     {
       "id": "mindolph/Mindolph",
@@ -2653,7 +2683,8 @@
     "calligraplan",
     "nomacs",
     "mindforger",
-    "cartcut"
+    "cartcut",
+    "editorconfig-checker"
   ],
   "failures": {
     "cli": "No verified app logo in publisher README or repository",
@@ -2689,7 +2720,8 @@
     "adrafinil": "No verified app logo in publisher README or repository",
     "arianna": "Expecting property name enclosed in double quotes: line 3 column 5 (char 16)",
     "screenrecorder": "No verified app logo in publisher README or repository",
-    "wnr": "No verified app logo in publisher README or repository"
+    "wnr": "No verified app logo in publisher README or repository",
+    "tuxmanager": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "cli": 1,
@@ -2741,7 +2773,9 @@
     "nomacs": 1,
     "mindforger": 1,
     "wnr": 1,
-    "cartcut": 1
+    "cartcut": 1,
+    "tuxmanager": 1,
+    "editorconfig-checker": 1
   },
   "target_per_category": 10,
   "available_by_category": {
