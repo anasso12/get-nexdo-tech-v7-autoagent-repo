@@ -277,7 +277,37 @@
       "trends": [],
       "selected_date": "2026-12-17",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/ovis-sh/ovis/main/apps/web/public/icons/icon-192.png",
+      "copy": {
+        "en": {
+          "title": "ovis Download & Desktop Guide | NEXDO",
+          "meta_description": "Download ovis desktop application to interact with coding agents like Claude Code and Codex directly from your computer, phone, or browser.",
+          "keyword": "ovis desktop",
+          "summary": "Ovis is a developer tool that runs coding agents on your computer and lets you chat with them through your desktop, phone, or a browser. It enables you to answer agent prompts on the go, such as approving terminal commands with a single tap. The software connects your devices directly over Wi-Fi or Tailscale, or through an encrypted relay when remote.",
+          "benefits": "Enables remote interaction with local coding agents from mobile devices and browsers. Supports direct device connections alongside an end-to-end encrypted relay for remote access.",
+          "install": "Download the desktop application package directly from the official GitHub release repository or use the command line installation scripts provided on the official site. Follow the setup instructions to launch the local runtime environment.",
+          "limitations": "Terminal instances created by Ovis are separate unless configured specifically to share sessions with herdr. Requires network connectivity or configuration for cross-device synchronization."
+        },
+        "fr": {
+          "title": "Télécharger ovis & Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau ovis pour interagir avec des agents de code comme Claude Code et Codex depuis votre ordinateur, téléphone ou navigateur.",
+          "keyword": "application de bureau ovis",
+          "summary": "Ovis est un outil de développement qui fait tourner des agents de programmation sur votre ordinateur et permet de dialoguer avec eux via votre bureau, votre téléphone ou un navigateur. Il est possible de répondre aux requêtes des agents, comme valider des commandes, directement en un seul geste. Les appareils se connectent localement via Wi-Fi ou Tailscale, ou par l'intermédiaire d'un relais chiffré.",
+          "benefits": "Permet de gérer des agents de code locaux à distance depuis un mobile ou un navigateur web. Offre une liaison directe entre vos machines ainsi qu'un relais sécurisé de bout en bout.",
+          "install": "Téléchargez le programme d'installation de bureau depuis le dépôt officiel GitHub ou exécutez le script d'installation en ligne de commande fourni par l'éditeur. Ouvrez ensuite l'interface locale pour démarrer l'utilisation.",
+          "limitations": "Les terminaux gérés par Ovis restent indépendants, sauf configuration spécifique pour partager les sessions avec herdr. Une configuration réseau est nécessaire pour la liaison multiplateforme."
+        },
+        "ar": {
+          "title": "تحميل برنامج ovis ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب ovis للتفاعل مع وكلاء البرمجة مثل Claude Code وCodex مباشرة من حاسوبك أو هاتفك أو متصفحك.",
+          "keyword": "تطبيق سطح المكتب ovis",
+          "summary": "أداة ovis هي برنامج مطور يشغل وكلاء البرمجة على حاسوبك ويسمح لك بالدردشة معهم عبر سطح المكتب أو الهاتف أو المتصفح. تتيح لك الأداة الرد على مطالبات الوكلاء، مثل الموافقة على الأوامر بنقرة واحدة. تتصل الأجهزة ببعضها مباشرة عبر شبكة Wi-Fi أو Tailscale، أو من خلال وسيط مشفر من النهاية إلى النهاية.",
+          "benefits": "يتيح التفاعل عن بعد مع وكلاء البرمجة المحليين باستخدام الهواتف المحمولة والمتصفحات. يدعم الاتصال المباشر بين الأجهزة بالإضافة إلى تمرير مشفر وآمن عند الحاجة.",
+          "install": "قم بتنزيل حزمة تطبيق سطح المكتب مباشرة من مستودع GitHub الرسمي أو استخدم نصوص تثبيت سطر الأوامر المتوفرة على الموقع الرسمي. افتح عنوان التشغيل المحلي المخصص لبدء الاستخدام.",
+          "limitations": "تعتبر محطات الطرفية الخاصة بـ ovis مستقلة ما لم يتم ضبطها خصيصاً لتشارك الجلسات مع herdr. تتطلب متطلبات شبكية لإتمام الاتصال بين الأجهزة المختلفة."
+        }
+      }
     },
     {
       "id": "doublecmd/doublecmd",
@@ -2198,7 +2228,8 @@
     }
   ],
   "published": [
-    "codeburn"
+    "codeburn",
+    "ovis"
   ],
   "failures": {
     "cli": "No verified app logo in publisher README or repository",
@@ -2214,7 +2245,8 @@
     "activitywatch": "No verified app logo in publisher README or repository",
     "i2pd": "No verified app logo in publisher README or repository",
     "codex": "No verified app logo in publisher README or repository",
-    "rtk": "No verified app logo in publisher README or repository"
+    "rtk": "No verified app logo in publisher README or repository",
+    "vnote": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "cli": 1,
@@ -2231,7 +2263,9 @@
     "i2pd": 1,
     "codex": 1,
     "rtk": 1,
-    "codeburn": 1
+    "codeburn": 1,
+    "vnote": 1,
+    "ovis": 1
   },
   "target_per_category": 10,
   "available_by_category": {
