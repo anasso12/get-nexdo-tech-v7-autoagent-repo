@@ -1243,7 +1243,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/org/gnome/meld/8a8b4b0e10bf2716239ac1f332e36279/icons/128x128/org.gnome.meld.png",
-      "source_readme": "Compare and merge your files Meld is a visual diff and merge tool targeted at developers.\n      Meld helps you compare files, directories, and version controlled projects.\n      It provides two- and three-way comparison of both files and directories,\n      and supports many version control systems including Git, Mercurial,\n      Bazaar and Subversion. Meld helps you review code changes, understand patches, and makes enormous\n      merge conflicts slightly less painful."
+      "source_readme": "Compare and merge your files Meld is a visual diff and merge tool targeted at developers.\n      Meld helps you compare files, directories, and version controlled projects.\n      It provides two- and three-way comparison of both files and directories,\n      and supports many version control systems including Git, Mercurial,\n      Bazaar and Subversion. Meld helps you review code changes, understand patches, and makes enormous\n      merge conflicts slightly less painful.",
+      "copy": {
+        "en": {
+          "title": "Meld Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Meld desktop software to visually compare and merge files, directories, and version control projects. Get official installation steps.",
+          "keyword": "Meld desktop software",
+          "summary": "Meld is a visual diff and merge tool designed for developers to compare files, directories, and version-controlled projects. It facilitates two- and three-way comparisons to help users review code changes and understand patches. The application aims to reduce merge conflict complexity across supported systems.",
+          "benefits": "Enables two- and three-way comparisons of both files and directories. Supports multiple version control systems including Git, Mercurial, Bazaar, and Subversion.",
+          "install": "Acquire the Flatpak application asset directly from the official Flathub repository catalog. Follow the standard Flatpak installation method listed on the provider page.",
+          "limitations": "Specific device compatibility details, exact pricing, and recent release timestamps are unknown from current publisher data."
+        },
+        "fr": {
+          "title": "Télécharger Meld : Guide Logiciel | NEXDO",
+          "meta_description": "Téléchargez le logiciel Meld pour comparer et fusionner visuellement des fichiers, des répertoires et des projets. Consultez les étapes d'installation.",
+          "keyword": "logiciel Meld",
+          "summary": "Meld est un outil visuel de comparaison et de fusion destiné aux développeurs pour analyser des fichiers, des répertoires et des projets contrôlés par version. Il propose des comparaisons bilatérales et trilatérales afin d'aider à examiner les modifications de code. Cette application aide à comprendre les correctifs et à gérer les conflits de fusion.",
+          "benefits": "Permet des comparaisons à deux et trois voies pour les fichiers et les répertoires. Prend en charge des systèmes de contrôle de version tels que Git, Mercurial, Bazaar et Subversion.",
+          "install": "Téléchargez l'application Flatpak directement depuis le catalogue du dépôt officiel Flathub. Suivez la méthode d'installation standard indiquée sur la page du fournisseur.",
+          "limitations": "Les détails précis de compatibilité des appareils, les tarifs et les dates de dernière version ne sont pas spécifiés."
+        },
+        "ar": {
+          "title": "تحميل برنامج Meld ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب Meld للمقارنة المرجعية بين الملفات والمجلدات ومشاريع التحكم في الإصدارات. تعرف على خطوات التثبيت الرسمية.",
+          "keyword": "برنامج Meld لسطح المكتب",
+          "summary": "Meld هو أداة مرئية للمقارنة والدمج موجهة للمطورين لمقارنة الملفات والداقات ومشاريع التحكم في الإصدارات. يوفر مقارنات ثنائية وثلاثية الاتجاه لكل من الملفات والداقات لمراجعة تغييرات الكود. يساعد التطبيق في فهم التصحيحات ويقلل من تعقيد تعارضات الدمج.",
+          "benefits": "يتيح إجراء مقارنات ثنائية وثلاثية الاتجاه للملفات والداقات. يدعم أنظمة التحكم في الإصدارات المتعددة بما في ذلك Git و Mercurial و Bazaar و Subversion.",
+          "install": "احصل على حزمة تطبيق Flatpak مباشرة من كتالوج مستودع Flathub الرسمي. اتبع طريقة التثبيت القياسية المذكورة في صفحة المزود.",
+          "limitations": "تفاصيل توافق الأجهزة المحددة، والأسعار، وتواريخ الإصدار الأخيرة غير معروفة من البيانات الحالية للناشر."
+        }
+      }
     },
     {
       "id": "yuxino/Kiri",
@@ -2260,7 +2289,8 @@
   "published": [
     "codeburn",
     "ovis",
-    "adb-device-manager"
+    "adb-device-manager",
+    "meld"
   ],
   "failures": {
     "cli": "No verified app logo in publisher README or repository",
@@ -2323,7 +2353,8 @@
     "windshift": 1,
     "kitty": 1,
     "epiq": 1,
-    "adb-device-manager": 1
+    "adb-device-manager": 1,
+    "meld": 1
   },
   "target_per_category": 10,
   "available_by_category": {
