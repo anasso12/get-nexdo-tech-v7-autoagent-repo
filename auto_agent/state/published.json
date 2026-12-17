@@ -50267,5 +50267,66 @@
         "limitations": "قد لا يتم تنفيذ بعض طلبات الميزات أو تقارير الأخطاء على GitHub نظراً لقيود نطاق المشروع. متطلبات النظام الدقيقة بخلاف أنواع الحزم المتاحة غير معروفة."
       }
     }
+  },
+  {
+    "id": "cartesiancs/cartcut",
+    "slug": "cartcut",
+    "name": "cartcut",
+    "description": "Video Editor for AI agents, built on the belief that open source can beat commercial tools",
+    "stars": 845,
+    "last_release": "2026-10-27T13:09:19Z",
+    "last_push": "2026-12-09T08:42:37Z",
+    "license": "MIT",
+    "assets": [
+      "CartCut-0.6.1-arm64.dmg",
+      "CartCut-0.6.1.dmg"
+    ],
+    "repo_url": "https://github.com/cartesiancs/cartcut",
+    "release_url": "https://github.com/cartesiancs/cartcut/releases/tag/v0.6.1",
+    "topics": [
+      "electron",
+      "ffmpeg",
+      "lit",
+      "macos-app",
+      "mcp",
+      "typescript",
+      "video-editor"
+    ],
+    "category": "Creative",
+    "score": 35.522,
+    "trends": [],
+    "selected_date": "2026-12-17",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/cartesiancs/cartcut/main/.github/icon.png",
+    "copy": {
+      "en": {
+        "title": "cartcut Download & Desktop Guide | NEXDO",
+        "meta_description": "Download cartcut, an open-source video editor for AI agents and desktop users. Read installation steps, requirements, and features.",
+        "keyword": "cartcut desktop editor",
+        "summary": "cartcut is an open-source video editor designed for AI agents and creative desktop workflows. It supports layer-based editing, standard multimedia formats, audio mixing, and AI auto-captioning via Whisper. The software also features an MCP timeline integration enabling programmatic edits from compatible AI assistants.",
+        "benefits": "Provides layer-based editing capabilities and keyframe animations for precise visual control. Includes FFmpeg-powered fast rendering and support for high-resolution projects up to 8K.",
+        "install": "Download the appropriate macOS installer asset from the official GitHub releases page. Alternatively, build locally from the repository after configuring required FFmpeg binaries.",
+        "limitations": "Requires manual setup of external FFmpeg and ffprobe binaries if building the application locally from source. Certain features depend on external AI tools and MCP configuration."
+      },
+      "fr": {
+        "title": "Télécharger cartcut | Guide Logiciel NEXDO",
+        "meta_description": "Téléchargez cartcut, un éditeur vidéo open source pour agents IA et utilisateurs de bureau. Découvrez les étapes d'installation et fonctionnalités.",
+        "keyword": "cartcut logiciel montage",
+        "summary": "cartcut est un éditeur vidéo open source conçu pour les agents IA et les flux de travail créatifs sur bureau. Il prend en charge l'édition par calques, le mixage audio, les formats multimédias standard et le sous-titrage automatique par IA. Le logiciel intègre également une passerelle MCP permettant de piloter la timeline via des assistants compatibles.",
+        "benefits": "Offre un montage basé sur des calques et des animations par images clés pour un contrôle visuel précis. Intègre un rendu rapide via FFmpeg et la prise en charge de projets haute résolution jusqu'en 8K.",
+        "install": "Téléchargez l'installeur macOS approprié depuis la page officielle des versions sur GitHub. Vous pouvez également compiler l'application localement après avoir installé les binaires FFmpeg requis.",
+        "limitations": "Nécessite la configuration manuelle des binaires FFmpeg et ffprobe lors d'une compilation locale depuis le code source. Certaines fonctionnalités avancées dépendent de configurations d'agents IA externes."
+      },
+      "ar": {
+        "title": "تحميل برنامج cartcut | دليل سطح المكتب NEXDO",
+        "meta_description": "قم بتنزيل cartcut، محرر فيديو مفتوح المصدر لوكلاء الذكاء الاصطناعي وأجهزة سطح المكتب. تعرف على خطوات التثبيت والميزات.",
+        "keyword": "محرر فيديو cartcut",
+        "summary": "برنامج cartcut هو محرر فيديو مفتوح المصدر مصمم لوكلاء الذكاء الاصطناعي وتطبيقات سطح المكتب. يدعم التحرير القائم على الطبقات، وخلط الصوتي، والصيغ القياسية، والتسميات التوضيحية التلقائية عبر Whisper. كما يتيح تكامل الخط الزمني عبر بروتوكول MCP للتحكم في المشاريع باستخدام مساعدي الذكاء الاصطناعي.",
+        "benefits": "يوفر إمكانيات تحرير تعتمد على الطبقات وتصاميم الرسوم المتحركة للتحكم البصري الدقيق. يتضمن عِرضاً سريعاً مدعوماً بـ FFmpeg ودعم مشاريع عالية الدقة تصل إلى 8K.",
+        "install": "قم بتنزيل ملف التثبيت المخصص لنظام macOS من صفحة الإصدارات الرسمية على GitHub. بدلاً من ذلك، يمكنك بناء التطبيق محلياً من المستودع بعد إعداد ملفات FFmpeg المطلوبة.",
+        "limitations": "يتطلب إعداداً يدويّاً لملفات FFmpeg و ffprobe الخارجية عند بناء التطبيق محلياً من الشيفرة المصدرية. تعتمد بعض الميزات على إعدادات وكلاء الذكاء الاصطناعي الخارجية."
+      }
+    }
   }
 ]
