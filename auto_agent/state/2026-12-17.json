@@ -3141,7 +3141,37 @@
       "trends": [],
       "selected_date": "2026-12-17",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/hzc073/memoflow/main/docs/memoflow-logo.png",
+      "copy": {
+        "en": {
+          "title": "memoflow Download & Desktop Guide | NEXDO",
+          "meta_description": "Download memoflow for Windows x64. Access and manage your usememos backend data offline with local SQLite caching, AI summaries, and Markdown rendering.",
+          "keyword": "memoflow desktop client",
+          "summary": "MemoFlow is an independent third-party desktop and mobile client designed for the usememos backend. It features local SQLite caching with an outbox retry queue, Markdown rendering, multimedia input, and AI summaries. The software is released under the GPL-3.0 license.",
+          "benefits": "Provides offline-first synchronization with local database caching and outbox retry queues. Supports Markdown editing, task lists, attachments, and server API version detection.",
+          "install": "Download the official Windows x64 setup executable from the GitHub releases page. Run the installer on your system to complete the desktop setup.",
+          "limitations": "Subsequent source code is no longer synchronized to this public repository as development has moved to a private repository. The repository now only maintains release installation packages."
+        },
+        "fr": {
+          "title": "memoflow Download & Desktop Guide | NEXDO",
+          "meta_description": "Telechargez memoflow pour Windows x64. Gere votre backend usememos avec mise en cache SQLite locale, resumes IA et rendu Markdown.",
+          "keyword": "client bureau memoflow",
+          "summary": "MemoFlow est un client tiers independant concu pour le backend usememos. Il propose une mise en cache SQLite locale avec file d'attente de reessai, du rendu Markdown et des resumes par IA sous licence GPL-3.0.",
+          "benefits": "Offre une synchronisation prioritaire hors ligne grace au stockage SQLite local. Permet la gestion complete des memos, des pieces jointes et des listes de taches.",
+          "install": "Telechargez le programme d'installation officiel Windows x64 depuis la page des versions GitHub. Executez le fichier telecharge pour installer l'application sur le bureau.",
+          "limitations": "Le code source n'est plus synchronise sur ce depot public suite au transfert du developpement vers un depot prive. Seuls les paquets d'installation des versions y sont deplaces."
+        },
+        "ar": {
+          "title": "memoflow Download & Desktop Guide | NEXDO",
+          "meta_description": "تحميل memoflow لنظام ويندوز 64 بيت. ادارة بيانات الخلفية usememos مع التخزين المؤقت المحلي SQLite وملخصات الذكاء الاصطناعي.",
+          "keyword": "عميل سطح مكتب memoflow",
+          "summary": "MemoFlow هو عميل طرف ثالث مستقل مصمم لخلفية usememos. يتضمن ذاكرة تخزين مؤقت محلية بتقنية SQLite، ودعم لترميز ماركداون، وملخصات الذكاء الاصطناعي تحت رخصة GPL-3.0.",
+          "benefits": "يوفر مزامنة تعتمد على العمل دون اتصال بفضل ذاكرة التخزين المؤقت المحلية. يدعم إدارة الملاحظات، وقوائم المهام، واستعراض المرفقات.",
+          "install": "قم بتنزيل ملف الإعداد الرسمي لنظام ويندوز 64 بيت من صفحة الإصدارات على GitHub. شغل ملف التثبيت على حاسوبك لإتمام عملية الإعداد.",
+          "limitations": "لم يعد يتم مزامنة الشيفرة المصدرية مع هذا المستودع العام بعد نقل التطوير إلى مستودع خاص. يقتصر المستودع حالياً على توفير حزم التثبيت للإصدارات فقط."
+        }
+      }
     },
     {
       "id": "mnardit/beetroot-releases",
@@ -3295,7 +3325,8 @@
     "editorconfig-checker",
     "kori",
     "usage4claude",
-    "dory"
+    "dory",
+    "memoflow"
   ],
   "failures": {
     "cli": "No verified app logo in publisher README or repository",
@@ -3397,7 +3428,8 @@
     "1remote": 1,
     "kori": 1,
     "usage4claude": 1,
-    "dory": 1
+    "dory": 1,
+    "memoflow": 1
   },
   "target_per_category": 10,
   "available_by_category": {
