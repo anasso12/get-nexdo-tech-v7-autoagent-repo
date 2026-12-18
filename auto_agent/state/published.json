@@ -50854,5 +50854,78 @@
         "limitations": "على نظام ويندوز، قد يتم حظر استبدال الملف التنفيذي قيد التشغيل أثناء التحديثات بواسطة نظام التشغيل."
       }
     }
+  },
+  {
+    "id": "jazzyalex/agent-sessions",
+    "slug": "agent-sessions",
+    "name": "agent-sessions",
+    "description": "Local-first macOS app to browse, search, analyze, and resume supported AI coding-agent session history across Codex, Claude Code, OpenCode, Cursor Agent, Antigravity, Hermes, OpenClaw, Copilot CLI, and more.",
+    "stars": 974,
+    "last_release": "2026-12-16T20:17:36Z",
+    "last_push": "2026-12-17T23:55:08Z",
+    "license": "MIT",
+    "assets": [
+      "AgentSessions-8.0.2.dmg"
+    ],
+    "repo_url": "https://github.com/jazzyalex/agent-sessions",
+    "release_url": "https://github.com/jazzyalex/agent-sessions/releases/tag/v8.0.2",
+    "topics": [
+      "agentic-workflow",
+      "ai",
+      "ai-coding-agents",
+      "anthropic",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "codex-cli",
+      "copilot-cli",
+      "cursor-agent",
+      "developer-tools",
+      "hermes-agent",
+      "kimi-code",
+      "macos",
+      "openai",
+      "opencode",
+      "session-history",
+      "session-management",
+      "transcript-search",
+      "usage-tracking"
+    ],
+    "category": "Developer",
+    "score": 70.963,
+    "trends": [],
+    "selected_date": "2026-12-18",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/jazzyalex/agent-sessions/main/docs/assets/app-icon-32.png",
+    "copy": {
+      "en": {
+        "title": "agent-sessions Download & Desktop Guide | NEXDO",
+        "meta_description": "Download agent-sessions for macOS to browse, search, and analyze local AI coding-agent session history for Codex, Claude Code, and other supported tools.",
+        "keyword": "agent-sessions macOS",
+        "summary": "agent-sessions is a local-first macOS application designed to browse, search, analyze, and resume supported AI coding-agent session histories. It aggregates conversations across various tools like Codex, Claude Code, OpenCode, Cursor Agent, Antigravity, and Hermes, keeping all transcripts stored locally on your Mac. The software also includes a quota meter to track active balance usage and estimated burn rates for supported CLI sessions.",
+        "benefits": "Tracks API-equivalent costs, token usage, and live quota burn rates across multiple integrated coding agents. Allows users to search through local histories using terms, phrases, file paths, and boolean queries.",
+        "install": "Download the AgentSessions-8.0.2.dmg file directly from the official GitHub release page and drag the application into your Applications folder. Alternatively, you can install the software using Homebrew by running brew install --cask jazzyalex/agent-sessions/agent-sessions in your terminal.",
+        "limitations": "Requires macOS 14 or later to operate. Certain terminal integrations such as Ghostty require AppleScript support."
+      },
+      "fr": {
+        "title": "agent-sessions Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez agent-sessions pour macOS afin de parcourir, rechercher et analyser l'historique des sessions d'agents de codage IA locaux.",
+        "keyword": "agent-sessions macOS",
+        "summary": "agent-sessions est une application macOS locale permettant de parcourir, rechercher, analyser et reprendre l'historique des sessions d'agents de codage IA pris en charge. Elle regroupe les conversations de divers outils tels que Codex, Claude Code, OpenCode, Cursor Agent, Antigravity et Hermes, tout en conservant les transcriptions sur votre Mac. Le logiciel intègre également un compteur de quotas pour suivre l'utilisation et estimer le taux de consommation des sessions CLI.",
+        "benefits": "Permet de suivre les coûts équivalents à l'API, l'utilisation des jetons et les taux de consommation de quotas en direct. Offre des fonctionnalités de recherche par termes, chemins de fichiers et requêtes booléennes dans les historiques locaux.",
+        "install": "Téléchargez le fichier AgentSessions-8.0.2.dmg depuis la page de version officielle sur GitHub et glissez l'application dans le dossier Applications. Vous pouvez également installer le logiciel via Homebrew en exécutant brew install --cask jazzyalex/agent-sessions/agent-sessions.",
+        "limitations": "Nécessite macOS 14 ou une version ultérieure. Certaines intégrations de terminal, telles que Ghostty, nécessitent la prise en charge d'AppleScript."
+      },
+      "ar": {
+        "title": "تحميل برنامج agent-sessions ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل agent-sessions لنظام macOS لتصفح والبحث وتحليل سجل جلسات وكلاء البرمجة الذكية المحليين لديك.",
+        "keyword": "agent-sessions macOS",
+        "summary": "برنامج agent-sessions هو تطبيق لنظام ماك يعمل محلياً لتصفح والبحث وتحليل واستئناف سجلات جلسات وكلاء البرمجة المدعومة بالذكاء الاصطناعي. يقوم بجمع المحادثات عبر أدوات متعددة مثل Codex وClaude Code وOpenCode وCursor Agent وAntigravity وHermes، مع الاحتفاظ بجميع النصوص محلياً على جهاز Mac الخاص بك. يتضمن البرنامج أيضاً مقياساً للحصة لتتبع الاستخدام النشط ومعدلات الاستهلاك المقدرة لجلسات واجهة سطر الأوامر.",
+        "benefits": "يتيح تتبع التكاليف المكافئة لواجهة برمجة التطبيقات واستخدام الرموز ومعدلات استهلاك الحصة المباشرة عبر وكلاء متعددين. يتيح للمستخدمين البحث في السجلات المحلية باستخدام المصطلحات والعبارات ومسارات الملفات.",
+        "install": "قم بتنزيل ملف AgentSessions-8.0.2.dmg مباشرة من صفحة الإصدارات الرسمية على GitHub واسحب التطبيق إلى مجلد التطبيقات. بدلاً من ذلك، يمكنك تثبيت البرنامج باستخدام Homebrew عن طريق تشغيل الأمر brew install --cask jazzyalex/agent-sessions/agent-sessions.",
+        "limitations": "يتطلب تشغيل البرنامج نظام macOS 14 أو أحدث. تتطلب بعض عمليات التكامل مع محطة الطرفية مثل Ghostty دعم AppleScript."
+      }
+    }
   }
 ]

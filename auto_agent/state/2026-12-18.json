@@ -346,7 +346,8 @@
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
-      "default_branch": "dev"
+      "default_branch": "dev",
+      "logo_url": "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/dev/images/CodeNomad-Icon.png"
     },
     {
       "id": "doublecmd/doublecmd",
@@ -558,7 +559,37 @@
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/jazzyalex/agent-sessions/main/docs/assets/app-icon-32.png",
+      "copy": {
+        "en": {
+          "title": "agent-sessions Download & Desktop Guide | NEXDO",
+          "meta_description": "Download agent-sessions for macOS to browse, search, and analyze local AI coding-agent session history for Codex, Claude Code, and other supported tools.",
+          "keyword": "agent-sessions macOS",
+          "summary": "agent-sessions is a local-first macOS application designed to browse, search, analyze, and resume supported AI coding-agent session histories. It aggregates conversations across various tools like Codex, Claude Code, OpenCode, Cursor Agent, Antigravity, and Hermes, keeping all transcripts stored locally on your Mac. The software also includes a quota meter to track active balance usage and estimated burn rates for supported CLI sessions.",
+          "benefits": "Tracks API-equivalent costs, token usage, and live quota burn rates across multiple integrated coding agents. Allows users to search through local histories using terms, phrases, file paths, and boolean queries.",
+          "install": "Download the AgentSessions-8.0.2.dmg file directly from the official GitHub release page and drag the application into your Applications folder. Alternatively, you can install the software using Homebrew by running brew install --cask jazzyalex/agent-sessions/agent-sessions in your terminal.",
+          "limitations": "Requires macOS 14 or later to operate. Certain terminal integrations such as Ghostty require AppleScript support."
+        },
+        "fr": {
+          "title": "agent-sessions Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez agent-sessions pour macOS afin de parcourir, rechercher et analyser l'historique des sessions d'agents de codage IA locaux.",
+          "keyword": "agent-sessions macOS",
+          "summary": "agent-sessions est une application macOS locale permettant de parcourir, rechercher, analyser et reprendre l'historique des sessions d'agents de codage IA pris en charge. Elle regroupe les conversations de divers outils tels que Codex, Claude Code, OpenCode, Cursor Agent, Antigravity et Hermes, tout en conservant les transcriptions sur votre Mac. Le logiciel intègre également un compteur de quotas pour suivre l'utilisation et estimer le taux de consommation des sessions CLI.",
+          "benefits": "Permet de suivre les coûts équivalents à l'API, l'utilisation des jetons et les taux de consommation de quotas en direct. Offre des fonctionnalités de recherche par termes, chemins de fichiers et requêtes booléennes dans les historiques locaux.",
+          "install": "Téléchargez le fichier AgentSessions-8.0.2.dmg depuis la page de version officielle sur GitHub et glissez l'application dans le dossier Applications. Vous pouvez également installer le logiciel via Homebrew en exécutant brew install --cask jazzyalex/agent-sessions/agent-sessions.",
+          "limitations": "Nécessite macOS 14 ou une version ultérieure. Certaines intégrations de terminal, telles que Ghostty, nécessitent la prise en charge d'AppleScript."
+        },
+        "ar": {
+          "title": "تحميل برنامج agent-sessions ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل agent-sessions لنظام macOS لتصفح والبحث وتحليل سجل جلسات وكلاء البرمجة الذكية المحليين لديك.",
+          "keyword": "agent-sessions macOS",
+          "summary": "برنامج agent-sessions هو تطبيق لنظام ماك يعمل محلياً لتصفح والبحث وتحليل واستئناف سجلات جلسات وكلاء البرمجة المدعومة بالذكاء الاصطناعي. يقوم بجمع المحادثات عبر أدوات متعددة مثل Codex وClaude Code وOpenCode وCursor Agent وAntigravity وHermes، مع الاحتفاظ بجميع النصوص محلياً على جهاز Mac الخاص بك. يتضمن البرنامج أيضاً مقياساً للحصة لتتبع الاستخدام النشط ومعدلات الاستهلاك المقدرة لجلسات واجهة سطر الأوامر.",
+          "benefits": "يتيح تتبع التكاليف المكافئة لواجهة برمجة التطبيقات واستخدام الرموز ومعدلات استهلاك الحصة المباشرة عبر وكلاء متعددين. يتيح للمستخدمين البحث في السجلات المحلية باستخدام المصطلحات والعبارات ومسارات الملفات.",
+          "install": "قم بتنزيل ملف AgentSessions-8.0.2.dmg مباشرة من صفحة الإصدارات الرسمية على GitHub واسحب التطبيق إلى مجلد التطبيقات. بدلاً من ذلك، يمكنك تثبيت البرنامج باستخدام Homebrew عن طريق تشغيل الأمر brew install --cask jazzyalex/agent-sessions/agent-sessions.",
+          "limitations": "يتطلب تشغيل البرنامج نظام macOS 14 أو أحدث. تتطلب بعض عمليات التكامل مع محطة الطرفية مثل Ghostty دعم AppleScript."
+        }
+      }
     },
     {
       "id": "CM-idea/SnowAir",
@@ -1791,7 +1822,8 @@
     }
   ],
   "published": [
-    "leaf"
+    "leaf",
+    "agent-sessions"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1807,7 +1839,12 @@
     "moonlight-qt": "No verified app logo in publisher README or repository",
     "i2pd": "No verified app logo in publisher README or repository",
     "codex": "No verified app logo in publisher README or repository",
-    "vnote": "No verified app logo in publisher README or repository"
+    "vnote": "No verified app logo in publisher README or repository",
+    "gortex": "No verified app logo in publisher README or repository",
+    "codenomad": "ar title missing",
+    "doublecmd": "No verified app logo in publisher README or repository",
+    "pdd": "No verified app logo in publisher README or repository",
+    "windshift": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -1824,7 +1861,13 @@
     "i2pd": 1,
     "codex": 1,
     "vnote": 1,
-    "leaf": 1
+    "leaf": 1,
+    "gortex": 1,
+    "codenomad": 1,
+    "doublecmd": 1,
+    "pdd": 1,
+    "windshift": 1,
+    "agent-sessions": 1
   },
   "target_per_category": 10,
   "available_by_category": {
