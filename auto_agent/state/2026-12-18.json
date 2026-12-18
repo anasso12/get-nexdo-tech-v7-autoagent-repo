@@ -1468,7 +1468,36 @@
       "source_type": "gnome",
       "discovery_source": "GNOME",
       "logo_url": "https://gitlab.gnome.org/uploads/-/system/project/avatar/1663/240px-Gnomelogo-footprint.svg.png?v=1796410043",
-      "source_readme": "libgnome-desktop is an unstable backend library for sharing code between GNOME desktop components. gnome-desktop\n=============\n\ngnome-desktop contains the libgnome-desktop library as well as a data\nfile that exports the \"GNOME\" version to the Settings Details panel.\n\nThe libgnome-desktop library provides API shared by several applications\non the desktop, but that cannot live in the platform for various\nreasons. There is no API or ABI guarantee, although we are doing our\nbest to provide stability. Documentation for the API is available with\ngtk-doc.\n\nYou may download updates to the package from [download.gnome.org](https://download.gnome.org/sources/gnome-desktop/).\n\nTo discuss gnome-desktop, you may use the Platform group of [GNOME's\nDiscourse instance](https://discourse.gnome.org/c/platform/5).\n\n\nAPI Reference\n============\n\nYou can find the API reference for gnome-desktop3 (GTK 3) [here](https://gnome.pages.gitlab.gnome.org/gnome-desktop/html/gnome-desktop3/index.html)\n\nInstallation\n============\n\ngnome-desktop uses [meson](https://mesonbuild.com/Quick-guide.html#compiling-a-meson-project) to build its sources.\n\n[Bubblewrap](https://github.com/containers/bubblewrap), installed as the\nbwrap binary, is a non-optional dependency on platforms where it is\nsupported and thumbnailing will silently fail when it is not installed\nat runtime.\n\n[flatpak-xdg-utils](https://github.com/flatpak/flatpak-xdg-utils/)'s `flatpak-spawn`\nhelper is a non-optional dependency for using gnome-desktop's thumbnailer\nwhen the app is being run within Flatpak >= 1.5.1.\n\nHow to report bugs\n==================\n\nBugs should be reported to the [Issues section of gnome-desktop repository](https://gitlab.gnome.org/GNOME/gnome-desktop/-/issues).\n\nThumbnailing sandboxing\n=======================\n\nThe thumbnailer sandboxing was built to prevent a number of different\npotential attack vectors.\n\n- The attacker wants to steal arbitrary secrets from your machine (a\n  confidentiality failure), or overwrite arbitrary files (an integrity\n  failure).\n- The attacker is assumed to be capable of inducing you to download a\n  crafted thumbnailable object (picture, video, ROM) that will crash a\n  thumbnailer and get arbitrary code execution.\n- Stealing your secrets is prevented by:\n  - only giving the thumbnailer access to the file it's thumbnailing,\n    plus public files from `/usr`-equivalent places, so that it can't\n    leak the content of a secret file into the thumbnail of a less-secret\n    file.\n  - not giving it internet access, so that it can't upload the file it's\n    thumbnailing to Wikileaks.\n- Overwriting arbitrary files is prevented by making the output of the\n  thumbnailer the only thing that can be written from inside the sandbox.\n- Subverting other programs to do one of those is (hopefully) prevented by only\n  allowing it to output PNG thumbnails, because we hope PNG reader libraries are\n  a lot more secure than libraries to read exotic image formats."
+      "source_readme": "libgnome-desktop is an unstable backend library for sharing code between GNOME desktop components. gnome-desktop\n=============\n\ngnome-desktop contains the libgnome-desktop library as well as a data\nfile that exports the \"GNOME\" version to the Settings Details panel.\n\nThe libgnome-desktop library provides API shared by several applications\non the desktop, but that cannot live in the platform for various\nreasons. There is no API or ABI guarantee, although we are doing our\nbest to provide stability. Documentation for the API is available with\ngtk-doc.\n\nYou may download updates to the package from [download.gnome.org](https://download.gnome.org/sources/gnome-desktop/).\n\nTo discuss gnome-desktop, you may use the Platform group of [GNOME's\nDiscourse instance](https://discourse.gnome.org/c/platform/5).\n\n\nAPI Reference\n============\n\nYou can find the API reference for gnome-desktop3 (GTK 3) [here](https://gnome.pages.gitlab.gnome.org/gnome-desktop/html/gnome-desktop3/index.html)\n\nInstallation\n============\n\ngnome-desktop uses [meson](https://mesonbuild.com/Quick-guide.html#compiling-a-meson-project) to build its sources.\n\n[Bubblewrap](https://github.com/containers/bubblewrap), installed as the\nbwrap binary, is a non-optional dependency on platforms where it is\nsupported and thumbnailing will silently fail when it is not installed\nat runtime.\n\n[flatpak-xdg-utils](https://github.com/flatpak/flatpak-xdg-utils/)'s `flatpak-spawn`\nhelper is a non-optional dependency for using gnome-desktop's thumbnailer\nwhen the app is being run within Flatpak >= 1.5.1.\n\nHow to report bugs\n==================\n\nBugs should be reported to the [Issues section of gnome-desktop repository](https://gitlab.gnome.org/GNOME/gnome-desktop/-/issues).\n\nThumbnailing sandboxing\n=======================\n\nThe thumbnailer sandboxing was built to prevent a number of different\npotential attack vectors.\n\n- The attacker wants to steal arbitrary secrets from your machine (a\n  confidentiality failure), or overwrite arbitrary files (an integrity\n  failure).\n- The attacker is assumed to be capable of inducing you to download a\n  crafted thumbnailable object (picture, video, ROM) that will crash a\n  thumbnailer and get arbitrary code execution.\n- Stealing your secrets is prevented by:\n  - only giving the thumbnailer access to the file it's thumbnailing,\n    plus public files from `/usr`-equivalent places, so that it can't\n    leak the content of a secret file into the thumbnail of a less-secret\n    file.\n  - not giving it internet access, so that it can't upload the file it's\n    thumbnailing to Wikileaks.\n- Overwriting arbitrary files is prevented by making the output of the\n  thumbnailer the only thing that can be written from inside the sandbox.\n- Subverting other programs to do one of those is (hopefully) prevented by only\n  allowing it to output PNG thumbnails, because we hope PNG reader libraries are\n  a lot more secure than libraries to read exotic image formats.",
+      "copy": {
+        "en": {
+          "title": "GNOME Utility Library Download & Desktop Guide | NEXDO",
+          "meta_description": "Download GNOME Utility Library backend components safely. Read technical installation steps, dependencies, and use cases for this developer tool.",
+          "keyword": "GNOME Utility Library",
+          "summary": "GNOME Utility Library provides backend code sharing and shared API functions for various GNOME desktop components. It includes data files that export the GNOME version to the Settings Details panel. The software uses meson to build sources and depends on Bubblewrap for thumbnailing sandboxing.",
+          "benefits": "Enables code sharing across multiple desktop applications and exports version details to system settings. Includes built-in thumbnailer sandboxing designed to mitigate potential confidentiality and integrity attack vectors.",
+          "install": "Download updates to the package directly from the official GNOME sources repository. Build the sources locally using the meson build system while ensuring non-optional dependencies like Bubblewrap are installed.",
+          "limitations": "The library is officially classified as unstable with no strict API or ABI guarantees. Thumbnailing will silently fail at runtime if Bubblewrap is not installed on supported platforms."
+        },
+        "fr": {
+          "title": "GNOME Utility Library Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez les composants backend GNOME Utility Library. Consultez les étapes d'installation techniques et les dépendances pour cet outil de développement.",
+          "keyword": "GNOME Utility Library",
+          "summary": "GNOME Utility Library fournit le partage de code backend et des fonctions d'API partagées pour divers composants du bureau GNOME. Elle intègre des fichiers de données qui exportent la version de GNOME vers le panneau des détails des paramètres. Le logiciel utilise meson pour compiler ses sources et dépend de Bubblewrap.",
+          "benefits": "Facilite le partage de code entre plusieurs applications de bureau et exporte les détails de version vers les paramètres système. Intègre un bac à sable pour la création de miniatures afin d'atténuer les vecteurs d'attaque potentiels.",
+          "install": "Téléchargez les mises à jour du paquet directement à partir du dépôt officiel des sources GNOME. Compilez les sources à l'aide du système de construction meson tout en veillant à installer les dépendances requises.",
+          "limitations": "La bibliothèque est officiellement considérée comme instable sans garantie stricte d'API ou d'ABI. La génération de miniatures échouera silencieusement si Bubblewrap n'est pas installé sur les plateformes compatibles."
+        },
+        "ar": {
+          "title": "GNOME Utility Library تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل مكتبة الأدوات الخلفية لبيئة جنوم بأمان. اقرأ خطوات التثبيت الفنية والاعتمادات الأساسية لهذه الأداة.",
+          "keyword": "GNOME Utility Library",
+          "summary": "توفر مكتبة أدوات جنوم مشاركة التعليمات البرمجية الخلفية ووظائف واجهة برمجة التطبيقات لمكونات سطح المكتب المختلفة. تتضمن ملفات بيانات تصدر إصدار جنوم إلى لوحة تفاصيل الإعدادات. يستخدِم البرنامج أداة meson لبناء المصادر ويفتقر إلى ضمانات واجهة برمجة ثابتة.",
+          "benefits": "تتيح مشاركة التعليمات البرمجية عبر تطبيقات سطح المكتب المتعددة وتصدير تفاصيل الإصدار إلى إعدادات النظام. تتضمن عزلاً آمناً لإنشاء الصور المصغرة للتخفيف من متجهات الهجوم المحتملة.",
+          "install": "قم بتنزيل تحديثات الحزمة مباشرة من مستودع مصادر جنوم الرسمي. قم ببناء المصادر محلياً باستخدام نظام بناء meson مع التأكد من تثبيت الاعتمادات غير الاختيارية مثل Bubblewrap.",
+          "limitations": "تم تصنيف المكتبة رسمياً على أنها غير مستقرة بدون ضمانات API أو ABI صارمة. يفشل إنشاء الصور المصغرة صمتاً وقت التشغيل إذا لم يتم تثبيت Bubblewrap على المنصات المدعومة."
+        }
+      }
     },
     {
       "id": "gnome:1839",
@@ -1883,7 +1912,8 @@
     "leaf",
     "agent-sessions",
     "gnome-disk-utility",
-    "gnome-system-monitor"
+    "gnome-system-monitor",
+    "gnome-utility-library"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1959,7 +1989,8 @@
     "screenrecorder": 1,
     "adrafinil": 1,
     "gnome-disk-utility": 1,
-    "gnome-system-monitor": 1
+    "gnome-system-monitor": 1,
+    "gnome-utility-library": 1
   },
   "target_per_category": 10,
   "available_by_category": {
