@@ -2139,7 +2139,37 @@
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Tianyu199509/DeskBox/main/docs/images/brand/readme-hero-1-3-7-dark-en.png",
+      "copy": {
+        "en": {
+          "title": "DeskBox Download & Desktop Guide | NEXDO",
+          "meta_description": "Download DeskBox for Windows 10 and 11. Explore this open-source desktop organizer featuring native WinUI 3 widgets and real-folder mapping.",
+          "keyword": "DeskBox download",
+          "summary": "DeskBox is a free, open-source local-first desktop organizer built for Windows 10 and 11 systems. It adds a lightweight widget layer using WinUI 3 and a Rust native Shell layer without replacing Explorer. Users can utilize real-folder-backed file widgets, clipboard history, todos, and media controls.",
+          "benefits": "Provides real-folder-backed file widgets that map existing directories in place without altering source files. Includes built-in productivity tools like a unified global search popup, quick notes, and weather widgets.",
+          "install": "Download the official installer directly from the GitHub releases page or the Microsoft Store. Verify integrity using the provided Authenticode signature and matching SHA256 sidecar files.",
+          "limitations": "Requires Windows 10 version 2004 (build 19041) or later, or Windows 11 on x64 or native ARM64 architectures. External pull requests are temporarily paused while core architecture settles."
+        },
+        "fr": {
+          "title": "Télécharger DeskBox et Guide du Bureau | NEXDO",
+          "meta_description": "Téléchargez DeskBox pour Windows 10 et 11. Découvrez cet organiseur de bureau open source doté de widgets WinUI 3 et de dossiers réels.",
+          "keyword": "télécharger DeskBox",
+          "summary": "DeskBox est un organiseur de bureau local open source gratuit conçu pour les systèmes Windows 10 et 11. Il ajoute une couche de widgets légère utilisant WinUI 3 et une couche Shell native en Rust sans remplacer l'Explorateur. Les utilisateurs disposent de widgets de fichiers basés sur de vrais dossiers, d'un historique du presse-papiers et de notes rapides.",
+          "benefits": "Permet de mapper des dossiers de bureau et de disque existants sur place sans déplacer les fichiers. Intègre des fonctionnalités de productivité telles que la recherche globale, la météo et les contrôles multimédias.",
+          "install": "Téléchargez le programme d'installation officiel depuis la page des versions GitHub ou le Microsoft Store. Vérifiez l'intégrité à l'aide de la signature Authenticode et des fichiers SHA256 fournis.",
+          "limitations": "Nécessite Windows 10 version 2004 (build 19041) ou ultérieure, ou Windows 11 sur architectures x64 ou ARM64. Les contributions par demandes d'extraction externes sont temporairement suspendues."
+        },
+        "ar": {
+          "title": "تنزيل DeskBox ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل DeskBox لنظام التشغيل Windows 10 و 11. استكشف منظم سطح المكتب مفتوح المصدر هذا الذي يحتوي على عناصر واجهة مستخدم WinUI 3.",
+          "keyword": "تنزيل DeskBox",
+          "summary": "تطبيق DeskBox هو منظم سطح مكتب مجاني ومفتوح المصدر محلي أولاً مصمم لأنظمة Windows 10 و 11. يضيف طبقة عناصر واجهة مستخدم خفيفة الوزن باستخدام WinUI 3 دون استبدال مستكشف الملفات. يمكن للمستخدمين الاستفادة من عناصر واجهة مستخدم الملفات المدعومة بمجلدات حقيقية وسجل الحافظة وملاحظات سريعة.",
+          "benefits": "يوفر عناصر واجهة مستخدم للملفات مرتبطة بمجلدات حقيقية تعكس المجلدات الحالية دون نقل الملفات المصدرية. يتضمن أدوات إنتاجية يومية مثل نافذة البحث الشاملة المنبثقة وأدوات الطقس.",
+          "install": "قم بتنزيل المثبت الرسمي مباشرة من صفحة إصدارات GitHub أو متجر Microsoft. تحقق من سلامة الملفات باستخدام توقيع Authenticode وملفات SHA256 المرفقة.",
+          "limitations": "يتطلب نظام Windows 10 الإصدار 2004 (بناء 19041) أو الأحدث، أو Windows 11 على معماريات x64 أو ARM64. طلبات السحب الخارجية متوقفة مؤقتاً أثناء استقرار البنية الأساسية."
+        }
+      }
     },
     {
       "id": "zhenorzz/goploy",
@@ -2479,7 +2509,8 @@
     "ov",
     "avogadrolibs",
     "codenomad",
-    "plexo"
+    "plexo",
+    "deskbox"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2572,7 +2603,8 @@
     "clauth": 1,
     "mindolph": 1,
     "borg-calendar": 1,
-    "plexo": 1
+    "plexo": 1,
+    "deskbox": 1
   },
   "target_per_category": 10,
   "available_by_category": {
