@@ -78,40 +78,30 @@
       "default_branch": "master"
     },
     {
-      "id": "vnotex/vnote",
+      "id": "fun.vnote.app.VNote",
       "slug": "vnote",
-      "name": "vnote",
-      "description": "A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, rich text, and plain text.",
-      "stars": 13112,
-      "last_release": "2026-12-17T06:15:59Z",
-      "last_push": "2026-12-18T14:17:44Z",
-      "license": "LGPL-3.0",
+      "name": "VNote",
+      "description": "A pleasant note-taking platform",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "LGPL-3.0-only",
       "assets": [
-        "VNote-4.19.0-linux-arm64.AppImage",
-        "VNote-4.19.0-linux-x64.AppImage",
-        "VNote-4.19.0-mac-universal-macos12.dmg",
-        "VNote-4.19.0-mac-universal.dmg"
+        "Flatpak application"
       ],
-      "repo_url": "https://github.com/vnotex/vnote",
-      "release_url": "https://github.com/vnotex/vnote/releases/tag/v4.19.0",
+      "repo_url": "https://flathub.org/apps/fun.vnote.app.VNote",
+      "release_url": "https://flathub.org/apps/fun.vnote.app.VNote",
       "topics": [
-        "editor",
-        "markdown",
-        "mathjax",
-        "mindmap",
-        "note-taking",
-        "rich-text-editor",
-        "todo-app",
-        "typora-alternative",
-        "typst",
-        "vim"
+        "Utility"
       ],
       "category": "Productivity",
-      "score": 86.712,
+      "score": 54,
       "trends": [],
       "selected_date": "2026-12-18",
-      "discovery_source": "GitHub Productivity",
-      "default_branch": "master"
+      "source_type": "flathub",
+      "discovery_source": "Flathub",
+      "logo_url": "https://dl.flathub.org/media/fun/vnote/app.VNote/2db9023351af7574b5ef84bab9527d44/icons/128x128/fun.vnote.app.VNote.png",
+      "source_readme": "A pleasant note-taking platform Simple notes management All plain text, no database Self-contained notebooks, infinite levels of folders, plain notes Tags and attachments Explore and edit external files Your data belongs to you All files on your local disk One notebook is exactly one directory Work from anywhere seamlessly via third-party service of your choice Concentrate on your notes In-place preview or side-by-side live preview Focus on your note in both read and edit mode Pleasant Markdown experience Minimized gap between read and write of Markdown Syntax highlights and in-place preview Effective images management Interactive outline UML diagrams, flowcharts, and math formulas Highly customizable interface Themes and styles Shortcuts and behaviors By programmers, for programmers Vi mode and Vi-like navigation Line number in editor Multiple tabs Window splits Fuzzy search and jump Versatile shortcuts"
     },
     {
       "id": "rclone/rclone",
