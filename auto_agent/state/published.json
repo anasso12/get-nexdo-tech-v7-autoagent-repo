@@ -50983,5 +50983,61 @@
         "limitations": "قد يتطلب بناء وتشغيل الإصدارات المحلية اتباع إليمات Flatpak المحددة والتعامل مع التبعيات."
       }
     }
+  },
+  {
+    "id": "gnome:1514",
+    "slug": "gnome-system-monitor",
+    "name": "gnome-system-monitor",
+    "description": "View current processes and monitor system state",
+    "stars": 33,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-or-later",
+    "assets": [
+      "GNOME desktop application"
+    ],
+    "repo_url": "https://gitlab.gnome.org/GNOME/gnome-system-monitor",
+    "release_url": "https://gitlab.gnome.org/GNOME/gnome-system-monitor",
+    "topics": [
+      "gnome",
+      "monitor"
+    ],
+    "category": "Developer",
+    "score": 49,
+    "trends": [],
+    "selected_date": "2026-12-18",
+    "source_type": "gnome",
+    "discovery_source": "GNOME",
+    "logo_url": "https://gitlab.gnome.org/uploads/-/system/project/avatar/1514/utilities-system-monitor.png?v=1797424654",
+    "source_readme": "View current processes and monitor system state # System Monitor\nGNOME System Monitor is a GNOME process viewer and system monitor with an attractive, \neasy-to-use interface, It has features, such as a tree view for process dependencies,\nicons for processes, the ability to hide processes that you don't want to see,\ngraphical time histories of CPU/memory/swap usage,\nthe ability to kill/renice processes needing root access,\nas well as the standard features that you might expect from a process viewer.\n\n## License\nThis project is licensed under the **GNU General Public License v2.0**. [Learn more](https://choosealicense.com/licenses/gpl-2.0/)\n\n## Building\nThe steps described below show how to compile and install _GNOME System Monitor_ from its source.\n\n### Install required dependencies\nTo build the application, the following dependencies are required:\n\n#### Apt (Debian/Ubuntu/Derivatives - Debian-Based Package Management)\nUse the following command to install dependencies:\n`sudo apt install meson gettext appstream-util catch2 itstool libglibmm-2.68-dev libgtkmm-4.0-dev libgtop2-dev librsvg2-dev libadwaita-1-dev libsystemd-dev uncrustify`\n\n#### DNF (Fedora/Centos/Derivatives - RPM-Based Package Management)\nUse the following command to install dependencies:\n`sudo dnf install meson gettext appstream itstool glibmm2.68-devel gtkmm4.0-devel libgtop2-devel librsvg2-devel libadwaita-devel systemd-devel catch catch-devel uncrustify`\n\n#### Optional dependencies:\n- polkit - recommended\n- gksu2\n- libgnomesu\n- libselinux\n- lsb_release in PATH - recommended on linux\n- libwnck\n\n\n### Building and installing\nBefore following the steps below, clone the repository and change to its working directory.\n\n##### Configure and create the build directory with Meson.\n`meson setup build`\n\nWhere `build` is just a directory name, and is up to your choosing.\n##### Build the application - this compiles the source.\n`ninja -C build`\n \n##### Install the application on your system - required to run _GNOME System Monitor_.\n`ninja -C build install`\n\n### Cleanup\n\n##### Use the following command to clean up the build directory and remove old build files.\n`ninja -C build -t clean`\n\n##### Remove the build directory to rebuild from scratch.\n`rm -rf build`\n\n## Bugs\n\nPlease file System-Monitor bugs at:\nhttps://gitlab.gnome.org/GNOME/gnome-system-monitor/issues",
+    "copy": {
+      "en": {
+        "title": "gnome-system-monitor Download & Desktop Guide | NEXDO",
+        "meta_description": "Download and build GNOME System Monitor to view processes and monitor system resource usage. Access official source code and compilation steps.",
+        "keyword": "gnome-system-monitor desktop",
+        "summary": "GNOME System Monitor is a desktop utility designed to view current processes and track system resource states. It features graphical time histories for CPU, memory, and swap usage, along with a process dependency tree view. Users can manage tasks by stopping or prioritizing processes through an interface built for the GNOME desktop environment.",
+        "benefits": "Includes graphical time histories for monitoring CPU, memory, and swap utilization alongside process management controls. Provides process dependency tree views and filtering options to organize active system tasks.",
+        "install": "Clone the official repository from GitLab and navigate to its working directory. Configure the build with Meson, compile using ninja, and run the install command.",
+        "limitations": "Requires compiling from source code using build tools like Meson and Ninja. Administrative privileges may be needed for certain process management actions."
+      },
+      "fr": {
+        "title": "gnome-system-monitor Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez et compilez gnome-system-monitor pour afficher les processus et surveiller l'état du système. Instructions officielles incluses.",
+        "keyword": "gnome-system-monitor bureau",
+        "summary": "GNOME System Monitor est un utilitaire de bureau permettant d'afficher les processus en cours et de surveiller l'état du système. Il propose des historiques graphiques de l'utilisation du processeur, de la mémoire et du fichier d'échange, ainsi qu'une vue arborescente des dépendances. Les utilisateurs peuvent gérer les tâches en arrêtant ou en modifiant la priorité des processus.",
+        "benefits": "Fournit des graphiques d'historique temporel pour l'utilisation du processeur, de la mémoire et du swap. Intègre une vue arborescente pour analyser les dépendances des processus actifs.",
+        "install": "Clonez le dépôt officiel depuis GitLab et accédez au répertoire de travail. Configurez la compilation avec Meson, puis compilez et installez l'application à l'aide de Ninja.",
+        "limitations": "Nécessite une compilation manuelle à partir du code source avec des outils de développement spécifiques. Des actions de gestion avancées peuvent nécessiter des privilèges root."
+      },
+      "ar": {
+        "title": "gnome-system-monitor تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل وبناء gnome-system-monitor لعرض العمليات الجارية ومراقبة حالة النظام. اطلع على خطوات التثبيت الرسمية.",
+        "keyword": "gnome-system-monitor سطح المكتب",
+        "summary": "GNOME System Monitor هو أداة لسطح المكتب تتيح للمستخدمين عرض العمليات الحالية ومراقبة حالة النظام. يتضمن سجلات زمنية رسومية لاستخدام وحدة المعالجة المركزية الذاكرة وحفظ التبادل إلى جانب عرض شجري لتبعيات العمليات. يتيح البرنامج للمستخدمين التحكم في المهام عبر إنهاء العمليات أو تعديل أولوياتها.",
+        "benefits": "يوفر سجلاً زمنياً رسومياً لمراقبة استهلاك المعالجة والذاكرة مع أدوات تنظيم المهام النشطة. يتيح عرض شجري لتبعيات العمليات وتصفيتها حسب الحاجة.",
+        "install": "قم باستنساخ المستودع الرسمي من جيت لاب والانتقال إلى مجلد العمل. قم بإعداد البناء باستخدام أداة Meson ثم نفذ أمر التثبيت عبر نينجا.",
+        "limitations": "يتطلب بناء التطبيق يدوياً من الشفرة المصدرية باستخدام أدوات المطورين المناسبة. قد تتطلب بعض إجراءات إدارة العمليات صلاحيات الجذر."
+      }
+    }
   }
 ]
