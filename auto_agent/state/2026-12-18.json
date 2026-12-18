@@ -2319,7 +2319,37 @@
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/xixihhhh/hotclip/main/docs/icon.png",
+      "copy": {
+        "en": {
+          "title": "hotclip Download & Desktop Guide | NEXDO",
+          "meta_description": "Download hotclip for desktop to process long videos and livestreams into vertical shorts locally with AI highlight detection. View installation steps.",
+          "keyword": "hotclip desktop",
+          "summary": "hotclip is a free, open-source desktop utility designed to process long-form videos, podcasts, and livestream replays into vertical 9:16 short clips. Operating locally on your computer under the AGPL-3.0 license, it utilizes AI-based highlight detection, automatic captioning, and format conversion without requiring cloud uploads or subscription credits.",
+          "benefits": "Enables local video processing without watermarks, length caps, or cloud account requirements. Features hardware-accelerated rendering options and FCPXML export for integration with professional editing suites.",
+          "install": "Go to the official GitHub repository releases page to acquire the correct desktop installer asset. Download the matching setup package for your operating system and execute the file to complete the local installation.",
+          "limitations": "Requires adequate local hardware resources for AI transcription and video rendering tasks. Specific platform compatibility and system prerequisites must be managed manually via the repository documentation."
+        },
+        "fr": {
+          "title": "hotclip Guide de Téléchargement & Bureau | NEXDO",
+          "meta_description": "Téléchargez hotclip pour transformer vos vidéos et diffusions en extraits verticaux en local grâce à l'IA. Consultez les étapes d'installation.",
+          "keyword": "hotclip application bureau",
+          "summary": "hotclip est un utilitaire de bureau libre et open-source conçu pour transformer des vidéos longues, des podcasts et des rediffusions de flux en clips verticaux au format 9:16. Fonctionnant entièrement en local sous licence AGPL-3.0, il intègre une détection de moments forts par IA, des sous-titres automatiques et des outils de recadrage sans recourir au cloud.",
+          "benefits": "Permet un traitement vidéo entièrement local sans filigranes ni limites de durée. Offre des options de rendu accéléré par le matériel et une exportation FCPXML compatible avec les logiciels de montage.",
+          "install": "Accédez à la page officielle des versions sur le dépôt GitHub pour récupérer l'installateur correspondant. Téléchargez le fichier adapté à votre système d'exploitation et exécutez-le pour installer l'application.",
+          "limitations": "Nécessite des ressources matérielles locales suffisantes pour la transcription et le rendu vidéo par IA. Les exigences de compatibilité doivent être vérifiées directement dans la documentation du projet."
+        },
+        "ar": {
+          "title": "hotclip دليل التحميل وبرنامج سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج hotclip لسطح المكتب لتحويل مقاطع الفيديو الطويلة إلى مقاطع قصيرة عمودية محلياً باستخدام الذكاء الاصطناعي. اطلع على خطوات التثبيت.",
+          "keyword": "hotclip سطح المكتب",
+          "summary": "برنامج hotclip هو أداة مجانية ومفتوحة المصدر لسطح المكتب مخصصة لتحويل مقاطع الفيديو الطويلة والبودكاست وبثوث الحنين إلى مقاطع عمودية بنسبة 9:16. يعمل محلياً على جهازك بموجب رخصة AGPL-3.0، ويستخدم الذكاء الاصطناعي لاكتشاف أبرز اللحظات والتعليقات التلقائية دون الحاجة لرفع الملفات السحابية.",
+          "benefits": "يسمح بمعالجة الفيديو محلياً بالكامل دون علامات مائية أو حدود على الطول أو متطلبات للحسابات السحابية. يوفر خيارات تصدير FCPXML للتكامل مع برامج التحرير الاحترافية.",
+          "install": "انتقل إلى صفحة الإصدارات الرسمية في مستودع GitHub للحصول على حزمة التثبيت المناسبة. قم بتنزيل الملف الملائم لنظام التشغيل الخاص بك ثم قم بتشغيله لإكمال التثبيت.",
+          "limitations": "يتطلب موارد عتادية محلية كافية لمهام التفريغ الصوتي وعمليات العرض بالذكاء الاصطناعي. يجب مراجعة وثائق المستودع لمعرفة متطلبات التوافق المحددة."
+        }
+      }
     },
     {
       "id": "Agions/sielmi",
@@ -2510,7 +2540,8 @@
     "avogadrolibs",
     "codenomad",
     "plexo",
-    "deskbox"
+    "deskbox",
+    "hotclip"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2604,7 +2635,8 @@
     "mindolph": 1,
     "borg-calendar": 1,
     "plexo": 1,
-    "deskbox": 1
+    "deskbox": 1,
+    "hotclip": 1
   },
   "target_per_category": 10,
   "available_by_category": {
