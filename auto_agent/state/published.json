@@ -51095,5 +51095,61 @@
         "limitations": "تم تصنيف المكتبة رسمياً على أنها غير مستقرة بدون ضمانات API أو ABI صارمة. يفشل إنشاء الصور المصغرة صمتاً وقت التشغيل إذا لم يتم تثبيت Bubblewrap على المنصات المدعومة."
       }
     }
+  },
+  {
+    "id": "gnome:1839",
+    "slug": "gupnp-dlna",
+    "name": "gupnp-dlna",
+    "description": "GUPnP DLNA is a small utility library that aims to ease the DLNA-related tasks\r\nsuch as media profile guessing, transcoding to a given profile, etc.",
+    "stars": 1,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-or-later",
+    "assets": [
+      "GNOME desktop application"
+    ],
+    "repo_url": "https://gitlab.gnome.org/GNOME/gupnp-dlna",
+    "release_url": "https://gitlab.gnome.org/GNOME/gupnp-dlna",
+    "topics": [
+      "gnome",
+      "utility"
+    ],
+    "category": "Developer",
+    "score": 49,
+    "trends": [],
+    "selected_date": "2026-12-18",
+    "source_type": "gnome",
+    "discovery_source": "GNOME",
+    "logo_url": "https://gitlab.gnome.org/uploads/-/system/project/avatar/1839/rect5352.png?v=1776875660",
+    "source_readme": "GUPnP DLNA is a small utility library that aims to ease the DLNA-related tasks\r\nsuch as media profile guessing, transcoding to a given profile, etc. # GUPnP DLNA\n\nGUPnP is an object-oriented open source framework for creating UPnP devices and\ncontrol points, written in C using GObject and libsoup. The GUPnP API is\nintended to be easy to use, efficient and flexible.\n\nGUPnP DLNA is a small utility library that aims to ease the DLNA-related tasks\nsuch as media profile guessing, transcoding to a given profile, etc.\n\nGUPnP DLNA is free software released under the GNU LGPL.",
+    "copy": {
+      "en": {
+        "title": "gupnp-dlna Download & Desktop Guide | NEXDO",
+        "meta_description": "Download gupnp-dlna for GNOME desktop. Utility library for DLNA media profile guessing and transcoding tasks under GPL-3.0-or-later.",
+        "keyword": "gupnp-dlna",
+        "summary": "GUPnP DLNA is a small utility library designed to simplify DLNA-related development tasks on the GNOME desktop. It assists developers with operations such as media profile guessing and transcoding to specific profiles. The software is part of the GUPnP framework and is written in C using GObject and libsoup.",
+        "benefits": "Provides targeted functions for handling DLNA media profiles and transcoding within applications. Offers an efficient and flexible C-based API using GObject and libsoup.",
+        "install": "Obtain the source code and repository assets directly from the official GNOME GitLab repository. Compile and install the library according to the instructions provided in the publisher documentation.",
+        "limitations": "Specific release dates and direct binary installers are unknown from the provided source. Requires familiarity with compiling C libraries and managing dependencies."
+      },
+      "fr": {
+        "title": "Télécharger gupnp-dlna : Guide de bureau | NEXDO",
+        "meta_description": "Téléchargez gupnp-dlna pour GNOME. Bibliothèque utilitaire pour les profils media DLNA et le transcodage sous licence libre.",
+        "keyword": "gupnp-dlna",
+        "summary": "GUPnP DLNA est une petite bibliothèque utilitaire conçue pour simplifier les tâches liées au DLNA sur le bureau GNOME. Elle aide les développeurs à estimer les profils de médias et à effectuer des transcodages vers des profils spécifiques. Ce logiciel open source est écrit en C en utilisant GObject et libsoup.",
+        "benefits": "Facilite la gestion des profils multimédias DLNA et les opérations de transcodage dans les programmes. S'appuie sur une API flexible et efficace en langage C.",
+        "install": "Téléchargez le code source et les composants depuis le dépôt officiel GitLab de GNOME. Compilez et installez la bibliothèque en suivant les instructions du projet.",
+        "limitations": "Les dates de dernière version et les installateurs binaires prêts à l'emploi ne sont pas spécifiés. Nécessite des compétences en compilation de code source C."
+      },
+      "ar": {
+        "title": "تحميل برنامج gupnp-dlna ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل gupnp-dlna لنظام سطح المكتب GNOME. مكتبة مساعدة لمهام الوسائط وتخمير الملفات التعريفية بتراخيص مفتوحة المصدر.",
+        "keyword": "gupnp-dlna",
+        "summary": "جي يو بي إن بي دي إل إن إيه (GUPnP DLNA) هي مكتبة أداة صغيرة تهدف إلى تسهيل المهام المتعلقة بـ DLNA مثل تخمين ملفات الوسائط الشخصية والتحويل البرمجي. تم تطوير البرنامج كجزء من إطار عمل GUPnP المكتوب بلغة C باستخدام GObject و libsoup. وهو برنامج مجاني تم إصداره بموجب تراخيص مفتوحة المصدر.",
+        "benefits": "يساعد في تبسيط مهام تخمين ملفات الوسائط والتحويل البرمجي لتطبيقات سطح المكتب. يتيح واجهة برمجة تطبيقات مرنة وفعالة مكتوبة بلغة سي.",
+        "install": "احصل على الشيفرة البرمجية وملفات المستودع مباشرة من مستودع جنوم الرسمي على جيت لب. قم بتجميع وتثبيت المكتبة وفقاً للإرشادات الواردة في التوثيق الرسمي.",
+        "limitations": "تواريخ الإصدارات المحددة وملفات التثبيت الجاهزة غير متوفرة في البيانات المقدمة. يتطلب خبرة في تجميع المكتبات البرمجية بلغة سي."
+      }
+    }
   }
 ]
