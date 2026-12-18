@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139041,
+      "stars": 139044,
       "last_release": "2026-12-17T22:51:58Z",
       "last_push": "2026-12-18T14:13:14Z",
       "license": "Apache-2.0",
@@ -78,30 +78,40 @@
       "default_branch": "master"
     },
     {
-      "id": "fun.vnote.app.VNote",
+      "id": "vnotex/vnote",
       "slug": "vnote",
-      "name": "VNote",
-      "description": "A pleasant note-taking platform",
-      "stars": 0,
-      "last_release": "",
-      "last_push": "",
-      "license": "LGPL-3.0-only",
+      "name": "vnote",
+      "description": "A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, rich text, and plain text.",
+      "stars": 13111,
+      "last_release": "2026-12-17T06:15:59Z",
+      "last_push": "2026-12-18T14:17:44Z",
+      "license": "LGPL-3.0",
       "assets": [
-        "Flatpak application"
+        "VNote-4.19.0-linux-arm64.AppImage",
+        "VNote-4.19.0-linux-x64.AppImage",
+        "VNote-4.19.0-mac-universal-macos12.dmg",
+        "VNote-4.19.0-mac-universal.dmg"
       ],
-      "repo_url": "https://flathub.org/apps/fun.vnote.app.VNote",
-      "release_url": "https://flathub.org/apps/fun.vnote.app.VNote",
+      "repo_url": "https://github.com/vnotex/vnote",
+      "release_url": "https://github.com/vnotex/vnote/releases/tag/v4.19.0",
       "topics": [
-        "Utility"
+        "editor",
+        "markdown",
+        "mathjax",
+        "mindmap",
+        "note-taking",
+        "rich-text-editor",
+        "todo-app",
+        "typora-alternative",
+        "typst",
+        "vim"
       ],
       "category": "Productivity",
-      "score": 54,
+      "score": 86.712,
       "trends": [],
       "selected_date": "2026-12-18",
-      "source_type": "flathub",
-      "discovery_source": "Flathub",
-      "logo_url": "https://dl.flathub.org/media/fun/vnote/app.VNote/2db9023351af7574b5ef84bab9527d44/icons/128x128/fun.vnote.app.VNote.png",
-      "source_readme": "A pleasant note-taking platform Simple notes management All plain text, no database Self-contained notebooks, infinite levels of folders, plain notes Tags and attachments Explore and edit external files Your data belongs to you All files on your local disk One notebook is exactly one directory Work from anywhere seamlessly via third-party service of your choice Concentrate on your notes In-place preview or side-by-side live preview Focus on your note in both read and edit mode Pleasant Markdown experience Minimized gap between read and write of Markdown Syntax highlights and in-place preview Effective images management Interactive outline UML diagrams, flowcharts, and math formulas Highly customizable interface Themes and styles Shortcuts and behaviors By programmers, for programmers Vi mode and Vi-like navigation Line number in editor Multiple tabs Window splits Fuzzy search and jump Versatile shortcuts"
+      "discovery_source": "GitHub Productivity",
+      "default_branch": "master"
     },
     {
       "id": "rclone/rclone",
@@ -264,9 +274,9 @@
       "slug": "gortex",
       "name": "gortex",
       "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
-      "stars": 2953,
+      "stars": 2954,
       "last_release": "2026-12-15T10:06:45Z",
-      "last_push": "2026-12-18T13:13:59Z",
+      "last_push": "2026-12-18T14:25:27Z",
       "license": "Apache-2.0",
       "assets": [
         "gortex_linux_amd64.deb",
@@ -295,7 +305,7 @@
         "tokens"
       ],
       "category": "Developer",
-      "score": 76.543,
+      "score": 76.545,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
@@ -615,7 +625,7 @@
       "slug": "snowair",
       "name": "SnowAir",
       "description": "SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。",
-      "stars": 1550,
+      "stars": 1551,
       "last_release": "2026-12-18T01:31:00Z",
       "last_push": "2026-12-18T12:00:00Z",
       "license": "Apache-2.0",
@@ -645,10 +655,10 @@
         "windows"
       ],
       "category": "Creative",
-      "score": 74.384,
+      "score": 74.387,
       "trends": [],
       "selected_date": "2026-12-18",
-      "discovery_source": "GitHub Productivity",
+      "discovery_source": "GitHub",
       "default_branch": "main"
     },
     {
@@ -933,7 +943,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 1989,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-18T14:18:11Z",
+      "last_push": "2026-12-18T14:37:15Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -963,7 +973,7 @@
         "winit"
       ],
       "category": "Creative",
-      "score": 64.634,
+      "score": 64.584,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub Productivity",
@@ -1048,7 +1058,7 @@
       "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
       "stars": 36134,
       "last_release": "2026-11-23T06:15:27Z",
-      "last_push": "2026-12-18T14:18:49Z",
+      "last_push": "2026-12-18T14:42:30Z",
       "license": "GPL-3.0",
       "assets": [
         "kitty-0.51.1.dmg"
@@ -1070,7 +1080,7 @@
         "vt100"
       ],
       "category": "Developer",
-      "score": 61.195,
+      "score": 61.245,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
@@ -2232,7 +2242,7 @@
       "description": "An SSH tool dedicated to addressing all pain points · (macOS/Windows/Linux/Android/iOS/ohos(mobile&pc))",
       "stars": 543,
       "last_release": "2026-12-17T14:32:00Z",
-      "last_push": "2026-12-18T10:41:04Z",
+      "last_push": "2026-12-18T14:34:24Z",
       "license": "MIT",
       "assets": [
         "rssh-1.0.15-linux-x86_64.AppImage",
@@ -2260,7 +2270,7 @@
         "terminal-emulator"
       ],
       "category": "Developer",
-      "score": 69.468,
+      "score": 68.218,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
@@ -2846,6 +2856,65 @@
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
       "default_branch": "master"
+    },
+    {
+      "id": "atanunq/viu",
+      "slug": "viu",
+      "name": "viu",
+      "description": "Terminal image viewer with native support for iTerm and Kitty",
+      "stars": 3327,
+      "last_release": "2026-12-18T13:47:49Z",
+      "last_push": "2026-12-18T13:46:02Z",
+      "license": "MIT",
+      "assets": [
+        "viu-x86_64-pc-windows-msvc.exe"
+      ],
+      "repo_url": "https://github.com/atanunq/viu",
+      "release_url": "https://github.com/atanunq/viu/releases/tag/v1.8.0",
+      "topics": [
+        "cli",
+        "image-viewer",
+        "rust",
+        "terminal"
+      ],
+      "category": "Developer",
+      "score": 80.515,
+      "trends": [],
+      "selected_date": "2026-12-18",
+      "discovery_source": "GitHub",
+      "default_branch": "master"
+    },
+    {
+      "id": "tomasz-tomczyk/crit",
+      "slug": "crit",
+      "name": "crit",
+      "description": "Review AI coding agents' plans, diffs and running apps in the browser. Local-first, works with any agent.",
+      "stars": 1424,
+      "last_release": "2026-12-09T21:05:34Z",
+      "last_push": "2026-12-18T13:49:19Z",
+      "license": "MIT",
+      "assets": [
+        "crit-windows-amd64.exe",
+        "crit-windows-arm64.exe"
+      ],
+      "repo_url": "https://github.com/tomasz-tomczyk/crit",
+      "release_url": "https://github.com/tomasz-tomczyk/crit/releases/tag/v0.25.1",
+      "topics": [
+        "agentic-coding",
+        "ai-agents",
+        "ai-tools",
+        "cli",
+        "code-review",
+        "developer-tools",
+        "llm",
+        "markdown"
+      ],
+      "category": "Developer",
+      "score": 66.242,
+      "trends": [],
+      "selected_date": "2026-12-18",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -2976,6 +3045,6 @@
     "Productivity": 11,
     "Creative": 8,
     "Utilities": 7,
-    "Developer": 30
+    "Developer": 32
   }
 }
