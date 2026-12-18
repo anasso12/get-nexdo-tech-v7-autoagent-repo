@@ -51908,5 +51908,85 @@
         "limitations": "يتميز التطبيق بتصميم بسيط للغاية وقد لا يلبي جميع متطلبات المستخدمين المتقدمين. لا يوجد قناة رسمية مخصصة للتعليقات، ولكن يتوفر موقع ويكي للمساعدة."
       }
     }
+  },
+  {
+    "id": "Corsinvest/cv4pve-autosnap",
+    "slug": "cv4pve-autosnap",
+    "name": "cv4pve-autosnap",
+    "description": "Automatic snapshot tool for Proxmox VE VMs and containers with retention policies",
+    "stars": 571,
+    "last_release": "2026-10-03T08:21:30Z",
+    "last_push": "2026-12-16T20:16:54Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "cv4pve-autosnap-2.2.1-aarch64.rpm",
+      "cv4pve-autosnap-2.2.1-amd64.deb",
+      "cv4pve-autosnap-2.2.1-arm64.deb",
+      "cv4pve-autosnap-2.2.1-arm64.pkg",
+      "cv4pve-autosnap-2.2.1-armhf.deb",
+      "cv4pve-autosnap-2.2.1-armv7hl.rpm",
+      "cv4pve-autosnap-2.2.1-x86_64.pkg",
+      "cv4pve-autosnap-2.2.1-x86_64.rpm"
+    ],
+    "repo_url": "https://github.com/Corsinvest/cv4pve-autosnap",
+    "release_url": "https://github.com/Corsinvest/cv4pve-autosnap/releases/tag/v2.2.1",
+    "topics": [
+      "automation",
+      "autosnap",
+      "backup",
+      "cli",
+      "cluster",
+      "continuous-protection",
+      "cron",
+      "cross-platform",
+      "csharp",
+      "dotnet",
+      "kvm",
+      "lxc",
+      "proxmox",
+      "proxmox-cluster",
+      "proxmox-ve",
+      "proxmoxve",
+      "qemu",
+      "retention",
+      "snapshot",
+      "vm"
+    ],
+    "category": "Utilities",
+    "score": 33.33,
+    "trends": [],
+    "selected_date": "2026-12-18",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/Corsinvest/cv4pve-autosnap/master/icon.png",
+    "copy": {
+      "en": {
+        "title": "cv4pve-autosnap Download & Desktop Guide | NEXDO",
+        "meta_description": "Download cv4pve-autosnap to automate Proxmox VE virtual machine and container snapshots with retention policies. Read the installation and usage guide.",
+        "keyword": "cv4pve-autosnap download",
+        "summary": "cv4pve-autosnap is an automatic snapshot utility for Proxmox VE virtual machines and containers featuring configurable retention policies. It operates externally via the Proxmox VE API, removing older snapshots to maintain precise counts per label. Users can target guests by ID, name, range, node, pool, or tag.",
+        "benefits": "Automates the creation and cleanup of guest snapshots without requiring manual intervention on cluster nodes. Supports storage guard limits, parallel execution, and custom hook scripts during execution phases.",
+        "install": "Retrieve the official archive from the verified GitHub repository releases page. Unpack the package and ensure execution permissions are applied before running via command line.",
+        "limitations": "Snapshots reside on the same storage as the disk and do not replace formal backups. A storage usage above 95% will cause the tool to skip the affected guest."
+      },
+      "fr": {
+        "title": "cv4pve-autosnap Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez cv4pve-autosnap pour automatiser les instantanés de machines virtuelles et conteneurs Proxmox VE avec des politiques de rétention.",
+        "keyword": "télécharger cv4pve-autosnap",
+        "summary": "cv4pve-autosnap est un outil d'instantanés automatiques pour les machines virtuelles et conteneurs Proxmox VE avec des politiques de rétention. Il fonctionne de manière externe via l'API Proxmox VE en supprimant les anciens instantanés pour respecter les quotas par étiquette. Il cible les invités par identifiant, nom, plage, nœud, groupe ou balise.",
+        "benefits": "Automatise la création et le nettoyage des instantanés d'invités sans intervention manuelle directe sur les nœuds du cluster. Prend en charge la protection du stockage, l'exécution parallèle et les scripts de hooks personnalisés.",
+        "install": "Récupérez l'archive officielle depuis la page des versions du dépôt GitHub vérifié. Décompressez le paquet et attribuez les permissions d'exécution avant de lancer l'outil.",
+        "limitations": "Un instantané réside sur le même stockage que le disque et ne constitue pas une sauvegarde. Une utilisation du stockage supérieure à 95 % entraîne l'ignorance de l'invité concerné."
+      },
+      "ar": {
+        "title": "تحميل برنامج cv4pve-autosnap والدليل الشامل | NEXDO",
+        "meta_description": "قم بتنزيل cv4pve-autosnap لأتمتة لقطات الأجهزة الافتراضية والحاويات لنظام Proxmox VE مع سياسات الاحتفاظ. اقرأ دليل التثبيت.",
+        "keyword": "تحميل cv4pve-autosnap",
+        "summary": "أداة cv4pve-autosnap هي أداة لقطات تلقائية للأجهزة الافتراضية والحاويات على Proxmox VE مع سياسات الاحتفاظ المخصصة. تعمل خارجيًا عبر واجهة برمجة تطبيقات Proxmox VE لإزالة اللقطات القديمة والحفاظ على عدد محدد لكل تصنيف. تتيح استهداف الضيوف حسب المعرف أو الاسم أو النطاق أو العقدة أو العلامة.",
+        "benefits": "تؤتمت إنشاء وتنظيف لقطات الضيوف دون الحاجة لتداخل يدوي على عقد الكلاستر. تدعم حدود حماية التخزين والتشغيل المتوازي ونصوص البرمجة المخصصة.",
+        "install": "قم بتنزيل الأرشيف الرسمي من صفحة الإصدارات في مستودع GitHub التحقق منه. قم فك ضغط الحزمة وتعيين أذونات التنفيذ قبل التشغيل عبر سطر الأوامر.",
+        "limitations": "تبقى اللقطات على وحدة التخزين ذاتها للقرص ولا تعتبر بديلاً للنسخ الاحتياطي الرسمي. يؤدي تجاوز استخدام التخزين نسبة 95 بالمئة إلى تخطي الضيف المتأثر."
+      }
+    }
   }
 ]

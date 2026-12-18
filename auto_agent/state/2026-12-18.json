@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139038,
+      "stars": 139039,
       "last_release": "2026-12-17T22:51:58Z",
-      "last_push": "2026-12-18T13:33:14Z",
+      "last_push": "2026-12-18T14:13:14Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -274,7 +274,7 @@
       "slug": "gortex",
       "name": "gortex",
       "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
-      "stars": 2952,
+      "stars": 2953,
       "last_release": "2026-12-15T10:06:45Z",
       "last_push": "2026-12-18T13:13:59Z",
       "license": "Apache-2.0",
@@ -305,7 +305,7 @@
         "tokens"
       ],
       "category": "Developer",
-      "score": 76.541,
+      "score": 76.543,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
@@ -450,7 +450,7 @@
       "description": "Self-hosted, open-source work management platform and Jira alternative (AGPL v3).",
       "stars": 664,
       "last_release": "2026-12-17T10:06:25Z",
-      "last_push": "2026-12-18T13:51:50Z",
+      "last_push": "2026-12-18T14:07:05Z",
       "license": "AGPL-3.0",
       "assets": [
         "Windshift-v1.0.0-rc3-macos-arm64.dmg"
@@ -830,7 +830,7 @@
       "slug": "nomo",
       "name": "nomo",
       "description": "Nomo 是新一代高性能 Markdown 编辑器，免费、开源。我们用 Rust 重写了 Markdown 排版与渲染引擎，为习惯 Typora 的写作者带来熟悉的所见即所得体验，也让长文更快呈现在眼前。Nomo is a free, open-source, high-performance Markdown editor. Rewritten in Rust, our Markdown layout and rendering engine delivers a familiar WYSIWYG experience for Typora users and faster rendering for long documents.",
-      "stars": 560,
+      "stars": 561,
       "last_release": "2026-12-18T13:26:29Z",
       "last_push": "2026-12-18T13:26:43Z",
       "license": "AGPL-3.0",
@@ -848,7 +848,7 @@
         "wysiwyg"
       ],
       "category": "Creative",
-      "score": 70.478,
+      "score": 70.488,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
@@ -941,9 +941,9 @@
       "slug": "neomacs",
       "name": "neomacs",
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
-      "stars": 1988,
+      "stars": 1989,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-18T13:57:48Z",
+      "last_push": "2026-12-18T14:07:57Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -973,7 +973,7 @@
         "winit"
       ],
       "category": "Creative",
-      "score": 64.581,
+      "score": 64.584,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub Productivity",
@@ -1056,7 +1056,7 @@
       "slug": "kitty",
       "name": "kitty",
       "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
-      "stars": 36132,
+      "stars": 36134,
       "last_release": "2026-11-23T06:15:27Z",
       "last_push": "2026-12-18T11:25:23Z",
       "license": "GPL-3.0",
@@ -1167,7 +1167,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20310,
+      "stars": 20311,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-16T02:10:57Z",
       "license": "GPL-3.0",
@@ -2744,6 +2744,86 @@
           "limitations": "يتميز التطبيق بتصميم بسيط للغاية وقد لا يلبي جميع متطلبات المستخدمين المتقدمين. لا يوجد قناة رسمية مخصصة للتعليقات، ولكن يتوفر موقع ويكي للمساعدة."
         }
       }
+    },
+    {
+      "id": "Corsinvest/cv4pve-autosnap",
+      "slug": "cv4pve-autosnap",
+      "name": "cv4pve-autosnap",
+      "description": "Automatic snapshot tool for Proxmox VE VMs and containers with retention policies",
+      "stars": 571,
+      "last_release": "2026-10-03T08:21:30Z",
+      "last_push": "2026-12-16T20:16:54Z",
+      "license": "GPL-3.0",
+      "assets": [
+        "cv4pve-autosnap-2.2.1-aarch64.rpm",
+        "cv4pve-autosnap-2.2.1-amd64.deb",
+        "cv4pve-autosnap-2.2.1-arm64.deb",
+        "cv4pve-autosnap-2.2.1-arm64.pkg",
+        "cv4pve-autosnap-2.2.1-armhf.deb",
+        "cv4pve-autosnap-2.2.1-armv7hl.rpm",
+        "cv4pve-autosnap-2.2.1-x86_64.pkg",
+        "cv4pve-autosnap-2.2.1-x86_64.rpm"
+      ],
+      "repo_url": "https://github.com/Corsinvest/cv4pve-autosnap",
+      "release_url": "https://github.com/Corsinvest/cv4pve-autosnap/releases/tag/v2.2.1",
+      "topics": [
+        "automation",
+        "autosnap",
+        "backup",
+        "cli",
+        "cluster",
+        "continuous-protection",
+        "cron",
+        "cross-platform",
+        "csharp",
+        "dotnet",
+        "kvm",
+        "lxc",
+        "proxmox",
+        "proxmox-cluster",
+        "proxmox-ve",
+        "proxmoxve",
+        "qemu",
+        "retention",
+        "snapshot",
+        "vm"
+      ],
+      "category": "Utilities",
+      "score": 33.33,
+      "trends": [],
+      "selected_date": "2026-12-18",
+      "discovery_source": "GitHub",
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/Corsinvest/cv4pve-autosnap/master/icon.png",
+      "copy": {
+        "en": {
+          "title": "cv4pve-autosnap Download & Desktop Guide | NEXDO",
+          "meta_description": "Download cv4pve-autosnap to automate Proxmox VE virtual machine and container snapshots with retention policies. Read the installation and usage guide.",
+          "keyword": "cv4pve-autosnap download",
+          "summary": "cv4pve-autosnap is an automatic snapshot utility for Proxmox VE virtual machines and containers featuring configurable retention policies. It operates externally via the Proxmox VE API, removing older snapshots to maintain precise counts per label. Users can target guests by ID, name, range, node, pool, or tag.",
+          "benefits": "Automates the creation and cleanup of guest snapshots without requiring manual intervention on cluster nodes. Supports storage guard limits, parallel execution, and custom hook scripts during execution phases.",
+          "install": "Retrieve the official archive from the verified GitHub repository releases page. Unpack the package and ensure execution permissions are applied before running via command line.",
+          "limitations": "Snapshots reside on the same storage as the disk and do not replace formal backups. A storage usage above 95% will cause the tool to skip the affected guest."
+        },
+        "fr": {
+          "title": "cv4pve-autosnap Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez cv4pve-autosnap pour automatiser les instantanés de machines virtuelles et conteneurs Proxmox VE avec des politiques de rétention.",
+          "keyword": "télécharger cv4pve-autosnap",
+          "summary": "cv4pve-autosnap est un outil d'instantanés automatiques pour les machines virtuelles et conteneurs Proxmox VE avec des politiques de rétention. Il fonctionne de manière externe via l'API Proxmox VE en supprimant les anciens instantanés pour respecter les quotas par étiquette. Il cible les invités par identifiant, nom, plage, nœud, groupe ou balise.",
+          "benefits": "Automatise la création et le nettoyage des instantanés d'invités sans intervention manuelle directe sur les nœuds du cluster. Prend en charge la protection du stockage, l'exécution parallèle et les scripts de hooks personnalisés.",
+          "install": "Récupérez l'archive officielle depuis la page des versions du dépôt GitHub vérifié. Décompressez le paquet et attribuez les permissions d'exécution avant de lancer l'outil.",
+          "limitations": "Un instantané réside sur le même stockage que le disque et ne constitue pas une sauvegarde. Une utilisation du stockage supérieure à 95 % entraîne l'ignorance de l'invité concerné."
+        },
+        "ar": {
+          "title": "تحميل برنامج cv4pve-autosnap والدليل الشامل | NEXDO",
+          "meta_description": "قم بتنزيل cv4pve-autosnap لأتمتة لقطات الأجهزة الافتراضية والحاويات لنظام Proxmox VE مع سياسات الاحتفاظ. اقرأ دليل التثبيت.",
+          "keyword": "تحميل cv4pve-autosnap",
+          "summary": "أداة cv4pve-autosnap هي أداة لقطات تلقائية للأجهزة الافتراضية والحاويات على Proxmox VE مع سياسات الاحتفاظ المخصصة. تعمل خارجيًا عبر واجهة برمجة تطبيقات Proxmox VE لإزالة اللقطات القديمة والحفاظ على عدد محدد لكل تصنيف. تتيح استهداف الضيوف حسب المعرف أو الاسم أو النطاق أو العقدة أو العلامة.",
+          "benefits": "تؤتمت إنشاء وتنظيف لقطات الضيوف دون الحاجة لتداخل يدوي على عقد الكلاستر. تدعم حدود حماية التخزين والتشغيل المتوازي ونصوص البرمجة المخصصة.",
+          "install": "قم بتنزيل الأرشيف الرسمي من صفحة الإصدارات في مستودع GitHub التحقق منه. قم فك ضغط الحزمة وتعيين أذونات التنفيذ قبل التشغيل عبر سطر الأوامر.",
+          "limitations": "تبقى اللقطات على وحدة التخزين ذاتها للقرص ولا تعتبر بديلاً للنسخ الاحتياطي الرسمي. يؤدي تجاوز استخدام التخزين نسبة 95 بالمئة إلى تخطي الضيف المتأثر."
+        }
+      }
     }
   ],
   "published": [
@@ -2763,7 +2843,8 @@
     "sielmi",
     "holdem",
     "markraft",
-    "lunarbar"
+    "lunarbar",
+    "cv4pve-autosnap"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2862,14 +2943,15 @@
     "sielmi": 1,
     "markraft": 2,
     "holdem": 1,
-    "lunarbar": 1
+    "lunarbar": 1,
+    "cv4pve-autosnap": 1
   },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 7,
     "Productivity": 11,
     "Creative": 8,
-    "Utilities": 6,
+    "Utilities": 7,
     "Developer": 30
   }
 }
