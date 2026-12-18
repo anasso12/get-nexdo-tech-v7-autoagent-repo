@@ -1773,7 +1773,37 @@
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "Scoop",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/noborus/ov/master/docs/ov-logo.svg",
+      "copy": {
+        "en": {
+          "title": "ov Download & Desktop Guide | NEXDO",
+          "meta_description": "Download ov, a feature-rich terminal-based text viewer and pager. View large files, manage tabular data, and explore installation instructions.",
+          "keyword": "ov terminal pager",
+          "summary": "ov is a feature-rich terminal-based text viewer and pager designed to quickly open files larger than memory. It includes support for fixed header lines, column modes, follow modes for real-time updates, and advanced search functionality. The software is distributed under the MIT license.",
+          "benefits": "Enables efficient viewing of large files and tabular text data within terminal environments. Offers real-time log tracking capabilities similar to tail through its follow mode.",
+          "install": "Download the appropriate package or binary from the official GitHub releases page. Alternatively, use package managers such as Homebrew, MacPorts, Winget, or apt depending on your operating system.",
+          "limitations": "Does not support syntax highlighting for file types such as source code or markdown documents."
+        },
+        "fr": {
+          "title": "ov Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez ov, un lecteur de texte et pagineur de terminal riche en fonctionnalités. Gérez de grands fichiers et consultez les instructions.",
+          "keyword": "ov pagineur terminal",
+          "summary": "ov est un visionneur de texte et pagineur de terminal riche en fonctionnalités conçu pour ouvrir rapidement des fichiers dépassant la taille de la mémoire. Il prend en charge les lignes d'en-tête fixes, les modes de colonnes, les modes de suivi pour les mises à jour en temps réel et la recherche avancée. Le logiciel est distribué sous licence MIT.",
+          "benefits": "Permet une visualisation efficace des fichiers volumineux et des données textuelles tabulaires dans les environnements de terminal. Offre des capacités de suivi de journaux en temps réel grâce à son mode de suivi.",
+          "install": "Téléchargez le paquet ou le binaire approprié depuis la page officielle des versions sur GitHub. Vous pouvez également utiliser des gestionnaires de paquets tels que Homebrew, MacPorts, Winget ou dpkg selon votre système d'exploitation.",
+          "limitations": "Ne prend pas en charge la coloration syntaxique pour les types de fichiers tels que le code source ou les documents markdown."
+        },
+        "ar": {
+          "title": "ov تحميل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل ov، وهو عارض نصوص ومصفح طرفي غني بالميزات. عرض الملفات الكبيرة وإدارة البيانات الجدولية واستعراض خطوات التثبيت.",
+          "keyword": "ov عارض نصوص طرفي",
+          "summary": "ov هو عارض نصوص ومصفح طرفي غني بالميزات مصمم لفتح الملفات الأكبر من الذاكرة بسرعة. يتضمن دعماً لأسطر الرأس الثابتة، وأوضع الأعمدة، وأوضع المتابعة للتحديثات في الوقت الفعلي، وظائف البحث المتقدمة. يتم توزيع البرنامج تحت رخصة MIT.",
+          "benefits": "يمكن من عرض الملفات الكبيرة والبيانات النصية الجدولية بكفاءة داخل بيئات الطرفية. يوفر إمكانيات تتبع السجلات في الوقت الفعلي على غرار أداة tail من خلال وضع المتابعة.",
+          "install": "قم بتنزيل الحزمة أو الملف الثنائي المناسب من صفحة الإصدارات الرسمية على GitHub. بدلاً من ذلك، استخدم مديري الحزم مثل Homebrew أو MacPorts أو Winget أو dpkg بناءً على نظام التشغيل الخاص بك.",
+          "limitations": "لا يدعم تمييز بناء الجملة لأنواع الملفات مثل الشيفرات البرمجية أو مستندات markdown."
+        }
+      }
     },
     {
       "id": "OpenChemistry/avogadrolibs",
@@ -1974,7 +2004,8 @@
     "gnome-system-monitor",
     "gnome-utility-library",
     "gupnp-dlna",
-    "restfox"
+    "restfox",
+    "ov"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2057,7 +2088,8 @@
     "gupnp-dlna": 1,
     "vifm": 1,
     "repoprompt-ce": 1,
-    "restfox": 1
+    "restfox": 1,
+    "ov": 1
   },
   "target_per_category": 10,
   "available_by_category": {
