@@ -347,7 +347,36 @@
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
       "default_branch": "dev",
-      "logo_url": "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/dev/images/CodeNomad-Icon.png"
+      "logo_url": "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/dev/images/CodeNomad-Icon.png",
+      "copy": {
+        "en": {
+          "title": "CodeNomad Download & Desktop Guide | NEXDO",
+          "meta_description": "Download CodeNomad 2.0, the native Rust OpenCode client for developers. Review technical architecture, installation steps, and system constraints.",
+          "keyword": "CodeNomad download",
+          "summary": "CodeNomad is a native Rust desktop, web, and mobile workspace for OpenCode, utilizing a GPU-accelerated interface built on the Rune UI framework and the codenomad-rs server. It runs without an Electron or Node.js runtime overhead, providing a low memory footprint and fluid rendering across transcripts and multi-project workspaces. The application supports multi-backend workspaces, recursive missions, full-history search, and Git worktree management.",
+          "benefits": "Operates with low RAM usage and fast startup times without requiring Node.js or npm at runtime. Features multi-backend support, Git worktree integration, and sandboxed JavaScript/TypeScript panel extensions.",
+          "install": "Download the latest stable release executable or AppImage package from the official GitHub releases page or the project download site. Run the downloaded setup binary to complete the per-user desktop installation.",
+          "limitations": "Requires careful management of paired remote servers and network relays. Specific platform limitations apply to embedded native WebViews depending on the host operating system."
+        },
+        "fr": {
+          "title": "CodeNomad : Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez CodeNomad 2.0, le client OpenCode natif en Rust pour développeurs. Consultez l'architecture, l'installation et les contraintes techniques.",
+          "keyword": "CodeNomad télécharger",
+          "summary": "CodeNomad est un espace de travail natif en Rust pour OpenCode, combinant une interface GPU-accélérée basée sur le framework Rune et le serveur codenomad-rs. Conçu sans surcharge d'exécution Node.js ou Electron, il offre une faible empreinte mémoire et un rendu fluide pour les grands historiques et les espaces de projets multiples. L'application intègre des espaces de travail multi-backends, des missions récursives et la gestion des worktrees Git.",
+          "benefits": "Offre un démarrage rapide et une faible utilisation de mémoire vive sans dépendance à Node.js. Intègre la gestion des worktrees Git et des extensions de panneaux en JavaScript et TypeScript.",
+          "install": "Téléchargez le paquet d'installation ou l'exécutable stable depuis la page officielle des versions sur GitHub ou le site de téléchargement du projet. Exécutez le fichier d'installation pour finaliser la mise en place sur votre bureau.",
+          "limitations": "Nécessite une configuration prudente des serveurs distants appairés et des relais réseau. Des contraintes spécifiques s'appliquent aux composants WebView selon le système d'exploitation hôte."
+        },
+        "ar": {
+          "title": "تحميل برنامج CodeNomad ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل CodeNomad 2.0، عميل OpenCode المصمم بلغة Rust للمطورين. اطلع على الهندسة التقنية، خطوات التثبيت، والقيود.",
+          "keyword": "تحميل CodeNomad",
+          "summary": "برنامج CodeNomad هو مساحة عمل أصلية بلغة Rust لبيئة OpenCode، يجمع بين واجهة مستخدم مدعومة بمعالج الرسومات مبنية على إطار عمل Rune وخادم codenomad-rs. يعمل البرنامج دون الحاجة إلى بيئة تشغيل Node.js أو Electron، مما يوفر استهلاكاً منخفضاً للذاكرة ورندرة سريعة للملفات والنصوص الكبيرة. يدعم التطبيق مساحة العمل متعددة الخلفيات، المهام العودية، والبحث في سجل المحادثات الكامل.",
+          "benefits": "يوفر سرعة في بدء التشغيل واستخداماً منخفضاً للذاكرة العشوائية دون الاعتماد على Node.js. يتيح إدارة مساحات العمل المتعددة وإضافات اللوحات المعزولة.",
+          "install": "قم بتنزيل أحدث إصدار مستقر من صفحة الإصدارات الرسمية على GitHub أو موقع المشروع. شغل ملف الإعداد الذي تم تنزيله لإتمام عملية التثبيت على جهازك.",
+          "limitations": "يتطلب إدارة دقيقة للخوادم البعيدة المقترنة ورحلات الشبكة. تطبق قيود تقنية محددة على مكونات WebView المتكاملة وفقاً لنظام التشغيل المستخدم."
+        }
+      }
     },
     {
       "id": "doublecmd/doublecmd",
@@ -2036,7 +2065,8 @@
     "gupnp-dlna",
     "restfox",
     "ov",
-    "avogadrolibs"
+    "avogadrolibs",
+    "codenomad"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2054,7 +2084,6 @@
     "codex": "No verified app logo in publisher README or repository",
     "vnote": "No verified app logo in publisher README or repository",
     "gortex": "No verified app logo in publisher README or repository",
-    "codenomad": "ar title missing",
     "doublecmd": "No verified app logo in publisher README or repository",
     "pdd": "No verified app logo in publisher README or repository",
     "windshift": "No verified app logo in publisher README or repository",
@@ -2074,7 +2103,11 @@
     "screenrecorder": "No verified app logo in publisher README or repository",
     "adrafinil": "No verified app logo in publisher README or repository",
     "vifm": "No verified app logo in publisher README or repository",
-    "repoprompt-ce": "No verified app logo in publisher README or repository"
+    "repoprompt-ce": "No verified app logo in publisher README or repository",
+    "wnr": "No verified app logo in publisher README or repository",
+    "clauth": "No verified app logo in publisher README or repository",
+    "mindolph": "No verified app logo in publisher README or repository",
+    "borg-calendar": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2093,7 +2126,7 @@
     "vnote": 1,
     "leaf": 1,
     "gortex": 1,
-    "codenomad": 1,
+    "codenomad": 2,
     "doublecmd": 1,
     "pdd": 1,
     "windshift": 1,
@@ -2121,7 +2154,11 @@
     "repoprompt-ce": 1,
     "restfox": 1,
     "ov": 1,
-    "avogadrolibs": 1
+    "avogadrolibs": 1,
+    "wnr": 1,
+    "clauth": 1,
+    "mindolph": 1,
+    "borg-calendar": 1
   },
   "target_per_category": 10,
   "available_by_category": {

@@ -51367,5 +51367,72 @@
         "limitations": "يتطلب الإلمام بسير عمل الكيمياء الحاسوبية. يجب على المستخدمين إدارة التبعيات أو البناء من المصدر إذا كانت الملفات الثنائية الجاهزة لا تتطابق مع مواصفات النظام."
       }
     }
+  },
+  {
+    "id": "NeuralNomadsAI/CodeNomad",
+    "slug": "codenomad",
+    "name": "CodeNomad",
+    "description": "The Native Rust OpenCode Client for Developers",
+    "stars": 2697,
+    "last_release": "2026-12-17T02:44:13Z",
+    "last_push": "2026-12-18T00:28:30Z",
+    "license": "MIT",
+    "assets": [
+      "CodeNomad-linux-arm64-2.0.0.AppImage",
+      "CodeNomad-linux-x64-2.0.0.AppImage",
+      "CodeNomad-windows-x64-2.0.0-setup.exe"
+    ],
+    "repo_url": "https://github.com/NeuralNomadsAI/CodeNomad",
+    "release_url": "https://github.com/NeuralNomadsAI/CodeNomad/releases/tag/v2.0.0",
+    "topics": [
+      "agentic-coding",
+      "ai",
+      "ai-coding",
+      "coding-agent",
+      "desktop-app",
+      "developer-tools",
+      "electron",
+      "llm",
+      "opencode",
+      "solidjs",
+      "tauri",
+      "typescript"
+    ],
+    "category": "Developer",
+    "score": 77.621,
+    "trends": [],
+    "selected_date": "2026-12-18",
+    "discovery_source": "GitHub",
+    "default_branch": "dev",
+    "logo_url": "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/dev/images/CodeNomad-Icon.png",
+    "copy": {
+      "en": {
+        "title": "CodeNomad Download & Desktop Guide | NEXDO",
+        "meta_description": "Download CodeNomad 2.0, the native Rust OpenCode client for developers. Review technical architecture, installation steps, and system constraints.",
+        "keyword": "CodeNomad download",
+        "summary": "CodeNomad is a native Rust desktop, web, and mobile workspace for OpenCode, utilizing a GPU-accelerated interface built on the Rune UI framework and the codenomad-rs server. It runs without an Electron or Node.js runtime overhead, providing a low memory footprint and fluid rendering across transcripts and multi-project workspaces. The application supports multi-backend workspaces, recursive missions, full-history search, and Git worktree management.",
+        "benefits": "Operates with low RAM usage and fast startup times without requiring Node.js or npm at runtime. Features multi-backend support, Git worktree integration, and sandboxed JavaScript/TypeScript panel extensions.",
+        "install": "Download the latest stable release executable or AppImage package from the official GitHub releases page or the project download site. Run the downloaded setup binary to complete the per-user desktop installation.",
+        "limitations": "Requires careful management of paired remote servers and network relays. Specific platform limitations apply to embedded native WebViews depending on the host operating system."
+      },
+      "fr": {
+        "title": "CodeNomad : Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez CodeNomad 2.0, le client OpenCode natif en Rust pour développeurs. Consultez l'architecture, l'installation et les contraintes techniques.",
+        "keyword": "CodeNomad télécharger",
+        "summary": "CodeNomad est un espace de travail natif en Rust pour OpenCode, combinant une interface GPU-accélérée basée sur le framework Rune et le serveur codenomad-rs. Conçu sans surcharge d'exécution Node.js ou Electron, il offre une faible empreinte mémoire et un rendu fluide pour les grands historiques et les espaces de projets multiples. L'application intègre des espaces de travail multi-backends, des missions récursives et la gestion des worktrees Git.",
+        "benefits": "Offre un démarrage rapide et une faible utilisation de mémoire vive sans dépendance à Node.js. Intègre la gestion des worktrees Git et des extensions de panneaux en JavaScript et TypeScript.",
+        "install": "Téléchargez le paquet d'installation ou l'exécutable stable depuis la page officielle des versions sur GitHub ou le site de téléchargement du projet. Exécutez le fichier d'installation pour finaliser la mise en place sur votre bureau.",
+        "limitations": "Nécessite une configuration prudente des serveurs distants appairés et des relais réseau. Des contraintes spécifiques s'appliquent aux composants WebView selon le système d'exploitation hôte."
+      },
+      "ar": {
+        "title": "تحميل برنامج CodeNomad ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل CodeNomad 2.0، عميل OpenCode المصمم بلغة Rust للمطورين. اطلع على الهندسة التقنية، خطوات التثبيت، والقيود.",
+        "keyword": "تحميل CodeNomad",
+        "summary": "برنامج CodeNomad هو مساحة عمل أصلية بلغة Rust لبيئة OpenCode، يجمع بين واجهة مستخدم مدعومة بمعالج الرسومات مبنية على إطار عمل Rune وخادم codenomad-rs. يعمل البرنامج دون الحاجة إلى بيئة تشغيل Node.js أو Electron، مما يوفر استهلاكاً منخفضاً للذاكرة ورندرة سريعة للملفات والنصوص الكبيرة. يدعم التطبيق مساحة العمل متعددة الخلفيات، المهام العودية، والبحث في سجل المحادثات الكامل.",
+        "benefits": "يوفر سرعة في بدء التشغيل واستخداماً منخفضاً للذاكرة العشوائية دون الاعتماد على Node.js. يتيح إدارة مساحات العمل المتعددة وإضافات اللوحات المعزولة.",
+        "install": "قم بتنزيل أحدث إصدار مستقر من صفحة الإصدارات الرسمية على GitHub أو موقع المشروع. شغل ملف الإعداد الذي تم تنزيله لإتمام عملية التثبيت على جهازك.",
+        "limitations": "يتطلب إدارة دقيقة للخوادم البعيدة المقترنة ورحلات الشبكة. تطبق قيود تقنية محددة على مكونات WebView المتكاملة وفقاً لنظام التشغيل المستخدم."
+      }
+    }
   }
 ]
