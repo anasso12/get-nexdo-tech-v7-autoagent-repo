@@ -50795,5 +50795,64 @@
         "limitations": "ملف التثبيت لنظام ويندوز غير موقع رقمياً، مما قد يؤدي إلى ظهور تحذير SmartScreen. يتم تخزين إعدادات التطبيق داخل مهام مكتملة مخفية على خادمك ويجب عدم حذفها."
       }
     }
+  },
+  {
+    "id": "RivoLink/leaf",
+    "slug": "leaf",
+    "name": "leaf",
+    "description": "Terminal Markdown previewer — GUI-like experience.",
+    "stars": 2589,
+    "last_release": "2026-12-17T18:57:23Z",
+    "last_push": "2026-12-17T18:50:19Z",
+    "license": "MIT",
+    "assets": [
+      "leaf-windows-x86_64.exe"
+    ],
+    "repo_url": "https://github.com/RivoLink/leaf",
+    "release_url": "https://github.com/RivoLink/leaf/releases/tag/1.29.4",
+    "topics": [
+      "markdown",
+      "markdown-viewer",
+      "preview",
+      "terminal",
+      "termux",
+      "tui"
+    ],
+    "category": "Developer",
+    "score": 78.508,
+    "trends": [],
+    "selected_date": "2026-12-18",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/RivoLink/leaf/main/images/logo-wordmark.svg",
+    "copy": {
+      "en": {
+        "title": "leaf Download & Desktop Guide | NEXDO",
+        "meta_description": "Download leaf, a terminal Markdown previewer with a GUI-like experience. View installation steps, command options, watch mode, and diff viewer features.",
+        "keyword": "leaf markdown viewer",
+        "summary": "leaf is a terminal Markdown previewer that provides a GUI-like experience directly inside your command line interface. It supports watch mode for automatic reloading on save, a fuzzy Markdown picker, and a built-in Git diff viewer with syntax highlighting. Additionally, it offers inline rendering modes and customizable color themes for reviewing documentation.",
+        "benefits": "Enables interactive previewing of Markdown files and Git diffs directly inside the terminal. Includes productivity features like automatic file reloading, custom width controls, and fuzzy search pickers.",
+        "install": "Windows users can download the binary via PowerShell using irm https://raw.githubusercontent.com/RivoLink/leaf/main/scripts/install.ps1 iex. Alternatively, install via package managers such as Scoop or NPM depending on your environment.",
+        "limitations": "On Windows, replacing a running executable during updates may occasionally be blocked by the operating system, requiring the PowerShell installer to be rerun."
+      },
+      "fr": {
+        "title": "leaf Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez leaf, un visionneur Markdown pour terminal offrant une expérience similaire à une interface graphique. Consultez les étapes d'installation et options.",
+        "keyword": "leaf markdown viewer",
+        "summary": "leaf est un visionneur Markdown pour terminal qui propose une expérience de type interface graphique directement dans la ligne de commande. Il prend en charge un mode de surveillance pour le rechargement automatique à l'enregistrement, un sélecteur flou et un visualiseur de diff Git intégré. Il permet également le rendu en ligne et l'utilisation de thèmes de couleurs personnalisables.",
+        "benefits": "Permet de prévisualiser de manière interactive des fichiers Markdown et des diffs Git directement dans le terminal. Intègre des fonctionnalités pratiques telles que le rechargement automatique et la recherche floue.",
+        "install": "Sous Windows, téléchargez le binaire via PowerShell en exécutant irm https://raw.githubusercontent.com/RivoLink/leaf/main/scripts/install.ps1 iex. Vous pouvez également l'installer via des gestionnaires de paquets pris en charge comme Scoop ou NPM.",
+        "limitations": "Sous Windows, le remplacement d'un exécutable en cours d'exécution lors des mises à jour peut être bloqué par le système d'exploitation."
+      },
+      "ar": {
+        "title": "leaf تحميل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل leaf، عارض ملفات ماركداون للطرفية مع تجربة تشبه واجهة المستخدم الرسومية. تعرف على خطوات التثبيت، وضع المراقبة، وعارض الفروق.",
+        "keyword": "leaf markdown viewer",
+        "summary": "برنامج leaf هو عارض ملفات ماركداون للطرفية يوفر تجربة تشبه واجهة المستخدم الرسومية مباشرة داخل واجهة سطر الأوامر. يدعم وضع المراقبة لإعادة التحميل التلقائي عند الحفظ، ومنتقي الملفات الضبابي، وعارض فروق جيت المدمج مع تمييز الصيغة. بالإضافة إلى ذلك، يوفر أوضاع عرض مضمنة وتصاميم ألوان مخصصة لمراجعة المستندات.",
+        "benefits": "يتيح معاينة تفاعلية لملفات ماركداون وفروق جيت مباشرة داخل نافذة الطرفية. يتضمن ميزات إنتاجية مثل إعادة تحميل الملفات تلقائياً والتحكم المخصص في العرض.",
+        "install": "يمكن لمستخدمي ويندوز تنزيل الملف الثنائي عبر بوورشيل باستخدام الأمر irm https://raw.githubusercontent.com/RivoLink/leaf/main/scripts/install.ps1 iex. بدلاً من ذلك، يمكن التثبيت عبر مدير الحزم Scoop أو NPM اعتماداً على بيئة النظام لديك.",
+        "limitations": "على نظام ويندوز، قد يتم حظر استبدال الملف التنفيذي قيد التشغيل أثناء التحديثات بواسطة نظام التشغيل."
+      }
+    }
   }
 ]
