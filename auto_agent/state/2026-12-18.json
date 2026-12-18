@@ -2525,7 +2525,8 @@
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/ahonn/markraft/master/assets/icon/Markraft.png"
     },
     {
       "id": "iamzubin/holdem",
@@ -2555,7 +2556,37 @@
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/iamzubin/holdem/master/app/public/holdem.svg",
+      "copy": {
+        "en": {
+          "title": "Holdem Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Holdem for Windows to organize files mid-drag using a floating holding area. Review open-source features, system tray options, and setup steps.",
+          "keyword": "Holdem desktop app",
+          "summary": "Holdem is an open-source productivity tool built with Tauri to help organize files on Windows desktops. It provides a temporary floating shelf that appears when you shake your mouse while dragging items or press the global hotkey. Users can stash files, folders, browser images, and clipboard content to transport them across different directories without window clutter.",
+          "benefits": "The application minimizes memory usage through its Rust backend and runs quietly in the system tray. It supports multiple shelves, file previews, image conversions, and remembers saved items across application restarts.",
+          "install": "Download the open-source setup file directly from the official GitHub releases page for Windows 10 and 11 x64 systems. Run the downloaded installer executable to complete the local installation process.",
+          "limitations": "The open-source version contains fewer features than the paid Microsoft Store edition, which receives ongoing new feature additions while the repository focuses strictly on bug fixes."
+        },
+        "fr": {
+          "title": "Télécharger Holdem et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez Holdem pour Windows pour organiser les fichiers en cours de glissement grâce à une étagère flottante. Consultez les fonctionnalités et l'installation.",
+          "keyword": "application de bureau Holdem",
+          "summary": "Holdem est un outil de productivité open source conçu avec Tauri pour faciliter l'organisation des fichiers sur les bureaux Windows. Il offre une zone de stockage flottante temporaire qui apparaît lorsque vous secouez la souris pendant le glissement ou utilisez un raccourci clavier global. Les utilisateurs peuvent y déposer des fichiers, des dossiers et des images pour les déplacer facilement entre différents répertoires.",
+          "benefits": "L'application réduit l'utilisation de la mémoire grâce à son architecture Rust et fonctionne discrètement dans la barre des tâches. Elle gère plusieurs étagères, les aperçus de fichiers et la conservation des éléments enregistrés après un redémarrage.",
+          "install": "Téléchargez le fichier d'installation open source directement depuis la page officielle des versions GitHub pour les systèmes Windows 10 et 11 x64. Exécutez le programme d'installation récupéré pour finaliser la mise en place sur votre poste.",
+          "limitations": "Cette version open source possède moins de fonctionnalités que l'édition payante du Microsoft Store, le dépôt GitHub se limitant aux corrections de bugs."
+        },
+        "ar": {
+          "title": "تحميل Holdem ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق Holdem لنظام ويندوز لتنظيم الملفات أثناء سحبها باستخدام رف عائم مؤقت. تعرف على الميزات وخطوات التثبيت الآمنة.",
+          "keyword": "برنامج سطح المكتب Holdem",
+          "summary": "تطبيق Holdem هو أداة إنتاجية مفتوحة المصدر تم تطويرها باستخدام تقنية Tauri لمساعدة المستخدمين على تنظيم الملفات على أجهزة سطح المكتب التي تعمل بنظام ويندوز. يوفر التطبيق رفاً عائماً مؤقتاً يظهر عند تحريك الفأرة أثناء سحب العناصر أو استخدام الاختصار العالمي المخصص. يمكن للمستخدمين تجميع الملفات والمجلدات وصور المتصفح ونقلها بسهولة عبر النوافذ المختلفة دون فوضى.",
+          "benefits": "يتميز البرنامج بانخفاض استخدامه للذاكرة بفضل اعتماده على لغة Rust ويعمل بهدوء داخل علبة النظام. كما يدعم عدة رفوف، ومعاينة الملفات، وتحويل الصور، والاحتفاظ بالعناصر المخزنة بعد إعادة تشغيل التطبيق.",
+          "install": "قم بتنزيل ملف الإعداد المفتوح المصدر مباشرة من صفحة الإصدارات الرسمية على جيت هاب لأنظمة ويندوز 10 و 11 بمعمارية x64. ثم قم بتشغيل الملف القابل للتنفيذ المُنزّل لإتمام عملية التثبيت المحلي.",
+          "limitations": "تحتوي النسخة مفتوحة المصدر على ميزات أقل مقارنة بإصدار متجر مايكروسوفت المدفوع، حيث يقتصر المستودع الحالي على إصلاح الأخطاء البرمجية فقط."
+        }
+      }
     }
   ],
   "published": [
@@ -2572,7 +2603,8 @@
     "plexo",
     "deskbox",
     "hotclip",
-    "sielmi"
+    "sielmi",
+    "holdem"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2613,7 +2645,8 @@
     "wnr": "No verified app logo in publisher README or repository",
     "clauth": "No verified app logo in publisher README or repository",
     "mindolph": "No verified app logo in publisher README or repository",
-    "borg-calendar": "No verified app logo in publisher README or repository"
+    "borg-calendar": "No verified app logo in publisher README or repository",
+    "markraft": "ar limitations missing"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2668,7 +2701,9 @@
     "plexo": 1,
     "deskbox": 1,
     "hotclip": 1,
-    "sielmi": 1
+    "sielmi": 1,
+    "markraft": 1,
+    "holdem": 1
   },
   "target_per_category": 10,
   "available_by_category": {
