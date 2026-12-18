@@ -50927,5 +50927,61 @@
         "limitations": "يتطلب تشغيل البرنامج نظام macOS 14 أو أحدث. تتطلب بعض عمليات التكامل مع محطة الطرفية مثل Ghostty دعم AppleScript."
       }
     }
+  },
+  {
+    "id": "gnome:1854",
+    "slug": "gnome-disk-utility",
+    "name": "gnome-disk-utility",
+    "description": "GNOME Disks, gnome-disk-image-mounter and gsd-disk-utility-notify are libraries and applications for dealing with storage devices.",
+    "stars": 52,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-or-later",
+    "assets": [
+      "GNOME desktop application"
+    ],
+    "repo_url": "https://gitlab.gnome.org/GNOME/gnome-disk-utility",
+    "release_url": "https://gitlab.gnome.org/GNOME/gnome-disk-utility",
+    "topics": [
+      "gnome",
+      "disk"
+    ],
+    "category": "Developer",
+    "score": 49,
+    "trends": [],
+    "selected_date": "2026-12-18",
+    "source_type": "gnome",
+    "discovery_source": "GNOME",
+    "logo_url": "https://gitlab.gnome.org/uploads/-/system/project/avatar/1854/gnome-disks.png?v=1797154016",
+    "source_readme": "GNOME Disks, gnome-disk-image-mounter and gsd-disk-utility-notify are libraries and applications for dealing with storage devices. # gnome-disk-utility\n\nThis gnome-disk-utility repository provides libraries and applications for\ndealing with storage devices.\n\nDevelopment location: https://gitlab.gnome.org/GNOME/gnome-disk-utility\n\n## GNOME Disks\n\nView, modify and configure disks and media\n\nHomepage: https://apps.gnome.org/DiskUtility/\n\n## gnome-disk-image-mounter\n\nAttach and mount disk images\n\n## gsd-disk-utility-notify\n\ngnome-disk-utility notification plugin for GNOME Settings Daemon\nDisk health failure notification (SMART status)\n\n## Development\n\nFor building and running the local build, read the `INSTALL` file, in\nparticular the Flatpak instructions which help you to run a\ndevelopment version of UDisks as well.\n\nThe release is done with the `./release` script.",
+    "copy": {
+      "en": {
+        "title": "gnome-disk-utility Download & Desktop Guide | NEXDO",
+        "meta_description": "Download gnome-disk-utility to manage storage devices, mount disk images, and monitor disk health notifications on your desktop system safely.",
+        "keyword": "gnome-disk-utility desktop",
+        "summary": "gnome-disk-utility provides applications and libraries to manage storage devices on the desktop. It includes tools to view, modify, and configure media, attach disk images, and handle health notifications.",
+        "benefits": "Enables users to view and configure storage media directly through GNOME Disks. Supports attaching disk images and monitoring disk health via status notifications.",
+        "install": "Access the official repository at gitlab.gnome.org/GNOME/gnome-disk-utility or the app page at apps.gnome.org/DiskUtility/ to obtain the software. Consult the included INSTALL file and Flatpak instructions for local build and setup steps.",
+        "limitations": "Building and running local versions may require following specific Flatpak instructions and managing dependencies like UDisks."
+      },
+      "fr": {
+        "title": "Télécharger gnome-disk-utility et Guide | NEXDO",
+        "meta_description": "Téléchargez gnome-disk-utility pour gérer les périphériques de stockage, monter des images disque et suivre l'état de santé des disques.",
+        "keyword": "gnome-disk-utility bureau",
+        "summary": "gnome-disk-utility fournit des bibliothèques et des applications pour gérer les périphériques de stockage. Le paquet inclut des outils pour configurer les supports, monter des images disque et recevoir des notifications d'état.",
+        "benefits": "Permet de visualiser et configurer les disques et supports amovibles. Facilite le montage d'images disque et la gestion des alertes de santé.",
+        "install": "Visitez le dépôt officiel sur gitlab.gnome.org/GNOME/gnome-disk-utility ou le site apps.gnome.org/DiskUtility/ pour récupérer le logiciel. Consultez le fichier INSTALL pour les instructions de compilation locale et Flatpak.",
+        "limitations": "La compilation locale nécessite de suivre des instructions spécifiques et de gérer les dépendances associées."
+      },
+      "ar": {
+        "title": "تنزيل gnome-disk-utility ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل gnome-disk-utility لإدارة وحدات تخزين الأجهزة، وتثبيت صور الأقراص، ومراقبة إشعارات حالة سلامة الأقراص بأمان.",
+        "keyword": "gnome-disk-utility سطح المكتب",
+        "summary": "يقدم برنامج gnome-disk-utility مكتبات وتطبيقات للتعامل مع أجهزة التخزين. يتضمن أدوات لعرض وتعديل الوسائط، وتثبيت صور الأقراص، والتعامل مع إشعارات الأعطال.",
+        "benefits": "يمكن المستخدمين من عرض وتكوين الوسائط وتخزين الأجهزة مباشرة. يدعم تثبيت صور الأقراص ومراقبة صحة الأقراص عبر إشعارات الحالة.",
+        "install": "الوصول إلى المستودع الرسمي في gitlab.gnome.org/GNOME/gnome-disk-utility أو صفحة التطبيق في apps.gnome.org/DiskUtility/ للحصول على البرنامج. راجع ملف INSTALL المرفق وتعليمات Flatpak لخطوات البناء المحلي.",
+        "limitations": "قد يتطلب بناء وتشغيل الإصدارات المحلية اتباع إليمات Flatpak المحددة والتعامل مع التبعيات."
+      }
+    }
   }
 ]

@@ -1356,7 +1356,36 @@
       "source_type": "gnome",
       "discovery_source": "GNOME",
       "logo_url": "https://gitlab.gnome.org/uploads/-/system/project/avatar/1854/gnome-disks.png?v=1797154016",
-      "source_readme": "GNOME Disks, gnome-disk-image-mounter and gsd-disk-utility-notify are libraries and applications for dealing with storage devices. # gnome-disk-utility\n\nThis gnome-disk-utility repository provides libraries and applications for\ndealing with storage devices.\n\nDevelopment location: https://gitlab.gnome.org/GNOME/gnome-disk-utility\n\n## GNOME Disks\n\nView, modify and configure disks and media\n\nHomepage: https://apps.gnome.org/DiskUtility/\n\n## gnome-disk-image-mounter\n\nAttach and mount disk images\n\n## gsd-disk-utility-notify\n\ngnome-disk-utility notification plugin for GNOME Settings Daemon\nDisk health failure notification (SMART status)\n\n## Development\n\nFor building and running the local build, read the `INSTALL` file, in\nparticular the Flatpak instructions which help you to run a\ndevelopment version of UDisks as well.\n\nThe release is done with the `./release` script."
+      "source_readme": "GNOME Disks, gnome-disk-image-mounter and gsd-disk-utility-notify are libraries and applications for dealing with storage devices. # gnome-disk-utility\n\nThis gnome-disk-utility repository provides libraries and applications for\ndealing with storage devices.\n\nDevelopment location: https://gitlab.gnome.org/GNOME/gnome-disk-utility\n\n## GNOME Disks\n\nView, modify and configure disks and media\n\nHomepage: https://apps.gnome.org/DiskUtility/\n\n## gnome-disk-image-mounter\n\nAttach and mount disk images\n\n## gsd-disk-utility-notify\n\ngnome-disk-utility notification plugin for GNOME Settings Daemon\nDisk health failure notification (SMART status)\n\n## Development\n\nFor building and running the local build, read the `INSTALL` file, in\nparticular the Flatpak instructions which help you to run a\ndevelopment version of UDisks as well.\n\nThe release is done with the `./release` script.",
+      "copy": {
+        "en": {
+          "title": "gnome-disk-utility Download & Desktop Guide | NEXDO",
+          "meta_description": "Download gnome-disk-utility to manage storage devices, mount disk images, and monitor disk health notifications on your desktop system safely.",
+          "keyword": "gnome-disk-utility desktop",
+          "summary": "gnome-disk-utility provides applications and libraries to manage storage devices on the desktop. It includes tools to view, modify, and configure media, attach disk images, and handle health notifications.",
+          "benefits": "Enables users to view and configure storage media directly through GNOME Disks. Supports attaching disk images and monitoring disk health via status notifications.",
+          "install": "Access the official repository at gitlab.gnome.org/GNOME/gnome-disk-utility or the app page at apps.gnome.org/DiskUtility/ to obtain the software. Consult the included INSTALL file and Flatpak instructions for local build and setup steps.",
+          "limitations": "Building and running local versions may require following specific Flatpak instructions and managing dependencies like UDisks."
+        },
+        "fr": {
+          "title": "Télécharger gnome-disk-utility et Guide | NEXDO",
+          "meta_description": "Téléchargez gnome-disk-utility pour gérer les périphériques de stockage, monter des images disque et suivre l'état de santé des disques.",
+          "keyword": "gnome-disk-utility bureau",
+          "summary": "gnome-disk-utility fournit des bibliothèques et des applications pour gérer les périphériques de stockage. Le paquet inclut des outils pour configurer les supports, monter des images disque et recevoir des notifications d'état.",
+          "benefits": "Permet de visualiser et configurer les disques et supports amovibles. Facilite le montage d'images disque et la gestion des alertes de santé.",
+          "install": "Visitez le dépôt officiel sur gitlab.gnome.org/GNOME/gnome-disk-utility ou le site apps.gnome.org/DiskUtility/ pour récupérer le logiciel. Consultez le fichier INSTALL pour les instructions de compilation locale et Flatpak.",
+          "limitations": "La compilation locale nécessite de suivre des instructions spécifiques et de gérer les dépendances associées."
+        },
+        "ar": {
+          "title": "تنزيل gnome-disk-utility ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل gnome-disk-utility لإدارة وحدات تخزين الأجهزة، وتثبيت صور الأقراص، ومراقبة إشعارات حالة سلامة الأقراص بأمان.",
+          "keyword": "gnome-disk-utility سطح المكتب",
+          "summary": "يقدم برنامج gnome-disk-utility مكتبات وتطبيقات للتعامل مع أجهزة التخزين. يتضمن أدوات لعرض وتعديل الوسائط، وتثبيت صور الأقراص، والتعامل مع إشعارات الأعطال.",
+          "benefits": "يمكن المستخدمين من عرض وتكوين الوسائط وتخزين الأجهزة مباشرة. يدعم تثبيت صور الأقراص ومراقبة صحة الأقراص عبر إشعارات الحالة.",
+          "install": "الوصول إلى المستودع الرسمي في gitlab.gnome.org/GNOME/gnome-disk-utility أو صفحة التطبيق في apps.gnome.org/DiskUtility/ للحصول على البرنامج. راجع ملف INSTALL المرفق وتعليمات Flatpak لخطوات البناء المحلي.",
+          "limitations": "قد يتطلب بناء وتشغيل الإصدارات المحلية اتباع إليمات Flatpak المحددة والتعامل مع التبعيات."
+        }
+      }
     },
     {
       "id": "gnome:1514",
@@ -1823,7 +1852,8 @@
   ],
   "published": [
     "leaf",
-    "agent-sessions"
+    "agent-sessions",
+    "gnome-disk-utility"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1844,7 +1874,22 @@
     "codenomad": "ar title missing",
     "doublecmd": "No verified app logo in publisher README or repository",
     "pdd": "No verified app logo in publisher README or repository",
-    "windshift": "No verified app logo in publisher README or repository"
+    "windshift": "No verified app logo in publisher README or repository",
+    "snowair": "No verified app logo in publisher README or repository",
+    "macpacker": "No verified app logo in publisher README or repository",
+    "tinta": "No verified app logo in publisher README or repository",
+    "codeaf": "No verified app logo in publisher README or repository",
+    "nomo": "No verified app logo in publisher README or repository",
+    "yapa-2": "No verified app logo in publisher README or repository",
+    "neomacs": "No verified app logo in publisher README or repository",
+    "kache": "No verified app logo in publisher README or repository",
+    "kitty": "No verified app logo in publisher README or repository",
+    "epiq": "No verified app logo in publisher README or repository",
+    "microsoft-onenote-install": "Expecting property name enclosed in double quotes: line 3 column 5 (char 16)",
+    "kiri": "No verified app logo in publisher README or repository",
+    "arianna": "Expecting property name enclosed in double quotes: line 3 column 5 (char 16)",
+    "screenrecorder": "No verified app logo in publisher README or repository",
+    "adrafinil": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -1867,7 +1912,23 @@
     "doublecmd": 1,
     "pdd": 1,
     "windshift": 1,
-    "agent-sessions": 1
+    "agent-sessions": 1,
+    "snowair": 1,
+    "macpacker": 1,
+    "tinta": 1,
+    "codeaf": 1,
+    "nomo": 1,
+    "yapa-2": 1,
+    "neomacs": 1,
+    "kache": 1,
+    "kitty": 1,
+    "epiq": 1,
+    "microsoft-onenote-install": 1,
+    "kiri": 1,
+    "arianna": 1,
+    "screenrecorder": 1,
+    "adrafinil": 1,
+    "gnome-disk-utility": 1
   },
   "target_per_category": 10,
   "available_by_category": {
