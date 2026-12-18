@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139033,
+      "stars": 139035,
       "last_release": "2026-12-17T22:51:58Z",
       "last_push": "2026-12-18T13:33:14Z",
       "license": "Apache-2.0",
@@ -40,7 +40,7 @@
       "slug": "activitywatch",
       "name": "activitywatch",
       "description": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
-      "stars": 20124,
+      "stars": 20123,
       "last_release": "2026-12-17T19:21:40Z",
       "last_push": "2026-12-17T15:49:04Z",
       "license": "MPL-2.0",
@@ -71,44 +71,54 @@
         "timetracking"
       ],
       "category": "Security",
-      "score": 90.145,
+      "score": 90.144,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub Productivity",
       "default_branch": "master"
     },
     {
-      "id": "fun.vnote.app.VNote",
+      "id": "vnotex/vnote",
       "slug": "vnote",
-      "name": "VNote",
-      "description": "A pleasant note-taking platform",
-      "stars": 0,
-      "last_release": "",
-      "last_push": "",
-      "license": "LGPL-3.0-only",
+      "name": "vnote",
+      "description": "A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, rich text, and plain text.",
+      "stars": 13111,
+      "last_release": "2026-12-17T06:15:59Z",
+      "last_push": "2026-12-18T12:48:02Z",
+      "license": "LGPL-3.0",
       "assets": [
-        "Flatpak application"
+        "VNote-4.19.0-linux-arm64.AppImage",
+        "VNote-4.19.0-linux-x64.AppImage",
+        "VNote-4.19.0-mac-universal-macos12.dmg",
+        "VNote-4.19.0-mac-universal.dmg"
       ],
-      "repo_url": "https://flathub.org/apps/fun.vnote.app.VNote",
-      "release_url": "https://flathub.org/apps/fun.vnote.app.VNote",
+      "repo_url": "https://github.com/vnotex/vnote",
+      "release_url": "https://github.com/vnotex/vnote/releases/tag/v4.19.0",
       "topics": [
-        "Utility"
+        "editor",
+        "markdown",
+        "mathjax",
+        "mindmap",
+        "note-taking",
+        "rich-text-editor",
+        "todo-app",
+        "typora-alternative",
+        "typst",
+        "vim"
       ],
       "category": "Productivity",
-      "score": 54,
+      "score": 86.712,
       "trends": [],
       "selected_date": "2026-12-18",
-      "source_type": "flathub",
-      "discovery_source": "Flathub",
-      "logo_url": "https://dl.flathub.org/media/fun/vnote/app.VNote/2db9023351af7574b5ef84bab9527d44/icons/128x128/fun.vnote.app.VNote.png",
-      "source_readme": "A pleasant note-taking platform Simple notes management All plain text, no database Self-contained notebooks, infinite levels of folders, plain notes Tags and attachments Explore and edit external files Your data belongs to you All files on your local disk One notebook is exactly one directory Work from anywhere seamlessly via third-party service of your choice Concentrate on your notes In-place preview or side-by-side live preview Focus on your note in both read and edit mode Pleasant Markdown experience Minimized gap between read and write of Markdown Syntax highlights and in-place preview Effective images management Interactive outline UML diagrams, flowcharts, and math formulas Highly customizable interface Themes and styles Shortcuts and behaviors By programmers, for programmers Vi mode and Vi-like navigation Line number in editor Multiple tabs Window splits Fuzzy search and jump Versatile shortcuts"
+      "discovery_source": "GitHub Productivity",
+      "default_branch": "master"
     },
     {
       "id": "rclone/rclone",
       "slug": "rclone",
       "name": "rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 61773,
+      "stars": 61774,
       "last_release": "2026-12-09T20:24:19Z",
       "last_push": "2026-12-18T12:04:35Z",
       "license": "MIT",
@@ -440,7 +450,7 @@
       "description": "Self-hosted, open-source work management platform and Jira alternative (AGPL v3).",
       "stars": 664,
       "last_release": "2026-12-17T10:06:25Z",
-      "last_push": "2026-12-18T12:37:06Z",
+      "last_push": "2026-12-18T13:41:23Z",
       "license": "AGPL-3.0",
       "assets": [
         "Windshift-v1.0.0-rc3-macos-arm64.dmg"
@@ -645,7 +655,7 @@
         "windows"
       ],
       "category": "Creative",
-      "score": 74.534,
+      "score": 74.484,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub Productivity",
@@ -933,7 +943,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 1988,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-18T13:24:58Z",
+      "last_push": "2026-12-18T13:36:05Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -963,7 +973,7 @@
         "winit"
       ],
       "category": "Creative",
-      "score": 64.581,
+      "score": 64.531,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub Productivity",
@@ -2168,7 +2178,7 @@
       "description": "Devops, Deploy, CI/CD, Terminal, Sftp, Server monitor, Crontab Manager, Nginx Manager.",
       "stars": 1266,
       "last_release": "2026-12-18T10:26:17Z",
-      "last_push": "2026-12-18T10:24:53Z",
+      "last_push": "2026-12-18T13:40:40Z",
       "license": "GPL-3.0",
       "assets": [
         "goploy.exe"
@@ -2674,6 +2684,66 @@
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "LunarBar-app/LunarBar",
+      "slug": "lunarbar",
+      "name": "LunarBar",
+      "description": "A compact lunar calendar for your macOS menu bar.",
+      "stars": 1535,
+      "last_release": "2026-12-18T13:36:41Z",
+      "last_push": "2026-12-18T13:37:03Z",
+      "license": "MIT",
+      "assets": [
+        "LunarBar-1.10.2-apple-silicon.dmg",
+        "LunarBar-1.10.2.dmg"
+      ],
+      "repo_url": "https://github.com/LunarBar-app/LunarBar",
+      "release_url": "https://github.com/LunarBar-app/LunarBar/releases/tag/v1.10.2",
+      "topics": [
+        "calendar",
+        "lunar-calendar",
+        "mac",
+        "macos",
+        "menubar",
+        "swift"
+      ],
+      "category": "Productivity",
+      "score": 74.233,
+      "trends": [],
+      "selected_date": "2026-12-18",
+      "discovery_source": "GitHub Productivity",
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/LunarBar-app/LunarBar/main/Icon.png",
+      "copy": {
+        "en": {
+          "title": "LunarBar Download & Desktop Guide | NEXDO",
+          "meta_description": "Download LunarBar for macOS from the official repository. Explore this open-source menu bar calendar supporting lunar dates and system events.",
+          "keyword": "LunarBar download macOS",
+          "summary": "LunarBar is a compact lunar calendar designed for the macOS menu bar. Distributed under an MIT license, it supports the lunar calendar, public holidays, system calendars, and reminders. The project is open source and intended for users seeking a minimalist desktop date utility.",
+          "benefits": "Provides quick access to lunar dates and public holidays directly from the menu bar. Integrates with system calendars and reminders for daily scheduling.",
+          "install": "Download LunarBar.dmg from the official GitHub releases page, open it, and drag LunarBar.app to the Applications folder. Alternatively, use Homebrew by running brew install --cask lunarbar in your terminal.",
+          "limitations": "The application features a deliberately minimalist design and lacks certain advanced features. There is no official feedback channel, though a wiki is available for assistance."
+        },
+        "fr": {
+          "title": "Télécharger LunarBar et Guide du Bureau | NEXDO",
+          "meta_description": "Téléchargez LunarBar pour macOS depuis le dépôt officiel. Découvrez ce calendrier open source pour la barre des menus affichant les dates lunaires.",
+          "keyword": "télécharger LunarBar macOS",
+          "summary": "LunarBar est un calendrier lunaire compact conçu pour la barre des menus de macOS. Distribué sous licence MIT, il prend en charge le calendrier lunaire, les jours fériés, les calendriers système et les rappels. Ce projet open source s'adresse aux utilisateurs recherchant un utilitaire de date minimaliste.",
+          "benefits": "Offre un accès rapide aux dates lunaires et aux jours fériés directement depuis la barre des menus. S'intègre aux calendriers système et aux rappels pour l'organisation quotidienne.",
+          "install": "Téléchargez le fichier LunarBar.dmg depuis la page officielle des versions GitHub, ouvrez-le et glissez LunarBar.app dans le dossier Applications. Vous pouvez également utiliser Homebrew en exécutant brew install --cask lunarbar dans le terminal.",
+          "limitations": "L'application adopte un design minimaliste et ne propose pas de canal de feedback officiel. Les utilisateurs peuvent consulter le wiki en ligne pour en savoir plus."
+        },
+        "ar": {
+          "title": "تحميل برنامج LunarBar ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل LunarBar لنظام ماك من المستودع الرسمي. استكشف تقويم شريط القوائم مفتوح المصدر الداعم للتواريخ الهجرية أو القمرية والأحداث.",
+          "keyword": "تحميل LunarBar ماك",
+          "summary": "تطبيق LunarBar هو تقويم قمري مدمج مخصص لشريط قوائم نظام ماك أو إس. صدر تحت رخصة MIT، ويدعم التقويم القمري، والعطلات الرسمية، وتقويم النظام، والتذكيرات. المشروع مفتوح المصدر وموجه للمستخدمين الباحثين عن أداة تقويم سطح مكتب بسيطة.",
+          "benefits": "يوفر وصولاً سريعاً إلى التواريخ القمرية والعطلات الرسمية مباشرة من شريط القوائم. يتكامل مع تقويم النظام والتذكيرات للمساعدة في جدولة المهام اليومية.",
+          "install": "قم بتنزيل ملف LunarBar.dmg من صفحة الإصدارات الرسمية على جيت هب، وافتحه ثم اسحب تطبيق LunarBar.app إلى مجلد التطبيقات. بدلاً من ذلك، يمكنك استخدام حزمة هوم برو بتنفيذ أمر brew install --cask lunarbar في الطرفية.",
+          "limitations": "يتميز التطبيق بتصميم بسيط للغاية وقد لا يلبي جميع متطلبات المستخدمين المتقدمين. لا يوجد قناة رسمية مخصصة للتعليقات، ولكن يتوفر موقع ويكي للمساعدة."
+        }
+      }
     }
   ],
   "published": [
@@ -2692,7 +2762,8 @@
     "hotclip",
     "sielmi",
     "holdem",
-    "markraft"
+    "markraft",
+    "lunarbar"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2790,12 +2861,13 @@
     "hotclip": 1,
     "sielmi": 1,
     "markraft": 2,
-    "holdem": 1
+    "holdem": 1,
+    "lunarbar": 1
   },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 7,
-    "Productivity": 10,
+    "Productivity": 11,
     "Creative": 8,
     "Utilities": 6,
     "Developer": 30
