@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139056,
+      "stars": 139057,
       "last_release": "2026-12-17T22:51:58Z",
-      "last_push": "2026-12-18T18:13:48Z",
+      "last_push": "2026-12-18T18:32:17Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -507,7 +507,7 @@
         "sysadmin"
       ],
       "category": "Security",
-      "score": 71.188,
+      "score": 71.238,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
@@ -2992,6 +2992,45 @@
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "orwa-mahmoud/nightshift",
+      "slug": "nightshift",
+      "name": "nightshift",
+      "description": "Brainstorm, compare approaches, and agree on a plan and what evidence to collect. Run it as an autonomous shift with automatic recovery. Get reviewable results with a receipt for each item showing what changed, which checks ran, and what needs your attention. Available for Claude Code, Codex, and Cursor.",
+      "stars": 396,
+      "last_release": "2026-12-18T08:07:43Z",
+      "last_push": "2026-12-18T18:28:25Z",
+      "license": "MIT",
+      "assets": [
+        "ns-windows-arm64.exe",
+        "ns-windows-x64.exe"
+      ],
+      "repo_url": "https://github.com/orwa-mahmoud/nightshift",
+      "release_url": "https://github.com/orwa-mahmoud/nightshift/releases/tag/core-v0.56.0",
+      "topics": [
+        "agentic-coding",
+        "ai-agents",
+        "ai-assisted-development",
+        "ai-friendly",
+        "automation",
+        "autonomous-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "cursor-plugin",
+        "developer-tools",
+        "good-first-issue",
+        "long-running-agents",
+        "open-source"
+      ],
+      "category": "Developer",
+      "score": 67.922,
+      "trends": [],
+      "selected_date": "2026-12-18",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -3122,6 +3161,6 @@
     "Productivity": 11,
     "Creative": 8,
     "Utilities": 7,
-    "Developer": 34
+    "Developer": 35
   }
 }
