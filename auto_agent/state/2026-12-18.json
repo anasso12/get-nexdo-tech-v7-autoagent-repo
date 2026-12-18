@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139031,
+      "stars": 139032,
       "last_release": "2026-12-17T22:51:58Z",
       "last_push": "2026-12-18T13:05:35Z",
       "license": "Apache-2.0",
@@ -118,7 +118,7 @@
       "slug": "rclone",
       "name": "rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 61771,
+      "stars": 61772,
       "last_release": "2026-12-09T20:24:19Z",
       "last_push": "2026-12-18T12:04:35Z",
       "license": "MIT",
@@ -491,7 +491,7 @@
       "slug": "vykar",
       "name": "vykar",
       "description": "Fast, resource-efficient encrypted backups in Rust with a native desktop app, CLI, and built-in scheduler.",
-      "stars": 783,
+      "stars": 784,
       "last_release": "2026-12-17T12:15:43Z",
       "last_push": "2026-12-18T12:36:47Z",
       "license": "GPL-3.0",
@@ -507,7 +507,7 @@
         "sysadmin"
       ],
       "category": "Security",
-      "score": 71.175,
+      "score": 71.182,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
@@ -655,7 +655,7 @@
         "windows"
       ],
       "category": "Creative",
-      "score": 74.634,
+      "score": 74.534,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub Productivity",
@@ -1109,7 +1109,7 @@
         "tui"
       ],
       "category": "Productivity",
-      "score": 60.953,
+      "score": 59.753,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub Productivity",
@@ -1167,7 +1167,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20306,
+      "stars": 20307,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-16T02:10:57Z",
       "license": "GPL-3.0",
@@ -1190,7 +1190,7 @@
         "windows-app"
       ],
       "category": "Utilities",
-      "score": 54.191,
+      "score": 54.192,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
@@ -1667,7 +1667,7 @@
       "description": "Community edition of RepoPrompt: a native macOS context engineering app for AI coding agents, with an MCP CLI.",
       "stars": 1011,
       "last_release": "2026-11-21T02:35:07Z",
-      "last_push": "2026-12-18T12:49:38Z",
+      "last_push": "2026-12-18T13:10:07Z",
       "license": "Apache-2.0",
       "assets": [
         "RepoPrompt-1.10.0-44.pkg"
@@ -2060,7 +2060,7 @@
       "slug": "rtk",
       "name": "rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 90256,
+      "stars": 90258,
       "last_release": "2026-12-16T08:26:32Z",
       "last_push": "2026-12-18T10:51:40Z",
       "license": "Apache-2.0",
@@ -2622,7 +2622,7 @@
       "slug": "codex-pacer",
       "name": "codex-pacer",
       "description": "The perfect companion for AI coding. No more staring at “Thinking…” or switching windows to see how far it's got. Pacer keeps an eye on every task for you, so you stay focused and get more done.",
-      "stars": 405,
+      "stars": 407,
       "last_release": "2026-12-15T10:54:01Z",
       "last_push": "2026-12-18T12:35:07Z",
       "license": "MIT",
@@ -2647,7 +2647,39 @@
         "workbuddy"
       ],
       "category": "Developer",
-      "score": 64.239,
+      "score": 64.265,
+      "trends": [],
+      "selected_date": "2026-12-18",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
+    },
+    {
+      "id": "jrnxf/gh-eco",
+      "slug": "gh-eco",
+      "name": "gh-eco",
+      "description": "🦎 gh cli extension to explore the ecosystem",
+      "stars": 485,
+      "last_release": "2026-11-02T11:37:06Z",
+      "last_push": "2026-12-18T12:06:04Z",
+      "license": "MIT",
+      "assets": [
+        "windows-386.exe",
+        "windows-amd64.exe",
+        "windows-arm64.exe"
+      ],
+      "repo_url": "https://github.com/jrnxf/gh-eco",
+      "release_url": "https://github.com/jrnxf/gh-eco/releases/tag/v0.4.0",
+      "topics": [
+        "cli",
+        "gh-extension",
+        "github",
+        "go",
+        "golang",
+        "terminal",
+        "tui"
+      ],
+      "category": "Developer",
+      "score": 32.279,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
@@ -2776,6 +2808,6 @@
     "Productivity": 10,
     "Creative": 8,
     "Utilities": 6,
-    "Developer": 29
+    "Developer": 30
   }
 }
