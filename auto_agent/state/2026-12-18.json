@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139029,
+      "stars": 139030,
       "last_release": "2026-12-17T22:51:58Z",
       "last_push": "2026-12-18T12:30:21Z",
       "license": "Apache-2.0",
@@ -84,7 +84,7 @@
       "description": "A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, rich text, and plain text.",
       "stars": 13111,
       "last_release": "2026-12-17T06:15:59Z",
-      "last_push": "2026-12-18T11:49:54Z",
+      "last_push": "2026-12-18T12:48:02Z",
       "license": "LGPL-3.0",
       "assets": [
         "VNote-4.19.0-linux-arm64.AppImage",
@@ -118,7 +118,7 @@
       "slug": "rclone",
       "name": "rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 61770,
+      "stars": 61771,
       "last_release": "2026-12-09T20:24:19Z",
       "last_push": "2026-12-18T12:04:35Z",
       "license": "MIT",
@@ -830,7 +830,7 @@
       "slug": "nomo",
       "name": "nomo",
       "description": "Nomo 是新一代高性能 Markdown 编辑器，免费、开源。我们用 Rust 重写了 Markdown 排版与渲染引擎，为习惯 Typora 的写作者带来熟悉的所见即所得体验，也让长文更快呈现在眼前。Nomo is a free, open-source, high-performance Markdown editor. Rewritten in Rust, our Markdown layout and rendering engine delivers a familiar WYSIWYG experience for Typora users and faster rendering for long documents.",
-      "stars": 557,
+      "stars": 558,
       "last_release": "2026-12-15T16:15:14Z",
       "last_push": "2026-12-18T12:25:40Z",
       "license": "AGPL-3.0",
@@ -848,7 +848,7 @@
         "wysiwyg"
       ],
       "category": "Creative",
-      "score": 68.05,
+      "score": 68.06,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
@@ -943,7 +943,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 1988,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-18T12:31:35Z",
+      "last_push": "2026-12-18T12:39:51Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -986,7 +986,7 @@
       "description": "Zero-copy, content-addressed Rust build cache for Rust, C/C++ and more. No copies, no wasted disk",
       "stars": 1973,
       "last_release": "2026-12-07T00:18:56Z",
-      "last_push": "2026-12-18T12:35:04Z",
+      "last_push": "2026-12-18T12:49:04Z",
       "license": "Apache-2.0",
       "assets": [
         "kache_2.5.1_amd64.deb",
@@ -1167,7 +1167,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20307,
+      "stars": 20306,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-16T02:10:57Z",
       "license": "GPL-3.0",
@@ -1190,7 +1190,7 @@
         "windows-app"
       ],
       "category": "Utilities",
-      "score": 54.192,
+      "score": 54.191,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
@@ -1667,7 +1667,7 @@
       "description": "Community edition of RepoPrompt: a native macOS context engineering app for AI coding agents, with an MCP CLI.",
       "stars": 1011,
       "last_release": "2026-11-21T02:35:07Z",
-      "last_push": "2026-12-18T12:23:03Z",
+      "last_push": "2026-12-18T12:49:38Z",
       "license": "Apache-2.0",
       "assets": [
         "RepoPrompt-1.10.0-44.pkg"
@@ -2240,7 +2240,7 @@
       "slug": "rssh",
       "name": "rssh",
       "description": "An SSH tool dedicated to addressing all pain points · (macOS/Windows/Linux/Android/iOS/ohos(mobile&pc))",
-      "stars": 542,
+      "stars": 543,
       "last_release": "2026-12-17T14:32:00Z",
       "last_push": "2026-12-18T10:41:04Z",
       "license": "MIT",
@@ -2270,7 +2270,7 @@
         "terminal-emulator"
       ],
       "category": "Developer",
-      "score": 69.458,
+      "score": 69.468,
       "trends": [],
       "selected_date": "2026-12-18",
       "discovery_source": "GitHub",
@@ -2616,6 +2616,42 @@
           "limitations": "تحتوي النسخة مفتوحة المصدر على ميزات أقل مقارنة بإصدار متجر مايكروسوفت المدفوع، حيث يقتصر المستودع الحالي على إصلاح الأخطاء البرمجية فقط."
         }
       }
+    },
+    {
+      "id": "RyanZhangNTU/codex-pacer",
+      "slug": "codex-pacer",
+      "name": "codex-pacer",
+      "description": "The perfect companion for AI coding. No more staring at “Thinking…” or switching windows to see how far it's got. Pacer keeps an eye on every task for you, so you stay focused and get more done.",
+      "stars": 405,
+      "last_release": "2026-12-15T10:54:01Z",
+      "last_push": "2026-12-18T12:35:07Z",
+      "license": "MIT",
+      "assets": [
+        "Codex-Pacer-4.11.0-universal.dmg",
+        "Codex-Pacer-4.11.0-windows-arm64-setup.exe",
+        "Codex-Pacer-4.11.0-windows-arm64-update-from-4.10.0.exe",
+        "Codex-Pacer-4.11.0-windows-x64-setup.exe",
+        "Codex-Pacer-4.11.0-windows-x64-update-from-4.10.0.exe"
+      ],
+      "repo_url": "https://github.com/RyanZhangNTU/codex-pacer",
+      "release_url": "https://github.com/RyanZhangNTU/codex-pacer/releases/tag/v4.11.0",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "developer-tools",
+        "dynamic-island",
+        "macos",
+        "swiftui",
+        "workbuddy"
+      ],
+      "category": "Developer",
+      "score": 64.239,
+      "trends": [],
+      "selected_date": "2026-12-18",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -2740,6 +2776,6 @@
     "Productivity": 10,
     "Creative": 8,
     "Utilities": 6,
-    "Developer": 28
+    "Developer": 29
   }
 }
