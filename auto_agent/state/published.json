@@ -52396,5 +52396,74 @@
         "limitations": "يعتمد توليد النماذج بالكامل على إعداد مفتاح API الخاص بك وحدود حسابك الشخصي. تتطلب ميزات التطوير البناء من المصدر المصدري."
       }
     }
+  },
+  {
+    "id": "sheprd-labs/sheprd",
+    "slug": "sheprd",
+    "name": "sheprd",
+    "description": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.",
+    "stars": 2460,
+    "last_release": "2026-12-11T14:35:43Z",
+    "last_push": "2026-12-19T10:28:57Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "Herdr-20261211.129-aarch64-unknown-linux-gnu.deb",
+      "Herdr-20261211.129-aarch64-unknown-linux-gnu.rpm",
+      "Herdr-20261211.129-x86_64-unknown-linux-gnu.deb",
+      "Herdr-20261211.129-x86_64-unknown-linux-gnu.rpm",
+      "Sheprd-20261211.129-aarch64-pc-windows-msvc-setup.exe",
+      "Sheprd-20261211.129-aarch64-unknown-linux-gnu.deb",
+      "Sheprd-20261211.129-aarch64-unknown-linux-gnu.rpm",
+      "Sheprd-20261211.129-universal-apple-darwin.dmg"
+    ],
+    "repo_url": "https://github.com/sheprd-labs/sheprd",
+    "release_url": "https://github.com/sheprd-labs/sheprd/releases/tag/v20261211.129",
+    "topics": [
+      "ai-agents",
+      "desktop-app",
+      "developer-tools",
+      "git-worktrees",
+      "gpui",
+      "herdr",
+      "macos",
+      "rust",
+      "terminal"
+    ],
+    "category": "Developer",
+    "score": 70.791,
+    "trends": [],
+    "selected_date": "2026-12-19",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/sheprd-labs/sheprd/main/ios/SheprdRemote/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "copy": {
+      "en": {
+        "title": "Sheprd Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Sheprd, a native desktop client built with Rust and GPUI for viewing terminal sessions, workspaces, and Git worktrees via your local Herdr daemon.",
+        "keyword": "Sheprd desktop client",
+        "summary": "Sheprd is a native desktop client built with Rust and GPUI for macOS, Linux, and Windows designed to interact with a local Herdr daemon. It allows users to view terminal sessions, workspaces, Git worktrees, and agent activity. Desktop releases include herdr-core for managing local terminals.",
+        "benefits": "Enables side-by-side management of local or remote coding agents and Git worktrees. Provides an interface to monitor terminal sessions, agent activity, and workspace changes.",
+        "install": "Download the official software package directly from the GitHub releases repository or use platform-specific command-line installation scripts provided by the publisher. Review official documentation for system requirements and manual setup instructions prior to installation.",
+        "limitations": "Closing the desktop application leaves underlying terminal processes running. Certain features and workflows require specific recent builds or explicit host configuration."
+      },
+      "fr": {
+        "title": "Télécharger Sheprd : Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez Sheprd, un client de bureau natif en Rust et GPUI pour superviser vos sessions de terminal et espaces de travail Herdr.",
+        "keyword": "client de bureau Sheprd",
+        "summary": "Sheprd est une application de bureau native pour macOS, Linux et Windows, conçue en Rust et GPUI pour interagir avec un démon Herdr local. Elle permet de consulter les sessions de terminal, les espaces de travail, les arborescences Git et l'activité des agents. Les versions de bureau intègrent herdr-core pour la gestion des terminaux locaux.",
+        "benefits": "Facilite le suivi simultané des agents de codage et des espaces de travail Git locaux ou distants. Offre une interface centralisée pour observer l'activité des terminaux et les modifications de projets.",
+        "install": "Téléchargez le paquet officiel directement depuis le dépôt des versions GitHub ou utilisez les scripts d'installation en ligne de commande fournis par l'éditeur. Consultez la documentation officielle pour vérifier les exigences système et les étapes d'installation manuelle.",
+        "limitations": "La fermeture de l'application de bureau ne stoppe pas les processus de terminaux en cours d'exécution. Certaines fonctionnalités avancées dépendent de versions récentes ou de configurations spécifiques de l'hôte."
+      },
+      "ar": {
+        "title": "تحميل برنامج Sheprd ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Sheprd، وهو تطبيق سطح مكتب أصلي لـ macOS وLinux وWindows مبني بلغة Rust وGPUI لمتابعة جلسات الطرفية ومساحات العمل.",
+        "keyword": "تطبيق سطح المكتب Sheprd",
+        "summary": "Sheprd هو تطبيق سطح مكتب أصلي لأنظمة macOS وLinux وWindows تم تطويره باستخدام Rust وGPUI للتفاعل مع محلي Herdr daemon. يتيح للمستخدمين عرض جلسات الطرفية، ومساحات العمل، ومجلدات العمل الخاصة بـ Git، وننشاط الوكيل. تتضمن إصدارات سطح المكتب حزمة herdr-core لإدارة المحطات الطرفية المحلية.",
+        "benefits": "يتيح إدارة وكلاء البرمجة ومساحات عمل Git جنباً إلى جنب بشكل محلي أو عن بُعد. يوفر واجهة لمراقبة جلسات الطرفية ونشاط الوكلاء وتغييرات مساحة العمل.",
+        "install": "قم بتنزيل حزمة البرامج الرسمية مباشرة من مستودع إطلاق GitHub أو استخدم سكريبتات التثبيت الخاصة بسطر الأوامر المقدمة من الناشر. راجع الوثائق الرسمية لمعرفة متطلبات النظام وتعليقات التثبيت اليدوي قبل البدء.",
+        "limitations": "إغلاق تطبيق سطح المكتب يترك عمليات الطرفية الأساسية قيد التشغيل. تتطلب بعض الميزات وسير العمل إصدارات حديثة محددة أو تكوينًا إضافيًا للمضيف."
+      }
+    }
   }
 ]
