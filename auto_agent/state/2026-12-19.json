@@ -2021,7 +2021,37 @@
       "trends": [],
       "selected_date": "2026-12-19",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/l0ng-ai/tty7/main/assets/app-icon.svg",
+      "copy": {
+        "en": {
+          "title": "tty7 Download & Desktop Guide | NEXDO",
+          "meta_description": "Download tty7 for macOS, Windows, and Linux. Explore persistent sessions, GPU-accelerated rendering, agent-aware panes, and native SSH remote workflows.",
+          "keyword": "tty7 terminal download",
+          "summary": "tty7 is a GPU-accelerated terminal workbench built in Rust that decouples shell sessions from the application window. A background server manages panes and processes, allowing shells to persist across application closures, reboots, and remote connections. It features agent-aware tools, native SSH remote development, and editor-grade command-line input.",
+          "benefits": "Persistent shell sessions keep running after quitting the application without requiring tmux. Built-in native SSH integration allows files, repositories, and panes to run seamlessly on remote machines.",
+          "install": "Obtain the appropriate binary for your operating system from the official GitHub releases page. Follow standard platform procedures, such as running Linux AppImages after making them executable or mounting macOS disk images.",
+          "limitations": "Agent features and integrations depend on external configurations and supported CLI detection tools. Requires specific platform packages like X11 or Wayland libraries on Linux systems."
+        },
+        "fr": {
+          "title": "Télécharger tty7 et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez tty7 pour macOS, Windows et Linux. Découvrez les sessions persistantes, le rendu GPU et les flux de travail distants via SSH natif.",
+          "keyword": "télécharger tty7 terminal",
+          "summary": "tty7 est un établi de terminal accéléré par GPU développé en Rust qui dissocie les sessions de shell de la fenêtre d'application. Un serveur d'arrière-plan gère les volets et les processus, permettant aux shells de persister malgré les fermetures, les redémarrages et les connexions distantes. Il intègre des fonctionnalités de détection d'agents, un développement SSH natif et des entrées de type éditeur.",
+          "benefits": "Les sessions de shell persistent après la fermeture de l'application sans nécessiter tmux. L'intégration SSH native permet de gérer des environnements distants directement depuis l'espace de travail.",
+          "install": "Récupérez le fichier binaire adapté à votre système d'exploitation depuis la page officielle des versions GitHub. Installez ensuite le logiciel selon les procédures habituelles de votre plateforme, comme l'exécution de fichiers AppImages sous Linux.",
+          "limitations": "Les fonctionnalités liées aux agents nécessitent des configurations externes et des outils CLI pris en charge. Dépend des bibliothèques X11 ou Wayland sous Linux."
+        },
+        "ar": {
+          "title": "تحميل tty7 ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل tty7 لأنظمة macOS وWindows وLinux. استكشف الجلسات المستمرة، والتقديم المعالج بالرسوميات، ومهام العمل عبر SSH.",
+          "keyword": "تحميل برنامج tty7",
+          "summary": "تطبيق tty7 هو عبارة عن منصة طرفية محسنة للرسوميات مبنية بلغة Rust، تفصل جلسات الأوامر عن نافذة التطبيق. يدير خادم خلفي اللوحة والعمليات، مما يتيح للجلسات الاستمرار رغم إغلاق التطبيق أو إعادة التشغيل. يوفر التطبيق أدوات مخصصة للعملاء، وتطويرًا عن بعد عبر بروتوكول SSH الأصلي، ومدخلات سطر أوامر متقدمة.",
+          "benefits": "تظل جلسات الأوامر قيد التشغيل بعد إغلاق التطبيق دون الحاجة إلى استخدام برنامج tmux. يتيح التكامل المدمج لبروتوكول SSH تشغيل الملفات والمستودعات عن بعد بكل سلاسة.",
+          "install": "احصل على الملف الثنائي المناسب لنظام التشغيل الخاص بك من صفحة الإصدارات الرسمية على GitHub. اتبع خطوات التثبيت القياسية الخاصة بمنصتك مثل تشغيل حزم AppImage على لينكس أو ملفات الحزمة على ماك.",
+          "limitations": "تعتمد ميزات العملاء والتكاملات على تكوينات خارجية وأدوات مساعدة مدعومة. يتوفر بمتطلبات محددة لمكتبات النظام مثل X11 أو Wayland على توزيعات لينكس."
+        }
+      }
     },
     {
       "id": "repoprompt/repoprompt-ce",
@@ -2064,7 +2094,8 @@
     "oh-my-ppt",
     "ai-novel-writing-assistant",
     "sheprd",
-    "rssh"
+    "rssh",
+    "tty7"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2154,7 +2185,8 @@
     "witr": 1,
     "sheprd": 1,
     "otel-desktop-viewer": 1,
-    "rssh": 1
+    "rssh": 1,
+    "tty7": 1
   },
   "target_per_category": 10,
   "available_by_category": {
