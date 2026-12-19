@@ -2116,7 +2116,37 @@
       "trends": [],
       "selected_date": "2026-12-19",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/linearmouse/linearmouse/main/logo.svg",
+      "copy": {
+        "en": {
+          "title": "LinearMouse Download & Desktop Guide | NEXDO",
+          "meta_description": "Download LinearMouse, an open-source mouse and trackpad utility for Mac. Review installation steps, MIT license details, and software constraints.",
+          "keyword": "LinearMouse desktop guide",
+          "summary": "LinearMouse is a mouse and trackpad utility designed for macOS devices. Distributed under the MIT license, it provides direct configuration options via its official repository. Users can manage input devices and contribute to translations or development on GitHub.",
+          "benefits": "Provides dedicated control utilities for mouse and trackpad hardware on Mac systems. Open-source codebase available publicly under the MIT license terms.",
+          "install": "Download the LinearMouse.dmg file directly from the official GitHub releases page or the project website. Open the downloaded disk image to complete the setup process on your Mac.",
+          "limitations": "Compatible only with Mac devices based on available publisher evidence. Specific system requirements beyond macOS are not documented."
+        },
+        "fr": {
+          "title": "Télécharger LinearMouse : Guide Mac | NEXDO",
+          "meta_description": "Téléchargez LinearMouse, un utilitaire open-source pour souris et trackpad sur Mac. Consultez les étapes d'installation et les conditions de licence.",
+          "keyword": "LinearMouse guide Mac",
+          "summary": "LinearMouse est un utilitaire de gestion pour souris et trackpad destiné aux ordinateurs Mac. Distribué sous licence MIT, il permet de configurer le comportement des périphériques de pointeur. Son code source et ses versions officielles sont hébergés sur GitHub.",
+          "benefits": "Permet de configurer les périphériques souris et trackpad sur les systèmes Mac compatibles. Offre une transparence complète grâce à sa licence open-source MIT.",
+          "install": "Téléchargez le fichier LinearMouse.dmg depuis la page officielle des versions sur GitHub ou depuis le site web du projet. Ouvrez l'image disque obtenue pour procéder à l'installation sur votre ordinateur.",
+          "limitations": "Fonctionnalité limitée aux ordinateurs Mac selon la documentation officielle. Les configurations matérielles minimales requises exactes ne sont pas précisées."
+        },
+        "ar": {
+          "title": "تحميل LinearMouse ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل LinearMouse، أداة الماوس ولوحة اللمس لأجهزة Mac. راجع خطوات التثبيت وتفاصيل ترخيص MIT والقيود.",
+          "keyword": "تنزيل LinearMouse",
+          "summary": "LinearMouse هي أداة مخصصة للتحكم في الماوس ولوحة اللمس لأجهزة Mac. يتم توزيع البرنامج تحت ترخيص MIT المفتوح المصدر، وهو متاح عبر المستودع الرسمي للمشروع. يتيح للمستخدمين إدارة أجهزة الإدخال والمساهمة في التطوير.",
+          "benefits": "يوفر إمكانيات التحكم في أجهزة الماوس ولوحة اللمس على أنظمة Mac. يعتمد على ترخيص MIT المفتوح المصدر لمزيد من الشفافية للمطورين.",
+          "install": "قم بتنزيل ملف LinearMouse.dmg مباشرة من صفحة الإصدارات الرسمية على GitHub أو عبر موقع المشروع. افتح صورة القرص التي تم تنزيلها لإكمال عملية الإعداد على جهاز Mac الخاص بك.",
+          "limitations": "متوافق مع أجهزة Mac فقط وفقاً للأدلة المتاحة من الناشر. متطلبات النظام التفصيلية الأخرى غير موثقة."
+        }
+      }
     },
     {
       "id": "MacPacker/MacPacker",
@@ -2405,7 +2435,8 @@
     "ai-novel-writing-assistant",
     "sheprd",
     "rssh",
-    "tty7"
+    "tty7",
+    "linearmouse"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2447,7 +2478,9 @@
     "gortex": "No verified app logo in publisher README or repository",
     "witr": "No verified app logo in publisher README or repository",
     "otel-desktop-viewer": "No verified app logo in publisher README or repository",
-    "repoprompt-ce": "No verified app logo in publisher README or repository"
+    "repoprompt-ce": "No verified app logo in publisher README or repository",
+    "newt": "No verified app logo in publisher README or repository",
+    "cryptsync": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2498,7 +2531,10 @@
     "otel-desktop-viewer": 1,
     "rssh": 1,
     "tty7": 1,
-    "repoprompt-ce": 1
+    "repoprompt-ce": 1,
+    "newt": 1,
+    "cryptsync": 1,
+    "linearmouse": 1
   },
   "target_per_category": 10,
   "available_by_category": {
