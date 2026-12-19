@@ -1942,7 +1942,37 @@
       "trends": [],
       "selected_date": "2026-12-19",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/rssh-org/rssh/main/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "rssh Download & Desktop Guide | NEXDO",
+          "meta_description": "Download rssh for desktop to manage SSH, Telnet, and serial connections with color-coded command blocks, dynamic container discovery, and AI triage.",
+          "keyword": "rssh desktop client",
+          "summary": "rssh is an SSH client designed to handle terminal pain points with navigable color-coded command blocks and live container discovery for Docker and Kubernetes. It provides integrated Telnet, serial console access, SFTP file browsing, and port forwarding capabilities. Connection configurations are encrypted to a private GitHub repository while keys remain stored in the local OS keyserver.",
+          "benefits": "Organizes command outputs into color-coded blocks for quick scanning and provides dynamic discovery of ephemeral containers. Integrates terminal data with AI tools through Model Context Protocol support.",
+          "install": "Visit the official GitHub repository releases page to download the appropriate installer asset for your operating system. Run the downloaded package following standard local installation procedures.",
+          "limitations": "Requires manual configuration of local CLI contexts for container discovery and relies on your own private GitHub repository for profile synchronization."
+        },
+        "fr": {
+          "title": "rssh Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez rssh pour gérer vos connexions SSH, Telnet et série avec des blocs de commandes colorés, la découverte de conteneurs et l'IA.",
+          "keyword": "client rssh bureau",
+          "summary": "rssh est un client SSH conçu pour structurer les flux de terminaux grâce à des blocs de commandes colorés et interactifs ainsi qu'à la découverte dynamique de conteneurs Docker et Kubernetes. L'outil intègre des fonctions de Telnet, de console série, de transfert SFTP et de redirection de ports. Les profils de connexion sont chiffrés et synchronisés via votre propre dépôt GitHub tandis que les clés restent dans le gestionnaire local.",
+          "benefits": "Permet de structurer l'historique du terminal en blocs lisibles et offre une vue dynamique des conteneurs actifs. Prend en charge l'interaction avec des agents externes via un protocole de contexte de modèle.",
+          "install": "Accédez à la page des versions sur le dépôt GitHub officiel pour récupérer l'installateur adapté à votre système d'exploitation. Exécutez le fichier téléchargé selon la procédure standard de votre plateforme.",
+          "limitations": "Nécessite une configuration manuelle des contextes CLI locaux pour la découverte et dépend d'un dépôt GitHub privé pour la synchronisation des données."
+        },
+        "ar": {
+          "title": "rssh تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل عميل سطح المكتب rssh لإدارة اتصالات SSH وTelnet مع كتل أوامر ملونة، واكتشاف الحاويات، وأدوات الذكاء الاصطناعي.",
+          "keyword": "عميل rssh سطح المكتب",
+          "summary": "هو عميل SSH مصمم لمعالجة مشكلات الأوامر التقليدية عبر كتل أوامر ملونة قابلة للتنقل والاكتشاف الحي للحاويات في بيئات دوكر وكوبرنيتس. يوفر البرنامج إمكانات الاتصال عبر Telnet ووحدات التحكم التسلسلية وإدارة ملفات SFTP وتوجيه المنافذ. يتم تشفير إعدادات الاتصال وحفظها في مستودع GitHub الخاص بك بينما تبقى المفاتيح الحساسة في خادم مفاتيح نظام التشغيل المحلي.",
+          "benefits": "ينظم مخرجات الأوامر في كتل ملونة لسهولة القراءة ويتيح اكتشاف الحاويات الديناميكية مباشرة. يدعم تكامل أدوات الذكاء الاصطناعي لقراءة مدخلات ومخرجات الطرفية عبر بروتوكول مخصص.",
+          "install": "تفضل بزيارة صفحة الإصدارات في مستودع GitHub الرسمي لتنزيل حزمة التثبيت الملائمة لنظام تشغيلك. قم بتشغيل الملف المُنزَّل باتباع خطوات التثبيت المحلية القياسية لجهازك.",
+          "limitations": "يتطلب إعداد سياقات واجهة الأوامر المحلية لاكتشاف الحاويات ويعتمد على مستودع GitHub الخاص للمزامنة."
+        }
+      }
     },
     {
       "id": "l0ng-ai/tty7",
@@ -2033,7 +2063,8 @@
     "claude-devtools",
     "oh-my-ppt",
     "ai-novel-writing-assistant",
-    "sheprd"
+    "sheprd",
+    "rssh"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2073,7 +2104,8 @@
     "mindolph": "No verified app logo in publisher README or repository",
     "borg-calendar": "No verified app logo in publisher README or repository",
     "gortex": "No verified app logo in publisher README or repository",
-    "witr": "No verified app logo in publisher README or repository"
+    "witr": "No verified app logo in publisher README or repository",
+    "otel-desktop-viewer": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2120,7 +2152,9 @@
     "gortex": 1,
     "ai-novel-writing-assistant": 1,
     "witr": 1,
-    "sheprd": 1
+    "sheprd": 1,
+    "otel-desktop-viewer": 1,
+    "rssh": 1
   },
   "target_per_category": 10,
   "available_by_category": {
