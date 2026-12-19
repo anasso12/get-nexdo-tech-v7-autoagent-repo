@@ -2300,7 +2300,37 @@
       "trends": [],
       "selected_date": "2026-12-19",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/RyanZhangNTU/codex-pacer/main/docs/assets/readme-progress.png",
+      "copy": {
+        "en": {
+          "title": "codex-pacer Download & Desktop Guide | NEXDO",
+          "meta_description": "Download codex-pacer desktop software to monitor AI coding tasks, check agent progress, and view quotas in one list without window switching.",
+          "keyword": "codex-pacer desktop",
+          "summary": "Codex Pacer is a companion application designed for AI coding agents to track live progress and task status. It provides a centralized task list showing progress rings, current steps, context usage, and quotas for multiple supported agents. Users can monitor tasks running locally, over SSH, in WSL, or in the cloud without switching windows.",
+          "benefits": "Displays live progress metrics, current agent steps, and context utilization in a unified interface. Tracks multiple quotas and subagent activities to help manage AI coding workloads efficiently.",
+          "install": "Obtain the installation assets directly from the official GitHub repository releases page. Select the appropriate setup file for your operating system and architecture to install the application.",
+          "limitations": "Requires compatible AI coding agents to function correctly with the software."
+        },
+        "fr": {
+          "title": "Télécharger codex-pacer - Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez le logiciel de bureau codex-pacer pour suivre les tâches de codage IA, surveiller la progression et afficher les quotas.",
+          "keyword": "codex-pacer bureau",
+          "summary": "Codex Pacer est un outil d'accompagnement pour les agents de codage IA qui permet de surveiller la progression en direct et l'état des tâches. Il centralise les tâches dans une liste unique affichant des anneaux de progression, l'utilisation du contexte et les quotas de divers agents pris en charge. L'application évite d'avoir à changer de fenêtre pour suivre des tâches exécutées localement, via SSH, sur WSL ou dans le nuage.",
+          "benefits": "Affiche les métriques de progression en direct, les étapes des agents et l'utilisation du contexte dans une interface unifiée. Permet de suivre plusieurs quotas et activités de sous-agents pour gérer les flux de travail.",
+          "install": "Récupérez les fichiers d'installation directement depuis la page des versions du dépôt GitHub officiel. Choisissez le fichier d'installation correspondant à votre système d'exploitation et à votre architecture.",
+          "limitations": "Nécessite des agents de codage IA compatibles pour fonctionner correctement avec l'application."
+        },
+        "ar": {
+          "title": "تحميل برنامج codex-pacer للسطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب codex-pacer لمتابعة مهام البرمجة بالذكاء الاصطناعي، ومراقبة التقدم، وعرض الحصص في مكان واحد.",
+          "keyword": "تطبيق codex-pacer للسطح المكتب",
+          "summary": "كودكس بيسر هو تطبيق مصمم لمرافقة وكلاء البرمجة المدعومين بالذكاء الاصطناعي لمتابعة التقدم المباشر وحالة المهام. يوفر قائمة مهام مركزية تعرض حلقات التقدم والخطوات الحالية واستهلاك سياق المحادثة والحصص للعديد من الوكلاء المدعومين. يتيح للمستخدمين مراقبة المهام التي تعمل محلياً أو عبر اتصال SSH أو في نظام WSL أو السحابة دون الحاجة لتبديل النوافذ.",
+          "benefits": "يعرض مقاييس التقدم الحية وخطوات الوكيل الحالية واستخدام السياق في واجهة موحدة. يتعقب الحصص المتعددة وأنشطة الوكلاء الفرعيين للمساعدة في إدارة مهام البرمجة بكفاءة.",
+          "install": "احصل على ملفات التثبيت مباشرة من صفحة الإصدارات في مستودع GitHub الرسمي. اختر ملف الإعداد المناسب لنظام التشغيل وبنية المعالج لديك لتثبيت التطبيق.",
+          "limitations": "يتطلب وجود وكلاء برمجة ذكاء اصطناعي متوافقين لكي يعمل بشكل صحيح مع البرنامج."
+        }
+      }
     },
     {
       "id": "RealZST/HarnessKit",
@@ -2436,7 +2466,8 @@
     "sheprd",
     "rssh",
     "tty7",
-    "linearmouse"
+    "linearmouse",
+    "codex-pacer"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2480,7 +2511,9 @@
     "otel-desktop-viewer": "No verified app logo in publisher README or repository",
     "repoprompt-ce": "No verified app logo in publisher README or repository",
     "newt": "No verified app logo in publisher README or repository",
-    "cryptsync": "No verified app logo in publisher README or repository"
+    "cryptsync": "No verified app logo in publisher README or repository",
+    "macpacker": "No verified app logo in publisher README or repository",
+    "bandori-pet-rev": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2534,7 +2567,10 @@
     "repoprompt-ce": 1,
     "newt": 1,
     "cryptsync": 1,
-    "linearmouse": 1
+    "linearmouse": 1,
+    "macpacker": 1,
+    "bandori-pet-rev": 1,
+    "codex-pacer": 1
   },
   "target_per_category": 10,
   "available_by_category": {
