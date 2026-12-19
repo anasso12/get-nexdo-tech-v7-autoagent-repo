@@ -52807,5 +52807,65 @@
         "limitations": "لا تدعم بعض الأنظمة أو الوكلاء أنواع إضافات معينة، ويتم الإشارة إلى ذلك داخل واجهة التطبيق. تختلف قدرات الإدارة المتاحة بناءً على حالة التوافق لكل وكيل مستهدف."
       }
     }
+  },
+  {
+    "id": "FaceWinUnlock/FaceWinUnlock-Tauri",
+    "slug": "facewinunlock-tauri",
+    "name": "FaceWinUnlock-Tauri",
+    "description": "一款基于 Tauri 框架开发的现代化 Windows 面容识别解锁增强软件。它通过自定义 Credential Provider (DLL) 注入 Windows 登录界面，结合前端 Vue 3 和后端 OpenCV 人脸识别算法，为用户提供类似 Windows Hello 的解锁体验。",
+    "stars": 2046,
+    "last_release": "2026-12-05T14:25:35Z",
+    "last_push": "2026-12-19T12:33:31Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "0.4.2_x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/FaceWinUnlock/FaceWinUnlock-Tauri",
+    "release_url": "https://github.com/FaceWinUnlock/FaceWinUnlock-Tauri/releases/tag/0.4.2",
+    "topics": [
+      "desktop",
+      "desktop-app",
+      "faceunlock",
+      "rust",
+      "safety",
+      "tauri-app",
+      "windows"
+    ],
+    "category": "Developer",
+    "score": 61.431,
+    "trends": [],
+    "selected_date": "2026-12-19",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/FaceWinUnlock/FaceWinUnlock-Tauri/main/UI/public/logo.png",
+    "copy": {
+      "en": {
+        "title": "FaceWinUnlock-Tauri Download & Desktop Guide | NEXDO",
+        "meta_description": "Download FaceWinUnlock-Tauri to enable facial recognition login on Windows devices lacking native infrared cameras using OpenCV and Tauri.",
+        "keyword": "FaceWinUnlock-Tauri download",
+        "summary": "FaceWinUnlock-Tauri is a desktop software utility built on the Tauri framework designed to add facial recognition login features to Windows devices that lack native Windows Hello infrared hardware. It injects a custom Credential Provider DLL into the Windows lock screen interface and pairs a Vue 3 frontend with backend OpenCV algorithms to deliver an alternative facial unlock workflow.",
+        "benefits": "Enables biometric facial login capabilities on standard webcams without requiring specialized infrared hardware. Integrates directly with the Windows login interface using a custom Credential Provider injection method.",
+        "install": "Obtain the installation assets directly from the official GitHub repository releases page or authorized distribution links provided in the project documentation. Run the executable file on a compatible Windows environment to configure the setup wizard.",
+        "limitations": "Requires careful configuration of the Credential Provider DLL and may require re-initialization after updates. Core source code for newer iterations has been closed by the publisher due to unauthorized reselling."
+      },
+      "fr": {
+        "title": "Télécharger FaceWinUnlock-Tauri et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez FaceWinUnlock-Tauri pour activer la reconnaissance faciale sur les PC Windows sans caméra infrarouge grâce à Tauri et OpenCV.",
+        "keyword": "FaceWinUnlock-Tauri télécharger",
+        "summary": "FaceWinUnlock-Tauri est un utilitaire de bureau basé sur le framework Tauri conçu pour ajouter des fonctionnalités de déverrouillage facial sur les appareils Windows dépourvus de matériel infrarouge Windows Hello natif. Il injecte une DLL de fournisseur d'informations d'identification personnalisée dans l'interface de connexion Windows et combine une interface Vue 3 avec des algorithmes OpenCV.",
+        "benefits": "Permet d'utiliser la reconnaissance faciale avec des webcams standard ne disposant pas de capteurs infrarouges intégrés. S'intègre directement au niveau de l'écran de verrouillage du système d'exploitation.",
+        "install": "Récupérez les fichiers d'installation directement depuis la page des versions du dépôt GitHub officiel ou les liens de téléchargement répertoriés dans la documentation du projet. Exécutez le fichier d'installation sur votre système Windows compatible.",
+        "limitations": "Nécessite une configuration minutieuse du fournisseur d'informations d'identification et peut demander une réinitialisation après certaines mises à jour. Le code source des versions récentes est fermé par l'éditeur."
+      },
+      "ar": {
+        "title": "تنزيل FaceWinUnlock-Tauri ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل FaceWinUnlock-Tauri لتفعيل تسجيل الدخول بالتعرف على الوجه على أجهزة ويندوز التي تفتقر إلى كاميرات الأشعة تحت الحمراء باستخدام تقنية OpenCV وTauri.",
+        "keyword": "تحميل FaceWinUnlock-Tauri",
+        "summary": "تطبيق FaceWinUnlock-Tauri هو أداة لسطح المكتب مطورة باستخدام إطار عمل Tauri لإضافة ميزات فتح قفل شاشة ويندوز باستخدام التعرف على الوجه للأجهزة التي لا تحتوي على عتاد أشعة تحت الحمراء مدمج لخاصية Windows Hello. يقوم البرنامج حقن ملف DLL مخصص لمزود بيانات الاعتماد في واجهة تسجيل الدخول مع دمج واجهة Vue 3 وخوارزميات OpenCV للتعرف على الوجه.",
+        "benefits": "يتيح إمكانية تسجيل الدخول الحيوي بالوجه باستخدام كاميرات الويب العادية دون الحاجة إلى أجهزة أشعة تحت الحمراء مخصصة. يتكامل بشكل مباشر مع واجهة شاشة قفل نظام التشغيل.",
+        "install": "احصل على ملفات التثبيت مباشرة من صفحة الإصدارات في مستودع GitHub الرسمي أو روابط التنزيل المصرح بها في توثيق المشروع. قم بتشغيل ملف الإعداد على بيئة ويندوز متوافقة.",
+        "limitations": "يتطلب ضبطاً دقيقاً لملف DLL المخصص وقد يحتاج إلى إعادة تهيئة بعد التحديثات. تم إغلاق المصدر البرمجي للنسخ الأحدث من قبل الناشر بسبب إعادة البيع غير المرخصة."
+      }
+    }
   }
 ]
