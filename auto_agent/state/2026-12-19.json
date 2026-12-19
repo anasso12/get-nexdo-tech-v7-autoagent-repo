@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139072,
+      "stars": 139071,
       "last_release": "2026-12-17T22:51:58Z",
       "last_push": "2026-12-19T00:10:31Z",
       "license": "Apache-2.0",
@@ -40,7 +40,7 @@
       "slug": "activitywatch",
       "name": "activitywatch",
       "description": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
-      "stars": 20128,
+      "stars": 20129,
       "last_release": "2026-12-17T19:21:40Z",
       "last_push": "2026-12-17T15:49:04Z",
       "license": "MPL-2.0",
@@ -422,7 +422,7 @@
       "slug": "vykar",
       "name": "vykar",
       "description": "Fast, resource-efficient encrypted backups in Rust with a native desktop app, CLI, and built-in scheduler.",
-      "stars": 786,
+      "stars": 787,
       "last_release": "2026-12-17T12:15:43Z",
       "last_push": "2026-12-18T19:48:56Z",
       "license": "GPL-3.0",
@@ -438,7 +438,7 @@
         "sysadmin"
       ],
       "category": "Security",
-      "score": 71.245,
+      "score": 71.252,
       "trends": [],
       "selected_date": "2026-12-19",
       "discovery_source": "GitHub",
@@ -652,7 +652,7 @@
         "zorin-os"
       ],
       "category": "Utilities",
-      "score": 66.279,
+      "score": 65.079,
       "trends": [],
       "selected_date": "2026-12-19",
       "discovery_source": "GitHub",
@@ -716,7 +716,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 1991,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-19T00:36:31Z",
+      "last_push": "2026-12-19T00:42:17Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -953,7 +953,7 @@
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
       "stars": 20314,
       "last_release": "2026-10-04T00:44:48Z",
-      "last_push": "2026-12-19T00:32:02Z",
+      "last_push": "2026-12-19T00:39:58Z",
       "license": "GPL-3.0",
       "assets": [
         "Moonlight-6.2.0-x86_64.AppImage",
@@ -1359,10 +1359,67 @@
       "selected_date": "2026-12-19",
       "discovery_source": "GitHub Productivity",
       "default_branch": "2_0_master"
+    },
+    {
+      "id": "org.desktop_plus.desktop-plus",
+      "slug": "desktop-plus",
+      "name": "Desktop Plus",
+      "description": "Git client for power users",
+      "stars": 0,
+      "last_release": "",
+      "last_push": "",
+      "license": "MIT",
+      "assets": [
+        "Flatpak application"
+      ],
+      "repo_url": "https://flathub.org/apps/org.desktop_plus.desktop-plus",
+      "release_url": "https://flathub.org/apps/org.desktop_plus.desktop-plus",
+      "topics": [
+        "Development"
+      ],
+      "category": "Developer",
+      "score": 54,
+      "trends": [],
+      "selected_date": "2026-12-19",
+      "source_type": "flathub",
+      "discovery_source": "Flathub",
+      "logo_url": "https://dl.flathub.org/media/org/desktop_plus/desktop-plus/1470497e0c04f48aaf46c6fb6c950693/icons/128x128/org.desktop_plus.desktop-plus.png",
+      "source_readme": "Git client for power users This is an up-to-date fork of GitHub Desktop, with many quality of life improvements and advanced\n      features, including: Rich integration with Bitbucket, GitLab, Codeberg/Forgejo, and Gitea, including self-hosted\n        instances. Basic git functionality in other platforms. Search for commits by title, message, tag, hash, or author. Keep several stashes per branch. Visualize the commit graph. Folder tree view for changed files. Organize repositories with custom groups, pinning, snoozing, and custom icons. Save time by pulling all repositories at once. Many small improvements to speed up your workflow, like unpushed branch indicators, and recognizable\n        icons and colors across the UI. For a full list of added features and improvements, see: https://desktop-plus.org/#feature-list",
+      "copy": {
+        "en": {
+          "title": "Desktop Plus Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Desktop Plus, an MIT-licensed Git client for power users. Read verified installation steps from Flathub and review technical limitations.",
+          "keyword": "Desktop Plus desktop client",
+          "summary": "Desktop Plus is an MIT-licensed Git client designed for power users as an up-to-date fork of GitHub Desktop. It provides expanded platform integrations and workflow enhancements for desktop developers.",
+          "benefits": "Includes rich integration for Bitbucket, GitLab, Codeberg, Forgejo, and Gitea alongside advanced repository organization tools. Offers commit search capabilities, multi-stash management per branch, and a visual commit graph.",
+          "install": "Obtain the Flatpak application asset directly from the official Flathub repository catalog. Complete the installation on your desktop following standard Flatpak procedures.",
+          "limitations": "Specific release dates and comprehensive feature lists require consulting external publisher documentation."
+        },
+        "fr": {
+          "title": "Télécharger Desktop Plus : Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Desktop Plus, un client Git sous licence MIT. Consultez les étapes d'installation officielles via Flathub et les limites techniques.",
+          "keyword": "client Git Desktop Plus",
+          "summary": "Desktop Plus est un client Git sous licence MIT destiné aux utilisateurs avancés, conçu comme un fork actualisé de GitHub Desktop. Il intègre des fonctionnalités accrues et des intégrations multi-plateformes pour la gestion de code.",
+          "benefits": "Offre une intégration avec Bitbucket, GitLab, Codeberg, Forgejo et Gitea, ainsi que des outils d'organisation des dépôts. Permet la recherche de commits, la gestion de plusieurs stashes et la visualisation du graphe de commits.",
+          "install": "Récupérez l'application Flatpak directement depuis le catalogue officiel du dépôt Flathub. Installez le logiciel sur votre bureau en suivant les procédures Flatpak standard.",
+          "limitations": "Les dates de publication précises et les détails complets des fonctionnalités nécessitent de consulter la documentation externe de l'éditeur."
+        },
+        "ar": {
+          "title": "تحميل Desktop Plus ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Desktop Plus، عميل Git برخصة MIT. اقرأ خطوات التثبيت الرسمية من Flathub والقيود التقنية بعناية.",
+          "keyword": "عميل Git لسطح المكتب Desktop Plus",
+          "summary": "برنامج Desktop Plus هو عميل Git مرخص برخصة MIT وموجه للمستخدمين المتقدمين كامتداد مطور لبرنامج GitHub Desktop. يوفر تكاملات أوسع للمنصات وتحسينات لس سير عمل المطورين على سطح المكتب.",
+          "commits": "",
+          "benefits": "يضم تكاملاً واسع النطاق مع Bitbucket وGitLab وCodeberg وForgejo وGitea إلى جانب أدوات تنظيم المستودعات المخصصة. يوفر إمكانات البحث عن الالتزامات وإدارة الحفظ المؤقت المتعدد ورسم بياني مرئي للالتزامات.",
+          "install": "احصل على حزمة تطبيق Flatpak مباشرة من كتالوج مستودع Flathub الرسمي. أكمل التثبيت على سطح المكتب باستخدام إجراءات Flatpak القياسية.",
+          "limitations": "تتطلب تواريخ الإصدار المحددة وقوائم الميزات الشاملة مراجعة وثائق الناشر الخارجية."
+        }
+      }
     }
   ],
   "published": [
-    "marksman"
+    "marksman",
+    "desktop-plus"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1379,7 +1436,28 @@
     "wgcf": "No verified app logo in publisher README or repository",
     "i2pd": "No verified app logo in publisher README or repository",
     "codex": "No verified app logo in publisher README or repository",
-    "vnote": "No verified app logo in publisher README or repository"
+    "vnote": "No verified app logo in publisher README or repository",
+    "pdd": "No verified app logo in publisher README or repository",
+    "doublecmd": "No verified app logo in publisher README or repository",
+    "snowair": "No verified app logo in publisher README or repository",
+    "phosphene": "No verified app logo in publisher README or repository",
+    "windshift": "No verified app logo in publisher README or repository",
+    "nomo": "No verified app logo in publisher README or repository",
+    "tinta": "No verified app logo in publisher README or repository",
+    "yapa-2": "No verified app logo in publisher README or repository",
+    "neomacs": "No verified app logo in publisher README or repository",
+    "kitty": "No verified app logo in publisher README or repository",
+    "epiq": "No verified app logo in publisher README or repository",
+    "penguin-mail": "No verified app logo in publisher README or repository",
+    "microsoft-onenote-install": "Expecting property name enclosed in double quotes: line 3 column 5 (char 16)",
+    "kiri": "No verified app logo in publisher README or repository",
+    "arianna": "Expecting property name enclosed in double quotes: line 3 column 5 (char 16)",
+    "screenrecorder": "No verified app logo in publisher README or repository",
+    "adrafinil": "No verified app logo in publisher README or repository",
+    "vifm": "No verified app logo in publisher README or repository",
+    "wnr": "No verified app logo in publisher README or repository",
+    "mindolph": "No verified app logo in publisher README or repository",
+    "borg-calendar": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -1397,7 +1475,29 @@
     "i2pd": 1,
     "codex": 1,
     "vnote": 1,
-    "marksman": 1
+    "marksman": 1,
+    "pdd": 1,
+    "doublecmd": 1,
+    "snowair": 1,
+    "phosphene": 1,
+    "windshift": 1,
+    "nomo": 1,
+    "tinta": 1,
+    "yapa-2": 1,
+    "neomacs": 1,
+    "kitty": 1,
+    "epiq": 1,
+    "penguin-mail": 1,
+    "microsoft-onenote-install": 1,
+    "kiri": 1,
+    "arianna": 1,
+    "screenrecorder": 1,
+    "adrafinil": 1,
+    "vifm": 1,
+    "wnr": 1,
+    "mindolph": 1,
+    "borg-calendar": 1,
+    "desktop-plus": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -1405,6 +1505,6 @@
     "Productivity": 9,
     "Creative": 7,
     "Utilities": 5,
-    "Developer": 8
+    "Developer": 9
   }
 }
