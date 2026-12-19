@@ -1454,7 +1454,37 @@
       "trends": [],
       "selected_date": "2026-12-19",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/ZhuLinsen/daily_stock_analysis/main/plugin/.codex-plugin/logo.png",
+      "copy": {
+        "en": {
+          "title": "daily_stock_analysis Download & Desktop Guide | NEXDO",
+          "meta_description": "Download daily_stock_analysis desktop version for macOS and Windows. Review AI-powered multi-market stock analysis system features and installation steps.",
+          "keyword": "daily_stock_analysis desktop download",
+          "summary": "daily_stock_analysis is an LLM-powered multi-market stock analysis system designed to aggregate multi-source market data and real-time news. It provides automated notifications, a decision dashboard, and scheduled runs for various global stock exchanges. The desktop app is available via official release assets for macOS and Windows platforms.",
+          "benefits": "Aggregates multi-source financial data and real-time news for international stock markets into an integrated dashboard. Enables automated notifications and scheduled runs across multiple messaging platforms and email.",
+          "install": "Download the appropriate installer package for your operating system from the official GitHub releases page. Run the executable or disk image file to set up the desktop application on your computer.",
+          "limitations": "Free data sources may experience upstream rate limits, interface changes, and network fluctuations without guaranteed stability. Long-term scheduled tasks or bulk analysis may require configuring token-based data sources."
+        },
+        "fr": {
+          "title": "Télécharger daily_stock_analysis et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau daily_stock_analysis pour macOS et Windows. Consultez les fonctionnalités d'analyse boursière par IA et l'installation.",
+          "keyword": "daily_stock_analysis télécharger bureau",
+          "summary": "daily_stock_analysis est un système d'analyse boursière multi-marchés propulsé par l'IA, conçu pour agréger des données de marché et des actualités en temps réel. Il offre un tableau de bord décisionnel, des notifications automatisées et des exécutions planifiées pour les bourses mondiales. L'application de bureau est accessible via les composants officiels pour macOS et Windows.",
+          "benefits": "Agrège des données financières multi-sources et des actualités en temps réel pour divers marchés boursiers mondiaux. Prend en charge les notifications automatisées et les exécutions planifiées sur plusieurs canaux de messagerie.",
+          "install": "Téléchargez le programme d'installation adapté à votre système d'exploitation depuis la page officielle des versions GitHub. Exécutez le fichier téléchargé pour configurer l'application sur votre poste.",
+          "limitations": "Les sources de données gratuites peuvent subir des limitations de débit en amont, des modifications d'interface et des fluctuations réseau sans garantie de stabilité."
+        },
+        "ar": {
+          "title": "daily_stock_analysis تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب daily_stock_analysis لنظامي التشغيل macOS وWindows. تعرف على ميزات نظام تحليل الأسهم المدعوم بالذكاء الاصطناعي وخطوات التثبيت.",
+          "keyword": "تحميل daily_stock_analysis سطح المكتب",
+          "summary": "نظام daily_stock_analysis هو نظام تحليل أسهم متعدد الأسواق مدعوم بنماذج اللغة الكبيرة، مخصص لجمع بيانات السوق متعددة المصادر والأخبار الفورية. يتيح لوحة تحكم للقرار وإشعارات تلقائية وعمليات مجدولة للأسواق المالية العالمية. يتوفر التطبيق عبر ملفات الإصدارات الرسمية لمنصات macOS وWindows.",
+          "benefits": "يجمع بيانات السوق المالية متعددة المصادر والأخبار الفورية للأسواق العالمية في لوحة تحكم واحدة متكاملة. يتيح إرسال إشعارات تلقائية وتشغيل المهام المجدولة عبر تطبيقات مراسلة متنوعة والبريد الإلكتروني.",
+          "install": "قم بتنزيل حزمة المثبت الملائمة لنظام تشغيلك من صفحة الإصدارات الرسمية على جيت هاب. شغّل ملف التثبيت أو الصورة القرصية لإعداد التطبيق على جهاز الكمبيوتر الخاص بك.",
+          "limitations": "قد تعاني مصادر البيانات المجانية من حدود معدل الاستخدام الخارجي أو تغييرات الواجهات دون ضمان الاستقرار الكامل."
+        }
+      }
     },
     {
       "id": "matt1398/claude-devtools",
@@ -1878,7 +1908,8 @@
   ],
   "published": [
     "marksman",
-    "desktop-plus"
+    "desktop-plus",
+    "daily-stock-analysis"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1956,7 +1987,8 @@
     "wnr": 1,
     "mindolph": 1,
     "borg-calendar": 1,
-    "desktop-plus": 1
+    "desktop-plus": 1,
+    "daily-stock-analysis": 1
   },
   "target_per_category": 10,
   "available_by_category": {
