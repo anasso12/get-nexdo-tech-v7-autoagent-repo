@@ -2,25 +2,25 @@
   "status": "synced",
   "binding_configured": true,
   "mode": "incremental",
-  "synced_rows_this_run": 21,
-  "last_successful_sync": "2026-12-19T12:55:30Z",
+  "synced_rows_this_run": 5928,
+  "last_successful_sync": "2026-12-19T14:52:05Z",
   "last_error": null,
   "record_counts": {
-    "local_apps": 8538,
-    "local_articles": 327,
-    "remote_apps": 10044,
-    "remote_articles": 327,
+    "local_apps": 8628,
+    "local_articles": 342,
+    "remote_apps": 10134,
+    "remote_articles": 342,
     "missing_apps": 0,
     "missing_articles": 0
   },
-  "database_size_bytes": 28487680,
+  "database_size_bytes": 28913664,
   "migrations_applied": [
     "0001_catalog.sql"
   ],
   "daily_usage": {
     "date": "2026-12-19",
-    "rows_read": 63162,
-    "rows_written": 1497
+    "rows_read": 118224,
+    "rows_written": 25299
   },
   "free_limits": {
     "daily_writes_limit": 100000,
@@ -30,10 +30,10 @@
   "remote_details": {
     "database_name": "nexdo-catalog",
     "database_id": "8161d7f1-96de-4770-a583-40c1081200ff",
-    "apps_count": 10044,
-    "apps_unique_paths": 10044,
-    "articles_count": 327,
-    "articles_unique_paths": 327,
+    "apps_count": 10134,
+    "apps_unique_paths": 10134,
+    "articles_count": 342,
+    "articles_unique_paths": 342,
     "apps_by_locale_vertical": [
       {
         "locale": "ar",
@@ -48,7 +48,7 @@
       {
         "locale": "ar",
         "vertical": "games",
-        "cnt": 796
+        "cnt": 816
       },
       {
         "locale": "ar",
@@ -58,7 +58,7 @@
       {
         "locale": "ar",
         "vertical": "mobile",
-        "cnt": 480
+        "cnt": 490
       },
       {
         "locale": "ar",
@@ -88,7 +88,7 @@
       {
         "locale": "en",
         "vertical": "games",
-        "cnt": 796
+        "cnt": 816
       },
       {
         "locale": "en",
@@ -98,7 +98,7 @@
       {
         "locale": "en",
         "vertical": "mobile",
-        "cnt": 480
+        "cnt": 490
       },
       {
         "locale": "en",
@@ -128,7 +128,7 @@
       {
         "locale": "fr",
         "vertical": "games",
-        "cnt": 796
+        "cnt": 816
       },
       {
         "locale": "fr",
@@ -138,7 +138,7 @@
       {
         "locale": "fr",
         "vertical": "mobile",
-        "cnt": 480
+        "cnt": 490
       },
       {
         "locale": "fr",
@@ -159,18 +159,18 @@
     "articles_by_locale": [
       {
         "locale": "ar",
-        "cnt": 109
+        "cnt": 114
       },
       {
         "locale": "en",
-        "cnt": 109
+        "cnt": 114
       },
       {
         "locale": "fr",
-        "cnt": 109
+        "cnt": 114
       }
     ],
-    "database_size_bytes": 28487680,
+    "database_size_bytes": 28913664,
     "migrations_applied": [
       "0001_catalog.sql"
     ],
@@ -178,9 +178,9 @@
     "missing_article_count": 0,
     "missing_sample": [],
     "reconciled": true,
-    "verify_rows_read": 31125,
+    "verify_rows_read": 31440,
     "verify_rows_written": 0
   },
   "sample_verified": null,
-  "updated_at": "2026-12-19T12:55:30Z"
+  "updated_at": "2026-12-19T14:52:05Z"
 }
