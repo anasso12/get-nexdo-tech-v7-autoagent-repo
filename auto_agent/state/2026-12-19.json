@@ -1532,7 +1532,37 @@
       "trends": [],
       "selected_date": "2026-12-19",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/matt1398/claude-devtools/main/public/icon.png",
+      "copy": {
+        "en": {
+          "title": "claude-devtools Download & Desktop Guide | NEXDO",
+          "meta_description": "Download claeds-devtools to inspect Claude Code logs, session transcripts, tool calls, and token usage locally. Read installation steps and constraints.",
+          "keyword": "claude-devtools desktop",
+          "summary": "claude-devtools is an open source debugging tool designed for Claude Code users to inspect session logs, tool calls, token usage, subagents, and context windows through a visual UI. It reads local logs and session transcripts saved directly to the user machine to reconstruct missing terminal details. Distributed under the MIT license, it offers an alternative to raw verbose JSON log outputs.",
+          "benefits": "Provides a visual interface to inspect hidden chain-of-thought reasoning and exact file paths from local machine logs. Tracks token usage and subagent activities without parsing thousands of lines of raw terminal noise.",
+          "install": "Download the appropriate installation asset from the official GitHub releases repository for your operating system. Run the installer or package corresponding to your desktop environment to set up the software locally.",
+          "limitations": "Relies entirely on local Claude Code logs existing on your machine. Unknown constraints apply if log directories or session formats change in future updates."
+        },
+        "fr": {
+          "title": "claude-devtools Guide de Téléchargement et Bureau | NEXDO",
+          "meta_description": "Téléchargez claude-devtools pour inspecter les journaux Claude Code, les appels d'outils et l'utilisation des jetons. Consultez les instructions et limites.",
+          "keyword": "claude-devtools application bureau",
+          "summary": "claude-devtools est un outil de débogage open source conçu pour les utilisateurs de Claude Code afin d'inspecter les journaux de session, les appels d'outils, l'utilisation des jetons et la fenêtre de contexte via une interface visuelle. Il lit les journaux locaux et les transcriptions enregistrées sur votre machine pour reconstituer les détails masqués du terminal. Distribué sous licence MIT, il offre une alternative lisible aux sorties JSON brutes.",
+          "benefits": "Offre une interface visuelle pour examiner le raisonnement masqué et les chemins de fichiers exacts à partir des journaux locaux. Permet de suivre l'activité des sous-agents et la consommation de jetons sans parcourir des milliers de lignes de texte brut.",
+          "install": "Téléchargez le fichier d'installation correspondant à votre système d'exploitation depuis la page officielle des versions GitHub. Exécutez le programme d'installation ou le paquet pour configurer l'application sur votre poste de travail.",
+          "limitations": "Dépend entièrement des fichiers de journaux locaux générés par Claude Code sur la machine. Les performances et le fonctionnement exact dépendent de la structure de ces fichiers source."
+        },
+        "ar": {
+          "title": "تحميل برنامج claude-devtools ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل claude-devtools لفحص سجلات Claude Code، ومتابعة استدعاءات الأدوات، واستهلاك الرموز محلياً. تعرف على خطوات التثبيت والقيود.",
+          "keyword": "claude-devtools سطح المكتب",
+          "summary": "أداة claude-devtools هي أداة تصحيح أخطاء مفتوحة المصدر مخصصة لمستخدمي Claude Code لفحص سجلات الجلسات واستدعاءات الأدوات واستهلاك الرموز والنوافذ السياقية من خلال واجهة مرئية. تقوم الأداة بقراءة السجلات المحلية والنصوص المحفوظة على جهازك لإعادة بناء التفاصيل التي يخفيها طرف الأوامر. توزع تحت رخصة MIT كبديل لمخرجات JSON الضخمة.",
+          "benefits": "تتيح واجهة مرئية لفحص خطوات التفكير المخفية ومسارات الملفات الدقيقة من سجلات الجهاز المحلي. تتبع نشاط الوكلاء الفرعيين واستهلاك الرموز دون الحاجة لقراءة آلاف الأسطر من السجلات الخام.",
+          "install": "قم بتنزيل حزمة التثبيت المناسبة لنظام تشغيلك من مستودع الإصدارات الرسمي على GitHub. شغّل المثبت أو الحزمة المخصصة لبيئة سطح المكتب لديك لإعداد التطبيق محلياً.",
+          "limitations": "تعتمد الأداة بالكامل على وجود سجلات Claude Code المحلية على جهازك. توجد قيود غير محددة إذا تغيرت مسارات السجلات أو تنسيقاتها في التحديثات المستقبلية."
+        }
+      }
     },
     {
       "id": "arcsin1/oh-my-ppt",
@@ -1909,7 +1939,8 @@
   "published": [
     "marksman",
     "desktop-plus",
-    "daily-stock-analysis"
+    "daily-stock-analysis",
+    "claude-devtools"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1988,7 +2019,8 @@
     "mindolph": 1,
     "borg-calendar": 1,
     "desktop-plus": 1,
-    "daily-stock-analysis": 1
+    "daily-stock-analysis": 1,
+    "claude-devtools": 1
   },
   "target_per_category": 10,
   "available_by_category": {
