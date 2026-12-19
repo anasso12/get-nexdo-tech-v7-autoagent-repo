@@ -192,7 +192,37 @@
       "trends": [],
       "selected_date": "2026-12-19",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/artempyanykh/marksman/main/assets/readme/logo.png",
+      "copy": {
+        "en": {
+          "title": "marksman Download & Desktop Guide | NEXDO",
+          "meta_description": "Download marksman for desktop to write Markdown with LSP intelligence, code assist, and wiki-link support in your preferred editor.",
+          "keyword": "marksman desktop download",
+          "summary": "Marksman is an LSP-based language server designed to assist users in writing and maintaining Markdown documents within their favorite text editors. It provides intelligent features such as code completion, go-to-definition, reference finding, rename refactoring, and diagnostics. Additionally, it supports standard Markdown links as well as wiki-link-style references for Zettelkasten-like note taking.",
+          "benefits": "Integrates directly with various code editors using the LSP protocol to streamline document management. Detects broken references and duplicate headings across files through built-in diagnostics.",
+          "install": "Obtain the self-contained binary file named marksman.exe directly from the official GitHub repository releases page. Ensure the binary is placed in your system PATH or configured appropriately for your editor.",
+          "limitations": "Cross-file references and completions require an initialized project repository or a .marksman.toml configuration file in the root folder."
+        },
+        "fr": {
+          "title": "marksman Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez marksman pour rédiger du Markdown avec intelligence LSP, assistance de code et liens wiki dans votre éditeur favori.",
+          "keyword": "télécharger marksman",
+          "summary": "Marksman est un serveur de langage basé sur le protocole LSP qui s'intègre à votre éditeur pour faciliter la rédaction et la gestion de documents Markdown. Il offre des fonctions d'intelligence telles que la complétion de code, la recherche de références, le renommage et des diagnostics. Le programme prend en charge le Markdown classique ainsi que les liens de style wiki pour la prise de notes.",
+          "benefits": "Améliore l'édition de texte grâce à des outils de navigation de code et des diagnostics de liens intégrés. Fonctionne avec de nombreux éditeurs de texte compatibles LSP.",
+          "install": "Récupérez le fichier binaire autonome depuis la page officielle des versions sur le dépôt GitHub. Installez le fichier exécutable de manière à ce qu'il soit accessible par votre environnement.",
+          "limitations": "Les références et complétions multi-fichiers nécessitent un dépôt de projet initialisé ou un fichier de configuration .marksman.toml."
+        },
+        "ar": {
+          "title": "marksman Download & Desktop Guide | NEXDO",
+          "meta_description": "قم بتنزيل marksman للسطح المكتب لكتابة ملفات ماركداون مع دعم الذكاء والروابط في محرر النصوص المفضل لديك.",
+          "keyword": "تحميل برنامج marksman",
+          "summary": "marksman هو خادم لغة يعتمد على بروتوكول LSP لتوفير المساعدة في كتابة وصيانة مستندات ماركداون داخل محرر النصوص المفضل لديك. يوفر ميزات ذكية تشمل الإكمال التلقائي، والانتقال إلى التعريف، والبحث عن المراجع، وإعادة التسمية، والتشخيص. كما يدعم الروابط العادية وأسلوب روابط الويكي لتنظيم الملاحظات.",
+          "benefits": "يساعد في إدارة المستندات النصية وتوفير أدوات فحص الروابط التالفة والعناوين المكررة. يتكامل مع خيارات متعددة من محررات النصوص عبر بروتوكول LSP.",
+          "install": "قم بتنزيل الملف الثنائي التنفيذي للبرنامج مباشرة من صفحة الإصدارات الرسمية في مستودع جيت هاب. تأكد من إتاحة الملف الثنائي للاستخدام عبر مسار النظام أو إدماجه في إعدادات المحرر الخاص بك.",
+          "limitations": "تتطلب المراجع والإكمال عبر ملفات متعددة وجود مستودع مشروع مُه تهيأ أو ملف تكوين .marksman.toml في المجلد الجذر."
+        }
+      }
     },
     {
       "id": "smallstep/cli",
@@ -1331,9 +1361,44 @@
       "default_branch": "2_0_master"
     }
   ],
-  "published": [],
-  "failures": {},
-  "attempts": {},
+  "published": [
+    "marksman"
+  ],
+  "failures": {
+    "activitywatch": "No verified app logo in publisher README or repository",
+    "rclone": "No verified app logo in publisher README or repository",
+    "cli": "No verified app logo in publisher README or repository",
+    "vykar": "No verified app logo in publisher README or repository",
+    "urbackup-backend": "No verified app logo in publisher README or repository",
+    "snx-rs": "No verified app logo in publisher README or repository",
+    "openxplorer": "No verified app logo in publisher README or repository",
+    "docker-credential-helpers": "No verified app logo in publisher README or repository",
+    "slackdump": "No verified app logo in publisher README or repository",
+    "alvin9999-sub": "No verified app logo in publisher README or repository",
+    "moonlight-qt": "No verified app logo in publisher README or repository",
+    "wgcf": "No verified app logo in publisher README or repository",
+    "i2pd": "No verified app logo in publisher README or repository",
+    "codex": "No verified app logo in publisher README or repository",
+    "vnote": "No verified app logo in publisher README or repository"
+  },
+  "attempts": {
+    "activitywatch": 1,
+    "rclone": 1,
+    "cli": 1,
+    "vykar": 1,
+    "urbackup-backend": 1,
+    "snx-rs": 1,
+    "openxplorer": 1,
+    "docker-credential-helpers": 1,
+    "slackdump": 1,
+    "alvin9999-sub": 1,
+    "moonlight-qt": 1,
+    "wgcf": 1,
+    "i2pd": 1,
+    "codex": 1,
+    "vnote": 1,
+    "marksman": 1
+  },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 8,

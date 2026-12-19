@@ -51988,5 +51988,66 @@
         "limitations": "تبقى اللقطات على وحدة التخزين ذاتها للقرص ولا تعتبر بديلاً للنسخ الاحتياطي الرسمي. يؤدي تجاوز استخدام التخزين نسبة 95 بالمئة إلى تخطي الضيف المتأثر."
       }
     }
+  },
+  {
+    "id": "artempyanykh/marksman",
+    "slug": "marksman",
+    "name": "marksman",
+    "description": "Write Markdown with code assist and intelligence in the comfort of your favourite editor.",
+    "stars": 3429,
+    "last_release": "2026-12-19T00:02:01Z",
+    "last_push": "2026-12-19T00:30:39Z",
+    "license": "MIT",
+    "assets": [
+      "marksman.exe"
+    ],
+    "repo_url": "https://github.com/artempyanykh/marksman",
+    "release_url": "https://github.com/artempyanykh/marksman/releases/tag/2026-12-18",
+    "topics": [
+      "emacs",
+      "language-server",
+      "language-server-protocol",
+      "lsp",
+      "markdown",
+      "neovim",
+      "note-taking",
+      "notes"
+    ],
+    "category": "Productivity",
+    "score": 80.922,
+    "trends": [],
+    "selected_date": "2026-12-19",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/artempyanykh/marksman/main/assets/readme/logo.png",
+    "copy": {
+      "en": {
+        "title": "marksman Download & Desktop Guide | NEXDO",
+        "meta_description": "Download marksman for desktop to write Markdown with LSP intelligence, code assist, and wiki-link support in your preferred editor.",
+        "keyword": "marksman desktop download",
+        "summary": "Marksman is an LSP-based language server designed to assist users in writing and maintaining Markdown documents within their favorite text editors. It provides intelligent features such as code completion, go-to-definition, reference finding, rename refactoring, and diagnostics. Additionally, it supports standard Markdown links as well as wiki-link-style references for Zettelkasten-like note taking.",
+        "benefits": "Integrates directly with various code editors using the LSP protocol to streamline document management. Detects broken references and duplicate headings across files through built-in diagnostics.",
+        "install": "Obtain the self-contained binary file named marksman.exe directly from the official GitHub repository releases page. Ensure the binary is placed in your system PATH or configured appropriately for your editor.",
+        "limitations": "Cross-file references and completions require an initialized project repository or a .marksman.toml configuration file in the root folder."
+      },
+      "fr": {
+        "title": "marksman Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez marksman pour rédiger du Markdown avec intelligence LSP, assistance de code et liens wiki dans votre éditeur favori.",
+        "keyword": "télécharger marksman",
+        "summary": "Marksman est un serveur de langage basé sur le protocole LSP qui s'intègre à votre éditeur pour faciliter la rédaction et la gestion de documents Markdown. Il offre des fonctions d'intelligence telles que la complétion de code, la recherche de références, le renommage et des diagnostics. Le programme prend en charge le Markdown classique ainsi que les liens de style wiki pour la prise de notes.",
+        "benefits": "Améliore l'édition de texte grâce à des outils de navigation de code et des diagnostics de liens intégrés. Fonctionne avec de nombreux éditeurs de texte compatibles LSP.",
+        "install": "Récupérez le fichier binaire autonome depuis la page officielle des versions sur le dépôt GitHub. Installez le fichier exécutable de manière à ce qu'il soit accessible par votre environnement.",
+        "limitations": "Les références et complétions multi-fichiers nécessitent un dépôt de projet initialisé ou un fichier de configuration .marksman.toml."
+      },
+      "ar": {
+        "title": "marksman Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل marksman للسطح المكتب لكتابة ملفات ماركداون مع دعم الذكاء والروابط في محرر النصوص المفضل لديك.",
+        "keyword": "تحميل برنامج marksman",
+        "summary": "marksman هو خادم لغة يعتمد على بروتوكول LSP لتوفير المساعدة في كتابة وصيانة مستندات ماركداون داخل محرر النصوص المفضل لديك. يوفر ميزات ذكية تشمل الإكمال التلقائي، والانتقال إلى التعريف، والبحث عن المراجع، وإعادة التسمية، والتشخيص. كما يدعم الروابط العادية وأسلوب روابط الويكي لتنظيم الملاحظات.",
+        "benefits": "يساعد في إدارة المستندات النصية وتوفير أدوات فحص الروابط التالفة والعناوين المكررة. يتكامل مع خيارات متعددة من محررات النصوص عبر بروتوكول LSP.",
+        "install": "قم بتنزيل الملف الثنائي التنفيذي للبرنامج مباشرة من صفحة الإصدارات الرسمية في مستودع جيت هاب. تأكد من إتاحة الملف الثنائي للاستخدام عبر مسار النظام أو إدماجه في إعدادات المحرر الخاص بك.",
+        "limitations": "تتطلب المراجع والإكمال عبر ملفات متعددة وجود مستودع مشروع مُه تهيأ أو ملف تكوين .marksman.toml في المجلد الجذر."
+      }
+    }
   }
 ]
