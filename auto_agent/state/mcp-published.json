@@ -8698,5 +8698,445 @@
     },
     "owner_avatar": "https://avatars.githubusercontent.com/u/4953590?v=4",
     "metadata_checked": true
+  },
+  {
+    "id": "github-898345892",
+    "slug": "wonderwhy-er-desktopcommandermcp-898345892",
+    "name": "DesktopCommanderMCP",
+    "description": "This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities",
+    "publisher": "wonderwhy-er",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+    "url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/1150639?v=4",
+    "homepage": "https://desktopcommander.app/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-19",
+    "kind": "mcp",
+    "stars": 10649,
+    "score": 4.027349607774757,
+    "copy": {
+      "en": {
+        "title": "DesktopCommanderMCP",
+        "meta_description": "An MCP server for Claude enabling terminal control, file system search, and diff-based file editing capabilities via GitHub.",
+        "summary": "DesktopCommanderMCP is a Model Context Protocol server designed to integrate terminal and file system operations with Claude. It provides specific tools for file searching and diff-based editing within a command-line environment.",
+        "why": "It allows Claude to interact directly with local file systems and execute terminal commands for development tasks. The implementation focuses on diff-based file modifications to maintain precise control over code changes.",
+        "caution": "This tool requires manual configuration of an MCP server and grants Claude significant access to your local file system; ensure you review the source code for security implications before execution."
+      },
+      "fr": {
+        "title": "DesktopCommanderMCP",
+        "meta_description": "Un serveur MCP pour Claude permettant le contrôle du terminal, la recherche de fichiers et l'édition par diff via GitHub.",
+        "summary": "DesktopCommanderMCP est un serveur de protocole de contexte de modèle (MCP) conçu pour intégrer des opérations de terminal et de système de fichiers avec Claude. Il propose des outils spécifiques pour la recherche de fichiers et l'édition basée sur les diffs dans un environnement en ligne de commande.",
+        "why": "Il permet à Claude d'interagir directement avec les systèmes de fichiers locaux et d'exécuter des commandes terminal pour des tâches de développement. L'implémentation se concentre sur des modifications de fichiers basées sur des diffs pour un contrôle précis des changements de code.",
+        "caution": "Cet outil nécessite une configuration manuelle d'un serveur MCP et accorde à Claude un accès étendu à votre système de fichiers local ; examinez le code source pour les implications de sécurité avant toute exécution."
+      },
+      "ar": {
+        "title": "DesktopCommanderMCP",
+        "meta_description": "خادم MCP لـ Claude يتيح التحكم في الجهاز، والبحث في نظام الملفات، وتحرير الملفات عبر diff.",
+        "summary": "يعد DesktopCommanderMCP خادم بروتوكول سياق النموذج (MCP) مصمم لدمج عمليات الجهاز ونظام الملفات مع Claude. يوفر أدوات محددة للبحث في الملفات وإجراء تعديلات تعتمد على diff داخل بيئة سطر الأوامر.",
+        "why": "يسمح لـ Claude بالتفاعل مباشرة مع أنظمة الملفات المحلية وتنفيذ أوامر الجهاز لمهام التطوير. يركز التنفيذ على تعديلات الملفات القائمة على diff للحفاظ على تحكم دقيق في تغييرات الكود.",
+        "caution": "تتطلب هذه الأداة تكويناً يدوياً لخادم MCP وتمنح Claude وصولاً واسعاً إلى نظام ملفاتك المحلي؛ تأكد من مراجعة الكود المصدري للآثار الأمنية قبل التشغيل."
+      }
+    }
+  },
+  {
+    "id": "github-895029087",
+    "slug": "mark3labs-mcp-go-895029087",
+    "name": "mcp-go",
+    "description": "A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.",
+    "publisher": "mark3labs",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/mark3labs/mcp-go",
+    "url": "https://github.com/mark3labs/mcp-go",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/17607124?v=4",
+    "homepage": "http://mcp-go.dev/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-19",
+    "kind": "mcp",
+    "stars": 9293,
+    "score": 3.9682026681428497,
+    "copy": {
+      "en": {
+        "title": "mcp-go",
+        "meta_description": "A Go-based implementation of the Model Context Protocol for integrating LLM applications with external data sources and developer tools.",
+        "summary": "mcp-go is a software library written in the Go programming language that implements the Model Context Protocol. It serves as a technical bridge to connect LLM-based applications with various external data sources and functional tools.",
+        "why": "This project provides developers with a native Go framework for building MCP-compliant servers and clients. It facilitates structured communication between large language models and external systems through a standardized protocol.",
+        "caution": "As a developer-focused library, this requires programming knowledge to implement; users should review the repository for specific system dependencies and licensing terms before integration."
+      },
+      "fr": {
+        "title": "mcp-go",
+        "meta_description": "Une implémentation en Go du protocole MCP pour intégrer des applications LLM avec des sources de données et des outils externes.",
+        "summary": "mcp-go est une bibliothèque logicielle développée en langage Go qui implémente le protocole Model Context Protocol (MCP). Elle sert de passerelle technique pour connecter des applications basées sur des LLM à diverses sources de données et outils externes.",
+        "why": "Ce projet offre aux développeurs un cadre natif en Go pour concevoir des serveurs et des clients conformes au protocole MCP. Il facilite la communication structurée entre les modèles de langage et les systèmes externes via un protocole standardisé.",
+        "caution": "En tant que bibliothèque destinée aux développeurs, son utilisation nécessite des compétences en programmation ; veuillez consulter le dépôt pour connaître les dépendances système et les conditions de licence avant toute intégration."
+      },
+      "ar": {
+        "title": "mcp-go",
+        "meta_description": "تنفيذ بلغة Go لبروتوكول سياق النموذج (MCP) لربط تطبيقات الذكاء الاصطناعي بمصادر البيانات والأدوات الخارجية.",
+        "summary": "تعد mcp-go مكتبة برمجية مكتوبة بلغة Go توفر تنفيذاً لبروتوكول سياق النموذج (MCP). تعمل هذه الأداة كجسر تقني لربط التطبيقات القائمة على النماذج اللغوية الكبيرة بمصادر البيانات والأدوات الخارجية المختلفة.",
+        "why": "يوفر هذا المشروع للمطورين إطار عمل أصلي بلغة Go لبناء خوادم وعملاء متوافقين مع بروتوكول MCP. كما يسهل عملية التواصل المنظم بين النماذج اللغوية والأنظمة الخارجية عبر بروتوكول موحد.",
+        "caution": "بما أن هذه الأداة موجهة للمطورين، فإن استخدامها يتطلب معرفة برمجية؛ يرجى مراجعة المستودع للتحقق من متطلبات النظام وشروط الترخيص قبل البدء في دمجها."
+      }
+    }
+  },
+  {
+    "id": "github-407645904",
+    "slug": "bostrot-wslmanager-407645904",
+    "name": "wslmanager",
+    "description": "GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.",
+    "publisher": "bostrot",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/bostrot/wslmanager",
+    "url": "https://github.com/bostrot/wslmanager",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/7342321?v=4",
+    "homepage": "https://wslmanager.com",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-19",
+    "kind": "mcp",
+    "stars": 4104,
+    "score": 3.6133131614554594,
+    "copy": {
+      "en": {
+        "title": "WSLManager",
+        "meta_description": "Manage Windows Subsystem for Linux distributions and virtual machines with this GUI tool featuring MCP server support and remote SSH capabilities.",
+        "summary": "WSLManager provides a graphical interface for managing Windows Subsystem for Linux distributions and local virtual machines. It aims to simplify configuration and backup tasks without requiring command-line interface flags.",
+        "why": "The tool includes an AI assistant and an MCP server, which may facilitate integration with AI agents. It also supports remote WSL management over SSH connections.",
+        "caution": "As a technical utility hosted on GitHub, ensure you review the repository documentation for specific system requirements and potential security implications of running an MCP server."
+      },
+      "fr": {
+        "title": "WSLManager",
+        "meta_description": "Gérez vos distributions WSL et machines virtuelles avec cette interface graphique incluant un serveur MCP et des fonctions SSH.",
+        "summary": "WSLManager offre une interface graphique pour la gestion des distributions Windows Subsystem for Linux et des machines virtuelles locales. Il permet de configurer et de sauvegarder des environnements sans utiliser de commandes en ligne.",
+        "why": "L'outil intègre un assistant IA et un serveur MCP, facilitant potentiellement l'interaction avec des agents. Il permet également la gestion à distance de WSL via SSH.",
+        "caution": "En tant qu'utilitaire technique hébergé sur GitHub, vérifiez la documentation pour les prérequis système et les implications de sécurité liées à l'exécution d'un serveur MCP."
+      },
+      "ar": {
+        "title": "WSLManager",
+        "meta_description": "إدارة توزيعات نظام ويندوز الفرعي لنظام لينكس والأجهزة الافتراضية عبر واجهة رسومية تدعم خادم MCP والاتصال عن بُعد.",
+        "summary": "يوفر WSLManager واجهة رسومية لإدارة توزيعات نظام ويندوز الفرعي لنظام لينكس والأجهزة الافتراضية المحلية. يهدف البرنامج إلى تبسيط عمليات التكوين والنسخ الاحتياطي دون الحاجة إلى استخدام سطر الأوامر.",
+        "why": "يتضمن الأداة مساعداً ذكياً وخادم MCP، مما قد يسهل التكامل مع وكلاء الذكاء الاصطناعي. كما يدعم البرنامج إدارة توزيعات WSL عن بُعد عبر بروتوكول SSH.",
+        "caution": "باعتباره أداة تقنية مستضافة على GitHub، يرجى مراجعة وثائق المشروع للتأكد من متطلبات النظام وفهم الآثار الأمنية المترتبة على تشغيل خادم MCP على جهازك."
+      }
+    }
+  },
+  {
+    "id": "github-1020454748",
+    "slug": "modelcontextprotocol-php-sdk-1020454748",
+    "name": "php-sdk",
+    "description": "The official PHP SDK for Model Context Protocol servers and clients. Maintained in collaboration with The PHP Foundation.",
+    "publisher": "modelcontextprotocol",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/modelcontextprotocol/php-sdk",
+    "url": "https://github.com/modelcontextprotocol/php-sdk",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/182288589?v=4",
+    "homepage": "https://php.sdk.modelcontextprotocol.io",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-19",
+    "kind": "mcp",
+    "stars": 1700,
+    "score": 3.230704313612569,
+    "copy": {
+      "en": {
+        "title": "php-sdk by modelcontextprotocol",
+        "meta_description": "Access the official PHP SDK for Model Context Protocol. A collaborative project for building MCP servers and clients using PHP.",
+        "summary": "The php-sdk provides a structured framework for developers to implement Model Context Protocol servers and clients in PHP. It is maintained through a collaboration with The PHP Foundation.",
+        "why": "This library offers standardized tools for integrating MCP functionality into PHP-based applications. It serves as an official resource for developers working within the Model Context Protocol ecosystem.",
+        "caution": "This is a developer-focused library requiring manual integration; ensure your environment meets specific PHP version dependencies and review the repository documentation for security implications."
+      },
+      "fr": {
+        "title": "php-sdk par modelcontextprotocol",
+        "meta_description": "Accédez au SDK PHP officiel pour le protocole MCP. Un projet collaboratif pour créer des serveurs et clients MCP avec PHP.",
+        "summary": "Le php-sdk fournit un cadre structuré permettant aux développeurs d'implémenter des serveurs et des clients du protocole MCP en PHP. Ce projet est maintenu en collaboration avec la PHP Foundation.",
+        "why": "Cette bibliothèque propose des outils standardisés pour intégrer les fonctionnalités MCP dans des applications PHP. Elle constitue une ressource officielle pour les développeurs travaillant avec le protocole MCP.",
+        "caution": "Il s'agit d'une bibliothèque destinée aux développeurs nécessitant une intégration manuelle ; vérifiez la compatibilité de votre version de PHP et consultez la documentation pour les aspects de sécurité."
+      },
+      "ar": {
+        "title": "php-sdk من modelcontextprotocol",
+        "meta_description": "احصل على حزمة تطوير البرمجيات PHP الرسمية لبروتوكول MCP. مشروع تعاوني لبناء خوادم وعملاء MCP باستخدام لغة PHP.",
+        "summary": "توفر حزمة php-sdk إطار عمل منظم للمطورين لتنفيذ خوادم وعملاء بروتوكول سياق النموذج (MCP) باستخدام لغة PHP. يتم صيانة هذا المشروع بالتعاون مع مؤسسة PHP.",
+        "why": "تقدم هذه المكتبة أدوات موحدة لدمج وظائف MCP في تطبيقات PHP. وتعد مورداً رسمياً للمطورين الذين يعملون ضمن بيئة بروتوكول سياق النموذج.",
+        "caution": "هذه المكتبة مخصصة للمطورين وتتطلب تكاملاً يدوياً؛ تأكد من توافق إصدار PHP الخاص بك وراجع وثائق المستودع لمعرفة الاعتبارات الأمنية المتعلقة بالتنفيذ."
+      }
+    }
+  },
+  {
+    "id": "github-5116054",
+    "slug": "drhelius-gearboy-5116054",
+    "name": "Gearboy",
+    "description": "Game Boy / Game Boy Color / Super Game Boy emulator and debugger with embedded MCP server for macOS, Windows, Linux, BSD and RetroArch.",
+    "publisher": "drhelius",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/drhelius/Gearboy",
+    "url": "https://github.com/drhelius/Gearboy",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/863613?v=4",
+    "homepage": "https://x.com/drhelius",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-19",
+    "kind": "mcp",
+    "stars": 1247,
+    "score": 3.0962145853464054,
+    "copy": {
+      "en": {
+        "title": "Gearboy",
+        "meta_description": "Gearboy is an open-source Game Boy and Game Boy Color emulator featuring an embedded MCP server for desktop platforms.",
+        "summary": "Gearboy is a multi-platform emulator designed for Game Boy, Game Boy Color, and Super Game Boy titles. It includes an integrated MCP server to facilitate interaction across macOS, Windows, Linux, and BSD systems.",
+        "why": "The software provides a debugger alongside emulation capabilities for developers and enthusiasts. It is compatible with RetroArch, offering flexibility for users managing various retro gaming environments.",
+        "caution": "This software is intended for desktop operating systems; ensure your specific hardware and OS version are supported before installation, and be aware that ROM files are not included."
+      },
+      "fr": {
+        "title": "Gearboy",
+        "meta_description": "Gearboy est un émulateur Game Boy et Game Boy Color open-source avec serveur MCP intégré pour ordinateurs.",
+        "summary": "Gearboy est un émulateur multiplateforme conçu pour les jeux Game Boy, Game Boy Color et Super Game Boy. Il intègre un serveur MCP pour permettre des interactions sur macOS, Windows, Linux et BSD.",
+        "why": "Le logiciel propose des outils de débogage en plus des fonctions d'émulation pour les développeurs. Il est compatible avec RetroArch, offrant une flexibilité pour la gestion d'environnements de jeu rétro.",
+        "caution": "Ce logiciel est destiné aux systèmes d'exploitation de bureau ; vérifiez la compatibilité avec votre matériel avant l'installation et notez que les fichiers ROM ne sont pas fournis."
+      },
+      "ar": {
+        "title": "Gearboy",
+        "meta_description": "Gearboy هو محاكي لأجهزة Game Boy و Game Boy Color مفتوح المصدر مع خادم MCP مدمج لأنظمة سطح المكتب.",
+        "summary": "يعد Gearboy محاكيًا متعدد المنصات مصممًا لألعاب Game Boy و Game Boy Color و Super Game Boy. يتضمن خادم MCP مدمجًا لتسهيل التفاعل عبر أنظمة macOS و Windows و Linux و BSD.",
+        "why": "يوفر البرنامج أدوات تصحيح الأخطاء إلى جانب إمكانيات المحاكاة للمطورين والمتحمسين. كما أنه متوافق مع RetroArch، مما يوفر مرونة للمستخدمين الذين يديرون بيئات ألعاب كلاسيكية متنوعة.",
+        "caution": "هذا البرنامج مخصص لأنظمة تشغيل سطح المكتب؛ تأكد من توافق جهازك ونظام التشغيل قبل التثبيت، واعلم أن ملفات الألعاب (ROMs) غير مضمنة في البرنامج."
+      }
+    }
+  },
+  {
+    "id": "github-1451242298",
+    "slug": "yungsnat-reformed-agent-1451242298",
+    "name": "reformed-agent",
+    "description": "Standalone Rust port of Hermes Agent with a CLI, TUI, MCP and headless gateway. No Python or Node.js runtime required for the core binary.",
+    "publisher": "yungSNAT",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/yungSNAT/reformed-agent",
+    "url": "https://github.com/yungSNAT/reformed-agent",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/333319867?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-19",
+    "kind": "mcp",
+    "stars": 878,
+    "score": 2.9439888750737717,
+    "copy": {
+      "en": {
+        "title": "reformed-agent",
+        "meta_description": "A standalone Rust-based implementation of the Hermes Agent featuring CLI, TUI, and MCP support without external runtime dependencies.",
+        "summary": "reformed-agent is a Rust-based port of the Hermes Agent designed to function as a standalone binary. It provides a CLI, TUI, and MCP gateway without requiring Python or Node.js runtimes.",
+        "why": "The project eliminates the need for heavy language runtimes by utilizing Rust for its core operations. It offers multiple interface options including a terminal user interface and an MCP gateway for integration.",
+        "caution": "As a technical project hosted on GitHub, users must manage their own compilation and environment configuration; verify all system permissions and dependencies before execution."
+      },
+      "fr": {
+        "title": "reformed-agent",
+        "meta_description": "Portage Rust autonome de l'agent Hermes avec CLI, TUI et support MCP, sans dépendances Python ou Node.js.",
+        "summary": "reformed-agent est un portage en Rust de l'agent Hermes conçu pour fonctionner comme un binaire autonome. Il propose une interface CLI, TUI et une passerelle MCP sans nécessiter d'environnements d'exécution Python ou Node.js.",
+        "why": "Ce projet supprime le besoin d'environnements d'exécution lourds en utilisant Rust pour ses opérations principales. Il offre diverses options d'interface, incluant une interface utilisateur en terminal et une passerelle MCP pour l'intégration.",
+        "caution": "En tant que projet technique hébergé sur GitHub, les utilisateurs doivent gérer eux-mêmes la compilation et la configuration ; vérifiez les permissions système et les dépendances avant toute exécution."
+      },
+      "ar": {
+        "title": "reformed-agent",
+        "meta_description": "نسخة Rust مستقلة من وكيل Hermes تدعم CLI وTUI وMCP دون الحاجة إلى بيئات تشغيل Python أو Node.js.",
+        "summary": "يعد reformed-agent نسخة برمجية بلغة Rust من وكيل Hermes، مصممة لتعمل كملف ثنائي مستقل. يوفر البرنامج واجهة سطر أوامر وواجهة مستخدم نصية وبوابة MCP دون الحاجة إلى بيئات تشغيل Python أو Node.js.",
+        "why": "يقلل المشروع من الاعتماد على بيئات التشغيل الثقيلة من خلال استخدام لغة Rust في عملياته الأساسية. كما يوفر خيارات واجهة متعددة بما في ذلك واجهة المستخدم الطرفية وبوابة MCP لتسهيل التكامل.",
+        "caution": "بما أن هذا مشروع تقني مستضاف على GitHub، يجب على المستخدمين إدارة عملية التجميع وإعداد البيئة بأنفسهم؛ تأكد من مراجعة أذونات النظام والتبعيات المطلوبة قبل التشغيل."
+      }
+    }
+  },
+  {
+    "id": "github-663249691",
+    "slug": "pdovhomilja-nextcrm-app-663249691",
+    "name": "nextcrm-app",
+    "description": "The open-source, AI-native CRM you can self-host. CRM, projects, invoicing, documents, email and an MCP server for AI agents. Next.js + PostgreSQL.",
+    "publisher": "pdovhomilja",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/pdovhomilja/nextcrm-app",
+    "url": "https://github.com/pdovhomilja/nextcrm-app",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/41537049?v=4",
+    "homepage": "https://nextcrm.app",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-19",
+    "kind": "mcp",
+    "stars": 758,
+    "score": 2.88024177589548,
+    "copy": {
+      "en": {
+        "title": "NextCRM-App",
+        "meta_description": "Explore NextCRM-App, an open-source, self-hosted CRM built with Next.js and PostgreSQL, featuring integrated MCP server capabilities for AI agents.",
+        "summary": "NextCRM-App is a self-hosted, open-source customer relationship management platform built on Next.js and PostgreSQL. It integrates project management, invoicing, and document handling with an MCP server for AI agent connectivity.",
+        "why": "It provides a centralized, self-hosted environment for managing business operations and data. The inclusion of an MCP server allows for direct integration with AI agents for automated workflows.",
+        "caution": "As a self-hosted project, users must manage their own server infrastructure, database security, and system maintenance. Ensure you review the repository documentation for specific deployment requirements and potential data privacy implications."
+      },
+      "fr": {
+        "title": "NextCRM-App",
+        "meta_description": "Découvrez NextCRM-App, un CRM open-source auto-hébergé utilisant Next.js et PostgreSQL, incluant un serveur MCP pour les agents IA.",
+        "summary": "NextCRM-App est une plateforme de gestion de la relation client open-source et auto-hébergée, développée avec Next.js et PostgreSQL. Elle combine la gestion de projets, la facturation et les documents avec un serveur MCP pour les agents IA.",
+        "why": "Cette solution offre un environnement centralisé et auto-hébergé pour gérer les opérations commerciales. L'intégration d'un serveur MCP permet une interopérabilité directe avec des agents d'intelligence artificielle.",
+        "caution": "En tant que projet auto-hébergé, vous êtes responsable de la gestion de votre infrastructure, de la sécurité des bases de données et de la maintenance. Consultez la documentation du dépôt pour les exigences de déploiement et les risques liés aux données."
+      },
+      "ar": {
+        "title": "NextCRM-App",
+        "meta_description": "اكتشف NextCRM-App، نظام إدارة علاقات عملاء مفتوح المصدر وقابل للاستضافة الذاتية يعتمد على Next.js وPostgreSQL مع دعم خادم MCP.",
+        "summary": "NextCRM-App هو نظام مفتوح المصدر لإدارة علاقات العملاء يعتمد على تقنيات Next.js وPostgreSQL. يوفر أدوات لإدارة المشاريع والفواتير والمستندات مع خادم MCP مدمج لربط وكلاء الذكاء الاصطناعي.",
+        "why": "يوفر النظام بيئة مركزية للاستضافة الذاتية لإدارة العمليات التجارية والبيانات. يتيح خادم MCP المدمج إمكانية الربط المباشر مع وكلاء الذكاء الاصطناعي لأتمتة سير العمل.",
+        "caution": "بما أن هذا المشروع يتطلب استضافة ذاتية، يجب على المستخدمين إدارة البنية التحتية للخادم وأمن قاعدة البيانات بأنفسهم. يرجى مراجعة وثائق المشروع بدقة لفهم متطلبات النشر والآثار المترتبة على خصوصية البيانات."
+      }
+    }
+  },
+  {
+    "id": "github-1296365237",
+    "slug": "iannuttall-seo-1296365237",
+    "name": "seo",
+    "description": "SEO for agent-native teams. Your agent gets your real Search Console, Google Analytics, Bing and crawl data through an MCP server and CLI, so it stops guessing.",
+    "publisher": "iannuttall",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/iannuttall/seo",
+    "url": "https://github.com/iannuttall/seo",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/6681919?v=4",
+    "homepage": "https://seoskill.dev",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-19",
+    "kind": "mcp",
+    "stars": 691,
+    "score": 2.840106094456758,
+    "copy": {
+      "en": {
+        "title": "seo by iannuttall",
+        "meta_description": "Connect your AI agents to Search Console, Google Analytics, and Bing data using this MCP server and CLI tool for data-driven SEO workflows.",
+        "summary": "The seo project provides an MCP server and CLI tool designed to integrate search and analytics data directly into agent-native workflows. It aims to replace speculative AI outputs with actual crawl and performance metrics.",
+        "why": "It allows AI agents to access real-time Search Console and Google Analytics data for more accurate reporting. The tool bridges the gap between raw web performance data and automated agent analysis.",
+        "caution": "This is a technical MCP implementation requiring manual configuration and environment setup; ensure you review all API permissions and data access scopes before connecting your accounts."
+      },
+      "fr": {
+        "title": "seo par iannuttall",
+        "meta_description": "Connectez vos agents IA à Search Console, Google Analytics et Bing via ce serveur MCP et outil CLI pour des analyses SEO basées sur des données réelles.",
+        "summary": "Le projet seo propose un serveur MCP et un outil CLI conçus pour intégrer les données de recherche et d'analyse directement dans les flux de travail des agents. Il vise à remplacer les suppositions de l'IA par des mesures réelles de crawl et de performance.",
+        "why": "Il permet aux agents IA d'accéder aux données réelles de Search Console et de Google Analytics pour des rapports plus précis. L'outil facilite la liaison entre les données de performance web brutes et l'analyse automatisée par les agents.",
+        "caution": "Il s'agit d'une implémentation technique MCP nécessitant une configuration manuelle ; vérifiez attentivement toutes les autorisations d'API et les accès aux données avant de connecter vos comptes."
+      },
+      "ar": {
+        "title": "seo من iannuttall",
+        "meta_description": "اربط وكلاء الذكاء الاصطناعي ببيانات Search Console وGoogle Analytics عبر خادم MCP وأداة CLI لتحسين محركات البحث بناءً على بيانات فعلية.",
+        "summary": "يوفر مشروع seo خادم MCP وأداة سطر أوامر (CLI) مصممة لدمج بيانات البحث والتحليلات مباشرة في سير عمل الوكلاء. يهدف المشروع إلى استبدال التخمينات في الذكاء الاصطناعي بمقاييس أداء وزحف حقيقية.",
+        "why": "يسمح لوكلاء الذكاء الاصطناعي بالوصول إلى بيانات Search Console وGoogle Analytics الفعلية للحصول على تقارير أكثر دقة. تعمل الأداة كجسر بين بيانات أداء الويب الخام والتحليل الآلي للوكلاء.",
+        "caution": "هذا تنفيذ تقني لبروتوكول MCP يتطلب إعداداً يدوياً؛ تأكد من مراجعة جميع أذونات واجهة برمجة التطبيقات ونطاقات الوصول إلى البيانات قبل ربط حساباتك."
+      }
+    }
+  },
+  {
+    "id": "github-1151752366",
+    "slug": "jfarcand-mirroir-mcp-1151752366",
+    "name": "mirroir-mcp",
+    "description": "Let your agent use your real iPhone: errands across your apps, automations, even games. Works from any MCP client through macOS iPhone Mirroring, with nothing installed on the phone.",
+    "publisher": "jfarcand",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/jfarcand/mirroir-mcp",
+    "url": "https://github.com/jfarcand/mirroir-mcp",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/51285?v=4",
+    "homepage": "https://mirroir.dev",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-19",
+    "kind": "mcp",
+    "stars": 595,
+    "score": 2.7752462597402365,
+    "copy": {
+      "en": {
+        "title": "mirroir-mcp",
+        "meta_description": "Connect your MCP client to macOS iPhone Mirroring with mirroir-mcp. Automate tasks and interact with iPhone apps directly from your desktop environment.",
+        "summary": "mirroir-mcp is a bridge that allows Model Context Protocol clients to interact with the macOS iPhone Mirroring feature. It enables agents to perform tasks across iPhone applications without requiring additional software on the mobile device.",
+        "why": "This tool leverages existing macOS system-level mirroring to provide an interface for AI agents. It facilitates automation workflows by connecting desktop-based MCP clients to your connected iPhone.",
+        "caution": "This tool requires macOS iPhone Mirroring to be active and properly configured. Users should be aware that granting an AI agent control over mobile applications may lead to unintended actions or data access."
+      },
+      "fr": {
+        "title": "mirroir-mcp",
+        "meta_description": "Connectez votre client MCP à la recopie d'écran iPhone sur macOS avec mirroir-mcp. Automatisez vos tâches et interagissez avec vos applications iPhone.",
+        "summary": "mirroir-mcp est une passerelle permettant aux clients du protocole MCP d'interagir avec la fonctionnalité de recopie d'écran iPhone de macOS. Il permet aux agents d'effectuer des tâches sur les applications iPhone sans installation logicielle sur le téléphone.",
+        "why": "Cet outil exploite la fonctionnalité système de macOS pour offrir une interface aux agents IA. Il facilite les flux d'automatisation en reliant les clients MCP de bureau à votre iPhone connecté.",
+        "caution": "Cet outil nécessite que la recopie d'écran iPhone soit active et correctement configurée sur macOS. Accorder à un agent IA le contrôle de vos applications mobiles peut entraîner des actions imprévues ou un accès non souhaité à vos données."
+      },
+      "ar": {
+        "title": "mirroir-mcp",
+        "meta_description": "قم بربط عميل MCP الخاص بك بخاصية انعكاس شاشة iPhone على نظام macOS باستخدام mirroir-mcp. أتمتة المهام والتفاعل مع تطبيقات iPhone مباشرة.",
+        "summary": "يعد mirroir-mcp جسراً يتيح لعملاء بروتوكول MCP التفاعل مع ميزة انعكاس شاشة iPhone في نظام macOS. يتيح هذا الأداة للوكلاء تنفيذ المهام عبر تطبيقات iPhone دون الحاجة إلى تثبيت أي برامج إضافية على الهاتف.",
+        "why": "تستفيد هذه الأداة من ميزة الانعكاس المدمجة في نظام macOS لتوفير واجهة لوكلاء الذكاء الاصطناعي. وهي تسهل سير عمل الأتمتة من خلال ربط عملاء MCP على سطح المكتب بجهاز iPhone المتصل.",
+        "caution": "تتطلب هذه الأداة تفعيل ميزة انعكاس شاشة iPhone وإعدادها بشكل صحيح على نظام macOS. يجب على المستخدمين الحذر من أن منح وكيل الذكاء الاصطناعي تحكماً في تطبيقات الهاتف قد يؤدي إلى إجراءات غير مقصودة أو وصول غير مصرح به للبيانات."
+      }
+    }
+  },
+  {
+    "id": "github-949456378",
+    "slug": "1mcp-app-agent-949456378",
+    "name": "agent",
+    "description": "A unified Model Context Protocol server implementation that aggregates multiple MCP servers into one.",
+    "publisher": "1mcp-app",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/1mcp-app/agent",
+    "url": "https://github.com/1mcp-app/agent",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/202214283?v=4",
+    "homepage": "https://docs.1mcp.app",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-19",
+    "kind": "mcp",
+    "stars": 549,
+    "score": 2.7403626894942437,
+    "copy": {
+      "en": {
+        "title": "agent by 1mcp-app",
+        "meta_description": "Explore agent, a Model Context Protocol server implementation designed to aggregate multiple MCP servers into a single unified interface.",
+        "summary": "The agent project provides a technical implementation for aggregating various Model Context Protocol (MCP) servers. It is designed to function as a unified bridge for users managing multiple protocol connections.",
+        "why": "This tool simplifies the management of multiple MCP servers by consolidating them into one centralized implementation. It is intended for developers and power users looking to streamline their protocol integration workflows.",
+        "caution": "As this is a GitHub-hosted project, users must manually configure and manage the environment; be aware of potential security risks when connecting multiple external servers."
+      },
+      "fr": {
+        "title": "agent par 1mcp-app",
+        "meta_description": "Découvrez agent, une implémentation de serveur Model Context Protocol conçue pour agréger plusieurs serveurs MCP en une interface unifiée.",
+        "summary": "Le projet agent propose une implémentation technique permettant d'agréger divers serveurs du protocole MCP. Il est conçu pour servir de passerelle unifiée pour les utilisateurs gérant plusieurs connexions au protocole.",
+        "why": "Cet outil facilite la gestion de multiples serveurs MCP en les regroupant au sein d'une seule implémentation centralisée. Il est destiné aux développeurs et aux utilisateurs avancés souhaitant rationaliser leurs flux d'intégration.",
+        "caution": "S'agissant d'un projet hébergé sur GitHub, les utilisateurs doivent configurer et gérer l'environnement manuellement ; soyez conscient des risques de sécurité lors de la connexion de serveurs externes."
+      },
+      "ar": {
+        "title": "agent من 1mcp-app",
+        "meta_description": "اكتشف agent، وهو تطبيق لخادم بروتوكول سياق النموذج (MCP) مصمم لدمج خوادم MCP متعددة في واجهة واحدة موحدة.",
+        "summary": "يوفر مشروع agent تنفيذاً تقنياً لتجميع خوادم بروتوكول سياق النموذج (MCP) المختلفة. تم تصميمه ليعمل كجسر موحد للمستخدمين الذين يديرون اتصالات بروتوكول متعددة.",
+        "why": "تعمل هذه الأداة على تبسيط إدارة خوادم MCP المتعددة من خلال دمجها في تنفيذ مركزي واحد. وهي مخصصة للمطورين والمستخدمين المتقدمين الذين يتطلعون إلى تبسيط سير عمل تكامل البروتوكول الخاص بهم.",
+        "caution": "بما أن هذا المشروع مستضاف على GitHub، يجب على المستخدمين إعداد البيئة وإدارتها يدوياً؛ يرجى الانتباه للمخاطر الأمنية المحتملة عند ربط خوادم خارجية متعددة."
+      }
+    }
   }
 ]
