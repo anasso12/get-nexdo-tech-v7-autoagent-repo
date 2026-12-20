@@ -2017,7 +2017,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/me/proton/Authenticator/d6efce76cbf8cefa3ff359667e86e511/icons/128x128/me.proton.Authenticator.png",
-      "source_readme": "End-to-end encrypted 2FA code manager by Proton Proton Authenticator is a free and open-source two-factor authentication (2FA) app from Proton,\n      the company behind Proton Mail and Proton VPN. Features include: End-to-end encrypted 2FA code storage and sync across devices Automatic backup of your 2FA codes to your Proton account Supports TOTP (time-based one-time passwords) Works offline -- generates codes without an internet connection Import tokens from other authenticator apps Compatible with any website or service that supports 2FA A free Proton account is required to use the sync and backup features. The app can also be used\n      as a standalone TOTP generator without an account."
+      "source_readme": "End-to-end encrypted 2FA code manager by Proton Proton Authenticator is a free and open-source two-factor authentication (2FA) app from Proton,\n      the company behind Proton Mail and Proton VPN. Features include: End-to-end encrypted 2FA code storage and sync across devices Automatic backup of your 2FA codes to your Proton account Supports TOTP (time-based one-time passwords) Works offline -- generates codes without an internet connection Import tokens from other authenticator apps Compatible with any website or service that supports 2FA A free Proton account is required to use the sync and backup features. The app can also be used\n      as a standalone TOTP generator without an account.",
+      "copy": {
+        "en": {
+          "title": "Proton Authenticator Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Proton Authenticator securely for desktop via Flathub. Manage end-to-end encrypted 2FA codes, offline TOTP generation, and account backups.",
+          "keyword": "Proton Authenticator desktop",
+          "summary": "Proton Authenticator is a free and open-source two-factor authentication code manager licensed under GPL-3.0-only. It provides end-to-end encrypted storage and synchronization of TOTP credentials across devices, functioning both as a standalone offline utility and a connected vault.",
+          "benefits": "Users can generate time-based one-time passwords offline and seamlessly import existing tokens from alternative authenticator applications. Automatic backups and cross-device sync are supported when connected to a Proton account.",
+          "install": "Acquire the software package from the verified Flathub repository catalog. Complete the setup using the available Flatpak application asset.",
+          "limitations": "A free Proton account is strictly required to utilize the automatic backup and cross-device synchronization features."
+        },
+        "fr": {
+          "title": "Proton Authenticator Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez Proton Authenticator pour bureau via Flathub. Gérez vos codes 2FA chiffrés de bout en bout, la génération TOTP et les sauvegardes.",
+          "keyword": "Proton Authenticator bureau",
+          "summary": "Proton Authenticator est un gestionnaire de codes d'authentification à deux facteurs gratuit et open-source sous licence GPL-3.0-only. Il offre un stockage chiffré de bout en bout et une synchronisation des identifiants TOTP, fonctionnant de manière autonome hors ligne ou connectée.",
+          "benefits": "L'application génère des mots de passe à usage unique basés sur le temps hors ligne et permet d'importer des jetons d'autres services. Les sauvegardes automatiques s'effectuent via un compte Proton.",
+          "install": "Obtenez le paquet logiciel depuis le catalogue du dépôt officiel Flathub. Installez l'application en utilisant l'assistant Flatpak disponible.",
+          "limitations": "Un compte Proton gratuit est indispensable pour activer la synchronisation et les sauvegardes automatiques des codes."
+        },
+        "ar": {
+          "title": "تنزيل Proton Authenticator ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Proton Authenticator بلطف لأجهزة سطح المكتب عبر Flathub. إدارة رموز المصادقة الثنائية المشفرة وتوليد كلمة المرور المؤقتة.",
+          "keyword": "Proton Authenticator سطح المكتب",
+          "summary": "برنامج Proton Authenticator هو مدير رموز مصادقة ثنائية مجاني ومفتوح المصدر مرخص برخصة GPL-3.0-only. يوفر تخزينًا مشفرًا من البداية إلى النهاية ومزامنة لبيانات اعتماد المصادقة الثنائية عبر الأجهزة، ويعمل كأداة مستقلة بدون إنترنت أو كخزنة متصلة.",
+          "benefits": "يمكن للمستخدمين توليد كلمات مرور مؤقتة تعتمد على الوقت بدون اتصال بالإنترنت واستيراد الرموز الحالية بسهولة. تدعم التطبيقات النسخ الاحتياطي والمزامنة عند ربطها بحساب Proton.",
+          "install": "احصل على الحزمة البرمجية من مستودع Flathub الموثوق. أكمل التثبيت باستخدام أصل تطبيق Flatpak المتاح.",
+          "limitations": "يُتطلب وجود حساب Proton مجاني بشكل صارم للاستفادة من ميزات المزامنة والنسخ الاحتياطي التلقائي للرموز."
+        }
+      }
     },
     {
       "id": "net.nymtech.NymVPN",
@@ -2233,7 +2262,8 @@
     "arianna",
     "inkwell",
     "airdash",
-    "beekeeper-studio"
+    "beekeeper-studio",
+    "proton-authenticator"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2325,7 +2355,8 @@
     "inkwell": 1,
     "netwatch": 1,
     "airdash": 1,
-    "beekeeper-studio": 1
+    "beekeeper-studio": 1,
+    "proton-authenticator": 1
   },
   "target_per_category": 10,
   "available_by_category": {
