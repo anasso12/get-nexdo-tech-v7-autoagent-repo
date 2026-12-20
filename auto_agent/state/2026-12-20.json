@@ -1961,7 +1961,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/io/beekeeperstudio/Studio/9e8d7faa427a3a8d8964c071bee763e5/icons/128x128/io.beekeeperstudio.Studio.png",
-      "source_readme": "The SQL Editor and Database Manager Of Your Dreams A modern, easy to use, and good looking SQL client for MySQL, Postgres, SQLite, SQL\n            Server, and more. Connect Through Firewalls: Encrypt your connection with SSL, or tunnel through\n                SSH. Save a connection password and Beekeeper Studio will encrypt it. SQL Auto Completion: Our built-in editor provides syntax highlighting and\n                auto-complete suggestions for your tables so you can work quickly and easily. Open Lots of Tabs: Open dozens of tabs so you can work quickly without having to\n                switch windows. Table DDL and data views get their own tabs too! Save SQL Queries For Later: Easily save and organize commonly used queries so\n                you can use them again and again across all your connections. Edit Table Data: Fast and simple table editing with the ability to stage\n                changes. Create Tables Without Writing SQL: Beekeeper's SQL table creator lets you\n                create, edit, and delete table columns in just a few clicks. Need to change a\n                table, or add indexes and relations? No problem, Beekeeper Studio has you\n                covered. Export Data: Export a table to CSV, JSON, JSONL, or SQL with just a few clicks.\n                Optionally apply filters to export only the data you need."
+      "source_readme": "The SQL Editor and Database Manager Of Your Dreams A modern, easy to use, and good looking SQL client for MySQL, Postgres, SQLite, SQL\n            Server, and more. Connect Through Firewalls: Encrypt your connection with SSL, or tunnel through\n                SSH. Save a connection password and Beekeeper Studio will encrypt it. SQL Auto Completion: Our built-in editor provides syntax highlighting and\n                auto-complete suggestions for your tables so you can work quickly and easily. Open Lots of Tabs: Open dozens of tabs so you can work quickly without having to\n                switch windows. Table DDL and data views get their own tabs too! Save SQL Queries For Later: Easily save and organize commonly used queries so\n                you can use them again and again across all your connections. Edit Table Data: Fast and simple table editing with the ability to stage\n                changes. Create Tables Without Writing SQL: Beekeeper's SQL table creator lets you\n                create, edit, and delete table columns in just a few clicks. Need to change a\n                table, or add indexes and relations? No problem, Beekeeper Studio has you\n                covered. Export Data: Export a table to CSV, JSON, JSONL, or SQL with just a few clicks.\n                Optionally apply filters to export only the data you need.",
+      "copy": {
+        "en": {
+          "title": "Beekeeper Studio Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Beekeeper Studio, a SQL editor and database manager for MySQL, Postgres, and SQLite. Review security, features, and official install steps.",
+          "keyword": "Beekeeper Studio desktop",
+          "summary": "Beekeeper Studio is a modern SQL editor and database manager compatible with MySQL, Postgres, SQLite, and SQL Server. It provides tools for connecting through firewalls via SSL or SSH, executing queries with auto-completion, and managing table data. Users can also export datasets to formats like CSV, JSON, and SQL.",
+          "benefits": "Enables multi-tab workflows and query saving across multiple database connections. Includes a visual table creator and encrypted password storage.",
+          "install": "Download the Flatpak application package from Flathub at https://flathub.org/apps/io.beekeeperstudio.Studio. Follow your desktop environment prompts to complete the installation.",
+          "limitations": "Specific device compatibility details, exact system requirements, and recent release version numbers are not provided in the source."
+        },
+        "fr": {
+          "title": "Télécharger Beekeeper Studio et Guide | NEXDO",
+          "meta_description": "Téléchargez Beekeeper Studio, un éditeur SQL et gestionnaire de bases de données pour MySQL, Postgres et SQLite. Consultez les étapes d'installation.",
+          "keyword": "Beekeeper Studio bureau",
+          "summary": "Beekeeper Studio est un client SQL moderne et gestionnaire de bases de données pour MySQL, Postgres, SQLite et SQL Server. Il permet de se connecter via SSH ou SSL, de gérer des tables et d'exécuter des requêtes avec autocomplétion. Les données peuvent être exportées facilement vers des formats tels que CSV, JSON ou SQL.",
+          "benefits": "Permet de travailler avec de nombreux onglets ouverts et de sauvegarder des requêtes fréquemment utilisées. Offre un créateur de tables visuel sans écriture de code SQL.",
+          "install": "Téléchargez le paquet d'application Flatpak depuis le catalogue officiel sur https://flathub.org/apps/io.beekeeperstudio.Studio. Procédez à l'installation en suivant les instructions de votre système.",
+          "limitations": "Les détails sur la compatibilité matérielle exacte et les numéros de version récents ne sont pas spécifiés dans la source."
+        },
+        "ar": {
+          "title": "تنزيل Beekeeper Studio ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Beekeeper Studio، وهو محرر SQL ومدير قواعد بيانات لـ MySQL وPostgres وSQLite. اطلع على خطوات التثبيت والميزات الرسمية.",
+          "keyword": "Beekeeper Studio سطح المكتب",
+          "summary": "Beekeeper Studio هو محرر SQL حديث ومدير قواعد بيانات يدعم أنظمة MySQL وPostgres وSQLite وSQL Server. يتيح الاتصال عبر الجدران النارية باستخدام SSL أو SSH وتوفير إكمال تلقائي للاستعلامات. يتضمن أيضا أدوات لتعديل البيانات وتصديرها إلى تنسيقات CSV أو JSON أو SQL.",
+          "benefits": "يسهل العمل عبر علامات تبويب متعددة وحفظ الاستعلامات الشائعة للاستخدام المتكرر. يوفر منشئ جدول مرئي وتشفير لكلمات المرور المحفوظة.",
+          "install": "قم بتنزيل حزمة تطبيق Flatpak من الموقع الرسمي على الرابط https://flathub.org/apps/io.beekeeperstudio.Studio. اتبع الخطوات الخاصة ببيئة سطح المكتب لديك لإتمام التثبيت.",
+          "limitations": "تفاصيل التوافق مع الأجهزة ومتطلبات النظام الدقيقة غير متوفرة في المصدر."
+        }
+      }
     },
     {
       "id": "me.proton.Authenticator",
@@ -2203,7 +2232,8 @@
     "microsoft-onenote-install",
     "arianna",
     "inkwell",
-    "airdash"
+    "airdash",
+    "beekeeper-studio"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2294,7 +2324,8 @@
     "focuser": 1,
     "inkwell": 1,
     "netwatch": 1,
-    "airdash": 1
+    "airdash": 1,
+    "beekeeper-studio": 1
   },
   "target_per_category": 10,
   "available_by_category": {
