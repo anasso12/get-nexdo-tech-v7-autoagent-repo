@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139211,
+      "stars": 139213,
       "last_release": "2026-12-17T22:51:58Z",
       "last_push": "2026-12-19T21:33:26Z",
       "license": "Apache-2.0",
@@ -1152,7 +1152,7 @@
       "description": "Mail and calendar for Linux, macOS and Windows. Gmail and IMAP accounts, Google Calendar, contacts, OpenPGP and S/MIME. GTK4 and libadwaita, written in Rust.",
       "stars": 651,
       "last_release": "2026-12-05T00:36:02Z",
-      "last_push": "2026-12-20T01:05:25Z",
+      "last_push": "2026-12-20T01:23:06Z",
       "license": "GPL-3.0",
       "assets": [
         "penguin-mail-1.1.1-1.x86_64.rpm",
@@ -1193,7 +1193,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20337,
+      "stars": 20338,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-19T22:35:21Z",
       "license": "GPL-3.0",
@@ -1216,7 +1216,7 @@
         "windows-app"
       ],
       "category": "Utilities",
-      "score": 54.199,
+      "score": 54.2,
       "trends": [],
       "selected_date": "2026-12-20",
       "discovery_source": "GitHub",
@@ -1227,7 +1227,7 @@
       "slug": "alvin9999-sub",
       "name": "alvin9999-sub",
       "description": "仍然可用！科学上网，公益节点(Alvin9999/dongtai-sub)，小而精合集。🪜v2ray，clash，codex，chatgpt，gemini，claude，grok，x，twitter，youtube，油管，discord，google，yandex，tor，github，代理，节点，梯子，翻墙，fanqiang",
-      "stars": 359,
+      "stars": 360,
       "last_release": "2026-12-08T03:52:37Z",
       "last_push": "2026-12-19T23:44:53Z",
       "license": "MIT",
@@ -1263,7 +1263,7 @@
         "vpn"
       ],
       "category": "Security",
-      "score": 53.461,
+      "score": 53.476,
       "trends": [],
       "selected_date": "2026-12-20",
       "discovery_source": "GitHub",
@@ -1835,6 +1835,41 @@
           "limitations": "الإصدارات غير موقعة بشهدات معتمدة من Apple أو Windows، مما يتطلب إجراءات أمان يدوية عند التشغيل الأول. الروابط الداخلية بين الملاحظات لا يتم تحديثها تلقائياً عند نقل الملفات داخل المجلد."
         }
       }
+    },
+    {
+      "id": "matthart1983/netwatch",
+      "slug": "netwatch",
+      "name": "netwatch",
+      "description": "Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.",
+      "stars": 4624,
+      "last_release": "2026-12-05T22:46:29Z",
+      "last_push": "2026-12-19T20:05:15Z",
+      "license": "MIT",
+      "assets": [
+        "netwatch-1.0.2-1.aarch64.rpm",
+        "netwatch-1.0.2-1.x86_64.rpm",
+        "netwatch_1.0.2-1_amd64.deb",
+        "netwatch_1.0.2-1_arm64.deb"
+      ],
+      "repo_url": "https://github.com/matthart1983/netwatch",
+      "release_url": "https://github.com/matthart1983/netwatch/releases/tag/v1.0.2",
+      "topics": [
+        "cli",
+        "diagnostics",
+        "network-analysis",
+        "network-monitoring",
+        "packet-capture",
+        "ratatui",
+        "rust",
+        "terminal",
+        "tui"
+      ],
+      "category": "Developer",
+      "score": 63.63,
+      "trends": [],
+      "selected_date": "2026-12-20",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -1884,7 +1919,8 @@
     "repoprompt-ce": "No verified app logo in publisher README or repository",
     "wnr": "No verified app logo in publisher README or repository",
     "mindolph": "No verified app logo in publisher README or repository",
-    "borg-calendar": "No verified app logo in publisher README or repository"
+    "borg-calendar": "No verified app logo in publisher README or repository",
+    "netwatch": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -1931,7 +1967,8 @@
     "mindolph": 1,
     "borg-calendar": 1,
     "focuser": 1,
-    "inkwell": 1
+    "inkwell": 1,
+    "netwatch": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -1939,6 +1976,6 @@
     "Productivity": 10,
     "Creative": 8,
     "Utilities": 7,
-    "Developer": 10
+    "Developer": 11
   }
 }
