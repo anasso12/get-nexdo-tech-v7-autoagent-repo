@@ -53203,5 +53203,73 @@
         "limitations": "المثبتات الليلية مخصصة حصرياً لأغراض الاختبار وقد تحتوي على ميزات غير مستقرة. الإصدارات النهائية المحددة وقائمة توافق الأجهزة غير متوفرة في الأدلة المقدمة."
       }
     }
+  },
+  {
+    "id": "coros-hq/inkwell",
+    "slug": "inkwell",
+    "name": "inkwell",
+    "description": "A local-first markdown note app for macOS, Windows and Linux. Plain .md files, no account, kanban, calendar and canvas, and Claude over MCP.",
+    "stars": 170,
+    "last_release": "2026-12-20T00:47:22Z",
+    "last_push": "2026-12-20T00:33:11Z",
+    "license": "MIT",
+    "assets": [
+      "inkwell-3.5.2-1.x86_64.rpm",
+      "inkwell_3.5.2_amd64.AppImage",
+      "inkwell_3.5.2_amd64.deb",
+      "inkwell_3.5.2_universal.dmg",
+      "inkwell_3.5.2_x64-setup.exe",
+      "inkwell_3.5.2_x64_en-US.msi"
+    ],
+    "repo_url": "https://github.com/coros-hq/inkwell",
+    "release_url": "https://github.com/coros-hq/inkwell/releases/tag/v3.5.2",
+    "topics": [
+      "dekstop-app",
+      "kanban",
+      "knowledge-base",
+      "local-first",
+      "markdown",
+      "mcp",
+      "note-taking",
+      "notes",
+      "open-source",
+      "typescript"
+    ],
+    "category": "Productivity",
+    "score": 62.965,
+    "trends": [],
+    "selected_date": "2026-12-20",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/coros-hq/inkwell/main/src/assets/inkwell-icon.svg",
+    "copy": {
+      "en": {
+        "title": "inkwell Download & Desktop Guide | NEXDO",
+        "meta_description": "Download inkwell for macOS, Windows, and Linux. Manage local-first markdown notes, kanban boards, calendars, and integrate with Claude over MCP.",
+        "keyword": "inkwell markdown note app",
+        "summary": "inkwell is a local-first markdown note application designed for macOS, Windows, and Linux that stores information in plain .md files within user-owned vault folders. It operates entirely offline without requiring an account, and features built-in kanban boards, calendars, and canvases that can be enabled in settings. Additionally, the software supports integration with Claude Desktop through Model Context Protocol (MCP) for reading and writing notes.",
+        "benefits": "Users retain complete ownership of their local plain text files and can utilize built-in themes alongside a custom theme editor. The application functions offline and provides integrated organizational tools like kanbans and calendars without needing a mandatory cloud account.",
+        "install": "Obtain the appropriate installation package from the official GitHub releases page for your operating system. Follow platform-specific prompts to bypass unsigned application warnings during initial startup.",
+        "limitations": "Builds are not signed with official Apple or Windows certificates, which requires manual security workarounds on first launch. Internal note links using double brackets are not automatically rewritten when files are moved within the vault."
+      },
+      "fr": {
+        "title": "Télécharger inkwell et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez inkwell pour macOS, Windows et Linux. Gérez des notes markdown locales, des tableaux kanban, des calendriers et intégrez Claude via MCP.",
+        "keyword": "inkwell application de notes markdown",
+        "summary": "inkwell est une application de notes markdown locale pour macOS, Windows et Linux qui stocke les données dans des fichiers .md ordinaires au sein d'un dossier de coffre-fort personnel. Elle fonctionne hors ligne sans nécessiter de compte et intègre des tableaux kanban, un calendrier ainsi qu'un espace de dessin. Le logiciel permet également une intégration avec Claude Desktop via le protocole MCP pour manipuler les notes et les événements.",
+        "benefits": "Les utilisateurs gardent le contrôle total de leurs fichiers texte locaux et profitent de thèmes intégrés avec un éditeur dédié. L'application fonctionne sans connexion Internet et intègre des outils d'organisation pratiques tels que des tableaux kanban et un calendrier.",
+        "install": "Téléchargez le fichier d'installation correspondant à votre système d'exploitation depuis la page officielle des versions GitHub. Suivez les instructions spécifiques pour contourner les avertissements de sécurité du système lors du premier lancement.",
+        "limitations": "Les versions ne sont pas signées avec un certificat officiel Apple ou Windows, ce qui nécessite des manipulations manuelles pour autoriser le premier démarrage. Les liens internes entre notes ne se mettent pas à jour automatiquement lorsque les fichiers sont déplacés."
+      },
+      "ar": {
+        "title": "تنزيل inkwell ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل inkwell لنظام التشغيل macOS وWindows وLinux. إدارة ملاحظات تخزين محلية، لوحات كانبان، وتقويمات، والتكامل مع Claude عبر MCP.",
+        "keyword": "تطبيق ملاحظات inkwell",
+        "summary": "تطبيق inkwell هو تطبيق ملاحظات تخزين محلي لملفات مردن (Markdown) لأنظمة macOS وWindows وLinux، ويحفظ البيانات في ملفات نصية عادية ضمن مجلد خاص بالمستخدم. يعمل البرنامج دون اتصال بالإنترنت ولا يتطلب إنشاء حساب، ويحتوي على لوحات كانبان وتقويم ولوحة رسم مدمجة. كما يدعم التطبيق التكامل مع Claude Desktop عبر بروتوكول السياق (MCP) لقراءة وكتابة الملاحظات وإدارة المهام.",
+        "benefits": "يحتفظ المستخدمون بالملكية الكاملة لملفاتهم النصية المحلية مع توفر سمات مدمجة ومحرر مخصص للسمات. يعمل التطبيق بدون اتصال بالإنترنت ويوفر أدوات تنظيمية مدمجة مثل لوحات الكانبان والتقويم دون الحاجة لحساب سحابي إجباري.",
+        "install": "احصل على حزمة التثبيت المناسبة لنظام تشغيلك من صفحة الإصدارات الرسمية على جيثب. اتبع الخطوات الخاصة بالنظام لتجاوز تحذيرات الأمان الخاصة بالتطبيقات غير الموقعة عند التشغيل الأول.",
+        "limitations": "الإصدارات غير موقعة بشهدات معتمدة من Apple أو Windows، مما يتطلب إجراءات أمان يدوية عند التشغيل الأول. الروابط الداخلية بين الملاحظات لا يتم تحديثها تلقائياً عند نقل الملفات داخل المجلد."
+      }
+    }
   }
 ]

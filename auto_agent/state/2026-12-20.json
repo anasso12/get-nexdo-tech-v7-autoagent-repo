@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139206,
+      "stars": 139209,
       "last_release": "2026-12-17T22:51:58Z",
       "last_push": "2026-12-19T21:33:26Z",
       "license": "Apache-2.0",
@@ -78,30 +78,41 @@
       "default_branch": "master"
     },
     {
-      "id": "fun.vnote.app.VNote",
+      "id": "vnotex/vnote",
       "slug": "vnote",
-      "name": "VNote",
-      "description": "A pleasant note-taking platform",
-      "stars": 0,
-      "last_release": "",
-      "last_push": "",
-      "license": "LGPL-3.0-only",
+      "name": "vnote",
+      "description": "A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, AsciiDoc, Typst, rich text, and plain text.",
+      "stars": 13111,
+      "last_release": "2026-12-17T06:15:59Z",
+      "last_push": "2026-12-19T18:53:13Z",
+      "license": "LGPL-3.0",
       "assets": [
-        "Flatpak application"
+        "VNote-4.19.0-linux-arm64.AppImage",
+        "VNote-4.19.0-linux-x64.AppImage",
+        "VNote-4.19.0-mac-universal-macos12.dmg",
+        "VNote-4.19.0-mac-universal.dmg"
       ],
-      "repo_url": "https://flathub.org/apps/fun.vnote.app.VNote",
-      "release_url": "https://flathub.org/apps/fun.vnote.app.VNote",
+      "repo_url": "https://github.com/vnotex/vnote",
+      "release_url": "https://github.com/vnotex/vnote/releases/tag/v4.19.0",
       "topics": [
-        "Utility"
+        "asciidoc",
+        "editor",
+        "markdown",
+        "mathjax",
+        "mindmap",
+        "note-taking",
+        "rich-text-editor",
+        "todo-app",
+        "typora-alternative",
+        "typst",
+        "vim"
       ],
       "category": "Productivity",
-      "score": 54,
+      "score": 85.512,
       "trends": [],
       "selected_date": "2026-12-20",
-      "source_type": "flathub",
-      "discovery_source": "Flathub",
-      "logo_url": "https://dl.flathub.org/media/fun/vnote/app.VNote/2db9023351af7574b5ef84bab9527d44/icons/128x128/fun.vnote.app.VNote.png",
-      "source_readme": "A pleasant note-taking platform Simple notes management All plain text, no database Self-contained notebooks, infinite levels of folders, plain notes Tags and attachments Explore and edit external files Your data belongs to you All files on your local disk One notebook is exactly one directory Work from anywhere seamlessly via third-party service of your choice Concentrate on your notes In-place preview or side-by-side live preview Focus on your note in both read and edit mode Pleasant Markdown experience Minimized gap between read and write of Markdown Syntax highlights and in-place preview Effective images management Interactive outline UML diagrams, flowcharts, and math formulas Highly customizable interface Themes and styles Shortcuts and behaviors By programmers, for programmers Vi mode and Vi-like navigation Line number in editor Multiple tabs Window splits Fuzzy search and jump Versatile shortcuts"
+      "discovery_source": "GitHub Productivity",
+      "default_branch": "master"
     },
     {
       "id": "rclone/rclone",
@@ -462,7 +473,7 @@
       "description": "A friendly OpenTelemetry desktop app for traces, metrics, and logs, built for humans and coding agents.",
       "stars": 1392,
       "last_release": "2026-12-19T22:02:01Z",
-      "last_push": "2026-12-20T00:31:11Z",
+      "last_push": "2026-12-20T00:58:19Z",
       "license": "Apache-2.0",
       "assets": [
         "OTel-Desktop-Viewer-0.10.1-linux-arm64.AppImage",
@@ -866,7 +877,7 @@
       "slug": "tinta",
       "name": "tinta",
       "description": "Fast, lightweight markdown viewer & reader for Windows. Native C++ with Direct2D — <5MB binary, <100ms startup, no Electron. 10 themes, TOC, search, edit mode.",
-      "stars": 526,
+      "stars": 527,
       "last_release": "2026-12-17T15:25:24Z",
       "last_push": "2026-12-17T14:40:15Z",
       "license": "MIT",
@@ -894,7 +905,7 @@
         "windows-app"
       ],
       "category": "Creative",
-      "score": 66.352,
+      "score": 66.362,
       "trends": [],
       "selected_date": "2026-12-20",
       "discovery_source": "GitHub",
@@ -925,7 +936,7 @@
         "zorin-os"
       ],
       "category": "Utilities",
-      "score": 65.554,
+      "score": 64.354,
       "trends": [],
       "selected_date": "2026-12-20",
       "discovery_source": "GitHub",
@@ -1394,7 +1405,7 @@
         "wpf-application"
       ],
       "category": "Creative",
-      "score": 47.369,
+      "score": 46.169,
       "trends": [],
       "selected_date": "2026-12-20",
       "discovery_source": "GitHub",
@@ -1512,7 +1523,7 @@
       "description": "Community edition of RepoPrompt: a native macOS context engineering app for AI coding agents, with an MCP CLI.",
       "stars": 1011,
       "last_release": "2026-11-21T02:35:07Z",
-      "last_push": "2026-12-20T00:02:11Z",
+      "last_push": "2026-12-20T00:50:44Z",
       "license": "Apache-2.0",
       "assets": [
         "RepoPrompt-1.10.0-44.pkg"
@@ -1756,6 +1767,74 @@
           "limitations": "يتطلب إعداد قوائم الحظر والجداول الزمنية يدوياً. لم يتم ذكر أي قيود تقنية إضافية أو متطلبات تشغيل محددة في المصدر."
         }
       }
+    },
+    {
+      "id": "coros-hq/inkwell",
+      "slug": "inkwell",
+      "name": "inkwell",
+      "description": "A local-first markdown note app for macOS, Windows and Linux. Plain .md files, no account, kanban, calendar and canvas, and Claude over MCP.",
+      "stars": 170,
+      "last_release": "2026-12-20T00:47:22Z",
+      "last_push": "2026-12-20T00:33:11Z",
+      "license": "MIT",
+      "assets": [
+        "inkwell-3.5.2-1.x86_64.rpm",
+        "inkwell_3.5.2_amd64.AppImage",
+        "inkwell_3.5.2_amd64.deb",
+        "inkwell_3.5.2_universal.dmg",
+        "inkwell_3.5.2_x64-setup.exe",
+        "inkwell_3.5.2_x64_en-US.msi"
+      ],
+      "repo_url": "https://github.com/coros-hq/inkwell",
+      "release_url": "https://github.com/coros-hq/inkwell/releases/tag/v3.5.2",
+      "topics": [
+        "dekstop-app",
+        "kanban",
+        "knowledge-base",
+        "local-first",
+        "markdown",
+        "mcp",
+        "note-taking",
+        "notes",
+        "open-source",
+        "typescript"
+      ],
+      "category": "Productivity",
+      "score": 62.965,
+      "trends": [],
+      "selected_date": "2026-12-20",
+      "discovery_source": "GitHub Productivity",
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/coros-hq/inkwell/main/src/assets/inkwell-icon.svg",
+      "copy": {
+        "en": {
+          "title": "inkwell Download & Desktop Guide | NEXDO",
+          "meta_description": "Download inkwell for macOS, Windows, and Linux. Manage local-first markdown notes, kanban boards, calendars, and integrate with Claude over MCP.",
+          "keyword": "inkwell markdown note app",
+          "summary": "inkwell is a local-first markdown note application designed for macOS, Windows, and Linux that stores information in plain .md files within user-owned vault folders. It operates entirely offline without requiring an account, and features built-in kanban boards, calendars, and canvases that can be enabled in settings. Additionally, the software supports integration with Claude Desktop through Model Context Protocol (MCP) for reading and writing notes.",
+          "benefits": "Users retain complete ownership of their local plain text files and can utilize built-in themes alongside a custom theme editor. The application functions offline and provides integrated organizational tools like kanbans and calendars without needing a mandatory cloud account.",
+          "install": "Obtain the appropriate installation package from the official GitHub releases page for your operating system. Follow platform-specific prompts to bypass unsigned application warnings during initial startup.",
+          "limitations": "Builds are not signed with official Apple or Windows certificates, which requires manual security workarounds on first launch. Internal note links using double brackets are not automatically rewritten when files are moved within the vault."
+        },
+        "fr": {
+          "title": "Télécharger inkwell et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez inkwell pour macOS, Windows et Linux. Gérez des notes markdown locales, des tableaux kanban, des calendriers et intégrez Claude via MCP.",
+          "keyword": "inkwell application de notes markdown",
+          "summary": "inkwell est une application de notes markdown locale pour macOS, Windows et Linux qui stocke les données dans des fichiers .md ordinaires au sein d'un dossier de coffre-fort personnel. Elle fonctionne hors ligne sans nécessiter de compte et intègre des tableaux kanban, un calendrier ainsi qu'un espace de dessin. Le logiciel permet également une intégration avec Claude Desktop via le protocole MCP pour manipuler les notes et les événements.",
+          "benefits": "Les utilisateurs gardent le contrôle total de leurs fichiers texte locaux et profitent de thèmes intégrés avec un éditeur dédié. L'application fonctionne sans connexion Internet et intègre des outils d'organisation pratiques tels que des tableaux kanban et un calendrier.",
+          "install": "Téléchargez le fichier d'installation correspondant à votre système d'exploitation depuis la page officielle des versions GitHub. Suivez les instructions spécifiques pour contourner les avertissements de sécurité du système lors du premier lancement.",
+          "limitations": "Les versions ne sont pas signées avec un certificat officiel Apple ou Windows, ce qui nécessite des manipulations manuelles pour autoriser le premier démarrage. Les liens internes entre notes ne se mettent pas à jour automatiquement lorsque les fichiers sont déplacés."
+        },
+        "ar": {
+          "title": "تنزيل inkwell ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل inkwell لنظام التشغيل macOS وWindows وLinux. إدارة ملاحظات تخزين محلية، لوحات كانبان، وتقويمات، والتكامل مع Claude عبر MCP.",
+          "keyword": "تطبيق ملاحظات inkwell",
+          "summary": "تطبيق inkwell هو تطبيق ملاحظات تخزين محلي لملفات مردن (Markdown) لأنظمة macOS وWindows وLinux، ويحفظ البيانات في ملفات نصية عادية ضمن مجلد خاص بالمستخدم. يعمل البرنامج دون اتصال بالإنترنت ولا يتطلب إنشاء حساب، ويحتوي على لوحات كانبان وتقويم ولوحة رسم مدمجة. كما يدعم التطبيق التكامل مع Claude Desktop عبر بروتوكول السياق (MCP) لقراءة وكتابة الملاحظات وإدارة المهام.",
+          "benefits": "يحتفظ المستخدمون بالملكية الكاملة لملفاتهم النصية المحلية مع توفر سمات مدمجة ومحرر مخصص للسمات. يعمل التطبيق بدون اتصال بالإنترنت ويوفر أدوات تنظيمية مدمجة مثل لوحات الكانبان والتقويم دون الحاجة لحساب سحابي إجباري.",
+          "install": "احصل على حزمة التثبيت المناسبة لنظام تشغيلك من صفحة الإصدارات الرسمية على جيثب. اتبع الخطوات الخاصة بالنظام لتجاوز تحذيرات الأمان الخاصة بالتطبيقات غير الموقعة عند التشغيل الأول.",
+          "limitations": "الإصدارات غير موقعة بشهدات معتمدة من Apple أو Windows، مما يتطلب إجراءات أمان يدوية عند التشغيل الأول. الروابط الداخلية بين الملاحظات لا يتم تحديثها تلقائياً عند نقل الملفات داخل المجلد."
+        }
+      }
     }
   ],
   "published": [
@@ -1763,7 +1842,8 @@
     "lastwave-desktop",
     "focuser",
     "microsoft-onenote-install",
-    "arianna"
+    "arianna",
+    "inkwell"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1850,12 +1930,13 @@
     "wnr": 1,
     "mindolph": 1,
     "borg-calendar": 1,
-    "focuser": 1
+    "focuser": 1,
+    "inkwell": 1
   },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 10,
-    "Productivity": 9,
+    "Productivity": 10,
     "Creative": 8,
     "Utilities": 7,
     "Developer": 10
