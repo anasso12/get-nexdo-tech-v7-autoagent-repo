@@ -53858,5 +53858,60 @@
         "limitations": "يتطلب وجود بيئة تشغيل جافا واتصالاً مستمراً بخادم Exchange أو Office 365."
       }
     }
+  },
+  {
+    "id": "com.darhon.syncbackup",
+    "slug": "syncbackup",
+    "name": "syncBackup",
+    "description": "Backup and mirror your drives",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/com.darhon.syncbackup",
+    "release_url": "https://flathub.org/apps/com.darhon.syncbackup",
+    "topics": [
+      "Utility"
+    ],
+    "category": "Utilities",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-20",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/com/darhon/syncbackup/648d77101a19764931eac9946955845c/icons/128x128/com.darhon.syncbackup.png",
+    "source_readme": "Backup and mirror your drives It takes advantage of the delta-transfer algorithm, which reduces the amount of data sent over the network by sending only the differences between the source files and the existing files in the destination. Create custom profiles and save each configuration independently. Simple control of source and destination rules, register directories or files to be skipped, access remote location using SSH protocol and more.",
+    "copy": {
+      "en": {
+        "title": "syncBackup Download & Desktop Guide | NEXDO",
+        "meta_description": "Download syncBackup for desktop. Back up and mirror drives using delta-transfer and SSH. Get the GPL-3.0 licensed utility from Flathub.",
+        "keyword": "syncBackup desktop",
+        "summary": "syncBackup is a utility designed to back up and mirror your drives efficiently. It utilizes a delta-transfer algorithm to minimize network data transfer by sending only file differences. Users can configure custom profiles, manage source and destination rules, skip specific files, and access remote locations via SSH.",
+        "benefits": "Reduces network data usage by transmitting only file differences. Allows independent configuration and saving of custom backup profiles.",
+        "install": "Obtain the Flatpak application from the official Flathub repository. Install the package using your system's standard Flatpak installation method.",
+        "limitations": "Remote access requires proper SSH configuration. Specific device compatibility details are not provided by the publisher."
+      },
+      "fr": {
+        "title": "syncBackup Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez syncBackup pour bureau. Sauvegardez et miroirs de disques avec delta-transfer et SSH. Logiciel GPL-3.0 depuis Flathub.",
+        "keyword": "syncBackup bureau",
+        "summary": "syncBackup est un utilitaire conçu pour sauvegarder et mettre en miroir vos disques. Il exploite un algorithme de transfert delta pour réduire les données réseau en n'envoyant que les différences. Vous pouvez créer des profils personnalisés, gérer les règles de source et de destination, et accéder à des emplacements distants via SSH.",
+        "benefits": "Réduit le trafic réseau en envoyant uniquement les modifications de fichiers. Permet de sauvegarder des configurations de profils personnalisées de manière indépendante.",
+        "install": "Téléchargez l'application Flatpak depuis le catalogue officiel Flathub. Installez le paquet en suivant la procédure standard de votre gestionnaire Flatpak.",
+        "limitations": "L'accès distant nécessite une configuration SSH adéquate. Les détails de compatibilité matérielle ne sont pas fournis."
+      },
+      "ar": {
+        "title": "تحميل syncBackup ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج syncBackup لسطح المكتب. نسخ احتياطي ومزامنة للقرص عبر خوارزمية الدلتا وSSH. ترخيص GPL-3.0 من Flathub.",
+        "keyword": "syncBackup سطح المكتب",
+        "summary": "برنامج syncBackup هو أداة مساعدة مخصصة للنسخ الاحتياطي ومزامنة الأقراص. يستفيد من خوارزمية نقل الدلتا لتقليل البيانات المرسلة عبر الشبكة عبر إرسال الفروق فقط. يتيح إنشاء ملفات تعريف مخصصة وإدارة قواعد المصدر والوجهة واستخدام بروتوكول SSH للمواقع البعيدة.",
+        "benefits": "يقلل حجم بيانات الشبكة المنقولة عبر إرسال الفروق فقط بين الملفات. يتيح حفظ وتكوين ملفات تعريف النسخ الاحتياطي المخصصة بشكل مستقل.",
+        "install": "احصل على تطبيق Flatpak من مستودع Flathub الرسمي. قم بتثبيت الحزمة باستخدام طريقة تثبيت Flatpak القياسية في نظامك.",
+        "limitations": "يتطلب الوصول البعيد إعداد بروتوكول SSH بشكل صحيح. لم توفر الجهة الناشرة تفاصيل محددة حول توافق الأجهزة."
+      }
+    }
   }
 ]
