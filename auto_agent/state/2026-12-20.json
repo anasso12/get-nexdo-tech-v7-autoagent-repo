@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139213,
+      "stars": 139215,
       "last_release": "2026-12-17T22:51:58Z",
-      "last_push": "2026-12-19T21:33:26Z",
+      "last_push": "2026-12-20T01:56:19Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -78,30 +78,41 @@
       "default_branch": "master"
     },
     {
-      "id": "fun.vnote.app.VNote",
+      "id": "vnotex/vnote",
       "slug": "vnote",
-      "name": "VNote",
-      "description": "A pleasant note-taking platform",
-      "stars": 0,
-      "last_release": "",
-      "last_push": "",
-      "license": "LGPL-3.0-only",
+      "name": "vnote",
+      "description": "A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, AsciiDoc, Typst, rich text, and plain text.",
+      "stars": 13111,
+      "last_release": "2026-12-17T06:15:59Z",
+      "last_push": "2026-12-19T18:53:13Z",
+      "license": "LGPL-3.0",
       "assets": [
-        "Flatpak application"
+        "VNote-4.19.0-linux-arm64.AppImage",
+        "VNote-4.19.0-linux-x64.AppImage",
+        "VNote-4.19.0-mac-universal-macos12.dmg",
+        "VNote-4.19.0-mac-universal.dmg"
       ],
-      "repo_url": "https://flathub.org/apps/fun.vnote.app.VNote",
-      "release_url": "https://flathub.org/apps/fun.vnote.app.VNote",
+      "repo_url": "https://github.com/vnotex/vnote",
+      "release_url": "https://github.com/vnotex/vnote/releases/tag/v4.19.0",
       "topics": [
-        "Utility"
+        "asciidoc",
+        "editor",
+        "markdown",
+        "mathjax",
+        "mindmap",
+        "note-taking",
+        "rich-text-editor",
+        "todo-app",
+        "typora-alternative",
+        "typst",
+        "vim"
       ],
       "category": "Productivity",
-      "score": 54,
+      "score": 85.512,
       "trends": [],
       "selected_date": "2026-12-20",
-      "source_type": "flathub",
-      "discovery_source": "Flathub",
-      "logo_url": "https://dl.flathub.org/media/fun/vnote/app.VNote/2db9023351af7574b5ef84bab9527d44/icons/128x128/fun.vnote.app.VNote.png",
-      "source_readme": "A pleasant note-taking platform Simple notes management All plain text, no database Self-contained notebooks, infinite levels of folders, plain notes Tags and attachments Explore and edit external files Your data belongs to you All files on your local disk One notebook is exactly one directory Work from anywhere seamlessly via third-party service of your choice Concentrate on your notes In-place preview or side-by-side live preview Focus on your note in both read and edit mode Pleasant Markdown experience Minimized gap between read and write of Markdown Syntax highlights and in-place preview Effective images management Interactive outline UML diagrams, flowcharts, and math formulas Highly customizable interface Themes and styles Shortcuts and behaviors By programmers, for programmers Vi mode and Vi-like navigation Line number in editor Multiple tabs Window splits Fuzzy search and jump Versatile shortcuts"
+      "discovery_source": "GitHub Productivity",
+      "default_branch": "master"
     },
     {
       "id": "rclone/rclone",
@@ -158,7 +169,7 @@
       "slug": "cli",
       "name": "cli",
       "description": "🧰  A zero trust swiss army knife for working with X509, OAuth, JWT, OATH OTP, etc.",
-      "stars": 4394,
+      "stars": 4395,
       "last_release": "2026-12-16T02:30:19Z",
       "last_push": "2026-12-16T02:10:30Z",
       "license": "Apache-2.0",
@@ -194,7 +205,7 @@
         "x509"
       ],
       "category": "Security",
-      "score": 78.614,
+      "score": 78.616,
       "trends": [],
       "selected_date": "2026-12-20",
       "discovery_source": "GitHub",
@@ -497,7 +508,7 @@
       "slug": "snowair",
       "name": "SnowAir",
       "description": "SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。",
-      "stars": 1580,
+      "stars": 1581,
       "last_release": "2026-12-18T01:31:00Z",
       "last_push": "2026-12-18T12:00:00Z",
       "license": "Apache-2.0",
@@ -527,7 +538,7 @@
         "windows"
       ],
       "category": "Creative",
-      "score": 72.234,
+      "score": 72.237,
       "trends": [],
       "selected_date": "2026-12-20",
       "discovery_source": "GitHub",
@@ -970,7 +981,7 @@
         "vulnerability-scanner"
       ],
       "category": "Security",
-      "score": 64.71,
+      "score": 63.51,
       "trends": [],
       "selected_date": "2026-12-20",
       "discovery_source": "GitHub",
@@ -1034,7 +1045,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 1994,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-19T18:38:37Z",
+      "last_push": "2026-12-20T01:52:55Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -1064,7 +1075,7 @@
         "winit"
       ],
       "category": "Creative",
-      "score": 62.347,
+      "score": 62.297,
       "trends": [],
       "selected_date": "2026-12-20",
       "discovery_source": "GitHub",
@@ -1141,7 +1152,7 @@
       "description": "Mail and calendar for Linux, macOS and Windows. Gmail and IMAP accounts, Google Calendar, contacts, OpenPGP and S/MIME. GTK4 and libadwaita, written in Rust.",
       "stars": 651,
       "last_release": "2026-12-05T00:36:02Z",
-      "last_push": "2026-12-20T01:25:53Z",
+      "last_push": "2026-12-20T01:49:49Z",
       "license": "GPL-3.0",
       "assets": [
         "penguin-mail-1.1.1-1.x86_64.rpm",
@@ -1171,7 +1182,7 @@
         "windows-app"
       ],
       "category": "Productivity",
-      "score": 53.363,
+      "score": 53.413,
       "trends": [],
       "selected_date": "2026-12-20",
       "discovery_source": "GitHub Productivity",
@@ -1182,7 +1193,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20338,
+      "stars": 20339,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-19T22:35:21Z",
       "license": "GPL-3.0",
@@ -1512,7 +1523,7 @@
       "description": "Community edition of RepoPrompt: a native macOS context engineering app for AI coding agents, with an MCP CLI.",
       "stars": 1011,
       "last_release": "2026-11-21T02:35:07Z",
-      "last_push": "2026-12-20T00:50:44Z",
+      "last_push": "2026-12-20T01:49:54Z",
       "license": "Apache-2.0",
       "assets": [
         "RepoPrompt-1.10.0-44.pkg"
