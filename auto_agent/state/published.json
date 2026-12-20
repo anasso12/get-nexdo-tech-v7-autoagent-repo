@@ -52867,5 +52867,79 @@
         "limitations": "يتطلب ضبطاً دقيقاً لملف DLL المخصص وقد يحتاج إلى إعادة تهيئة بعد التحديثات. تم إغلاق المصدر البرمجي للنسخ الأحدث من قبل الناشر بسبب إعادة البيع غير المرخصة."
       }
     }
+  },
+  {
+    "id": "upvpn/upvpn-app",
+    "slug": "upvpn-app",
+    "name": "upvpn-app",
+    "description": "UpVPN is the world's first Serverless VPN. The VPN app is available for macOS, Linux, Windows, tvOS, iOS, and Android. The UpVPN service can also be used with any WireGuard-compatible client through the Web Device feature.",
+    "stars": 436,
+    "last_release": "2026-12-19T20:32:57Z",
+    "last_push": "2026-12-19T20:13:59Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "UpVPN-2.0.0-1.aarch64.rpm",
+      "UpVPN-2.0.0-1.x86_64.rpm",
+      "UpVPN-2.0.0-arm64.pkg",
+      "UpVPN-2.0.0-x86_64.pkg",
+      "UpVPN-arm64-2.0.0.msi",
+      "UpVPN-x64-2.0.0.msi",
+      "UpVPN_2.0.0_amd64.deb",
+      "UpVPN_2.0.0_arm64.deb"
+    ],
+    "repo_url": "https://github.com/upvpn/upvpn-app",
+    "release_url": "https://github.com/upvpn/upvpn-app/releases/tag/v2.0.0",
+    "topics": [
+      "android",
+      "chromeos",
+      "ios",
+      "ipados",
+      "linux",
+      "macos",
+      "raspberrypios",
+      "serverless",
+      "serverless-vpn",
+      "tvos",
+      "upvpn",
+      "vpn",
+      "wireguard",
+      "wireguard-vpn"
+    ],
+    "category": "Security",
+    "score": 67.774,
+    "trends": [],
+    "selected_date": "2026-12-20",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/upvpn/upvpn-app/main/upvpn-assets/icons/Square71x71Logo.png",
+    "copy": {
+      "en": {
+        "title": "upvpn-app Download & Desktop Guide | NEXDO",
+        "meta_description": "Download upvpn-app for desktop. Review open-source serverless WireGuard VPN client setup steps, requirements, and system constraints.",
+        "keyword": "upvpn-app desktop download",
+        "summary": "upvpn-app is a WireGuard VPN client composed of a user interface, command-line interface, and background daemon. It utilizes a serverless computing model that provisions a Linux-based WireGuard server on public cloud providers when connected and deprovisions it upon disconnection. The desktop application is distributed under the GPL-3.0 license.",
+        "benefits": "Automates the provisioning and deprovisioning of cloud-based WireGuard servers dynamically upon connection requests. Integrates a user interface, command-line tool, and background daemon architecture for versatile session control.",
+        "install": "Obtain official installation assets directly from the repository releases page at https://github.com/upvpn-app/upvpn-app/releases or through https://upvpn.app. Proceed to execute the appropriate package format for your desktop environment.",
+        "limitations": "The macOS desktop app implementation does not include the command-line interface component. Relies entirely on external public cloud provisioning behavior which requires network availability and proper configuration."
+      },
+      "fr": {
+        "title": "upvpn-app Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez upvpn-app pour ordinateur. Consultez les étapes d'installation, les exigences et les contraintes de ce client VPN WireGuard.",
+        "keyword": "télécharger upvpn-app bureau",
+        "summary": "upvpn-app est un client VPN WireGuard qui combine une interface utilisateur, une interface en ligne de commande et un démon d'arrière-plan. Il emploie un modèle sans serveur pour provisionner un serveur WireGuard sur des clouds publics lors de la connexion et le déprovisionner à la déconnexion. L'application est sous licence GPL-3.0.",
+        "benefits": "Automatise le provisionnement et le déprovisionnement de serveurs WireGuard cloud à la demande lors des sessions. Intègre une interface graphique, un outil en ligne de commande et un démon de gestion.",
+        "install": "Récupérez les fichiers d'installation officiels depuis la page des versions sur https://github.com/upvpn-app/upvpn-app/releases ou sur https://upvpn.app. Exécutez ensuite le paquet correspondant à votre environnement de bureau.",
+        "limitations": "L'application pour macOS ne comprend pas le composant en ligne de commande. Dépend entièrement du comportement de provisionnement des clouds publics externes."
+      },
+      "ar": {
+        "title": "upvpn-app Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل upvpn-app للسطح المكتب. مراجعة خطوات التثبيت والمتطلبات والقيود الخاصة بعميل شبكة VPN المفتوح المصدر.",
+        "keyword": "تحميل upvpn-app سطح المكتب",
+        "summary": "تطبيق upvpn-app هو عميل شبكة افتراضية خاصة WireGuard يتكون من واجهة مستخدم، واجهة سطر الأوامر، وخدمة خلفية. يستخدم نموذج حوسبة بدون خادم يقوم بتوفير خادم WireGuard على مزودي السحابة العامة عند الاتصال وإلغاء توفيره عند قطع الاتصال. يتم توزيع التطبيق تحت رخصة GPL-3.0.",
+        "benefits": "يقوم بأتمتة عملية توفير وإلغاء توفير خوادم سحابية ديناميكياً بناءً على طلبات الاتصال. يدمج واجهة المستخدم وأداة سطر الأوامر وبنية الخدمات الخلفية للتحكم المرن في الجلسات.",
+        "install": "احصل على حزم التثبيت الرسمية مباشرة من صفحة الإصدارات في https://github.com/upvpn-app/upvpn-app/releases أو عبر https://upvpn.app. ثم قم بتثبيت حزمة النظام الملائمة لبيئة سطح المكتب لديك.",
+        "limitations": "نسخة تطبيق سطح المكتب لنظام ماك أو إس لا تتضمن مكون سطر الأوامر. يعتمد بالكامل على سلوك التوفير السحابي الخارجي وتوفر الشبكة."
+      }
+    }
   }
 ]
