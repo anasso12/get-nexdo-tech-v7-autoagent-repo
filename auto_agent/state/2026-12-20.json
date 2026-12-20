@@ -361,7 +361,37 @@
       "trends": [],
       "selected_date": "2026-12-20",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Clash-Projects/LastWave-Desktop/main/src-tauri/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "LastWave-Desktop Download & Desktop Guide | NEXDO",
+          "meta_description": "Download LastWave-Desktop v3.2.0, a YouTube client built with Rust and Tauri. Read system requirements, desktop use cases, and installation instructions.",
+          "keyword": "LastWave-Desktop download",
+          "summary": "LastWave-Desktop is a YouTube client built using Rust, Tauri v2, and Svelte. It provides community plugin customization, offline listening caches, and native media controls for desktop systems under the GPL-3.0 license.",
+          "benefits": "Enables audio playback with a 15-band parametric equalizer and real-time synchronized lyrics. Supports custom community plugins for tailoring the desktop media interface.",
+          "install": "Download the appropriate installation package for your operating system directly from the official GitHub Releases page. Complete the setup wizard or run the package specific to your desktop platform.",
+          "limitations": "Requires compatible operating system architecture and depends on external platform service availability."
+        },
+        "fr": {
+          "title": "LastWave-Desktop Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez LastWave-Desktop v3.2.0, un client YouTube conçu avec Rust et Tauri. Consultez les instructions d'installation et les usages.",
+          "keyword": "télécharger LastWave-Desktop",
+          "summary": "LastWave-Desktop est un client YouTube développé avec Rust, Tauri v2 et Svelte. Il offre une personnalisation via des plugins communautaires, la lecture audio et des contrôles multimédias natifs sous licence GPL-3.0.",
+          "benefits": "Permet la lecture audio avec un égaliseur paramétrique à 15 bandes et des paroles synchronisées. Offre une personnalisation poussée grâce à des extensions communautaires.",
+          "install": "Téléchargez le paquet d'installation correspondant à votre système d'exploitation depuis la page officielle des versions GitHub. Exécutez le programme d'installation ou le fichier exécutable pour finaliser la configuration.",
+          "limitations": "Nécessite une architecture système compatible et dépend de la disponibilité des services de plateforme externes."
+        },
+        "ar": {
+          "title": "LastWave-Desktop تحميل وتطبيق الديسك톱 | NEXDO",
+          "meta_description": "قم بتنزيل LastWave-Desktop الإصدار 3.2.0، عميل يوتيوب مبني بـ Rust و Tauri. اقرأ متطلبات النظام وخطوات التثبيت الرسمية.",
+          "keyword": "تحميل LastWave-Desktop",
+          "summary": "LastWave-Desktop هو عميل يوتيوب مصمم باستخدام لغة Rust وإطار عمل Tauri v2 و Svelte. يوفر تخصيصاً عبر الإضافات المجتمعية وتشغيل الوسائط لنظام سطح المكتب بموجب ترخيص GPL-3.0.",
+          "benefits": "يتيح تشغيل الصوت مع موازن صوت بارامتري من 15 نطاقاً وكلمات أغاني متزامنة في الوقت الفعلي. يدعم الإضافات المجتمعية المخصصة لتعديل واجهة وسائط سطح المكتب.",
+          "install": "قم بتنزيل حزمة التثبيت المناسبة لنظام التشغيل الخاص بك مباشرة من صفحة الإصدارات الرسمية على GitHub. أكمل معالج الإعداد أو تشغيل الحزمة الخاصة بمنصة سطح المكتب لديك.",
+          "limitations": "يتطلب بنية نظام تشغيل متوافقة ويعتمد على توفر خدمات المنصة الخارجية."
+        }
+      }
     },
     {
       "id": "zzet/gortex",
@@ -1652,7 +1682,8 @@
     }
   ],
   "published": [
-    "upvpn-app"
+    "upvpn-app",
+    "lastwave-desktop"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1662,7 +1693,18 @@
     "espconnect": "No verified app logo in publisher README or repository",
     "vykar": "No verified app logo in publisher README or repository",
     "urbackup-backend": "No verified app logo in publisher README or repository",
-    "snx-rs": "No verified app logo in publisher README or repository"
+    "snx-rs": "No verified app logo in publisher README or repository",
+    "openxplorer": "No verified app logo in publisher README or repository",
+    "0security": "No verified app logo in publisher README or repository",
+    "docker-credential-helpers": "No verified app logo in publisher README or repository",
+    "moonlight-qt": "No verified app logo in publisher README or repository",
+    "alvin9999-sub": "No verified app logo in publisher README or repository",
+    "i2pd": "No verified app logo in publisher README or repository",
+    "imessage-exporter": "No verified app logo in publisher README or repository",
+    "cryptsync": "No verified app logo in publisher README or repository",
+    "codex": "No verified app logo in publisher README or repository",
+    "vnote": "No verified app logo in publisher README or repository",
+    "pdd": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -1673,7 +1715,19 @@
     "vykar": 1,
     "urbackup-backend": 1,
     "snx-rs": 1,
-    "upvpn-app": 1
+    "upvpn-app": 1,
+    "openxplorer": 1,
+    "0security": 1,
+    "docker-credential-helpers": 1,
+    "moonlight-qt": 1,
+    "alvin9999-sub": 1,
+    "i2pd": 1,
+    "imessage-exporter": 1,
+    "cryptsync": 1,
+    "codex": 1,
+    "vnote": 1,
+    "pdd": 1,
+    "lastwave-desktop": 1
   },
   "target_per_category": 10,
   "available_by_category": {
