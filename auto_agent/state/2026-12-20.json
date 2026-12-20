@@ -2142,7 +2142,37 @@
       "trends": [],
       "selected_date": "2026-12-20",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/MonitorControl/MonitorControl/main/.github/Icon-cropped.png",
+      "copy": {
+        "en": {
+          "title": "MonitorControl Download & Desktop Guide | NEXDO",
+          "meta_description": "Download MonitorControl to manage external display brightness and volume on macOS using native Apple keys or menu bar sliders. MIT licensed utility.",
+          "keyword": "MonitorControl macOS",
+          "summary": "MonitorControl is a desktop utility that allows macOS users to adjust external display brightness, volume, and contrast directly from their computer. It displays native macOS OSD overlays and supports standard Apple keyboard keys, custom shortcuts, or menu bar sliders. The software uses multiple protocols such as DDC, Gamma table control, and software dimming to interface with various connected screens.",
+          "benefits": "Supports synchronized brightness control across multiple connected displays and hardware or software combined dimming. Allows full black dimming and adapts to built-in ambient light sensor configurations.",
+          "install": "Go to the official GitHub releases page to download the latest .dmg asset, or install via Homebrew using the cask command. Drag the application file into the Applications folder and configure Accessibility permissions in System Settings if native media key support is desired.",
+          "limitations": "Requires macOS and specific display protocol compatibility, such as DDC support for external hardware adjustments. Accessibility permissions in system privacy settings are required if you intend to use native Apple keyboard media keys."
+        },
+        "fr": {
+          "title": "Télécharger MonitorControl pour macOS | Guide | NEXDO",
+          "meta_description": "Téléchargez MonitorControl pour gérer la luminosité et le volume de vos écrans externes sur macOS avec les touches Apple. Utilitaire sous licence MIT.",
+          "keyword": "MonitorControl macOS",
+          "summary": "MonitorControl est un utilitaire de bureau conçu pour macOS qui permet de contrôler la luminosité, le volume et le contraste des écrans externes. Il intègre les affichages à l'écran natifs de macOS et prend en charge les touches de clavier Apple, les raccourcis personnalisés ou les curseurs de la barre des menus. L'application utilise divers protocoles, dont DDC et le contrôle par table Gamma, pour s'adapter à différents types d'écrans.",
+          "benefits": "Permet une gradation combinée matérielle et logicielle ainsi que la synchronisation de la luminosité entre l'écran intégré et les moniteurs externes. Offre une gradation complète jusqu'au noir et s'intègre discrètement dans l'interface macOS.",
+          "install": "Téléchargez le dernier fichier .dmg depuis la page officielle des versions GitHub ou installez l'application via Homebrew avec la commande cask. Copiez ensuite le fichier dans le dossier Applications et accordez les autorisations d'accessibilité nécessaires dans les réglages système si vous utilisez les touches multimédias.",
+          "limitations": "Nécessite la compatibilité du matériel d'affichage avec les protocoles pris en charge, comme DDC pour les écrans externes. Des autorisations d'accessibilité manuelles dans les réglages système sont indispensables pour l'utilisation des touches du clavier."
+        },
+        "ar": {
+          "title": "تحميل برنامج MonitorControl للسطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل MonitorControl للتحكم في سطوع ومستوى صوت الشاشات الخارجية على نظام ماك باستخدام مفاتيح أبل الأصلية. أداة برمجية مرخصة برخصة MIT.",
+          "keyword": "MonitorControl نظام ماك",
+          "summary": "MonitorControl هي أداة سطح مكتب مصممة لنظام ماك تتيح للمستخدمين التحكم في سطوع الشاشات الخارجية ومستوى الصوت والتباين مباشرة. تعرض الأداة مؤشرات العرض على الشاشة الأصلية لنظام ماك وتدعم مفاتيح لوحة مفاتيح أبل القياسية أو الاختصارات المخصصة أو منزلقات شريط القوائم. تستخدم البرمجية بروتوكولات متعددة مثل DDC والتحكم بجدول جاما للتوافق مع الشاشات المتصلة.",
+          "benefits": "تدعم مزامنة السطوع عبر شاشات متعددة وتوفر خيارات تعتيم متقدمة تجمع بين الأجهزة والبرمجيات للوصول إلى مستويات منخفضة للغاية. تتيح التعتيم الكامل حتى الشاشة السوداء وتعمل بسلاسة مع واجهة نظام ماك.",
+          "install": "انتقل إلى صفحة الإصدارات الرسمية على جيت هب لتنزيل ملف بصيغة dmg الأحدث، أو استخدم أداة التثبيت هوم برو عبر الأمر المخصص. انسخ التطبيق إلى مجلد التطبيقات ومن ثم قم بمنح أذونات الوصول في إعدادات النظام إذا كنت ترغب في استخدام مفاتيح الوسائط لوحة المفاتيح.",
+          "limitations": "يتطلب توافق الأجهزة والشاشات الخارجية مع بروتوكولات التحكم مثل DDC لتعديل السطوع الخارجي. يلزم منح أذونات إمكانية الوصول يدوياً ضمن إعدادات الخصوصية والأمان في النظام لتفعيل استخدام مفاتيح لوحة مفاتيح أبل."
+        }
+      }
     },
     {
       "id": "eu.nokun.MirrorHall",
@@ -2293,7 +2323,8 @@
     "airdash",
     "beekeeper-studio",
     "proton-authenticator",
-    "nymvpn"
+    "nymvpn",
+    "monitorcontrol"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2387,7 +2418,8 @@
     "airdash": 1,
     "beekeeper-studio": 1,
     "proton-authenticator": 1,
-    "nymvpn": 1
+    "nymvpn": 1,
+    "monitorcontrol": 1
   },
   "target_per_category": 10,
   "available_by_category": {
