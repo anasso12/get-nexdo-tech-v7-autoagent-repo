@@ -53802,5 +53802,61 @@
         "limitations": "تعتمد توفر دقة الفيديو المحددة والميزات على مواقع الويب المستهدفة وتوافق محرك yt-dlp الأساسي. يتطلب مساحة تخزين محلية كافية وا اتصالاً مستقراً بالإنترنت لاسترداد الوسائط."
       }
     }
+  },
+  {
+    "id": "org.davmail.DavMail",
+    "slug": "davmail",
+    "name": "DavMail",
+    "description": "Office 365 and Exchange gateway",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-2.0",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/org.davmail.DavMail",
+    "release_url": "https://flathub.org/apps/org.davmail.DavMail",
+    "topics": [
+      "Network",
+      "Email"
+    ],
+    "category": "Productivity",
+    "score": 54,
+    "trends": [],
+    "selected_date": "2026-12-20",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/org/davmail/DavMail.desktop/fc510767e681b0f1f947bea0a9325270/icons/128x128/org.davmail.DavMail.desktop.png",
+    "source_readme": "Office 365 and Exchange gateway Ever wanted to get rid of Outlook? DavMail is a POP/IMAP/SMTP/CalDAV/CardDAV/LDAP Exchange and\n      Office 365 gateway allowing users to use any mail/calendar client (e.g. Thunderbird with Lightning\n      or Apple iCal) with an Exchange server. DavMail now includes an LDAP gateway to Exchange global\n      address book and user personal contacts to allow recipient address completion in the mail compose\n      window and full calendar support with attendee free busy display. The main goal of DavMail is to\n      provide standard compliant protocols in front of proprietary Exchange. This means LDAP for address\n      book search, SMTP to send messages, IMAP to browse messages on the server in any folder, POP to\n      retrieve inbox messages only, CalDAV for calendar support and CardDAV for contact synchronization.\n      Thus, any standard compliant client can be used with Microsoft Exchange and Office 365. DavMail\n      gateway is implemented in java and should run on any platform. Releases are tested on Windows,\n      Linux (Fedora, Debian, Ubuntu, OpenSUSE) and macOS.",
+    "copy": {
+      "en": {
+        "title": "DavMail Download & Desktop Guide | NEXDO",
+        "meta_description": "Download DavMail, an Office 365 and Exchange gateway. Access Exchange via standard IMAP, SMTP, CalDAV, and LDAP clients securely.",
+        "keyword": "DavMail desktop gateway",
+        "summary": "DavMail functions as an Office 365 and Exchange gateway, translating proprietary Microsoft protocols into standard-compliant interfaces like POP, IMAP, SMTP, CalDAV, CardDAV, and LDAP. It enables users to connect alternative mail and calendar clients such as Thunderbird or Apple iCal to Exchange servers. The software is written in Java and bridges standard applications with Microsoft Exchange environments.",
+        "benefits": "Enables the use of standard-compliant email and calendar clients with proprietary Microsoft Exchange systems. Includes an LDAP gateway to support global address book searches and contact synchronization.",
+        "install": "Obtain the application from the official Flathub repository. Install the Flatpak application package to run it on your desktop system.",
+        "limitations": "Requires a running Java environment and depends on continuous connectivity to an Exchange or Office 365 server."
+      },
+      "fr": {
+        "title": "Télécharger DavMail : Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez DavMail, une passerelle Office 365 et Exchange. Utilisez vos clients de messagerie et de calendrier standard avec Exchange.",
+        "keyword": "passerelle DavMail bureau",
+        "summary": "DavMail est une passerelle pour Office 365 et Exchange permettant d'utiliser des clients de messagerie et de calendrier standard, tels que Thunderbird ou Apple iCal, avec un serveur Exchange. Il convertit les protocoles propriétaires en normes ouvertes comme IMAP, SMTP, CalDAV, CardDAV et LDAP. Cette application Java offre une prise en charge complète du carnet d'adresses et des calendriers.",
+        "benefits": "Permet de se passer d'Outlook en connectant des clients compatibles aux serveurs Exchange. Intègre une passerelle LDAP pour la saisie semi-automatique des adresses et la synchronisation des contacts.",
+        "install": "Récupérez l'application depuis le dépôt officiel Flathub. Installez le paquet d'application Flatpak pour l'exécuter sur votre système.",
+        "limitations": "Nécessite un environnement Java fonctionnel et une connectivité active vers le serveur Exchange ou Office 365."
+      },
+      "ar": {
+        "title": "تنزيل تطبيق DavMail ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل DavMail، بوابة Office 365 وExchange. استخدم عملاء البريد والتقويم القياسيين مع خوادم مايكروسوفت.",
+        "keyword": "بوابة سطح المكتب DavMail",
+        "summary": "يعمل DavMail كبوابة لخدمات Office 365 وExchange تتيح للمستخدمين تشغيل أي عميل بريد أو تقويم، مثل Thunderbird أو Apple iCal، مع خادم Exchange. يحول البروتوكولات الاحتكارية إلى بروتوكولات قياسية مثل POP وIMAP وSMTP وCalDAV وCardDAV وLDAP. البرنامج مكتوب بلغة جافا ويهدف إلى توفير توافق معياري للأنظمة.",
+        "benefits": "يمنح القدرة على استخدام تطبيقات البريد الإلكتروني القياسية مع خوادم Exchange. يتضمن بوابة LDAP للبحث في دفتر العناوين العام ومزامنة جهات الاتصال.",
+        "install": "احصل على التطبيق من مستودع Flathub الرسمي. قم بتثبيت حزمة تطبيق Flatpak لتشغيله على جهاز سطح المكتب.",
+        "limitations": "يتطلب وجود بيئة تشغيل جافا واتصالاً مستمراً بخادم Exchange أو Office 365."
+      }
+    }
   }
 ]
