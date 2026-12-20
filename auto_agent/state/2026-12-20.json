@@ -2555,7 +2555,37 @@
       "trends": [],
       "selected_date": "2026-12-20",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/shadijhade/glint/master/crates/glint/installer/logo.svg",
+      "copy": {
+        "en": {
+          "title": "glint Download & Desktop Guide | NEXDO",
+          "meta_description": "Download glint, a native Windows file explorer written in Rust. Read the desktop guide for system requirements, installation, and native features.",
+          "keyword": "glint download windows",
+          "summary": "Glint is a fast, native file explorer designed for Windows 10 and 11 64-bit systems. Written in Rust using GPUI, it offers folder navigation, inline folder sizes, dual panes with tabs, and integrated tools like ripgrep and fd. It features instant search, content searching, file previews, and a folder history time machine.",
+          "benefits": "Opens directories rapidly and computes folder sizes directly within the list view. Provides dual-pane navigation, tab support, and native Windows file operations.",
+          "install": "Download the setup executable from the official GitHub releases page or install via the Microsoft Store, winget, or Scoop. The executable installs for your user account without requiring administrator rights.",
+          "limitations": "Requires a 64-bit Windows 10 or 11 operating system. Instant search and specific advanced capabilities may rely on optional tools listed in the publisher documentation."
+        },
+        "fr": {
+          "title": "glint : Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez glint, un explorateur de fichiers natif Windows en Rust. Consultez le guide pour l'installation, les prérequis et les fonctionnalités.",
+          "keyword": "glint telecharger windows",
+          "summary": "Glint est un explorateur de fichiers natif et rapide pour Windows 10 et 11 en 64 bits, développé en Rust avec GPUI. Il intègre des onglets, un mode double volet, le calcul instantané de la taille des dossiers et des outils comme ripgrep et fd. L'application prend en charge la recherche instantanée, l'analyse du contenu des fichiers et un historique des dossiers.",
+          "benefits": "Affiche rapidement le contenu des répertoires et calcule la taille de chaque dossier directement dans la liste. Offre une navigation à double volet avec des onglets et s'intègre aux fonctions natives de gestion de fichiers de Windows.",
+          "install": "Téléchargez l'installateur depuis la page officielle des versions GitHub ou utilisez le Microsoft Store, winget ou Scoop. L'exécutable s'installe pour votre compte utilisateur sans nécessiter de droits d'administrateur.",
+          "limitations": "Nécessite un système d'exploitation Windows 10 ou 11 en 64 bits. Certaines fonctionnalités avancées peuvent dépendre d'outils optionnels documentés par l'éditeur."
+        },
+        "ar": {
+          "title": "تحميل برنامج glint ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج glint، مستكشف الملفات الأصلي لنظام ويندوز المكتوب بلغة Rust. اقرأ دليل سطح المكتب للمتطلبات وطرق التثبيت.",
+          "keyword": "تحميل برنامج glint ويندوز",
+          "summary": "برنامج glint هو مستكشف ملفات أصلي وسريع لنظام التشغيل ويندوز 10 أو 11 (64 بت)، مكتوب بلغة Rust باستخدام GPUI. يوفر التنقل السريع بين المجلدات، وعرض أحجام المجلدات فورياً، ولوحتين مع علامات تبويب، وأدوات مدمجة مثل ripgrep وfd. يتميز بالبحث الفوري، والبحث داخل محتوى الملفات، والمعاينات، وميزة استرجاع سجل المجلدات.",
+          "benefits": "يفتح المجلدات بسرعة ويحسب أحجامها مباشرة داخل عرض القائمة. يوفر التنقل بلوحتين ودعم علامات التبويب مع الاعتماد على محرك الملفات الأساسي في ويندوز.",
+          "install": "قم بتنزيل ملف التثبيت من صفحة الإصدارات الرسمية على GitHub أو عبر متجر Microsoft Store أو باستخدام أدوات التثبيت winget أو Scoop. يتثبت البرنامج لحساب المستخدم الخاص بك دون الحاجة صلاحيات المسؤول.",
+          "limitations": "يتطلب النظام تشغيل ويندوز 10 أو 11 بنواة 64 بت. تعتمد بعض الميزات المتقدمة على أدوات اختيارية مذكورة في مستندات الناشر."
+        }
+      }
     },
     {
       "id": "HELPMEEADICE/BANDORI-PET-REV",
@@ -2760,7 +2790,8 @@
     "klatexformula",
     "ultimate-media-downloader",
     "davmail",
-    "syncbackup"
+    "syncbackup",
+    "glint"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2861,7 +2892,8 @@
     "klatexformula": 1,
     "ultimate-media-downloader": 1,
     "davmail": 1,
-    "syncbackup": 1
+    "syncbackup": 1,
+    "glint": 1
   },
   "target_per_category": 10,
   "available_by_category": {
