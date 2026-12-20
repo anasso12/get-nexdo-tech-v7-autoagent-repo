@@ -2199,7 +2199,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/eu/nokun/MirrorHall/40168e0e87b8453913232adaa72af044/icons/128x128/eu.nokun.MirrorHall.png",
-      "source_readme": "Use Linux devices as second screens Mirror Hall is an experimental app that aims to turn any Linux device into a\n      second monitor. It is designed on both desktop and mobile devices, and supports both\n      hardware-accelerated and software-based encoding to stream video efficiently. Mirror Hall makes use of a new, experimental GNOME feature to create virtual\n      monitors, and requires UDP traffic to be allowed by the network and firewall.\n      Support for other desktops will be added once a standardized API exists."
+      "source_readme": "Use Linux devices as second screens Mirror Hall is an experimental app that aims to turn any Linux device into a\n      second monitor. It is designed on both desktop and mobile devices, and supports both\n      hardware-accelerated and software-based encoding to stream video efficiently. Mirror Hall makes use of a new, experimental GNOME feature to create virtual\n      monitors, and requires UDP traffic to be allowed by the network and firewall.\n      Support for other desktops will be added once a standardized API exists.",
+      "copy": {
+        "en": {
+          "title": "Mirror Hall Download & Desktop Guide | NEXDO",
+          "meta_description": "Learn how to download Mirror Hall from Flathub. Use Linux devices as second screens with this experimental open-source tool.",
+          "keyword": "Mirror Hall Linux second screen",
+          "summary": "Mirror Hall is an experimental application designed to turn Linux devices into secondary monitors. It supports both software-based and hardware-accelerated video encoding to stream efficiently across devices.",
+          "benefits": "Enables the use of Linux hardware as an extra display. Utilizes efficient streaming methods with hardware or software encoding.",
+          "install": "Obtain the Flatpak application from the official Flathub repository page. Ensure your system supports Flatpak packages to complete the setup.",
+          "limitations": "Requires UDP traffic permitted through your network and firewall. Relies on an experimental GNOME feature and currently lacks support for other desktop environments."
+        },
+        "fr": {
+          "title": "Télécharger Mirror Hall et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Mirror Hall sur Flathub. Utilisez des appareils Linux comme seconds écrans grâce à cette application open-source expérimentale.",
+          "keyword": "Mirror Hall Linux second écran",
+          "summary": "Mirror Hall est une application expérimentale conçue pour transformer des appareils Linux en écrans secondaires. Elle prend en charge l'encodage vidéo matériel et logiciel pour diffuser efficacement.",
+          "benefits": "Permet d'utiliser du matériel Linux comme affichage supplémentaire. Prend en charge le streaming vidéo efficace via encodage adapté.",
+          "install": "Téléchargez l'application Flatpak depuis le catalogue officiel Flathub. Vérifiez que votre système prend en charge les paquets Flatpak.",
+          "limitations": "Nécessite l'autorisation du trafic UDP sur le réseau et le pare-feu. Fonctionnalité GNOME expérimentale sans prise en charge d'autres environnements pour le moment."
+        },
+        "ar": {
+          "title": "تحميل برنامج Mirror Hall ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Mirror Hall من Flathub. استخدم أجهزة لينكس كشاشات ثانية باستخدام هذه الأداة التجريبية مفتوحة المصدر.",
+          "keyword": "Mirror Hall لينكس شاشة ثانية",
+          "summary": "Mirror Hall هو تطبيق تجريبي يهدف إلى تحويل أجهزة لينكس إلى شاشات عرض ثانية. يدعم ترميز الفيديو المدعوم بالعتاد والبرمجيات لبث الفيديو بكفاءة.",
+          "benefits": "يمكن من استخدام أجهزة لينكس كشاشة عرض إضافية. يدعم طرق بث فعالة عبر ترميز الفيديو.",
+          "install": "احصل على تطبيق Flatpak من مستودع Flathub الرسمي. تأكد من إعداد بيئة Flatpak على نظامك لإتمام التثبيت.",
+          "limitations": "يتطلب السماح بمرور حركة مرور UDP عبر الشبكة الجدارية. يعتمد على ميزة تجريبية في GNOME ولا يدعم بيئات سطح المكتب الأخرى حالياً."
+        }
+      }
     },
     {
       "id": "com.opera.opera-gx",
@@ -2324,7 +2353,8 @@
     "beekeeper-studio",
     "proton-authenticator",
     "nymvpn",
-    "monitorcontrol"
+    "monitorcontrol",
+    "mirror-hall"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2419,7 +2449,8 @@
     "beekeeper-studio": 1,
     "proton-authenticator": 1,
     "nymvpn": 1,
-    "monitorcontrol": 1
+    "monitorcontrol": 1,
+    "mirror-hall": 1
   },
   "target_per_category": 10,
   "available_by_category": {
