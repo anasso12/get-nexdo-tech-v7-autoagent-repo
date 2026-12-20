@@ -54054,5 +54054,79 @@
         "limitations": "تتطلب الأداة وجود أدوات ترميز متوافقة مثل Claude Code أو Codex أو Cursor لكي تعمل. قد تتطلب العمليات المستقلة مراجعة يدوية للقرارات الافتراضية المسجلة أثناء التنفيذ."
       }
     }
+  },
+  {
+    "id": "shanggqm/codexU",
+    "slug": "codexu",
+    "name": "codexU",
+    "description": "macOS desktop widget for OpenAI Codex usage, quota tracking, token usage, and today task board",
+    "stars": 358,
+    "last_release": "2026-12-20T19:00:55Z",
+    "last_push": "2026-12-20T19:00:13Z",
+    "license": "MIT",
+    "assets": [
+      "codexU-1.6.0-mac-arm64.dmg",
+      "codexU-1.6.0-mac-x86_64.dmg",
+      "codexU-1.6.0-windows-x86_64-setup.exe",
+      "codexU-1.6.0-windows-x86_64.msi"
+    ],
+    "repo_url": "https://github.com/shanggqm/codexU",
+    "release_url": "https://github.com/shanggqm/codexU/releases/tag/v1.6.0",
+    "topics": [
+      "chatgpt",
+      "codex",
+      "codex-cli",
+      "dashboard",
+      "desktop-widget",
+      "developer-tools",
+      "local-first",
+      "macos",
+      "macos-app",
+      "menu-bar-app",
+      "openai",
+      "openai-codex",
+      "quota-tracker",
+      "rate-limit",
+      "swift",
+      "swiftui",
+      "token-usage",
+      "usage-tracker"
+    ],
+    "category": "Developer",
+    "score": 67.647,
+    "trends": [],
+    "selected_date": "2026-12-20",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/shanggqm/codexU/main/Resources/codexU-icon.png",
+    "copy": {
+      "en": {
+        "title": "codexU Download & Desktop Guide | NEXDO",
+        "meta_description": "Download codexU to track OpenAI Codex, Claude Code, and Google Antigravity quotas, token usage, and tasks locally on macOS and Windows.",
+        "keyword": "codexU desktop widget",
+        "summary": "codexU is a desktop and menu bar application built for macOS and Windows that helps developers track OpenAI Codex, Claude Code, and Google Antigravity usage. It aggregates quota windows, token consumption, inference performance metrics, and today's task board into a unified interface. The software operates locally to evaluate AI workflow statistics without uploading account data or logs to external servers.",
+        "benefits": "Enables cross-runtime monitoring of multiple AI coding assistants from a single menu bar interface. Provides local tracking of token usage, quotas, and inference metrics completely offline for privacy.",
+        "install": "Download the appropriate installer package matching your operating system from the official GitHub releases repository. Run the installer executable or disk image to complete the setup on your local machine.",
+        "limitations": "Some advanced inference performance features and diagnostics are tailored primarily for macOS, while Windows support is provided via a separate package set."
+      },
+      "fr": {
+        "title": "codexU Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez codexU pour suivre les quotas OpenAI Codex, Claude Code et Google Antigravity, l'utilisation des jetons et les tâches sur macOS et Windows.",
+        "keyword": "widget bureau codexU",
+        "summary": "codexU est une application de bureau et de barre des menus conçue pour macOS et Windows qui permet aux développeurs de suivre l'utilisation d'OpenAI Codex, de Claude Code et de Google Antigravity. Elle regroupe les fenêtres de quotas, la consommation de jetons, les performances d'inférence et le tableau des tâches dans une interface unifiée. Le logiciel fonctionne localement pour évaluer les statistiques de flux de travail sans téléverser de données de compte.",
+        "benefits": "Permet la surveillance multi-runtime de plusieurs assistants de code IA depuis une interface unique. Offre un suivi local de l'utilisation des jetons et des quotas entièrement hors ligne pour préserver la confidentialité.",
+        "install": "Téléchargez le programme d'installation correspondant à votre système d'exploitation depuis le dépôt officiel des versions GitHub. Exécutez le fichier d'installation pour terminer la configuration sur votre machine.",
+        "limitations": "Certaines fonctionnalités avancées de diagnostic des performances d'inférence sont principalement conçues pour macOS, tandis que la prise en charge de Windows est assurée par un ensemble de paquets séparé."
+      },
+      "ar": {
+        "title": "تحميل برنامج codexU ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل codexU لتتبع حصص OpenAI Codex و Claude Code و Google Antigravity واستخدام الرموز والمهام محلياً على أنظمة macOS و Windows.",
+        "keyword": "أداة سطح المكتب codexU",
+        "summary": "تطبيق codexU هو برنامج لسطح المكتب وشريط القوائم مصمم لأنظمة macOS و Windows لمساعدة المطورين على تتبع استخدام OpenAI Codex و Claude Code و Google Antigravity. يجمع التطبيق نوافذ الحصص، استهلاك الرموز، مقاييس أداء الاستدلال، ولوحة المهام في واجهة موحدة. يعمل البرنامج محلياً لتقييم إحصاءات العمل دون رفع بيانات الحسابات أو السجلات إلى خوادم خارجية.",
+        "benefits": "يتيح مراقبة متعددة البيئات لمساعدي البرمجة بالذكاء الاصطناعي من شريط القوائم مباشرة. يوفر تتبعاً محلياً لاستهلاك الرموز والحصص دون الاتصال بالإنترنت للحفاظ على الخصوصية.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة لنظام التشغيل الخاص بك من مستفظع الإصدارات الرسمي على GitHub. قم بتشغيل ملف التثبيت لإكمال الإعداد على جهازك المحلي.",
+        "limitations": "بعض ميزات تشخيص أداء الاستدلال المتقدمة مخصصة أساساً لنظام macOS، بينما يتم توفير دعم Windows عبر مجموعة حزم منفصلة."
+      }
+    }
   }
 ]
