@@ -1905,7 +1905,37 @@
       "trends": [],
       "selected_date": "2026-12-20",
       "discovery_source": "Homebrew Casks",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/simonbengtsson/airdash/main/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png",
+      "copy": {
+        "en": {
+          "title": "airdash Download & Desktop Guide | NEXDO",
+          "meta_description": "Learn how to get airdash for desktop. Review file sharing features, MIT license details, and official download instructions from verified repositories.",
+          "keyword": "airdash desktop",
+          "summary": "airdash is a cross-platform file sharing utility built with Flutter and WebRTC designed to send files between devices. It utilizes direct device-to-device transfers with full encryption and supports sending items across different networks without local proximity constraints. The software is released under the MIT license and utilizes Firebase for signaling.",
+          "benefits": "Enables sending files of any size without local network limitations. Utilizes direct encrypted transfers to maintain user privacy.",
+          "install": "Download the macOS installer directly from the official GitHub release assets or repository. Alternative builds can be accessed via official app distribution stores.",
+          "limitations": "Requires a Firebase project setup with specific authentication and Firestore configurations if self-hosting the backend. Actual transfer performance depends on available network connections and STUN/TURN server configurations."
+        },
+        "fr": {
+          "title": "airdash Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Obtenez airdash sur votre bureau. Consultez les fonctionnalités de partage de fichiers, la licence MIT et les instructions de téléchargement officielles.",
+          "keyword": "airdash bureau",
+          "summary": "airdash est un utilitaire de partage de fichiers multiplateforme développé avec Flutter et WebRTC permettant d'envoyer des données entre divers appareils. Il prend en charge les transferts directs chiffrés sur le Web sans nécessiter de proximité réseau locale. Le projet est distribué sous licence MIT avec un code source ouvert sur GitHub.",
+          "benefits": "Permet l'envoi de fichiers de toute taille indépendamment de la proximité du réseau local. Assure la confidentialité grâce au chiffrement direct des transferts.",
+          "install": "Téléchargez le fichier d'installation macOS directement depuis les ressources de la version officielle sur GitHub. D'autres canaux de distribution officiels sont également répertoriés par l'éditeur.",
+          "limitations": "Nécessite la configuration d'un projet Firebase et de règles Firestore pour l'auto-hébergement du serveur de signalisation. Les performances dépendent de la connectivité réseau disponible."
+        },
+        "ar": {
+          "title": "تحميل برنامج airdash ودليل سطح المكتب | NEXDO",
+          "meta_description": "تعرف على كيفية الحصول على تطبيق airdash لمشاركة الملفات. اطلع على الميزات وتفاصيل ترخيص MIT خطوات التنزيل الرسمية المعتمدة.",
+          "keyword": "airdash سطح المكتب",
+          "summary": "برنامج airdash هو أداة لمشاركة الملفات عبر مختلف المنصات باستخدام تقنية Flutter و WebRTC لإرسال الملفات بين الأجهزة من أي مكان. يعتمد النظام على نقل الملفات مباشرة بين الأجهزة مع التشفير الكامل دون الحاجة إلى التواجد على نفس الشبكة المحلية. البرنامج مرخص بموجب رخصة MIT ومتاح عبر المستودع الرسمي.",
+          "benefits": "يدعم إرسال الملفات بأي حجم دون الحاجة للاتصال بنفس الشبكة المحلية. يوفر خصوصية عالية عبر تشفير عمليات النقل مباشرة بين الأجهزة.",
+          "install": "قم بتنزيل حزمة تثبيت ماك أو إس مباشرة من إصدارات قيثب الرسمية المتاحة. يمكن الوصول إلى قنوات التوزيع الرسمية الأخرى عبر المتاجر المدعومة.",
+          "limitations": "يتطلب إعداد مشروع فايربيس وقواعد بيانات مختصة في حال استضافة الخلفية ذاتياً. تعتمد سرعة النقل على جودة الاتصال بالإنترنت وخوادم الوساطة المستخدمة."
+        }
+      }
     },
     {
       "id": "io.beekeeperstudio.Studio",
@@ -2172,7 +2202,8 @@
     "focuser",
     "microsoft-onenote-install",
     "arianna",
-    "inkwell"
+    "inkwell",
+    "airdash"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2262,7 +2293,8 @@
     "borg-calendar": 1,
     "focuser": 1,
     "inkwell": 1,
-    "netwatch": 1
+    "netwatch": 1,
+    "airdash": 1
   },
   "target_per_category": 10,
   "available_by_category": {
