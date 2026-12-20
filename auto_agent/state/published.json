@@ -53449,5 +53449,60 @@
         "limitations": "يُتطلب وجود حساب Proton مجاني بشكل صارم للاستفادة من ميزات المزامنة والنسخ الاحتياطي التلقائي للرموز."
       }
     }
+  },
+  {
+    "id": "net.nymtech.NymVPN",
+    "slug": "nymvpn",
+    "name": "NymVPN",
+    "description": "Decentralized, no-logs Swiss dVPN",
+    "stars": 0,
+    "last_release": "",
+    "last_push": "",
+    "license": "GPL-3.0-only",
+    "assets": [
+      "Flatpak application"
+    ],
+    "repo_url": "https://flathub.org/apps/net.nymtech.NymVPN",
+    "release_url": "https://flathub.org/apps/net.nymtech.NymVPN",
+    "topics": [
+      "Network"
+    ],
+    "category": "Security",
+    "score": 68,
+    "trends": [],
+    "selected_date": "2026-12-20",
+    "source_type": "flathub",
+    "discovery_source": "Flathub",
+    "logo_url": "https://dl.flathub.org/media/net/nymtech/NymVPN/24185d727d8e7ae7b4d076306ce2c4e0/icons/128x128/net.nymtech.NymVPN.png",
+    "source_readme": "Decentralized, no-logs Swiss dVPN NymVPN is a decentralized VPN powered by the Noise Generating Mixnet. It protects not just your\n      traffic but your metadata: the patterns of who you talk to, when, and from where. No single server\n      sees who you are and what you do, so there are no meaningful traffic logs to keep or hand over. Two modes, one app: dVPN mode : 2-hop WireGuard (AmneziaWG) for fast streaming and browsing on a decentralized\n        network. Mixnet mode : 5-hop routing through the Noise Generating Mixnet, a more private successor\n        to Tor, with cover traffic to defeat traffic analysis. Ideal for crypto, email, and messaging. What you get: Anonymous accounts: no email, no name Pay with crypto or cash; zero-knowledge credentials delink your payment from your VPN use Anti-censorship technology: beat VPN blocking with QUIC, AmneziaWG, and more Swiss jurisdiction, outside the 14 Eyes Fully open source, independently audited 70+ countries, with entry and exit server selection Kill switch, custom DNS, split tunneling, and an ad and tracker blocker powered by Brave NOTE: This package provides the client application only. The VPN also needs the daemon, nym-vpnd , installed and running: deb package (set up the Nym deb repository first): nym-vpnd AUR packages: nym-vpnd and nym-vpnd-bin For more details, see https://nym.com/en/download/linux",
+    "copy": {
+      "en": {
+        "title": "NymVPN Download & Desktop Guide | NEXDO",
+        "meta_description": "Download NymVPN as a Flatpak application for Linux. Review decentralized no-logs features, dVPN and Mixnet modes, installation steps, and system constraints.",
+        "keyword": "NymVPN Linux download",
+        "summary": "NymVPN is a decentralized, no-logs Swiss dVPN distributed as a Flatpak application for Linux environments. It offers two operational modes: a 2-hop WireGuard dVPN mode for fast streaming, and a 5-hop Mixnet mode designed to protect metadata against traffic analysis. The software operates under Swiss jurisdiction and is fully open source under the GPL-3.0-only license.",
+        "benefits": "Provides anonymous accounts without requiring an email address or real name, alongside anti-censorship technologies like QUIC and AmneziaWG. Includes advanced privacy options such as a kill switch, custom DNS, split tunneling, and an integrated tracker blocker.",
+        "install": "Obtain the Flatpak application package directly from Flathub using your desktop package manager or command line. Ensure that the required nym-vpnd daemon is installed and running on your system via deb or AUR packages as detailed in the official documentation.",
+        "limitations": "This package provides the client application only, meaning the separate nym-vpnd daemon must be configured and running for proper functionality."
+      },
+      "fr": {
+        "title": "Télécharger NymVPN : Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez NymVPN en tant qu'application Flatpak pour Linux. Consultez les fonctions décentralisées sans journal, les modes dXPN et les contraintes.",
+        "keyword": "NymVPN Linux télécharger",
+        "summary": "NymVPN est un dVPN suisse décentralisé et sans journal, distribué sous forme d'application Flatpak pour les environnements Linux. Il propose deux modes de fonctionnement : un mode dVPN WireGuard à 2 sauts pour le streaming et un mode Mixnet à 5 sauts pour protéger les métadonnées contre l'analyse du trafic. Le logiciel fonctionne sous juridiction suisse et est entièrement open source sous licence GPL-3.0-only.",
+        "benefits": "Fournit des comptes anonymes sans nécessiter d'adresse e-mail ou de nom réel, ainsi que des technologies anti-censure comme QUIC et AmneziaWG. Comprend des options de confidentialité avancées telles qu'un coupe-circuit, un DNS personnalisé, un tunneling fractionné et un bloqueur de traqueurs intégré.",
+        "install": "Obtenez le paquet d'application Flatpak directement depuis Flathub à l'aide de votre gestionnaire de paquets de bureau ou de la ligne de commande. Assurez-vous que le démon nym-vpnd requis est installé et en cours d'exécution sur votre système via les paquets deb ou AUR.",
+        "limitations": "Ce paquet fournit uniquement l'application cliente, ce qui signifie que le démon nym-vpnd séparé doit être configuré et actif pour assurer un fonctionnement correct."
+      },
+      "ar": {
+        "title": "تحميل برنامج NymVPN للデスكتوب | NEXDO",
+        "meta_description": "قم بتنزيل NymVPN كaplikation Flatpak لنظام Linux. استعرض ميزات شبكة VPN اللامركزية الخالية من السجلات، ومواصفات التثبيت، والقيود.",
+        "keyword": "تحميل NymVPN لنظام Linux",
+        "summary": "برنامج NymVPN هو شبكة افتراضية لامركزية وسويسرية لا تحتفظ بالجلات، يتم توزيعها كحزمة Flatpak لأنظمة Linux. يقدم وضعين للتشغيل هما وضع dVPN عبر بروتوكول WireGuard بخطوتين للبث السريع، ووضع Mixnet بخمس خطوات لحماية البيانات الوصفية من تحليل حركة المرور. يعمل البرنامج تحت الولاية القضائية السويسرية وهو مفتوح المصدر بالكامل بموجب ترخيص GPL-3.0-only.",
+        "benefits": "يوفر حسابات مجهولة الهوية دون الحاجة إلى بريد إلكتروني أو اسم حقيقي، إلى جانب تقنيات مكافحة الرقابة مثل QUIC وAmneziaWG. يتضمن خيارات خصوصية متقدمة مثل مفتاح الإيقاف التلقائي، ونظام أسماء النطاقات المخصص، والانقسام النفقي، وأداة حظر التتبع المدمجة.",
+        "install": "احصل على حزمة تطبيق Flatpak مباشرة من منصة Flathub باستخدام مدير الحزم الخاص بسطح المكتب أو سطر الأوامر. تأكد من تثبيت وتشغيل برنامج الخلفية (daemon) المسمى nym-vpnd على نظامك عبر حزم deb أو AUR كما هو موضح في الوثائق الرسمية.",
+        "limitations": "توفر هذه الحزمة تطبيق العميل فقط، مما يعني أنه يجب تثبيت وتشغيل برنامج الخلفية nym-vpnd بشكل منفصل لضمان عمل البرنامج بالشكل الصحيح."
+      }
+    }
   }
 ]
