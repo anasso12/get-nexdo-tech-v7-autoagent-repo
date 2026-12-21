@@ -52,9 +52,9 @@ VERTICAL={
 for k,names in zip(('wordpress-plugins','ai-tools','mcp','browser-extensions','tv-apps'),[["WordPress Plugins","Extensions WordPress","إضافات ووردبريس"],["AI Tools","Outils IA","أدوات الذكاء الاصطناعي"],["MCP Servers","Serveurs MCP","خوادم MCP"],["Browser Extensions","Extensions navigateur","إضافات المتصفح"],["TV Apps","Applications TV","تطبيقات التلفاز"]]):
     VERTICAL[k]={lang:(names[i]+' | NEXDO',names[i]+' — '+('Discover tools with original source links.','Découvrez les outils et leurs sources.','اكتشف الأدوات ومصادرها الأصلية.')[i],names[i]) for i,lang in enumerate(LOCALES)}
 HOME={
- 'en':('Download Apps, PC Software, Web Apps & Games | NEXDO','Discover a global platform for mobile apps, PC software, AI tools, web apps and games. Explore popular applications and access official downloads quickly.'),
- 'fr':('Télécharger applications, logiciels PC et jeux | NEXDO','Explorez une plateforme mondiale d’applications mobiles et web, de logiciels PC, d’outils IA et de jeux. Accédez rapidement aux sources officielles.'),
- 'ar':('تحميل التطبيقات وبرامج الكمبيوتر وألعاب الويب | NEXDO','اكتشف منصة عالمية لتطبيقات الهاتف والويب وبرامج الكمبيوتر وأدوات الذكاء الاصطناعي والألعاب، مع وصول سريع إلى روابط التحميل الرسمية.')
+ 'en':('MCP Servers, AI Tools, PC Software, Mobile Apps, Web Apps, Browser Extensions, WordPress Plugins, TV Apps & Games | NEXDO','Discover MCP servers, AI tools, PC software, mobile, web and TV apps, browser extensions, WordPress plugins and games. Explore official sources and downloads.'),
+ 'fr':('Serveurs MCP, outils IA, logiciels PC, applications mobiles, web et TV, extensions navigateur, plugins WordPress et jeux | NEXDO','Découvrez les serveurs MCP, les outils IA, les logiciels PC, les applications mobiles, web et TV, les extensions navigateur, les plugins WordPress et les jeux avec leurs sources officielles.'),
+ 'ar':('خوادم MCP، أدوات الذكاء الاصطناعي، برامج الكمبيوتر، تطبيقات الهاتف والويب والتلفاز، إضافات المتصفح وووردبريس والألعاب | NEXDO','اكتشف خوادم MCP وأدوات الذكاء الاصطناعي وبرامج الكمبيوتر وتطبيقات الهاتف والويب والتلفاز وإضافات المتصفح وووردبريس والألعاب مع روابط المصادر الرسمية.')
 }
 HEAD_CLOSE=re.compile(r'</head\s*>',re.I)
 TITLE=re.compile(r'<title\b[^>]*>.*?</title\s*>',re.I|re.S)
