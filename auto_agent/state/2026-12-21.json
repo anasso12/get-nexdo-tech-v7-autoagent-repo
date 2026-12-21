@@ -1658,7 +1658,37 @@
       "trends": [],
       "selected_date": "2026-12-21",
       "discovery_source": "Homebrew Casks",
-      "default_branch": "dev"
+      "default_branch": "dev",
+      "logo_url": "https://raw.githubusercontent.com/kunkundi/crossdesk/dev/docs/images/crossdesk-banner.svg",
+      "copy": {
+        "en": {
+          "title": "crossdesk Download & Desktop Guide | NEXDO",
+          "meta_description": "Download crossdesk, a lightweight cross-platform remote desktop software supporting Web Client access and multi-device desktop management.",
+          "keyword": "crossdesk remote desktop",
+          "summary": "CrossDesk is a lightweight, cross-platform remote desktop software designed for computers, browsers, mobile devices, and terminals. It includes DeskHub for viewing and controlling multiple desktops simultaneously and supports self-hosting capabilities. The software operates under the GPL-3.0 license.",
+          "benefits": "Enables connection and control across multiple operating systems and browser web clients. Includes DeskHub functionality to monitor and manage multiple desktops at the same time.",
+          "install": "Obtain the official binaries for your platform directly from the GitHub releases page. Ensure you download the correct architecture package for your operating system.",
+          "limitations": "Specific hardware performance benchmarks and precise compatibility matrices are unknown. Users must configure self-hosting parameters independently if local server deployment is desired."
+        },
+        "fr": {
+          "title": "crossdesk Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez crossdesk, un logiciel de bureau à distance multiplateforme léger prenant en charge l'accès Web et la gestion multi-appareils.",
+          "keyword": "crossdesk bureau a distance",
+          "summary": "CrossDesk est un logiciel de bureau à distance multiplateforme et léger conçu pour les ordinateurs, navigateurs, appareils mobiles et terminaux. Il intègre DeskHub pour visualiser et contrôler plusieurs bureaux simultanément et prend en charge l'auto-hébergement. Le logiciel est distribué sous licence GPL-3.0.",
+          "benefits": "Permet la connexion et le contrôle entre plusieurs systèmes d'exploitation et clients Web. Comprend la fonctionnalité DeskHub pour surveiller et gérer plusieurs bureaux en même temps.",
+          "install": "Récupérez les binaires officiels pour votre plateforme directement depuis la page des versions GitHub. Assurez-vous de télécharger le paquet d'architecture adapté à votre système d'exploitation.",
+          "limitations": "Les performances matérielles spécifiques et les matrices de compatibilité précises ne sont pas spécifiées. Les utilisateurs doivent configurer les paramètres d'auto-hébergement par leurs propres moyens si un déploiement local est requis."
+        },
+        "ar": {
+          "title": "crossdesk دليل التنزيل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل crossdesk، برنامج سطح مكتب بعيد خفيف الوزن ومتعدد المنصات يدعم الوصول عبر متصفح الويب وإدارة الأجهزة المتعددة.",
+          "keyword": "crossdesk سطح المكتب البعيد",
+          "summary": "كروس ديسك هو برنامج سطح مكتب بعيد خفيف الوزن ومتعدد المنصات مصمم لأجهزة الكمبيوتر والمتصفحات والأجهزة المحمولة والطرفيات. يتضمن ميزة DeskHub لعرض والتحكم في عدة أجهزة سطح مكتب في نفس الوقت ويدعم الاستضافة الذاتية. يعمل البرنامج تحت ترخيص GPL-3.0.",
+          "benefits": "يمكن من الاتصال والتحكم عبر أنظمة تشغيل متعددة وعملاء الويب. يتضمن وظيفة DeskHub لمراقبة وإدارة أجهزة سطح مكتب متعددة في آن واحد.",
+          "install": "احصل على الملفات الرسمية لمنصتك مباشرة من صفحة إصدارات GitHub. تأكد من تنزيل حزمة البنية الصحيحة لنظام التشغيل الخاص بك.",
+          "limitations": "معايير الأداء المحدد للأجهزة وجداول التوافق الدقيقة غير معروفة. يجب على المستخدمين تكوين معاملات الاستضافة الذاتية بشكل مستقل إذا كان نشر الخادم المحلي مطلوباً."
+        }
+      }
     },
     {
       "id": "dckxx/x-hub",
@@ -2144,7 +2174,8 @@
   ],
   "published": [
     "skeditor",
-    "otty"
+    "otty",
+    "crossdesk"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2189,7 +2220,8 @@
     "borg-calendar": "No verified app logo in publisher README or repository",
     "0security": "No verified app logo in publisher README or repository",
     "wgcf": "No verified app logo in publisher README or repository",
-    "fptn": "No available Gemini Flash-Lite model completed generation; check status, quota or account access"
+    "fptn": "ar limitations missing",
+    "syncthing-macos": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2236,7 +2268,9 @@
     "borg-calendar": 1,
     "0security": 1,
     "wgcf": 1,
-    "fptn": 1
+    "fptn": 2,
+    "syncthing-macos": 1,
+    "crossdesk": 1
   },
   "target_per_category": 10,
   "available_by_category": {

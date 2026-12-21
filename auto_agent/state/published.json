@@ -54253,5 +54253,79 @@
         "limitations": "البرنامج قيد التطوير النشط حالياً ويحمل تصنيف إصدار ألفا أولي. builds الخاصة بنظام ماك أو إس غير موثقة من قبل أبل، مما يتطلب إزالة إشارات الحجر الصحي عند التشغيل."
       }
     }
+  },
+  {
+    "id": "kunkundi/crossdesk",
+    "slug": "crossdesk",
+    "name": "crossdesk",
+    "description": "A lightweight, cross-platform remote desktop software with support for Web Client access",
+    "stars": 14600,
+    "last_release": "2026-12-20T21:41:59Z",
+    "last_push": "2026-12-21T19:19:29Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "crossdesk-linux-amd64-v1.7.13-4-20261221.deb",
+      "crossdesk-linux-arm64-v1.7.13-4-20261221.deb",
+      "crossdesk-macos-arm64-v1.7.13-4-20261221.pkg",
+      "crossdesk-macos-x64-v1.7.13-4-20261221.pkg",
+      "crossdesk-virtual-desktop-xfce-linux-amd64-v1.7.13-4-20261221.deb",
+      "crossdesk-virtual-desktop-xfce-linux-arm64-v1.7.13-4-20261221.deb",
+      "crossdesk-win-x64-v1.7.13-4-20261221.exe",
+      "crossdesk-win-x86-v1.7.13-4-20261221.exe"
+    ],
+    "repo_url": "https://github.com/kunkundi/crossdesk",
+    "release_url": "https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-4-20261221",
+    "topics": [
+      "cli",
+      "cplusplus",
+      "dsh-plugin",
+      "libdatachannel",
+      "mcp",
+      "remote-control",
+      "remote-desktop",
+      "rtc",
+      "rtp",
+      "slint",
+      "video-streaming",
+      "web-client",
+      "webrtc",
+      "xmake"
+    ],
+    "category": "Creative",
+    "score": 88.472,
+    "trends": [],
+    "selected_date": "2026-12-21",
+    "discovery_source": "Homebrew Casks",
+    "default_branch": "dev",
+    "logo_url": "https://raw.githubusercontent.com/kunkundi/crossdesk/dev/docs/images/crossdesk-banner.svg",
+    "copy": {
+      "en": {
+        "title": "crossdesk Download & Desktop Guide | NEXDO",
+        "meta_description": "Download crossdesk, a lightweight cross-platform remote desktop software supporting Web Client access and multi-device desktop management.",
+        "keyword": "crossdesk remote desktop",
+        "summary": "CrossDesk is a lightweight, cross-platform remote desktop software designed for computers, browsers, mobile devices, and terminals. It includes DeskHub for viewing and controlling multiple desktops simultaneously and supports self-hosting capabilities. The software operates under the GPL-3.0 license.",
+        "benefits": "Enables connection and control across multiple operating systems and browser web clients. Includes DeskHub functionality to monitor and manage multiple desktops at the same time.",
+        "install": "Obtain the official binaries for your platform directly from the GitHub releases page. Ensure you download the correct architecture package for your operating system.",
+        "limitations": "Specific hardware performance benchmarks and precise compatibility matrices are unknown. Users must configure self-hosting parameters independently if local server deployment is desired."
+      },
+      "fr": {
+        "title": "crossdesk Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez crossdesk, un logiciel de bureau à distance multiplateforme léger prenant en charge l'accès Web et la gestion multi-appareils.",
+        "keyword": "crossdesk bureau a distance",
+        "summary": "CrossDesk est un logiciel de bureau à distance multiplateforme et léger conçu pour les ordinateurs, navigateurs, appareils mobiles et terminaux. Il intègre DeskHub pour visualiser et contrôler plusieurs bureaux simultanément et prend en charge l'auto-hébergement. Le logiciel est distribué sous licence GPL-3.0.",
+        "benefits": "Permet la connexion et le contrôle entre plusieurs systèmes d'exploitation et clients Web. Comprend la fonctionnalité DeskHub pour surveiller et gérer plusieurs bureaux en même temps.",
+        "install": "Récupérez les binaires officiels pour votre plateforme directement depuis la page des versions GitHub. Assurez-vous de télécharger le paquet d'architecture adapté à votre système d'exploitation.",
+        "limitations": "Les performances matérielles spécifiques et les matrices de compatibilité précises ne sont pas spécifiées. Les utilisateurs doivent configurer les paramètres d'auto-hébergement par leurs propres moyens si un déploiement local est requis."
+      },
+      "ar": {
+        "title": "crossdesk دليل التنزيل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل crossdesk، برنامج سطح مكتب بعيد خفيف الوزن ومتعدد المنصات يدعم الوصول عبر متصفح الويب وإدارة الأجهزة المتعددة.",
+        "keyword": "crossdesk سطح المكتب البعيد",
+        "summary": "كروس ديسك هو برنامج سطح مكتب بعيد خفيف الوزن ومتعدد المنصات مصمم لأجهزة الكمبيوتر والمتصفحات والأجهزة المحمولة والطرفيات. يتضمن ميزة DeskHub لعرض والتحكم في عدة أجهزة سطح مكتب في نفس الوقت ويدعم الاستضافة الذاتية. يعمل البرنامج تحت ترخيص GPL-3.0.",
+        "benefits": "يمكن من الاتصال والتحكم عبر أنظمة تشغيل متعددة وعملاء الويب. يتضمن وظيفة DeskHub لمراقبة وإدارة أجهزة سطح مكتب متعددة في آن واحد.",
+        "install": "احصل على الملفات الرسمية لمنصتك مباشرة من صفحة إصدارات GitHub. تأكد من تنزيل حزمة البنية الصحيحة لنظام التشغيل الخاص بك.",
+        "limitations": "معايير الأداء المحدد للأجهزة وجداول التوافق الدقيقة غير معروفة. يجب على المستخدمين تكوين معاملات الاستضافة الذاتية بشكل مستقل إذا كان نشر الخادم المحلي مطلوباً."
+      }
+    }
   }
 ]
