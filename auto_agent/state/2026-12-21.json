@@ -2227,7 +2227,37 @@
       "trends": [],
       "selected_date": "2026-12-21",
       "discovery_source": "GitHub",
-      "default_branch": "develop"
+      "default_branch": "develop",
+      "logo_url": "https://raw.githubusercontent.com/mexirica/aptui/develop/assets/logo.png",
+      "copy": {
+        "en": {
+          "title": "aptui Download & Desktop Guide | NEXDO",
+          "meta_description": "Download aptui, a TUI package manager for APT-based Linux distributions. Learn features, limitations, and get official installation steps.",
+          "keyword": "aptui",
+          "summary": "aptui is a terminal user interface package manager written in Go designed for APT-based Linux distributions. It allows users to browse, search, install, remove, and upgrade packages directly from the command line interface. The application features multi-select capabilities, transaction history tracking, mirror latency testing, and PPA management.",
+          "benefits": "Enables fast package management workflows through terminal tabs, parallel downloads, and mouse support. Provides robust environment replication via JSON export and import functionalities.",
+          "install": "Download the appropriate .deb package asset (amd64 or arm64) from the official GitHub releases page. Install the downloaded package using your local package management tools.",
+          "limitations": "Requires an APT-based Linux distribution to function. Features depend on proper system permissions and external command availability like apt-file."
+        },
+        "fr": {
+          "title": "aptui Download & Desktop Guide | NEXDO",
+          "meta_description": "Téléchargez aptui, un gestionnaire de paquets TUI pour les distributions Linux basées sur APT. Consultez les fonctionnalités et l'installation officielle.",
+          "keyword": "aptui",
+          "summary": "aptui est un gestionnaire de paquets avec interface utilisateur en terminal écrit en Go pour les distributions Linux basées sur APT. Il permet aux utilisateurs de parcourir, rechercher, installer, supprimer et mettre à niveau des paquets sans quitter le terminal. L'outil intègre l'historique des transactions, la gestion des PPA et le test de latence des miroirs.",
+          "benefits": "Facilite la gestion des paquets grâce à des onglets conviviaux, des téléchargements parallèles et un support de la souris. Permet la restauration de l'environnement via l'importation et l'exportation de fichiers JSON.",
+          "install": "Téléchargez le fichier .deb (amd64 ou arm64) depuis la page officielle des versions GitHub. Installez le fichier récupéré en utilisant les utilitaires de paquets locaux.",
+          "limitations": "Nécessite une distribution Linux basée sur APT. Dépend des permissions du système d'exploitation et d'outils externes pour certaines fonctions."
+        },
+        "ar": {
+          "title": "aptui Download & Desktop Guide | NEXDO",
+          "meta_description": "قم بتنزيل aptui، وهو مدير حزم واجهة طرفية للتوزيعات المبنية على APT. تعرف على الميزات وخطوات التثبيت الرسمية.",
+          "keyword": "aptui",
+          "summary": "aptui هو مدير حزم واجهة طرفية مكتوبة بلغة Go مصمم لتوزيعات لينكس المبنية على APT. يتيح للمستخدمين تصفح البحث وتثبيت وإزالة وترقية الحزم مباشرة من سطر الأوامر. يتضمن البرنامج سجل المعاملات وإدارة مستودعات PPA واختبار سرعة المرايا.",
+          "benefits": "يسهل إدارة الحزم عبر علامات التبويب الطرفية والتنزيلات المتوازية والدعم الكامل للماوس. يوفر إمكانية تصدير واستيراد البيئة بصيغة JSON.",
+          "install": "قم بتنزيل حزمة .deb المناسبة (amd64 أو arm64) من صفحة الإصدارات الرسمية على جيت هب. قم بتثبيت الحزمة باستخدام أدوات إدارة الحزم المحلية لديناميكيات النظام.",
+          "limitations": "يتطلب تشغيله توزيعة لينكس تعتمد على مدير الحزم APT. تختلف وظائف التطبيق بناءً على أذونات النظام والأوامر الخارجية المتوفرة."
+        }
+      }
     },
     {
       "id": "dapr/cli",
@@ -2268,7 +2298,8 @@
     "crossdesk",
     "otel-desktop-viewer",
     "x-hub",
-    "memory-forge-rs"
+    "memory-forge-rs",
+    "aptui"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2315,7 +2346,10 @@
     "wgcf": "No verified app logo in publisher README or repository",
     "fptn": "ar limitations missing",
     "syncthing-macos": "No verified app logo in publisher README or repository",
-    "pdd": "No verified app logo in publisher README or repository"
+    "pdd": "No verified app logo in publisher README or repository",
+    "bandori-pet-rev": "No verified app logo in publisher README or repository",
+    "kitty": "No verified app logo in publisher README or repository",
+    "usage-monitor-for-claude": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2368,7 +2402,11 @@
     "pdd": 1,
     "otel-desktop-viewer": 1,
     "x-hub": 1,
-    "memory-forge-rs": 1
+    "memory-forge-rs": 1,
+    "bandori-pet-rev": 1,
+    "kitty": 1,
+    "usage-monitor-for-claude": 1,
+    "aptui": 1
   },
   "target_per_category": 10,
   "available_by_category": {

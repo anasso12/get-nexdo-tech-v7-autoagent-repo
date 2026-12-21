@@ -54530,5 +54530,69 @@
         "limitations": "بعض المنصات المدعومة مثل Antigravity تعمل في وضع القراءة فقط. تؤدي التعديلات إلى تغيير ملفات جلسات الذكاء الاصطناعي المحلية مباشرة، وتعتمد على النسخ الاحتياطية المدمجة."
       }
     }
+  },
+  {
+    "id": "mexirica/aptui",
+    "slug": "aptui",
+    "name": "aptui",
+    "description": "TUI package manager for APT-based Linux distributions",
+    "stars": 452,
+    "last_release": "2026-11-25T18:21:01Z",
+    "last_push": "2026-12-21T20:46:41Z",
+    "license": "MIT",
+    "assets": [
+      "aptui_1.0.0_linux_amd64.deb",
+      "aptui_1.0.0_linux_arm64.deb"
+    ],
+    "repo_url": "https://github.com/mexirica/aptui",
+    "release_url": "https://github.com/mexirica/aptui/releases/tag/v1.0.0",
+    "topics": [
+      "apt",
+      "debian",
+      "go",
+      "golang",
+      "linux",
+      "linux-mint",
+      "popos",
+      "terminal",
+      "tui",
+      "ubuntu"
+    ],
+    "category": "Developer",
+    "score": 36.712,
+    "trends": [],
+    "selected_date": "2026-12-21",
+    "discovery_source": "GitHub",
+    "default_branch": "develop",
+    "logo_url": "https://raw.githubusercontent.com/mexirica/aptui/develop/assets/logo.png",
+    "copy": {
+      "en": {
+        "title": "aptui Download & Desktop Guide | NEXDO",
+        "meta_description": "Download aptui, a TUI package manager for APT-based Linux distributions. Learn features, limitations, and get official installation steps.",
+        "keyword": "aptui",
+        "summary": "aptui is a terminal user interface package manager written in Go designed for APT-based Linux distributions. It allows users to browse, search, install, remove, and upgrade packages directly from the command line interface. The application features multi-select capabilities, transaction history tracking, mirror latency testing, and PPA management.",
+        "benefits": "Enables fast package management workflows through terminal tabs, parallel downloads, and mouse support. Provides robust environment replication via JSON export and import functionalities.",
+        "install": "Download the appropriate .deb package asset (amd64 or arm64) from the official GitHub releases page. Install the downloaded package using your local package management tools.",
+        "limitations": "Requires an APT-based Linux distribution to function. Features depend on proper system permissions and external command availability like apt-file."
+      },
+      "fr": {
+        "title": "aptui Download & Desktop Guide | NEXDO",
+        "meta_description": "Téléchargez aptui, un gestionnaire de paquets TUI pour les distributions Linux basées sur APT. Consultez les fonctionnalités et l'installation officielle.",
+        "keyword": "aptui",
+        "summary": "aptui est un gestionnaire de paquets avec interface utilisateur en terminal écrit en Go pour les distributions Linux basées sur APT. Il permet aux utilisateurs de parcourir, rechercher, installer, supprimer et mettre à niveau des paquets sans quitter le terminal. L'outil intègre l'historique des transactions, la gestion des PPA et le test de latence des miroirs.",
+        "benefits": "Facilite la gestion des paquets grâce à des onglets conviviaux, des téléchargements parallèles et un support de la souris. Permet la restauration de l'environnement via l'importation et l'exportation de fichiers JSON.",
+        "install": "Téléchargez le fichier .deb (amd64 ou arm64) depuis la page officielle des versions GitHub. Installez le fichier récupéré en utilisant les utilitaires de paquets locaux.",
+        "limitations": "Nécessite une distribution Linux basée sur APT. Dépend des permissions du système d'exploitation et d'outils externes pour certaines fonctions."
+      },
+      "ar": {
+        "title": "aptui Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل aptui، وهو مدير حزم واجهة طرفية للتوزيعات المبنية على APT. تعرف على الميزات وخطوات التثبيت الرسمية.",
+        "keyword": "aptui",
+        "summary": "aptui هو مدير حزم واجهة طرفية مكتوبة بلغة Go مصمم لتوزيعات لينكس المبنية على APT. يتيح للمستخدمين تصفح البحث وتثبيت وإزالة وترقية الحزم مباشرة من سطر الأوامر. يتضمن البرنامج سجل المعاملات وإدارة مستودعات PPA واختبار سرعة المرايا.",
+        "benefits": "يسهل إدارة الحزم عبر علامات التبويب الطرفية والتنزيلات المتوازية والدعم الكامل للماوس. يوفر إمكانية تصدير واستيراد البيئة بصيغة JSON.",
+        "install": "قم بتنزيل حزمة .deb المناسبة (amd64 أو arm64) من صفحة الإصدارات الرسمية على جيت هب. قم بتثبيت الحزمة باستخدام أدوات إدارة الحزم المحلية لديناميكيات النظام.",
+        "limitations": "يتطلب تشغيله توزيعة لينكس تعتمد على مدير الحزم APT. تختلف وظائف التطبيق بناءً على أذونات النظام والأوامر الخارجية المتوفرة."
+      }
+    }
   }
 ]
