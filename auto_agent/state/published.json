@@ -54327,5 +54327,72 @@
         "limitations": "معايير الأداء المحدد للأجهزة وجداول التوافق الدقيقة غير معروفة. يجب على المستخدمين تكوين معاملات الاستضافة الذاتية بشكل مستقل إذا كان نشر الخادم المحلي مطلوباً."
       }
     }
+  },
+  {
+    "id": "CtrlSpice/otel-desktop-viewer",
+    "slug": "otel-desktop-viewer",
+    "name": "otel-desktop-viewer",
+    "description": "A friendly OpenTelemetry desktop app for traces, metrics, and logs, built for humans and coding agents.",
+    "stars": 1392,
+    "last_release": "2026-12-19T22:02:01Z",
+    "last_push": "2026-12-21T21:16:53Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "OTel-Desktop-Viewer-0.10.1-linux-arm64.AppImage",
+      "OTel-Desktop-Viewer-0.10.1-linux-x86_64.AppImage",
+      "OTel-Desktop-Viewer-0.10.1-mac-arm64.dmg",
+      "OTel-Desktop-Viewer-Setup-0.10.1-windows-x64.exe",
+      "otel-desktop-viewer_0.10.1_linux_amd64.deb",
+      "otel-desktop-viewer_0.10.1_linux_amd64.rpm",
+      "otel-desktop-viewer_0.10.1_linux_arm64.deb",
+      "otel-desktop-viewer_0.10.1_linux_arm64.rpm"
+    ],
+    "repo_url": "https://github.com/CtrlSpice/otel-desktop-viewer",
+    "release_url": "https://github.com/CtrlSpice/otel-desktop-viewer/releases/tag/v0.10.1",
+    "topics": [
+      "desktop-app",
+      "duckdb",
+      "logs",
+      "metrics",
+      "observability",
+      "opentelemetry",
+      "traces"
+    ],
+    "category": "Developer",
+    "score": 72.624,
+    "trends": [],
+    "selected_date": "2026-12-21",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/CtrlSpice/otel-desktop-viewer/main/plugins/otel-desktop-viewer/assets/logo.svg",
+    "copy": {
+      "en": {
+        "title": "otel-desktop-viewer Download & Desktop Guide | NEXDO",
+        "meta_description": "Download otel-desktop-viewer for traces, metrics, and logs. Review installation steps, platform assets, and requirements for this OpenTelemetry desktop app.",
+        "keyword": "otel-desktop-viewer",
+        "summary": "otel-desktop-viewer is an OpenTelemetry desktop application designed to handle traces, metrics, logs, and evaluation runs for humans and coding agents. It packages an OpenTelemetry Collector, DuckDB, a graphical desktop interface, and a queryable CLI into a single local installation. The software is distributed under the Apache-2.0 license via the official GitHub repository.",
+        "benefits": "Combines an OpenTelemetry Collector, DuckDB, and a desktop GUI into one local package. Supports local examination of traces, metrics, and structured logs for developers and agents.",
+        "install": "Download the latest desktop installer or package matching your operating system and architecture directly from the official GitHub releases page. Alternatively, macOS Apple Silicon users can install it using the Homebrew Cask command provided in the publisher repository.",
+        "limitations": "Linux binaries require glibc 2.35 or newer to run. Building the source directly requires Go 1.26 and CGO."
+      },
+      "fr": {
+        "title": "Télécharger otel-desktop-viewer et Guide du Logiciel | NEXDO",
+        "meta_description": "Téléchargez otel-desktop-viewer pour les traces, métriques et journaux. Consultez les étapes d'installation et les exigences de cette application OpenTelemetry.",
+        "keyword": "otel-desktop-viewer",
+        "summary": "otel-desktop-viewer est une application de bureau OpenTelemetry conçue pour gérer les traces, les métriques, les journaux et les exécutions d'évaluation. Elle intègre un collecteur OpenTelemetry, DuckDB, une interface graphique et une CLI dans une installation locale unique. Le logiciel est publié sous licence Apache-2.0 via le dépôt GitHub officiel.",
+        "benefits": "Intègre un collecteur OpenTelemetry, DuckDB et une interface graphique de bureau dans un seul paquet local. Permet l'examen local des traces, des métriques et des journaux structurés pour les développeurs.",
+        "install": "Téléchargez le dernier installateur de bureau ou le paquet correspondant à votre système d'exploitation depuis la page officielle des versions GitHub. Les utilisateurs de macOS Apple Silicon peuvent également l'installer via la commande Homebrew Cask du dépôt officiel.",
+        "limitations": "Les binaires Linux nécessitent glibc 2.35 ou une version ultérieure pour fonctionner. La compilation à partir du code source nécessite Go 1.26 et CGO."
+      },
+      "ar": {
+        "title": "تنزيل otel-desktop-viewer ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل otel-desktop-viewer لتتبع المقاييس والبيانات والسجلات. راجع خطوات التثبيت ومتطلبات تطبيق سطح المكتب المفتوح لـ OpenTelemetry.",
+        "keyword": "otel-desktop-viewer",
+        "summary": "تطبيق otel-desktop-viewer هو برنامج لسطح المكتب مخصص للتعامل مع التتبعات والمقاييس والسجلات وعمليات التقييم. يجمع التطبيق جامع OpenTelemetry وقاعدة بيانات DuckDB واجهة مكتبية وسطر قيادة استعلامي في تثبيت محلي واحد. يتم توفير البرمجيات تحت رخصة Apache-2.0 عبر مستودع GitHub الرسمي.",
+        "benefits": "يجمع بين جامع OpenTelemetry وDuckDB واجهة سطح مكتب في حزمة محلية واحدة. يدعم الفحص المحلي للتتبعات والمقاييس والسجلات المنظمة للمطورين.",
+        "install": "قم بتنزيل أحدث مثبت سطح مكتب أو حزمة تتوافق مع نظام التشغيل الخاص بك مباشرة من صفحة إصدارات GitHub الرسمية. بدلاً من ذلك، يمكن لمستخدمي macOS Apple Silicon استخدام أمر Homebrew Cask المتوفر في المستودع الرسمي.",
+        "limitations": "تتطلب ثنائيات لينكس إصدار glibc 2.35 أو أحدث للتشغيل. يتطلب بناء الشفرة المصدرية بشكل مباشر وجود Go 1.26 و CGO."
+      }
+    }
   }
 ]
