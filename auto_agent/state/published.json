@@ -54185,5 +54185,73 @@
         "limitations": "متطلبات النظام المحددة وإصدارات الإطلاق الأخيرة غير مذكورة في بيانات الناشر."
       }
     }
+  },
+  {
+    "id": "otty-shell/otty",
+    "slug": "otty",
+    "name": "otty",
+    "description": "an open-source terminal-centric workspace for development and operations.",
+    "stars": 373,
+    "last_release": "2026-11-12T00:21:38Z",
+    "last_push": "2026-12-21T00:24:38Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "otty-0.2.0-alpha.1-aarch64-apple-darwin.dmg",
+      "otty-0.2.0-alpha.1-linux-x86_64.AppImage",
+      "otty-0.2.0-alpha.1-linux-x86_64.deb",
+      "otty-0.2.0-alpha.1-linux-x86_64.rpm",
+      "otty-0.2.0-alpha.1-x86_64-apple-darwin.dmg"
+    ],
+    "repo_url": "https://github.com/otty-shell/otty",
+    "release_url": "https://github.com/otty-shell/otty/releases/tag/v0.2.0-alpha.1",
+    "topics": [
+      "bash",
+      "gpu",
+      "linux",
+      "macos",
+      "rust",
+      "shell",
+      "terminal",
+      "terminal-emulators",
+      "ui",
+      "vte",
+      "zsh"
+    ],
+    "category": "Developer",
+    "score": 32.261,
+    "trends": [],
+    "selected_date": "2026-12-21",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/otty-shell/otty/main/assets/otty.png",
+    "copy": {
+      "en": {
+        "title": "OTTY Download & Desktop Guide | NEXDO",
+        "meta_description": "Download OTTY, an open-source terminal-centric workspace for development and ops. Read installation steps, requirements, and project constraints.",
+        "keyword": "OTTY terminal workspace",
+        "summary": "OTTY is an open-source terminal-centric workspace designed for development and operations tasks. It combines a block-based terminal user interface, file explorer, and quick launch for saved commands or SSH targets into one environment. The project is currently under active development as an alpha release.",
+        "benefits": "Features a synchronized file explorer and quick launch options for frequently used commands or SSH connections. Structures terminal output around atomic command blocks and supports localization in ten languages.",
+        "install": "Download prebuilt artifacts directly from the official GitHub Releases page. Alternatively, macOS users can install via Homebrew using the cask command provided in the repository.",
+        "limitations": "The software is currently in an active work-in-progress state and labeled as an alpha release. macOS builds are not notarized by Apple, requiring the Homebrew cask to remove quarantine marks or manual workarounds."
+      },
+      "fr": {
+        "title": "Télécharger OTTY et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez OTTY, un espace de travail open source axé sur le terminal pour le développement et l'exploitation. Consultez l'installation et les limites.",
+        "keyword": "espace de travail terminal OTTY",
+        "summary": "OTTY est un espace de travail open source centré sur le terminal pour le développement et les opérations. Il intègre une interface en blocs, un explorateur de fichiers synchronisé et un lanceur rapide pour les commandes ou les cibles SSH. Le projet est actuellement en phase de développement actif.",
+        "benefits": "Comprend un explorateur de fichiers aligné sur la session active et un accès rapide aux commandes fréquemment utilisées. Organise la sortie du terminal en blocs de commandes atomiques et propose une interface localisée.",
+        "install": "Téléchargez les binaires préconstruits depuis la page officielle des versions sur GitHub. Les utilisateurs de macOS peuvent également utiliser la commande Homebrew cask indiquée dans le dépôt.",
+        "limitations": "Le projet est en cours de développement sous forme de version alpha. Les versions pour macOS ne sont pas notariées par Apple et nécessitent des précautions lors du premier lancement."
+      },
+      "ar": {
+        "title": "تنزيل برنامج OTTY ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل OTTY، مساحة عمل مفتوحة المصدر تتمحور حول الطرفية للتطوير والعمليات. اقرأ خطوات التثبيت والقيود.",
+        "keyword": "مساحة عمل طرفية OTTY",
+        "summary": "برنامج OTTY هو مساحة عمل مفتوحة المصدر تركز على الطرفية ومصممة لمهام التطوير والتشغيل. يدمج واجهة مستخدم تعتمد على الكتل، ومستعرض ملفات متزامن، وتشغيل سريع للأوامر أو أهداف الاتصال الآمن. المشروع حاليا في مرحلة التطوير النشط كإصدار ألفا.",
+        "benefits": "يوفر مستعرض ملفات متزامن مع جلسة الطرفية الحالية وخيارات إطلاق سريع للأوامر المحفوظة. يَهيكل مخرجات الطرفية حول كتل أوامر ذرية ويدعم توثيق واجهة المستخدم بسبع عشرة لغة.",
+        "install": "قم بتنزيل الحزم الجاهزة مباشرة من صفحة الإصدارات الرسمية على جيثب. يمكن لمستخدمي نظام ماك أو إس التثبيت عبر هوم برو باستخدام أمر الكاسك المتوفر في المستودع.",
+        "limitations": "البرنامج قيد التطوير النشط حالياً ويحمل تصنيف إصدار ألفا أولي. builds الخاصة بنظام ماك أو إس غير موثقة من قبل أبل، مما يتطلب إزالة إشارات الحجر الصحي عند التشغيل."
+      }
+    }
   }
 ]
