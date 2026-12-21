@@ -54456,5 +54456,79 @@
         "limitations": "تتطلب ميزة المزامنة السحابية الاختيارية استخدام تطبيق هاتف محمول وكلمة مرور للمزامنة. يجب على المستخدمين إجراء نسخ احتياطي يدوي للبيانات بانتظام باستخدام وظيفة التصدير المدمجة لتجنب فقدان المعلومات."
       }
     }
+  },
+  {
+    "id": "voidcraft-dev/memory-forge-rs",
+    "slug": "memory-forge-rs",
+    "name": "memory-forge-rs",
+    "description": "Stop resetting satisfying AI chats — edit the memory instead. Local session manager for Claude Code, Codex & OpenCode & Gemini CLI &  Kiro CLI & pi &Cursor . Tauri + Rust, 100% offline - 记忆操控，可视化随意改写AI记忆",
+    "stars": 527,
+    "last_release": "2026-12-20T12:37:07Z",
+    "last_push": "2026-12-21T12:27:34Z",
+    "license": "MIT",
+    "assets": [
+      "Memory.Forge-4.0.0-1.x86_64.rpm",
+      "Memory.Forge_4.0.0_amd64.AppImage",
+      "Memory.Forge_4.0.0_amd64.deb",
+      "Memory.Forge_4.0.0_universal.dmg",
+      "Memory.Forge_4.0.0_x64-setup.exe",
+      "Memory.Forge_4.0.0_x64_en-US.msi"
+    ],
+    "repo_url": "https://github.com/voidcraft-dev/memory-forge-rs",
+    "release_url": "https://github.com/voidcraft-dev/memory-forge-rs/releases/tag/v4.0.0",
+    "topics": [
+      "ai-tools",
+      "claude-code",
+      "codex",
+      "cursor",
+      "desktop-app",
+      "gemini-cli",
+      "kiro-cli",
+      "kiro-ide",
+      "memory-editing",
+      "opencode",
+      "pi",
+      "react",
+      "rust",
+      "session-manager",
+      "tauri",
+      "typescript"
+    ],
+    "category": "Developer",
+    "score": 67.662,
+    "trends": [],
+    "selected_date": "2026-12-21",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/voidcraft-dev/memory-forge-rs/main/images/logo.jpg",
+    "copy": {
+      "en": {
+        "title": "memory-forge-rs Download & Desktop Guide | NEXDO",
+        "meta_description": "Download memory-forge-rs desktop app for offline AI session management. Edit conversation history for Claude Code, Cursor, and more.",
+        "keyword": "memory-forge-rs desktop app",
+        "summary": "memory-forge-rs is a local desktop application built with Tauri and Rust to browse, edit, and manage AI coding assistant sessions offline. It allows users to modify conversation history for tools like Claude Code, Codex CLI, and Cursor without restarting sessions. The application features an edit audit log, prompt library, and markdown export.",
+        "benefits": "Users can directly edit past AI messages to correct assumptions or inject missing context without losing progress. It unifies session management across multiple CLI and desktop coding assistants into a single offline dashboard.",
+        "install": "Download the appropriate installer package for your operating system from the official GitHub releases page. Launch the application to automatically read from your local AI data without requiring manual configuration.",
+        "limitations": "Some supported platforms like Antigravity operate in read-only mode. Edits directly modify local AI session files, relying on built-in backups and safe write-back mechanisms."
+      },
+      "fr": {
+        "title": "memory-forge-rs Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez l'application de bureau memory-forge-rs pour gérer les sessions d'IA hors ligne. Modifiez l'historique de Claude Code et Cursor.",
+        "keyword": "memory-forge-rs application de bureau",
+        "summary": "memory-forge-rs est une application de bureau locale conçue avec Tauri et Rust pour parcourir, modifier et gérer les sessions d'assistants de codage IA hors ligne. Elle permet aux utilisateurs de modifier l'historique des conversations pour des outils tels que Claude Code, Codex CLI et Cursor sans redémarrer les sessions. L'application comprend un journal d'audit des modifications, une bibliothèque de prompts et l'exportation au format Markdown.",
+        "benefits": "Les utilisateurs peuvent modifier directement les messages IA passés pour corriger des erreurs ou injecter du contexte manquant sans perdre leur progression. Elle unifie la gestion des sessions de plusieurs assistants de codage au sein d'un même tableau de bord hors ligne.",
+        "install": "Téléchargez le package d'installation adapté à votre système d'exploitation depuis la page officielle des versions sur GitHub. Lancez l'application pour lire automatiquement vos données d'IA locales sans configuration manuelle requise.",
+        "limitations": "Certaines plates-formes prises en charge, comme Antigravity, fonctionnent en mode lecture seule. Les modifications altèrent directement les fichiers de session locaux, en s'appuyant sur des sauvegardes intégrées."
+      },
+      "ar": {
+        "title": "تحميل برنامج memory-forge-rs ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل تطبيق سطح المكتب memory-forge-rs لإدارة جلسات الذكاء الاصطناعي دون اتصال بالإنترنت. تعديل سجل المحادثات لأدوات مثل Claude Code وCursor.",
+        "keyword": "تطبيق سطح المكتب memory-forge-rs",
+        "summary": "تطبيق memory-forge-rs هو برنامج مكتبي محلي تم إنشاؤه باستخدام Tauri وRust لتصفح وتحرير وإدارة جلسات مساعدي البرمجة بالذكاء الاصطناعي دون اتصال بالإنترنت. يتيح للمستخدمين تعديل سجل المحادثات لأدوات مثل Claude Code وCodex CLI وCursor دون إعادة تشغيل الجلسات. يتضمن التطبيق سجل تدقيق للتحرير ومكتبة توجيهات وتصدير بتنسيق Markdown.",
+        "benefits": "يمكن للمستخدمين تحرير رسائل الذكاء الاصطناعي السابقة مباشرة لتصحيح الافتراضات أو إدخال سياق مفقود دون فقدان التقدم المحرز. يوحد إدارة الجلسات عبر العديد من مساعدي البرمجة في واجهة واحدة دون اتصال بالإنترنت.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة لنظام التشغيل الخاص بك من صفحة الإصدارات الرسمية على GitHub. قم بتشغيل التطبيق لقراءة بيانات الذكاء الاصطناعي المحلية تلقائياً دون الحاجة إلى تكوين يدوي.",
+        "limitations": "بعض المنصات المدعومة مثل Antigravity تعمل في وضع القراءة فقط. تؤدي التعديلات إلى تغيير ملفات جلسات الذكاء الاصطناعي المحلية مباشرة، وتعتمد على النسخ الاحتياطية المدمجة."
+      }
+    }
   }
 ]
