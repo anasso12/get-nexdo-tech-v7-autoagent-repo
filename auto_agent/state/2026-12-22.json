@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139639,
+      "stars": 139642,
       "last_release": "2026-12-17T22:51:58Z",
-      "last_push": "2026-12-22T14:54:25Z",
+      "last_push": "2026-12-22T15:25:07Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -84,7 +84,7 @@
       "description": "A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, AsciiDoc, Typst, rich text, and plain text.",
       "stars": 13118,
       "last_release": "2026-12-20T13:44:14Z",
-      "last_push": "2026-12-22T14:56:07Z",
+      "last_push": "2026-12-22T15:19:01Z",
       "license": "LGPL-3.0",
       "assets": [
         "VNote-4.20.0-linux-arm64.AppImage",
@@ -245,7 +245,7 @@
       "description": "Zero-installation web application that lets you explore, back up, and manage your ESP32… right from your browser",
       "stars": 2227,
       "last_release": "2026-12-19T21:24:59Z",
-      "last_push": "2026-12-22T12:31:05Z",
+      "last_push": "2026-12-22T15:15:38Z",
       "license": "MIT",
       "assets": [
         "espconnect-1.1.26-1.x86_64.rpm",
@@ -388,7 +388,7 @@
         "windows-app"
       ],
       "category": "Productivity",
-      "score": 68.903,
+      "score": 68.953,
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub Productivity",
@@ -471,7 +471,7 @@
         "syncthing"
       ],
       "category": "Utilities",
-      "score": 68.567,
+      "score": 68.617,
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub",
@@ -2111,6 +2111,49 @@
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "GMSSH/GMSSH",
+      "slug": "gmssh",
+      "name": "GMSSH",
+      "description": "No Panel to Install. Just SSH. Visual Linux server desktop over SSH with Private Deployment support | 极目Linux桌面（GMSSH）— 无需安装面板，通过 SSH 直连的桌面化 Linux 运维工具，支持私有部署",
+      "stars": 841,
+      "last_release": "2026-10-15T06:38:20Z",
+      "last_push": "2026-12-22T15:16:41Z",
+      "license": "MIT",
+      "assets": [
+        "GMSSH-mac-2.0.5-arm64-pro.dmg",
+        "GMSSH-mac-2.0.5-x64-pro.dmg",
+        "GMSSH-win-2.0.5-x64-pro.exe"
+      ],
+      "repo_url": "https://github.com/GMSSH/GMSSH",
+      "release_url": "https://github.com/GMSSH/GMSSH/releases/tag/Client",
+      "topics": [
+        "ai-ops",
+        "desktop",
+        "developer-tools",
+        "devops",
+        "linux",
+        "linux-desktop",
+        "linux-server-management",
+        "linux-server-panel",
+        "mcp",
+        "nas",
+        "remote-desktop",
+        "self-hosted",
+        "server-management",
+        "server-panel",
+        "ssh",
+        "ssh-client",
+        "waf",
+        "web-terminal"
+      ],
+      "category": "Developer",
+      "score": 36.098,
+      "trends": [],
+      "selected_date": "2026-12-22",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -2164,7 +2207,8 @@
     "clauth": "No verified app logo in publisher README or repository",
     "0security": "No verified app logo in publisher README or repository",
     "repoprompt-ce": "No verified app logo in publisher README or repository",
-    "usage-monitor-for-claude": "No verified app logo in publisher README or repository"
+    "usage-monitor-for-claude": "No verified app logo in publisher README or repository",
+    "gmssh": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2215,7 +2259,8 @@
     "0security": 1,
     "battery-hub": 1,
     "repoprompt-ce": 1,
-    "usage-monitor-for-claude": 1
+    "usage-monitor-for-claude": 1,
+    "gmssh": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -2223,6 +2268,6 @@
     "Productivity": 7,
     "Creative": 9,
     "Utilities": 9,
-    "Developer": 13
+    "Developer": 14
   }
 }
