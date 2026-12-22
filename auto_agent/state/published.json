@@ -54728,5 +54728,84 @@
         "limitations": "يتطلب إعداداً يدويناً لمتغيرات البيئة مثل مفاتيح التشفير وبيانات اعتماد المسؤول. يجب تعيين أو ربط مسارات التخزين المحلية والمجلدات المستهدفة بوضوح."
       }
     }
+  },
+  {
+    "id": "xingkongliang/skills-manager",
+    "slug": "skills-manager",
+    "name": "skills-manager",
+    "description": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+    "stars": 8204,
+    "last_release": "2026-12-22T10:47:22Z",
+    "last_push": "2026-12-22T13:06:10Z",
+    "license": "MIT",
+    "assets": [
+      "skills-manager-1.47.0-1.aarch64.rpm",
+      "skills-manager-1.47.0-1.x86_64.rpm",
+      "skills-manager-cli-Windows-x64.exe",
+      "skills-manager_1.47.0_aarch64.AppImage",
+      "skills-manager_1.47.0_aarch64.dmg",
+      "skills-manager_1.47.0_amd64.AppImage",
+      "skills-manager_1.47.0_amd64.deb",
+      "skills-manager_1.47.0_arm64.deb"
+    ],
+    "repo_url": "https://github.com/xingkongliang/skills-manager",
+    "release_url": "https://github.com/xingkongliang/skills-manager/releases/tag/v1.47.0",
+    "topics": [
+      "agent-skills",
+      "agent-skills-manager",
+      "ai-agents",
+      "ai-coding",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "cli",
+      "codex",
+      "cursor",
+      "desktop-app",
+      "developer-tools",
+      "gemini-cli",
+      "github-copilot",
+      "opencode",
+      "rust",
+      "skills-management",
+      "skills-manager",
+      "tauri"
+    ],
+    "category": "Developer",
+    "score": 85.468,
+    "trends": [],
+    "selected_date": "2026-12-22",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/xingkongliang/skills-manager/main/assets/icon.png",
+    "copy": {
+      "en": {
+        "title": "skills-manager Download & Desktop Guide | NEXDO",
+        "meta_description": "Manage and sync AI agent skills across over 50 coding tools using this desktop software directory guide and official repository source.",
+        "keyword": "skills-manager desktop app",
+        "summary": "Skills Manager is a lightweight desktop application designed to manage, sync, and organize AI agent skills across more than 50 coding tools like Claude Code, Codex, Cursor, Copilot, and Gemini CLI. It provides a unified skill library where users can install assets from Git repositories, local folders, archives, or the online marketplace. The tool features global, project, and linked workspaces alongside presets to streamline configuration for various coding environments.",
+        "benefits": "Enables central management of AI agent skills across multiple development tools from a single interface. Supports local directory syncing, backup capabilities, and preset groupings for fast configuration.",
+        "install": "Obtain the installation files directly from the official GitHub releases page. Select the appropriate package format matching your operating system architecture to begin setup.",
+        "limitations": "Applying a preset functions as a one-time copy rather than a live continuous sync. Compatibility with specific agent folders depends on the supported tools listed in the publisher documentation."
+      },
+      "fr": {
+        "title": "Télécharger skills-manager et guide de bureau | NEXDO",
+        "meta_description": "Gérez et synchronisez les compétences d'agents IA sur plus de 50 outils de codage avec ce guide de bureau et le dépôt officiel.",
+        "keyword": "skills-manager application bureau",
+        "summary": "Skills Manager est une application de bureau légère conçue pour gérer, synchroniser et organiser les compétences d'agents IA sur plus de 50 outils de codage, dont Claude Code, Codex et Cursor. Elle offre une bibliothèque unifiée permettant d'installer des compétences depuis des dépôts Git, des dossiers locaux ou le marché en ligne. L'outil intègre des espaces de travail globaux et de projet pour simplifier le flux de travail des développeurs.",
+        "benefits": "Permet de regrouper et d'administrer les compétences de divers assistants de codage au même endroit. Offre des fonctionnalités de sauvegarde et des préréglages pour configurer rapidement des groupes de compétences.",
+        "install": "Téléchargez les fichiers d'installation directement depuis la page officielle des versions sur GitHub. Choisissez le format de paquet compatible avec l'architecture de votre système d'exploitation.",
+        "limitations": "L'application d'un préréglage effectue une copie ponctuelle et non une synchronisation continue en direct. Les fonctionnalités dépendent des répertoires pris en charge par les outils de codage ciblés."
+      },
+      "ar": {
+        "title": "تنزيل skills-manager ودليل سطح المكتب | NEXDO",
+        "meta_description": "إدارة ومزامنة مهارات وكلاء الذكاء الاصطناعي عبر أكثر من 50 أداة برمجة باستخدام دليل سطح المكتب والمصدر الرسمي.",
+        "keyword": "تطبيق skills-manager سطح المكتب",
+        "summary": "تطبيق سكيلز مانجر (Skills Manager) هو برنامج خفيف الوزن لسطح المكتب مخصص لإدارة ومزامنة وتنظيم مهارات وكلاء الذكاء الاصطناعي عبر أكثر من 50 أداة برمجة مثل كوداك وكروسور. يوفر مكتبة مركزية موحدة لتثبيت المهارات من مستودعات جيت أو المجلدات المحلية أو السوق الرقمي. يتضمن التطبيق مساحات عمل عالمية ولمشاريع البرمجة لتسهيل تتبع التكوينات.",
+        "benefits": "يسهل الإدارة المركزية لمهارات وكلاء الذكاء الاصطناعي لمختلف أدوات التطوير من واجهة واحدة. يدعم إعداد المجموعات المسبقة وميزات النسخ الاحتياطي والمزامنة بين الأجهزة.",
+        "install": "احصل على ملفات التثبيت مباشرة من صفحة الإصدارات الرسمية على جيت هب. اختر حزمة التثبيت الملائمة لنظام التشغيل وحجم المعالج لديك.",
+        "limitations": "يعد تطبيق المجموعات المسبقة عملية نسخ لمرة واحدة وليس مزامنة حية مستمرة. يقتصر دعم المجلدات على الأدوات والأنساق البرمجية المحددة في توثيق الناشر."
+      }
+    }
   }
 ]
