@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139538,
+      "stars": 139540,
       "last_release": "2026-12-17T22:51:58Z",
       "last_push": "2026-12-22T02:25:48Z",
       "license": "Apache-2.0",
@@ -40,7 +40,7 @@
       "slug": "activitywatch",
       "name": "activitywatch",
       "description": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
-      "stars": 20165,
+      "stars": 20166,
       "last_release": "2026-12-21T20:51:51Z",
       "last_push": "2026-12-21T20:53:19Z",
       "license": "MPL-2.0",
@@ -82,7 +82,7 @@
       "slug": "vnote",
       "name": "vnote",
       "description": "A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, AsciiDoc, Typst, rich text, and plain text.",
-      "stars": 13111,
+      "stars": 13112,
       "last_release": "2026-12-20T13:44:14Z",
       "last_push": "2026-12-22T01:17:16Z",
       "license": "LGPL-3.0",
@@ -171,7 +171,7 @@
       "description": " Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.",
       "stars": 1650,
       "last_release": "2026-12-21T08:09:05Z",
-      "last_push": "2026-12-22T03:06:35Z",
+      "last_push": "2026-12-22T03:19:24Z",
       "license": "MIT",
       "assets": [
         "pdd-win32-x64.exe"
@@ -312,7 +312,7 @@
       "description": "Sing-Box Launcher — desktop sing-box GUI client for Windows and macOS (Linux from source): VLESS, REALITY, XHTTP, Hysteria2, AmneziaWG, WARP, Tailscale; config wizard, subscriptions, routing rules, per-process traffic profiler",
       "stars": 757,
       "last_release": "2026-12-21T12:43:27Z",
-      "last_push": "2026-12-22T03:06:27Z",
+      "last_push": "2026-12-22T03:15:07Z",
       "license": "GPL-3.0",
       "assets": [
         "singbox-launcher-v2.4.12-win64-setup.exe"
@@ -1337,6 +1337,41 @@
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub Productivity",
       "default_branch": "2_0_master"
+    },
+    {
+      "id": "kovidgoyal/kitty",
+      "slug": "kitty",
+      "name": "kitty",
+      "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
+      "stars": 36175,
+      "last_release": "2026-11-23T06:15:27Z",
+      "last_push": "2026-12-22T03:12:28Z",
+      "license": "GPL-3.0",
+      "assets": [
+        "kitty-0.51.1.dmg"
+      ],
+      "repo_url": "https://github.com/kovidgoyal/kitty",
+      "release_url": "https://github.com/kovidgoyal/kitty/releases/tag/v0.51.1",
+      "topics": [
+        "c",
+        "go",
+        "golang",
+        "golang-application",
+        "kitty",
+        "kitty-terminal",
+        "opengl",
+        "python",
+        "terminal",
+        "terminal-emulators",
+        "terminfo",
+        "vt100"
+      ],
+      "category": "Developer",
+      "score": 57.601,
+      "trends": [],
+      "selected_date": "2026-12-22",
+      "discovery_source": "GitHub",
+      "default_branch": "master"
     }
   ],
   "published": [
@@ -1373,7 +1408,11 @@
     "yapa-2": "No verified app logo in publisher README or repository",
     "neomacs": "No verified app logo in publisher README or repository",
     "bottom": "No verified app logo in publisher README or repository",
-    "vifm": "No verified app logo in publisher README or repository"
+    "vifm": "No verified app logo in publisher README or repository",
+    "wnr": "No verified app logo in publisher README or repository",
+    "mindolph": "No verified app logo in publisher README or repository",
+    "borg-calendar": "No verified app logo in publisher README or repository",
+    "kitty": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -1407,7 +1446,11 @@
     "neomacs": 1,
     "bottom": 1,
     "vifm": 1,
-    "obelisk": 1
+    "obelisk": 1,
+    "wnr": 1,
+    "mindolph": 1,
+    "borg-calendar": 1,
+    "kitty": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -1415,6 +1458,6 @@
     "Productivity": 7,
     "Creative": 5,
     "Utilities": 8,
-    "Developer": 7
+    "Developer": 8
   }
 }
