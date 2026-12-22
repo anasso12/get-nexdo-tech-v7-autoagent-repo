@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139644,
+      "stars": 139643,
       "last_release": "2026-12-17T22:51:58Z",
-      "last_push": "2026-12-22T15:37:45Z",
+      "last_push": "2026-12-22T15:38:45Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -279,9 +279,9 @@
       "slug": "doublecmd",
       "name": "doublecmd",
       "description": "Double Commander is a free cross platform open source file manager with two panels side by side.",
-      "stars": 4959,
+      "stars": 4960,
       "last_release": "2026-12-12T09:37:10Z",
-      "last_push": "2026-12-21T15:30:14Z",
+      "last_push": "2026-12-22T15:40:03Z",
       "license": "GPL-2.0",
       "assets": [
         "doublecmd-1.2.12.cocoa.aarch64.dmg",
@@ -299,7 +299,7 @@
         "file-manager"
       ],
       "category": "Developer",
-      "score": 70.845,
+      "score": 70.846,
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub",
@@ -721,7 +721,7 @@
       "slug": "tinta",
       "name": "tinta",
       "description": "Fast, lightweight markdown viewer & reader for Windows. Native C++ with Direct2D — <5MB binary, <100ms startup, no Electron. 10 themes, TOC, search, edit mode.",
-      "stars": 540,
+      "stars": 541,
       "last_release": "2026-12-17T15:25:24Z",
       "last_push": "2026-12-17T14:40:15Z",
       "license": "MIT",
@@ -749,7 +749,7 @@
         "windows-app"
       ],
       "category": "Creative",
-      "score": 63.039,
+      "score": 63.048,
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub",
@@ -843,7 +843,7 @@
         "winit"
       ],
       "category": "Creative",
-      "score": 59.907,
+      "score": 59.957,
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub Productivity",
@@ -1063,7 +1063,7 @@
       "slug": "imessage-exporter",
       "name": "imessage-exporter",
       "description": "Export iMessage data + run iMessage Diagnostics",
-      "stars": 5873,
+      "stars": 5872,
       "last_release": "2026-10-29T04:46:51Z",
       "last_push": "2026-12-21T23:56:45Z",
       "license": "GPL-3.0",
@@ -1081,7 +1081,7 @@
         "reverse-engineering"
       ],
       "category": "Utilities",
-      "score": 45.376,
+      "score": 45.375,
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub",
@@ -1343,9 +1343,9 @@
       "slug": "kitty",
       "name": "kitty",
       "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
-      "stars": 36175,
+      "stars": 36210,
       "last_release": "2026-11-23T06:15:27Z",
-      "last_push": "2026-12-22T03:12:28Z",
+      "last_push": "2026-12-22T15:39:21Z",
       "license": "GPL-3.0",
       "assets": [
         "kitty-0.51.1.dmg"
@@ -1367,7 +1367,7 @@
         "vt100"
       ],
       "category": "Developer",
-      "score": 57.601,
+      "score": 56.506,
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub",
@@ -1938,7 +1938,7 @@
       "description": "The open-source framework to test, improve and secure code, AI applications and agents.",
       "stars": 2032,
       "last_release": "2026-12-09T01:38:51Z",
-      "last_push": "2026-12-22T15:34:58Z",
+      "last_push": "2026-12-22T15:38:17Z",
       "license": "Apache-2.0",
       "assets": [
         "0-windows-x64.exe",
@@ -1970,7 +1970,7 @@
         "vulnerability-scanner"
       ],
       "category": "Security",
-      "score": 61.095,
+      "score": 61.045,
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub",
@@ -2154,6 +2154,38 @@
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "smarzban/herdr-file-viewer",
+      "slug": "herdr-file-viewer",
+      "name": "herdr-file-viewer",
+      "description": "A git-aware, read-only file viewer for herdr. Mouse friendly,  keyboard-driven TUI: tree + content pane with diffs, rendered markdown, and syntax highlighting.",
+      "stars": 747,
+      "last_release": "2026-10-08T21:50:26Z",
+      "last_push": "2026-12-22T15:20:32Z",
+      "license": "MIT",
+      "assets": [
+        "herdr-file-viewer-x86_64-pc-windows-msvc.exe"
+      ],
+      "repo_url": "https://github.com/smarzban/herdr-file-viewer",
+      "release_url": "https://github.com/smarzban/herdr-file-viewer/releases/tag/v1.18.0",
+      "topics": [
+        "file-viewer",
+        "git",
+        "herdr",
+        "herdr-plugin",
+        "ratatui",
+        "rust",
+        "terminal",
+        "terminal-file-explorer",
+        "tui"
+      ],
+      "category": "Developer",
+      "score": 34.73,
+      "trends": [],
+      "selected_date": "2026-12-22",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -2208,7 +2240,8 @@
     "0security": "No verified app logo in publisher README or repository",
     "repoprompt-ce": "No verified app logo in publisher README or repository",
     "usage-monitor-for-claude": "No verified app logo in publisher README or repository",
-    "gmssh": "No verified app logo in publisher README or repository"
+    "gmssh": "No verified app logo in publisher README or repository",
+    "herdr-file-viewer": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2260,7 +2293,8 @@
     "battery-hub": 1,
     "repoprompt-ce": 1,
     "usage-monitor-for-claude": 1,
-    "gmssh": 1
+    "gmssh": 1,
+    "herdr-file-viewer": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -2268,6 +2302,6 @@
     "Productivity": 7,
     "Creative": 9,
     "Utilities": 9,
-    "Developer": 14
+    "Developer": 15
   }
 }
