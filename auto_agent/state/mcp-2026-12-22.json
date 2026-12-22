@@ -42,7 +42,30 @@
       "discovered_at": "2026-12-22",
       "kind": "mcp",
       "stars": 1967,
-      "score": 3.2940250940953226
+      "score": 3.2940250940953226,
+      "copy": {
+        "en": {
+          "title": "deja-vu",
+          "meta_description": "A local memory indexing tool for Claude Code, Cursor, and other CLI environments. Manage session logs locally via MCP.",
+          "summary": "deja-vu is a local memory indexing utility designed for AI coding assistants and CLI environments. It operates by indexing session logs directly on your disk to facilitate rapid information retrieval.",
+          "why": "It provides a local MCP server implementation to improve context management for tools like Claude Code and Cursor. The architecture prioritizes sub-millisecond search performance by keeping all data stored locally.",
+          "caution": "This is a technical tool requiring manual configuration as an MCP server; ensure you review the repository documentation for system compatibility and local storage requirements."
+        },
+        "fr": {
+          "title": "deja-vu",
+          "meta_description": "Un outil d'indexation de mémoire locale pour Claude Code, Cursor et autres environnements CLI. Gérez vos logs via un serveur MCP.",
+          "summary": "deja-vu est un utilitaire d'indexation de mémoire locale conçu pour les assistants de codage IA et les environnements CLI. Il indexe les journaux de session directement sur votre disque pour permettre une recherche rapide.",
+          "why": "Il propose une implémentation de serveur MCP pour améliorer la gestion du contexte pour des outils comme Claude Code et Cursor. L'architecture privilégie des performances de recherche ultra-rapides en conservant toutes les données localement.",
+          "caution": "Il s'agit d'un outil technique nécessitant une configuration manuelle en tant que serveur MCP ; veuillez consulter la documentation du dépôt pour vérifier la compatibilité système et les besoins en stockage local."
+        },
+        "ar": {
+          "title": "deja-vu",
+          "meta_description": "أداة فهرسة ذاكرة محلية لـ Claude Code وCursor وبيئات CLI. قم بإدارة سجلات الجلسات عبر خادم MCP.",
+          "summary": "تعد deja-vu أداة لفهرسة الذاكرة المحلية مصممة لمساعدي البرمجة المعتمدين على الذكاء الاصطناعي وبيئات سطر الأوامر. تقوم الأداة بفهرسة سجلات الجلسات مباشرة على القرص الخاص بك لتسهيل استرجاع المعلومات بسرعة.",
+          "why": "توفر الأداة خادم MCP محلي لتحسين إدارة السياق لأدوات مثل Claude Code وCursor. تعتمد البنية البرمجية على تخزين البيانات محلياً لضمان سرعة البحث في أجزاء من الثانية.",
+          "caution": "هذه أداة تقنية تتطلب إعداداً يدوياً كخادم MCP؛ يرجى مراجعة وثائق المستودع للتأكد من توافق النظام ومتطلبات التخزين المحلي."
+        }
+      }
     },
     {
       "id": "github-1136454470",
@@ -63,7 +86,30 @@
       "discovered_at": "2026-12-22",
       "kind": "mcp",
       "stars": 1724,
-      "score": 3.236789099409293
+      "score": 3.236789099409293,
+      "copy": {
+        "en": {
+          "title": "trypost",
+          "meta_description": "Explore trypost, an open-source social media scheduling tool designed for AI agents and teams via MCP or REST API integration.",
+          "summary": "trypost is an open-source social media scheduling platform designed for AI agents and collaborative teams. It enables content creation and publishing across multiple networks using MCP or REST API interfaces.",
+          "why": "The tool provides a centralized composer for teams to manage social media workflows. It supports automated posting through programmatic interfaces, making it suitable for technical environments.",
+          "caution": "As an open-source project, users must manage their own hosting and configuration; ensure you review the repository documentation for specific API requirements and security dependencies."
+        },
+        "fr": {
+          "title": "trypost",
+          "meta_description": "Découvrez trypost, un outil open-source de planification pour réseaux sociaux conçu pour les agents IA et les équipes via MCP ou API REST.",
+          "summary": "trypost est une plateforme open-source de planification de réseaux sociaux destinée aux agents IA et aux équipes de travail. Elle permet de créer et de publier du contenu sur divers réseaux via des interfaces MCP ou API REST.",
+          "why": "Cet outil offre un espace de composition centralisé pour gérer les flux de publication. Il facilite l'automatisation des réseaux sociaux grâce à ses capacités d'intégration technique.",
+          "caution": "En tant que projet open-source, l'auto-hébergement et la configuration sont requis ; veuillez consulter la documentation du dépôt pour les prérequis techniques et les dépendances de sécurité."
+        },
+        "ar": {
+          "title": "trypost",
+          "meta_description": "استكشف trypost، أداة مفتوحة المصدر لجدولة منشورات التواصل الاجتماعي مخصصة لوكلاء الذكاء الاصطناعي وفرق العمل عبر MCP أو واجهة برمجة التطبيقات.",
+          "summary": "تعد trypost منصة مفتوحة المصدر لجدولة منشورات التواصل الاجتماعي مصممة لوكلاء الذكاء الاصطناعي وفرق العمل. تتيح الأداة إنشاء ونشر المحتوى عبر شبكات متعددة باستخدام واجهات MCP أو REST API.",
+          "why": "توفر الأداة واجهة مركزية للفرق لإدارة سير عمل النشر على وسائل التواصل الاجتماعي. كما تدعم النشر المؤتمت من خلال واجهات برمجية، مما يجعلها مناسبة للبيئات التقنية.",
+          "caution": "بما أن المشروع مفتوح المصدر، يجب على المستخدمين إدارة الاستضافة والإعداد بأنفسهم؛ يرجى مراجعة وثائق المستودع لمعرفة متطلبات واجهة برمجة التطبيقات واعتمادات الأمان."
+        }
+      }
     },
     {
       "id": "github-1299249091",
@@ -84,7 +130,30 @@
       "discovered_at": "2026-12-22",
       "kind": "mcp",
       "stars": 765,
-      "score": 2.884228769632604
+      "score": 2.884228769632604,
+      "copy": {
+        "en": {
+          "title": "Aletheore",
+          "meta_description": "Aletheore is an open-source tool for AI agents and PR reviews, providing dependency mapping and vulnerability scanning for code repositories.",
+          "summary": "Aletheore functions as an open-source code intelligence tool designed to assist AI agents and developers with pull request reviews. It generates context by scanning repositories for dependency graphs, change impacts, and potential security vulnerabilities.",
+          "why": "It provides a structured way to integrate repository data into AI workflows via an MCP server. The tool also includes a GitHub Action and a live dashboard for monitoring code health.",
+          "caution": "Users should review the AGPL-3.0 license requirements before implementation and ensure their environment is configured to handle sensitive repository data securely."
+        },
+        "fr": {
+          "title": "Aletheore",
+          "meta_description": "Aletheore est un outil open-source d'analyse de code pour agents IA et revues de PR, incluant la gestion des dépendances et des vulnérabilités.",
+          "summary": "Aletheore est un outil d'intelligence de code open-source conçu pour assister les agents IA et les développeurs lors des revues de requêtes de tirage (PR). Il génère un contexte technique en analysant les graphes de dépendances, l'impact des modifications et les vulnérabilités potentielles.",
+          "why": "Il permet d'intégrer les données de vos dépôts dans des flux de travail IA via un serveur MCP. L'outil propose également une action GitHub et un tableau de bord en direct pour le suivi de la santé du code.",
+          "caution": "Veuillez examiner les conditions de la licence AGPL-3.0 avant toute utilisation et assurez-vous que votre environnement est configuré pour traiter les données sensibles de vos dépôts en toute sécurité."
+        },
+        "ar": {
+          "title": "Aletheore",
+          "meta_description": "أداة مفتوحة المصدر لتحليل الكود البرمجي ودعم وكلاء الذكاء الاصطناعي ومراجعة طلبات السحب مع فحص الثغرات.",
+          "summary": "تعد Aletheore أداة مفتوحة المصدر لتحليل الكود البرمجي مصممة لدعم وكلاء الذكاء الاصطناعي وعمليات مراجعة طلبات السحب. تقوم الأداة بإنشاء سياق تقني عبر فحص المستودعات البرمجية لتحديد مخططات التبعية وتأثير التغييرات والثغرات الأمنية المحتملة.",
+          "why": "توفر الأداة وسيلة لدمج بيانات المستودعات في سير عمل الذكاء الاصطناعي عبر خادم MCP. كما تتضمن إجراءات GitHub ولوحة تحكم مباشرة لمراقبة سلامة الكود.",
+          "caution": "يجب على المستخدمين مراجعة شروط ترخيص AGPL-3.0 قبل البدء في الاستخدام، والتأكد من تهيئة بيئة العمل بشكل آمن للتعامل مع البيانات الحساسة داخل المستودعات."
+        }
+      }
     },
     {
       "id": "github-1471739272",
@@ -105,7 +174,30 @@
       "discovered_at": "2026-12-22",
       "kind": "mcp",
       "stars": 757,
-      "score": 2.8796692056320534
+      "score": 2.8796692056320534,
+      "copy": {
+        "en": {
+          "title": "google-trends-for-agent",
+          "meta_description": "An open-source CLI and MCP tool for retrieving calibrated Google search volume data for AI agents.",
+          "summary": "google-trends-for-agent is an open-source utility designed to provide search volume data for AI agents. It functions as a CLI tool and supports the Model Context Protocol (MCP) for integration.",
+          "why": "It utilizes 59 Google Ads anchors to calibrate search volume metrics. The project is licensed under MIT, allowing for transparent inspection of its data retrieval methods.",
+          "caution": "As an MCP-based tool, it requires specific technical environment configuration and may involve API dependencies that are subject to change by external providers."
+        },
+        "fr": {
+          "title": "google-trends-for-agent",
+          "meta_description": "Un outil open-source en ligne de commande et MCP pour obtenir des données de volume de recherche Google pour agents IA.",
+          "summary": "google-trends-for-agent est un utilitaire open-source conçu pour fournir des données de volume de recherche aux agents IA. Il fonctionne comme un outil en ligne de commande et prend en charge le protocole MCP.",
+          "why": "Il utilise 59 ancres Google Ads pour calibrer les mesures de volume de recherche. Le projet est sous licence MIT, ce qui permet une inspection transparente de ses méthodes de récupération de données.",
+          "caution": "En tant qu'outil basé sur MCP, il nécessite une configuration technique spécifique et peut dépendre d'API externes sujettes à des modifications par leurs fournisseurs."
+        },
+        "ar": {
+          "title": "google-trends-for-agent",
+          "meta_description": "أداة مفتوحة المصدر لواجهة الأوامر وMCP لاسترجاع بيانات حجم بحث Google لوكلاء الذكاء الاصطناعي.",
+          "summary": "يعد google-trends-for-agent أداة مفتوحة المصدر مصممة لتوفير بيانات حجم البحث لوكلاء الذكاء الاصطناعي. تعمل الأداة عبر واجهة سطر الأوامر وتدعم بروتوكول سياق النموذج (MCP).",
+          "why": "تستخدم الأداة 59 مرجعاً من إعلانات Google لمعايرة مقاييس حجم البحث. المشروع مرخص بموجب رخصة MIT، مما يسمح بالاطلاع الشفاف على طرق استرجاع البيانات الخاصة به.",
+          "caution": "باعتبارها أداة تعتمد على MCP، فهي تتطلب إعداداً تقنياً خاصاً للبيئة وقد تعتمد على واجهات برمجة تطبيقات خارجية عرضة للتغيير من قبل مزودي الخدمة."
+        }
+      }
     },
     {
       "id": "github-1489181077",
@@ -147,7 +239,30 @@
       "discovered_at": "2026-12-22",
       "kind": "mcp",
       "stars": 673,
-      "score": 2.82865989653532
+      "score": 2.82865989653532,
+      "copy": {
+        "en": {
+          "title": "claw-orchestrator",
+          "meta_description": "Explore claw-orchestrator, an MCP server and runtime tool designed to manage multiple AI coding agents and cross-engine workflows.",
+          "summary": "claw-orchestrator is a GitHub-hosted project designed to manage multiple AI coding agents and runtimes within a single environment. It provides mechanisms for cross-engine fan-out and session handoff for developers working with various AI models.",
+          "why": "It enables the integration of multiple AI coding tools like Claude Code and Grok Build under one unified runtime. The tool includes built-in spend caps and verification checks to ensure tasks meet specific criteria before completion.",
+          "caution": "This is a technical developer tool requiring manual setup via GitHub; users should review the source code for security implications and potential API costs before implementation."
+        },
+        "fr": {
+          "title": "claw-orchestrator",
+          "meta_description": "Découvrez claw-orchestrator, un outil serveur MCP conçu pour gérer plusieurs agents de codage IA et flux de travail multi-moteurs.",
+          "summary": "claw-orchestrator est un projet hébergé sur GitHub conçu pour gérer plusieurs agents de codage IA et environnements d'exécution au sein d'une interface unique. Il propose des fonctionnalités de répartition entre moteurs et de transfert de session pour les développeurs.",
+          "why": "Il permet d'intégrer divers outils de codage IA, tels que Claude Code et Grok Build, dans un environnement d'exécution centralisé. L'outil inclut des plafonds de dépenses et des vérifications automatisées pour valider les tâches avant leur finalisation.",
+          "caution": "Il s'agit d'un outil technique nécessitant une installation manuelle via GitHub ; examinez le code source pour évaluer les risques de sécurité et les coûts d'API potentiels avant toute utilisation."
+        },
+        "ar": {
+          "title": "claw-orchestrator",
+          "meta_description": "اكتشف claw-orchestrator، وهو أداة خادم MCP مصممة لإدارة وكلاء برمجة الذكاء الاصطناعي المتعددين وسير العمل عبر محركات مختلفة.",
+          "summary": "يعد claw-orchestrator مشروعاً مستضافاً على GitHub مصمماً لإدارة وكلاء برمجة الذكاء الاصطناعي وبيئات التشغيل ضمن بيئة واحدة. يوفر المشروع آليات لتوزيع المهام بين المحركات المختلفة وتسهيل نقل الجلسات للمطورين.",
+          "why": "يسمح بدمج أدوات برمجة الذكاء الاصطناعي المتعددة مثل Claude Code و Grok Build تحت بيئة تشغيل موحدة. تتضمن الأداة حدوداً للإنفاق وعمليات تحقق لضمان استيفاء المهام للمعايير المطلوبة قبل اكتمالها.",
+          "caution": "هذه أداة تقنية تتطلب إعداداً يدوياً عبر GitHub؛ يجب على المستخدمين مراجعة الكود المصدري لفهم الآثار الأمنية وتكاليف واجهة برمجة التطبيقات (API) المحتملة قبل البدء في الاستخدام."
+        }
+      }
     },
     {
       "id": "github-1131742715",
@@ -168,7 +283,30 @@
       "discovered_at": "2026-12-22",
       "kind": "mcp",
       "stars": 536,
-      "score": 2.7299742856995555
+      "score": 2.7299742856995555,
+      "copy": {
+        "en": {
+          "title": "ifc-lite",
+          "meta_description": "Explore ifc-lite, a technical toolkit for parsing, viewing, and editing IFC building models using WebGPU and Rust/WASM technology.",
+          "summary": "ifc-lite is a technical utility designed for processing and validating IFC building information models. It utilizes a Rust/WASM core and WebGPU to provide browser-based viewing and data manipulation capabilities.",
+          "why": "It offers developers a TypeScript SDK and an MCP server for integrating IFC model data into various workflows. The project includes dual geometry kernels to support precise arithmetic and model validation.",
+          "caution": "This is a developer-focused tool requiring technical setup; ensure your browser supports WebGPU and review the repository documentation for specific system requirements and dependency management."
+        },
+        "fr": {
+          "title": "ifc-lite",
+          "meta_description": "Découvrez ifc-lite, une boîte à outils technique pour analyser, visualiser et modifier des modèles de construction IFC via WebGPU et Rust/WASM.",
+          "summary": "ifc-lite est un utilitaire technique conçu pour le traitement et la validation de modèles d'information sur le bâtiment (IFC). Il utilise un noyau Rust/WASM et WebGPU pour offrir des capacités de visualisation et de manipulation de données directement dans le navigateur.",
+          "why": "Il propose aux développeurs un SDK TypeScript et un serveur MCP pour intégrer les données de modèles IFC dans divers flux de travail. Le projet inclut deux noyaux géométriques pour prendre en charge l'arithmétique précise et la validation des modèles.",
+          "caution": "Il s'agit d'un outil destiné aux développeurs nécessitant une configuration technique ; assurez-vous que votre navigateur prend en charge WebGPU et consultez la documentation du dépôt pour les exigences système spécifiques."
+        },
+        "ar": {
+          "title": "ifc-lite",
+          "meta_description": "اكتشف ifc-lite، مجموعة أدوات تقنية لتحليل وعرض وتعديل نماذج البناء IFC باستخدام تقنيات WebGPU و Rust/WASM.",
+          "summary": "يعد ifc-lite أداة تقنية مصممة لمعالجة والتحقق من نماذج معلومات البناء (IFC). يعتمد البرنامج على نواة Rust/WASM وتقنية WebGPU لتوفير إمكانيات العرض ومعالجة البيانات مباشرة عبر المتصفح.",
+          "why": "يوفر للمطورين حزمة تطوير برمجيات TypeScript وخادم MCP لدمج بيانات نماذج IFC في سير العمل المختلف. يتضمن المشروع نواتين هندسيتين لدعم الحسابات الدقيقة والتحقق من صحة النماذج.",
+          "caution": "هذه الأداة موجهة للمطورين وتتطلب إعداداً تقنياً؛ تأكد من أن متصفحك يدعم WebGPU وراجع وثائق المستودع لمعرفة متطلبات النظام المحددة وإدارة التبعيات."
+        }
+      }
     },
     {
       "id": "github-1481629520",
@@ -189,7 +327,30 @@
       "discovered_at": "2026-12-22",
       "kind": "mcp",
       "stars": 513,
-      "score": 2.710963118995276
+      "score": 2.710963118995276,
+      "copy": {
+        "en": {
+          "title": "local-mcp",
+          "meta_description": "Explore local-mcp, a GitHub-hosted tool for multi-agent orchestration and local system MCP runtime management across various AI engines.",
+          "summary": "local-mcp is a GitHub-hosted project designed to facilitate multi-agent orchestration across more than 67 AI engines. It provides a local system MCP runtime with smart tunneling capabilities for technical users.",
+          "why": "It offers a centralized way to manage multiple AI agents within a local environment. The inclusion of smart tunneling may assist in connecting disparate local system components.",
+          "caution": "This is a technical GitHub project requiring manual configuration; ensure you understand the security implications of local system access and potential dependencies before installation."
+        },
+        "fr": {
+          "title": "local-mcp",
+          "meta_description": "Découvrez local-mcp, un projet GitHub pour l'orchestration multi-agents et la gestion de runtime MCP sur systèmes locaux avec tunneling.",
+          "summary": "local-mcp est un projet disponible sur GitHub conçu pour l'orchestration multi-agents via plus de 67 moteurs d'IA. Il propose un runtime MCP local intégrant des fonctionnalités de tunneling intelligent.",
+          "why": "Il permet une gestion centralisée des agents d'IA au sein d'un environnement local. Le tunneling intelligent facilite la connexion entre différents composants de votre système.",
+          "caution": "Ce projet technique nécessite une configuration manuelle ; vérifiez les autorisations d'accès au système et les dépendances logicielles avant toute installation."
+        },
+        "ar": {
+          "title": "local-mcp",
+          "meta_description": "استكشف local-mcp، وهو مشروع على GitHub لتنسيق الوكلاء المتعددين وإدارة وقت تشغيل MCP محلياً مع دعم الأنفاق الذكية.",
+          "summary": "يعد local-mcp مشروعاً مستضافاً على GitHub مصمماً لتنسيق الوكلاء المتعددين عبر أكثر من 67 محرك ذكاء اصطناعي. يوفر المشروع بيئة تشغيل MCP محلية مع إمكانيات الأنفاق الذكية.",
+          "why": "يوفر وسيلة مركزية لإدارة وكلاء الذكاء الاصطناعي المتعددين داخل بيئة محلية. قد تساعد ميزة الأنفاق الذكية في ربط مكونات النظام المحلي ببعضها البعض.",
+          "caution": "هذا المشروع تقني ويتطلب إعداداً يدوياً؛ تأكد من فهم تداعيات الوصول إلى النظام المحلي والتبعيات البرمجية قبل البدء في التثبيت."
+        }
+      }
     },
     {
       "id": "github-1400665524",
@@ -210,7 +371,30 @@
       "discovered_at": "2026-12-22",
       "kind": "mcp",
       "stars": 356,
-      "score": 2.552668216112193
+      "score": 2.552668216112193,
+      "copy": {
+        "en": {
+          "title": "Mistgate",
+          "meta_description": "Mistgate is a self-hosted VPN management panel for small teams, featuring support for multiple protocols and MCP integration for AI agents.",
+          "summary": "Mistgate is a self-hosted VPN management panel designed for small groups or personal use. It allows administrators to manage multiple protocols like Hysteria2 and VLESS REALITY through a browser-based interface.",
+          "why": "The software utilizes a lightweight architecture consisting of two Go binaries and SQLite, avoiding the need for Docker. It includes built-in health checks and supports MCP, enabling AI agents to interact with the VPN infrastructure.",
+          "caution": "This is a technical, self-hosted tool requiring SSH access and server management skills; users should be aware of potential security risks when configuring network protocols and managing server permissions."
+        },
+        "fr": {
+          "title": "Mistgate",
+          "meta_description": "Mistgate est un panneau de gestion VPN auto-hébergé pour petites équipes, intégrant le support des protocoles modernes et l'intégration MCP.",
+          "summary": "Mistgate est une solution de gestion VPN auto-hébergée conçue pour les particuliers ou les petites équipes. Elle permet de configurer divers protocoles via une interface web connectée en SSH.",
+          "why": "L'outil repose sur une architecture légère utilisant deux binaires Go et SQLite, sans dépendance Docker. Il propose des fonctionnalités de surveillance de santé et une intégration MCP pour les agents IA.",
+          "caution": "Il s'agit d'un outil technique nécessitant des compétences en administration système et en SSH ; soyez vigilant lors de la configuration des protocoles réseau et de la gestion des accès serveur."
+        },
+        "ar": {
+          "title": "Mistgate",
+          "meta_description": "Mistgate هي لوحة تحكم VPN ذاتية الاستضافة للفرق الصغيرة، تدعم بروتوكولات متعددة وتكامل MCP لوكلاء الذكاء الاصطناعي.",
+          "summary": "Mistgate هي لوحة تحكم VPN ذاتية الاستضافة مصممة للاستخدام الشخصي أو للفرق الصغيرة. تتيح للمسؤولين إدارة بروتوكولات متعددة عبر واجهة متصفح تعتمد على اتصال SSH.",
+          "why": "يعتمد البرنامج على بنية خفيفة تتكون من ملفين تنفيذيين بلغة Go وقاعدة بيانات SQLite دون الحاجة إلى Docker. كما يوفر ميزات فحص الحالة ودعم MCP، مما يسمح لوكلاء الذكاء الاصطناعي بالتفاعل مع البنية التحتية للشبكة.",
+          "caution": "هذه أداة تقنية تتطلب مهارات في إدارة الخوادم واتصال SSH؛ يجب على المستخدمين توخي الحذر عند إعداد بروتوكولات الشبكة وإدارة صلاحيات الوصول إلى الخادم."
+        }
+      }
     },
     {
       "id": "github-1156657180",
@@ -231,7 +415,30 @@
       "discovered_at": "2026-12-22",
       "kind": "mcp",
       "stars": 354,
-      "score": 2.550228353055094
+      "score": 2.550228353055094,
+      "copy": {
+        "en": {
+          "title": "servicenow-mcp",
+          "meta_description": "An open-source Model Context Protocol server for ServiceNow integration. Connects AI tools to ServiceNow instances via self-hosting or hosted options.",
+          "summary": "The servicenow-mcp project provides a Model Context Protocol server designed to facilitate integration between ServiceNow and various AI assistants. It is available as an open-source repository on GitHub for users to implement within their own technical environments.",
+          "why": "It enables AI models like ChatGPT and Claude to interact with ServiceNow data through standardized protocols. Users have the flexibility to either host the connector themselves via npm or utilize the provided hosted service.",
+          "caution": "This is a technical integration tool requiring configuration; ensure your organization's security policies permit connecting third-party AI services to your ServiceNow instance."
+        },
+        "fr": {
+          "title": "servicenow-mcp",
+          "meta_description": "Un serveur Model Context Protocol pour l'intégration ServiceNow. Connectez vos outils IA à ServiceNow via une solution auto-hébergée ou un connecteur.",
+          "summary": "Le projet servicenow-mcp propose un serveur Model Context Protocol conçu pour intégrer ServiceNow avec divers assistants d'intelligence artificielle. Il est disponible en tant que projet open-source sur GitHub pour une implémentation technique personnalisée.",
+          "why": "Il permet aux modèles d'IA tels que ChatGPT et Claude d'interagir avec les données ServiceNow via des protocoles standardisés. Les utilisateurs peuvent choisir d'héberger le connecteur eux-mêmes via npm ou d'utiliser le service hébergé proposé.",
+          "caution": "Il s'agit d'un outil d'intégration technique nécessitant une configuration ; vérifiez que les politiques de sécurité de votre organisation autorisent la connexion d'outils d'IA tiers à votre instance ServiceNow."
+        },
+        "ar": {
+          "title": "servicenow-mcp",
+          "meta_description": "خادم بروتوكول سياق النموذج (MCP) لربط أدوات الذكاء الاصطناعي بمنصة ServiceNow. متاح كمشروع مفتوح المصدر على GitHub.",
+          "summary": "يوفر مشروع servicenow-mcp خادم بروتوكول سياق النموذج (MCP) المصمم لتسهيل التكامل بين منصة ServiceNow ومساعدي الذكاء الاصطناعي المختلفين. المشروع متاح كمصدر مفتوح على GitHub للمستخدمين الراغبين في إعداده ضمن بيئاتهم التقنية.",
+          "why": "يسمح هذا المشروع لنماذج الذكاء الاصطناعي مثل ChatGPT وClaude بالتفاعل مع بيانات ServiceNow عبر بروتوكولات قياسية. يوفر للمستخدمين مرونة الاختيار بين استضافة الموصل ذاتياً عبر npm أو استخدام الخدمة المستضافة.",
+          "caution": "هذه أداة تكامل تقنية تتطلب إعداداً برمجياً؛ تأكد من أن سياسات الأمان في مؤسستك تسمح بربط خدمات الذكاء الاصطناعي التابعة لجهات خارجية بمثيل ServiceNow الخاص بك."
+        }
+      }
     },
     {
       "id": "github-949564493",
@@ -252,7 +459,30 @@
       "discovered_at": "2026-12-22",
       "kind": "mcp",
       "stars": 353,
-      "score": 2.5490032620257876
+      "score": 2.5490032620257876,
+      "copy": {
+        "en": {
+          "title": "hass-mcp",
+          "meta_description": "Connect Home Assistant to LLMs using the Model Context Protocol. An open-source server implementation for local home automation integration.",
+          "summary": "hass-mcp is an open-source server designed to bridge Home Assistant with Model Context Protocol (MCP) compatible LLMs. It enables users to query and control home automation entities through supported AI interfaces.",
+          "why": "It provides a standardized way to integrate smart home data into LLM workflows. The project is hosted on GitHub, allowing users to inspect the implementation and contribute to its development.",
+          "caution": "This is a technical tool requiring manual configuration and an existing Home Assistant instance; ensure you review the repository documentation for security implications regarding LLM access to your home devices."
+        },
+        "fr": {
+          "title": "hass-mcp",
+          "meta_description": "Connectez Home Assistant aux LLM via le protocole MCP. Un serveur open-source pour intégrer votre domotique aux modèles de langage.",
+          "summary": "hass-mcp est un serveur open-source conçu pour relier Home Assistant aux modèles de langage (LLM) compatibles avec le protocole MCP. Il permet d'interroger et de piloter des entités domotiques via des interfaces IA prises en charge.",
+          "why": "Il offre une méthode standardisée pour intégrer les données domotiques dans les flux de travail des LLM. Le projet est disponible sur GitHub, permettant aux utilisateurs d'examiner le code et de suivre son évolution.",
+          "caution": "Il s'agit d'un outil technique nécessitant une configuration manuelle et une instance Home Assistant existante ; vérifiez la documentation pour comprendre les risques liés à l'accès de l'IA à vos appareils."
+        },
+        "ar": {
+          "title": "hass-mcp",
+          "meta_description": "اربط Home Assistant بنماذج اللغة عبر بروتوكول MCP. خادم مفتوح المصدر لدمج أتمتة المنزل مع الذكاء الاصطناعي.",
+          "summary": "يعد hass-mcp خادماً مفتوح المصدر مصمماً لربط نظام Home Assistant بنماذج اللغة (LLM) المتوافقة مع بروتوكول سياق النموذج (MCP). يتيح للمستخدمين الاستعلام عن أجهزة الأتمتة المنزلية والتحكم فيها عبر واجهات الذكاء الاصطناعي المدعومة.",
+          "why": "يوفر وسيلة قياسية لدمج بيانات المنزل الذكي في سير عمل نماذج اللغة. المشروع متاح على منصة GitHub، مما يتيح للمستخدمين فحص الكود المصدري والمساهمة في تطويره.",
+          "caution": "هذه أداة تقنية تتطلب إعداداً يدوياً ووجود نظام Home Assistant مسبقاً؛ يرجى مراجعة وثائق المشروع لفهم الآثار الأمنية المترتبة على منح نماذج اللغة صلاحية الوصول إلى أجهزتك المنزلية."
+        }
+      }
     },
     {
       "id": "github-1154071796",
@@ -843,7 +1073,21 @@
       "score": 1.6989700043360187
     }
   ],
-  "published": [],
-  "failures": {},
+  "published": [
+    "github-1131742715",
+    "github-1136454470",
+    "github-1146091496",
+    "github-1156657180",
+    "github-1299249091",
+    "github-1300173275",
+    "github-1400665524",
+    "github-1471739272",
+    "github-1481629520",
+    "github-949564493"
+  ],
+  "failures": {
+    "github-953089294": "Thin or incorrect localized copy en",
+    "github-1489181077": "Thin or incorrect localized copy en"
+  },
   "source_note": "Multiple public catalogs; canonical publisher verification required; see SOURCE logs"
 }
