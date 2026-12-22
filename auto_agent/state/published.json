@@ -54594,5 +54594,80 @@
         "limitations": "يتطلب تشغيله توزيعة لينكس تعتمد على مدير الحزم APT. تختلف وظائف التطبيق بناءً على أذونات النظام والأوامر الخارجية المتوفرة."
       }
     }
+  },
+  {
+    "id": "tommy0103/obelisk",
+    "slug": "obelisk",
+    "name": "obelisk",
+    "description": "An open-source context engine. Every past context, queryable by agents, browsable by humans.",
+    "stars": 1030,
+    "last_release": "2026-10-08T19:06:20Z",
+    "last_push": "2026-12-22T02:07:14Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "Obelisk-0.2.5-linux-amd64.deb",
+      "Obelisk-0.2.5-mac-arm64.dmg",
+      "Obelisk-0.2.5-mac-x64.dmg"
+    ],
+    "repo_url": "https://github.com/tommy0103/obelisk",
+    "release_url": "https://github.com/tommy0103/obelisk/releases/tag/v0.2.5",
+    "topics": [
+      "agent",
+      "agent-sessions",
+      "ai-agent",
+      "ai-agent-tools",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agent-memory",
+      "deepseek-harness",
+      "developer-tools",
+      "hermes-agent",
+      "infrastructure",
+      "kimi-code",
+      "kiro",
+      "memory",
+      "pi-agent",
+      "query",
+      "queryable-data",
+      "session-tracker",
+      "zcode"
+    ],
+    "category": "Developer",
+    "score": 38.654,
+    "trends": [],
+    "selected_date": "2026-12-22",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/tommy0103/obelisk/main/app/build/icon.svg",
+    "copy": {
+      "en": {
+        "title": "obelisk Download & Desktop Guide | NEXDO",
+        "meta_description": "Download obelisk desktop app and CLI to index and query past coding agent sessions with SQLite. View open-source AGPL-3.0 release assets.",
+        "keyword": "obelisk desktop app",
+        "summary": "Obelisk is an open-source context engine that indexes historical coding agent sessions into a local SQLite database. It provides an Electron desktop application for human users to browse sessions, manage memories, and view usage statistics. Additionally, it offers a command-line interface and agent skill so coding agents can query their own past context.",
+        "benefits": "Enables coding agents to search their own historical session data rapidly using local queries. Provides a graphical interface for humans to review weekly recap cards and manage stored memories.",
+        "install": "Download the appropriate platform package from the official GitHub releases page or install via Node.js using npm install --global @obelisk-apps/cli. Alternatively, configure the application using the provided Nix flake inputs.",
+        "limitations": "Requires Node.js version 22.13 or newer for manual CLI usage. Specific desktop binaries depend on available release assets for Linux and macOS architectures."
+      },
+      "fr": {
+        "title": "obelisk Téléchargement et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez l'application de bureau obelisk et l'interface CLI pour indexer et interroger les sessions d'agents de code. Logiciel open-source AGPL-3.0.",
+        "keyword": "application de bureau obelisk",
+        "summary": "Obelisk est un moteur de contexte open-source qui indexe l'historique des sessions d'agents de code dans une base de données SQLite locale. Il comprend une application de bureau Electron permettant aux utilisateurs humains de parcourir les sessions et d'afficher des statistiques. L'outil fournit également une interface en ligne de commande pour permettre aux agents d'interroger leur propre contexte.",
+        "benefits": "Permet aux agents de code d'effectuer des recherches rapides dans leur historique de session via des requêtes locales. Offre une interface graphique pour consulter les cartes récapitulatives hebdomadaires et gérer les mémoires.",
+        "install": "Téléchargez le paquet de plateforme approprié depuis la page officielle des versions GitHub ou installez l'outil via Node.js en utilisant npm install --global @obelisk-apps/cli. Vous pouvez également configurer l'application à l'aide des entrées Nix fournies.",
+        "limitations": "Nécessite Node.js version 22.13 ou ultérieure pour l'utilisation manuelle de la CLI. Les binaires de bureau disponibles varient selon les architectures Linux et macOS prises en charge."
+      },
+      "ar": {
+        "title": "obelisk تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل تطبيق سطح المكتب obelisk وواجهة سطر الأوامر لفهرسة والاستعلام عن جلسات وكلاء البرمجة. ترخيص مفتوح المصدر AGPL-3.0.",
+        "keyword": "تطبيق سطح المكتب obelisk",
+        "summary": "أوبيليسك هو محرك سياق مفتوح المصدر يقوم بفهرسة جلسات وكلاء البرمجة السابقة في قاعدة بيانات SQLite محلية. يتضمن تطبيق سطح مكتب Electron يتيح للمستخدمين البشريين تصفح الجلسات وإدارة الذاكرة وعرض إحصاءات الاستخدام. كما يوفر واجهة سطر أوامر ومهارة وكيل تتيح لوكلاء البرمجة الاستعلام عن سياقهم السابق.",
+        "benefits": "يمكن وكلاء البرمجة من البحث في بيانات جلساتهم التاريخية بسرعة باستخدام استعلامات محلية. يوفر واجهة رسومية للبشر لمراجعة بطاقات الملخص الأسبوعية وإدارة الذكريات المخزنة.",
+        "install": "قم بتنزيل حزمة المنصة المناسبة من صفحة إصدارات GitHub الرسمية أو تثبيتها عبر Node.js باستخدام npm install --global @obelisk-apps/cli. بدلاً من ذلك، يمكنك تكوين التطبيق باستخدام مدخلات Nix المتوفرة.",
+        "limitations": "يتطلب الإصدار Node.js 22.13 أو أحدث لاستخدام سطر الأوامر اليدوي. تقتصر ثنائيات سطح المكتب على الأصول المتوفرة لمنصات لينكس وماك."
+      }
+    }
   }
 ]
