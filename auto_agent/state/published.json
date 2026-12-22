@@ -55093,5 +55093,74 @@
         "limitations": "على الرغم من دعمه لترحيل بيانات Gridea القديمة، إلا أنه مشروع مستقل ولا يتم صيانته من قبل فريق تطوير Gridea الأصلي."
       }
     }
+  },
+  {
+    "id": "battery-hub/battery-hub",
+    "slug": "battery-hub",
+    "name": "battery-hub",
+    "description": "Live battery monitor for wireless HID devices (mouse, keyboard, headset, controller) on Windows",
+    "stars": 402,
+    "last_release": "2026-12-22T14:16:52Z",
+    "last_push": "2026-12-22T14:16:57Z",
+    "license": "MIT",
+    "assets": [
+      "Battery-Hub-Installer-2.1.3.exe",
+      "Battery-Hub-Update-2.1.3.exe"
+    ],
+    "repo_url": "https://github.com/battery-hub/battery-hub",
+    "release_url": "https://github.com/battery-hub/battery-hub/releases/tag/v2.1.3",
+    "topics": [
+      "battery",
+      "battery-monitor",
+      "bluetooth",
+      "desktop-app",
+      "electron",
+      "gaming-peripherals",
+      "headset",
+      "hid",
+      "keyboard",
+      "mouse",
+      "node-hid",
+      "peripherals",
+      "system-tray",
+      "windows",
+      "wireless"
+    ],
+    "category": "Utilities",
+    "score": 69.751,
+    "trends": [],
+    "selected_date": "2026-12-22",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/battery-hub/battery-hub/main/src/renderer/app-icon.png",
+    "copy": {
+      "en": {
+        "title": "battery-hub | NEXDO",
+        "meta_description": "Monitor wireless device battery levels on Windows with Battery Hub. Get live dashboard stats, tray icons, and low-battery alerts for your HID peripherals.",
+        "keyword": "Battery Hub Windows",
+        "summary": "Battery Hub is an open-source utility designed to monitor the battery levels of wireless HID devices, including mice, keyboards, headsets, and controllers. It provides a centralized dashboard and system tray indicators to track charge status, drain rates, and estimated remaining time.",
+        "benefits": "The software offers customizable low-battery notifications to prevent unexpected power loss during use. It supports detailed usage history through 24-hour and 7-day charts for better power management.",
+        "install": "Download the official installer from the GitHub releases page at https://github.com/battery-hub/battery-hub/releases/latest. Alternatively, you can install it via the Windows Package Manager by running 'winget install DORON177.BatteryHub' in PowerShell.",
+        "limitations": "The installer is not code-signed, which may trigger Windows SmartScreen warnings; select 'More info' then 'Run anyway' to proceed. Only download from official GitHub or winget sources to avoid unauthorized third-party sites."
+      },
+      "fr": {
+        "title": "battery-hub | NEXDO",
+        "meta_description": "Surveillez le niveau de batterie de vos périphériques sans fil sous Windows avec Battery Hub. Accédez à un tableau de bord en direct et des alertes.",
+        "keyword": "Battery Hub Windows",
+        "summary": "Battery Hub est un utilitaire open-source permettant de surveiller le niveau de charge des périphériques sans fil HID tels que les souris, claviers, casques et manettes. Il centralise les informations via un tableau de bord et des icônes dans la barre des tâches pour suivre la consommation et l'autonomie restante.",
+        "benefits": "L'application propose des notifications de batterie faible personnalisables pour éviter les coupures imprévues. Elle inclut des graphiques historiques sur 24 heures et 7 jours pour analyser les taux de décharge.",
+        "install": "Téléchargez l'installateur officiel depuis la page des versions GitHub sur https://github.com/battery-hub/battery-hub/releases/latest. Vous pouvez également l'installer via le gestionnaire de paquets Windows en exécutant 'winget install DORON177.BatteryHub' dans PowerShell.",
+        "limitations": "L'installateur n'étant pas signé numériquement, Windows SmartScreen peut afficher une alerte ; choisissez 'Informations complémentaires' puis 'Exécuter quand même'. Utilisez uniquement les sources officielles pour éviter les sites tiers non autorisés."
+      },
+      "ar": {
+        "title": "battery-hub | NEXDO",
+        "meta_description": "راقب مستويات بطارية أجهزتك اللاسلكية على ويندوز باستخدام Battery Hub. احصل على لوحة تحكم حية وتنبيهات عند انخفاض الشحن.",
+        "keyword": "Battery Hub ويندوز",
+        "summary": "Battery Hub هو أداة مفتوحة المصدر لمراقبة مستويات بطارية أجهزة HID اللاسلكية مثل الفئران ولوحات المفاتيح وسماعات الرأس وأجهزة التحكم. يوفر البرنامج لوحة تحكم مركزية ومؤشرات في شريط المهام لمتابعة حالة الشحن ومعدلات التفريغ والوقت المتبقي.",
+        "benefits": "يوفر البرنامج تنبيهات قابلة للتخصيص عند انخفاض البطارية لتجنب انقطاع الطاقة المفاجئ أثناء الاستخدام. كما يدعم عرض سجلات الاستخدام عبر رسوم بيانية تغطي 24 ساعة و7 أيام لتحسين إدارة الطاقة.",
+        "install": "قم بتنزيل المثبت الرسمي من صفحة إصدارات GitHub على الرابط https://github.com/battery-hub/battery-hub/releases/latest. بدلاً من ذلك، يمكنك التثبيت عبر مدير حزم ويندوز بتنفيذ الأمر 'winget install DORON177.BatteryHub' في PowerShell.",
+        "limitations": "المثبت غير موقع رقمياً، مما قد يؤدي إلى ظهور تحذير من Windows SmartScreen؛ اختر 'مزيد من المعلومات' ثم 'التشغيل على أي حال'. تأكد من التنزيل فقط من المصادر الرسمية لتجنب المواقع غير المصرح بها."
+      }
+    }
   }
 ]

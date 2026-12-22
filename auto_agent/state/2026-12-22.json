@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139628,
+      "stars": 139632,
       "last_release": "2026-12-17T22:51:58Z",
       "last_push": "2026-12-22T14:05:39Z",
       "license": "Apache-2.0",
@@ -243,7 +243,7 @@
       "slug": "espconnect",
       "name": "ESPConnect",
       "description": "Zero-installation web application that lets you explore, back up, and manage your ESP32… right from your browser",
-      "stars": 2226,
+      "stars": 2227,
       "last_release": "2026-12-19T21:24:59Z",
       "last_push": "2026-12-22T12:31:05Z",
       "license": "MIT",
@@ -268,7 +268,7 @@
         "spiffs"
       ],
       "category": "Utilities",
-      "score": 73.92,
+      "score": 73.923,
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub",
@@ -721,7 +721,7 @@
       "slug": "tinta",
       "name": "tinta",
       "description": "Fast, lightweight markdown viewer & reader for Windows. Native C++ with Direct2D — <5MB binary, <100ms startup, no Electron. 10 themes, TOC, search, edit mode.",
-      "stars": 538,
+      "stars": 539,
       "last_release": "2026-12-17T15:25:24Z",
       "last_push": "2026-12-17T14:40:15Z",
       "license": "MIT",
@@ -749,7 +749,7 @@
         "windows-app"
       ],
       "category": "Creative",
-      "score": 64.219,
+      "score": 64.229,
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub",
@@ -813,7 +813,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 1998,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-22T14:05:25Z",
+      "last_push": "2026-12-22T14:16:00Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -843,7 +843,7 @@
         "winit"
       ],
       "category": "Creative",
-      "score": 59.807,
+      "score": 59.857,
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub Productivity",
@@ -1697,7 +1697,7 @@
       "slug": "witr",
       "name": "witr",
       "description": "Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI. ",
-      "stars": 23723,
+      "stars": 23724,
       "last_release": "2026-12-06T04:31:10Z",
       "last_push": "2026-12-22T13:29:25Z",
       "license": "Apache-2.0",
@@ -1935,10 +1935,10 @@
       "id": "0sec-labs/0security",
       "slug": "0security",
       "name": "0security",
-      "description": "Open-source framework to test, improve and secure code, AI applications and agents.",
+      "description": "The open-source framework to test, improve and secure code, AI applications and agents.",
       "stars": 2031,
       "last_release": "2026-12-09T01:38:51Z",
-      "last_push": "2026-12-22T14:12:36Z",
+      "last_push": "2026-12-22T14:25:32Z",
       "license": "Apache-2.0",
       "assets": [
         "0-windows-x64.exe",
@@ -1970,11 +1970,80 @@
         "vulnerability-scanner"
       ],
       "category": "Security",
-      "score": 61.443,
+      "score": 61.043,
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "battery-hub/battery-hub",
+      "slug": "battery-hub",
+      "name": "battery-hub",
+      "description": "Live battery monitor for wireless HID devices (mouse, keyboard, headset, controller) on Windows",
+      "stars": 402,
+      "last_release": "2026-12-22T14:16:52Z",
+      "last_push": "2026-12-22T14:16:57Z",
+      "license": "MIT",
+      "assets": [
+        "Battery-Hub-Installer-2.1.3.exe",
+        "Battery-Hub-Update-2.1.3.exe"
+      ],
+      "repo_url": "https://github.com/battery-hub/battery-hub",
+      "release_url": "https://github.com/battery-hub/battery-hub/releases/tag/v2.1.3",
+      "topics": [
+        "battery",
+        "battery-monitor",
+        "bluetooth",
+        "desktop-app",
+        "electron",
+        "gaming-peripherals",
+        "headset",
+        "hid",
+        "keyboard",
+        "mouse",
+        "node-hid",
+        "peripherals",
+        "system-tray",
+        "windows",
+        "wireless"
+      ],
+      "category": "Utilities",
+      "score": 69.751,
+      "trends": [],
+      "selected_date": "2026-12-22",
+      "discovery_source": "GitHub",
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/battery-hub/battery-hub/main/src/renderer/app-icon.png",
+      "copy": {
+        "en": {
+          "title": "battery-hub | NEXDO",
+          "meta_description": "Monitor wireless device battery levels on Windows with Battery Hub. Get live dashboard stats, tray icons, and low-battery alerts for your HID peripherals.",
+          "keyword": "Battery Hub Windows",
+          "summary": "Battery Hub is an open-source utility designed to monitor the battery levels of wireless HID devices, including mice, keyboards, headsets, and controllers. It provides a centralized dashboard and system tray indicators to track charge status, drain rates, and estimated remaining time.",
+          "benefits": "The software offers customizable low-battery notifications to prevent unexpected power loss during use. It supports detailed usage history through 24-hour and 7-day charts for better power management.",
+          "install": "Download the official installer from the GitHub releases page at https://github.com/battery-hub/battery-hub/releases/latest. Alternatively, you can install it via the Windows Package Manager by running 'winget install DORON177.BatteryHub' in PowerShell.",
+          "limitations": "The installer is not code-signed, which may trigger Windows SmartScreen warnings; select 'More info' then 'Run anyway' to proceed. Only download from official GitHub or winget sources to avoid unauthorized third-party sites."
+        },
+        "fr": {
+          "title": "battery-hub | NEXDO",
+          "meta_description": "Surveillez le niveau de batterie de vos périphériques sans fil sous Windows avec Battery Hub. Accédez à un tableau de bord en direct et des alertes.",
+          "keyword": "Battery Hub Windows",
+          "summary": "Battery Hub est un utilitaire open-source permettant de surveiller le niveau de charge des périphériques sans fil HID tels que les souris, claviers, casques et manettes. Il centralise les informations via un tableau de bord et des icônes dans la barre des tâches pour suivre la consommation et l'autonomie restante.",
+          "benefits": "L'application propose des notifications de batterie faible personnalisables pour éviter les coupures imprévues. Elle inclut des graphiques historiques sur 24 heures et 7 jours pour analyser les taux de décharge.",
+          "install": "Téléchargez l'installateur officiel depuis la page des versions GitHub sur https://github.com/battery-hub/battery-hub/releases/latest. Vous pouvez également l'installer via le gestionnaire de paquets Windows en exécutant 'winget install DORON177.BatteryHub' dans PowerShell.",
+          "limitations": "L'installateur n'étant pas signé numériquement, Windows SmartScreen peut afficher une alerte ; choisissez 'Informations complémentaires' puis 'Exécuter quand même'. Utilisez uniquement les sources officielles pour éviter les sites tiers non autorisés."
+        },
+        "ar": {
+          "title": "battery-hub | NEXDO",
+          "meta_description": "راقب مستويات بطارية أجهزتك اللاسلكية على ويندوز باستخدام Battery Hub. احصل على لوحة تحكم حية وتنبيهات عند انخفاض الشحن.",
+          "keyword": "Battery Hub ويندوز",
+          "summary": "Battery Hub هو أداة مفتوحة المصدر لمراقبة مستويات بطارية أجهزة HID اللاسلكية مثل الفئران ولوحات المفاتيح وسماعات الرأس وأجهزة التحكم. يوفر البرنامج لوحة تحكم مركزية ومؤشرات في شريط المهام لمتابعة حالة الشحن ومعدلات التفريغ والوقت المتبقي.",
+          "benefits": "يوفر البرنامج تنبيهات قابلة للتخصيص عند انخفاض البطارية لتجنب انقطاع الطاقة المفاجئ أثناء الاستخدام. كما يدعم عرض سجلات الاستخدام عبر رسوم بيانية تغطي 24 ساعة و7 أيام لتحسين إدارة الطاقة.",
+          "install": "قم بتنزيل المثبت الرسمي من صفحة إصدارات GitHub على الرابط https://github.com/battery-hub/battery-hub/releases/latest. بدلاً من ذلك، يمكنك التثبيت عبر مدير حزم ويندوز بتنفيذ الأمر 'winget install DORON177.BatteryHub' في PowerShell.",
+          "limitations": "المثبت غير موقع رقمياً، مما قد يؤدي إلى ظهور تحذير من Windows SmartScreen؛ اختر 'مزيد من المعلومات' ثم 'التشغيل على أي حال'. تأكد من التنزيل فقط من المصادر الرسمية لتجنب المواقع غير المصرح بها."
+        }
+      }
     }
   ],
   "published": [
@@ -1984,7 +2053,8 @@
     "yovoice",
     "editkin",
     "yt-dlp-gui",
-    "gridea-pro"
+    "gridea-pro",
+    "battery-hub"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2073,14 +2143,15 @@
     "yt-dlp-gui": 1,
     "clauth": 1,
     "gridea-pro": 1,
-    "0security": 1
+    "0security": 1,
+    "battery-hub": 1
   },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 11,
     "Productivity": 7,
     "Creative": 9,
-    "Utilities": 8,
+    "Utilities": 9,
     "Developer": 11
   }
 }
