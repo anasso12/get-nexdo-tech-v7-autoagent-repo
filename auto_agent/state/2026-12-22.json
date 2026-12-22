@@ -11,9 +11,9 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139625,
+      "stars": 139628,
       "last_release": "2026-12-17T22:51:58Z",
-      "last_push": "2026-12-22T13:48:01Z",
+      "last_push": "2026-12-22T14:05:39Z",
       "license": "Apache-2.0",
       "assets": [
         "codex-aarch64-apple-darwin.dmg",
@@ -119,7 +119,7 @@
       "slug": "rclone",
       "name": "rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 61875,
+      "stars": 61876,
       "last_release": "2026-12-09T20:24:19Z",
       "last_push": "2026-12-21T17:57:56Z",
       "license": "MIT",
@@ -355,7 +355,7 @@
       "description": "Mail and calendar for Linux, macOS and Windows. Gmail and IMAP accounts, Google Calendar, contacts, OpenPGP and S/MIME. GTK4 and libadwaita, written in Rust.",
       "stars": 656,
       "last_release": "2026-12-20T14:56:45Z",
-      "last_push": "2026-12-22T13:18:34Z",
+      "last_push": "2026-12-22T14:05:59Z",
       "license": "GPL-3.0",
       "assets": [
         "penguin-mail-1.1.2-1.aarch64.rpm",
@@ -388,7 +388,7 @@
         "windows-app"
       ],
       "category": "Productivity",
-      "score": 70.103,
+      "score": 70.003,
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub Productivity",
@@ -681,7 +681,7 @@
         "vpn"
       ],
       "category": "Security",
-      "score": 66.875,
+      "score": 65.675,
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub",
@@ -813,7 +813,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 1998,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-22T13:55:17Z",
+      "last_push": "2026-12-22T14:05:25Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -854,7 +854,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20387,
+      "stars": 20388,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-21T23:03:49Z",
       "license": "GPL-3.0",
@@ -1697,7 +1697,7 @@
       "slug": "witr",
       "name": "witr",
       "description": "Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI. ",
-      "stars": 23722,
+      "stars": 23723,
       "last_release": "2026-12-06T04:31:10Z",
       "last_push": "2026-12-22T13:29:25Z",
       "license": "Apache-2.0",
@@ -1930,6 +1930,51 @@
           "limitations": "على الرغم من دعمه لترحيل بيانات Gridea القديمة، إلا أنه مشروع مستقل ولا يتم صيانته من قبل فريق تطوير Gridea الأصلي."
         }
       }
+    },
+    {
+      "id": "0sec-labs/0security",
+      "slug": "0security",
+      "name": "0security",
+      "description": "Open-source framework to test, improve and secure code, AI applications and agents.",
+      "stars": 2031,
+      "last_release": "2026-12-09T01:38:51Z",
+      "last_push": "2026-12-22T14:12:36Z",
+      "license": "Apache-2.0",
+      "assets": [
+        "0-windows-x64.exe",
+        "0security-windows-x64.exe",
+        "foxguard-windows-x64.exe"
+      ],
+      "repo_url": "https://github.com/0sec-labs/0security",
+      "release_url": "https://github.com/0sec-labs/0security/releases/tag/v0.49.0",
+      "topics": [
+        "agent-security",
+        "ai-agents",
+        "ai-security",
+        "ai-testing",
+        "application-security",
+        "binary-analysis",
+        "code-review",
+        "developer-tools",
+        "llm-evaluation",
+        "llm-security",
+        "llm-testing",
+        "mcp",
+        "penetration-testing",
+        "prompt-injection",
+        "prompt-optimization",
+        "regression-testing",
+        "sbom",
+        "security-research",
+        "vulnerability-detection",
+        "vulnerability-scanner"
+      ],
+      "category": "Security",
+      "score": 61.443,
+      "trends": [],
+      "selected_date": "2026-12-22",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -1979,7 +2024,8 @@
     "kitty": "No verified app logo in publisher README or repository",
     "cli": "No verified app logo in publisher README or repository",
     "witr": "No verified app logo in publisher README or repository",
-    "clauth": "No verified app logo in publisher README or repository"
+    "clauth": "No verified app logo in publisher README or repository",
+    "0security": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2026,11 +2072,12 @@
     "witr": 1,
     "yt-dlp-gui": 1,
     "clauth": 1,
-    "gridea-pro": 1
+    "gridea-pro": 1,
+    "0security": 1
   },
   "target_per_category": 10,
   "available_by_category": {
-    "Security": 10,
+    "Security": 11,
     "Productivity": 7,
     "Creative": 9,
     "Utilities": 8,
