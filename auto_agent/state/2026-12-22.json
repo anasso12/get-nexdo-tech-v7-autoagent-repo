@@ -1780,7 +1780,37 @@
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/imsyy/yt-dlp-gui/master/public/app-icon.svg",
+      "copy": {
+        "en": {
+          "title": "yt-dlp-gui Download & Desktop Guide | NEXDO",
+          "meta_description": "Download yt-dlp-gui for Windows, macOS, and Linux. Read the desktop setup guide, features, and system requirements from the official publisher repository.",
+          "keyword": "yt-dlp-gui desktop download",
+          "summary": "yt-dlp-gui is a modern cross-platform desktop application built with Tauri and Vue that provides a graphical interface for the yt-dlp tool. It allows users to download videos and audio from YouTube, Bilibili, TikTok, and over 1,000 supported sites without using the command line. The software includes queue management, real-time progress tracking, subtitle extraction, and playlist support.",
+          "benefits": "Provides a native desktop interface that eliminates the need for terminal commands while retaining core downloader features. Includes built-in toolbox utilities such as a thumbnail downloader, subtitle extractor, and live chat archiver.",
+          "install": "Obtain the installation files directly from the official GitHub releases page. Select the appropriate installer or package for your operating system, such as the Windows setup executable, macOS disk image, or Linux AppImage, deb, and rpm packages.",
+          "limitations": "Requires downloading the yt-dlp binary separately during initial setup from within the application settings. Accessing age-restricted or members-only content requires manual configuration of authentication cookies."
+        },
+        "fr": {
+          "title": "yt-dlp-gui Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez yt-dlp-gui pour Windows, macOS et Linux. Consultez le guide d'installation, les fonctionnalités et les prérequis de l'éditeur officiel.",
+          "keyword": "yt-dlp-gui téléchargement bureau",
+          "summary": "yt-dlp-gui est une application de bureau multiplateforme moderne conçue avec Tauri et Vue qui offre une interface graphique pour l'outil yt-dlp. Elle permet de télécharger des vidéos et des fichiers audio de YouTube, Bilibili, TikTok et plus de 1 000 sites compatibles sans utiliser la ligne de commande. Le logiciel comprend la gestion des files d'attente, le suivi de la progression en temps réel, l'extraction de sous-titres et la prise en charge des listes de lecture.",
+          "benefits": "Fournit une interface de bureau native qui évite l'utilisation de commandes de terminal tout en conservant les fonctionnalités principales. Intègre des outils utilitaires tels qu'un téléchargeur de miniatures, un extracteur de sous-titres et un archiveur de chat en direct.",
+          "install": "Récupérez les fichiers d'installation directement depuis la page officielle des versions sur GitHub. Sélectionnez le programme d'installation ou le paquet adapté à votre système d'exploitation, qu'il s'agisse de Windows, macOS ou Linux.",
+          "limitations": "Nécessite le téléchargement séparé du binaire yt-dlp lors de la configuration initiale dans les paramètres de l'application. L'accès au contenu restreint ou réservé aux membres demande une configuration manuelle des cookies."
+        },
+        "ar": {
+          "title": "yt-dlp-gui تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل yt-dlp-gui لأنظمة Windows وmacOS وLinux. اقرأ دليل الإعداد والميزات من مستودع الناشر الرسمي.",
+          "keyword": "تنزيل yt-dlp-gui سطح المكتب",
+          "summary": "برنامج yt-dlp-gui هو تطبيق سطح مكتب حديث ومتعدد المنصات مبني باستخدام Tauri و Vue يوفر واجهة رسومية لأداة yt-dlp. يتيح للمستخدمين تنزيل الفيديو والصوت من YouTube و Bilibili و TikTok وأكثر من 1000 موقع مدعوم دون الحاجة إلى استخدام سطر الأوامر. يتضمن البرنامج إدارة صف الانتظار، وتتبع التقدم في الوقت الفعلي، واستخراج الترجمة، ودعم قوائم التشغيل.",
+          "benefits": "يوفر واجهة سطح مكتب أصلية تلغي الحاجة إلى أوامر الطرفية مع الحفاظ على ميزات التنزيل الأساسية. يتضمن أدوات مدمجة مثل أداة تنزيل الصور المصغرة ومستخرج الترجمة ومؤرشف الدردشة المباشرة.",
+          "install": "احصل على ملفات التثبيت مباشرة من صفحة الإصدارات الرسمية على GitHub. حدد المثبت أو الحزمة المناسبة لنظام التشغيل الخاص بك، مثل ملفات Windows التنفيذية أو صور قرص macOS أو حزم Linux.",
+          "limitations": "يتطلب تنزيل ثنائي yt-dlp بشكل منفصل أثناء الإعداد الأولي من داخل إعدادات التطبيق. يتطلب الوصول إلى المحتوى المقيد بعمر أو للمنتسبين إعداداً يدوياً لملفات تعريف الارتباط الخاصة المصادقة."
+        }
+      }
     },
     {
       "id": "uwuclxdy/clauth",
@@ -1877,7 +1907,8 @@
     "pluton",
     "skills-manager",
     "yovoice",
-    "editkin"
+    "editkin",
+    "yt-dlp-gui"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1915,7 +1946,8 @@
     "mindolph": "No verified app logo in publisher README or repository",
     "borg-calendar": "No verified app logo in publisher README or repository",
     "kitty": "No verified app logo in publisher README or repository",
-    "cli": "No verified app logo in publisher README or repository"
+    "cli": "No verified app logo in publisher README or repository",
+    "witr": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -1958,7 +1990,9 @@
     "pluton": 1,
     "skills-manager": 1,
     "yovoice": 1,
-    "editkin": 1
+    "editkin": 1,
+    "witr": 1,
+    "yt-dlp-gui": 1
   },
   "target_per_category": 10,
   "available_by_category": {
