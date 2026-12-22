@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139632,
+      "stars": 139634,
       "last_release": "2026-12-17T22:51:58Z",
       "last_push": "2026-12-22T14:05:39Z",
       "license": "Apache-2.0",
@@ -429,7 +429,7 @@
         "windows"
       ],
       "category": "Creative",
-      "score": 69.895,
+      "score": 69.845,
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub Productivity",
@@ -813,7 +813,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 1998,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-22T14:16:00Z",
+      "last_push": "2026-12-22T14:31:56Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -843,7 +843,7 @@
         "winit"
       ],
       "category": "Creative",
-      "score": 59.857,
+      "score": 59.907,
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub Productivity",
@@ -1938,7 +1938,7 @@
       "description": "The open-source framework to test, improve and secure code, AI applications and agents.",
       "stars": 2031,
       "last_release": "2026-12-09T01:38:51Z",
-      "last_push": "2026-12-22T14:25:32Z",
+      "last_push": "2026-12-22T14:25:54Z",
       "license": "Apache-2.0",
       "assets": [
         "0-windows-x64.exe",
@@ -1970,7 +1970,7 @@
         "vulnerability-scanner"
       ],
       "category": "Security",
-      "score": 61.043,
+      "score": 61.093,
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub",
@@ -2044,6 +2044,38 @@
           "limitations": "المثبت غير موقع رقمياً، مما قد يؤدي إلى ظهور تحذير من Windows SmartScreen؛ اختر 'مزيد من المعلومات' ثم 'التشغيل على أي حال'. تأكد من التنزيل فقط من المصادر الرسمية لتجنب المواقع غير المصرح بها."
         }
       }
+    },
+    {
+      "id": "repoprompt/repoprompt-ce",
+      "slug": "repoprompt-ce",
+      "name": "repoprompt-ce",
+      "description": "Community edition of RepoPrompt: a native macOS context engineering app for AI coding agents, with an MCP CLI.",
+      "stars": 1012,
+      "last_release": "2026-11-21T02:35:07Z",
+      "last_push": "2026-12-22T13:30:32Z",
+      "license": "Apache-2.0",
+      "assets": [
+        "RepoPrompt-1.10.0-44.pkg"
+      ],
+      "repo_url": "https://github.com/repoprompt/repoprompt-ce",
+      "release_url": "https://github.com/repoprompt/repoprompt-ce/releases/tag/v1.10.0",
+      "topics": [
+        "ai-agents",
+        "coding-agents",
+        "context-engineering",
+        "developer-tools",
+        "macos",
+        "mcp",
+        "model-context-protocol",
+        "prompt-engineering",
+        "swift"
+      ],
+      "category": "Developer",
+      "score": 38.562,
+      "trends": [],
+      "selected_date": "2026-12-22",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -2095,7 +2127,8 @@
     "cli": "No verified app logo in publisher README or repository",
     "witr": "No verified app logo in publisher README or repository",
     "clauth": "No verified app logo in publisher README or repository",
-    "0security": "No verified app logo in publisher README or repository"
+    "0security": "No verified app logo in publisher README or repository",
+    "repoprompt-ce": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2144,7 +2177,8 @@
     "clauth": 1,
     "gridea-pro": 1,
     "0security": 1,
-    "battery-hub": 1
+    "battery-hub": 1,
+    "repoprompt-ce": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -2152,6 +2186,6 @@
     "Productivity": 7,
     "Creative": 9,
     "Utilities": 9,
-    "Developer": 11
+    "Developer": 12
   }
 }
