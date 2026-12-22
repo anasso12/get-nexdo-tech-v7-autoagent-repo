@@ -1494,7 +1494,37 @@
       "trends": [],
       "selected_date": "2026-12-22",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/leemysw/yovoice/main/desktop/icon/voice-workbench-app-icon-v1.png",
+      "copy": {
+        "en": {
+          "title": "yovoice Download & Desktop Guide | NEXDO",
+          "meta_description": "Explore yovoice, an open-source local AI audio and music studio for macOS, Windows, and Linux. Read installation steps, requirements, and features.",
+          "keyword": "yovoice desktop app",
+          "summary": "yovoice is an open-source, local-first audio and music creation studio designed for macOS, Windows, and Linux. It enables users to convert text into speech, clone voices, compose songs with lyrics, and build multi-track scores entirely on their local machine. Operating 100% offline, the software involves zero cloud API calls or recurring per-character fees.",
+          "benefits": "Users can execute zero-shot voice cloning and emotional performance controls directly on local hardware without sending manuscripts to the cloud. The Apache-2.0 licensed utility runs locally to eliminate Python environment setup issues and external subscription costs.",
+          "install": "Obtain the appropriate installer package for your operating system from the official GitHub releases repository at https://github.com/leemysw/yovoice/releases. Run the downloaded setup executable or package following standard local installation prompts for macOS, Windows, or Linux.",
+          "limitations": "Hardware constraints apply since performance depends heavily on local CPU and GPU capabilities. Exact system requirements for running local AI models locally are maintained in the official publisher documentation."
+        },
+        "fr": {
+          "title": "yovoice Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Découvrez yovoice, un studio audio et musical IA local et open-source pour macOS, Windows et Linux. Consultez les étapes d'installation et les fonctions.",
+          "keyword": "application de bureau yovoice",
+          "summary": "yovoice est un studio de création audio et musicale open-source et local pour macOS, Windows et Linux. Il permet de transformer du texte en parole, de cloner des voix, de composer des chansons avec paroles et de gérer des partitions multipistes directement sur votre machine. Fonctionnant entièrement hors ligne, le logiciel n'effectue aucun appel API cloud ni frais par caractère.",
+          "benefits": "Les utilisateurs peuvent effectuer un clonage vocal zéro-shot et contrôler des performances émotionnelles sans envoyer de données vers le cloud. Cet outil sous licence Apache-2.0 fonctionne localement pour s'affranchir des configurations Python complexes et des coûts d'abonnement.",
+          "install": "Téléchargez le paquet d'installation adapté à votre système d'exploitation depuis le dépôt officiel GitHub sur https://github.com/leemysw/yovoice/releases. Exécutez le fichier d'installation téléchargé en suivant les instructions locales standard pour macOS, Windows ou Linux.",
+          "limitations": "Des contraintes matérielles s'appliquent car les performances dépendent des capacités du processeur et de la carte graphique locale. Les spécifications exactes requises sont documentées par l'éditeur officiel."
+        },
+        "ar": {
+          "title": "تحميل برنامج yovoice ودليل سطح المكتب | NEXDO",
+          "meta_description": "استكشف yovoice، استوديو صوت وموسيقى ذكاء اصطناعي محلي ومفتوح المصدر لنظام التشغيل macOS وWindows وLinux. اقرأ خطوات التثبيت والميزات.",
+          "keyword": "تطبيق سطح المكتب yovoice",
+          "summary": "برنامج yovoice هو استوديو لإنشاء الصوت والموسيقى محلي ومفتوح المصدر لأنظمة macOS وWindows وLinux. يتيح للمستخدمين تحويل النص إلى كلام، واستنساخ الأصوات، وتأليف الأغاني مع كلمات، وترتيب النتائج متعددة المسارات بالكامل على أجهزتهم المحلية. يعمل البرنامج دون اتصال بالإنترنت بنسبة 100% دون أي استدعاءات واجهة برمجة تطبيقات سحابية أو رسوم لكل حرف.",
+          "benefits": "يمكن للمستخدمين تنفيذ استنساخ صوتي سريع والتحكم في الأداء العاطفي مباشرة على الأجهزة المحلية دون مغادرة البيانات للحاسوب. يعمل البرنامج المرخص برخصة Apache-2.0 محلياً لتجنب مشاكل إعداد بيئة بايثون وتكاليف الاشتراكات المتكررة.",
+          "install": "احصل على حزمة التثبيت المناسبة لنظام تشغيلك من مستودع إصدارات GitHub الرسمي على الرابط https://github.com/leemysw/yovoice/releases. قم بتشغيل ملف الإعداد الذي تم تنزيله باتباع مطالبات التثبيت المحلية القياسية لنظام macOS أو Windows أو Linux.",
+          "limitations": "توجد قيود على الأجهزة نظراً لأن الأداء يعتمد بشكل كبير على إمكانيات وحدة المعالجة المركزية وحدة رسوميات الجهاز المحلي. يتم الاحتفاظ بمتطلبات التشغيل الدقيقة في مستندات الناشر الرسمية."
+        }
+      }
     },
     {
       "id": "Hao0321/Editkin",
@@ -1815,7 +1845,8 @@
   "published": [
     "obelisk",
     "pluton",
-    "skills-manager"
+    "skills-manager",
+    "yovoice"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1894,7 +1925,8 @@
     "kitty": 1,
     "cli": 1,
     "pluton": 1,
-    "skills-manager": 1
+    "skills-manager": 1,
+    "yovoice": 1
   },
   "target_per_category": 10,
   "available_by_category": {
