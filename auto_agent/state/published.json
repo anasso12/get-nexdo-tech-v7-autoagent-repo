@@ -54669,5 +54669,64 @@
         "limitations": "يتطلب الإصدار Node.js 22.13 أو أحدث لاستخدام سطر الأوامر اليدوي. تقتصر ثنائيات سطح المكتب على الأصول المتوفرة لمنصات لينكس وماك."
       }
     }
+  },
+  {
+    "id": "plutonhq/pluton",
+    "slug": "pluton",
+    "name": "pluton",
+    "description": "A modern, self-hosted backup solution for secure, encrypted backups across local and cloud storage.",
+    "stars": 917,
+    "last_release": "2026-12-22T06:26:06Z",
+    "last_push": "2026-12-22T07:01:47Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "Pluton-aarch64.AppImage",
+      "pluton-setup.exe",
+      "Pluton-x86_64.AppImage"
+    ],
+    "repo_url": "https://github.com/plutonhq/pluton",
+    "release_url": "https://github.com/plutonhq/pluton/releases/tag/pluton-v0.26.0",
+    "topics": [
+      "3-2-1-backup",
+      "backup",
+      "restic",
+      "self-hosted"
+    ],
+    "category": "Security",
+    "score": 71.848,
+    "trends": [],
+    "selected_date": "2026-12-22",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/plutonhq/pluton/main/frontend/public/icons/icon-48x48.png",
+    "copy": {
+      "en": {
+        "title": "pluton Download & Desktop Guide | NEXDO",
+        "meta_description": "Download pluton for desktop to manage secure, encrypted backups across local and cloud storage destinations with Restic and Rclone integration.",
+        "keyword": "pluton desktop backup",
+        "summary": "Pluton is a self-hosted backup management platform that facilitates automated and incremental data backups to local and cloud storage. It integrates Restic for encryption and compression alongside Rclone for broad cloud storage connectivity through a web interface. The software supports flexible scheduling, snapshot replication, and event notifications.",
+        "benefits": "Provides end-to-end encryption with retention policies and real-time progress tracking for all backup jobs. Allows easy data restoration and supports over seventy cloud storage providers.",
+        "install": "Download the desktop installers directly from the official download page at usepluton.com. Alternatively, deployment is available using Docker and Docker Compose with the official plutonhq/pluton image.",
+        "limitations": "Requires manual configuration of environment variables such as encryption keys and administrator credentials. Certain storage targets and local directories must be explicitly mapped or mounted."
+      },
+      "fr": {
+        "title": "Télécharger pluton et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez l'application de bureau pluton pour gérer des sauvegardes chiffrées sur le stockage local et cloud grâce à Restic et Rclone.",
+        "keyword": "pluton sauvegarde bureau",
+        "summary": "Pluton est une plateforme de gestion de sauvegardes auto-hébergée qui simplifie les sauvegardes automatisées et incrémentielles vers diverses destinations de stockage. Elle combine les outils Restic pour le chiffrement et Rclone pour la connectivité cloud au sein d'une interface web intuitive. La solution offre une planification flexible, la réplication de sauvegardes et des notifications d'événements.",
+        "benefits": "Assure un chiffrement de bout en bout avec des politiques de rétention et un suivi de progression en temps réel. Permet une restauration aisée des données et prend en charge plus de soixante-dix fournisseurs de stockage cloud.",
+        "install": "Téléchargez les programmes d'installation pour bureau directement depuis la page officielle usepluton.com/download. L'application peut également s'exécuter à l'aide de Docker et Docker Compose en utilisant l'image officielle.",
+        "limitations": "Nécessite la configuration manuelle de variables d'environnement incluant les clés de chiffrement et les identifiants administrateur. Les répertoires locaux et les cibles de stockage doivent être explicitement montés ou configurés."
+      },
+      "ar": {
+        "title": "تنزيل pluton ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب pluton لإدارة النسخ الاحتياطية المشفرة الآمنة عبر التخزين المحلي والسحابي باستخدام أدوات متكاملة.",
+        "keyword": "pluton نسخة احتياطية لسطح المكتب",
+        "summary": "بلوتون هو منصة لإدارة النسخ الاحتياطي ذاتية الاستضافة تسهل عملية النسخ الاحتياطي التلقائي والتزايدي عبر وجهات التخزين المحلية والسحابية. يدمج التطبيق أدوات قوية مثل Restic للنسخ المشفر المضغوط و Rclone للاتصال بالتخزين السحابي من خلال واجهة ويب موحدة. يدعم البرنامج الجدولة المرنة وتكرار النسخ الاحتياطي وإشعارات الأحداث.",
+        "benefits": "يوفر تشفيراً من البداية إلى النهاية مع سياسات الاحتفاظ بالبيانات وتتبع التقدم في الوقت الفعلي لجميع مهام النسخ. يتيح استعادة البيانات بسهولة ويدعم أكثر من سبعين مزود تخزين سحابي.",
+        "install": "قم بتنزيل مثبتات سطح المكتب مباشرة من صفحة التنزيل الرسمية على usepluton.com. بدلاً من ذلك، يتوفر التشغيل باستخدام Docker و Docker Compose عبر الصورة الرسمية المخصصة للتطبيق.",
+        "limitations": "يتطلب إعداداً يدويناً لمتغيرات البيئة مثل مفاتيح التشفير وبيانات اعتماد المسؤول. يجب تعيين أو ربط مسارات التخزين المحلية والمجلدات المستهدفة بوضوح."
+      }
+    }
   }
 ]
