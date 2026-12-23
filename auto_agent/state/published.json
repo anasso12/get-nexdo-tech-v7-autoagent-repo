@@ -55231,5 +55231,70 @@
         "limitations": "يُعد Synara برنامجاً في مراحل التطوير المبكرة، مما يعني أن واجهات برمجة التطبيقات وتفاصيل الواجهة معرضة للتغيير المستمر."
       }
     }
+  },
+  {
+    "id": "dubeyKartikay/lazyspotify",
+    "slug": "lazyspotify",
+    "name": "lazyspotify",
+    "description": "Terminal Spotify client for macOS and Linux",
+    "stars": 457,
+    "last_release": "2026-11-17T17:57:01Z",
+    "last_push": "2026-12-22T22:53:00Z",
+    "license": "MIT",
+    "assets": [
+      "lazyspotify-0.6.1-1.fc44.x86_64.rpm",
+      "lazyspotify_0.6.1-1.noble1_amd64.deb",
+      "lazyspotify_0.6.1-1.resolute1_amd64.deb"
+    ],
+    "repo_url": "https://github.com/dubeyKartikay/lazyspotify",
+    "release_url": "https://github.com/dubeyKartikay/lazyspotify/releases/tag/v0.6.1",
+    "topics": [
+      "cli",
+      "go",
+      "homebrew",
+      "librespot",
+      "linux",
+      "macos",
+      "music-player",
+      "spotify",
+      "terminal",
+      "tui"
+    ],
+    "category": "Creative",
+    "score": 32.719,
+    "trends": [],
+    "selected_date": "2026-12-23",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/dubeyKartikay/lazyspotify/main/docs/assets/logo.png",
+    "copy": {
+      "en": {
+        "title": "lazyspotify Download & Desktop Guide | NEXDO",
+        "meta_description": "Download lazyspotify for macOS and Linux. Review terminal client requirements, MIT license details, configuration steps, and verified install methods.",
+        "keyword": "lazyspotify desktop client",
+        "summary": "lazyspotify is a terminal-based Spotify client designed for macOS and Linux environments. It requires a Spotify Premium account, a working system keyring or token store, and an explicit Spotify app client ID for API access. Users must also configure a browser-based login and a player daemon for audio playback.",
+        "benefits": "Enables direct music streaming and playlist navigation entirely from the command line interface. Supports multiple package formats including Homebrew, DEB, and RPM for straightforward deployment.",
+        "install": "Download the latest release package from the official GitHub repository or install via Homebrew, dpkg, or dnf commands. Ensure you configure your Spotify Client ID in the config.yml file before starting the application.",
+        "limitations": "Requires a Spotify Premium subscription and external setup steps such as creating a Spotify developer app. Clipboard support on Linux additionally requires xclip, xsel, or wl-clipboard utilities."
+      },
+      "fr": {
+        "title": "lazyspotify : Téléchargement et Guide Bureau",
+        "meta_description": "Téléchargez lazyspotify pour macOS et Linux. Consultez les exigences du client terminal, la licence MIT, les étapes de configuration et l'installation.",
+        "keyword": "client terminal spotify macos linux",
+        "summary": "lazyspotify est un client Spotify en mode terminal conçu pour les systèmes macOS et Linux. L'application nécessite un compte Spotify Premium, un trousseau de clés système fonctionnel ainsi qu'un identifiant client d'application Spotify. Les utilisateurs doivent configurer une connexion via le navigateur et un démon de lecture audio.",
+        "benefits": "Permet de contrôler la lecture de musique et de naviguer dans les bibliothèques directement depuis l'interface en ligne de commande. Offre la compatibilité avec divers formats de paquets pour une installation adaptée à votre distribution.",
+        "install": "Téléchargez le paquet officiel depuis le dépôt GitHub ou installez l'outil via Homebrew, dpkg ou dnf selon votre système. Configurez ensuite votre identifiant client Spotify dans le fichier config.yml avant le premier lancement.",
+        "limitations": "Nécessite un abonnement Spotify Premium ainsi qu'une configuration préalable des identifiants de développement. La prise en charge du presse-papiers sous Linux dépend d'utilitaires externes comme xclip ou xsel."
+      },
+      "ar": {
+        "title": "تحميل برنامج lazyspotify ودليل سطح المكتب",
+        "meta_description": "قم بتنزيل تطبيق lazyspotify لأنظمة ماك واللينكس. تعرف على المتطلبات ورخصة MIT وخطوات التثبيت الرسمية.",
+        "keyword": "عميل سبوتيفاي للطرفية",
+        "summary": "برنامج lazyspotify هو عميل سبوتيفاي مخصص للطرفية يعمل على أنظمة ماك و لينكس. يتطلب التشغيل حساب سبوتيفاي مميز، نظام مفاتيح آمن، ومعرف عميل خاص بتطبيق سبوتيفاي للوصول إلى واجهة برمجة التطبيقات. يتوجب على المستخدمين أيضا إعداد تسجيل الدخول عبر المتصفح ومشغل الصوت الداخلي.",
+        "benefits": "يوفر إمكانية بث الموسيقى والتنقل في قوائم التشغيل مباشرة من واجهة سطر الأوامر. يدعم تثبيت الحزم عبر مدير الحزم Homebrew أو صيغ حزم توزيعات لينكس المختلفة.",
+        "install": "قم بتنزيل حزمة الإصدار الأحدث من مستودع جيت هاب الرسمى أو استخدم أوامر التثبيت الخاصة بـ Homebrew أو dpkg أو dnf. تأكد من إعداد معرف العميل الخاص بك في ملف الإعدادات قبل بدء تشغيل التطبيق.",
+        "limitations": "يستوجب اشتراك سبوتيفاي مميز وخطوات إعداد مسبقة لإنشاء تطبيق مطور. تتطلب ميزة الحافظة على لينكس تثبيت أدوات إضافية مثل xclip أو xsel."
+      }
+    }
   }
 ]
