@@ -1692,7 +1692,37 @@
       "trends": [],
       "selected_date": "2026-12-23",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/EasyTier/EasyTier/main/assets/edgeone.png",
+      "copy": {
+        "en": {
+          "title": "EasyTier Download & Desktop Guide | NEXDO",
+          "meta_description": "Download EasyTier for desktop. Explore decentralized mesh VPN features, LGPL-3.0 license details, and official repository installation steps.",
+          "keyword": "EasyTier desktop",
+          "summary": "EasyTier is a decentralized mesh virtual private network solution featuring WireGuard support, built with Rust and Tokio. It provides cross-platform connectivity without requiring centralized services, using peer-to-peer connections and NAT traversal. Users can configure the software through web management, command-line interfaces, or client applications.",
+          "benefits": "Includes options for intelligent routing, subnet proxies, and AES-GCM or WireGuard encryption. Operates across various architectures with zero-configuration statically linked executables.",
+          "install": "Download the software directly from the official GitHub releases page or repository. Follow platform-specific scripts or executable downloads provided in the publisher repository.",
+          "limitations": "Requires careful manual parameter configuration such as network names and secrets to prevent connection conflicts. Administrative privileges or specific command scripts may be necessary depending on the operating system."
+        },
+        "fr": {
+          "title": "Télécharger EasyTier et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez EasyTier pour ordinateur. Découvrez le VPN maillé décentralisé, la licence LGPL-3.0 et les instructions d'installation officielles.",
+          "keyword": "EasyTier bureau",
+          "summary": "EasyTier est une solution de réseau privé virtuel maillé et décentralisé prenant en charge WireGuard, conçue en Rust et Tokio. Elle permet une connectivité décentralisée sans services centraux grâce au pair-à-pair et au franchissement NAT. Les utilisateurs peuvent administrer le réseau via une interface web, une ligne de commande ou des applications clientes.",
+          "benefits": "Intègre un routage intelligent, des proxys de sous-réseau et un chiffrement AES-GCM ou WireGuard. Fonctionne sur diverses architectures avec des exécutables adaptés.",
+          "install": "Téléchargez le logiciel depuis la page officielle des versions GitHub ou le dépôt officiel. Utilisez les scripts fournis ou les exécutables indiqués par l'éditeur.",
+          "limitations": "Nécessite une configuration manuelle minutieuse des paramètres de réseau pour éviter les conflits. Des privilèges administratifs peuvent être requis selon le système d'exploitation."
+        },
+        "ar": {
+          "title": "تنزيل EasyTier ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل EasyTier لسطح المكتب. استكشف ميزات الشبكة الافتراضية اللامركزية، وتفاصيل ترخيص LGPL-3.0، وخطوات التثبيت الرسمية.",
+          "keyword": "EasyTier سطح المكتب",
+          "summary": "برنامج EasyTier هو حل شبكة افتراضية خاصة شبكية لامركزية يدعم بروتوكول WireGuard ومطور باستخدام لغة Rust وTokio. يوفر اتصالاً عبر الأجهزة دون الحاجة لخدمات مركزية، معتمداً على الاتصال المباشر بين النظراء واجتياز NAT. يمكن للمستخدمين إدارة الشبكة عبر واجهة الويب أو سطر الأوامر أو عملاء سطح المكتب.",
+          "benefits": "يضم خيارات للتوجيه الذكي، ووكلاء الشبكات الفرعية، وتشفير AES-GCM أو WireGuard. يعمل عبر معماريات مختلفة باستخدام ملفات تنفيذية بسيطة.",
+          "install": "قم بتنزيل البرنامج مباشرة من صفحة الإصدارات الرسمية على GitHub أو المستودع الرسمي. اتبع نصوص التثبيت أو الملفات التنفيذية الموصى بها من الناشر.",
+          "limitations": "يتطلب إعداداً يدويًا دقيقاً لمعلمات الشبكة لتجنب التعارضات. قد تكون صلاحيات المسؤول أو نصوص الأوامر الخاصة مطلوبة بناءً على نظام التشغيل."
+        }
+      }
     },
     {
       "id": "promptdriven/pdd",
@@ -2044,7 +2074,8 @@
   ],
   "published": [
     "synara",
-    "lazyspotify"
+    "lazyspotify",
+    "easytier"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2132,7 +2163,8 @@
     "cli": 1,
     "lazyspotify": 1,
     "mindolph": 1,
-    "borg-calendar": 1
+    "borg-calendar": 1,
+    "easytier": 1
   },
   "target_per_category": 10,
   "available_by_category": {
