@@ -55478,5 +55478,73 @@
         "limitations": "متطلبات النظام المحددة وتاريخ الإصدار الأخير وتفاصيل توافق الأجهزة غير موثقة في مصدر الناشر."
       }
     }
+  },
+  {
+    "id": "af-desktop/AF-Media-Bar",
+    "slug": "af-media-bar",
+    "name": "AF-Media-Bar",
+    "description": "Windows 10/11 桌面上的媒体控制与轻度美化软件。     Media control and minor beautification software for Windows 10/11 desktops.",
+    "stars": 1234,
+    "last_release": "2026-12-23T15:22:54Z",
+    "last_push": "2026-12-23T15:23:16Z",
+    "license": "MIT",
+    "assets": [
+      "AFMediaBar-Setup-v1.8.1-win-x64.exe"
+    ],
+    "repo_url": "https://github.com/af-desktop/AF-Media-Bar",
+    "release_url": "https://github.com/af-desktop/AF-Media-Bar/releases/tag/v1.8.1",
+    "topics": [
+      "audio-visualizer",
+      "csharp",
+      "csharp-app",
+      "desktop-app",
+      "desktop-customization",
+      "media-controls",
+      "media-player",
+      "media-players",
+      "taskbar",
+      "taskbar-tools",
+      "windows",
+      "windows-10",
+      "windows-11",
+      "windows-desktop",
+      "wpf"
+    ],
+    "category": "Creative",
+    "score": 74.446,
+    "trends": [],
+    "selected_date": "2026-12-23",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/af-desktop/AF-Media-Bar/main/docs/assets/readme/app-icon.svg",
+    "copy": {
+      "en": {
+        "title": "AF-Media-Bar Download & Desktop Guide | NEXDO",
+        "meta_description": "Download AF-Media-Bar for Windows 10 and 11. Read installation steps, requirements like WebView2, and use cases for desktop media control.",
+        "keyword": "AF-Media-Bar download",
+        "summary": "AF-Media-Bar is a desktop software utility designed for Windows 10 and 11 to handle media controls and light visual customization. It reads active media sessions from the system to display track information, lyrics, playback controls, and device switching directly on the desktop. The application operates under an MIT license and runs locally under current user permissions.",
+        "benefits": "Provides direct visibility into active system media sessions with playback controls and lyrics retrieval. Features local execution without accounts, ads, or telemetry tracking.",
+        "install": "Go to the official GitHub releases page at https://github.com/af-desktop/AF-Media-Bar/releases to download the setup file. Run the AFMediaBar-Setup-v1.8.1-win-x64.exe installer and follow the on-screen wizard instructions.",
+        "limitations": "Requires Windows 10 1809 or newer x64 systems alongside the Microsoft Edge WebView2 Runtime. Online features such as lyrics retrieval and update checks require an active internet connection."
+      },
+      "fr": {
+        "title": "AF-Media-Bar Guide de Téléchargement et Bureau | NEXDO",
+        "meta_description": "Téléchargez AF-Media-Bar pour Windows 10 et 11. Consultez les étapes d'installation, les prérequis WebView2 et les usages pour le contrôle multimédia.",
+        "keyword": "télécharger AF-Media-Bar",
+        "summary": "AF-Media-Bar est un logiciel de bureau pour Windows 10 et 11 dédié au contrôle multimédia et à l'embellissement léger de l'interface. Il lit les sessions multimédias du système pour afficher les informations de lecture, les paroles, les contrôles et la sélection des périphériques. Distribué sous licence MIT, l'outil traite toutes les opérations de contrôle localement.",
+        "benefits": "Permet de gérer la lecture audio et d'afficher les paroles directement depuis le bureau de manière intuitive. Fonctionne sans publicité ni système de compte utilisateur.",
+        "install": "Rendez-vous sur la page officielle des versions GitHub à l'adresse https://github.com/af-desktop/AF-Media-Bar/releases pour obtenir le fichier. Exécutez l'installateur AFMediaBar-Setup-v1.8.1-win-x64.exe en suivant l'assistant de configuration.",
+        "limitations": "Nécessite Windows 10 1809 ou une version ultérieure en x64 ainsi que Microsoft Edge WebView2 Runtime. La recherche de paroles en ligne et les vérifications de mise à jour nécessitent une connexion Internet."
+      },
+      "ar": {
+        "title": "AF-Media-Bar تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل AF-Media-Bar لنظامي التشغيل Windows 10 و11. اقرأ خطوات التثبيت والمتطلبات مثل WebView2 وحالات الاستخدام للتحكم بالوسائط.",
+        "keyword": "تنزيل AF-Media-Bar",
+        "summary": "برنامج AF-Media-Bar هو أداة تحكم بالوسائط وتجميل خفيف لسطح المكتب تعمل على أنظمة Windows 10 و11. يقوم البرنامج قراءة جلسات الوسائط النشطة من النظام لعرض معلومات المسارات وكلمات الأغاني وأدوات التحكم والتبديل بين الأجهزة بشكل مباشر. يتوفر البرنامج برخصة MIT ويعمل محلياً بصلاحيات المستخدم الحالي.",
+        "benefits": "يوفر رؤية مباشرة لجلسات الوسائط النشطة مع أدوات تحكم بالتشغيل واسترجاع كلمات الأغاني. يعمل محلياً دون الحاجة لحسابات مستخدمين أو وجود إعلانات أو تتبع للبيانات.",
+        "install": "انتقل إلى صفحة الإصدارات الرسمية على جيت هاب في https://github.com/af-desktop/AF-Media-Bar/releases لتنزيل الملف المناسب. قم بتشغيل مثبت AFMediaBar-Setup-v1.8.1-win-x64.exe واتبع إرشادات المعالج الظاهرة على الشاشة.",
+        "limitations": "يتطلب نظام التشغيل Windows 10 1809 أو أحدث بمعمارية 64-bit مع توفر بيئة تشغيل Microsoft Edge WebView2 Runtime. تتطلب ميزات البحث عن كلمات الأغاني والتحقق من التحديثات اتصالاً بشبكة الإنترنت."
+      }
+    }
   }
 ]
