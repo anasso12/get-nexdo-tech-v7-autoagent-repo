@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139783,
+      "stars": 139784,
       "last_release": "2026-12-23T01:47:07Z",
       "last_push": "2026-12-23T15:14:28Z",
       "license": "Apache-2.0",
@@ -122,7 +122,7 @@
       "description": "A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, AsciiDoc, Typst, rich text, and plain text.",
       "stars": 13120,
       "last_release": "2026-12-20T13:44:14Z",
-      "last_push": "2026-12-23T15:02:46Z",
+      "last_push": "2026-12-23T15:25:27Z",
       "license": "LGPL-3.0",
       "assets": [
         "VNote-4.20.0-linux-arm64.AppImage",
@@ -157,7 +157,7 @@
       "slug": "rclone",
       "name": "rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 61902,
+      "stars": 61903,
       "last_release": "2026-12-09T20:24:19Z",
       "last_push": "2026-12-21T17:57:56Z",
       "license": "MIT",
@@ -196,7 +196,7 @@
         "webdav"
       ],
       "category": "Security",
-      "score": 80.4,
+      "score": 80.401,
       "trends": [],
       "selected_date": "2026-12-23",
       "discovery_source": "GitHub",
@@ -359,7 +359,7 @@
       "description": "One local debugging server, one binary: catches errors, dumps, emails, logs, profiles and HTTP from your app in development. Speaks Sentry, Ray, VarDumper, Monolog, SMTP, XHProf. Mock server, Xdebug in the browser, MCP for AI agents.",
       "stars": 1088,
       "last_release": "2026-12-22T08:34:08Z",
-      "last_push": "2026-12-23T15:11:57Z",
+      "last_push": "2026-12-23T15:28:42Z",
       "license": "MIT",
       "assets": [
         "buggregator-windows-amd64.exe",
@@ -390,7 +390,7 @@
         "xhprof"
       ],
       "category": "Developer",
-      "score": 71.44,
+      "score": 71.39,
       "trends": [],
       "selected_date": "2026-12-23",
       "discovery_source": "GitHub",
@@ -899,7 +899,7 @@
         "windows-app"
       ],
       "category": "Creative",
-      "score": 63.144,
+      "score": 61.944,
       "trends": [],
       "selected_date": "2026-12-23",
       "discovery_source": "GitHub",
@@ -1112,7 +1112,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20417,
+      "stars": 20418,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-23T03:50:42Z",
       "license": "GPL-3.0",
@@ -1478,47 +1478,32 @@
       "default_branch": "main"
     },
     {
-      "id": "smallstep/cli",
+      "id": "dapr/cli",
       "slug": "cli",
       "name": "cli",
-      "description": "🧰  A zero trust swiss army knife for working with X509, OAuth, JWT, OATH OTP, etc.",
-      "stars": 4397,
-      "last_release": "2026-12-16T02:30:19Z",
-      "last_push": "2026-12-21T16:32:33Z",
+      "description": "The Dapr CLI. Install Dapr, run microservices locally, and manage Dapr on Kubernetes from your terminal.",
+      "stars": 358,
+      "last_release": "2026-10-22T18:48:23Z",
+      "last_push": "2026-12-23T15:08:33Z",
       "license": "Apache-2.0",
       "assets": [
-        "step-cli-0.31.1-1.aarch64.rpm",
-        "step-cli-0.31.1-1.armv5tel.rpm",
-        "step-cli-0.31.1-1.armv6hl.rpm",
-        "step-cli-0.31.1-1.armv7hl.rpm",
-        "step-cli-0.31.1-1.i386.rpm",
-        "step-cli-0.31.1-1.mips.rpm",
-        "step-cli-0.31.1-1.mips64.rpm",
-        "step-cli-0.31.1-1.ppc64le.rpm"
+        "dapr.msi"
       ],
-      "repo_url": "https://github.com/smallstep/cli",
-      "release_url": "https://github.com/smallstep/cli/releases/tag/v0.31.1",
+      "repo_url": "https://github.com/dapr/cli",
+      "release_url": "https://github.com/dapr/cli/releases/tag/v1.19.1",
       "topics": [
-        "certificate",
-        "cryptography",
-        "encryption",
-        "jose",
-        "jwe",
-        "jws",
-        "jwt",
-        "mfa",
-        "oath",
-        "oauth",
-        "security",
-        "security-tools",
-        "ssh",
-        "sso",
-        "tls",
-        "totp",
-        "x509"
+        "cli",
+        "cloud-native",
+        "cncf",
+        "dapr",
+        "developer-tools",
+        "go",
+        "kubernetes",
+        "local-development",
+        "microservices"
       ],
-      "category": "Security",
-      "score": 73.818,
+      "category": "Developer",
+      "score": 33.147,
       "trends": [],
       "selected_date": "2026-12-23",
       "discovery_source": "GitHub",
@@ -1923,7 +1908,7 @@
       "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
       "stars": 36220,
       "last_release": "2026-11-23T06:15:27Z",
-      "last_push": "2026-12-23T15:12:31Z",
+      "last_push": "2026-12-23T15:28:35Z",
       "license": "GPL-3.0",
       "assets": [
         "kitty-0.51.1.dmg"
@@ -1945,7 +1930,7 @@
         "vt100"
       ],
       "category": "Developer",
-      "score": 55.357,
+      "score": 55.307,
       "trends": [],
       "selected_date": "2026-12-23",
       "discovery_source": "GitHub",
@@ -2076,7 +2061,7 @@
       "slug": "rtk",
       "name": "rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 90907,
+      "stars": 90908,
       "last_release": "2026-12-16T08:26:32Z",
       "last_push": "2026-12-23T13:50:08Z",
       "license": "Apache-2.0",
@@ -2310,6 +2295,55 @@
           "limitations": "متطلبات النظام المحددة وتاريخ الإصدار الأخير وتفاصيل توافق الأجهزة غير موثقة في مصدر الناشر."
         }
       }
+    },
+    {
+      "id": "RocketChat/Rocket.Chat.Electron",
+      "slug": "rocket-chat-electron",
+      "name": "Rocket.Chat.Electron",
+      "description": "Official Rocket.Chat desktop app for Windows, macOS, and Linux. Connect to multiple workspaces, get native notifications, and deploy at scale with silent installs and centrally managed settings. Built with Electron and TypeScript.",
+      "stars": 1707,
+      "last_release": "2026-12-14T02:02:38Z",
+      "last_push": "2026-12-23T15:19:23Z",
+      "license": "MIT",
+      "assets": [
+        "rocketchat-4.20.0-linux-amd64.deb",
+        "rocketchat-4.20.0-linux-x86_64.AppImage",
+        "rocketchat-4.20.0-linux-x86_64.rpm",
+        "rocketchat-4.20.0-mac.dmg",
+        "rocketchat-4.20.0-mac.pkg",
+        "rocketchat-4.20.0-mas.pkg",
+        "rocketchat-4.20.0-win-arm64.exe",
+        "rocketchat-4.20.0-win-arm64.msi"
+      ],
+      "repo_url": "https://github.com/RocketChat/Rocket.Chat.Electron",
+      "release_url": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/tag/4.20.0",
+      "topics": [
+        "cross-platform",
+        "desktop-app",
+        "electron",
+        "enterprise-deployment",
+        "hacktoberfest",
+        "linux",
+        "macos",
+        "messaging",
+        "msi",
+        "notifications",
+        "open-source",
+        "react",
+        "rocketchat",
+        "self-hosted",
+        "silent-install",
+        "snap",
+        "team-chat",
+        "typescript",
+        "windows"
+      ],
+      "category": "Productivity",
+      "score": 66.487,
+      "trends": [],
+      "selected_date": "2026-12-23",
+      "discovery_source": "GitHub",
+      "default_branch": "dev"
     }
   ],
   "published": [
@@ -2372,7 +2406,8 @@
     "mnemo": "No verified app logo in publisher README or repository",
     "rtk": "No verified app logo in publisher README or repository",
     "witr": "No verified app logo in publisher README or repository",
-    "tuxmanager": "No verified app logo in publisher README or repository"
+    "tuxmanager": "No verified app logo in publisher README or repository",
+    "rocket-chat-electron": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2432,14 +2467,15 @@
     "signboard": 1,
     "witr": 1,
     "tuxmanager": 1,
-    "air": 1
+    "air": 1,
+    "rocket-chat-electron": 1
   },
   "target_per_category": 10,
   "available_by_category": {
-    "Security": 15,
-    "Productivity": 13,
+    "Security": 14,
+    "Productivity": 14,
     "Creative": 7,
     "Utilities": 8,
-    "Developer": 15
+    "Developer": 16
   }
 }
