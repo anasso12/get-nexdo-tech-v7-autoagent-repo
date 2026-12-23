@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139774,
+      "stars": 139775,
       "last_release": "2026-12-23T01:47:07Z",
       "last_push": "2026-12-23T13:12:34Z",
       "license": "Apache-2.0",
@@ -67,7 +67,7 @@
         "xlsx"
       ],
       "category": "Productivity",
-      "score": 92.915,
+      "score": 91.715,
       "trends": [],
       "selected_date": "2026-12-23",
       "discovery_source": "Scoop",
@@ -146,7 +146,7 @@
         "vim"
       ],
       "category": "Productivity",
-      "score": 85.015,
+      "score": 83.815,
       "trends": [],
       "selected_date": "2026-12-23",
       "discovery_source": "GitHub Productivity",
@@ -359,7 +359,7 @@
       "description": "One local debugging server, one binary: catches errors, dumps, emails, logs, profiles and HTTP from your app in development. Speaks Sentry, Ray, VarDumper, Monolog, SMTP, XHProf. Mock server, Xdebug in the browser, MCP for AI agents.",
       "stars": 1088,
       "last_release": "2026-12-22T08:34:08Z",
-      "last_push": "2026-12-23T13:41:53Z",
+      "last_push": "2026-12-23T13:54:57Z",
       "license": "MIT",
       "assets": [
         "buggregator-windows-amd64.exe",
@@ -390,7 +390,7 @@
         "xhprof"
       ],
       "category": "Developer",
-      "score": 71.49,
+      "score": 71.39,
       "trends": [],
       "selected_date": "2026-12-23",
       "discovery_source": "GitHub",
@@ -1071,7 +1071,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 2005,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-23T13:26:32Z",
+      "last_push": "2026-12-23T13:51:11Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -1226,7 +1226,7 @@
       "score": 46.123,
       "trends": [],
       "selected_date": "2026-12-23",
-      "discovery_source": "Chocolatey",
+      "discovery_source": "GitHub",
       "default_branch": "openssl"
     },
     {
@@ -1348,7 +1348,7 @@
       "description": "Community edition of RepoPrompt: a native macOS context engineering app for AI coding agents, with an MCP CLI.",
       "stars": 1012,
       "last_release": "2026-11-21T02:35:07Z",
-      "last_push": "2026-12-23T00:04:13Z",
+      "last_push": "2026-12-23T13:28:58Z",
       "license": "Apache-2.0",
       "assets": [
         "RepoPrompt-1.10.0-44.pkg"
@@ -2070,12 +2070,117 @@
       "selected_date": "2026-12-23",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "rtk-ai/rtk",
+      "slug": "rtk",
+      "name": "rtk",
+      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+      "stars": 90900,
+      "last_release": "2026-12-16T08:26:32Z",
+      "last_push": "2026-12-23T13:50:08Z",
+      "license": "Apache-2.0",
+      "assets": [
+        "rtk-1.4.0-1.aarch64.rpm",
+        "rtk-1.4.0-1.x86_64.rpm",
+        "rtk-oss-1.4.0-1.aarch64.rpm",
+        "rtk-oss-1.4.0-1.x86_64.rpm",
+        "rtk-oss.aarch64.rpm",
+        "rtk-oss.x86_64.rpm",
+        "rtk-oss_1.4.0-1_amd64.deb",
+        "rtk-oss_1.4.0-1_arm64.deb"
+      ],
+      "repo_url": "https://github.com/rtk-ai/rtk",
+      "release_url": "https://github.com/rtk-ai/rtk/releases/tag/v1.4.0",
+      "topics": [
+        "agentic-coding",
+        "ai-coding",
+        "anthropic",
+        "claude-code",
+        "cli",
+        "command-line-tool",
+        "cost-reduction",
+        "developer-tools",
+        "llm",
+        "open-source",
+        "productivity",
+        "rust",
+        "token-optimization"
+      ],
+      "category": "Developer",
+      "score": 89.603,
+      "trends": [],
+      "selected_date": "2026-12-23",
+      "discovery_source": "GitHub",
+      "default_branch": "develop"
+    },
+    {
+      "id": "cdevroe/signboard",
+      "slug": "signboard",
+      "name": "signboard",
+      "description": "A local-first kanban app that writes Markdown files.",
+      "stars": 100,
+      "last_release": "2026-12-23T13:40:36Z",
+      "last_push": "2026-12-23T13:44:34Z",
+      "license": "MIT",
+      "assets": [
+        "signboard_1.7.10_linux_amd64.deb",
+        "signboard_1.7.10_linux_arm64.AppImage",
+        "signboard_1.7.10_linux_arm64.deb",
+        "signboard_1.7.10_linux_x86_64.AppImage",
+        "signboard_1.7.10_mac_universal.dmg",
+        "signboard_1.7.10_win.exe"
+      ],
+      "repo_url": "https://github.com/cdevroe/signboard",
+      "release_url": "https://github.com/cdevroe/signboard/releases/tag/1.7.10",
+      "topics": [
+        "kanban",
+        "markdown",
+        "productivity"
+      ],
+      "category": "Productivity",
+      "score": 60.1,
+      "trends": [],
+      "selected_date": "2026-12-23",
+      "discovery_source": "GitHub Productivity",
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/cdevroe/signboard/main/build/Icon.png",
+      "copy": {
+        "en": {
+          "title": "signboard Download & Desktop Guide | NEXDO",
+          "meta_description": "Download signboard for desktop. A local-first kanban app that stores lists as directories and cards as Markdown files. Read install guide and constraints.",
+          "keyword": "signboard desktop download",
+          "summary": "Signboard is a local-first desktop kanban application that saves lists as directories and individual cards as Markdown files on your disk. Version 1.7.10 provides planner, kanban, and table views alongside Obsidian integration and optional local AI smart card actions. It is free for personal use, with commercial use encouraging a sponsorship payment.",
+          "benefits": "Supports full Obsidian integration with base generation and linked objects alongside multiple color schemes and automatic theme modes. Features live search, custom board labels, start and due dates, and a built-in MCP server and CLI.",
+          "install": "Go to the official GitHub releases page to select the asset matching your operating system. Download the macOS universal build, Windows installer, or specific Linux packages such as AppImage, deb, or pacman.",
+          "limitations": "Pro features will launch in version 2.0.0 for $49 per year, and commercial use requests a sponsorship payment."
+        },
+        "fr": {
+          "title": "Télécharger signboard & Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez signboard pour bureau. Une application kanban locale qui stocke les listes en dossiers et les cartes en Markdown. Guide et limites.",
+          "keyword": "telecharger signboard bureau",
+          "summary": "Signboard est une application kanban locale de bureau qui enregistre vos listes sous forme de répertoires et vos cartes en fichiers Markdown sur le disque. La version 1.7.10 intègre des vues de planification, kanban et tableau, ainsi qu'une compatibilité avec Obsidian et des actions de cartes IA locales facultatives. L'utilisation personnelle est gratuite, tandis que l'usage professionnel invite à un versement de parrainage.",
+          "benefits": "Offre une intégration complète avec Obsidian, de multiples schémas de couleurs et des modes d'affichage clair ou sombre. Comprend des vues de planification calendaires, une recherche en direct et un serveur MCP intégré.",
+          "install": "Accédez à la page officielle des versions sur GitHub pour choisir le fichier adapté à votre système d'exploitation. Téléchargez le build universel macOS, l'installeur Windows ou les paquets Linux appropriés comme AppImage, deb ou pacman.",
+          "limitations": "Des fonctionnalités Pro payantes à 49 $ par an seront introduites à partir de la version 2.0.0, et l'usage commercial requiert un soutien financier optionnel."
+        },
+        "ar": {
+          "title": "تحميل برنامج signboard ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل signboard لسطح المكتب. تطبيق كانبان محلي يحفظ القوائم كدلائل والبطاقات كملفات ماركداون. اطلع على خطوات التثبيت والقيود.",
+          "keyword": "تنزيل تطبيق signboard",
+          "summary": "ساينبورد هو تطبيق كانبان محلي لسطح المكتب يقوم بتخزين قوائمك كدلائل والبطاقات كملفات ماركداون على القرص الصلب. يوفر الاصدار 1.7.10 طرق عرض للتخطيط والكانبان والجدول مع تكامل أوبسيديان وإجراءات بطاقات الذكاء الاصطناعي المحلية الاختيارية. التطبيق مجاني للاستخدام الشخصي مع توقع دفع رعاية للاستخدام التجاري.",
+          "benefits": "يدعم التكامل الكامل مع أوبسيديان وإنشاء القواعد مع خيارات ألوان متعددة وأوضاع إضاءة تلقائية. يتيح البحث المباشر وتواريخ البدء والاستحقاق وخادم MCP مدمج.",
+          "install": "انتقل إلى صفحة الإصدارات الرسمية على جيت هب لاختيار الملف المطابق لنظام التشغيل الخاص بك. قم بتنزيل حزمة ماك أو إس العالمية، أو المثبت لنظام ويندوز، أو حزم لينكس المناسبة مثل AppImage أو deb أو pacman.",
+          "limitations": "ستتوفر ميزات احترافية مدفوعة بسعر 49 دولاراً سنوياً بدءاً من الإصدار 2.0.0، ويتطلب الاستخدام التجاري تقديم دعم مالي اختياري."
+        }
+      }
     }
   ],
   "published": [
     "synara",
     "lazyspotify",
-    "easytier"
+    "easytier",
+    "signboard"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2118,7 +2223,17 @@
     "herdr-file-viewer": "No verified app logo in publisher README or repository",
     "cli": "No verified app logo in publisher README or repository",
     "mindolph": "No verified app logo in publisher README or repository",
-    "borg-calendar": "No verified app logo in publisher README or repository"
+    "borg-calendar": "No verified app logo in publisher README or repository",
+    "snx-rs": "No verified app logo in publisher README or repository",
+    "0security": "No verified app logo in publisher README or repository",
+    "pmg": "No verified app logo in publisher README or repository",
+    "compartment": "No verified app logo in publisher README or repository",
+    "pdd": "No verified app logo in publisher README or repository",
+    "togo": "No verified app logo in publisher README or repository",
+    "bandori-pet-rev": "No verified app logo in publisher README or repository",
+    "kitty": "No verified app logo in publisher README or repository",
+    "mnemo": "No verified app logo in publisher README or repository",
+    "rtk": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2164,14 +2279,25 @@
     "lazyspotify": 1,
     "mindolph": 1,
     "borg-calendar": 1,
-    "easytier": 1
+    "easytier": 1,
+    "snx-rs": 1,
+    "0security": 1,
+    "pmg": 1,
+    "compartment": 1,
+    "pdd": 1,
+    "togo": 1,
+    "bandori-pet-rev": 1,
+    "kitty": 1,
+    "mnemo": 1,
+    "rtk": 1,
+    "signboard": 1
   },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 14,
-    "Productivity": 11,
+    "Productivity": 12,
     "Creative": 7,
     "Utilities": 8,
-    "Developer": 13
+    "Developer": 14
   }
 }
