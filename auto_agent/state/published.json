@@ -55162,5 +55162,74 @@
         "limitations": "المثبت غير موقع رقمياً، مما قد يؤدي إلى ظهور تحذير من Windows SmartScreen؛ اختر 'مزيد من المعلومات' ثم 'التشغيل على أي حال'. تأكد من التنزيل فقط من المصادر الرسمية لتجنب المواقع غير المصرح بها."
       }
     }
+  },
+  {
+    "id": "Emanuele-web04/synara",
+    "slug": "synara",
+    "name": "synara",
+    "description": "Free, open-source agentic development environment (ADE) for Claude Code, Codex, Cursor and more",
+    "stars": 2471,
+    "last_release": "2026-12-21T21:37:00Z",
+    "last_push": "2026-12-22T23:23:37Z",
+    "license": "MIT",
+    "assets": [
+      "Synara-2.6.0-arm64.AppImage",
+      "Synara-2.6.0-arm64.dmg",
+      "Synara-2.6.0-x64.dmg",
+      "Synara-2.6.0-x64.exe",
+      "Synara-2.6.0-x86_64.AppImage"
+    ],
+    "repo_url": "https://github.com/Emanuele-web04/synara",
+    "release_url": "https://github.com/Emanuele-web04/synara/releases/tag/v2.6.0",
+    "topics": [
+      "agentic-development-environment",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "cursor",
+      "desktop-app",
+      "developer-tools",
+      "electron",
+      "git-worktree",
+      "opencode",
+      "typescript"
+    ],
+    "category": "Developer",
+    "score": 78.014,
+    "trends": [],
+    "selected_date": "2026-12-23",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/Emanuele-web04/synara/main/assets/prod/logo.svg",
+    "copy": {
+      "en": {
+        "title": "Synara Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Synara, a free and open-source agentic development environment for Claude Code, Codex, and Cursor. Read use cases, benefits, and download instructions.",
+        "keyword": "Synara desktop app",
+        "summary": "Synara is a free, open-source local-first agentic development environment designed to organize projects, provider sessions, execution surfaces, and review tools into a single desktop application. It integrates with local coding-agent runtimes such as Claude Code, Codex, and Cursor, offering tools like integrated terminals, change diff inspection, browser previews, and Git management. The software utilizes managed worktrees for isolated parallel work and supports provider handoffs without losing project context.",
+        "benefits": "Combines projects, provider sessions, and execution surfaces in a local-first interface with built-in diff inspection, terminal access, and browser previews. Supports isolated parallel work through managed worktrees and seamless task handoffs between different coding-agent runtimes.",
+        "install": "Obtain the official installation package from the verified GitHub releases repository. Run the appropriate setup asset for your desktop operating system.",
+        "limitations": "Synara is early-stage software, meaning APIs and interface details are subject to change during active development."
+      },
+      "fr": {
+        "title": "Télécharger Synara et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez Synara, un environnement de développement agentique gratuit et open source pour Claude Code, Codex et Cursor. Consultez les fonctionnalités et l'installation.",
+        "keyword": "application de bureau Synara",
+        "summary": "Synara est un environnement de développement agentique local, gratuit et open source, conçu pour regrouper les projets, les sessions de fournisseurs, les surfaces d'exécution et les outils de révision dans une seule application de bureau. Il s'intègre aux moteurs d'agents de codage locaux tels que Claude Code, Codex et Cursor, tout en fournissant des outils intégrés de terminal, de révision de modifications, de prévisualisation web et de gestion Git. L'application gère des espaces de travail isolés pour le travail parallèle et permet de transférer des tâches entre différents outils.",
+        "benefits": "Regroupe les projets, les conversations et les outils d'exécution dans une interface locale dotée de prévisualisations et de fonctions de contrôle Git. Permet d'exécuter des modifications en parallèle grâce à des répertoires de travail isolés et gérés.",
+        "install": "Récupérez le paquet d'installation officiel depuis le dépôt des versions GitHub vérifié. Exécutez le fichier compatible avec votre système d'exploitation de bureau.",
+        "limitations": "Synara est un logiciel à un stade précoce, ce qui implique que les API et les détails de l'interface peuvent évoluer activement."
+      },
+      "ar": {
+        "title": "تحميل برنامج Synara ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Synara، بيئة التطوير الوكيل المجانية ومفتوحة المصدر لـ Claude Code وCodex وCursor. اطلع على الميزات وخطوات التنزيل الرسمية.",
+        "keyword": "تطبيق سطح المكتب Synara",
+        "summary": "Synara هي بيئة تطوير وكيل محلية ومجانية ومفتوحة المصدر مصممة لتنظيم المشاريع، وجلسات المزودين، وأسطح التنفيذ، وأدوات المراجعة في تطبيق سطح مكتب واحد. تتكامل المنصة مع محركات وكلاء البرمجة المحلية مثل Claude Code وCodex وCursor، وتوفر أدوات مدمجة تتضمن محطة طرفية، ومعاينة المتصفح، وعرض الاختلافات، وإدارة Git. كما تدعم العمل المعزول بالتوازي والمبني على مساحات عمل مدارة دون فقدان السياق.",
+        "benefits": "يجمع المشاريع وجلسات وكلاء البرمجة في واجهة محلية واحدة مع أدوات مدمجة لفحص التغييرات وإجراء المعاينات. يدعم العمل المتوازي المعزول عبر أشجار عمل مدارة مع إمكانية تسليم المهام بين المزودين.",
+        "install": "احصل على حزمة التثبيت الرسمية من مستودع الإصدارات الموثق على GitHub. قم بتشغيل الملف المناسب لنظام التشغيل الخاص بك على سطح المكتب.",
+        "limitations": "يُعد Synara برنامجاً في مراحل التطوير المبكرة، مما يعني أن واجهات برمجة التطبيقات وتفاصيل الواجهة معرضة للتغيير المستمر."
+      }
+    }
   }
 ]

@@ -239,7 +239,37 @@
       "trends": [],
       "selected_date": "2026-12-23",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Emanuele-web04/synara/main/assets/prod/logo.svg",
+      "copy": {
+        "en": {
+          "title": "Synara Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Synara, a free and open-source agentic development environment for Claude Code, Codex, and Cursor. Read use cases, benefits, and download instructions.",
+          "keyword": "Synara desktop app",
+          "summary": "Synara is a free, open-source local-first agentic development environment designed to organize projects, provider sessions, execution surfaces, and review tools into a single desktop application. It integrates with local coding-agent runtimes such as Claude Code, Codex, and Cursor, offering tools like integrated terminals, change diff inspection, browser previews, and Git management. The software utilizes managed worktrees for isolated parallel work and supports provider handoffs without losing project context.",
+          "benefits": "Combines projects, provider sessions, and execution surfaces in a local-first interface with built-in diff inspection, terminal access, and browser previews. Supports isolated parallel work through managed worktrees and seamless task handoffs between different coding-agent runtimes.",
+          "install": "Obtain the official installation package from the verified GitHub releases repository. Run the appropriate setup asset for your desktop operating system.",
+          "limitations": "Synara is early-stage software, meaning APIs and interface details are subject to change during active development."
+        },
+        "fr": {
+          "title": "Télécharger Synara et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez Synara, un environnement de développement agentique gratuit et open source pour Claude Code, Codex et Cursor. Consultez les fonctionnalités et l'installation.",
+          "keyword": "application de bureau Synara",
+          "summary": "Synara est un environnement de développement agentique local, gratuit et open source, conçu pour regrouper les projets, les sessions de fournisseurs, les surfaces d'exécution et les outils de révision dans une seule application de bureau. Il s'intègre aux moteurs d'agents de codage locaux tels que Claude Code, Codex et Cursor, tout en fournissant des outils intégrés de terminal, de révision de modifications, de prévisualisation web et de gestion Git. L'application gère des espaces de travail isolés pour le travail parallèle et permet de transférer des tâches entre différents outils.",
+          "benefits": "Regroupe les projets, les conversations et les outils d'exécution dans une interface locale dotée de prévisualisations et de fonctions de contrôle Git. Permet d'exécuter des modifications en parallèle grâce à des répertoires de travail isolés et gérés.",
+          "install": "Récupérez le paquet d'installation officiel depuis le dépôt des versions GitHub vérifié. Exécutez le fichier compatible avec votre système d'exploitation de bureau.",
+          "limitations": "Synara est un logiciel à un stade précoce, ce qui implique que les API et les détails de l'interface peuvent évoluer activement."
+        },
+        "ar": {
+          "title": "تحميل برنامج Synara ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Synara، بيئة التطوير الوكيل المجانية ومفتوحة المصدر لـ Claude Code وCodex وCursor. اطلع على الميزات وخطوات التنزيل الرسمية.",
+          "keyword": "تطبيق سطح المكتب Synara",
+          "summary": "Synara هي بيئة تطوير وكيل محلية ومجانية ومفتوحة المصدر مصممة لتنظيم المشاريع، وجلسات المزودين، وأسطح التنفيذ، وأدوات المراجعة في تطبيق سطح مكتب واحد. تتكامل المنصة مع محركات وكلاء البرمجة المحلية مثل Claude Code وCodex وCursor، وتوفر أدوات مدمجة تتضمن محطة طرفية، ومعاينة المتصفح، وعرض الاختلافات، وإدارة Git. كما تدعم العمل المعزول بالتوازي والمبني على مساحات عمل مدارة دون فقدان السياق.",
+          "benefits": "يجمع المشاريع وجلسات وكلاء البرمجة في واجهة محلية واحدة مع أدوات مدمجة لفحص التغييرات وإجراء المعاينات. يدعم العمل المتوازي المعزول عبر أشجار عمل مدارة مع إمكانية تسليم المهام بين المزودين.",
+          "install": "احصل على حزمة التثبيت الرسمية من مستودع الإصدارات الموثق على GitHub. قم بتشغيل الملف المناسب لنظام التشغيل الخاص بك على سطح المكتب.",
+          "limitations": "يُعد Synara برنامجاً في مراحل التطوير المبكرة، مما يعني أن واجهات برمجة التطبيقات وتفاصيل الواجهة معرضة للتغيير المستمر."
+        }
+      }
     },
     {
       "id": "rusq/slackdump",
@@ -1583,9 +1613,52 @@
       "default_branch": "2_0_master"
     }
   ],
-  "published": [],
-  "failures": {},
-  "attempts": {},
+  "published": [
+    "synara"
+  ],
+  "failures": {
+    "activitywatch": "No verified app logo in publisher README or repository",
+    "rclone": "No verified app logo in publisher README or repository",
+    "slackdump": "No verified app logo in publisher README or repository",
+    "espconnect": "No verified app logo in publisher README or repository",
+    "singbox-launcher": "No verified app logo in publisher README or repository",
+    "syncthing-macos": "No verified app logo in publisher README or repository",
+    "vykar": "No verified app logo in publisher README or repository",
+    "openxplorer": "No verified app logo in publisher README or repository",
+    "docker-credential-helpers": "No verified app logo in publisher README or repository",
+    "newt": "No verified app logo in publisher README or repository",
+    "moonlight-qt": "No verified app logo in publisher README or repository",
+    "alvin9999-sub": "No verified app logo in publisher README or repository",
+    "i2pd": "No verified app logo in publisher README or repository",
+    "imessage-exporter": "No verified app logo in publisher README or repository",
+    "virtnbdbackup": "No verified app logo in publisher README or repository",
+    "cryptsync": "No verified app logo in publisher README or repository",
+    "codex": "No verified app logo in publisher README or repository",
+    "officecli": "No verified app logo in publisher README or repository",
+    "vnote": "No verified app logo in publisher README or repository"
+  },
+  "attempts": {
+    "activitywatch": 1,
+    "rclone": 1,
+    "slackdump": 1,
+    "espconnect": 1,
+    "singbox-launcher": 1,
+    "syncthing-macos": 1,
+    "vykar": 1,
+    "openxplorer": 1,
+    "docker-credential-helpers": 1,
+    "newt": 1,
+    "moonlight-qt": 1,
+    "alvin9999-sub": 1,
+    "i2pd": 1,
+    "imessage-exporter": 1,
+    "virtnbdbackup": 1,
+    "cryptsync": 1,
+    "codex": 1,
+    "officecli": 1,
+    "vnote": 1,
+    "synara": 1
+  },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 8,
