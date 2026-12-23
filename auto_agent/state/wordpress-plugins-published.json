@@ -9438,5 +9438,415 @@
     },
     "homepage": "https://wpplugin.org/",
     "image_kind": "official_plugin_icon"
+  },
+  {
+    "id": "wp-email-address-encoder",
+    "slug": "email-address-encoder",
+    "name": "Email Address Encoder",
+    "description": "A lightweight plugin that protects email addresses from email-harvesting robots, by encoding them into decimal and hexadecimal entities.",
+    "publisher": "Till Krüss",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/email-address-encoder/",
+    "url": "https://wordpress.org/plugins/email-address-encoder/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/email-address-encoder/assets/icon-128x128.jpg?rev=970206",
+    "category": "WordPress plugin",
+    "discovered_at": "2026-12-23",
+    "kind": "wordpress-plugins",
+    "score": 100000,
+    "copy": {
+      "en": {
+        "title": "Email Address Encoder",
+        "meta_description": "Protect your site's email addresses from harvesting bots using the Email Address Encoder WordPress plugin. Simple, lightweight security tool.",
+        "summary": "Email Address Encoder is a WordPress plugin designed to obscure email addresses on your website. It converts addresses into decimal and hexadecimal entities to hinder automated harvesting.",
+        "why": "This plugin helps reduce spam by making email addresses less readable to automated scraping bots. It functions as a lightweight utility without requiring complex configuration.",
+        "caution": "Ensure this plugin is compatible with your current WordPress version and theme, as encoding methods may occasionally conflict with specific contact form scripts or dynamic content."
+      },
+      "fr": {
+        "title": "Email Address Encoder",
+        "meta_description": "Protégez les adresses e-mail de votre site contre les robots avec le plugin WordPress Email Address Encoder. Un outil de sécurité léger et efficace.",
+        "summary": "Email Address Encoder est une extension WordPress conçue pour masquer les adresses e-mail présentes sur votre site. Elle convertit les adresses en entités décimales et hexadécimales pour contrer le moissonnage automatisé.",
+        "why": "Ce plugin aide à limiter le spam en rendant les adresses e-mail moins lisibles pour les robots de collecte. Il s'agit d'un utilitaire léger qui ne nécessite pas de configuration complexe.",
+        "caution": "Vérifiez la compatibilité avec votre version de WordPress et votre thème, car les méthodes d'encodage peuvent parfois entrer en conflit avec certains formulaires de contact ou contenus dynamiques."
+      },
+      "ar": {
+        "title": "Email Address Encoder",
+        "meta_description": "احمِ عناوين البريد الإلكتروني على موقعك من روبوتات الجمع باستخدام إضافة Email Address Encoder. أداة أمان خفيفة ومباشرة.",
+        "summary": "تعد إضافة Email Address Encoder أداة ووردبريس مصممة لإخفاء عناوين البريد الإلكتروني المعروضة على موقعك. تقوم الإضافة بتحويل العناوين إلى كيانات عشرية وست عشرية لعرقلة برمجيات الجمع الآلي.",
+        "why": "تساعد هذه الإضافة في تقليل الرسائل غير المرغوب فيها عبر جعل عناوين البريد الإلكتروني أقل قابلية للقراءة من قبل روبوتات المسح. تعمل الأداة كإضافة خفيفة دون الحاجة إلى إعدادات معقدة.",
+        "caution": "تأكد من توافق الإضافة مع إصدار ووردبريس والقالب المستخدم لديك، حيث قد تتعارض طرق التشفير أحياناً مع بعض نماذج الاتصال أو المحتوى الديناميكي."
+      }
+    }
+  },
+  {
+    "id": "wp-html-editor-syntax-highlighter",
+    "slug": "html-editor-syntax-highlighter",
+    "name": "HTML Editor Syntax Highlighter",
+    "description": "Syntax highlighting for the Classic editor's Text tab and the block editor's Code Editor, shortcodes included, using CodeMirror.",
+    "publisher": "Peter Mukhortov",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/html-editor-syntax-highlighter/",
+    "url": "https://wordpress.org/plugins/html-editor-syntax-highlighter/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/html-editor-syntax-highlighter/assets/icon.svg?rev=2013780",
+    "category": "WordPress plugin",
+    "discovered_at": "2026-12-23",
+    "kind": "wordpress-plugins",
+    "score": 50000,
+    "copy": {
+      "en": {
+        "title": "HTML Editor Syntax Highlighter",
+        "meta_description": "Enhance your WordPress editing experience with syntax highlighting for the Classic and Block editors using the CodeMirror library.",
+        "summary": "HTML Editor Syntax Highlighter is a WordPress plugin designed to provide syntax highlighting for code within the Classic editor's Text tab and the Block editor's Code Editor. It utilizes the CodeMirror library to assist users who frequently manage raw HTML or shortcodes directly in their posts.",
+        "why": "The plugin improves readability for developers and site administrators who manually edit code snippets within the WordPress dashboard. It supports both the legacy Classic editor and the modern Block editor's code view.",
+        "caution": "Ensure your WordPress environment is compatible with the latest plugin updates, and review your site's code after installation to confirm that the syntax highlighting does not interfere with existing theme or plugin scripts."
+      },
+      "fr": {
+        "title": "HTML Editor Syntax Highlighter",
+        "meta_description": "Améliorez votre édition WordPress avec la coloration syntaxique pour l'éditeur classique et l'éditeur de blocs via CodeMirror.",
+        "summary": "HTML Editor Syntax Highlighter est une extension WordPress qui ajoute une coloration syntaxique au code dans l'onglet Texte de l'éditeur classique et dans l'éditeur de code des blocs. L'outil s'appuie sur la bibliothèque CodeMirror pour faciliter la gestion du code HTML et des shortcodes.",
+        "why": "Cette extension aide les administrateurs de sites à mieux visualiser et structurer le code source directement depuis l'interface d'administration. Elle est compatible avec les deux principaux modes d'édition de WordPress.",
+        "caution": "Vérifiez la compatibilité de l'extension avec votre version actuelle de WordPress et testez son impact sur vos thèmes pour éviter tout conflit avec les scripts existants."
+      },
+      "ar": {
+        "title": "HTML Editor Syntax Highlighter",
+        "meta_description": "عزز تجربة التحرير في ووردبريس مع ميزة تمييز الصيغة البرمجية للمحرر الكلاسيكي ومحرر المكونات باستخدام مكتبة CodeMirror.",
+        "summary": "إضافة HTML Editor Syntax Highlighter هي أداة ووردبريس توفر ميزة تمييز الصيغة البرمجية (Syntax Highlighting) داخل تبويب النص في المحرر الكلاسيكي ومحرر الأكواد في محرر المكونات. تعتمد الإضافة على مكتبة CodeMirror لمساعدة المستخدمين في إدارة الأكواد البرمجية والرموز المختصرة.",
+        "why": "تساعد هذه الإضافة المطورين ومديري المواقع على قراءة وتعديل الأكواد البرمجية بشكل أوضح داخل لوحة تحكم ووردبريس. تدعم الإضافة كلاً من المحرر الكلاسيكي ومحرر المكونات الحديث.",
+        "caution": "يجب التأكد من توافق الإضافة مع إصدار ووردبريس الخاص بك، ومراجعة الأكواد بعد التثبيت للتأكد من عدم وجود تعارض مع القوالب أو الإضافات الأخرى المثبتة على موقعك."
+      }
+    }
+  },
+  {
+    "id": "wp-post-and-page-builder",
+    "slug": "post-and-page-builder",
+    "name": "Post and Page Builder by BoldGrid – Visual Drag and Drop Editor",
+    "description": "No longer receiving updates, security patches, or new development. Support for active customers remains through Friday, February 12, 2027.",
+    "publisher": "BoldGrid",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/post-and-page-builder/",
+    "url": "https://wordpress.org/plugins/post-and-page-builder/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/post-and-page-builder/assets/icon-128x128.png?rev=1768477",
+    "category": "WordPress plugin",
+    "discovered_at": "2026-12-23",
+    "kind": "wordpress-plugins",
+    "score": 40000,
+    "copy": {
+      "en": {
+        "title": "Post and Page Builder by BoldGrid – Visual Drag and Drop Editor",
+        "meta_description": "Reviewing the Post and Page Builder by BoldGrid WordPress plugin. Learn about its current development status and support lifecycle for site administrators.",
+        "summary": "Post and Page Builder by BoldGrid is a visual editor plugin designed for the WordPress platform. The developer has officially announced that the plugin is no longer receiving updates or new feature development.",
+        "why": "This plugin provides a drag-and-drop interface for users looking to customize WordPress content layouts. It remains available for existing users who require compatibility with their current site configurations until the support deadline.",
+        "caution": "The developer has confirmed that this plugin will not receive further security patches, which may pose risks to site integrity; ensure you have a backup plan before the February 2027 support end date."
+      },
+      "fr": {
+        "title": "Post and Page Builder by BoldGrid – Visual Drag and Drop Editor",
+        "meta_description": "Découvrez le plugin WordPress Post and Page Builder by BoldGrid. Informations sur son état de développement actuel et la fin du support technique.",
+        "summary": "Post and Page Builder by BoldGrid est un plugin d'édition visuelle conçu pour la plateforme WordPress. Le développeur a officiellement annoncé que le plugin ne reçoit plus de mises à jour ni de nouveaux développements.",
+        "why": "Ce plugin offre une interface de glisser-déposer pour les utilisateurs souhaitant personnaliser la mise en page de leur contenu WordPress. Il reste accessible aux utilisateurs actuels nécessitant une compatibilité avec leurs configurations existantes jusqu'à la date limite de support.",
+        "caution": "Le développeur a confirmé l'arrêt des correctifs de sécurité, ce qui peut présenter des risques pour l'intégrité de votre site ; prévoyez une alternative avant la fin du support prévue pour février 2027."
+      },
+      "ar": {
+        "title": "Post and Page Builder by BoldGrid – Visual Drag and Drop Editor",
+        "meta_description": "مراجعة إضافة Post and Page Builder by BoldGrid لمنصة ووردبريس. تعرف على حالة التطوير الحالية وتاريخ انتهاء الدعم الفني لهذه الإضافة.",
+        "summary": "تعد إضافة Post and Page Builder by BoldGrid أداة تحرير مرئية مصممة لمنصة ووردبريس. أعلن المطور رسمياً أن الإضافة لم تعد تتلقى تحديثات أو تطويرات برمجية جديدة.",
+        "why": "توفر هذه الإضافة واجهة سحب وإفلات للمستخدمين الذين يتطلعون إلى تخصيص تخطيطات محتوى ووردبريس. تظل الإضافة متاحة للمستخدمين الحاليين الذين يحتاجون إلى التوافق مع إعدادات مواقعهم الحالية حتى تاريخ انتهاء الدعم.",
+        "caution": "أكد المطور توقف إصدار التحديثات الأمنية، مما قد يشكل مخاطر على سلامة موقعك؛ تأكد من وجود خطة بديلة قبل حلول موعد انتهاء الدعم في فبراير 2027."
+      }
+    }
+  },
+  {
+    "id": "wp-easy-svg",
+    "slug": "easy-svg",
+    "name": "Easy SVG",
+    "description": "Upload SVG files safely: every file is cleaned before it is stored. Keep your own icons in one library for the Icon block, shortcodes and PHP.",
+    "publisher": "UnleashWP",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/easy-svg/",
+    "url": "https://wordpress.org/plugins/easy-svg/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/easy-svg/assets/icon.svg?rev=3823418",
+    "category": "WordPress plugin",
+    "discovered_at": "2026-12-23",
+    "kind": "wordpress-plugins",
+    "score": 40000,
+    "copy": {
+      "en": {
+        "title": "Easy SVG",
+        "meta_description": "Manage and upload SVG files to your WordPress site with Easy SVG. Includes integrated file cleaning for security and a centralized icon library.",
+        "summary": "Easy SVG is a WordPress plugin designed to facilitate the management and upload of SVG files within your website's media library. It provides a centralized repository for icons accessible via shortcodes, PHP, or the WordPress Icon block.",
+        "why": "The plugin includes an automated cleaning process for uploaded SVG files to help maintain site security. It simplifies the workflow for developers and content creators who frequently use custom vector graphics.",
+        "caution": "Ensure your server environment supports SVG uploads and review the plugin's sanitization methods to confirm they meet your specific security requirements before implementation."
+      },
+      "fr": {
+        "title": "Easy SVG",
+        "meta_description": "Gérez et téléversez des fichiers SVG sur votre site WordPress avec Easy SVG. Inclut un nettoyage automatique des fichiers et une bibliothèque d'icônes.",
+        "summary": "Easy SVG est une extension WordPress conçue pour faciliter la gestion et le téléversement de fichiers SVG dans la bibliothèque de médias de votre site. Elle offre un répertoire centralisé pour les icônes, utilisable via des shortcodes, PHP ou le bloc Icône de WordPress.",
+        "why": "L'extension intègre un processus de nettoyage automatique pour les fichiers SVG téléversés afin de renforcer la sécurité du site. Elle simplifie le flux de travail pour les développeurs et créateurs utilisant régulièrement des graphiques vectoriels.",
+        "caution": "Vérifiez que votre environnement serveur autorise les téléversements SVG et examinez les méthodes de nettoyage de l'extension pour confirmer qu'elles répondent à vos exigences de sécurité avant toute installation."
+      },
+      "ar": {
+        "title": "Easy SVG",
+        "meta_description": "قم بإدارة ورفع ملفات SVG على موقع ووردبريس الخاص بك باستخدام إضافة Easy SVG. تتضمن تنظيفاً تلقائياً للملفات ومكتبة مركزية للأيقونات.",
+        "summary": "تعد Easy SVG إضافة ووردبريس مصممة لتسهيل إدارة ورفع ملفات SVG إلى مكتبة الوسائط في موقعك. توفر الإضافة مستودعاً مركزياً للأيقونات يمكن الوصول إليه عبر الرموز القصيرة (shortcodes) أو PHP أو كتلة الأيقونات في ووردبريس.",
+        "why": "تتضمن الإضافة عملية تنظيف تلقائية لملفات SVG المرفوعة للمساعدة في الحفاظ على أمان الموقع. كما أنها تبسط سير العمل للمطورين ومنشئي المحتوى الذين يستخدمون الرسومات المتجهة بشكل متكرر.",
+        "caution": "تأكد من أن بيئة الخادم الخاص بك تدعم رفع ملفات SVG وراجع طرق التعقيم التي تستخدمها الإضافة للتأكد من توافقها مع متطلبات الأمان الخاصة بك قبل البدء في الاستخدام."
+      }
+    }
+  },
+  {
+    "id": "wp-lightbox-photoswipe",
+    "slug": "lightbox-photoswipe",
+    "name": "Lightbox with PhotoSwipe",
+    "description": "Integration of PhotoSwipe (http://photoswipe.com) for WordPress.",
+    "publisher": "Arno Welzel",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/lightbox-photoswipe/",
+    "url": "https://wordpress.org/plugins/lightbox-photoswipe/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/lightbox-photoswipe/assets/icon-128x128.png?rev=2906302",
+    "category": "WordPress plugin",
+    "discovered_at": "2026-12-23",
+    "kind": "wordpress-plugins",
+    "score": 20000,
+    "copy": {
+      "en": {
+        "title": "Lightbox with PhotoSwipe",
+        "meta_description": "Integrate the PhotoSwipe image gallery into your WordPress site with this plugin by Arno Welzel. Manage media displays efficiently.",
+        "summary": "Lightbox with PhotoSwipe is a WordPress plugin designed to integrate the PhotoSwipe gallery framework into your website. It provides a structured way to display images using the PhotoSwipe library.",
+        "why": "The plugin bridges the gap between WordPress media galleries and the PhotoSwipe interface. It allows site administrators to implement a specific, lightweight gallery solution for their image content.",
+        "caution": "Ensure your theme supports standard WordPress gallery functions, as compatibility may vary; review plugin settings to manage how scripts load on your pages."
+      },
+      "fr": {
+        "title": "Lightbox with PhotoSwipe",
+        "meta_description": "Intégrez la galerie d'images PhotoSwipe à votre site WordPress avec ce plugin développé par Arno Welzel. Gérez vos médias efficacement.",
+        "summary": "Lightbox with PhotoSwipe est une extension WordPress conçue pour intégrer le framework de galerie PhotoSwipe à votre site web. Elle offre une méthode structurée pour afficher des images en utilisant la bibliothèque PhotoSwipe.",
+        "why": "Ce plugin fait le lien entre les galeries multimédias de WordPress et l'interface PhotoSwipe. Il permet aux administrateurs de sites de mettre en œuvre une solution de galerie légère et spécifique pour leur contenu visuel.",
+        "caution": "Vérifiez que votre thème prend en charge les fonctions de galerie WordPress standard, car la compatibilité peut varier ; examinez les paramètres du plugin pour gérer le chargement des scripts."
+      },
+      "ar": {
+        "title": "Lightbox with PhotoSwipe",
+        "meta_description": "قم بدمج معرض الصور PhotoSwipe في موقع ووردبريس الخاص بك باستخدام هذه الإضافة من Arno Welzel. إدارة عرض الوسائط بكفاءة.",
+        "summary": "إضافة Lightbox with PhotoSwipe هي إضافة ووردبريس مصممة لدمج إطار عمل معرض الصور PhotoSwipe في موقع الويب الخاص بك. توفر الإضافة طريقة منظمة لعرض الصور باستخدام مكتبة PhotoSwipe.",
+        "why": "تعمل الإضافة كجسر بين معارض وسائط ووردبريس وواجهة PhotoSwipe. وهي تتيح لمديري المواقع تنفيذ حل معرض صور خفيف ومحدد لمحتواهم المرئي.",
+        "caution": "تأكد من أن القالب الخاص بك يدعم وظائف معرض ووردبريس القياسية حيث قد يختلف التوافق؛ راجع إعدادات الإضافة لإدارة كيفية تحميل النصوص البرمجية على صفحاتك."
+      }
+    }
+  },
+  {
+    "id": "wp-wp-media-library-categories",
+    "slug": "wp-media-library-categories",
+    "name": "Media Library Categories",
+    "description": "Adds the ability to use categories in the media library.",
+    "publisher": "jeffrey-wp",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/wp-media-library-categories/",
+    "url": "https://wordpress.org/plugins/wp-media-library-categories/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/wp-media-library-categories/assets/icon-128x128.gif?rev=2658310",
+    "category": "WordPress plugin",
+    "discovered_at": "2026-12-23",
+    "kind": "wordpress-plugins",
+    "score": 20000,
+    "copy": {
+      "en": {
+        "title": "Media Library Categories",
+        "meta_description": "Organize your WordPress media library with custom categories using this plugin by jeffrey-wp. Manage your assets more efficiently.",
+        "summary": "Media Library Categories is a WordPress plugin designed to introduce categorization functionality to the standard media library interface. It allows users to organize uploaded files into specific groups for better asset management.",
+        "why": "This plugin provides a structured way to sort media files that are otherwise difficult to manage in large libraries. It integrates directly into the WordPress dashboard to simplify the process of filtering and locating specific images or documents.",
+        "caution": "Ensure your WordPress version is compatible with this plugin before installation, and review your site's backup procedures, as plugin updates may affect database structures or media metadata."
+      },
+      "fr": {
+        "title": "Media Library Categories",
+        "meta_description": "Organisez votre bibliothèque de médias WordPress avec des catégories personnalisées grâce à ce plugin par jeffrey-wp.",
+        "summary": "Media Library Categories est une extension WordPress conçue pour ajouter une fonctionnalité de catégorisation à l'interface de la bibliothèque de médias. Elle permet aux utilisateurs de classer leurs fichiers téléchargés dans des groupes spécifiques pour une meilleure gestion.",
+        "why": "Ce plugin offre une méthode structurée pour trier les fichiers multimédias qui sont autrement difficiles à gérer dans les grandes bibliothèques. Il s'intègre directement au tableau de bord WordPress pour simplifier le filtrage et la recherche d'images ou de documents.",
+        "caution": "Vérifiez la compatibilité de cette extension avec votre version de WordPress avant l'installation et assurez-vous d'avoir une sauvegarde récente, car les modifications apportées aux métadonnées des médias peuvent être permanentes."
+      },
+      "ar": {
+        "title": "Media Library Categories",
+        "meta_description": "قم بتنظيم مكتبة وسائط ووردبريس الخاصة بك باستخدام فئات مخصصة مع هذه الإضافة من jeffrey-wp.",
+        "summary": "تعد إضافة Media Library Categories أداة ووردبريس مصممة لإضافة وظيفة التصنيف إلى واجهة مكتبة الوسائط القياسية. تتيح هذه الإضافة للمستخدمين تنظيم الملفات المرفوعة في مجموعات محددة لتحسين إدارة الأصول.",
+        "why": "توفر هذه الإضافة طريقة منظمة لفرز ملفات الوسائط التي يصعب إدارتها في المكتبات الكبيرة. كما أنها تتكامل مباشرة مع لوحة تحكم ووردبريس لتبسيط عملية تصفية وتحديد مواقع الصور أو المستندات المحددة.",
+        "caution": "تأكد من توافق الإضافة مع إصدار ووردبريس الخاص بك قبل التثبيت، وقم بإجراء نسخ احتياطي لموقعك، حيث إن التغييرات في بيانات الوسائط قد تؤثر على قاعدة بيانات الموقع."
+      }
+    }
+  },
+  {
+    "id": "wp-fv-wordpress-flowplayer",
+    "slug": "fv-wordpress-flowplayer",
+    "name": "FV Flowplayer Video Player",
+    "description": "WordPress's most reliable, easy to use and feature-rich video player. Supports responsive design, HTML5, playlists, ads, stats, Vimeo and YouTube.",
+    "publisher": "FolioVision",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/fv-wordpress-flowplayer/",
+    "url": "https://wordpress.org/plugins/fv-wordpress-flowplayer/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/fv-wordpress-flowplayer/assets/icon.svg?rev=1085604",
+    "category": "WordPress plugin",
+    "discovered_at": "2026-12-23",
+    "kind": "wordpress-plugins",
+    "score": 10000,
+    "copy": {
+      "en": {
+        "title": "FV Flowplayer Video Player",
+        "meta_description": "A WordPress plugin for embedding HTML5 video content with support for playlists, external hosting platforms, and responsive layouts.",
+        "summary": "FV Flowplayer Video Player is a WordPress plugin designed to facilitate the embedding of video content on websites. It provides compatibility with HTML5 standards and supports various external video hosting services.",
+        "why": "The plugin offers a responsive design framework to ensure video content adapts to different screen sizes. It includes integrated support for playlists and external platforms like YouTube and Vimeo.",
+        "caution": "Users should verify compatibility with their current WordPress version and theme, as plugin updates may affect site performance or require specific configuration for ad and statistics modules."
+      },
+      "fr": {
+        "title": "FV Flowplayer Video Player",
+        "meta_description": "Un plugin WordPress pour intégrer du contenu vidéo HTML5 avec prise en charge des playlists, des plateformes externes et des mises en page responsives.",
+        "summary": "FV Flowplayer Video Player est une extension WordPress conçue pour faciliter l'intégration de contenu vidéo sur les sites web. Elle assure la compatibilité avec les standards HTML5 et prend en charge divers services d'hébergement vidéo externes.",
+        "why": "Le plugin propose une structure de conception responsive pour garantir que le contenu vidéo s'adapte aux différentes tailles d'écran. Il inclut une prise en charge intégrée des listes de lecture et des plateformes externes comme YouTube et Vimeo.",
+        "caution": "Les utilisateurs doivent vérifier la compatibilité avec leur version de WordPress et leur thème, car les mises à jour peuvent affecter les performances du site ou nécessiter une configuration spécifique."
+      },
+      "ar": {
+        "title": "FV Flowplayer Video Player",
+        "meta_description": "إضافة ووردبريس لتضمين محتوى الفيديو بتنسيق HTML5 مع دعم قوائم التشغيل والمنصات الخارجية والتصميم المتجاوب.",
+        "summary": "تعد إضافة FV Flowplayer Video Player أداة ووردبريس مصممة لتسهيل تضمين محتوى الفيديو على مواقع الويب. توفر الإضافة توافقاً مع معايير HTML5 وتدعم خدمات استضافة الفيديو الخارجية المختلفة.",
+        "why": "توفر الإضافة إطار عمل تصميم متجاوب لضمان تكيف محتوى الفيديو مع أحجام الشاشات المختلفة. كما تتضمن دعماً مدمجاً لقوائم التشغيل والمنصات الخارجية مثل يوتيوب وفيميو.",
+        "caution": "يجب على المستخدمين التحقق من التوافق مع إصدار ووردبريس والقالب المستخدم، حيث قد تؤثر تحديثات الإضافة على أداء الموقع أو تتطلب إعدادات خاصة لوحدات الإعلانات والإحصائيات."
+      }
+    }
+  },
+  {
+    "id": "wp-socialsnap",
+    "slug": "socialsnap",
+    "name": "Social Snap: Social Share Buttons, Social Sharing & Click to Tweet",
+    "description": "Social media share buttons for Facebook, X and LinkedIn, AI share buttons for ChatGPT and Claude, plus follow buttons and Click to Tweet boxes.",
+    "publisher": "Social Snap",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/socialsnap/",
+    "url": "https://wordpress.org/plugins/socialsnap/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/socialsnap/assets/icon.svg?rev=1869219",
+    "category": "WordPress plugin",
+    "discovered_at": "2026-12-23",
+    "kind": "wordpress-plugins",
+    "score": 10000,
+    "copy": {
+      "en": {
+        "title": "Social Snap: Social Share Buttons, Social Sharing & Click to Tweet",
+        "meta_description": "A WordPress plugin for integrating social media sharing buttons, follow links, and Click to Tweet boxes into your website content.",
+        "summary": "Social Snap is a WordPress plugin designed to add social sharing functionality to your website. It provides buttons for major social networks and includes features for Click to Tweet boxes.",
+        "why": "The plugin supports sharing to platforms like Facebook, X, and LinkedIn. It also offers integration for AI-related sharing features for services like ChatGPT and Claude.",
+        "caution": "Ensure this plugin is compatible with your current WordPress version and theme, and review the plugin's data collection practices regarding user interactions and potential in-app upgrade requirements."
+      },
+      "fr": {
+        "title": "Social Snap: Social Share Buttons, Social Sharing & Click to Tweet",
+        "meta_description": "Un plugin WordPress pour intégrer des boutons de partage social, des liens de suivi et des blocs Click to Tweet sur votre site.",
+        "summary": "Social Snap est une extension WordPress conçue pour ajouter des fonctionnalités de partage social à votre site web. Elle propose des boutons pour les principaux réseaux sociaux ainsi que des blocs Click to Tweet.",
+        "why": "Le plugin permet le partage vers des plateformes telles que Facebook, X et LinkedIn. Il inclut également des options pour intégrer des fonctionnalités de partage liées à l'IA comme ChatGPT et Claude.",
+        "caution": "Vérifiez la compatibilité de ce plugin avec votre version de WordPress et votre thème, et examinez les pratiques de collecte de données ainsi que les éventuels achats intégrés requis."
+      },
+      "ar": {
+        "title": "Social Snap: Social Share Buttons, Social Sharing & Click to Tweet",
+        "meta_description": "إضافة ووردبريس لإدراج أزرار المشاركة الاجتماعية وروابط المتابعة وصناديق التغريد في موقعك الإلكتروني.",
+        "summary": "تعد Social Snap إضافة ووردبريس مصممة لإضافة وظائف المشاركة الاجتماعية إلى موقع الويب الخاص بك. توفر الإضافة أزراراً لشبكات التواصل الاجتماعي الرئيسية وتتضمن ميزات لصناديق التغريد (Click to Tweet).",
+        "why": "تدعم الإضافة المشاركة عبر منصات مثل فيسبوك وX ولينكد إن. كما توفر تكاملاً لميزات المشاركة المتعلقة بالذكاء الاصطناعي لخدمات مثل ChatGPT وClaude.",
+        "caution": "تأكد من توافق هذه الإضافة مع إصدار ووردبريس والقالب الذي تستخدمه، وراجع سياسات جمع البيانات الخاصة بالإضافة وأي متطلبات محتملة للترقيات المدفوعة داخل الإضافة."
+      }
+    }
+  },
+  {
+    "id": "wp-hivepress",
+    "slug": "hivepress",
+    "name": "HivePress – Business Directory, Listings & Classified Ads Plugin",
+    "description": "A simple yet powerful plugin to create a business directory, job board, real estate, classifieds, or basically any type of listing website.",
+    "publisher": "HivePress",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/hivepress/",
+    "url": "https://wordpress.org/plugins/hivepress/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/hivepress/assets/icon-128x128.gif?rev=3617753",
+    "category": "WordPress plugin",
+    "discovered_at": "2026-12-23",
+    "kind": "wordpress-plugins",
+    "score": 10000,
+    "copy": {
+      "en": {
+        "title": "HivePress – Business Directory, Listings & Classified Ads Plugin",
+        "meta_description": "Explore the HivePress plugin for WordPress, a tool designed to help users build business directories, job boards, and classified listing websites.",
+        "summary": "HivePress is a WordPress plugin designed to facilitate the creation of directory, classifieds, or job board websites. It provides a framework for managing various types of listing content within a WordPress environment.",
+        "why": "The plugin offers a structured approach to organizing listing data for site administrators. It is designed to be compatible with standard WordPress installations to support directory-style functionality.",
+        "caution": "Users should verify compatibility with their current WordPress theme and existing plugins, as complex directory setups may require specific configuration and may involve premium extensions for advanced features."
+      },
+      "fr": {
+        "title": "HivePress – Business Directory, Listings & Classified Ads Plugin",
+        "meta_description": "Découvrez le plugin WordPress HivePress, conçu pour créer des annuaires d'entreprises, des sites d'emploi ou des plateformes de petites annonces.",
+        "summary": "HivePress est une extension WordPress destinée à la création de sites d'annuaires, de petites annonces ou de portails d'emploi. Elle permet aux administrateurs de structurer et de gérer différents types de contenus listés.",
+        "why": "Cet outil propose une architecture dédiée à la gestion de données de type répertoire au sein de l'écosystème WordPress. Il permet de mettre en place des fonctionnalités de listing sans nécessiter de développement sur mesure.",
+        "caution": "Il est conseillé de vérifier la compatibilité avec votre thème WordPress actuel, car la mise en place de fonctionnalités d'annuaire peut nécessiter des configurations spécifiques et l'usage d'extensions payantes."
+      },
+      "ar": {
+        "title": "HivePress – Business Directory, Listings & Classified Ads Plugin",
+        "meta_description": "اكتشف إضافة HivePress لمنصة ووردبريس، المصممة لإنشاء أدلة الأعمال، لوحات الوظائف، ومواقع الإعلانات المبوبة.",
+        "summary": "تعد إضافة HivePress أداة مخصصة لمنصة ووردبريس تهدف إلى مساعدة المستخدمين في إنشاء مواقع أدلة الأعمال أو الإعلانات المبوبة أو لوحات الوظائف. توفر الإضافة هيكلاً أساسياً لإدارة وتنظيم أنواع مختلفة من القوائم داخل موقع ووردبريس.",
+        "why": "توفر الإضافة نهجاً منظماً لإدارة بيانات القوائم لمسؤولي المواقع. تم تصميمها لتكون متوافقة مع تثبيتات ووردبريس القياسية لدعم وظائف الأدلة.",
+        "caution": "يجب على المستخدمين التحقق من التوافق مع قالب ووردبريس الحالي والإضافات المثبتة، حيث قد تتطلب إعدادات الأدلة المعقدة تكويناً خاصاً وقد تتضمن استخدام إضافات مدفوعة للحصول على ميزات متقدمة."
+      }
+    }
+  },
+  {
+    "id": "wp-popup-by-supsystic",
+    "slug": "popup-by-supsystic",
+    "name": "CES – AI Popup Builder, Optin Forms, Lead Generation, CRM & Email Marketing Automation",
+    "description": "Popups, opt-in forms, notification bars, a WordPress CRM and email marketing automation in one plugin. Lead generation that follows up by itself.",
+    "publisher": "supsystic",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/popup-by-supsystic/",
+    "url": "https://wordpress.org/plugins/popup-by-supsystic/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/popup-by-supsystic/assets/icon-128x128.gif?rev=3756423",
+    "category": "WordPress plugin",
+    "discovered_at": "2026-12-23",
+    "kind": "wordpress-plugins",
+    "score": 9000,
+    "copy": {
+      "en": {
+        "title": "CES – AI Popup Builder, Optin Forms, Lead Generation, CRM & Email Marketing Automation",
+        "meta_description": "A WordPress plugin by Supsystic for managing popups, opt-in forms, and email marketing automation. Review features and integration requirements.",
+        "summary": "CES is a WordPress plugin designed to facilitate lead generation through popups, notification bars, and integrated opt-in forms. It includes a built-in CRM and email marketing automation tools to manage subscriber follow-ups.",
+        "why": "The plugin centralizes lead capture and communication tasks within the WordPress dashboard. It provides a suite of tools for creating visual engagement elements like notification bars and popups.",
+        "caution": "Ensure your server environment meets the plugin's resource requirements, and review the data privacy implications of using built-in CRM and email automation features."
+      },
+      "fr": {
+        "title": "CES – AI Popup Builder, Optin Forms, Lead Generation, CRM & Email Marketing Automation",
+        "meta_description": "Plugin WordPress par Supsystic pour gérer les popups, formulaires et l'automatisation marketing. Découvrez ses fonctionnalités et intégrations.",
+        "summary": "CES est une extension WordPress conçue pour faciliter la génération de prospects via des popups, des barres de notification et des formulaires d'inscription. Elle intègre un CRM et des outils d'automatisation du marketing par e-mail pour gérer les suivis.",
+        "why": "L'extension centralise les tâches de capture de prospects et de communication au sein du tableau de bord WordPress. Elle propose une suite d'outils pour créer des éléments d'engagement visuel comme des barres de notification.",
+        "caution": "Vérifiez que votre environnement serveur répond aux exigences de l'extension et examinez les implications en matière de confidentialité des données liées à l'utilisation du CRM et de l'automatisation."
+      },
+      "ar": {
+        "title": "CES – AI Popup Builder, Optin Forms, Lead Generation, CRM & Email Marketing Automation",
+        "meta_description": "إضافة ووردبريس من Supsystic لإدارة النوافذ المنبثقة ونماذج الاشتراك وأتمتة التسويق عبر البريد الإلكتروني. تعرف على الميزات والمتطلبات.",
+        "summary": "تعد CES إضافة ووردبريس مصممة لتسهيل توليد العملاء المحتملين من خلال النوافذ المنبثقة وأشرطة الإشعارات ونماذج الاشتراك. تتضمن الإضافة نظام إدارة علاقات العملاء (CRM) وأدوات أتمتة التسويق عبر البريد الإلكتروني لإدارة المتابعات.",
+        "why": "تعمل الإضافة على مركزية مهام التقاط العملاء المحتملين والتواصل داخل لوحة تحكم ووردبريس. توفر مجموعة من الأدوات لإنشاء عناصر تفاعلية مرئية مثل أشرطة الإشعارات والنوافذ المنبثقة.",
+        "caution": "تأكد من أن بيئة الخادم الخاص بك تلبي متطلبات الإضافة، وراجع الآثار المترتبة على خصوصية البيانات عند استخدام ميزات إدارة علاقات العملاء وأتمتة البريد الإلكتروني المدمجة."
+      }
+    }
   }
 ]

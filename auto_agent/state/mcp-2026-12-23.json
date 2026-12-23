@@ -42,7 +42,30 @@
       "discovered_at": "2026-12-23",
       "kind": "mcp",
       "stars": 1590,
-      "score": 3.2016701796465816
+      "score": 3.2016701796465816,
+      "copy": {
+        "en": {
+          "title": "mcp-server-qdrant",
+          "meta_description": "A technical implementation of a Qdrant Model Context Protocol server. Access the official repository for integration documentation and setup requirements.",
+          "summary": "The mcp-server-qdrant is an official implementation designed to facilitate the Model Context Protocol for Qdrant vector databases. It serves as a bridge for integrating Qdrant data structures within compatible MCP-enabled environments.",
+          "why": "This project provides a standardized way to connect AI agents with Qdrant's vector search capabilities. It is maintained directly by the Qdrant team to ensure alignment with current protocol specifications.",
+          "caution": "This is a technical server-side component requiring manual configuration and environment setup; ensure your system meets all dependency requirements before deployment."
+        },
+        "fr": {
+          "title": "mcp-server-qdrant",
+          "meta_description": "Une implémentation technique du serveur Model Context Protocol pour Qdrant. Consultez le dépôt officiel pour la documentation et la configuration.",
+          "summary": "Le mcp-server-qdrant est une implémentation officielle conçue pour faciliter le protocole MCP avec les bases de données vectorielles Qdrant. Il sert de passerelle pour intégrer les structures de données Qdrant dans des environnements compatibles.",
+          "why": "Ce projet offre une méthode standardisée pour connecter des agents IA aux capacités de recherche vectorielle de Qdrant. Il est maintenu directement par l'équipe Qdrant pour garantir la conformité avec les spécifications du protocole.",
+          "caution": "Il s'agit d'un composant technique côté serveur nécessitant une configuration manuelle ; assurez-vous que votre système répond à toutes les dépendances avant l'installation."
+        },
+        "ar": {
+          "title": "mcp-server-qdrant",
+          "meta_description": "تنفيذ تقني لخادم بروتوكول سياق النموذج (MCP) الخاص بـ Qdrant. اطلع على المستودع الرسمي للحصول على وثائق الإعداد والمتطلبات.",
+          "summary": "يعد mcp-server-qdrant تنفيذاً رسمياً مصمماً لتسهيل بروتوكول سياق النموذج (MCP) لقواعد بيانات Qdrant المتجهة. يعمل هذا الخادم كجسر لدمج هياكل بيانات Qdrant داخل البيئات المتوافقة مع بروتوكول MCP.",
+          "why": "يوفر هذا المشروع طريقة قياسية لربط وكلاء الذكاء الاصطناعي بقدرات البحث المتجه في Qdrant. يتم صيانة المشروع مباشرة من قبل فريق Qdrant لضمان التوافق مع مواصفات البروتوكول الحالية.",
+          "caution": "هذا المكون تقني مخصص للخوادم ويتطلب إعداداً يدوياً وتكوين بيئة العمل؛ تأكد من استيفاء جميع متطلبات التبعية قبل البدء في عملية النشر."
+        }
+      }
     },
     {
       "id": "github-1482823965",
@@ -63,7 +86,30 @@
       "discovered_at": "2026-12-23",
       "kind": "mcp",
       "stars": 1227,
-      "score": 3.089198366805149
+      "score": 3.089198366805149,
+      "copy": {
+        "en": {
+          "title": "OpenBoard",
+          "meta_description": "OpenBoard is a local-first project management tool for desktop systems, featuring CLI support and an MCP server for AI agent integration.",
+          "summary": "OpenBoard is a project management application designed for local-first data storage on Mac, Windows, and Linux. It provides a command-line interface and an MCP server to facilitate integration with AI agents.",
+          "why": "The software prioritizes local data ownership, which may appeal to users concerned about cloud-based privacy. Its inclusion of an MCP server allows for potential interoperability with AI-driven workflows.",
+          "caution": "As an open-source project, users should review the repository documentation for specific system requirements and ensure they understand the technical setup process for the MCP server."
+        },
+        "fr": {
+          "title": "OpenBoard",
+          "meta_description": "OpenBoard est un gestionnaire de projet local pour ordinateur, incluant une interface en ligne de commande et un serveur MCP pour agents IA.",
+          "summary": "OpenBoard est une application de gestion de projet conçue pour le stockage local des données sur Mac, Windows et Linux. Elle propose une interface en ligne de commande ainsi qu'un serveur MCP pour permettre l'intégration avec des agents IA.",
+          "why": "Ce logiciel privilégie la conservation locale des données, ce qui peut convenir aux utilisateurs soucieux de la confidentialité. L'intégration d'un serveur MCP offre des possibilités d'interopérabilité avec des flux de travail automatisés.",
+          "caution": "En tant que projet open source, il est conseillé de consulter la documentation du dépôt pour les prérequis système et de bien comprendre la configuration technique nécessaire au serveur MCP."
+        },
+        "ar": {
+          "title": "OpenBoard",
+          "meta_description": "OpenBoard هو مدير مشاريع محلي لأنظمة سطح المكتب، يدعم واجهة الأوامر وخادم MCP لربط وكلاء الذكاء الاصطناعي.",
+          "summary": "يعد OpenBoard تطبيقاً لإدارة المشاريع مصمماً لتخزين البيانات محلياً على أنظمة Mac وWindows وLinux. يوفر التطبيق واجهة سطر أوامر وخادم MCP لتسهيل التكامل مع وكلاء الذكاء الاصطناعي.",
+          "why": "يركز البرنامج على خصوصية البيانات من خلال التخزين المحلي، مما قد يجذب المستخدمين الذين يفضلون عدم الاعتماد على السحابة. يتيح خادم MCP المدمج إمكانية الربط مع سير عمل الذكاء الاصطناعي.",
+          "caution": "بما أن البرنامج مفتوح المصدر، يجب على المستخدمين مراجعة وثائق المشروع لمعرفة متطلبات النظام وفهم خطوات الإعداد التقنية اللازمة لتشغيل خادم MCP بشكل صحيح."
+        }
+      }
     },
     {
       "id": "github-922709376",
@@ -84,7 +130,30 @@
       "discovered_at": "2026-12-23",
       "kind": "mcp",
       "stars": 738,
-      "score": 2.8686444383948255
+      "score": 2.8686444383948255,
+      "copy": {
+        "en": {
+          "title": "MCP-Nest",
+          "meta_description": "A NestJS module designed to assist developers in building Model Context Protocol (MCP) servers for AI tools, resources, and prompts.",
+          "summary": "MCP-Nest is a specialized module for the NestJS framework that facilitates the creation of Model Context Protocol servers. It provides a structured approach for developers to expose AI-related tools and resources within their applications.",
+          "why": "It simplifies the integration of the Model Context Protocol into existing NestJS architectures. The module offers a standardized way to manage prompts and resources for AI-driven workflows.",
+          "caution": "This is a developer-focused library requiring Node.js and NestJS knowledge; ensure you review the repository documentation for specific dependency requirements and security implications before implementation."
+        },
+        "fr": {
+          "title": "MCP-Nest",
+          "meta_description": "Un module NestJS conçu pour aider les développeurs à créer des serveurs Model Context Protocol (MCP) pour les outils, ressources et prompts IA.",
+          "summary": "MCP-Nest est un module spécialisé pour le framework NestJS qui facilite la création de serveurs basés sur le protocole Model Context Protocol. Il offre une approche structurée pour exposer des outils et des ressources liés à l'IA au sein de vos applications.",
+          "why": "Il simplifie l'intégration du protocole MCP dans les architectures NestJS existantes. Le module propose une méthode standardisée pour gérer les prompts et les ressources destinés aux flux de travail basés sur l'IA.",
+          "caution": "Il s'agit d'une bibliothèque destinée aux développeurs nécessitant des connaissances en Node.js et NestJS ; veuillez consulter la documentation du dépôt pour les dépendances spécifiques et les implications de sécurité avant toute implémentation."
+        },
+        "ar": {
+          "title": "MCP-Nest",
+          "meta_description": "وحدة برمجية لإطار عمل NestJS مصممة لإنشاء خوادم بروتوكول سياق النموذج (MCP) لأدوات وموارد الذكاء الاصطناعي.",
+          "summary": "تعد MCP-Nest وحدة برمجية متخصصة لإطار عمل NestJS تهدف إلى تسهيل إنشاء خوادم بروتوكول سياق النموذج (MCP). توفر هذه الوحدة نهجاً منظماً للمطورين لعرض الأدوات والموارد المتعلقة بالذكاء الاصطناعي داخل تطبيقاتهم.",
+          "why": "تعمل على تبسيط دمج بروتوكول سياق النموذج في بنيات NestJS الحالية. توفر الوحدة طريقة قياسية لإدارة المطالبات والموارد اللازمة لسير عمل الذكاء الاصطناعي.",
+          "caution": "هذه مكتبة موجهة للمطورين وتتطلب معرفة بـ Node.js و NestJS؛ يرجى مراجعة وثائق المستودع لمعرفة متطلبات التبعية المحددة والآثار الأمنية قبل البدء في التنفيذ."
+        }
+      }
     },
     {
       "id": "github-1489181077",
@@ -126,7 +195,30 @@
       "discovered_at": "2026-12-23",
       "kind": "mcp",
       "stars": 669,
-      "score": 2.8260748027008264
+      "score": 2.8260748027008264,
+      "copy": {
+        "en": {
+          "title": "open-second-brain",
+          "meta_description": "An MCP server project designed to provide shared memory for AI agents across multiple machines, facilitating decision tracking and rule refinement.",
+          "summary": "open-second-brain is an MCP server project that enables AI agents to access a shared memory pool across different computing environments. It uses a nightly process to convert repeated corrections into established rules for future agent interactions.",
+          "why": "It allows AI agents to reference past decisions, potentially improving consistency across sessions. The system integrates with various tools like Claude Code and Codex via the Model Context Protocol.",
+          "caution": "This is a technical project requiring manual setup and configuration; ensure you review the repository documentation for system compatibility and security implications before deployment."
+        },
+        "fr": {
+          "title": "open-second-brain",
+          "meta_description": "Un projet de serveur MCP conçu pour offrir une mémoire partagée aux agents IA sur plusieurs machines, facilitant le suivi des décisions.",
+          "summary": "open-second-brain est un projet de serveur MCP permettant aux agents IA d'accéder à une mémoire partagée sur différents environnements informatiques. Il utilise un processus nocturne pour transformer les corrections répétées en règles établies pour les interactions futures.",
+          "why": "Il permet aux agents IA de consulter les décisions passées, ce qui peut améliorer la cohérence entre les sessions. Le système s'intègre à divers outils comme Claude Code et Codex via le protocole MCP.",
+          "caution": "Il s'agit d'un projet technique nécessitant une installation et une configuration manuelles ; veuillez consulter la documentation du dépôt pour vérifier la compatibilité et les risques de sécurité avant toute utilisation."
+        },
+        "ar": {
+          "title": "open-second-brain",
+          "meta_description": "مشروع خادم MCP مصمم لتوفير ذاكرة مشتركة لوكلاء الذكاء الاصطناعي عبر أجهزة متعددة، مما يسهل تتبع القرارات.",
+          "summary": "يعد open-second-brain مشروع خادم MCP يتيح لوكلاء الذكاء الاصطناعي الوصول إلى ذاكرة مشتركة عبر بيئات حوسبة مختلفة. يستخدم النظام عملية ليلية لتحويل التصحيحات المتكررة إلى قواعد ثابتة للتفاعلات المستقبلية.",
+          "why": "يسمح للوكلاء بالرجوع إلى القرارات السابقة، مما قد يعزز الاتساق في الأداء. يتكامل النظام مع أدوات متنوعة مثل Claude Code وCodex عبر بروتوكول سياق النموذج (MCP).",
+          "caution": "هذا مشروع تقني يتطلب إعداداً وتكويناً يدوياً؛ يرجى مراجعة وثائق المستودع للتحقق من توافق النظام والآثار الأمنية قبل البدء في الاستخدام."
+        }
+      }
     },
     {
       "id": "github-1415765602",
@@ -147,7 +239,30 @@
       "discovered_at": "2026-12-23",
       "kind": "mcp",
       "stars": 576,
-      "score": 2.7611758131557314
+      "score": 2.7611758131557314,
+      "copy": {
+        "en": {
+          "title": "corvo-nfse",
+          "meta_description": "An open-source API for issuing Brazilian invoices, including NFS-e, NF-e, and NFC-e, featuring an MCP server for AI agent integration.",
+          "summary": "corvo-nfse is an open-source API designed to facilitate the issuance of Brazilian electronic invoices. It supports self-hosted or cloud-based deployments with REST and webhook capabilities.",
+          "why": "The project includes an MCP server implementation, allowing AI agents to interact with invoicing workflows. It provides a structured way to handle complex Brazilian tax document requirements.",
+          "caution": "This is a technical developer tool requiring self-hosting or cloud configuration; users should verify compatibility with local tax authority protocols and manage API credentials securely."
+        },
+        "fr": {
+          "title": "corvo-nfse",
+          "meta_description": "API open-source pour l'émission de factures brésiliennes (NFS-e, NF-e, NFC-e) avec serveur MCP pour agents IA.",
+          "summary": "corvo-nfse est une API open-source conçue pour faciliter l'émission de factures électroniques brésiliennes. Elle permet des déploiements auto-hébergés ou dans le cloud via REST et des webhooks.",
+          "why": "Le projet intègre un serveur MCP, permettant aux agents IA d'interagir avec les processus de facturation. Il offre une solution structurée pour gérer les exigences complexes des documents fiscaux brésiliens.",
+          "caution": "Il s'agit d'un outil technique nécessitant une configuration serveur ; vérifiez la conformité avec les protocoles des autorités fiscales locales et gérez vos identifiants API avec prudence."
+        },
+        "ar": {
+          "title": "corvo-nfse",
+          "meta_description": "واجهة برمجة تطبيقات مفتوحة المصدر لإصدار الفواتير البرازيلية مع دعم خادم MCP لوكلاء الذكاء الاصطناعي.",
+          "summary": "يعد corvo-nfse واجهة برمجة تطبيقات مفتوحة المصدر مصممة لتسهيل إصدار الفواتير الإلكترونية البرازيلية. يدعم المشروع عمليات النشر ذاتية الاستضافة أو السحابية مع وظائف REST وwebhooks.",
+          "why": "يتضمن المشروع تنفيذ خادم MCP، مما يسمح لوكلاء الذكاء الاصطناعي بالتفاعل مع سير عمل الفواتير. يوفر حلاً منظماً للتعامل مع متطلبات المستندات الضريبية البرازيلية المعقدة.",
+          "caution": "هذه أداة تقنية تتطلب إعداداً خاصاً للاستضافة؛ يجب على المستخدمين التحقق من التوافق مع بروتوكولات السلطات الضريبية المحلية وإدارة بيانات اعتماد واجهة برمجة التطبيقات بأمان."
+        }
+      }
     },
     {
       "id": "github-1334500859",
@@ -168,7 +283,30 @@
       "discovered_at": "2026-12-23",
       "kind": "mcp",
       "stars": 473,
-      "score": 2.6757783416740852
+      "score": 2.6757783416740852,
+      "copy": {
+        "en": {
+          "title": "levelrail",
+          "meta_description": "Self-hosted deployment platform for production apps with git-push workflows and built-in MCP server support. Manage your infrastructure locally.",
+          "summary": "levelrail is an open-source deployment tool designed to manage production applications across your own server infrastructure. It facilitates git-based deployments with features including zero-downtime rollouts and automated HTTPS.",
+          "why": "It serves as a self-hosted alternative to platforms like Vercel or Heroku, allowing for granular control over server resources. The inclusion of a built-in Model Context Protocol (MCP) server enables integration with AI-driven development workflows.",
+          "caution": "As a self-hosted solution, users are responsible for server security, maintenance, and data backups; ensure your environment meets the specific hardware requirements before deployment."
+        },
+        "fr": {
+          "title": "levelrail",
+          "meta_description": "Plateforme de déploiement auto-hébergée pour applications avec flux git et serveur MCP intégré. Gérez votre infrastructure sur vos propres serveurs.",
+          "summary": "levelrail est un outil de déploiement open-source conçu pour gérer des applications en production sur votre propre infrastructure serveur. Il permet des déploiements via git avec des fonctionnalités telles que les mises à jour sans interruption et le HTTPS automatique.",
+          "why": "Il constitue une alternative auto-hébergée à des services comme Vercel ou Heroku, offrant un contrôle total sur vos ressources serveur. L'intégration d'un serveur MCP (Model Context Protocol) facilite la connexion avec des outils de développement assistés par IA.",
+          "caution": "En tant que solution auto-hébergée, la sécurité, la maintenance et les sauvegardes incombent entièrement à l'utilisateur ; vérifiez la compatibilité de votre environnement avant toute installation."
+        },
+        "ar": {
+          "title": "levelrail",
+          "meta_description": "منصة نشر ذاتية الاستضافة للتطبيقات مع دعم سير عمل git وخادم MCP مدمج. تحكم في بنيتك التحتية على خوادمك الخاصة.",
+          "summary": "يعد levelrail أداة نشر مفتوحة المصدر مصممة لإدارة التطبيقات في بيئة الإنتاج على خوادمك الخاصة. يتيح النظام عمليات النشر عبر git مع ميزات تشمل التحديثات دون توقف وشهادات HTTPS التلقائية.",
+          "why": "يعمل كبديل ذاتي الاستضافة لمنصات مثل Vercel أو Heroku، مما يمنحك تحكماً كاملاً في موارد الخادم الخاصة بك. يسهل تضمين خادم بروتوكول سياق النموذج (MCP) التكامل مع سير عمل التطوير المدعوم بالذكاء الاصطناعي.",
+          "caution": "بما أن هذا الحل يتطلب استضافة ذاتية، فإن مسؤولية الأمان والصيانة والنسخ الاحتياطي تقع على عاتق المستخدم؛ تأكد من توافق بيئة العمل لديك مع المتطلبات التقنية قبل البدء."
+        }
+      }
     },
     {
       "id": "github-899286181",
@@ -189,7 +327,30 @@
       "discovered_at": "2026-12-23",
       "kind": "mcp",
       "stars": 358,
-      "score": 2.5550944485783194
+      "score": 2.5550944485783194,
+      "copy": {
+        "en": {
+          "title": "MemoryMesh",
+          "meta_description": "MemoryMesh is a knowledge graph server utilizing the Model Context Protocol to facilitate structured memory persistence for AI models.",
+          "summary": "MemoryMesh functions as a knowledge graph server designed to integrate with the Model Context Protocol. It aims to provide persistent, structured memory storage for AI-driven applications.",
+          "why": "It enables AI models to maintain structured context across sessions by leveraging the MCP standard. The project is hosted as an open-source repository for developers seeking to implement graph-based memory.",
+          "caution": "As a technical server implementation, users must possess the necessary environment to host MCP servers and manage potential data privacy implications regarding stored memory."
+        },
+        "fr": {
+          "title": "MemoryMesh",
+          "meta_description": "MemoryMesh est un serveur de graphe de connaissances utilisant le protocole MCP pour la persistance de la mémoire des modèles d'IA.",
+          "summary": "MemoryMesh agit comme un serveur de graphe de connaissances conçu pour s'intégrer au protocole Model Context Protocol. Il permet de structurer et de conserver la mémoire pour les modèles d'intelligence artificielle.",
+          "why": "Cet outil facilite le maintien d'un contexte structuré pour les IA au fil des sessions. Le code est disponible en open-source pour les développeurs souhaitant implémenter des solutions de mémoire basées sur des graphes.",
+          "caution": "En tant qu'implémentation technique, l'utilisation nécessite des compétences pour héberger des serveurs MCP et gérer la confidentialité des données stockées."
+        },
+        "ar": {
+          "title": "MemoryMesh",
+          "meta_description": "MemoryMesh هو خادم رسم بياني معرفي يستخدم بروتوكول MCP لتوفير ذاكرة منظمة لنماذج الذكاء الاصطناعي.",
+          "summary": "يعمل MemoryMesh كخادم رسم بياني معرفي مصمم للتكامل مع بروتوكول سياق النموذج (MCP). يهدف المشروع إلى توفير تخزين ذاكرة منظم ومستمر لنماذج الذكاء الاصطناعي.",
+          "why": "يسمح هذا الخادم لنماذج الذكاء الاصطناعي بالحفاظ على سياق منظم عبر الجلسات المختلفة. يتوفر المشروع كمستودع مفتوح المصدر للمطورين الذين يتطلعون إلى تنفيذ حلول ذاكرة قائمة على الرسوم البيانية.",
+          "caution": "باعتباره تطبيقاً تقنياً، يتطلب استخدامه خبرة في استضافة خوادم MCP وإدارة اعتبارات خصوصية البيانات المتعلقة بالذاكرة المخزنة."
+        }
+      }
     },
     {
       "id": "github-1320824737",
@@ -210,7 +371,30 @@
       "discovered_at": "2026-12-23",
       "kind": "mcp",
       "stars": 283,
-      "score": 2.4533183400470375
+      "score": 2.4533183400470375,
+      "copy": {
+        "en": {
+          "title": "geo-mcp-servers",
+          "meta_description": "Explore a curated directory of Model Context Protocol servers designed for geospatial data, GIS workflows, and earth observation integration.",
+          "summary": "geo-mcp-servers is a GitHub-hosted repository providing a structured list of Model Context Protocol (MCP) servers. It focuses on tools for mapping, geocoding, routing, and various earth-observation data sources.",
+          "why": "This directory helps developers identify specific MCP servers compatible with GIS and location-based services. It serves as a centralized reference for integrating spatial data workflows into MCP-enabled environments.",
+          "caution": "This is a technical repository requiring manual configuration and knowledge of the MCP framework; ensure you review the source code for specific dependencies and data access requirements before implementation."
+        },
+        "fr": {
+          "title": "geo-mcp-servers",
+          "meta_description": "Découvrez un répertoire de serveurs Model Context Protocol (MCP) dédiés aux données géospatiales, aux flux SIG et à l'observation de la Terre.",
+          "summary": "geo-mcp-servers est un répertoire hébergé sur GitHub qui recense des serveurs basés sur le protocole MCP. Il se concentre sur des outils de cartographie, de géocodage, de routage et de données d'observation terrestre.",
+          "why": "Ce répertoire aide les développeurs à identifier des serveurs MCP compatibles avec les services SIG et de localisation. Il constitue une référence centralisée pour intégrer des flux de données spatiales dans des environnements MCP.",
+          "caution": "Il s'agit d'un dépôt technique nécessitant une configuration manuelle et une connaissance du framework MCP ; vérifiez le code source pour les dépendances spécifiques et les exigences d'accès aux données avant toute mise en œuvre."
+        },
+        "ar": {
+          "title": "geo-mcp-servers",
+          "meta_description": "استكشف قائمة منسقة لخوادم بروتوكول سياق النموذج (MCP) المخصصة للبيانات الجغرافية المكانية، ونظم المعلومات الجغرافية، ومراقبة الأرض.",
+          "summary": "يعد geo-mcp-servers مستودعاً مستضافاً على GitHub يوفر قائمة منظمة لخوادم بروتوكول سياق النموذج (MCP). يركز المشروع على أدوات رسم الخرائط، والترميز الجغرافي، والتوجيه، ومصادر بيانات مراقبة الأرض.",
+          "why": "يساعد هذا الدليل المطورين في تحديد خوادم MCP المتوافقة مع نظم المعلومات الجغرافية وخدمات الموقع. كما يعمل كمرجع مركزي لدمج سير عمل البيانات المكانية في البيئات التي تدعم بروتوكول MCP.",
+          "caution": "هذا مستودع تقني يتطلب إعداداً يدوياً ومعرفة بإطار عمل MCP؛ تأكد من مراجعة الكود المصدري لمعرفة التبعيات المحددة ومتطلبات الوصول إلى البيانات قبل البدء في التنفيذ."
+        }
+      }
     },
     {
       "id": "github-958742017",
@@ -231,7 +415,30 @@
       "discovered_at": "2026-12-23",
       "kind": "mcp",
       "stars": 263,
-      "score": 2.4216039268698313
+      "score": 2.4216039268698313,
+      "copy": {
+        "en": {
+          "title": "OmniFocus-MCP",
+          "meta_description": "Connect your OmniFocus tasks to LLMs using the Model Context Protocol. Manage your database via natural language commands with this open-source tool.",
+          "summary": "OmniFocus-MCP is an integration tool designed to link OmniFocus task management with Large Language Models via the Model Context Protocol. It allows users to interact with their project database using natural language inputs.",
+          "why": "This tool enables direct querying and organization of OmniFocus data through LLM interfaces. It provides a technical bridge for users looking to incorporate task management into their existing MCP-compatible workflows.",
+          "caution": "This is a technical integration requiring manual setup via GitHub; ensure you understand the security implications of granting LLMs access to your personal task data."
+        },
+        "fr": {
+          "title": "OmniFocus-MCP",
+          "meta_description": "Connectez vos tâches OmniFocus aux LLM via le protocole MCP. Gérez votre base de données avec des commandes en langage naturel.",
+          "summary": "OmniFocus-MCP est un outil d'intégration conçu pour relier la gestion des tâches OmniFocus aux modèles de langage via le protocole MCP. Il permet aux utilisateurs d'interagir avec leur base de données de projets à l'aide de commandes en langage naturel.",
+          "why": "Cet outil permet d'interroger et d'organiser directement les données OmniFocus via des interfaces LLM. Il offre une passerelle technique pour intégrer la gestion des tâches dans des flux de travail compatibles MCP.",
+          "caution": "Il s'agit d'une intégration technique nécessitant une configuration manuelle via GitHub ; assurez-vous de comprendre les implications de sécurité liées à l'accès des LLM à vos données personnelles."
+        },
+        "ar": {
+          "title": "OmniFocus-MCP",
+          "meta_description": "اربط مهام OmniFocus بنماذج اللغة الكبيرة عبر بروتوكول MCP. قم بإدارة قاعدة بياناتك باستخدام أوامر اللغة الطبيعية.",
+          "summary": "OmniFocus-MCP هي أداة تكامل مصممة لربط إدارة مهام OmniFocus بنماذج اللغة الكبيرة عبر بروتوكول سياق النموذج (MCP). تتيح الأداة للمستخدمين التفاعل مع قاعدة بيانات مشاريعهم باستخدام أوامر اللغة الطبيعية.",
+          "why": "تسمح هذه الأداة بالاستعلام عن بيانات OmniFocus وتنظيمها مباشرة من خلال واجهات نماذج اللغة. توفر جسراً تقنياً للمستخدمين الذين يتطلعون إلى دمج إدارة المهام في سير عملهم المتوافق مع MCP.",
+          "caution": "هذا تكامل تقني يتطلب إعداداً يدوياً عبر GitHub؛ تأكد من فهم الآثار الأمنية المترتبة على منح نماذج اللغة إمكانية الوصول إلى بيانات مهامك الشخصية."
+        }
+      }
     },
     {
       "id": "github-1498392613",
@@ -252,7 +459,30 @@
       "discovered_at": "2026-12-23",
       "kind": "mcp",
       "stars": 248,
-      "score": 2.3961993470957363
+      "score": 2.3961993470957363,
+      "copy": {
+        "en": {
+          "title": "openSkydive",
+          "meta_description": "Explore openSkydive, an open-source tool for desktop control via voice, text, or MCP protocols on macOS, Windows, and Linux systems.",
+          "summary": "openSkydive is an open-source project designed to provide desktop control capabilities through voice, text, or Model Context Protocol (MCP) interfaces. It is intended to function with various AI models across macOS, Windows, and Linux environments.",
+          "why": "It offers a flexible, open-source alternative for users looking to integrate MCP-based control into their desktop workflows. The project supports multiple input methods, allowing for diverse interaction patterns with local or remote models.",
+          "caution": "As an open-source project hosted on GitHub, users must manually review the repository for installation requirements and security implications, as it may require specific system permissions to execute desktop commands."
+        },
+        "fr": {
+          "title": "openSkydive",
+          "meta_description": "Découvrez openSkydive, un outil open-source pour contrôler votre bureau via la voix, le texte ou le protocole MCP sur macOS, Windows et Linux.",
+          "summary": "openSkydive est un projet open-source conçu pour permettre le contrôle du bureau via des commandes vocales, textuelles ou le protocole MCP. Il est compatible avec divers modèles d'IA sur les systèmes d'exploitation macOS, Windows et Linux.",
+          "why": "Il propose une alternative ouverte pour les utilisateurs souhaitant intégrer le contrôle par MCP dans leurs flux de travail quotidiens. La prise en charge de multiples méthodes d'entrée offre une flexibilité accrue pour interagir avec différents modèles.",
+          "caution": "En tant que projet open-source hébergé sur GitHub, les utilisateurs doivent examiner attentivement les instructions d'installation et les permissions système requises, car l'outil peut nécessiter un accès étendu pour exécuter des commandes sur votre bureau."
+        },
+        "ar": {
+          "title": "openSkydive",
+          "meta_description": "اكتشف openSkydive، أداة مفتوحة المصدر للتحكم في سطح المكتب عبر الصوت أو النص أو بروتوكول MCP على أنظمة macOS وWindows وLinux.",
+          "summary": "يعد openSkydive مشروعاً مفتوح المصدر يهدف إلى توفير إمكانيات التحكم في سطح المكتب من خلال واجهات الصوت أو النص أو بروتوكول سياق النموذج (MCP). تم تصميم الأداة لتعمل مع نماذج ذكاء اصطناعي متنوعة عبر أنظمة macOS وWindows وLinux.",
+          "why": "يوفر المشروع بديلاً مرناً للمستخدمين الذين يتطلعون إلى دمج التحكم القائم على MCP في سير عمل سطح المكتب الخاص بهم. كما يدعم طرق إدخال متعددة، مما يسمح بأنماط تفاعل متنوعة مع النماذج المختلفة.",
+          "caution": "بما أن المشروع مفتوح المصدر ومستضاف على GitHub، يجب على المستخدمين مراجعة متطلبات التثبيت والأذونات المطلوبة بعناية، حيث قد تتطلب الأداة صلاحيات وصول واسعة لتنفيذ الأوامر على نظام التشغيل الخاص بك."
+        }
+      }
     },
     {
       "id": "github-946763772",
@@ -843,7 +1073,21 @@
       "score": 1.5797835966168101
     }
   ],
-  "published": [],
-  "failures": {},
+  "published": [
+    "github-1230655525",
+    "github-1320824737",
+    "github-1334500859",
+    "github-1415765602",
+    "github-1482823965",
+    "github-1498392613",
+    "github-897308110",
+    "github-899286181",
+    "github-922709376",
+    "github-958742017"
+  ],
+  "failures": {
+    "github-953089294": "Thin or incorrect localized copy en",
+    "github-1489181077": "Thin or incorrect localized copy en"
+  },
   "source_note": "Multiple public catalogs; canonical publisher verification required; see SOURCE logs"
 }
