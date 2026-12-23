@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 139781,
+      "stars": 139782,
       "last_release": "2026-12-23T01:47:07Z",
       "last_push": "2026-12-23T13:12:34Z",
       "license": "Apache-2.0",
@@ -359,7 +359,7 @@
       "description": "One local debugging server, one binary: catches errors, dumps, emails, logs, profiles and HTTP from your app in development. Speaks Sentry, Ray, VarDumper, Monolog, SMTP, XHProf. Mock server, Xdebug in the browser, MCP for AI agents.",
       "stars": 1088,
       "last_release": "2026-12-22T08:34:08Z",
-      "last_push": "2026-12-23T14:03:01Z",
+      "last_push": "2026-12-23T14:18:21Z",
       "license": "MIT",
       "assets": [
         "buggregator-windows-amd64.exe",
@@ -390,7 +390,7 @@
         "xhprof"
       ],
       "category": "Developer",
-      "score": 71.34,
+      "score": 71.39,
       "trends": [],
       "selected_date": "2026-12-23",
       "discovery_source": "GitHub",
@@ -573,7 +573,7 @@
       "description": "Mail and calendar for Linux, macOS and Windows. Gmail and IMAP accounts, Google Calendar, contacts, OpenPGP and S/MIME. GTK4 and libadwaita, written in Rust.",
       "stars": 660,
       "last_release": "2026-12-20T14:56:45Z",
-      "last_push": "2026-12-23T12:35:09Z",
+      "last_push": "2026-12-23T14:19:10Z",
       "license": "GPL-3.0",
       "assets": [
         "penguin-mail-1.1.2-1.aarch64.rpm",
@@ -606,7 +606,7 @@
         "windows-app"
       ],
       "category": "Productivity",
-      "score": 68.885,
+      "score": 68.785,
       "trends": [],
       "selected_date": "2026-12-23",
       "discovery_source": "GitHub Productivity",
@@ -954,7 +954,7 @@
       "slug": "pecofence",
       "name": "PecoFence",
       "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
-      "stars": 1939,
+      "stars": 1941,
       "last_release": "2026-12-09T13:03:14Z",
       "last_push": "2026-12-23T13:08:09Z",
       "license": "Apache-2.0",
@@ -974,7 +974,7 @@
         "windows-11"
       ],
       "category": "Productivity",
-      "score": 60.951,
+      "score": 60.956,
       "trends": [],
       "selected_date": "2026-12-23",
       "discovery_source": "GitHub Productivity",
@@ -1071,7 +1071,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 2005,
       "last_release": "2026-12-06T19:06:32Z",
-      "last_push": "2026-12-23T14:08:06Z",
+      "last_push": "2026-12-23T14:23:38Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.22-1.el9.aarch64.rpm",
@@ -2174,6 +2174,87 @@
           "limitations": "ستتوفر ميزات احترافية مدفوعة بسعر 49 دولاراً سنوياً بدءاً من الإصدار 2.0.0، ويتطلب الاستخدام التجاري تقديم دعم مالي اختياري."
         }
       }
+    },
+    {
+      "id": "pranshuparmar/witr",
+      "slug": "witr",
+      "name": "witr",
+      "description": "Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI. ",
+      "stars": 23730,
+      "last_release": "2026-12-06T04:31:10Z",
+      "last_push": "2026-12-23T13:32:06Z",
+      "license": "Apache-2.0",
+      "assets": [
+        "witr-0.4.0-linux-amd64.deb",
+        "witr-0.4.0-linux-amd64.rpm",
+        "witr-0.4.0-linux-arm64.deb",
+        "witr-0.4.0-linux-arm64.rpm",
+        "witr-0.4.0-linux-loong64.deb",
+        "witr-0.4.0-linux-loong64.rpm"
+      ],
+      "repo_url": "https://github.com/pranshuparmar/witr",
+      "release_url": "https://github.com/pranshuparmar/witr/releases/tag/v0.4.0",
+      "topics": [
+        "cli",
+        "containers",
+        "devops",
+        "docker",
+        "freebsd",
+        "go",
+        "golang",
+        "incident-response",
+        "kubernetes",
+        "linux",
+        "macos",
+        "monitoring",
+        "observability",
+        "process-management",
+        "sysadmin",
+        "systemd",
+        "terminal",
+        "troubleshooting",
+        "tui",
+        "windows"
+      ],
+      "category": "Developer",
+      "score": 68.554,
+      "trends": [],
+      "selected_date": "2026-12-23",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
+    },
+    {
+      "id": "benapetr/TuxManager",
+      "slug": "tuxmanager",
+      "name": "TuxManager",
+      "description": "It's like Windows Task Manager, but for GNU/Linux",
+      "stars": 725,
+      "last_release": "2026-11-14T09:57:40Z",
+      "last_push": "2026-12-23T13:21:09Z",
+      "license": "GPL-3.0",
+      "assets": [
+        "tux-manager-1.1.0-1.el10.src.rpm",
+        "tux-manager-1.1.0-1.el10.x86_64.rpm",
+        "tux-manager-1.1.0-1.el9.src.rpm",
+        "tux-manager-1.1.0-1.el9.x86_64.rpm",
+        "tux-manager-1.1.0-1.fc43.src.rpm",
+        "tux-manager-1.1.0-1.fc43.x86_64.rpm",
+        "tux-manager-1.1.0-1.fc44.src.rpm",
+        "tux-manager-1.1.0-1.fc44.x86_64.rpm"
+      ],
+      "repo_url": "https://github.com/benapetr/TuxManager",
+      "release_url": "https://github.com/benapetr/TuxManager/releases/tag/v1.1.0",
+      "topics": [
+        "linux",
+        "qt",
+        "task-manager"
+      ],
+      "category": "Productivity",
+      "score": 35.324,
+      "trends": [],
+      "selected_date": "2026-12-23",
+      "discovery_source": "GitHub Productivity",
+      "default_branch": "master"
     }
   ],
   "published": [
@@ -2233,7 +2314,9 @@
     "bandori-pet-rev": "No verified app logo in publisher README or repository",
     "kitty": "No verified app logo in publisher README or repository",
     "mnemo": "No verified app logo in publisher README or repository",
-    "rtk": "No verified app logo in publisher README or repository"
+    "rtk": "No verified app logo in publisher README or repository",
+    "witr": "No verified app logo in publisher README or repository",
+    "tuxmanager": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2290,14 +2373,16 @@
     "kitty": 1,
     "mnemo": 1,
     "rtk": 1,
-    "signboard": 1
+    "signboard": 1,
+    "witr": 1,
+    "tuxmanager": 1
   },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 14,
-    "Productivity": 12,
+    "Productivity": 13,
     "Creative": 7,
     "Utilities": 8,
-    "Developer": 14
+    "Developer": 15
   }
 }
