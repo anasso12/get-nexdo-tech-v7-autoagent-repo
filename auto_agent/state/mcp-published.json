@@ -10538,5 +10538,445 @@
     },
     "owner_avatar": "https://avatars.githubusercontent.com/u/331618463?v=4",
     "metadata_checked": true
+  },
+  {
+    "id": "github-937346388",
+    "slug": "nickclyde-duckduckgo-mcp-server-937346388",
+    "name": "duckduckgo-mcp-server",
+    "description": "A Model Context Protocol (MCP) server that provides web search capabilities through DuckDuckGo, with additional features for content fetching and parsing.",
+    "publisher": "nickclyde",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/nickclyde/duckduckgo-mcp-server",
+    "url": "https://github.com/nickclyde/duckduckgo-mcp-server",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/9121162?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-24",
+    "kind": "mcp",
+    "stars": 1615,
+    "score": 3.208441356438567,
+    "copy": {
+      "en": {
+        "title": "duckduckgo-mcp-server",
+        "meta_description": "A Model Context Protocol server by nickclyde enabling web search and content parsing capabilities for compatible AI agents and LLM environments.",
+        "summary": "The duckduckgo-mcp-server is an open-source tool designed to integrate DuckDuckGo search functionality into Model Context Protocol-compliant systems. It facilitates web search queries and content retrieval for AI-driven workflows.",
+        "why": "It provides a structured way for LLMs to access real-time web search results via the DuckDuckGo engine. The server also includes built-in utilities for fetching and parsing web content for easier data processing.",
+        "caution": "This is a technical developer tool requiring manual configuration and environment setup; ensure you review the repository documentation for dependency requirements and API usage."
+      },
+      "fr": {
+        "title": "duckduckgo-mcp-server",
+        "meta_description": "Un serveur MCP par nickclyde permettant d'intégrer la recherche web DuckDuckGo et l'analyse de contenu dans vos environnements d'IA.",
+        "summary": "Le duckduckgo-mcp-server est un outil open-source conçu pour intégrer les fonctionnalités de recherche DuckDuckGo aux systèmes compatibles avec le protocole MCP. Il permet aux agents d'IA d'effectuer des recherches sur le web et de récupérer du contenu.",
+        "why": "Il offre une méthode structurée pour permettre aux modèles de langage d'accéder aux résultats de recherche en temps réel via DuckDuckGo. Le serveur inclut également des utilitaires pour la récupération et l'analyse de contenu web.",
+        "caution": "Il s'agit d'un outil technique destiné aux développeurs nécessitant une configuration manuelle ; veuillez consulter la documentation du dépôt pour les dépendances et les prérequis système."
+      },
+      "ar": {
+        "title": "duckduckgo-mcp-server",
+        "meta_description": "خادم بروتوكول سياق النموذج (MCP) من nickclyde يتيح إمكانيات بحث DuckDuckGo وتحليل المحتوى لأنظمة الذكاء الاصطناعي.",
+        "summary": "يعد duckduckgo-mcp-server أداة مفتوحة المصدر مصممة لدمج وظائف بحث DuckDuckGo في الأنظمة المتوافقة مع بروتوكول سياق النموذج (MCP). يسهل هذا الخادم عمليات البحث على الويب واسترجاع المحتوى لسير عمل نماذج الذكاء الاصطناعي.",
+        "why": "يوفر طريقة منظمة لنماذج اللغة للوصول إلى نتائج بحث الويب في الوقت الفعلي عبر محرك DuckDuckGo. كما يتضمن الخادم أدوات مدمجة لجلب وتحليل محتوى الويب لتسهيل معالجة البيانات.",
+        "caution": "هذه أداة تقنية للمطورين تتطلب إعداداً يدوياً للبيئة؛ يرجى مراجعة وثائق المستودع بعناية للتعرف على المتطلبات التقنية والاعتماديات اللازمة للتشغيل."
+      }
+    }
+  },
+  {
+    "id": "github-898128804",
+    "slug": "designcomputer-mysql-mcp-server-898128804",
+    "name": "mysql_mcp_server",
+    "description": "A Model Context Protocol (MCP) server that enables secure interaction with MySQL databases",
+    "publisher": "designcomputer",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/designcomputer/mysql_mcp_server",
+    "url": "https://github.com/designcomputer/mysql_mcp_server",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/25017723?v=4",
+    "homepage": "https://designcomputer.com",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-24",
+    "kind": "mcp",
+    "stars": 1431,
+    "score": 3.1559430179718366,
+    "copy": {
+      "en": {
+        "title": "mysql_mcp_server",
+        "meta_description": "A Model Context Protocol server for secure MySQL database connectivity. Explore technical integration details for database management.",
+        "summary": "The mysql_mcp_server is a technical utility designed to facilitate communication between MCP-compliant clients and MySQL databases. It functions as a bridge to enable structured data interaction within specific development environments.",
+        "why": "It provides a standardized interface for database operations using the Model Context Protocol. This implementation allows developers to integrate MySQL data sources into compatible AI-assisted workflows.",
+        "caution": "This is a technical server-side tool requiring manual configuration and environment setup; ensure you review the source code for security implications and database access permissions before deployment."
+      },
+      "fr": {
+        "title": "mysql_mcp_server",
+        "meta_description": "Un serveur MCP pour une interaction sécurisée avec les bases de données MySQL. Découvrez les détails techniques pour l'intégration de vos données.",
+        "summary": "Le mysql_mcp_server est un utilitaire technique conçu pour faciliter la communication entre les clients compatibles MCP et les bases de données MySQL. Il agit comme une passerelle pour permettre des interactions structurées avec vos données.",
+        "why": "Il offre une interface standardisée pour les opérations de base de données via le protocole MCP. Cette implémentation permet aux développeurs d'intégrer des sources MySQL dans des flux de travail assistés par IA.",
+        "caution": "Il s'agit d'un outil technique côté serveur nécessitant une configuration manuelle ; veuillez examiner le code source pour les implications de sécurité et les autorisations d'accès avant toute installation."
+      },
+      "ar": {
+        "title": "mysql_mcp_server",
+        "meta_description": "خادم بروتوكول سياق النموذج (MCP) للتفاعل الآمن مع قواعد بيانات MySQL. استكشف التفاصيل التقنية لدمج قواعد البيانات.",
+        "summary": "يعد mysql_mcp_server أداة تقنية مصممة لتسهيل الاتصال بين العملاء المتوافقين مع بروتوكول MCP وقواعد بيانات MySQL. يعمل هذا الخادم كجسر لتمكين التفاعل المنظم مع البيانات في بيئات التطوير.",
+        "why": "يوفر واجهة موحدة لعمليات قاعدة البيانات باستخدام بروتوكول سياق النموذج. يسمح هذا التنفيذ للمطورين بدمج مصادر بيانات MySQL في سير عملهم التقني.",
+        "caution": "هذه أداة تقنية تتطلب إعداداً يدوياً وتكويناً خاصاً؛ يرجى مراجعة الكود المصدري لفهم الآثار الأمنية وأذونات الوصول إلى قاعدة البيانات قبل البدء في الاستخدام."
+      }
+    }
+  },
+  {
+    "id": "github-1486824926",
+    "slug": "mirabase-mirabase-1486824926",
+    "name": "mirabase",
+    "description": "Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turns versioned files, searchable knowledge and long-term memory into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
+    "publisher": "mirabase",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/mirabase/mirabase",
+    "url": "https://github.com/mirabase/mirabase",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/358597430?v=4",
+    "homepage": "https://mirabase.io",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-24",
+    "kind": "mcp",
+    "stars": 1299,
+    "score": 3.113943352306837,
+    "copy": {
+      "en": {
+        "title": "Mirabase",
+        "meta_description": "Mirabase is an open-source context system designed for AI agents, functioning as a repository to compile versioned files into cited context packs.",
+        "summary": "Mirabase serves as an open-source context management system for AI agents, acting as a central repository for files and knowledge. It utilizes a Context Compiler to transform stored data into structured, token-budgeted packs for specific tasks.",
+        "why": "It provides a unified space for managing versioned files and long-term memory for AI workflows. The system is compatible with various MCP clients, including Claude Code, Codex, and Cursor.",
+        "caution": "As an open-source project, users must manage their own local installation and configuration; ensure you review the repository's security documentation regarding data handling and API permissions."
+      },
+      "fr": {
+        "title": "Mirabase",
+        "meta_description": "Mirabase est un système de contexte open-source pour agents IA, permettant de compiler des fichiers versionnés en packs de contexte structurés.",
+        "summary": "Mirabase est un système de gestion de contexte open-source conçu pour les agents IA, servant de dépôt central pour les fichiers et les connaissances. Son compilateur de contexte transforme les données en packs structurés et optimisés pour des tâches spécifiques.",
+        "why": "Il offre un espace unifié pour gérer les fichiers versionnés et la mémoire à long terme des flux de travail IA. L'outil est compatible avec divers clients MCP, notamment Claude Code, Codex et Cursor.",
+        "caution": "En tant que projet open-source, l'installation et la configuration sont à la charge de l'utilisateur ; veuillez consulter la documentation du dépôt concernant la gestion des données et les autorisations d'accès."
+      },
+      "ar": {
+        "title": "Mirabase",
+        "meta_description": "نظام سياق مفتوح المصدر لوكلاء الذكاء الاصطناعي، يقوم بتجميع الملفات المنسقة في حزم سياق موثقة للمهام.",
+        "summary": "يعد Mirabase نظاماً مفتوح المصدر لإدارة السياق الخاص بوكلاء الذكاء الاصطناعي، حيث يعمل كمستودع مركزي للملفات والمعلومات. يستخدم النظام أداة تجميع السياق لتحويل البيانات المخزنة إلى حزم منظمة ومحددة الميزانية لكل مهمة.",
+        "why": "يوفر مساحة موحدة لإدارة الملفات ذات الإصدارات والذاكرة طويلة المدى لسير عمل الذكاء الاصطناعي. يتوافق النظام مع العديد من عملاء MCP، بما في ذلك Claude Code وCodex وCursor.",
+        "caution": "بما أنه مشروع مفتوح المصدر، يجب على المستخدمين إدارة التثبيت والإعداد بأنفسهم؛ يرجى مراجعة وثائق الأمان الخاصة بالمستودع فيما يتعلق بمعالجة البيانات وأذونات الوصول."
+      }
+    }
+  },
+  {
+    "id": "github-1165489591",
+    "slug": "youichi-uda-godot-mcp-pro-1165489591",
+    "name": "godot-mcp-pro",
+    "description": "Let your AI assistant work in the Godot 4 editor: build scenes, write scripts, run and playtest the game. Free Edition with 63 MCP tools for Claude Code, Codex, Cursor and more; the full version ($15 once) has 207, with bug replay, tests and project analysis.",
+    "publisher": "youichi-uda",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/youichi-uda/godot-mcp-pro",
+    "url": "https://github.com/youichi-uda/godot-mcp-pro",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/1589222?v=4",
+    "homepage": "https://godot-mcp.abyo.net/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-24",
+    "kind": "mcp",
+    "stars": 659,
+    "score": 2.8195439355418688,
+    "copy": {
+      "en": {
+        "title": "godot-mcp-pro",
+        "meta_description": "Integrate Godot 4 with AI assistants using the godot-mcp-pro toolset. Manage scenes and scripts via MCP protocols for development workflows.",
+        "summary": "godot-mcp-pro is an integration tool designed to connect the Godot 4 game engine with AI assistants using the Model Context Protocol. It provides a structured interface for managing project files and development tasks through external AI agents.",
+        "why": "The tool enables AI assistants to interact directly with Godot 4 scenes and scripts, potentially streamlining repetitive development tasks. It offers a tiered structure with a free version for basic tool access and a paid version for expanded project analysis capabilities.",
+        "caution": "This is a technical integration requiring manual setup via GitHub; ensure you review the repository documentation for compatibility and understand that paid features involve third-party transactions."
+      },
+      "fr": {
+        "title": "godot-mcp-pro",
+        "meta_description": "Intégrez Godot 4 avec des assistants IA via godot-mcp-pro. Gérez vos scènes et scripts grâce au protocole MCP pour vos projets de développement.",
+        "summary": "godot-mcp-pro est un outil conçu pour connecter le moteur de jeu Godot 4 aux assistants IA utilisant le protocole Model Context Protocol. Il offre une interface structurée pour manipuler les fichiers de projet et automatiser certaines tâches de développement.",
+        "why": "Cet outil permet aux assistants IA d'interagir directement avec les scènes et les scripts de Godot 4, facilitant ainsi la gestion des flux de travail. Une version gratuite est disponible avec des outils de base, tandis qu'une version payante propose des fonctionnalités d'analyse étendues.",
+        "caution": "Il s'agit d'une intégration technique nécessitant une installation manuelle via GitHub; vérifiez la documentation pour la compatibilité et soyez conscient que les fonctionnalités payantes impliquent des transactions tierces."
+      },
+      "ar": {
+        "title": "godot-mcp-pro",
+        "meta_description": "قم بدمج Godot 4 مع مساعدي الذكاء الاصطناعي باستخدام godot-mcp-pro. أداة لإدارة المشاهد والبرمجة عبر بروتوكول MCP.",
+        "summary": "تعد godot-mcp-pro أداة مصممة لربط محرك ألعاب Godot 4 بمساعدي الذكاء الاصطناعي باستخدام بروتوكول سياق النموذج (MCP). توفر الأداة واجهة منظمة لإدارة ملفات المشروع ومهام التطوير من خلال وكلاء الذكاء الاصطناعي.",
+        "why": "تسمح هذه الأداة لمساعدي الذكاء الاصطناعي بالتفاعل مباشرة مع مشاهد وبرامج Godot 4، مما قد يساعد في تبسيط مهام التطوير المتكررة. تتوفر نسخة مجانية للأدوات الأساسية، بينما توفر النسخة المدفوعة ميزات إضافية لتحليل المشروع.",
+        "caution": "هذا تكامل تقني يتطلب إعداداً يدوياً عبر GitHub؛ يرجى مراجعة وثائق المستودع للتأكد من التوافق، مع العلم أن الميزات المدفوعة تتضمن معاملات مالية مع أطراف خارجية."
+      }
+    }
+  },
+  {
+    "id": "github-1009729416",
+    "slug": "aaronsb-obsidian-mcp-plugin-1009729416",
+    "name": "obsidian-mcp-plugin",
+    "description": "High-performance Model Context Protocol (MCP) server for Obsidian that provides AI tools with direct vault access through semantic operations and HTTP transport.",
+    "publisher": "aaronsb",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/aaronsb/obsidian-mcp-plugin",
+    "url": "https://github.com/aaronsb/obsidian-mcp-plugin",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/2738471?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-24",
+    "kind": "mcp",
+    "stars": 472,
+    "score": 2.6748611407378116,
+    "copy": {
+      "en": {
+        "title": "obsidian-mcp-plugin",
+        "meta_description": "Connect AI tools to your Obsidian vault using the Model Context Protocol. A technical plugin for semantic vault access via HTTP transport.",
+        "summary": "The obsidian-mcp-plugin acts as a Model Context Protocol server, enabling AI systems to interact with your Obsidian vault. It facilitates semantic operations and data retrieval through an HTTP transport layer.",
+        "why": "It provides a structured way for external AI models to query your local notes. The plugin is designed to bridge the gap between Obsidian's file-based storage and MCP-compatible AI tools.",
+        "caution": "This is a technical plugin requiring manual installation and configuration; ensure you understand the security implications of granting AI tools access to your local vault files."
+      },
+      "fr": {
+        "title": "obsidian-mcp-plugin",
+        "meta_description": "Connectez vos outils IA à votre coffre Obsidian via le protocole MCP. Un plugin technique pour l'accès sémantique aux notes via transport HTTP.",
+        "summary": "Le plugin obsidian-mcp-plugin sert de serveur pour le protocole MCP, permettant aux systèmes d'IA d'interagir avec votre coffre Obsidian. Il facilite les opérations sémantiques et l'accès aux données via une couche de transport HTTP.",
+        "why": "Il offre une méthode structurée pour que les modèles d'IA externes puissent interroger vos notes locales. Le plugin est conçu pour relier le stockage de fichiers d'Obsidian aux outils d'IA compatibles avec le protocole MCP.",
+        "caution": "Il s'agit d'un plugin technique nécessitant une installation manuelle ; assurez-vous de comprendre les risques de sécurité liés à l'octroi d'un accès à vos fichiers locaux par des outils d'IA."
+      },
+      "ar": {
+        "title": "obsidian-mcp-plugin",
+        "meta_description": "اربط أدوات الذكاء الاصطناعي بمخزن Obsidian الخاص بك عبر بروتوكول MCP. إضافة تقنية للوصول الدلالي إلى الملاحظات عبر بروتوكول HTTP.",
+        "summary": "يعمل obsidian-mcp-plugin كخادم لبروتوكول سياق النموذج (MCP)، مما يسمح لأنظمة الذكاء الاصطناعي بالتفاعل مع مخزن Obsidian الخاص بك. يسهل هذا المكون العمليات الدلالية واسترجاع البيانات عبر طبقة نقل HTTP.",
+        "why": "يوفر طريقة منظمة لنماذج الذكاء الاصطناعي الخارجية للاستعلام عن ملاحظاتك المحلية. تم تصميم الإضافة لربط نظام تخزين الملفات في Obsidian بأدوات الذكاء الاصطناعي المتوافقة مع MCP.",
+        "caution": "هذه إضافة تقنية تتطلب تثبيتاً وإعداداً يدوياً؛ تأكد من فهم الآثار الأمنية المترتبة على منح أدوات الذكاء الاصطناعي حق الوصول إلى ملفات مخزنك المحلي."
+      }
+    }
+  },
+  {
+    "id": "github-1219704616",
+    "slug": "suoten-protoforge-1219704616",
+    "name": "ProtoForge",
+    "description": "Zero-hardware simulator for 39 industrial protocols — Modbus TCP/RTU, Siemens S7, OPC-UA, IEC 104/61850, DNP3, BACnet, FANUC, GB28181. 138+ device templates, 9 fault injections, record & replay. Test SCADA/HMI/gateway software without real PLCs — in Docker, in CI, or driven by AI via MCP. MIT.",
+    "publisher": "suoten",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/suoten/ProtoForge",
+    "url": "https://github.com/suoten/ProtoForge",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/92623418?v=4",
+    "homepage": "https://protoforge.jjtt.net",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-24",
+    "kind": "mcp",
+    "stars": 367,
+    "score": 2.5658478186735176,
+    "copy": {
+      "en": {
+        "title": "ProtoForge",
+        "meta_description": "ProtoForge is an open-source industrial protocol simulator for testing SCADA, HMI, and gateway software without physical hardware.",
+        "summary": "ProtoForge is a software tool designed to simulate 39 industrial protocols, including Modbus, OPC-UA, and DNP3, without requiring physical PLC hardware. It supports integration into Docker environments, CI pipelines, or AI-driven workflows via the Model Context Protocol (MCP).",
+        "why": "It enables developers to test industrial communication software in isolated environments using 138+ device templates. The inclusion of fault injection and record-replay capabilities allows for robust validation of gateway and HMI logic.",
+        "caution": "As an open-source project, users must verify system compatibility and dependencies; ensure that network configurations are secure when simulating industrial traffic in non-production environments."
+      },
+      "fr": {
+        "title": "ProtoForge",
+        "meta_description": "ProtoForge est un simulateur de protocoles industriels open-source pour tester vos logiciels SCADA, HMI et passerelles sans matériel physique.",
+        "summary": "ProtoForge est un outil logiciel permettant de simuler 39 protocoles industriels, tels que Modbus, OPC-UA et DNP3, sans nécessiter de contrôleurs logiques programmables (PLC) physiques. Il s'intègre dans des environnements Docker, des pipelines CI ou des flux de travail pilotés par IA via le protocole MCP.",
+        "why": "Il permet aux développeurs de tester des logiciels de communication industrielle dans des environnements isolés grâce à plus de 138 modèles d'appareils. Les fonctionnalités d'injection de fautes et d'enregistrement facilitent la validation logique des passerelles et des interfaces HMI.",
+        "caution": "En tant que projet open-source, vérifiez la compatibilité système et les dépendances ; assurez-vous que les configurations réseau sont sécurisées lors de la simulation de trafic industriel dans des environnements hors production."
+      },
+      "ar": {
+        "title": "ProtoForge",
+        "meta_description": "ProtoForge هو محاكي بروتوكولات صناعية مفتوح المصدر لاختبار برمجيات SCADA و HMI والبوابات دون الحاجة إلى أجهزة فعلية.",
+        "summary": "يعد ProtoForge أداة برمجية مصممة لمحاكاة 39 بروتوكولاً صناعياً، بما في ذلك Modbus وOPC-UA وDNP3، دون الحاجة إلى وحدات تحكم منطقية قابلة للبرمجة (PLC) فعلية. يدعم الأداة التكامل مع بيئات Docker أو خطوط أنابيب CI أو سير العمل المعتمد على الذكاء الاصطناعي عبر بروتوكول MCP.",
+        "why": "يتيح للمطورين اختبار برمجيات الاتصالات الصناعية في بيئات معزولة باستخدام أكثر من 138 نموذجاً للأجهزة. كما تسهل ميزات حقن الأخطاء وتسجيل البيانات التحقق من منطق عمل البوابات وواجهات HMI.",
+        "caution": "باعتباره مشروعاً مفتوح المصدر، يجب على المستخدمين التحقق من توافق النظام والتبعيات؛ تأكد من تأمين إعدادات الشبكة عند محاكاة حركة المرور الصناعية في بيئات غير إنتاجية."
+      }
+    }
+  },
+  {
+    "id": "github-999484455",
+    "slug": "postmanlabs-postman-mcp-server-999484455",
+    "name": "postman-mcp-server",
+    "description": "Postman MCP Server — connect AI agents (Claude Code, Cursor, VS Code Copilot, Gemini CLI) to your Postman collections, OpenAPI specs, and environments via Model Context Protocol (MCP)",
+    "publisher": "postmanlabs",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/postmanlabs/postman-mcp-server",
+    "url": "https://github.com/postmanlabs/postman-mcp-server",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/10251060?v=4",
+    "homepage": "https://www.postman.com/product/mcp-server/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-24",
+    "kind": "mcp",
+    "stars": 337,
+    "score": 2.5289167002776547,
+    "copy": {
+      "en": {
+        "title": "postman-mcp-server",
+        "meta_description": "Connect AI agents to Postman collections and OpenAPI specs using the Model Context Protocol. Open-source integration tool for developer workflows.",
+        "summary": "postman-mcp-server is an open-source utility designed to bridge Postman collections and environments with AI agents. It utilizes the Model Context Protocol to facilitate data exchange between Postman resources and compatible development environments.",
+        "why": "It enables AI agents like Claude Code or Cursor to interact directly with your existing API documentation and Postman collections. This integration aims to streamline context sharing for developers working within AI-assisted coding environments.",
+        "caution": "This is a technical tool requiring manual configuration via the Model Context Protocol; ensure you review the repository documentation for compatibility with your specific AI agent and environment."
+      },
+      "fr": {
+        "title": "postman-mcp-server",
+        "meta_description": "Connectez vos agents IA à vos collections Postman et spécifications OpenAPI via le protocole MCP. Outil open-source pour les développeurs.",
+        "summary": "postman-mcp-server est un utilitaire open-source conçu pour relier les collections et environnements Postman aux agents d'IA. Il utilise le protocole Model Context Protocol pour faciliter l'échange de données entre les ressources Postman et les environnements de développement compatibles.",
+        "why": "Il permet aux agents d'IA tels que Claude Code ou Cursor d'interagir directement avec votre documentation API et vos collections Postman. Cette intégration vise à simplifier le partage de contexte pour les développeurs utilisant des outils de codage assistés par IA.",
+        "caution": "Il s'agit d'un outil technique nécessitant une configuration manuelle via le protocole MCP ; veuillez consulter la documentation du dépôt pour vérifier la compatibilité avec votre agent IA et votre environnement."
+      },
+      "ar": {
+        "title": "postman-mcp-server",
+        "meta_description": "قم بربط وكلاء الذكاء الاصطناعي بمجموعات Postman ومواصفات OpenAPI باستخدام بروتوكول MCP. أداة مفتوحة المصدر لسير عمل المطورين.",
+        "summary": "يعد postman-mcp-server أداة مفتوحة المصدر مصممة لربط مجموعات وبيئات Postman بوكلاء الذكاء الاصطناعي. يستخدم بروتوكول سياق النموذج (MCP) لتسهيل تبادل البيانات بين موارد Postman وبيئات التطوير المتوافقة.",
+        "why": "يتيح لوكلاء الذكاء الاصطناعي مثل Claude Code أو Cursor التفاعل مباشرة مع وثائق واجهة برمجة التطبيقات ومجموعات Postman الخاصة بك. يهدف هذا التكامل إلى تبسيط مشاركة السياق للمطورين الذين يعملون ضمن بيئات البرمجة المدعومة بالذكاء الاصطناعي.",
+        "caution": "هذه أداة تقنية تتطلب تكويناً يدوياً عبر بروتوكول MCP؛ تأكد من مراجعة وثائق المستودع للتأكد من التوافق مع وكيل الذكاء الاصطناعي وبيئة العمل الخاصة بك."
+      }
+    }
+  },
+  {
+    "id": "github-1124390254",
+    "slug": "footprintai-containarium-1124390254",
+    "name": "Containarium",
+    "description": "Open-source agent runtime — SSH-native isolation, eBPF egress policy, Kubernetes + LXC backends, GPU passthrough, MCP-native CLI",
+    "publisher": "FootprintAI",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/FootprintAI/Containarium",
+    "url": "https://github.com/FootprintAI/Containarium",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/63830888?v=4",
+    "homepage": "https://containarium.dev",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-24",
+    "kind": "mcp",
+    "stars": 324,
+    "score": 2.5118833609788744,
+    "copy": {
+      "en": {
+        "title": "Containarium",
+        "meta_description": "Containarium is an open-source agent runtime providing SSH-native isolation, eBPF egress policies, and Kubernetes or LXC backend support.",
+        "summary": "Containarium is an open-source agent runtime designed for secure, isolated execution environments. It integrates with Kubernetes and LXC backends to manage infrastructure workflows.",
+        "why": "It provides SSH-native isolation and eBPF egress policies for granular network control. The tool supports GPU passthrough and features an MCP-native command-line interface.",
+        "caution": "This is a technical infrastructure tool requiring manual configuration; ensure your environment meets the specific backend requirements for Kubernetes or LXC before deployment."
+      },
+      "fr": {
+        "title": "Containarium",
+        "meta_description": "Containarium est un runtime d'agent open-source offrant une isolation SSH, des politiques eBPF et une prise en charge des backends Kubernetes et LXC.",
+        "summary": "Containarium est un runtime d'agent open-source conçu pour créer des environnements d'exécution isolés et sécurisés. Il s'intègre aux backends Kubernetes et LXC pour la gestion des flux de travail.",
+        "why": "Il propose une isolation native SSH et des politiques de sortie eBPF pour un contrôle réseau précis. L'outil prend en charge le passthrough GPU et dispose d'une interface en ligne de commande native MCP.",
+        "caution": "Il s'agit d'un outil d'infrastructure technique nécessitant une configuration manuelle ; vérifiez que votre environnement respecte les prérequis Kubernetes ou LXC avant toute installation."
+      },
+      "ar": {
+        "title": "Containarium",
+        "meta_description": "Containarium هو بيئة تشغيل مفتوحة المصدر للوكلاء توفر عزلاً أصلياً عبر SSH وسياسات eBPF ودعماً لأنظمة Kubernetes و LXC.",
+        "summary": "Containarium هي بيئة تشغيل مفتوحة المصدر للوكلاء مصممة لتوفير بيئات تنفيذ معزولة وآمنة. تتكامل الأداة مع أنظمة Kubernetes و LXC لإدارة تدفقات العمل التقنية.",
+        "why": "توفر الأداة عزلاً أصلياً عبر SSH وسياسات خروج eBPF للتحكم الدقيق في الشبكة. كما تدعم تمرير وحدة معالجة الرسومات (GPU) وتتميز بواجهة سطر أوامر متوافقة مع بروتوكول MCP.",
+        "caution": "هذه أداة بنية تحتية تقنية تتطلب إعداداً يدوياً؛ تأكد من توافق بيئتك مع متطلبات Kubernetes أو LXC المحددة قبل البدء في عملية التثبيت."
+      }
+    }
+  },
+  {
+    "id": "github-1253483476",
+    "slug": "anolilab-lunora-1253483476",
+    "name": "lunora",
+    "description": "Type-safe, real-time backend with Vite, Rsbuild and Rspack support, deployed on Cloudflare Workers and Durable Objects. Auth, storage, scheduling and an MCP server for AI agents. Convex-style DX.",
+    "publisher": "anolilab",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/anolilab/lunora",
+    "url": "https://github.com/anolilab/lunora",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/11498666?v=4",
+    "homepage": "https://lunora.sh",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-24",
+    "kind": "mcp",
+    "stars": 312,
+    "score": 2.4955443375464483,
+    "copy": {
+      "en": {
+        "title": "Lunora",
+        "meta_description": "Explore Lunora, a type-safe backend framework for Cloudflare Workers and Durable Objects featuring integrated MCP server support for AI agents.",
+        "summary": "Lunora is a backend development framework designed for deployment on Cloudflare Workers and Durable Objects. It provides a type-safe environment with support for Vite, Rsbuild, and Rspack.",
+        "why": "It includes built-in functionality for authentication, storage, and task scheduling. The project also offers an MCP server implementation to facilitate integration with AI agents.",
+        "caution": "As this is a developer-focused framework, users must manage their own Cloudflare infrastructure and ensure compatibility with their specific tech stack."
+      },
+      "fr": {
+        "title": "Lunora",
+        "meta_description": "Découvrez Lunora, un framework backend typé pour Cloudflare Workers et Durable Objects incluant un serveur MCP pour les agents IA.",
+        "summary": "Lunora est un framework de développement backend conçu pour être déployé sur Cloudflare Workers et Durable Objects. Il propose un environnement typé prenant en charge Vite, Rsbuild et Rspack.",
+        "why": "Il intègre des fonctionnalités natives pour l'authentification, le stockage et la planification de tâches. Le projet fournit également un serveur MCP pour faciliter les interactions avec des agents IA.",
+        "caution": "En tant qu'outil destiné aux développeurs, la gestion de l'infrastructure Cloudflare et la compatibilité technique relèvent de la responsabilité de l'utilisateur."
+      },
+      "ar": {
+        "title": "Lunora",
+        "meta_description": "اكتشف Lunora، إطار عمل خلفي آمن للأنواع لـ Cloudflare Workers مع دعم خادم MCP لوكلاء الذكاء الاصطناعي.",
+        "summary": "Lunora هو إطار عمل لتطوير الواجهات الخلفية مصمم للنشر على Cloudflare Workers و Durable Objects. يوفر بيئة آمنة للأنواع مع دعم لأدوات Vite و Rsbuild و Rspack.",
+        "why": "يتضمن وظائف مدمجة للمصادقة والتخزين وجدولة المهام. كما يوفر المشروع خادم MCP لتسهيل التكامل مع وكلاء الذكاء الاصطناعي.",
+        "caution": "بما أن هذا الإطار مخصص للمطورين، يجب على المستخدمين إدارة البنية التحتية الخاصة بهم على Cloudflare والتأكد من توافق الأدوات مع بيئة العمل الخاصة بهم."
+      }
+    }
+  },
+  {
+    "id": "github-947506672",
+    "slug": "s-stefanov-actual-mcp-947506672",
+    "name": "actual-mcp",
+    "description": "Model Context Protocol for Actual Budget API",
+    "publisher": "s-stefanov",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/s-stefanov/actual-mcp",
+    "url": "https://github.com/s-stefanov/actual-mcp",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/35034980?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-24",
+    "kind": "mcp",
+    "stars": 310,
+    "score": 2.4927603890268375,
+    "copy": {
+      "en": {
+        "title": "actual-mcp",
+        "meta_description": "An open-source Model Context Protocol server designed to interface with the Actual Budget API for local financial data management.",
+        "summary": "actual-mcp is a technical integration project that implements the Model Context Protocol for the Actual Budget personal finance platform. It is designed for users looking to connect AI agents or LLM tools to their local financial data.",
+        "why": "This tool provides a standardized interface for interacting with Actual Budget via the Model Context Protocol. It allows developers to facilitate data exchange between the budgeting software and compatible AI environments.",
+        "caution": "This is a technical utility requiring manual configuration and environment setup; users should review the repository documentation for security implications regarding local data access and API permissions."
+      },
+      "fr": {
+        "title": "actual-mcp",
+        "meta_description": "Un serveur Model Context Protocol open-source conçu pour interagir avec l'API Actual Budget pour la gestion de données financières.",
+        "summary": "actual-mcp est un projet d'intégration technique qui implémente le protocole Model Context Protocol pour la plateforme de finances personnelles Actual Budget. Il est destiné aux utilisateurs souhaitant connecter des agents IA à leurs données financières locales.",
+        "why": "Cet outil fournit une interface standardisée pour interagir avec Actual Budget via le protocole MCP. Il permet aux développeurs de faciliter l'échange de données entre le logiciel de budgétisation et des environnements IA compatibles.",
+        "caution": "Il s'agit d'un utilitaire technique nécessitant une configuration manuelle ; les utilisateurs doivent consulter la documentation pour comprendre les implications de sécurité liées à l'accès aux données locales et aux permissions API."
+      },
+      "ar": {
+        "title": "actual-mcp",
+        "meta_description": "خادم بروتوكول سياق النموذج (MCP) مفتوح المصدر مصمم للربط مع واجهة برمجة تطبيقات Actual Budget لإدارة البيانات المالية.",
+        "summary": "يعد actual-mcp مشروع تكامل تقني ينفذ بروتوكول سياق النموذج (MCP) لمنصة الميزانية الشخصية Actual Budget. تم تصميمه للمستخدمين الذين يتطلعون إلى ربط وكلاء الذكاء الاصطناعي ببياناتهم المالية المحلية.",
+        "why": "توفر هذه الأداة واجهة موحدة للتفاعل مع Actual Budget عبر بروتوكول MCP. وهي تتيح للمطورين تسهيل تبادل البيانات بين برنامج الميزانية وبيئات الذكاء الاصطناعي المتوافقة.",
+        "caution": "هذه أداة تقنية تتطلب إعداداً يدوياً وتكوين البيئة؛ يجب على المستخدمين مراجعة وثائق المستودع لفهم الآثار الأمنية المتعلقة بالوصول إلى البيانات المحلية وأذونات واجهة برمجة التطبيقات."
+      }
+    }
   }
 ]
