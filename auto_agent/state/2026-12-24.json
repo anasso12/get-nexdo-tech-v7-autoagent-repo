@@ -1800,7 +1800,37 @@
       "trends": [],
       "selected_date": "2026-12-24",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/databasus/databasus/main/assets/logo.svg",
+      "copy": {
+        "en": {
+          "title": "databasus Download & Desktop Guide | NEXDO",
+          "meta_description": "Download databasus version 3.85.0 for PostgreSQL backup, Point-In-Time-Recovery, and automated restore verification.",
+          "keyword": "databasus desktop download",
+          "summary": "Databasus is a free, open source, self-hosted PostgreSQL backup utility featuring Point-In-Time-Recovery and restore verification capabilities. It supports physical, logical, full, incremental, and WAL streaming backups with scheduled execution. Users can configure retention policies, multiple cloud or local storage destinations, and progress notifications.",
+          "benefits": "Provides low RPO and RTO disaster recovery options through continuous WAL streaming and incremental chains. Validates backup integrity by performing automated real-test restores into containers with detailed reporting.",
+          "install": "Obtain the official version 3.85.0 desktop packages or installer directly from the verified GitHub repository releases page. Select the correct asset such as the Windows x64 installer or Linux DEB and RPM packages for your environment.",
+          "limitations": "Requires careful management of external storage credentials and sufficient system resources to run automated containerized restore verifications."
+        },
+        "fr": {
+          "title": "databasus Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez databasus version 3.85.0 pour la sauvegarde PostgreSQL, la récupération à un instant précis et la vérification des restaurations.",
+          "keyword": "databasus telecharger",
+          "summary": "Databasus est un utilitaire de sauvegarde PostgreSQL gratuit, open source et auto-hébergé, doté de fonctions de récupération à un instant précis et de vérification des restaurations. Il gère les sauvegardes physiques, logiques, complètes, incrémentielles et par flux WAL avec un planificateur flexible. Les utilisateurs peuvent configurer des politiques de rétention, plusieurs destinations de stockage et des notifications de suivi.",
+          "benefits": "Offre des options de reprise d'activité à faible RPO et RTO grâce au streaming WAL continu et aux chaînes incrémentielles. Valide l'intégrité des sauvegardes en effectuant des restaurations d'essai automatisées dans des conteneurs avec rapports détaillés.",
+          "install": "Téléchargez les paquets de bureau ou l'installateur de la version 3.85.0 directement depuis la page officielle des versions du dépôt GitHub. Sélectionnez l'installateur Windows x64 ou les paquets Linux DEB et RPM adaptés à votre système.",
+          "limitations": "Nécéssite une gestion rigoureuse des identifiants de stockage externe et des ressources système suffisantes pour exécuter les vérifications de restauration automatisées."
+        },
+        "ar": {
+          "title": "databasus تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل الإصدار 3.85.0 من databasus لنسخ احتياطي لقاعدة بيانات بوستجري وإمكانية الاسترداد في نقطة زمنية محددة.",
+          "keyword": "تنزيل databasus",
+          "summary": "داتاباسوس هي أداة مجانية ومفتوحة المصدر ومستضافة ذاتياً للنسخ الاحتياطي لقواعد بيانات PostgreSQL، وتتميز بقدرات الاسترداد في نقطة زمنية محددة والتحقق من الاستعادة. تدعم النسخ الاحتياطي الفعلي والمنطقي الكامل والتدريجي وتدفق WAL مع جدولة مرنة. يمكن للمستخدمين تكوين سياسات الاحتفاظ ووجهات تخزين سحابية أو محلية متعددة وإشعارات التقدم.",
+          "benefits": "توفر خيارات التعافي من الكوارث بقيم RPO و RTO منخفضة من خلال تدفق WAL المستمر والسلاسل التدريجية. تحقق من سلامة النسخ الاحتياطي عبر إجراء عمليات استعادة تجريبية آلية داخل حاويات مع تقديم تقارير مفصلة.",
+          "install": "احصل على حزم سطح المكتب للإصدار 3.85.0 أو المثبت مباشرة من صفحة الإصدارات الرسمية في مستودع GitHub. اختر الحزم المناسبة مثل مثبت Windows x64 أو حزم Linux DEB و RPM المتاحة.",
+          "limitations": "يتطلب إدارة حذرة لبيانات اعتماد التخزين الخارجي وموارد نظام كافية لتشغيل عمليات التحقق الآلي من الاستعادة."
+        }
+      }
     },
     {
       "id": "buggregator/server",
@@ -2246,7 +2276,8 @@
     }
   ],
   "published": [
-    "google-maps-leads-scraper"
+    "google-maps-leads-scraper",
+    "databasus"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2343,7 +2374,8 @@
     "tuxmanager": 1,
     "mindolph": 1,
     "borg-calendar": 1,
-    "tirith": 1
+    "tirith": 1,
+    "databasus": 1
   },
   "target_per_category": 10,
   "available_by_category": {
