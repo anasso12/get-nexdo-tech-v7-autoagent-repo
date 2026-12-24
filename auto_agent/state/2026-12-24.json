@@ -2432,7 +2432,37 @@
       "trends": [],
       "selected_date": "2026-12-24",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/gloom-sh/gloomberb/main/src/assets/gloomberb-logo.svg",
+      "copy": {
+        "en": {
+          "title": "gloomberb Download & Desktop Guide | NEXDO",
+          "meta_description": "Download gloomberb, an open-source terminal market research tool. View quotes, charts, financials, and filings using keyboard-driven commands.",
+          "keyword": "gloomberb desktop",
+          "summary": "Gloomberb is an open-source, keyboard-driven market research application that operates in your terminal or as a desktop app. It aggregates quotes, charts, financial statements, filings, options chains, news, and portfolios into a single workspace. Users can execute over 100 functions via command palettes to analyze market data.",
+          "benefits": "Provides an extensible, keyboard-driven workspace for financial research and portfolio tracking. Supports custom plugins to add panes, data sources, brokers, and commands.",
+          "install": "Download the official installer assets such as GloomSetup.exe or stable-win-x64-GloomberbSetup.exe from the GitHub repository release page. Alternatively, use the documented command-line installation scripts provided in the publisher repository.",
+          "limitations": "Free market data is delayed by 15 minutes and news by 12 hours unless using paid plans from the closed-source cloud service. Crash reports and usage telemetry are enabled by default."
+        },
+        "fr": {
+          "title": "Télécharger gloomberb - Guide du Bureau | NEXDO",
+          "meta_description": "Téléchargez gloomberb, un outil de recherche de marché open-source pour terminal. Consultez des graphiques, des cotations et des états financiers.",
+          "keyword": "gloomberb application bureau",
+          "summary": "Gloomberb est une application de recherche de marché open-source pilotée par le clavier, s'exécutant dans le terminal ou comme application de bureau. Elle regroupe des cotations, des graphiques, des états financiers, des actualités et des portefeuilles dans un espace de travail unique. Les utilisateurs accèdent à de nombreuses fonctions via des commandes textuelles.",
+          "benefits": "Offre un espace de travail extensible et orienté clavier pour l'analyse financière et le suivi de portefeuille. Permet l'ajout de plugins pour intégrer des sources de données et des courtiers.",
+          "install": "Téléchargez les fichiers d'installation officiels tels que GloomSetup.exe ou stable-win-x64-GloomberbSetup.exe depuis la page des versions du dépôt GitHub. Vous pouvez également utiliser les scripts de ligne de commande documentés par l'éditeur.",
+          "limitations": "Les données gratuites du marché sont différées de 15 minutes et les actualités de 12 heures, sauf abonnement payant. La télémétrie et les rapports de plantage sont activés par défaut."
+        },
+        "ar": {
+          "title": "تنزيل gloomberb ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل gloomberb، أداة أبحاث السوق مفتوحة المصدر للطرفية. اعرض الأسعار والرسوم البيانية والبيانات المالية عبر أوامر لوحة المفاتيح.",
+          "keyword": "gloomberb سطح المكتب",
+          "summary": "تطبيق gloomberb هو أداة لأبحاث السوق مفتوحة المصدر تُدار عبر لوحة المفاتيح وتعمل في الطرفية أو التطبيق المكتبي. يجمع التطبيق الأسعار، والرسوم البيانية، والقوائم المالية، وسلاسل الخيارات، والأخبار ضمن مساحة عمل واحدة. يمكن للمستخدمين تشغيل وظائف متعددة عبر اختصارات لوحة المفاتيح لتنظيم وتحليل بيانات السوق.",
+          "benefits": "يوفر مساحة عمل قابلة للتوسيع وموجهة بلوحة المفاتيح للأبحاث المالية ومتابعة المحافظ. يدعم تثبيت الإضافات لإضافة لوحات ومصادر بيانات وأوامر جديدة.",
+          "install": "قم بتنزيل ملفات التثبيت الرسمية مثل GloomSetup.exe أو stable-win-x64-GloomberbSetup.exe من صفحة الإصدارات في مستودع GitHub. بدلاً من ذلك، است استخدم نصوص التثبيت عبر سطر الأوامر الموثقة في المستودع الرسمي.",
+          "limitations": "بيانات السوق المجانية متأخرة بـ 15 ساعة والأخبار بـ 12 ساعة ما لم يتم استخدام خطط مدفوعة. تقارير الاعطال وقياس الاستخدام مفعلة افتراضياً."
+        }
+      }
     },
     {
       "id": "michel-kraemer/zsh-patina",
@@ -2751,7 +2781,8 @@
     "towdow",
     "chess-tui",
     "clipboardx",
-    "winegui"
+    "winegui",
+    "gloomberb"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2871,7 +2902,8 @@
     "herdr-file-viewer": 1,
     "clipboardx": 1,
     "0security": 1,
-    "winegui": 1
+    "winegui": 1,
+    "gloomberb": 1
   },
   "target_per_category": 10,
   "available_by_category": {
