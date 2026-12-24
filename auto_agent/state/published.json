@@ -56245,5 +56245,82 @@
         "limitations": "يشير الناشر إلى أن Quests لم يعد يحصل على تحديثات نشطة حيث انتقل الفريق للعمل على تطبيق منفصل يسمى Instrument، ولا تقبل مشاريع Quests النقل إلى التطبيق الجديد."
       }
     }
+  },
+  {
+    "id": "the-snowpear/omp-studio",
+    "slug": "omp-studio",
+    "name": "omp-studio",
+    "description": "Desktop GUI & arrangeable workbench for oh-my-pi (omp) AI coding agent — multi-window chat, subagents, Git, terminal, browser, computer use, MCP & SSH (Windows, macOS, Linux) | oh-my-pi 桌面工作台",
+    "stars": 362,
+    "last_release": "2026-12-24T18:25:49Z",
+    "last_push": "2026-12-24T18:32:44Z",
+    "license": "MIT",
+    "assets": [
+      "OMP-Studio-0.2.22-linux-x64.AppImage",
+      "OMP-Studio-0.2.22-linux-x64.deb",
+      "OMP-Studio-0.2.22-macos-arm64.dmg",
+      "OMP-Studio-Setup-0.2.22-windows-arm64.exe",
+      "OMP-Studio-Setup-0.2.22-windows-x64.exe"
+    ],
+    "repo_url": "https://github.com/the-snowpear/omp-studio",
+    "release_url": "https://github.com/the-snowpear/omp-studio/releases/tag/v0.2.22",
+    "topics": [
+      "ai-agent",
+      "ai-coding-agent",
+      "coding-agent",
+      "coding-assistant",
+      "computer-use",
+      "desktop-app",
+      "developer-tools",
+      "electron",
+      "gui",
+      "linux",
+      "llm",
+      "macos",
+      "mcp",
+      "oh-my-pi",
+      "omp",
+      "pi-coding-agent",
+      "react",
+      "typescript",
+      "windows",
+      "workbench"
+    ],
+    "category": "Developer",
+    "score": 67.355,
+    "trends": [],
+    "selected_date": "2026-12-24",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/the-snowpear/omp-studio/main/packaging/ui/app-icon.png",
+    "copy": {
+      "en": {
+        "title": "omp-studio Download & Desktop Guide | NEXDO",
+        "meta_description": "Download omp-studio, a desktop GUI and arrangeable workbench for the oh-my-pi AI coding agent, supporting Windows, macOS, and Linux.",
+        "keyword": "omp-studio",
+        "summary": "OMP Studio is an open-source desktop GUI and arrangeable workbench designed for the oh-my-pi (omp) AI coding agent. It integrates multi-window chat, subagents, Git, terminal, browser, computer use, MCP, and SSH into a single customizable workspace. Users can manage local, SSH, or WSL 2 projects and arrange tools using floating windows, split screens, or independent system windows.",
+        "benefits": "Supports flexible layout customization including side-by-side chats, tool docking, and multi-monitor separation. Integrates project tools, Git version control, and parallel subagent tracking within a unified interface.",
+        "install": "Download the appropriate setup installer or package for your operating system from the official GitHub releases repository. Complete the standard installation steps to launch the application.",
+        "limitations": "The application does not embed vendor API keys, requiring users to configure their own model accounts. Scheduled prompts require the respective active session to remain running."
+      },
+      "fr": {
+        "title": "omp-studio Téléchargement et Guide du Bureau | NEXDO",
+        "meta_description": "Téléchargez omp-studio, une interface graphique de bureau et un établi modulable pour l'agent de codage IA oh-my-pi sur Windows, macOS et Linux.",
+        "keyword": "omp-studio",
+        "summary": "OMP Studio est une interface graphique de bureau open source et un espace de travail modulable pour l'agent de codage IA oh-my-pi. Il regroupe le chat multi-fenêtres, les sous-agents, Git, le terminal, le navigateur, l'utilisation de l'ordinateur, MCP et SSH dans un même environnement. Les utilisateurs peuvent gérer des projets locaux, SSH ou WSL 2 et disposer les outils à l'aide de fenêtres flottantes ou de vues partagées.",
+        "benefits": "Offre une personnalisation flexible de la disposition avec des discussions côte à côte et l'ancrage des outils. Intègre le contrôle de version Git et le suivi des sous-agents en parallèle dans une interface unifiée.",
+        "install": "Téléchargez le programme d'installation ou le paquet approprié pour votre système d'exploitation depuis le dépôt officiel des versions sur GitHub. Suivez les étapes d'installation standards pour lancer l'application.",
+        "limitations": "L'application n'intègre pas de clés de fournisseur de modèles, ce qui oblige l'utilisateur à configurer ses propres comptes. Les invites planifiées nécessitent que la session active reste ouverte."
+      },
+      "ar": {
+        "title": "omp-studio Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل omp-studio، واجهة سطح المكتب وبيئة العمل القابلة للترتيب لوكيل البرمجة بالذكاء الاصطناعي oh-my-pi لأنظمة ويندوز، ماك أو إس، وليكس.",
+        "keyword": "omp-studio",
+        "summary": "بيئة عمل وتطبيق سطح مكتب مفتوح المصدر مخصص لوكيل البرمجة بالذكاء الاصطناعي oh-my-pi. يدمج التطبيق المحادثات متعددة النوافذ، والوكلاء الفرعيين، وGit، والطرفية، والمتصفح، وأدوات التحكم بالحاسوب، وMCP، وSSH في مساحة عمل واحدة قابلة للتخصيص. يتيح للمستخدمين إدارة المشاريع المحلية أو عبر SSH أو WSL 2 وتنظيم الأدوات عبر نوافذ عائمة أو شاشات مقسمة.",
+        "benefits": "يدعم تخصيص التخطيط المرن بما في ذلك المحادثات جنباً إلى جنب وتثبيت الأدوات ونوافذ النظام المستقلة. يدمج أدوات المشروع والتحكم في الإصدارات وتتبع الوكلاء الفرعيين المتوازيين في واجهة موحدة.",
+        "install": "قم بتنزيل مثبت الإعداد أو الحزمة المناسبة لنظام التشغيل الخاص بك من مستودع الإصدارات الرسمي على جيت هب. أكمل خطوات التثبيت القياسية لبدء تشغيل التطبيق.",
+        "limitations": "لا يتضمن التطبيق مفاتيح مزودي الذكاء الاصطناعي مدمجة، مما يتطلب من المستخدمين تكوين حسابات النماذج الخاصة بهم. تتطلب التنبيهات المجدولة بقاء الجلسة التابعة لها قيد التشغيل."
+      }
+    }
   }
 ]
