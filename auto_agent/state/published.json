@@ -55698,5 +55698,75 @@
         "limitations": "يتطلب إدارة حذرة لبيانات اعتماد التخزين الخارجي وموارد نظام كافية لتشغيل عمليات التحقق الآلي من الاستعادة."
       }
     }
+  },
+  {
+    "id": "flyhero/antumi",
+    "slug": "antumi",
+    "name": "antumi",
+    "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
+    "stars": 1400,
+    "last_release": "2026-12-19T15:20:41Z",
+    "last_push": "2026-12-24T11:56:27Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "Antumi-0.23.3-linux-amd64.deb",
+      "Antumi-0.23.3-linux-x86_64.AppImage",
+      "Antumi-0.23.3-macos-arm64.dmg",
+      "Antumi-0.23.3-macos-x64.dmg",
+      "Antumi-0.23.3-windows-x64.exe"
+    ],
+    "repo_url": "https://github.com/flyhero/antumi",
+    "release_url": "https://github.com/flyhero/antumi/releases/tag/v0.23.3",
+    "topics": [
+      "acp",
+      "agent-orchestration",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-assistant",
+      "cursor",
+      "desktop-app",
+      "developer-tools",
+      "electron",
+      "git-worktree",
+      "mcp",
+      "multi-agent"
+    ],
+    "category": "Developer",
+    "score": 71.254,
+    "trends": [],
+    "selected_date": "2026-12-24",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/flyhero/antumi/main/packages/desktop/build/icon-win.png",
+    "copy": {
+      "en": {
+        "title": "Antumi Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Antumi desktop workbench to run multi-agent developer tasks, coordinate Claude Code and Codex, handle parallel workflows, and monitor quotas.",
+        "keyword": "Antumi desktop download",
+        "summary": "Antumi is an open source multi-agent developer workbench designed to coordinate tools like Claude Code, Codex, and Cursor. It detects locally installed agent accounts, lets multiple agents run parallel tasks on separate branches, and provides features for tracking quotas and mobile oversight.",
+        "benefits": "Enables parallel multi-agent development workflows and automated task delegation across team roles. Integrates existing terminal sessions and supports quota tracking with automatic account switching.",
+        "install": "Download the appropriate installer package from the official GitHub releases page matching your operating system architecture. Follow the standard setup steps for macOS, Windows, or Linux.",
+        "limitations": "Requires existing compatible local agent tools and accounts to function properly. Mobile connectivity features depend on maintaining an active, non-sleeping host computer connection."
+      },
+      "fr": {
+        "title": "Guide de téléchargement et bureau Antumi | NEXDO",
+        "meta_description": "Téléchargez le poste de travail de bureau Antumi pour exécuter des tâches multi-agents, coordonner Claude Code et Codex, et suivre vos quotas de développement.",
+        "keyword": "télécharger Antumi bureau",
+        "summary": "Antumi est un espace de travail multi-agents open source pour développeurs, conçu pour orchestrer des outils tels que Claude Code, Codex et Cursor. Il détecte les comptes d'agents installés localement, exécute des tâches en parallèle sur des branches séparées et gère le suivi des quotas.",
+        "benefits": "Permet de déléguer des tâches de développement à plusieurs agents et de synchroniser des flux de travail parallèles. Offre une vue d'ensemble et des options de surveillance à distance via une liaison mobile.",
+        "install": "Téléchargez le paquet d'installation correspondant à l'architecture de votre système d'exploitation depuis la page officielle des versions GitHub. Exécutez ensuite la configuration standard pour macOS, Windows ou Linux.",
+        "limitations": "Nécessite des outils d'agents locaux et des comptes compatibles préexistants. Les fonctionnalités mobiles exigent que l'ordinateur hôte reste allumé et actif."
+      },
+      "ar": {
+        "title": "تحميل برنامج Antumi ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب Antumi لإدارة مهام المبرمجين متعددة الوكلاء، وتنسيق Claude Code وCodex، ومتابعة الحصص والاستخدام بكفاءة.",
+        "keyword": "تحميل Antumi للكمبيوتر",
+        "summary": "أنطومي (Antumi) هو مساحة عمل مفتوحة المصدر متعددة الوكلاء للمطورين مصممة لتنسيق أدوات مثل Claude Code وCodex وCursor. يكتشف البرنامج حسابات الوكلاء المثبتة محلياً، ويتيح تنفيذ مهام متوازية عبر فروع منفصلة، ويساعد في تتبع حصص الاستخدام والتنسيق عبر الأجهزة المحمولة.",
+        "benefits": "يسهل مهام التطوير المتوازية وتفويض المهام تلقائياً بين أدوار الوكلاء المختلفة. يدعم استيراد الجلسات الحالية وتتبع حدود الاستخدام مع إمكانية التبديل التلقائي للحسابات.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة لمعمارية نظام التشغيل الخاص بك من صفحة الإصدارات الرسمية على جيثب. اتبع خطوات التثبيت القياسية المخصصة لنظام التشغيل لديك سواء كان ويندوز أو ماك أو لينكس.",
+        "limitations": "يتطلب وجود أدوات وكلاء وحسابات محلية متوافقة لكي يعمل بشكل صحيح. تتطلب ميزات المتابعة عبر الهاتف الحفاظ على تشغيل الكمبيوتر المضيف وعدم دخوله في وضع السكون."
+      }
+    }
   }
 ]
