@@ -2539,7 +2539,37 @@
       "trends": [],
       "selected_date": "2026-12-24",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/quests-org/quests/main/apps/studio/build/icon.png",
+      "copy": {
+        "en": {
+          "title": "Quests Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Quests, an open-source local app builder running on your machine using LLMs. Review Apache 2.0 license details, system use cases, and setup steps.",
+          "keyword": "Quests desktop app download",
+          "summary": "Quests is an open-source desktop app builder that runs locally on your machine using your own LLM API keys. It supports building multiple full-stack applications simultaneously, featuring a coding agent with targeted edits and built-in version control. The project operates under the Apache 2.0 license and allows you to connect providers like OpenAI, Anthropic, and local instances via Ollama.",
+          "benefits": "Enables local execution of full-stack application development while supporting over twenty AI providers and custom endpoints. Includes built-in versioning and restoration tools alongside a discovery page with templates for frameworks like React and Svelte.",
+          "install": "Visit the official download source at https://quests.dev to acquire the desktop application for your supported operating system. Ensure you have your chosen AI provider API key ready to configure the local workspace.",
+          "limitations": "The publisher notes that Quests is no longer actively updated by the team, who have transitioned to working on a separate application called Instrument. Quests projects do not migrate over to Instrument."
+        },
+        "fr": {
+          "title": "Quests Téléchargement et Guide du Bureau | NEXDO",
+          "meta_description": "Téléchargez Quests, un créateur d'applications open source local fonctionnant avec des LLM. Consultez la licence Apache 2.0 et les étapes d'installation.",
+          "keyword": "télécharger application Quests",
+          "summary": "Quests est un créateur d'applications de bureau open source qui s'exécute localement sur votre machine à l'aide de vos propres clés API LLM. Il permet de concevoir plusieurs applications full-stack simultanément grâce à un agent de codage doté d'éditions ciblées et d'un contrôle de version intégré. Le logiciel est distribué sous licence Apache 2.0 et prend en charge divers fournisseurs d'intelligence artificielle tels qu'OpenAI, Anthropic et Ollama.",
+          "benefits": "Permet le développement d'applications full-stack en local tout en prenant en charge plus de vingt fournisseurs d'IA et des points de terminaison personnalisés. Intègre des outils de version historique et de restauration ainsi que des modèles pour React et Svelte.",
+          "install": "Accédez à la source de téléchargement officielle sur https://quests.dev pour obtenir l'application de bureau pour votre système d'exploitation pris en charge. Préparez votre clé API de fournisseur d'IA pour configurer l'espace de travail local.",
+          "limitations": "L'éditeur indique que Quests ne reçoit plus de mises à jour de la part de l'équipe, celle-ci se consacrant désormais à un outil distinct nommé Instrument. Les projets créés dans Quests ne peuvent pas être transférés vers Instrument."
+        },
+        "ar": {
+          "title": "تحميل برنامج Quests ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Quests، وهو منشئ تطبيقات مفتوح المصدر يعمل محلياً باستخدام نماذج اللغة الكبيرة. تعرف على ترخيص Apache 2.0 وخطوات التثبيت بدقة.",
+          "keyword": "تنزيل برنامج Quests",
+          "summary": "برنامج Quests هو أداة إنشاء تطبيقات سطح مكتب مفتوحة المصدر تعمل محلياً على جهازك باستخدام مفاتيح واجهة برمجة التطبيقات الخاصة بك لنماذج اللغة الكبيرة. يدعم بناء تطبيقات متكاملة متعددة في نفس الوقت، ويحتوي على وكيل برمجة يدعم التعديلات المستهدفة والتحكم المدمج بالإصدارات. يعمل المشروع تحت ترخيص Apache 2.0 ويتيح ربط مزودين مثل OpenAI وAnthropic وOllama.",
+          "benefits": "يتيح تطوير التطبيقات محلياً على جهازك مع دعم أكثر من عشرين مزوداً للذكاء الاصطناعي ونطاقات مخصصة. يحتوي على أدوات إصدارات مدمجة وصفحة لاكتشاف قوالب جاهزة لأطر عمل مثل React وSvelte.",
+          "install": "قم بزيارة مصدر التنزيل الرسمي على الرابط https://quests.dev للحصول على تطبيق سطح المكتب لنظام التشغيل المدعوم لديك. تأكد من توفر مفتاح واجهة برمجة التطبيقات الخاص بمزود الذكاء الاصطناعي لإعداد مساحة العمل المحلية.",
+          "limitations": "يشير الناشر إلى أن Quests لم يعد يحصل على تحديثات نشطة حيث انتقل الفريق للعمل على تطبيق منفصل يسمى Instrument، ولا تقبل مشاريع Quests النقل إلى التطبيق الجديد."
+        }
+      }
     },
     {
       "id": "the-snowpear/omp-studio",
@@ -2782,7 +2812,8 @@
     "chess-tui",
     "clipboardx",
     "winegui",
-    "gloomberb"
+    "gloomberb",
+    "quests"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2838,7 +2869,8 @@
     "neomacs": "No verified app logo in publisher README or repository",
     "kitty": "No verified app logo in publisher README or repository",
     "herdr-file-viewer": "No verified app logo in publisher README or repository",
-    "0security": "No verified app logo in publisher README or repository"
+    "0security": "No verified app logo in publisher README or repository",
+    "zsh-patina": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2903,7 +2935,9 @@
     "clipboardx": 1,
     "0security": 1,
     "winegui": 1,
-    "gloomberb": 1
+    "gloomberb": 1,
+    "zsh-patina": 1,
+    "quests": 1
   },
   "target_per_category": 10,
   "available_by_category": {
