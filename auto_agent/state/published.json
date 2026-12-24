@@ -55902,5 +55902,74 @@
         "limitations": "تفاصيل توافق الأجهزة المحددة وأرقام إصدارات النسخ غير موثقة في بيانات المصدر المتاحة."
       }
     }
+  },
+  {
+    "id": "thomas-mauran/chess-tui",
+    "slug": "chess-tui",
+    "name": "chess-tui",
+    "description": "Play chess in any terminal. Rust TUI, Stockfish, Lichess.",
+    "stars": 1246,
+    "last_release": "2026-11-20T20:40:11Z",
+    "last_push": "2026-12-24T10:57:15Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "chess-tui_2.9.0-1_amd64.deb"
+    ],
+    "repo_url": "https://github.com/thomas-mauran/chess-tui",
+    "release_url": "https://github.com/thomas-mauran/chess-tui/releases/tag/2.9.0",
+    "topics": [
+      "chess",
+      "chess-puzzle",
+      "chessboard",
+      "command-line",
+      "cross-platform",
+      "game",
+      "lichess",
+      "pgn",
+      "pgn-reader",
+      "ratatui",
+      "rust",
+      "rust-tools",
+      "stockfish",
+      "terminal",
+      "tui",
+      "uci"
+    ],
+    "category": "Developer",
+    "score": 38.746,
+    "trends": [],
+    "selected_date": "2026-12-24",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/thomas-mauran/chess-tui/main/website/static/img/logo.png",
+    "copy": {
+      "en": {
+        "title": "chess-tui Download & Desktop Guide | NEXDO",
+        "meta_description": "Download chess-tui to play chess directly in your terminal. Features local play, Stockfish integration, and Lichess support under GPL-3.0.",
+        "keyword": "chess-tui desktop guide",
+        "summary": "chess-tui is a terminal-based chess application developed in Rust that supports local two-player matches, UCI engine integrations like Stockfish, and Lichess connectivity. Users can configure custom skins, sound settings, and difficulty levels directly from the command line interface. The software operates across macOS, Linux, and Windows environments.",
+        "benefits": "Supports offline local multiplayer matches and integration with online platforms like Lichess. Allows gameplay against UCI-compatible chess engines such as Stockfish with adjustable difficulty settings.",
+        "install": "Retrieve the latest Debian package from the official GitHub repository releases page using curl. Complete the installation by executing sudo dpkg on the downloaded asset file and resolving dependencies via apt-get.",
+        "limitations": "Requires external setup and configuration tokens for full Lichess or engine functionality. Gameplay relies entirely on a terminal interface without a traditional graphical desktop view."
+      },
+      "fr": {
+        "title": "chess-tui Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez chess-tui pour jouer aux échecs dans votre terminal. Inclut le jeu local, Stockfish et Lichess sous licence GPL-3.0.",
+        "keyword": "télécharger chess-tui",
+        "summary": "chess-tui est un jeu d'échecs en mode texte développé en Rust, permettant des parties locales à deux joueurs, l'intégration de moteurs UCI comme Stockfish et la connexion à Lichess. L'application propose des thèmes personnalisés et divers niveaux de difficulté configurables. Elle s'exécute sur les systèmes macOS, Linux et Windows.",
+        "benefits": "Permet de jouer hors ligne en mode local ou en ligne via l'intégration de la plateforme Lichess. Offre la possibilité d'affronter des moteurs d'échecs compatibles UCI avec des paramètres ajustables.",
+        "install": "Téléchargez le paquet Debian officiel depuis le dépôt GitHub à l'aide de curl. Installez ensuite le fichier récupéré sur votre système à l'aide de dpkg et apt-get.",
+        "limitations": "Nécessite des jetons de configuration externes pour exploiter pleinement les fonctionnalités en ligne. L'interface s'affiche exclusivement dans un terminal textuel."
+      },
+      "ar": {
+        "title": "chess-tui تحميل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل chess-tui للعب الشطرنج داخل سطر الأوامر. يدعم اللعب المحلي، محرك Stockfish، ومنصة Lichess برخصة GPL-3.0.",
+        "keyword": "تحميل chess-tui",
+        "summary": "تطبيق chess-tui هو لعبة شطرنج مخصصة لسطر الأوامر مكتوبة بلغة Rust، وتتيح اللعب المحلي لشخصين، والتكامل مع محركات الشطرنج مثل Stockfish، والاتصال بمنصة Lichess. يدعم البرنامج تخصيص المظاهر وضبط مستويات الصعوبة عبر واجهة سطر الأوامر. يعمل التطبيق على أنظمة تشغيل macOS و Linux و Windows.",
+        "benefits": "يدعم مباريات اللعب الثنائي المحلي بلا إنترنت والتكامل مع منصات الإنترنت مثل Lichess. يتيح منافسة محركات الشطرنج المتوافقة مع معيار UCI مع إعدادات صعوبة قابلة للتعديل.",
+        "install": "قم بتنزيل حزمة دبيان الرسمية من صفحة الإصدارات في مستودع GitHub باستخدام أداة الشباك. أتمم عملية التثبيت على نظامك باستخدام أمرين dpkg و apt-get.",
+        "limitations": "يتطلب إعدادات خارجية ورموز مصادقة لاستخدام ميزات Lichess أو المحركات بشكل كامل. تقتصر الواجهة بالكامل على بيئة سطر الأوامر النصية."
+      }
+    }
   }
 ]
