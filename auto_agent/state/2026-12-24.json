@@ -2710,7 +2710,37 @@
       "trends": [],
       "selected_date": "2026-12-24",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/winegui/WineGUI/main/images/logo.png",
+      "copy": {
+        "en": {
+          "title": "WineGUI Download & Desktop Guide | NEXDO",
+          "meta_description": "Download WineGUI to manage Windows apps on Linux. Follow official installation steps for AppImage, DEB, or RPM packages safely.",
+          "keyword": "WineGUI desktop utility",
+          "summary": "WineGUI is a graphical interface for Wine on Linux designed to help users run Windows applications and games. It provides a step-by-step wizard to create isolated environments and switch between various Wine versions. Users can manage installed programs, configure extra components, and handle virtual drives efficiently.",
+          "benefits": "Enables creation of isolated Windows environments with selectable Wine runners for specific apps. Facilitates single-click installation of additional runtime components like DirectX and DXVK.",
+          "install": "Download the appropriate package variant from the official GitHub releases page. Ensure your system meets the requirement of having Wine 9 or later installed.",
+          "limitations": "Requires Wine 9 or later on the host system to function correctly. Standalone binary archives require Python 3.10 or later."
+        },
+        "fr": {
+          "title": "WineGUI Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez WineGUI pour gérer les applications Windows sur Linux. Suivez les étapes d'installation officielles pour AppImage, DEB ou RPM.",
+          "keyword": "utilitaire bureau WineGUI",
+          "summary": "WineGUI est une interface graphique pour Wine sous Linux conçue pour exécuter des applications et des jeux Windows. Elle propose un assistant pour créer des environnements isolés et changer de version de Wine. Les utilisateurs peuvent gérer les programmes installés, configurer des composants supplémentaires et gérer des disques virtuels.",
+          "benefits": "Permet la création d'environnements Windows isolés avec des moteurs Wine sélectionnables pour chaque application. Facilite l'installation en un clic de composants d'exécution supplémentaires tels que DirectX.",
+          "install": "Téléchargez la variante de paquet appropriée depuis la page officielle des versions GitHub. Assurez-vous que votre système dispose de Wine 9 ou version ultérieure.",
+          "limitations": "Nécessite Wine 9 ou une version ultérieure sur le système hôte pour fonctionner correctement. Les archives binaires autonomes requièrent Python 3.10 ou supérieur."
+        },
+        "ar": {
+          "title": "تحميل برنامج WineGUI ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل WineGUI لإدارة تطبيقات ويندوز على لينكس. اتبع خطوات التثبيت الرسمية لحزم AppImage أو DEB أو RPM بأمان.",
+          "keyword": "أداة سطح المكتب WineGUI",
+          "summary": "برنامج WineGUI هو واجهة رسومية لبرنامج Wine على نظام لينكس مصممة لمساعدة المستخدمين على تشغيل تطبيقات وألعاب ويندوز. يوفر معالجاً لإنشاء بيئات معزولة والتبديل بين إصدارات Wine المختلفة. يتيح للمستخدمين إدارة البرامج المثبتة وتكوين المكونات الإضافية والتعامل مع الأقراص الوهمية بكفاءة.",
+          "benefits": "يتيح إنشاء بيئات ويندوز معزولة مع إمكانية اختيار مشغلات Wine لتطبيقات محددة. يسهل تثبيت المكونات الإضافية بنقرة واحدة مثل DirectX و DXVK.",
+          "install": "قم بتنزيل حزمة البرنامج المناسبة من صفحة الإصدارات الرسمية على جيت هب. تأكد من أن نظامك يلبي متطلبات وجود إصدار Wine 9 أو أحدث.",
+          "limitations": "يتطلب وجود برنامج Wine 9 أو أحدث على النظام الأساسي ليعمل بشكل صحيح. تتطلب الحزم الثنائية المستقلة تثبيت Python 3.10 أو أحدث."
+        }
+      }
     }
   ],
   "published": [
@@ -2720,7 +2750,8 @@
     "quosparr",
     "towdow",
     "chess-tui",
-    "clipboardx"
+    "clipboardx",
+    "winegui"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2775,7 +2806,8 @@
     "macpacker": "No verified app logo in publisher README or repository",
     "neomacs": "No verified app logo in publisher README or repository",
     "kitty": "No verified app logo in publisher README or repository",
-    "herdr-file-viewer": "No verified app logo in publisher README or repository"
+    "herdr-file-viewer": "No verified app logo in publisher README or repository",
+    "0security": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2837,7 +2869,9 @@
     "towdow": 1,
     "chess-tui": 1,
     "herdr-file-viewer": 1,
-    "clipboardx": 1
+    "clipboardx": 1,
+    "0security": 1,
+    "winegui": 1
   },
   "target_per_category": 10,
   "available_by_category": {
