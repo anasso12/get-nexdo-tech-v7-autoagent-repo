@@ -612,7 +612,37 @@
       "trends": [],
       "selected_date": "2026-12-24",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/userisaziz/google-maps-leads-scraper/main/assets/kasaro-logo.png",
+      "copy": {
+        "en": {
+          "title": "google-maps-leads-scraper Download & Desktop Guide | NEXDO",
+          "meta_description": "Download google-maps-leads-scraper for Windows, macOS, and Linux. Bypass Google Maps result limits, scan areas tile by tile, and export CSV data locally.",
+          "keyword": "google-maps-leads-scraper desktop",
+          "summary": "This free open-source desktop application bypasses the standard Google Maps search limit by scanning geographic areas tile by tile using an adaptive grid system. It extracts business names, phone numbers, websites, and emails directly to a local SQLite database, allowing data exports in CSV or GeoJSON formats. The software operates locally on Windows, macOS, and Linux without requiring cloud accounts, paid APIs, or external AI models.",
+          "benefits": "Saves progress continuously to local storage, allowing jobs to pause and resume safely after interruptions. Scans business websites automatically for contact emails and supports multi-tile city campaigns.",
+          "install": "Retrieve the appropriate installer executable, disk image, or AppImage package directly from the official GitHub releases page. Verify the file integrity using the provided platform checksum files before executing the installation.",
+          "limitations": "Heavy automated usage may trigger Google rate limits, blocks, or CAPTCHAs, which require the application to pause until access is restored."
+        },
+        "fr": {
+          "title": "google-maps-leads-scraper : Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez google-maps-leads-scraper pour Windows, macOS et Linux. Contournez les limites de recherche Google Maps et extrayez des données en local.",
+          "keyword": "google-maps-leads-scraper application",
+          "summary": "Cette application de bureau gratuite et open source contourne la limite habituelle de recherche Google Maps en analysant les zones géographiques par tuiles adaptatives. Elle extrait les coordonnées, sites web et e-mails des entreprises vers une base de données locale SQLite et prend en charge l'exportation au format CSV ou GeoJSON. Le programme s'exécute sur Windows, macOS et Linux sans nécessiter d'abonnement, de clé de licence ou d'API payante.",
+          "benefits": "Sauvegarde automatiquement la progression en cours pour reprendre les tâches interrompues sans perte de données. Analyse les sites web des entreprises pour récupérer les e-mails de contact et gère des campagnes à l'échelle de la ville.",
+          "install": "Téléchargez le fichier d'installation, l'image disque ou le paquet AppImage correspondant à votre système d'exploitation depuis la page officielle des versions sur GitHub. Vérifiez l'intégrité du fichier téléchargé à l'aide des sommes de contrôle fournies avant de lancer l'installation.",
+          "limitations": "Un usage intensif peut provoquer des restrictions de la part de Google, telles que des CAPTCHAs ou des blocages temporaires nécessitant une pause des recherches."
+        },
+        "ar": {
+          "title": "google-maps-leads-scraper تحميل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل google-maps-leads-scraper لأنظمة ويندوز، ماك، وليونكس. تجاوز حدود نتائج خرائط جوجل واستخرج بيانات الأعمال محلياً.",
+          "keyword": "google-maps-leads-scraper سطح المكتب",
+          "summary": "هذا التطبيق المجاني والمفتوح المصدر لسطح المكتب يتجاوز حد البحث القياسي في خرائط جوجل عن طريق مسح المناطق الجغرافية بلاطات متكيفقة. يقوم استخراج أسماء الشركات وأرقام الهواتف والمواقع الإلكترونية والبريد الإلكتروني مباشرة إلى قاعدة بيانات محلية، مما يتيح التصدير إلى صيغ CSV أو GeoJSON. يعمل البرنامج محلياً على أنظمة ويندوز وماك وليونكس دون الحاجة إلى حسابات سحابية أو واجهات برمجة تطبيقات مدفوعة.",
+          "benefits": "يحفظ التقدم المحرز بشكل مستمر في التخزين المحلي، مما يسمح باستئناف المهام بمان أمان بعد المقاطعات. يفحص مواقع الشركات تلقائياً للعثور على رسائل البريد الإلكتروني الخاصة بالتواصل.",
+          "install": "احصل على حزمة التثبيت أو ملف التشغيل المناسب لنظام التشغيل الخاص بك مباشرة من صفحة الإصدارات الرسمية على جيت هاب. تحقق من سلامة الملف باستخدام ملفات المجموع الاختباري الموفرة قبل بدء التشغيل.",
+          "limitations": "قد يتسبب الاستخدام المكثف في قيام جوجل بفرض حدود للسرعة أو رموز تحقق CAPTCHA، مما يتطلب توقف التطبيق مؤقتاً حتى يتم استعادة الاتصال."
+        }
+      }
     },
     {
       "id": "uwuclxdy/clauth",
@@ -1693,9 +1723,26 @@
       "default_branch": "2_0_master"
     }
   ],
-  "published": [],
-  "failures": {},
-  "attempts": {},
+  "published": [
+    "google-maps-leads-scraper"
+  ],
+  "failures": {
+    "activitywatch": "No verified app logo in publisher README or repository",
+    "rclone": "No verified app logo in publisher README or repository",
+    "cli": "No verified app logo in publisher README or repository",
+    "slackdump": "No verified app logo in publisher README or repository",
+    "espconnect": "No verified app logo in publisher README or repository",
+    "openxplorer": "No verified app logo in publisher README or repository"
+  },
+  "attempts": {
+    "activitywatch": 1,
+    "rclone": 1,
+    "cli": 1,
+    "slackdump": 1,
+    "espconnect": 1,
+    "openxplorer": 1,
+    "google-maps-leads-scraper": 1
+  },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 9,
