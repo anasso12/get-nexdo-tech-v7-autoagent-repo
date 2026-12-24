@@ -55971,5 +55971,73 @@
         "limitations": "يتطلب إعدادات خارجية ورموز مصادقة لاستخدام ميزات Lichess أو المحركات بشكل كامل. تقتصر الواجهة بالكامل على بيئة سطر الأوامر النصية."
       }
     }
+  },
+  {
+    "id": "GXSZone/ClipboardX",
+    "slug": "clipboardx",
+    "name": "ClipboardX",
+    "description": "Fast, 100% offline, encrypted cross-platform clipboard manager & account vault built with Rust + GPUI — floating mini-capsule, smart hover preview, native OCR & zero telemetry.",
+    "stars": 362,
+    "last_release": "2026-12-22T22:08:22Z",
+    "last_push": "2026-12-24T18:18:55Z",
+    "license": "MIT",
+    "assets": [
+      "clipboardx-linux-x86_64.AppImage",
+      "clipboardx-macos-aarch64.dmg",
+      "clipboardx-macos-x86_64.dmg",
+      "clipboardx-windows-x86_64-setup.exe"
+    ],
+    "repo_url": "https://github.com/GXSZone/ClipboardX",
+    "release_url": "https://github.com/GXSZone/ClipboardX/releases/tag/v0.8.24",
+    "topics": [
+      "clipboard",
+      "clipboard-manager",
+      "cross-platform",
+      "desktop-app",
+      "encrypted",
+      "gpui",
+      "ocr",
+      "offline-first",
+      "password-vault",
+      "productivity",
+      "rust",
+      "sqlcipher"
+    ],
+    "category": "Security",
+    "score": 65.805,
+    "trends": [],
+    "selected_date": "2026-12-24",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/GXSZone/ClipboardX/main/assets/brand/app_icon.svg",
+    "copy": {
+      "en": {
+        "title": "ClipboardX Download & Desktop Guide | NEXDO",
+        "meta_description": "Download ClipboardX, a 100% offline encrypted cross-platform clipboard manager and account vault built with Rust and GPUI.",
+        "keyword": "ClipboardX desktop guide",
+        "summary": "ClipboardX is a cross-platform clipboard manager and account vault built using Rust and GPUI. It functions entirely offline with zero telemetry, featuring a floating mini-capsule, smart hover preview, and native OCR capabilities. Users can manage copied data across Windows, macOS, and Linux systems through binaries provided in the official repository.",
+        "benefits": "It provides local encrypted storage for clipboard history with minimal memory footprint via native rendering. Features include desktop stickers, a liquid frosted capsule interface, and global UI scaling.",
+        "install": "Download the appropriate setup asset for your operating system from the official GitHub releases page. Run the installer or AppImage following standard platform procedures to complete setup.",
+        "limitations": "Ensure you download the correct architecture build matching your system environment from the official repository. Verify that your platform meets the runtime requirements for Rust-based GPUI applications."
+      },
+      "fr": {
+        "title": "ClipboardX Download & Desktop Guide | NEXDO",
+        "meta_description": "Téléchargez ClipboardX, un gestionnaire de presse-papiers et coffre-fort de comptes chiffré, 100 % hors ligne, développé en Rust et GPUI.",
+        "keyword": "guide bureau ClipboardX",
+        "summary": "ClipboardX est un gestionnaire de presse-papiers multiplateforme et un coffre-fort de comptes développé en Rust avec GPUI. Il fonctionne entièrement hors ligne sans télémétrie, et intègre une mini-capsule flottante, un aperçu intelligent au survol ainsi que la reconnaissance optique de caractères native. Les utilisateurs peuvent gérer leurs données sur Windows, macOS et Linux via les binaires fournis sur le dépôt officiel.",
+        "benefits": "Il offre un stockage local chiffré pour l'historique du presse-papiers avec une faible empreinte mémoire grâce au rendu natif. Les fonctionnalités incluent des mémos de bureau, une interface de capsule givrée et une mise à l'échelle globale de l'interface.",
+        "install": "Téléchargez le fichier d'installation adapté à votre système d'exploitation depuis la page des versions officielles sur GitHub. Exécutez l'installateur ou l'AppImage en suivant les procédures standard de votre plateforme.",
+        "limitations": "Assurez-vous de télécharger l'architecture de build correspondante à votre environnement système depuis le dépôt officiel. Vérifiez que votre plateforme prend en charge les exigences d'exécution des applications GPUI en Rust."
+      },
+      "ar": {
+        "title": "ClipboardX Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل ClipboardX، مدير الحافظة الخزنة المشفر ومتعدد منصات التشغيل والذي يعمل بدون اتصال بالإنترنت ومبني بلغة Rust و GPUI.",
+        "keyword": "دليل سطح المكتب ClipboardX",
+        "summary": "تطبيق ClipboardX هو مدير حافظة متعدد منصات التشغيل وخزنة للحسابات مبني باستخدام لغة Rust وإطار عمل GPUI. يعمل التطبيق بشكل كامل دون اتصال بالإنترنت بدون أي تتبع للبيانات، ويتميز بكبسولة مصغرة عائمة، ومعاينة ذكية عند تمرير مؤشر الفأرة، وقدرات التعرف الضوئي على الحروف محلياً. يمكن للمستخدمين إدارة محتوى الحافظة على أنظمة ويندوز وماك ولينكس عبر الملفات الثنائية المتاحة في المستودع الرسمي.",
+        "benefits": "يوفر تخزيناً محلياً مشفراً لسجل الحافظة مع استهلاك منخفض للذاكرة بفضل التنسيق الأصلي. تتضمن الميزات ملصقات سطح المكتب، واجهة كبسولة بلورية سائلة، وتحجيماً عاماً لواجهة المستخدم.",
+        "install": "قم بتنزيل ملف الإعداد المناسب لنظام تشغيلك من صفحة الإصدارات الرسمية على GitHub. ثم قم بتشغيل المثبت أو ملف AppImage باتباع إجراءات التثبيت القياسية للاتمام بنجاح.",
+        "limitations": "تأكد من تنزيل حزمة البناء بالهندسة المعمارية الصحيحة المطابقة لنظام تشغيلك من المستودع الرسمي. تحقق من أن نظامك يلبي متطلبات تشغيل تطبيقات GPUI المبنية بلغة Rust."
+      }
+    }
   }
 ]
