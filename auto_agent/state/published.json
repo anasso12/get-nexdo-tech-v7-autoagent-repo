@@ -55768,5 +55768,83 @@
         "limitations": "يتطلب وجود أدوات وكلاء وحسابات محلية متوافقة لكي يعمل بشكل صحيح. تتطلب ميزات المتابعة عبر الهاتف الحفاظ على تشغيل الكمبيوتر المضيف وعدم دخوله في وضع السكون."
       }
     }
+  },
+  {
+    "id": "Licoy/Quosparr",
+    "slug": "quosparr",
+    "name": "Quosparr",
+    "description": "🐦 Native menu bar & tray app for macOS, Windows and Linux: track Codex, Claude, Gemini (Antigravity) and Grok quotas, resets, API-equivalent cost and local sessions, with multi-account and API relay switching | 原生 macOS、Windows、Linux 菜单栏与托盘应用，统一查看 Codex、Claude、Gemini（Antigravity）、Grok 额度、重置动态、API 等价成本与本机会话，支持多账号与中转 API 切换",
+    "stars": 351,
+    "last_release": "2026-12-16T03:21:41Z",
+    "last_push": "2026-12-24T13:27:55Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "Quosparr-macos-arm64.dmg",
+      "Quosparr-macos-x86_64.dmg",
+      "Quosparr.Setup.1.13.7.amd64.exe",
+      "Quosparr.Setup.1.13.7.arm64.exe",
+      "quosparr_1.13.7_amd64.deb",
+      "quosparr_1.13.7_arm64.deb"
+    ],
+    "repo_url": "https://github.com/Licoy/Quosparr",
+    "release_url": "https://github.com/Licoy/Quosparr/releases/tag/v1.13.7",
+    "topics": [
+      "anthropic",
+      "antigravity",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "codex-reset",
+      "developer-tools",
+      "gemini",
+      "grok",
+      "grok-build",
+      "linux",
+      "macos",
+      "menu-bar",
+      "openai",
+      "openai-codex",
+      "productivity",
+      "quota-monitor",
+      "statusbar",
+      "system-tray",
+      "windows"
+    ],
+    "category": "Developer",
+    "score": 56.944,
+    "trends": [],
+    "selected_date": "2026-12-24",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/Licoy/Quosparr/main/Resources/AppIcon.png",
+    "copy": {
+      "en": {
+        "title": "Quosparr Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Quosparr for macOS, Windows, and Linux to track Codex, Claude, Gemini, and Grok quotas, usage costs, and local sessions in your menu bar.",
+        "keyword": "Quosparr desktop app",
+        "summary": "Quosparr is a native menu bar and system tray application for macOS, Windows, and Linux designed to monitor subscription quotas, reset timings, API-equivalent costs, and local sessions for Codex, Claude, Gemini, and Grok. It aggregates multi-account management, relay switching, and usage metrics across multiple major AI providers into a single interface. The software operates locally to help users track resource consumption without visiting multiple web dashboards.",
+        "benefits": "Centralizes multi-account tracking and quota metrics for four major AI services directly within your desktop tray. Manages local sessions and relays through an interface that supports quick account switching.",
+        "install": "Obtain the installation files from the official GitHub releases repository. Run the appropriate package for your macOS, Windows, or Linux system to set up the application.",
+        "limitations": "Some provider metrics rely on unofficial parsing methods rather than documented public billing APIs. Switching accounts may require restarting related CLI tools or local processes to apply configuration changes."
+      },
+      "fr": {
+        "title": "Télécharger Quosparr et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez Quosparr pour macOS, Windows et Linux afin de suivre les quotas, coûts et sessions locales de Codex, Claude, Gemini et Grok depuis votre barre de menu.",
+        "keyword": "application de bureau Quosparr",
+        "summary": "Quosparr est une application native de barre de menu et de systray pour macOS, Windows et Linux, conçue pour surveiller les quotas d'abonnement, les réinitialisations, les coûts équivalents à l'API et les sessions locales pour Codex, Claude, Gemini et Grok. Elle regroupe la gestion de plusieurs comptes, la commutation de relais et les mesures d'utilisation au sein d'une interface unique. Le logiciel fonctionne localement pour aider les utilisateurs à suivre leur consommation de ressources sans multiplier les tableaux de bord web.",
+        "benefits": "Centralise le suivi multi-compte et les métriques de quota pour quatre grands services d'IA directement dans votre barre des tâches. Gère les sessions locales et les relais via une interface facilitant la commutation rapide des comptes.",
+        "install": "Téléchargez les fichiers d'installation depuis le dépôt officiel des versions sur GitHub. Exécutez le paquet approprié pour votre système macOS, Windows ou Linux afin d'installer l'application.",
+        "limitations": "Certaines mesures de fournisseurs reposent sur des méthodes d'analyse non officielles plutôt que sur des API de facturation publiques documentées. Le changement de compte peut nécessiter le redémarrage des outils CLI associés pour appliquer les modifications."
+      },
+      "ar": {
+        "title": "تحميل برنامج Quosparr ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Quosparr لأنظمة macOS و Windows و Linux لتتبع حصص الاستخدام والتكاليف والجلسات المحلية لـ Codex و Claude و Gemini و Grok من شريط القوائم.",
+        "keyword": "تطبيق سطح المكتب Quosparr",
+        "summary": "تطبيق Quosparr هو أداة أصلية لشريط القوائم ونظام التشغيل لأنظمة macOS و Windows و Linux مخصصة لمراقبة حصص الاشتراكات، أوقات إعادة التعيين، التكاليف المكافئة لواجهة برمجة التطبيقات، والجلسات المحلية لكل من Codex وClaude وGemini وGrok. يجمع التطبيق إدارة الحسابات المتعددة وتبديل الحسابات الوسيطة ومقاييس الاستخدام ضمن واجهة واحدة. يعمل البرنامج محلياً لمساعدة المستخدمين على تتبع استهلاك الموارد دون الحاجة لزيارة لوحات التحكم عبر الويب.",
+        "benefits": "يوحد تتبع الحسابات المتعددة ومقاييس الحصص لأربع خدمات ذكاء اصطناعي رئيسية مباشرة داخل شريط سطح المكتب لديك. يدير الجلسات المحلية وحسابات التتابع عبر واجهة تسهل التبديل السريع بين الحسابات.",
+        "install": "احصل على ملفات التثبيت من مستودع الإصدارات الرسمي على GitHub. قم بتشغيل الحزمة المناسبة لنظام التشغيل macOS أو Windows أو Linux الخاص بك لإعداد التطبيق.",
+        "limitations": "تعتمد بعض مقاييس المزودين على طرق تحليل غير رسمية وليست على واجهات برمجة فواتير عامة موثقة. قد يتطلب تبديل الحسابات إعادة تشغيل أدوات سطر الأوامر المرتبطة لتطبيق التغييرات."
+      }
+    }
   }
 ]
