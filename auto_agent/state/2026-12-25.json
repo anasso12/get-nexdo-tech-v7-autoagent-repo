@@ -1849,12 +1849,43 @@
       "trends": [],
       "selected_date": "2026-12-25",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/ajkdrag/otterly/main/assets/icon.png",
+      "copy": {
+        "en": {
+          "title": "otterly Download & Desktop Guide | NEXDO",
+          "meta_description": "Download otterly desktop app for Markdown notes on macOS, Windows, and Linux. Read the official setup, usage benefits, and removal steps.",
+          "keyword": "otterly markdown editor desktop app",
+          "summary": "Otterly is a desktop application designed for writing, searching, and linking Markdown notes that remain stored locally in your own folders. The MIT-licensed software features a clean editor interface and does not require a user account to operate. You can organize your notes into vault folders while keeping all plain text files directly on your computer.",
+          "benefits": "Files stay locally in your own directories as plain text rather than locked cloud formats. The interface includes built-in search functionality and internal linking between notes.",
+          "install": "Visit the official GitHub releases page to download the correct installer package for your operating system such as macOS, Windows, or Linux. Follow the platform-specific installation steps provided in the publisher documentation.",
+          "limitations": "Some operating systems may display security warnings upon initial launch due to unnotarized binaries. Manual file cleanup of application data directories may be required after uninstalling certain packages."
+        },
+        "fr": {
+          "title": "otterly Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau otterly pour notes Markdown sur macOS, Windows et Linux. Consultez les instructions officielles.",
+          "keyword": "otterly editeur markdown bureau",
+          "summary": "Otterly est une application de bureau conçue pour rédiger, rechercher et lier des notes Markdown conservées localement dans vos propres dossiers. Ce logiciel sous licence MIT propose une interface épurée et ne nécessite aucun compte utilisateur. Vos fichiers texte brut restent stockés sur votre ordinateur.",
+          "benefits": "Les fichiers restent enregistrés localement dans vos répertoires sous forme de texte brut. L'application intègre une fonction de recherche rapide ainsi que des liens entre les notes.",
+          "install": "Rendez-vous sur la page officielle des versions GitHub pour télécharger le programme d'installation adapté à votre système d'exploitation. Suivez les instructions spécifiques à votre plateforme pour exécuter le logiciel.",
+          "limitations": "Certains systèmes d'exploitation peuvent afficher des avertissements de sécurité lors du premier lancement. Un nettoyage manuel des dossiers de données peut s'avérer nécessaire après la désinstallation."
+        },
+        "ar": {
+          "title": "تنزيل تطبيق otterly ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب otterly لملاحظات ماركداون على أنظمة macOS وWindows وLinux. اقرأ خطوات التثبيت الرسمية.",
+          "keyword": "تطبيق otterly للكمبيوتر محرر ماركداون",
+          "summary": "تطبيق otterly هو برنامج لسطح المكتب مخصص لكتابة والبحث وربط ملاحظات ماركداون التي يتم الاحتفاظ بها محلياً في مجلداتك الخاصة. يعتمد البرنامج على ترخيص MIT ويتميز بواجهة نظيفة دون الحاجة إلى إنشاء حساب مستخدم. تبقى ملفاتك النصوص البسيطة مخزنة مباشرة على جهاز الكمبيوتر الخاص بك.",
+          "benefits": "تبقى الملفات محلية في أدلتك الخاصة كنصوص بسيطة بدلاً من التخزين السحابي المقفل. تتضمن الواجهة مبحثاً مدمجاً ووظيفة ربط داخلي بين الملاحظات.",
+          "install": "انتقل إلى صفحة الإصدارات الرسمية على جيثب لتنزيل حزمة التثبيت الملائمة لنظام التشغيل الخاص بك. اتبع خطوات التثبيت الخاصة بالمنصة والموضحة في توثيق الناشر.",
+          "limitations": "قد تعرض بعض أنظمة التشغيل تحذيرات أمان عند التشغيل الأول بسبب عدم توثيق الملفات رسمياً. قد يتطلب الأمر حذف مجلدات بيانات التطبيق يدوياً بعد إتمام عملية إلغاء التثبيت."
+        }
+      }
     }
   ],
   "published": [
     "skills-hub",
-    "miao"
+    "miao",
+    "otterly"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1950,7 +1981,8 @@
     "rtk": 1,
     "netwatch": 1,
     "skills-hub": 1,
-    "miao": 1
+    "miao": 1,
+    "otterly": 1
   },
   "target_per_category": 10,
   "available_by_category": {
