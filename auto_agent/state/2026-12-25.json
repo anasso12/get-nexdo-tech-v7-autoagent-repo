@@ -1989,13 +1989,44 @@
       "trends": [],
       "selected_date": "2026-12-25",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/TRGamer-tech/FluentTaskScheduler/main/Assets/Logo.png",
+      "copy": {
+        "en": {
+          "title": "FluentTaskScheduler Download & Desktop Guide | NEXDO",
+          "meta_description": "Download FluentTaskScheduler for Windows to manage, create, and snooze tasks using a WinUI 3 interface. Read installation and system constraints.",
+          "keyword": "FluentTaskScheduler download",
+          "summary": "FluentTaskScheduler is a WinUI 3 application built to view, create, run, snooze, and manage standard Windows Task Scheduler entries. It displays active schedules, run history, and status details through an alternate interface without using the built-in Windows console. Developed with assistance from artificial intelligence, every managed task runs independently on the native system schedule.",
+          "benefits": "Provides a centralized dashboard to filter, search, sort, and execute multiple tasks or export them to XML files. Allows users to start, stop, snooze, and move ordinary Windows tasks outside the standard system console.",
+          "install": "Download the appropriate x64 or ARM64 installer package from the official GitHub releases page. Alternatively, install it via command-line tools using winget, scoop, or chocolatey.",
+          "limitations": "Developed primarily with AI assistance, meaning it may contain unforeseen bugs, logic errors, or security vulnerabilities. The publisher assumes no responsibility for system instability or data loss."
+        },
+        "fr": {
+          "title": "FluentTaskScheduler : Téléchargement et Guide Bureau",
+          "meta_description": "Téléchargez FluentTaskScheduler pour Windows afin de gérer et créer des tâches via une interface WinUI 3. Consultez les instructions d'installation.",
+          "keyword": "télécharger FluentTaskScheduler",
+          "summary": "FluentTaskScheduler est une application WinUI 3 conçue pour afficher, créer, exécuter, reporter et gérer les tâches du Planificateur de tâches Windows. Elle présente les planifications et l'historique d'exécution via une interface alternative à la console native de Windows. Chaque tâche gérée s'exécute selon son calendrier habituel, que l'application soit ouverte ou non.",
+          "benefits": "Permet de trier, rechercher, filtrer et exécuter plusieurs tâches ou de les exporter vers des fichiers XML. Offre la possibilité de manipuler les tâches Windows ordinaires sans recourir à la console système standard.",
+          "install": "Téléchargez le programme d'installation MSI x64 ou ARM64 depuis la page officielle des versions sur GitHub. Vous pouvez également utiliser les gestionnaires de paquets winget, scoop ou chocolatey.",
+          "limitations": "Développé principalement à l'aide d'intelligence artificielle, le logiciel peut comporter des bugs imprévus ou des vulnérabilités. Le développeur décline toute responsabilité en cas d'instabilité du système ou de perte de données."
+        },
+        "ar": {
+          "title": "تحميل برنامج FluentTaskScheduler ودليل سطح المكتب",
+          "meta_description": "قم بتنزيل FluentTaskScheduler لنظام ويندوز لإدارة المهام وجدولتها واختبارها عبر واجهة WinUI 3. تعرف على متطلبات التثبيت والقيود التقنية.",
+          "keyword": "تحميل FluentTaskScheduler",
+          "summary": "تطبيق FluentTaskScheduler مبني بتقنية WinUI 3 لعرض، إنشاء، تشغيل، وتأجيل مهام جدول المهام في نظام ويندوز. يعرض حالة الجدولة وسجل التشغيل السابق من خلال واجهة بديلة ل وحدة التحكم الافتراضية في ويندوز. تعمل كل مهمة وفق جدولها الزمني بغض النظر عما إذا كان التطبيق مفتوحاً أم لا.",
+          "benefits": "يوفر لوحة تحكم مركزية للبحث، التصفية، الفرز، وتصدير المهام إلى ملفات XML. يتيح بدء وإيقاف وتأجيل ونقل المهام العادية لنظام ويندوز خارج وحدة التحكم القياسية.",
+          "install": "قم بتنزيل حزمة التثبيت المناسبة لنواة x64 أو ARM64 من صفحة الإصدارات الرسمية على GitHub. بدلاً من ذلك، يمكن تثبيته عبر أدوات سطر الأوامر مثل winget أو scoop أو chocolatey.",
+          "limitations": "تم تطوير التطبيق بشكل أساسي بمساعدة الذكاء الاصطناعي، مما قد يجعله عرضة لوجود أخطاء برمجية غير متوقعة أو ثغرات أمنية. لا يتحمل المطور أي مسؤولية عن عدم استقرار النظام أو فقدان البيانات."
+        }
+      }
     }
   ],
   "published": [
     "skills-hub",
     "miao",
-    "otterly"
+    "otterly",
+    "fluenttaskscheduler"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2043,7 +2074,8 @@
     "tirith": "No verified app logo in publisher README or repository",
     "rtk": "No verified app logo in publisher README or repository",
     "netwatch": "No verified app logo in publisher README or repository",
-    "codeaf": "No verified app logo in publisher README or repository"
+    "codeaf": "No verified app logo in publisher README or repository",
+    "claude-code-usage-bar": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2094,7 +2126,9 @@
     "skills-hub": 1,
     "miao": 1,
     "otterly": 1,
-    "codeaf": 1
+    "codeaf": 1,
+    "claude-code-usage-bar": 1,
+    "fluenttaskscheduler": 1
   },
   "target_per_category": 10,
   "available_by_category": {
