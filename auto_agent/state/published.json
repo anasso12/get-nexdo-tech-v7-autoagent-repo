@@ -56322,5 +56322,77 @@
         "limitations": "لا يتضمن التطبيق مفاتيح مزودي الذكاء الاصطناعي مدمجة، مما يتطلب من المستخدمين تكوين حسابات النماذج الخاصة بهم. تتطلب التنبيهات المجدولة بقاء الجلسة التابعة لها قيد التشغيل."
       }
     }
+  },
+  {
+    "id": "qufei1993/skills-hub",
+    "slug": "skills-hub",
+    "name": "skills-hub",
+    "description": "A cross-platform desktop app to manage Agent Skills in one place and sync them to multiple AI coding tools’ global skills directories — “Install once, sync everywhere”.",
+    "stars": 1943,
+    "last_release": "2026-12-20T03:38:16Z",
+    "last_push": "2026-12-25T12:58:26Z",
+    "license": "MIT",
+    "assets": [
+      "Skills-Hub-v1.2.1-Linux-arm64.AppImage",
+      "Skills-Hub-v1.2.1-Linux-arm64.deb",
+      "Skills-Hub-v1.2.1-Linux-x64.AppImage",
+      "Skills-Hub-v1.2.1-Linux-x64.deb",
+      "Skills-Hub-v1.2.1-macOS-aarch64.dmg",
+      "Skills-Hub-v1.2.1-macOS-x86_64.dmg",
+      "Skills-Hub-v1.2.1-Windows-x64.exe",
+      "skillshub-cli-1.2.1-windows-x64.exe"
+    ],
+    "repo_url": "https://github.com/qufei1993/skills-hub",
+    "release_url": "https://github.com/qufei1993/skills-hub/releases/tag/v1.2.1",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "claude-code",
+      "codex",
+      "cursor",
+      "desktop-app",
+      "react",
+      "rust",
+      "skill-management",
+      "skills-hub",
+      "skills-manager",
+      "tauri"
+    ],
+    "category": "Developer",
+    "score": 69.462,
+    "trends": [],
+    "selected_date": "2026-12-25",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/qufei1993/skills-hub/main/src/assets/app-icon.svg",
+    "copy": {
+      "en": {
+        "title": "skills-hub Download & Desktop Guide | NEXDO",
+        "meta_description": "Download skills-hub desktop app to manage and sync AI Agent Skills across coding tools. View installation steps, MIT license details, and system features.",
+        "keyword": "skills-hub desktop app",
+        "summary": "skills-hub is a cross-platform desktop application designed to manage Agent Skills in a single centralized location and synchronize them to multiple AI coding tools. Users can install skills once and distribute them globally or to specific project directories across supported tools. The software provides options to browse collections, import from Git or local folders, and organize tags in bulk.",
+        "benefits": "Enables bulk management and synchronization of AI coding skills across multiple tools from one interface. Supports syncing configurations across different computers using a GitHub, GitLab, or Gitee repository.",
+        "install": "Download the appropriate installer for your operating system from the official GitHub releases page. Open the downloaded file and follow the standard setup prompts to begin using the application.",
+        "limitations": "macOS users may encounter warnings regarding unverified developers requiring reference to documentation. Specific system compatibility requirements beyond available platform binaries are unknown."
+      },
+      "fr": {
+        "title": "skills-hub Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez l'application de bureau skills-hub pour gérer et synchroniser les compétences d'agents IA. Consultez les étapes d'installation et la licence MIT.",
+        "keyword": "application de bureau skills-hub",
+        "summary": "skills-hub est une application de bureau multiplateforme conçue pour gérer les compétences d'agents en un seul endroit et les synchroniser vers plusieurs outils de codage IA. Les utilisateurs peuvent installer les compétences une seule fois et les répartir globalement ou dans des répertoires de projets pris en charge. Le logiciel permet de parcourir des collections, d'importer depuis Git ou des dossiers locaux et d'organiser les étiquettes en masse.",
+        "benefits": "Permet la gestion groupée et la synchronisation des compétences de codage IA sur plusieurs outils depuis une interface unique. Prend en charge la synchronisation des configurations entre différents ordinateurs via un dépôt GitHub, GitLab ou Gitee.",
+        "install": "Téléchargez le programme d'installation approprié pour votre système d'exploitation depuis la page officielle des versions GitHub. Ouvrez le fichier téléchargé et suivez les instructions de configuration standard pour démarrer l'application.",
+        "limitations": "Les utilisateurs de macOS peuvent rencontrer des avertissements concernant des développeurs non vérifiés nécessitant une consultation de la documentation. Les exigences spécifiques de compatibilité système au-delà des binaires fournis sont inconnues."
+      },
+      "ar": {
+        "title": "skills-hub تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل تطبيق سطح المكتب skills-hub لإدارة ومزامنة مهارات وكلاء الذكاء الاصطناعي عبر أدوات البرمجة. اطلع على خطوات التثبيت ورخصة MIT.",
+        "keyword": "تطبيق سطح المكتب skills-hub",
+        "summary": "تطبيق skills-hub هو تطبيق سطح مكتب متعدد المنصات مخصص لإدارة مهارات الوكلاء في مكان واحد ومزامنتها مع أدوات برمجة متعددة تعتمد على الذكاء الاصطناعي. يتيح للمستخدمين تثبيت المهارات مرة واحدة وتوزيعها عالمياً أو ضمن مجلدات المشاريع المدعومة. يوفر البرنامج خيارات لتصفح المجموعات، والاستيراد من مستودعات جيت أو المجلدات المحلية، وتنظيم العلامات بشكل مجمع.",
+        "benefits": "يتيح الإدارة الجماعية ومزامنة مهارات البرمجة عبر أدوات متعددة من واجهة واحدة. يدعم مزامنة الإعدادات عبر أجهزة حاسوب مختلف باستخدام مستودع جيت هاب أو جيت لب أو جيتي.",
+        "install": "قم بتنزيل المثبت المناسب لنظام تشغيلك من صفحة الإصدارات الرسمية على جيت هاب. افتح الملف المُنزّل واتبع خطوات الإعداد القياسية لبدء استخدام التطبيق.",
+        "limitations": "قد تواجه على نظام ماك أو إس تحذيرات بشأن مطورين غير موثوقين تتطلب الرجوع إلى وثائق التشغيل. متطلبات التوافق التفصيلية للنظام بخلاف الملفات الثنائية المتاحة غير معروفة."
+      }
+    }
   }
 ]
