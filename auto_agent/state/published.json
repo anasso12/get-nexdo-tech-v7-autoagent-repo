@@ -56394,5 +56394,71 @@
         "limitations": "قد تواجه على نظام ماك أو إس تحذيرات بشأن مطورين غير موثوقين تتطلب الرجوع إلى وثائق التشغيل. متطلبات التوافق التفصيلية للنظام بخلاف الملفات الثنائية المتاحة غير معروفة."
       }
     }
+  },
+  {
+    "id": "mttydev/miao",
+    "slug": "miao",
+    "name": "miao",
+    "description": "An open-source AI agent that works with you in the terminal. Your models, durable sessions, visible cost. Works with mtty for an integrated workspace.",
+    "stars": 540,
+    "last_release": "2026-12-25T12:24:07Z",
+    "last_push": "2026-12-25T13:15:11Z",
+    "license": "MIT",
+    "assets": [
+      "miao-desktop-macos-arm64.dmg",
+      "miao-desktop-macos-x64.dmg",
+      "miao-desktop-windows-x64-setup.exe"
+    ],
+    "repo_url": "https://github.com/mttydev/miao",
+    "release_url": "https://github.com/mttydev/miao/releases/tag/v0.5.46",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "cli",
+      "coding-agent",
+      "developer-tools",
+      "llm",
+      "lsp",
+      "mcp",
+      "rust",
+      "terminal",
+      "tui"
+    ],
+    "category": "Developer",
+    "score": 68.989,
+    "trends": [],
+    "selected_date": "2026-12-25",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/mttydev/miao/main/apps/harmonyos/AppScope/resources/base/media/app_icon.png",
+    "copy": {
+      "en": {
+        "title": "miao Download & Desktop Guide | NEXDO",
+        "meta_description": "Download miao, an open-source terminal AI agent with durable sessions and cost tracking. Get installation steps and system details for desktop.",
+        "keyword": "miao desktop download",
+        "summary": "miao is an open-source AI agent designed to operate inside the terminal with support for custom models, durable sessions, and visible cost telemetry. It helps users manage files, write code, and automate tasks while maintaining context efficiency and control over long-running operations. The software is built with a Rust core and offers desktop client assets alongside terminal capabilities.",
+        "benefits": "Enables users to choose and switch between multiple model providers within a single interface while tracking token usage and estimated costs per turn. Supports durable sessions and task queuing so you can add requirements or steer ongoing workflows without interrupting execution.",
+        "install": "Download the appropriate desktop installation asset directly from the official GitHub releases page. Run the installer or move the application package to your system directory as required for your macOS or Windows environment.",
+        "limitations": "Cost estimates rely on configured model rates and provider metadata, meaning your actual provider billing remains authoritative. Specific compatibility details beyond the provided executable assets are unknown."
+      },
+      "fr": {
+        "title": "Télécharger miao & Guide du Bureau | NEXDO",
+        "meta_description": "Téléchargez miao, un agent IA open-source pour terminal avec sessions persistantes et suivi des coûts. Obtenez les étapes d'installation.",
+        "keyword": "miao bureau télécharger",
+        "summary": "miao est un agent IA open-source conçu pour fonctionner dans le terminal avec la prise en charge de modèles personnalisés, de sessions persistantes et d'un suivi visible des coûts. Il aide les utilisateurs à gérer des fichiers, écrire du code et automatiser des tâches tout en maintenant l'efficacité du contexte. Le logiciel intègre un cœur en Rust et propose des applications de bureau.",
+        "benefits": "Permet de choisir et de basculer entre plusieurs fournisseurs de modèles dans une seule interface tout en affichant l'utilisation des jetons et les coûts estimés. Prend en charge les sessions durables et la mise en file d'attente des tâches pour ajuster les flux de travail en cours.",
+        "install": "Téléchargez le fichier d'installation de bureau approprié directement depuis la page officielle des versions sur GitHub. Exécutez le programme d'installation ou déplacez le paquet de l'application vers le répertoire système requis pour votre environnement macOS ou Windows.",
+        "limitations": "Les estimations de coûts dépendent des tarifs configurés et des métadonnées du fournisseur, ce qui signifie que la facturation réelle de votre fournisseur fait foi. Les détails complets de compatibilité au-delà des fichiers fournis sont inconnus."
+      },
+      "ar": {
+        "title": "تنزيل miao ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل miao، وهو وكيل ذكاء اصطناعي مفتوح المصدر للطرفية مع جلسات متينة وتتبع التكاليف. احصل على خطوات التثبيت لسطح المكتب.",
+        "keyword": "تنزيل miao لسطح المكتب",
+        "summary": "برنامج miao هو وكيل ذكاء اصطناعي مفتوح المصدر يعمل معك في الطرفية مع دعم للنماذج المخصصة، والجلسات المتينة، وتقديرات التكلفة المرئية. يساعد المستخدمين على إدارة الملفات، وكتابة الكود، وأتمتة المهام مع الحفاظ على كفاءة السياق. تم بناء البرنامج بنواة Rust ويوفر حزم عملاء لسطح المكتب بجانب ميزات الطرفية.",
+        "benefits": "يُمكّن المستخدمين من اختيار وتبديل مزودي النماذج ضمن واجهة واحدة مع تتبع استخدام الرموز والتكاليف المقدرة لكل دور. يدعم الجلسات الدائمة ووضع المهام في طابور لتعديل سير العمل المستمر دون مقاطعة التنفيذ.",
+        "install": "قم بتنزيل ملف تثبيت سطح المكتب المناسب مباشرة من صفحة الإصدارات الرسمية على GitHub. ثم قم بتشغيل المثبت أو نقل حزمة التطبيق إلى دليل النظام الخاص ببيئة macOS أو Windows.",
+        "limitations": "تعتمد تقديرات التكلفة على أسعار النماذج وبيانات المزود، مما يعني أن الفوترة الفعلية لمزود الخدمة الخاص بك تظل هي الأساس المعتمد. تفاصيل التوافق الأخرى بخلاف الأصول المتاحة غير معروفة."
+      }
+    }
   }
 ]
