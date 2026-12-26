@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 140125,
+      "stars": 140124,
       "last_release": "2026-12-23T01:47:07Z",
       "last_push": "2026-12-26T11:38:02Z",
       "license": "Apache-2.0",
@@ -116,9 +116,9 @@
       "slug": "activitywatch",
       "name": "activitywatch",
       "description": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
-      "stars": 20218,
+      "stars": 20219,
       "last_release": "2026-12-21T20:51:51Z",
-      "last_push": "2026-12-26T13:30:57Z",
+      "last_push": "2026-12-26T14:35:34Z",
       "license": "MPL-2.0",
       "assets": [
         "activitywatch-linux-x86_64-manylinux_2_28.AppImage",
@@ -195,7 +195,7 @@
       "description": "Terminal security for developers and AI agents. Intercepts homograph URLs, pipe-to-shell, ANSI injection, obfuscated payloads, data exfiltration, and malicious AI skills/configs before they execute.",
       "stars": 2805,
       "last_release": "2026-12-26T08:53:59Z",
-      "last_push": "2026-12-26T13:59:25Z",
+      "last_push": "2026-12-26T14:38:06Z",
       "license": "AGPL-3.0",
       "assets": [
         "tirith-0.5.3-1.el9.x86_64.rpm",
@@ -384,7 +384,7 @@
       "slug": "penguin-mail",
       "name": "penguin-mail",
       "description": "Mail and calendar for Linux, macOS and Windows. Gmail and IMAP accounts, Google Calendar, contacts, OpenPGP and S/MIME. GTK4 and libadwaita, written in Rust.",
-      "stars": 670,
+      "stars": 671,
       "last_release": "2026-12-24T22:40:48Z",
       "last_push": "2026-12-26T14:06:44Z",
       "license": "GPL-3.0",
@@ -419,7 +419,7 @@
         "windows-app"
       ],
       "category": "Productivity",
-      "score": 70.013,
+      "score": 70.021,
       "trends": [],
       "selected_date": "2026-12-26",
       "discovery_source": "GitHub Productivity",
@@ -631,7 +631,7 @@
       "slug": "openxplorer",
       "name": "openxplorer",
       "description": "Windows File Explorer-inspired file manager for Linux, plus its companion website. AGPL-3.0-only.",
-      "stars": 452,
+      "stars": 453,
       "last_release": "2026-12-23T21:10:44Z",
       "last_push": "2026-12-25T03:00:16Z",
       "license": "AGPL-3.0",
@@ -651,7 +651,7 @@
         "zorin-os"
       ],
       "category": "Utilities",
-      "score": 65.612,
+      "score": 65.623,
       "trends": [],
       "selected_date": "2026-12-26",
       "discovery_source": "GitHub",
@@ -994,7 +994,7 @@
       "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
       "stars": 36236,
       "last_release": "2026-11-23T06:15:27Z",
-      "last_push": "2026-12-26T12:38:19Z",
+      "last_push": "2026-12-26T14:43:21Z",
       "license": "GPL-3.0",
       "assets": [
         "kitty-0.51.1.dmg"
@@ -1016,7 +1016,7 @@
         "vt100"
       ],
       "category": "Developer",
-      "score": 55.11,
+      "score": 55.16,
       "trends": [],
       "selected_date": "2026-12-26",
       "discovery_source": "GitHub",
@@ -1027,7 +1027,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20517,
+      "stars": 20519,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-26T10:45:29Z",
       "license": "GPL-3.0",
@@ -1050,7 +1050,7 @@
         "windows-app"
       ],
       "category": "Utilities",
-      "score": 54.245,
+      "score": 54.246,
       "trends": [],
       "selected_date": "2026-12-26",
       "discovery_source": "GitHub",
@@ -1452,7 +1452,7 @@
       "slug": "rtk",
       "name": "rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 91225,
+      "stars": 91226,
       "last_release": "2026-12-16T08:26:32Z",
       "last_push": "2026-12-26T12:18:29Z",
       "license": "Apache-2.0",
@@ -1497,7 +1497,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 2012,
       "last_release": "2026-12-25T16:38:42Z",
-      "last_push": "2026-12-26T14:22:22Z",
+      "last_push": "2026-12-26T14:35:05Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.23-1.el9.aarch64.rpm",
@@ -1527,7 +1527,7 @@
         "winit"
       ],
       "category": "Creative",
-      "score": 76.794,
+      "score": 76.744,
       "trends": [],
       "selected_date": "2026-12-26",
       "discovery_source": "GitHub Productivity",
@@ -1893,13 +1893,84 @@
       "selected_date": "2026-12-26",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "zibo-chen/SubnetDesk",
+      "slug": "subnetdesk",
+      "name": "SubnetDesk",
+      "description": "LAN-only remote desktop based on RustDesk",
+      "stars": 897,
+      "last_release": "2026-11-19T05:57:37Z",
+      "last_push": "2026-12-26T14:23:17Z",
+      "license": "AGPL-3.0",
+      "assets": [
+        "subnetdesk-2.0.0-0.aarch64-suse.rpm",
+        "subnetdesk-2.0.0-0.aarch64.rpm",
+        "subnetdesk-2.0.0-0.x86_64-suse.rpm",
+        "subnetdesk-2.0.0-0.x86_64.rpm",
+        "subnetdesk-2.0.0-aarch64.AppImage",
+        "subnetdesk-2.0.0-aarch64.deb",
+        "subnetdesk-2.0.0-aarch64.dmg",
+        "subnetdesk-2.0.0-aarch64.exe"
+      ],
+      "repo_url": "https://github.com/zibo-chen/SubnetDesk",
+      "release_url": "https://github.com/zibo-chen/SubnetDesk/releases/tag/v2.0.0",
+      "topics": [
+        "flutter",
+        "homelab",
+        "lan",
+        "mdns",
+        "privacy",
+        "remote-access",
+        "remote-desktop",
+        "rust",
+        "self-hosted",
+        "vpn"
+      ],
+      "category": "Security",
+      "score": 36.584,
+      "trends": [],
+      "selected_date": "2026-12-26",
+      "discovery_source": "GitHub",
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/zibo-chen/SubnetDesk/master/res/subnetdesk-mark.png",
+      "copy": {
+        "en": {
+          "title": "SubnetDesk Download & Desktop Guide | NEXDO",
+          "meta_description": "Download SubnetDesk for local desktop remote control. Connect directly via LAN or VPN without external servers. View installation steps and requirements.",
+          "keyword": "SubnetDesk desktop download",
+          "summary": "SubnetDesk is an independently maintained RustDesk fork designed for LAN-only and VPN remote desktop connections. It allows users to discover nearby devices via mDNS or connect directly using an IP address or hostname without relying on public rendezvous or relay servers. The software features a unified interface with light and dark themes, targeted at local networks, home labs, and private enterprise setups.",
+          "benefits": "Enables direct remote desktop access within local area networks or VPNs without external cloud accounts. Supports automated local device discovery and manual connections via IPv4, IPv6, or hostnames.",
+          "install": "Visit the official GitHub releases page at https://github.com/zibo-chen/SubnetDesk/releases to acquire the appropriate installer asset for your operating system. Download the matching package file such as the AppImage, executable, or package format for your specific desktop environment.",
+          "limitations": "SubnetDesk does not include Internet rendezvous or relay services, meaning both devices must be reachable via the same LAN, routed private network, or VPN."
+        },
+        "fr": {
+          "title": "Télécharger SubnetDesk et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez SubnetDesk pour le contrôle à distance local. Connectez-vous via LAN ou VPN sans serveurs externes. Guide d'installation et détails.",
+          "keyword": "télécharger SubnetDesk bureau",
+          "summary": "SubnetDesk est une version dérivée de RustDesk conçue pour les connexions de bureau à distance sur réseau local et VPN. Elle permet aux utilisateurs de découvrir des appareils proches via mDNS ou de se connecter directement par adresse IP ou nom d'hôte, sans recourir à des serveurs de relais publics. Le logiciel propose une interface unifiée avec des thèmes clairs et sombres, adaptée aux laboratoires domestiques et réseaux privés.",
+          "benefits": "Permet un accès direct au bureau à distance sur les réseaux locaux ou VPN sans comptes cloud externes. Prend en charge la découverte automatique d'appareils locaux et les connexions manuelles par IPv4, IPv6 ou nom d'hôte.",
+          "install": "Accédez à la page officielle des versions sur GitHub à l'adresse https://github.com/zibo-chen/SubnetDesk/releases pour obtenir le fichier d'installation adapté à votre système d'exploitation. Téléchargez le paquet correspondant, tel qu'un AppImage, un exécutable ou un format de package pour votre environnement de bureau.",
+          "limitations": "SubnetDesk ne fournit pas de services de relais sur Internet, ce qui implique que les deux appareils doivent être accessibles via le même réseau local, un réseau privé routé ou un VPN."
+        },
+        "ar": {
+          "title": "تحميل برنامج SubnetDesk ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل SubnetDesk للتحكم عن بعد المحلي عبر الشبكة المحلية أو شبكة VPN بدون خوادم خارجية. اطلع على خطوات التثبيت والمتطلبات.",
+          "keyword": "تحميل برنامج SubnetDesk",
+          "summary": "برنامج SubnetDesk هو إصدار معدل من RustDesk مصمم لاتصالات سطح المكتب عن بعد عبر الشبكة المحلية وشبكات VPN فقط. يتيح للمستخدمين اكتشاف الأجهزة القريبة عبر بروتوكول mDNS أو الاتصال مباشرة باستخدام عنوان IP أو اسم مضيف دون الاعتماد على خوادم الوساطة العامة. يتميز البرنامج بواجهة موحدة مع دعم السمات الفاتحة والداكنة، وهو مناسب للاستخدام في المختبرات المنزلية والشبكات الخاصة.",
+          "benefits": "يوفر إمكانية الوصول المباشر لسطح المكتب عن بعد ضمن الشبكات المحلية أو شبكات VPN دون الحاجة لحسابات سحابة خارجية. يدعم الاكتشاف التلقائي للأجهزة المحلية والاتصالات اليدوية عبر IPv4 أو IPv6 أو أسماء المضيفين.",
+          "install": "تفضل بزيارة صفحة الإصدارات الرسمية على GitHub في الرابط https://github.com/zibo-chen/SubnetDesk/releases للحصول على ملف التثبيت المناسب لنظام التشغيل الخاص بك. قم بتنزيل ملف الحزمة المتوافق مثل AppImage أو الملف القابل للتنفيذ أو تنسيق الحزمة المخصص لبيئة سطح المكتب لديك.",
+          "limitations": "لا يوفر SubnetDesk خدمات وساطة أو إعادة توجيه عبر الإنترنت، مما يقتضي أن يكون الجهازان قابلين للوصول عبر نفس الشبكة المحلية أو شبكة خاصة موجهة أو شبكة VPN."
+        }
+      }
     }
   ],
   "published": [
     "ps5upload",
     "alto",
     "strokemouse",
-    "kander"
+    "kander",
+    "subnetdesk"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1993,11 +2064,12 @@
     "strokemouse": 1,
     "macpacker": 1,
     "0security": 1,
-    "kander": 1
+    "kander": 1,
+    "subnetdesk": 1
   },
   "target_per_category": 10,
   "available_by_category": {
-    "Security": 10,
+    "Security": 11,
     "Productivity": 10,
     "Creative": 6,
     "Utilities": 8,

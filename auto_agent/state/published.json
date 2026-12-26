@@ -56855,5 +56855,75 @@
         "limitations": "يتطلب تشغيل Kander وجود برنامج Git بالإضافة إلى وكيل مدمج واحد على الأقل أو إضافة مخصصة. تعتمد متطلبات التوافق والأداء على موارد النظام المحلية والوكلاء الخارجيين."
       }
     }
+  },
+  {
+    "id": "zibo-chen/SubnetDesk",
+    "slug": "subnetdesk",
+    "name": "SubnetDesk",
+    "description": "LAN-only remote desktop based on RustDesk",
+    "stars": 897,
+    "last_release": "2026-11-19T05:57:37Z",
+    "last_push": "2026-12-26T14:23:17Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "subnetdesk-2.0.0-0.aarch64-suse.rpm",
+      "subnetdesk-2.0.0-0.aarch64.rpm",
+      "subnetdesk-2.0.0-0.x86_64-suse.rpm",
+      "subnetdesk-2.0.0-0.x86_64.rpm",
+      "subnetdesk-2.0.0-aarch64.AppImage",
+      "subnetdesk-2.0.0-aarch64.deb",
+      "subnetdesk-2.0.0-aarch64.dmg",
+      "subnetdesk-2.0.0-aarch64.exe"
+    ],
+    "repo_url": "https://github.com/zibo-chen/SubnetDesk",
+    "release_url": "https://github.com/zibo-chen/SubnetDesk/releases/tag/v2.0.0",
+    "topics": [
+      "flutter",
+      "homelab",
+      "lan",
+      "mdns",
+      "privacy",
+      "remote-access",
+      "remote-desktop",
+      "rust",
+      "self-hosted",
+      "vpn"
+    ],
+    "category": "Security",
+    "score": 36.584,
+    "trends": [],
+    "selected_date": "2026-12-26",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/zibo-chen/SubnetDesk/master/res/subnetdesk-mark.png",
+    "copy": {
+      "en": {
+        "title": "SubnetDesk Download & Desktop Guide | NEXDO",
+        "meta_description": "Download SubnetDesk for local desktop remote control. Connect directly via LAN or VPN without external servers. View installation steps and requirements.",
+        "keyword": "SubnetDesk desktop download",
+        "summary": "SubnetDesk is an independently maintained RustDesk fork designed for LAN-only and VPN remote desktop connections. It allows users to discover nearby devices via mDNS or connect directly using an IP address or hostname without relying on public rendezvous or relay servers. The software features a unified interface with light and dark themes, targeted at local networks, home labs, and private enterprise setups.",
+        "benefits": "Enables direct remote desktop access within local area networks or VPNs without external cloud accounts. Supports automated local device discovery and manual connections via IPv4, IPv6, or hostnames.",
+        "install": "Visit the official GitHub releases page at https://github.com/zibo-chen/SubnetDesk/releases to acquire the appropriate installer asset for your operating system. Download the matching package file such as the AppImage, executable, or package format for your specific desktop environment.",
+        "limitations": "SubnetDesk does not include Internet rendezvous or relay services, meaning both devices must be reachable via the same LAN, routed private network, or VPN."
+      },
+      "fr": {
+        "title": "Télécharger SubnetDesk et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez SubnetDesk pour le contrôle à distance local. Connectez-vous via LAN ou VPN sans serveurs externes. Guide d'installation et détails.",
+        "keyword": "télécharger SubnetDesk bureau",
+        "summary": "SubnetDesk est une version dérivée de RustDesk conçue pour les connexions de bureau à distance sur réseau local et VPN. Elle permet aux utilisateurs de découvrir des appareils proches via mDNS ou de se connecter directement par adresse IP ou nom d'hôte, sans recourir à des serveurs de relais publics. Le logiciel propose une interface unifiée avec des thèmes clairs et sombres, adaptée aux laboratoires domestiques et réseaux privés.",
+        "benefits": "Permet un accès direct au bureau à distance sur les réseaux locaux ou VPN sans comptes cloud externes. Prend en charge la découverte automatique d'appareils locaux et les connexions manuelles par IPv4, IPv6 ou nom d'hôte.",
+        "install": "Accédez à la page officielle des versions sur GitHub à l'adresse https://github.com/zibo-chen/SubnetDesk/releases pour obtenir le fichier d'installation adapté à votre système d'exploitation. Téléchargez le paquet correspondant, tel qu'un AppImage, un exécutable ou un format de package pour votre environnement de bureau.",
+        "limitations": "SubnetDesk ne fournit pas de services de relais sur Internet, ce qui implique que les deux appareils doivent être accessibles via le même réseau local, un réseau privé routé ou un VPN."
+      },
+      "ar": {
+        "title": "تحميل برنامج SubnetDesk ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل SubnetDesk للتحكم عن بعد المحلي عبر الشبكة المحلية أو شبكة VPN بدون خوادم خارجية. اطلع على خطوات التثبيت والمتطلبات.",
+        "keyword": "تحميل برنامج SubnetDesk",
+        "summary": "برنامج SubnetDesk هو إصدار معدل من RustDesk مصمم لاتصالات سطح المكتب عن بعد عبر الشبكة المحلية وشبكات VPN فقط. يتيح للمستخدمين اكتشاف الأجهزة القريبة عبر بروتوكول mDNS أو الاتصال مباشرة باستخدام عنوان IP أو اسم مضيف دون الاعتماد على خوادم الوساطة العامة. يتميز البرنامج بواجهة موحدة مع دعم السمات الفاتحة والداكنة، وهو مناسب للاستخدام في المختبرات المنزلية والشبكات الخاصة.",
+        "benefits": "يوفر إمكانية الوصول المباشر لسطح المكتب عن بعد ضمن الشبكات المحلية أو شبكات VPN دون الحاجة لحسابات سحابة خارجية. يدعم الاكتشاف التلقائي للأجهزة المحلية والاتصالات اليدوية عبر IPv4 أو IPv6 أو أسماء المضيفين.",
+        "install": "تفضل بزيارة صفحة الإصدارات الرسمية على GitHub في الرابط https://github.com/zibo-chen/SubnetDesk/releases للحصول على ملف التثبيت المناسب لنظام التشغيل الخاص بك. قم بتنزيل ملف الحزمة المتوافق مثل AppImage أو الملف القابل للتنفيذ أو تنسيق الحزمة المخصص لبيئة سطح المكتب لديك.",
+        "limitations": "لا يوفر SubnetDesk خدمات وساطة أو إعادة توجيه عبر الإنترنت، مما يقتضي أن يكون الجهازان قابلين للوصول عبر نفس الشبكة المحلية أو شبكة خاصة موجهة أو شبكة VPN."
+      }
+    }
   }
 ]
