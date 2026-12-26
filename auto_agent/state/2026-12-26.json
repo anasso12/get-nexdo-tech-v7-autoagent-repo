@@ -1581,7 +1581,37 @@
       "trends": [],
       "selected_date": "2026-12-26",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/branding/undefinedlab/undefinedlab-256.png",
+      "copy": {
+        "en": {
+          "title": "ps5upload Download & Desktop Guide | NEXDO",
+          "meta_description": "Download ps5upload to manage games, apps, and homebrew on a jailbroken PS5. Stream content and handle file uploads from your desktop.",
+          "keyword": "ps5upload desktop",
+          "summary": "ps5upload is a free, open source utility designed to send games, applications, and homebrew to a jailbroken PlayStation 5. It allows users to manage console files, view game libraries with sizes and covers, and handle reliable file transfers from a computer. The software also provides streaming capabilities and remote management options across different networks.",
+          "benefits": "Enables direct file management and game transfers from a computer to a jailbroken console. Features resumable file uploads to prevent interrupted transfers from starting over.",
+          "install": "Acquire the official desktop package matching your operating system architecture directly from the verified GitHub repository releases page. Run the downloaded installer or executable according to standard platform procedures.",
+          "limitations": "Requires a jailbroken PlayStation 5 console to function. Compatibility depends on specific firmware versions supported by the utility."
+        },
+        "fr": {
+          "title": "ps5upload Guide de Téléchargement | NEXDO",
+          "meta_description": "Téléchargez ps5upload pour gérer les jeux et applications sur une PS5 jailbreakée. Transférez des fichiers et diffusez depuis votre bureau.",
+          "keyword": "ps5upload bureau",
+          "summary": "ps5upload est un utilitaire libre et open source conçu pour envoyer des jeux, des applications et du contenu homebrew vers une PlayStation 5 jailbreakée. Il permet aux utilisateurs de gérer les fichiers de la console, de visualiser les bibliothèques de jeux et d'effectuer des transferts de fichiers fiables depuis un ordinateur. Le logiciel prend également en charge la diffusion en continu et la gestion à distance.",
+          "benefits": "Permet la gestion directe des fichiers et le transfert de jeux depuis un ordinateur vers la console. Intègre des transferts de fichiers reprenant là où ils se sont arrêtés en cas d'interruption.",
+          "install": "Obtenez le paquet de bureau officiel correspondant à votre système d'exploitation directement depuis la page des versions du dépôt GitHub vérifié. Exécutez le fichier téléchargé en suivant les procédures standard de votre plateforme.",
+          "limitations": "Nécessite une console PlayStation 5 jailbreakée pour fonctionner. La compatibilité est limitée aux versions de micro-logiciels prises en charge par l'utilitaire."
+        },
+        "ar": {
+          "title": "ps5upload دليل التحميل وتطبيق سطح المكتب | NEXDO",
+          "meta_description": "قم بتحميل ps5upload لإدارة الألعاب والتطبيقات على جهاز PS5 معدل. نقل الملفات وإدارتها بسهولة من جهاز الكمبيوتر الخاص بك.",
+          "keyword": "تطبيق ps5upload سطح المكتب",
+          "summary": "أداة ps5upload هي برنامج مجاني ومفتوح المصدر مخصص لإرسال الألعاب والتطبيقات والمحتويات البرمجية إلى وحدة تحكم PlayStation 5 معدلة. تتيح للمستخدمين إدارة ملفات وحدة التحكم، وعرض مكتبات الألعاب، وإجراء عمليات نقل ملفات موثوقة من جهاز الكمبيوتر. يوفر البرنامج أيضًا ميزات البث وخيارات الإدارة عن بُعد.",
+          "benefits": "يتيح الإدارة المباشرة للملفات ونقل الألعاب من الكمبيوتر إلى وحدة التحكم المعدلة. يدعم استئناف عمليات رفع الملفات لتجنب إعادة البدء عند انقطاع الاتصال.",
+          "install": "احصل على الحزمة الرسمية لسطح المكتب المطابقة لنظام التشغيل الخاص بك مباشرة من صفحة الإصدارات في مستودع GitHub المتحقق منه. قم بتشغيل المثبت أو الملف التنفيذي الذي تم تنزيله وفقًا للإجراءات القياسية لمنصتك.",
+          "limitations": "يتطلب وجود وحدة تحكم PlayStation 5 معدلة لكي يعمل. تقتصر التوافقية على إصدارات البرامج الثابتة المدعومة من قِبل الأداة."
+        }
+      }
     },
     {
       "id": "com.hunterwittenborn.Alto",
@@ -1611,7 +1641,9 @@
       "source_readme": "Sync all of your cloud storage Alto keeps folders on your computer in sync with your cloud storage, such as Google Drive, Dropbox,\n      OneDrive, Proton Drive and more. True two-way sync. New files, edits and deletions go both ways. All your clouds in one place. Connect as many accounts as you like, across different\n        providers, and sync folders from all of them at once. Safe across several computers. Before overwriting or deleting anything, Alto checks\n        that things haven't changed since it last looked, so a change made on another computer in the\n        meantime is never lost. Shared exclusions. Skip files with .gitignore -style patterns in the\n        folder's .altoignore . It syncs too, so every computer skips the same files."
     }
   ],
-  "published": [],
+  "published": [
+    "ps5upload"
+  ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
     "tirith": "No verified app logo in publisher README or repository",
@@ -1692,7 +1724,8 @@
     "repoprompt-ce": 1,
     "wnr": 1,
     "tuxmanager": 1,
-    "mindolph": 1
+    "mindolph": 1,
+    "ps5upload": 1
   },
   "target_per_category": 10,
   "available_by_category": {
