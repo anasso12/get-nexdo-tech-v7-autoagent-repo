@@ -11380,5 +11380,445 @@
     },
     "owner_avatar": "https://avatars.githubusercontent.com/u/147392366?v=4",
     "metadata_checked": true
+  },
+  {
+    "id": "github-80041090",
+    "slug": "fossasia-visdom-80041090",
+    "name": "visdom",
+    "description": "Tool for real-time visualization, monitoring and collaborative analysis of AI/ML experiments and live data. Supports Python, PyTorch/Torch, NumPy, TensorFlow/Keras https://visdom.dev",
+    "publisher": "fossasia",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/fossasia/visdom",
+    "url": "https://github.com/fossasia/visdom",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/6295529?v=4",
+    "homepage": "https://visdom.dev",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-26",
+    "kind": "ai-tools",
+    "stars": 10369,
+    "score": 4.015778756389041,
+    "copy": {
+      "en": {
+        "title": "Visdom",
+        "meta_description": "Explore Visdom, a tool for real-time visualization and collaborative analysis of AI/ML experiments and live data streams.",
+        "summary": "Visdom is a visualization tool designed to monitor AI and machine learning experiments in real-time. It facilitates collaborative analysis of live data across various frameworks.",
+        "why": "It provides a centralized interface for tracking metrics and outputs from Python-based projects. The tool is compatible with major libraries including PyTorch, TensorFlow, and NumPy.",
+        "caution": "As a technical project hosted on GitHub, users must manage their own server environment and dependencies; ensure you review the repository documentation for specific system requirements and security configurations."
+      },
+      "fr": {
+        "title": "Visdom",
+        "meta_description": "Découvrez Visdom, un outil de visualisation en temps réel et d'analyse collaborative pour vos expériences d'IA et de ML.",
+        "summary": "Visdom est un outil de visualisation conçu pour surveiller les expériences d'intelligence artificielle et d'apprentissage automatique en temps réel. Il permet une analyse collaborative des données en direct via divers frameworks.",
+        "why": "Il offre une interface centralisée pour suivre les métriques et les résultats de projets basés sur Python. L'outil est compatible avec des bibliothèques majeures telles que PyTorch, TensorFlow et NumPy.",
+        "caution": "En tant que projet technique hébergé sur GitHub, vous devez gérer votre propre environnement serveur et vos dépendances ; consultez la documentation du dépôt pour les exigences système et les configurations de sécurité."
+      },
+      "ar": {
+        "title": "Visdom",
+        "meta_description": "اكتشف Visdom، أداة للتصور في الوقت الفعلي والتحليل التعاوني لتجارب الذكاء الاصطناعي وتعلم الآلة.",
+        "summary": "Visdom هي أداة تصور مصممة لمراقبة تجارب الذكاء الاصطناعي وتعلم الآلة في الوقت الفعلي. تسهل الأداة التحليل التعاوني للبيانات المباشرة عبر أطر عمل برمجية متنوعة.",
+        "why": "توفر واجهة مركزية لتتبع المقاييس والنتائج من المشاريع القائمة على لغة بايثون. الأداة متوافقة مع مكتبات برمجية رئيسية بما في ذلك PyTorch وTensorFlow وNumPy.",
+        "caution": "باعتباره مشروعاً تقنياً مستضافاً على GitHub، يجب على المستخدمين إدارة بيئة الخادم والتبعيات الخاصة بهم؛ يرجى مراجعة وثائق المستودع لمعرفة متطلبات النظام المحددة وتكوينات الأمان."
+      }
+    }
+  },
+  {
+    "id": "github-1471422729",
+    "slug": "alesha-pro-llm-asm-1471422729",
+    "name": "llm.asm",
+    "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+    "publisher": "alesha-pro",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/alesha-pro/llm.asm",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/68546545?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-26",
+    "kind": "ai-tools",
+    "stars": 9549,
+    "score": 3.9800033715837464,
+    "copy": {
+      "en": {
+        "title": "llm.asm",
+        "meta_description": "Explore llm.asm, a bare-metal UEFI project for running AI models using x86-64 NASM and SASS. Technical documentation for advanced hardware setups.",
+        "summary": "llm.asm is a specialized project designed to execute AI models directly on bare-metal UEFI hardware. It utilizes x86-64 NASM and SASS to interface with specific GPU hardware without a traditional operating system.",
+        "why": "This project provides a low-level approach for developers interested in bypassing standard OS overhead for AI inference. It offers a unique implementation for running large language models on specific hardware configurations.",
+        "caution": "This is a highly technical, experimental project that requires advanced knowledge of UEFI and hardware-level programming; it is not a standard application and may risk system stability if configured incorrectly."
+      },
+      "fr": {
+        "title": "llm.asm",
+        "meta_description": "Découvrez llm.asm, un projet UEFI bare-metal pour exécuter des modèles d'IA via NASM et SASS. Documentation technique pour configurations matérielles avancées.",
+        "summary": "llm.asm est un projet spécialisé conçu pour exécuter des modèles d'IA directement sur du matériel UEFI bare-metal. Il utilise NASM x86-64 et SASS pour interagir avec le matériel GPU sans système d'exploitation traditionnel.",
+        "why": "Ce projet propose une approche de bas niveau pour les développeurs souhaitant contourner les surcharges des systèmes d'exploitation standards pour l'inférence IA. Il offre une implémentation unique pour exécuter des modèles de langage sur des configurations matérielles spécifiques.",
+        "caution": "Il s'agit d'un projet expérimental très technique nécessitant des connaissances avancées en UEFI et en programmation matérielle ; ce n'est pas une application standard et une mauvaise configuration peut compromettre la stabilité du système."
+      },
+      "ar": {
+        "title": "llm.asm",
+        "meta_description": "استكشف مشروع llm.asm، وهو مشروع UEFI لتشغيل نماذج الذكاء الاصطناعي باستخدام NASM و SASS. وثائق تقنية للمستخدمين المتقدمين في التعامل مع العتاد.",
+        "summary": "مشروع llm.asm هو أداة متخصصة مصممة لتشغيل نماذج الذكاء الاصطناعي مباشرة على عتاد UEFI دون الحاجة لنظام تشغيل تقليدي. يعتمد المشروع على لغة التجميع NASM و SASS للتفاعل المباشر مع وحدات معالجة الرسومات.",
+        "why": "يوفر هذا المشروع نهجاً منخفض المستوى للمطورين المهتمين بتجاوز قيود أنظمة التشغيل القياسية عند إجراء استدلال الذكاء الاصطناعي. كما يقدم تنفيذاً فريداً لتشغيل نماذج لغوية كبيرة على إعدادات عتادية محددة.",
+        "caution": "هذا المشروع تجريبي وتقني للغاية ويتطلب معرفة متقدمة ببرمجة UEFI والتعامل مع العتاد؛ لا يعتبر تطبيقاً تقليدياً وقد يؤدي سوء الإعداد إلى عدم استقرار النظام."
+      }
+    }
+  },
+  {
+    "id": "github-1491559010",
+    "slug": "51bodila-all-uncensored-ai-1491559010",
+    "name": "all-uncensored-ai",
+    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "publisher": "51bodila",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/51bodila/all-uncensored-ai",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/360441996?v=4",
+    "homepage": "https://0xcodila.com/uncensored-ai/",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-26",
+    "kind": "ai-tools",
+    "stars": 8684,
+    "score": 3.9387698227831174,
+    "copy": {
+      "en": {
+        "title": "all-uncensored-ai",
+        "meta_description": "A command-line tool for local AI model deployment via Ollama. Manage and run uncensored language models on your own hardware with privacy in mind.",
+        "summary": "all-uncensored-ai is a command-line utility designed to automate the installation and configuration of uncensored AI models using Ollama. It functions as a local interface for managing language models directly on your computer.",
+        "why": "This tool simplifies the setup process by automatically checking system requirements and selecting appropriate models for your hardware. It allows users to maintain data privacy by keeping all AI interactions offline on their own machine.",
+        "caution": "This project requires technical proficiency with command-line interfaces and assumes prior installation of Ollama; users should verify system resource compatibility before execution."
+      },
+      "fr": {
+        "title": "all-uncensored-ai",
+        "meta_description": "Un outil en ligne de commande pour déployer des modèles d'IA locaux via Ollama. Gérez et exécutez des modèles de langage sans censure sur votre machine.",
+        "summary": "all-uncensored-ai est un utilitaire en ligne de commande conçu pour automatiser l'installation et la configuration de modèles d'IA sans censure via Ollama. Il permet de gérer des modèles de langage directement sur votre propre matériel.",
+        "why": "Cet outil facilite le déploiement en vérifiant automatiquement les prérequis système et en sélectionnant les modèles adaptés à votre configuration. Il favorise la confidentialité des données en garantissant que les interactions restent locales.",
+        "caution": "L'utilisation de ce projet nécessite des compétences techniques en ligne de commande et l'installation préalable d'Ollama ; vérifiez la compatibilité de vos ressources matérielles avant toute installation."
+      },
+      "ar": {
+        "title": "all-uncensored-ai",
+        "meta_description": "أداة سطر أوامر لنشر نماذج الذكاء الاصطناعي محلياً عبر Ollama. قم بإدارة وتشغيل نماذج لغوية غير خاضعة للرقابة على جهازك الخاص.",
+        "summary": "تعد all-uncensored-ai أداة سطر أوامر مصممة لأتمتة تثبيت وإعداد نماذج الذكاء الاصطناعي غير الخاضعة للرقابة باستخدام Ollama. تعمل الأداة كواجهة محلية لإدارة النماذج اللغوية مباشرة على جهاز الكمبيوتر الخاص بك.",
+        "why": "تعمل هذه الأداة على تبسيط عملية الإعداد من خلال التحقق التلقائي من متطلبات النظام واختيار النماذج المناسبة لجهازك. كما تتيح للمستخدمين الحفاظ على خصوصية بياناتهم من خلال إبقاء جميع تفاعلات الذكاء الاصطناعي دون اتصال بالإنترنت.",
+        "caution": "يتطلب هذا المشروع معرفة تقنية بواجهة سطر الأوامر وتثبيت مسبق لبرنامج Ollama؛ يجب على المستخدمين التحقق من توافق موارد النظام قبل البدء في التنفيذ."
+      }
+    }
+  },
+  {
+    "id": "github-1119210021",
+    "slug": "smol-machines-smolvm-1119210021",
+    "name": "smolvm",
+    "description": "An embeddable, portable, branchable virtual machine to safely run Agents locally.",
+    "publisher": "smol-machines",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/smol-machines/smolvm",
+    "url": "https://github.com/smol-machines/smolvm",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/250438231?v=4",
+    "homepage": "https://smolmachines.com",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-26",
+    "kind": "ai-tools",
+    "stars": 7491,
+    "score": 3.8745977687032,
+    "copy": {
+      "en": {
+        "title": "smolvm",
+        "meta_description": "Explore smolvm, an embeddable and portable virtual machine project designed for running AI agents locally. Review technical requirements on GitHub.",
+        "summary": "smolvm is an open-source, embeddable virtual machine project developed by smol-machines. It is designed to provide a portable and branchable environment for executing AI agents locally.",
+        "why": "This project offers a specialized architecture for developers looking to integrate local agent execution into their own software. It emphasizes portability and safety by allowing agent branching within a controlled virtual machine environment.",
+        "caution": "As this is a technical project hosted on GitHub, users must verify system requirements and dependencies manually; ensure you understand the integration process before implementation."
+      },
+      "fr": {
+        "title": "smolvm",
+        "meta_description": "Découvrez smolvm, un projet de machine virtuelle intégrable et portable pour exécuter des agents IA localement. Consultez les prérequis sur GitHub.",
+        "summary": "smolvm est un projet de machine virtuelle open-source et intégrable développé par smol-machines. Il est conçu pour offrir un environnement portable et ramifiable pour l'exécution locale d'agents d'IA.",
+        "why": "Ce projet propose une architecture spécialisée pour les développeurs souhaitant intégrer l'exécution d'agents locaux dans leurs propres logiciels. Il met l'accent sur la portabilité et la sécurité en permettant la ramification des agents dans un environnement virtuel contrôlé.",
+        "caution": "S'agissant d'un projet technique hébergé sur GitHub, les utilisateurs doivent vérifier manuellement les prérequis système et les dépendances ; assurez-vous de comprendre le processus d'intégration avant toute mise en œuvre."
+      },
+      "ar": {
+        "title": "smolvm",
+        "meta_description": "اكتشف smolvm، وهو مشروع آلة افتراضية قابلة للتضمين لتشغيل وكلاء الذكاء الاصطناعي محلياً. راجع المتطلبات التقنية عبر منصة GitHub.",
+        "summary": "يعد smolvm مشروع آلة افتراضية مفتوح المصدر وقابل للتضمين من تطوير smol-machines. تم تصميمه لتوفير بيئة محمولة وقابلة للتفرع لتشغيل وكلاء الذكاء الاصطناعي محلياً.",
+        "why": "يوفر هذا المشروع بنية تقنية متخصصة للمطورين الذين يتطلعون إلى دمج تنفيذ الوكلاء المحليين في برمجياتهم الخاصة. يركز المشروع على قابلية النقل والأمان من خلال السماح بتفرع الوكلاء داخل بيئة افتراضية محكومة.",
+        "caution": "بما أن هذا المشروع تقني ومستضاف على GitHub، يجب على المستخدمين التحقق من متطلبات النظام والتبعيات يدوياً؛ تأكد من فهم عملية الدمج التقني قبل البدء في التنفيذ."
+      }
+    }
+  },
+  {
+    "id": "github-1331882604",
+    "slug": "scenario-labs-skills-1331882604",
+    "name": "skills",
+    "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+    "publisher": "scenario-labs",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/scenario-labs/skills",
+    "url": "https://github.com/scenario-labs/skills",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/71755875?v=4",
+    "homepage": "https://www.skills.sh/scenario-labs/skills",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-26",
+    "kind": "ai-tools",
+    "stars": 6101,
+    "score": 3.785472203306388,
+    "copy": {
+      "en": {
+        "title": "skills",
+        "meta_description": "Explore the skills project by Scenario Labs, an open-source framework for integrating AI agents with 3D production pipelines and creative workflows.",
+        "summary": "skills is an open-source project hosted on GitHub that provides a framework for AI agents to interact with professional 3D and creative software. It aims to facilitate consistent asset generation across various production environments.",
+        "why": "The project offers a structured approach to connecting AI models with industry-standard tools like Blender, Maya, and Unreal Engine. It includes mechanisms for cost estimation and model selection to assist in production-ready workflows.",
+        "caution": "As a technical project hosted on GitHub, this is intended for developers and requires manual configuration; ensure you review the repository documentation for system dependencies and security implications before integration."
+      },
+      "fr": {
+        "title": "skills",
+        "meta_description": "Découvrez le projet open-source skills de Scenario Labs, conçu pour intégrer des agents IA aux flux de production 3D et aux outils créatifs professionnels.",
+        "summary": "skills est un projet open-source disponible sur GitHub qui propose une infrastructure permettant aux agents IA d'interagir avec des logiciels de création 3D. Il vise à assurer la cohérence des ressources générées au sein de pipelines de production complexes.",
+        "why": "Ce projet facilite la connexion entre les modèles d'IA et des outils standards de l'industrie tels que Blender, Maya et Unreal Engine. Il intègre des fonctionnalités pour le suivi des coûts et la sélection de modèles adaptés aux besoins de production.",
+        "caution": "En tant que projet technique hébergé sur GitHub, il est destiné aux développeurs et nécessite une configuration manuelle ; veuillez consulter la documentation du dépôt pour les dépendances système et les aspects de sécurité avant toute utilisation."
+      },
+      "ar": {
+        "title": "skills",
+        "meta_description": "استكشف مشروع skills من Scenario Labs، وهو إطار عمل مفتوح المصدر لدمج وكلاء الذكاء الاصطناعي مع سير عمل الإنتاج ثلاثي الأبعاد والأدوات الإبداعية.",
+        "summary": "يعد skills مشروعاً مفتوح المصدر متاحاً على GitHub، ويوفر إطار عمل لتمكين وكلاء الذكاء الاصطناعي من التفاعل مع برامج الإنتاج ثلاثي الأبعاد. يهدف المشروع إلى دعم اتساق الأصول المولدة عبر بيئات الإنتاج المختلفة.",
+        "why": "يوفر المشروع نهجاً منظماً لربط نماذج الذكاء الاصطناعي بأدوات الصناعة القياسية مثل Blender وMaya وUnreal Engine. كما يتضمن آليات لتقدير التكاليف واختيار النماذج المناسبة لدعم سير عمل الإنتاج.",
+        "caution": "باعتباره مشروعاً تقنياً مستضافاً على GitHub، فهو مخصص للمطورين ويتطلب إعداداً يدوياً؛ تأكد من مراجعة وثائق المستودع لمعرفة متطلبات النظام والاعتبارات الأمنية قبل البدء في الاستخدام."
+      }
+    }
+  },
+  {
+    "id": "github-629142696",
+    "slug": "h2oai-h2o-llmstudio-629142696",
+    "name": "h2o-llmstudio",
+    "description": "H2O LLM Studio - a framework and no-code GUI for fine-tuning LLMs. Documentation: https://docs.h2o.ai/h2o-llmstudio/",
+    "publisher": "h2oai",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/h2oai/h2o-llmstudio",
+    "url": "https://github.com/h2oai/h2o-llmstudio",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/1402695?v=4",
+    "homepage": "https://h2o.ai",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-26",
+    "kind": "ai-tools",
+    "stars": 5199,
+    "score": 3.716003343634799,
+    "copy": {
+      "en": {
+        "title": "h2o-llmstudio",
+        "meta_description": "Explore h2o-llmstudio, a framework and no-code GUI designed for fine-tuning large language models. Access technical documentation and project details.",
+        "summary": "h2o-llmstudio is a technical framework and graphical user interface developed by h2oai for the fine-tuning of large language models. It is hosted as an open-source project on GitHub for developers and researchers.",
+        "why": "It provides a structured environment to customize LLMs without requiring extensive manual coding. The tool includes documentation to assist users in navigating the fine-tuning process.",
+        "caution": "This is a technical project requiring specific hardware and software environments; ensure your system meets the documented requirements before attempting installation."
+      },
+      "fr": {
+        "title": "h2o-llmstudio",
+        "meta_description": "Découvrez h2o-llmstudio, un framework et une interface graphique sans code pour le réglage fin de modèles de langage. Accédez à la documentation technique.",
+        "summary": "h2o-llmstudio est un framework technique et une interface graphique développés par h2oai pour le réglage fin de grands modèles de langage. Ce projet est disponible en open-source sur GitHub pour les développeurs et chercheurs.",
+        "why": "Il offre un environnement structuré pour personnaliser des modèles de langage sans nécessiter de codage manuel intensif. L'outil inclut une documentation pour guider les utilisateurs dans le processus de réglage.",
+        "caution": "Il s'agit d'un projet technique nécessitant des configurations matérielles et logicielles spécifiques ; vérifiez la compatibilité de votre système avant toute installation."
+      },
+      "ar": {
+        "title": "h2o-llmstudio",
+        "meta_description": "استكشف h2o-llmstudio، وهو إطار عمل وواجهة رسومية بدون برمجة لضبط نماذج اللغات الكبيرة. اطلع على الوثائق التقنية وتفاصيل المشروع.",
+        "summary": "يعد h2o-llmstudio إطار عمل تقني وواجهة رسومية طورتها شركة h2oai لضبط نماذج اللغات الكبيرة. المشروع متاح كمصدر مفتوح على منصة GitHub للمطورين والباحثين.",
+        "why": "يوفر بيئة منظمة لتخصيص نماذج اللغات دون الحاجة إلى برمجة يدوية مكثفة. تتضمن الأداة وثائق تقنية لمساعدة المستخدمين في عملية الضبط.",
+        "caution": "هذا المشروع تقني ويتطلب بيئات برمجية ومعدات محددة؛ تأكد من توافق نظامك مع المتطلبات الموثقة قبل البدء في عملية التثبيت."
+      }
+    }
+  },
+  {
+    "id": "github-407645904",
+    "slug": "bostrot-wslmanager-407645904",
+    "name": "wslmanager",
+    "description": "GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.",
+    "publisher": "bostrot",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/bostrot/wslmanager",
+    "url": "https://github.com/bostrot/wslmanager",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/7342321?v=4",
+    "homepage": "https://wslmanager.com",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-26",
+    "kind": "ai-tools",
+    "stars": 4112,
+    "score": 3.614158709509175,
+    "copy": {
+      "en": {
+        "title": "WSLManager",
+        "meta_description": "Manage Windows Subsystem for Linux distributions and virtual machines with this GUI tool featuring integrated AI assistance and remote SSH capabilities.",
+        "summary": "WSLManager provides a graphical interface for managing Windows Subsystem for Linux distributions and native virtual machines on macOS. It simplifies configuration, backup, and migration tasks that typically require command-line interface interaction.",
+        "why": "The tool includes an AI assistant and an MCP server designed to support agent-based workflows. It also facilitates remote management of WSL instances over SSH connections.",
+        "caution": "As an open-source project hosted on GitHub, users should verify system requirements and dependencies before installation, as it may require specific Windows or macOS configurations."
+      },
+      "fr": {
+        "title": "WSLManager",
+        "meta_description": "Gérez vos distributions WSL et machines virtuelles via une interface graphique incluant une assistance IA et des fonctions SSH à distance.",
+        "summary": "WSLManager offre une interface graphique pour la gestion des distributions Windows Subsystem for Linux et des machines virtuelles natives sur macOS. Il simplifie les opérations de configuration, de sauvegarde et de transfert qui nécessitent habituellement l'utilisation de la ligne de commande.",
+        "why": "L'outil intègre un assistant IA et un serveur MCP pour faciliter les flux de travail basés sur des agents. Il permet également la gestion à distance des instances WSL via des connexions SSH.",
+        "caution": "En tant que projet open-source hébergé sur GitHub, il est conseillé de vérifier les prérequis système et les dépendances avant l'installation, car l'outil peut nécessiter des configurations spécifiques sur Windows ou macOS."
+      },
+      "ar": {
+        "title": "WSLManager",
+        "meta_description": "أداة واجهة رسومية لإدارة توزيعات WSL والأجهزة الافتراضية مع دعم المساعد الذكي والاتصال عن بُعد عبر SSH.",
+        "summary": "يوفر WSLManager واجهة رسومية لإدارة توزيعات نظام ويندوز الفرعي لنظام لينكس والأجهزة الافتراضية على نظام ماك. تعمل الأداة على تبسيط مهام التكوين والنسخ الاحتياطي والنقل التي تتطلب عادةً استخدام سطر الأوامر.",
+        "why": "تتضمن الأداة مساعداً ذكياً وخادم MCP لدعم سير العمل المعتمد على الوكلاء. كما تتيح إمكانية إدارة توزيعات WSL عن بُعد عبر اتصالات SSH.",
+        "caution": "باعتباره مشروعاً مفتوح المصدر على GitHub، يجب على المستخدمين التحقق من متطلبات النظام والاعتمادات قبل التثبيت، حيث قد يتطلب البرنامج إعدادات محددة على نظامي ويندوز أو ماك."
+      }
+    }
+  },
+  {
+    "id": "github-1152166697",
+    "slug": "matt1398-claude-devtools-1152166697",
+    "name": "claude-devtools",
+    "description": "The missing DevTools for Claude Code — inspect session logs, tool calls, token usage, subagents, and context window in a visual UI. Free, open source.",
+    "publisher": "matt1398",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/matt1398/claude-devtools",
+    "url": "https://github.com/matt1398/claude-devtools",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/113107082?v=4",
+    "homepage": "https://claude-dev.tools",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-26",
+    "kind": "ai-tools",
+    "stars": 4104,
+    "score": 3.6133131614554594,
+    "copy": {
+      "en": {
+        "title": "claude-devtools",
+        "meta_description": "Explore claude-devtools, an open-source utility for inspecting Claude Code session logs, tool calls, and token usage through a visual interface.",
+        "summary": "claude-devtools is an open-source project designed to provide a visual interface for monitoring Claude Code operations. It allows users to inspect session logs, tool calls, and context window data directly.",
+        "why": "This tool offers visibility into subagent activity and token consumption during development sessions. It serves as a utility for developers who require a structured view of their Claude Code interactions.",
+        "caution": "As an open-source project hosted on GitHub, users must verify system requirements and dependencies before installation. Ensure you review the source code for security implications regarding your API data."
+      },
+      "fr": {
+        "title": "claude-devtools",
+        "meta_description": "Découvrez claude-devtools, un utilitaire open-source pour inspecter les journaux de session, les appels d'outils et l'usage des jetons de Claude Code.",
+        "summary": "claude-devtools est un projet open-source conçu pour offrir une interface visuelle permettant de surveiller les opérations de Claude Code. Il permet aux utilisateurs d'inspecter les journaux de session, les appels d'outils et les données de la fenêtre de contexte.",
+        "why": "Cet outil offre une visibilité sur l'activité des sous-agents et la consommation de jetons lors des sessions de développement. Il constitue une aide pour les développeurs ayant besoin d'une vue structurée de leurs interactions avec Claude Code.",
+        "caution": "En tant que projet open-source hébergé sur GitHub, vérifiez les prérequis système et les dépendances avant l'installation. Examinez le code source pour comprendre les implications de sécurité liées à vos données d'API."
+      },
+      "ar": {
+        "title": "claude-devtools",
+        "meta_description": "استكشف أداة claude-devtools مفتوحة المصدر لمراقبة سجلات جلسات Claude Code، واستدعاءات الأدوات، واستهلاك الرموز عبر واجهة مرئية.",
+        "summary": "تعد claude-devtools مشروعاً مفتوح المصدر مصمماً لتوفير واجهة مرئية لمراقبة عمليات Claude Code. تتيح الأداة للمستخدمين فحص سجلات الجلسات واستدعاءات الأدوات وبيانات نافذة السياق.",
+        "why": "توفر هذه الأداة رؤية واضحة لنشاط الوكلاء الفرعيين واستهلاك الرموز أثناء جلسات التطوير. إنها بمثابة وسيلة مساعدة للمطورين الذين يحتاجون إلى عرض منظم لتفاعلاتهم مع Claude Code.",
+        "caution": "بما أن هذا المشروع مفتوح المصدر ومستضاف على GitHub، يجب التحقق من متطلبات النظام والتبعيات قبل التثبيت. تأكد من مراجعة الكود المصدري لفهم الآثار الأمنية المتعلقة ببيانات واجهة برمجة التطبيقات الخاصة بك."
+      }
+    }
+  },
+  {
+    "id": "github-1267314128",
+    "slug": "tutti-os-tutti-1267314128",
+    "name": "tutti",
+    "description": "Where people and agents build in tune.",
+    "publisher": "tutti-os",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/tutti-os/tutti",
+    "url": "https://github.com/tutti-os/tutti",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/286539603?v=4",
+    "homepage": "https://tutti.sh/",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-26",
+    "kind": "ai-tools",
+    "stars": 4008,
+    "score": 3.6030360562505215,
+    "copy": {
+      "en": {
+        "title": "tutti",
+        "meta_description": "Explore tutti, an open-source project hosted on GitHub focused on collaborative development between humans and AI agents.",
+        "summary": "tutti is an open-source project designed to facilitate collaborative workflows between human users and AI agents. It is currently hosted on GitHub as a development repository.",
+        "why": "The project provides a framework for integrating AI agents into collaborative development environments. It allows developers to inspect the codebase directly via its public repository.",
+        "caution": "As a GitHub-hosted project, tutti requires technical knowledge to deploy and manage; users should review the repository for specific system dependencies and potential security implications before execution."
+      },
+      "fr": {
+        "title": "tutti",
+        "meta_description": "Découvrez tutti, un projet open-source sur GitHub axé sur la collaboration entre les humains et les agents d'IA.",
+        "summary": "tutti est un projet open-source conçu pour faciliter les flux de travail collaboratifs entre les utilisateurs humains et les agents d'IA. Il est actuellement hébergé sur GitHub en tant que dépôt de développement.",
+        "why": "Le projet fournit un cadre pour intégrer des agents d'IA dans des environnements de développement collaboratifs. Il permet aux développeurs d'examiner le code source directement via son dépôt public.",
+        "caution": "En tant que projet hébergé sur GitHub, tutti nécessite des connaissances techniques pour le déploiement ; les utilisateurs doivent consulter le dépôt pour connaître les dépendances système et les implications de sécurité avant toute exécution."
+      },
+      "ar": {
+        "title": "tutti",
+        "meta_description": "استكشف مشروع tutti، وهو مشروع مفتوح المصدر على GitHub يركز على التعاون بين البشر ووكلاء الذكاء الاصطناعي.",
+        "summary": "يعد tutti مشروعاً مفتوح المصدر مصمماً لتسهيل سير العمل التعاوني بين المستخدمين البشريين ووكلاء الذكاء الاصطناعي. المشروع متاح حالياً كمستودع تطوير على منصة GitHub.",
+        "why": "يوفر المشروع إطار عمل لدمج وكلاء الذكاء الاصطناعي في بيئات التطوير التعاونية. كما يتيح للمطورين فحص الكود المصدري مباشرة عبر المستودع العام الخاص به.",
+        "caution": "باعتباره مشروعاً مستضافاً على GitHub، يتطلب tutti معرفة تقنية للنشر والإدارة؛ يجب على المستخدمين مراجعة المستودع لمعرفة متطلبات النظام المحددة والآثار الأمنية المحتملة قبل التشغيل."
+      }
+    }
+  },
+  {
+    "id": "github-1208430144",
+    "slug": "mouseww-anything-analyzer-1208430144",
+    "name": "anything-analyzer",
+    "description": "全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE   |  All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI analysis & MCP server for agent integration",
+    "publisher": "Mouseww",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/Mouseww/anything-analyzer",
+    "url": "https://github.com/Mouseww/anything-analyzer",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/28473201?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-26",
+    "kind": "ai-tools",
+    "stars": 4004,
+    "score": 3.6026025204202563,
+    "copy": {
+      "en": {
+        "title": "anything-analyzer",
+        "meta_description": "A technical protocol analysis toolkit featuring browser capture, MITM proxy, and AI integration for developers and security researchers.",
+        "summary": "anything-analyzer is a technical toolkit designed for protocol analysis, featuring browser capture, MITM proxy capabilities, and fingerprint spoofing. It provides an interface for AI integration via an MCP server to assist with data analysis.",
+        "why": "The tool offers a centralized environment for intercepting and inspecting network traffic directly from the browser. It supports integration with AI agents and IDEs, which may assist in automating complex protocol debugging tasks.",
+        "caution": "This is a technical project requiring manual setup; ensure you understand the security implications of MITM proxies and verify compatibility with your local development environment before use."
+      },
+      "fr": {
+        "title": "anything-analyzer",
+        "meta_description": "Un outil d'analyse de protocoles incluant capture de navigateur, proxy MITM et intégration IA pour les développeurs.",
+        "summary": "anything-analyzer est une boîte à outils technique conçue pour l'analyse de protocoles, intégrant la capture de navigateur, un proxy MITM et le masquage d'empreinte numérique. Il permet une connexion via un serveur MCP pour faciliter l'analyse assistée par IA.",
+        "why": "Cet outil centralise l'interception et l'inspection du trafic réseau directement depuis le navigateur. Il permet une intégration avec des agents IA et des IDE, facilitant ainsi le débogage de protocoles complexes.",
+        "caution": "Il s'agit d'un projet technique nécessitant une configuration manuelle ; assurez-vous de comprendre les risques liés aux proxys MITM et vérifiez la compatibilité avec votre environnement de développement local."
+      },
+      "ar": {
+        "title": "anything-analyzer",
+        "meta_description": "أداة تقنية لتحليل البروتوكولات تتضمن التقاط المتصفح ووكيل MITM وتكامل الذكاء الاصطناعي للمطورين.",
+        "summary": "تعد anything-analyzer مجموعة أدوات تقنية مصممة لتحليل البروتوكولات، وتتميز بقدرات التقاط المتصفح ووكيل MITM وانتحال البصمات. توفر الأداة واجهة لتكامل الذكاء الاصطناعي عبر خادم MCP للمساعدة في تحليل البيانات.",
+        "why": "توفر الأداة بيئة مركزية لاعتراض وفحص حركة مرور الشبكة مباشرة من المتصفح. كما تدعم التكامل مع وكلاء الذكاء الاصطناعي وبيئات التطوير، مما قد يساعد في أتمتة مهام تصحيح أخطاء البروتوكول المعقدة.",
+        "caution": "هذا المشروع تقني ويتطلب إعداداً يدوياً؛ تأكد من فهم الآثار الأمنية لاستخدام وكلاء MITM وتحقق من التوافق مع بيئة التطوير المحلية الخاصة بك قبل الاستخدام."
+      }
+    }
   }
 ]
