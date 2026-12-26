@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 140125,
+      "stars": 140124,
       "last_release": "2026-12-23T01:47:07Z",
       "last_push": "2026-12-26T11:38:02Z",
       "license": "Apache-2.0",
@@ -195,7 +195,7 @@
       "description": "Terminal security for developers and AI agents. Intercepts homograph URLs, pipe-to-shell, ANSI injection, obfuscated payloads, data exfiltration, and malicious AI skills/configs before they execute.",
       "stars": 2805,
       "last_release": "2026-12-26T08:53:59Z",
-      "last_push": "2026-12-26T13:37:20Z",
+      "last_push": "2026-12-26T13:59:25Z",
       "license": "AGPL-3.0",
       "assets": [
         "tirith-0.5.3-1.el9.x86_64.rpm",
@@ -355,7 +355,7 @@
       "slug": "nomo",
       "name": "nomo",
       "description": "Nomo 是新一代高性能 Markdown 编辑器，免费、开源。我们用 Rust 重写了 Markdown 排版与渲染引擎，为习惯 Typora 的写作者带来熟悉的所见即所得体验，也让长文更快呈现在眼前。Nomo is a free, open-source, high-performance Markdown editor. Rewritten in Rust, our Markdown layout and rendering engine delivers a familiar WYSIWYG experience for Typora users and faster rendering for long documents.",
-      "stars": 592,
+      "stars": 593,
       "last_release": "2026-12-25T10:28:28Z",
       "last_push": "2026-12-26T13:29:32Z",
       "license": "AGPL-3.0",
@@ -373,7 +373,7 @@
         "wysiwyg"
       ],
       "category": "Creative",
-      "score": 69.668,
+      "score": 69.677,
       "trends": [],
       "selected_date": "2026-12-26",
       "discovery_source": "GitHub",
@@ -386,7 +386,7 @@
       "description": "Mail and calendar for Linux, macOS and Windows. Gmail and IMAP accounts, Google Calendar, contacts, OpenPGP and S/MIME. GTK4 and libadwaita, written in Rust.",
       "stars": 670,
       "last_release": "2026-12-24T22:40:48Z",
-      "last_push": "2026-12-26T13:28:27Z",
+      "last_push": "2026-12-26T14:06:44Z",
       "license": "GPL-3.0",
       "assets": [
         "penguin-mail-1.1.4-1.aarch64.rpm",
@@ -419,7 +419,7 @@
         "windows-app"
       ],
       "category": "Productivity",
-      "score": 70.163,
+      "score": 70.013,
       "trends": [],
       "selected_date": "2026-12-26",
       "discovery_source": "GitHub Productivity",
@@ -695,7 +695,7 @@
       "description": "Claude Code multi-account manager, usage monitor (CLI, TUI & cross-account delegation via MCP)",
       "stars": 371,
       "last_release": "2026-12-22T05:28:59Z",
-      "last_push": "2026-12-26T13:27:01Z",
+      "last_push": "2026-12-26T14:04:52Z",
       "license": "MIT",
       "assets": [
         "clauth-windows-x86_64.exe"
@@ -721,7 +721,7 @@
         "vibecoded"
       ],
       "category": "Developer",
-      "score": 63.482,
+      "score": 63.582,
       "trends": [],
       "selected_date": "2026-12-26",
       "discovery_source": "GitHub",
@@ -1497,7 +1497,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 2012,
       "last_release": "2026-12-25T16:38:42Z",
-      "last_push": "2026-12-26T13:52:12Z",
+      "last_push": "2026-12-26T13:55:26Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.23-1.el9.aarch64.rpm",
@@ -1748,7 +1748,7 @@
       "slug": "macpacker",
       "name": "MacPacker",
       "description": "Archive manager and 7zip replacement for macOS. Preview (nested) archives without extracting them. Extract single files.",
-      "stars": 1792,
+      "stars": 1793,
       "last_release": "2026-12-10T14:43:24Z",
       "last_push": "2026-12-26T12:48:23Z",
       "license": "GPL-3.0",
@@ -1780,7 +1780,115 @@
         "zip"
       ],
       "category": "Developer",
-      "score": 59.54,
+      "score": 59.543,
+      "trends": [],
+      "selected_date": "2026-12-26",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
+    },
+    {
+      "id": "dualface/kander",
+      "slug": "kander",
+      "name": "kander",
+      "description": "A kanban board for coordinating multiple AI coding agents, with isolated git worktrees and independent reviewer agents.",
+      "stars": 364,
+      "last_release": "2026-12-26T13:49:27Z",
+      "last_push": "2026-12-26T14:06:40Z",
+      "license": "MIT",
+      "assets": [
+        "kander_2.0.0.0.msixbundle"
+      ],
+      "repo_url": "https://github.com/dualface/kander",
+      "release_url": "https://github.com/dualface/kander/releases/tag/v2.0.0",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "git-worktree",
+        "go",
+        "kanban",
+        "multi-agent",
+        "tui"
+      ],
+      "category": "Developer",
+      "score": 66.983,
+      "trends": [],
+      "selected_date": "2026-12-26",
+      "discovery_source": "GitHub",
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/dualface/kander/main/docs/images/kander-icon.svg",
+      "copy": {
+        "en": {
+          "title": "Kander Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Kander, a Kanban board for coordinating multiple AI coding agents with isolated git worktrees. Check install steps, license, and limitations.",
+          "keyword": "Kander download",
+          "summary": "Kander is a Kanban board designed to coordinate multiple AI coding agents using isolated git worktrees and independent reviewer agents. It features four-tier routing, conflict-aware scheduling, and both terminal and local browser user interfaces. The software operates under an MIT license and includes SQLite event logging alongside GitHub integration.",
+          "benefits": "Provides physical isolation between execution and review phases to help catch semantic bugs. Enables safe parallel execution using static Git overlap analysis and declarative agent plugins.",
+          "install": "Windows users can install Kander using WinGet with the command winget install Dualface.Kander or download the appropriate ZIP archive directly from the official GitHub releases page. After downloading or installing via the package manager, launch the executable to complete any initial setup steps.",
+          "limitations": "Running Kander requires Git and at least one built-in or custom agent plugin to function. Device compatibility and performance benchmarks depend on local system resources and configured external AI agents."
+        },
+        "fr": {
+          "title": "Kander Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez Kander, un tableau Kanban pour coordonner des agents de codage IA avec des worktrees Git isolés. Consultez les étapes et limites.",
+          "keyword": "Kander télécharger",
+          "summary": "Kander est un tableau Kanban destiné à coordonner plusieurs agents de codage IA en s'appuyant sur des worktrees Git isolés et des agents de révision indépendants. Il intègre un routage à quatre niveaux, une planification sensible aux conflits et des interfaces utilisateur en terminal ou navigateur local. Distribué sous licence MIT, l'outil propose un suivi d'événements SQLite et une intégration GitHub.",
+          "benefits": "Isole physiquement l'exécution et la révision pour identifier les bogues sémantiques. Permet une exécution parallèle sécurisée via une analyse statique des chevauchements Git.",
+          "install": "Les utilisateurs Windows peuvent installer Kander via WinGet avec la commande winget install Dualface.Kander ou récupérer l'archive ZIP depuis la page officielle des versions GitHub. Lancez ensuite l'exécutable pour achever la configuration initiale.",
+          "limitations": "L'utilisation de Kander nécessite Git ainsi qu'au moins un agent intégré ou un plugin personnalisé pris en charge. Les performances dépendent des ressources système locales et des agents IA externes configurés."
+        },
+        "ar": {
+          "title": "تحميل برنامج Kander ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل Kander، لوحة كانبان لتنسيق وكلاء ترميز الذكاء الاصطناعي مع مساحات عمل Git المعزولة. اطلع على خطوات التثبيت والقيود.",
+          "keyword": "تحميل Kander",
+          "summary": "برنامج Kander هو لوحة كانبان مخصصة لتنسيق وكلاء ترميز متعددين يعملون بالذكاء الاصطناعي باستخدام مساحات عمل Git معزولة ومراجعين مستقلين. يشتمل على توجيه رباعي المستويات، وجدولة واعية بالتعارضات، واجهات مستخدم عبر الطرفية أو المتصفح المحلي. يتوفر البرنامج برخصة MIT ويتضمن سجلات أحداث SQLite مع إمكانية التكامل مع GitHub.",
+          "benefits": "يوفر عزلاً مادياً بين مرحلتي التنفيذ والمراجعة للمساعدة في اكتشاف الأخطاء الدلالية. يتيح تنفيذاً متوازياً آمناً باستخدام تحليل تداخل Git الثابت.",
+          "install": "يمكن لمستخدمي نظام ويندوز تثبيت Kander باستخدام أداة WinGet عبر تنفيذ أمر التثبيت المخصص أو تنزيل الأرشيف المضغوط مباشرة من صفحة الإصدارات الرسمية على GitHub. بعد اكتمال التنزيل أو التثبيت، قم بتشغيل الملف التنفيذي لبء الاستخدام.",
+          "limitations": "يتطلب تشغيل Kander وجود برنامج Git بالإضافة إلى وكيل مدمج واحد على الأقل أو إضافة مخصصة. تعتمد متطلبات التوافق والأداء على موارد النظام المحلية والوكلاء الخارجيين."
+        }
+      }
+    },
+    {
+      "id": "0sec-labs/0security",
+      "slug": "0security",
+      "name": "0security",
+      "description": "The open-source framework to test, improve and secure code, AI applications and agents.",
+      "stars": 2055,
+      "last_release": "2026-12-09T01:38:51Z",
+      "last_push": "2026-12-26T13:09:04Z",
+      "license": "Apache-2.0",
+      "assets": [
+        "0-windows-x64.exe",
+        "0security-windows-x64.exe",
+        "foxguard-windows-x64.exe"
+      ],
+      "repo_url": "https://github.com/0sec-labs/0security",
+      "release_url": "https://github.com/0sec-labs/0security/releases/tag/v0.49.0",
+      "topics": [
+        "agent-security",
+        "ai-agents",
+        "ai-security",
+        "ai-testing",
+        "application-security",
+        "binary-analysis",
+        "code-review",
+        "developer-tools",
+        "llm-evaluation",
+        "llm-security",
+        "llm-testing",
+        "mcp",
+        "penetration-testing",
+        "prompt-injection",
+        "prompt-optimization",
+        "regression-testing",
+        "sbom",
+        "security-research",
+        "vulnerability-detection",
+        "vulnerability-scanner"
+      ],
+      "category": "Security",
+      "score": 56.054,
       "trends": [],
       "selected_date": "2026-12-26",
       "discovery_source": "GitHub",
@@ -1790,7 +1898,8 @@
   "published": [
     "ps5upload",
     "alto",
-    "strokemouse"
+    "strokemouse",
+    "kander"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1834,7 +1943,8 @@
     "mindolph": "No verified app logo in publisher README or repository",
     "rtk": "No verified app logo in publisher README or repository",
     "neomacs": "No verified app logo in publisher README or repository",
-    "macpacker": "No verified app logo in publisher README or repository"
+    "macpacker": "No verified app logo in publisher README or repository",
+    "0security": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -1881,14 +1991,16 @@
     "neomacs": 1,
     "alto": 1,
     "strokemouse": 1,
-    "macpacker": 1
+    "macpacker": 1,
+    "0security": 1,
+    "kander": 1
   },
   "target_per_category": 10,
   "available_by_category": {
-    "Security": 9,
+    "Security": 10,
     "Productivity": 10,
     "Creative": 6,
     "Utilities": 8,
-    "Developer": 12
+    "Developer": 13
   }
 }
