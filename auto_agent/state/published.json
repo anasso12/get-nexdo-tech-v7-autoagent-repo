@@ -56925,5 +56925,81 @@
         "limitations": "لا يوفر SubnetDesk خدمات وساطة أو إعادة توجيه عبر الإنترنت، مما يقتضي أن يكون الجهازان قابلين للوصول عبر نفس الشبكة المحلية أو شبكة خاصة موجهة أو شبكة VPN."
       }
     }
+  },
+  {
+    "id": "nano-muse/nanoMuse",
+    "slug": "nanomuse",
+    "name": "nanoMuse",
+    "description": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; your phone's screen and your computer as its hands.",
+    "stars": 5008,
+    "last_release": "2026-12-23T09:54:01Z",
+    "last_push": "2026-12-26T16:22:29Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "nanoMuse-Desktop-1.0.12-linux-arm64.deb",
+      "nanoMuse-Desktop-1.0.12-linux-x64.AppImage",
+      "nanoMuse-Desktop-1.0.12-linux-x64.deb",
+      "nanoMuse-Desktop-1.0.12-mac-arm64.dmg",
+      "nanoMuse-Desktop-1.0.12-mac-x64.dmg",
+      "nanoMuse-Desktop-1.0.12-win-x64.exe"
+    ],
+    "repo_url": "https://github.com/nano-muse/nanoMuse",
+    "release_url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.12",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "android",
+      "computer-use",
+      "cross-device",
+      "desktop-app",
+      "gui-agent",
+      "ios",
+      "linux",
+      "llm",
+      "mcp",
+      "meta-muse",
+      "mobile-agent",
+      "muse",
+      "nanomuse",
+      "openminis",
+      "openmuse",
+      "personal-agent"
+    ],
+    "category": "Utilities",
+    "score": 79.296,
+    "trends": [],
+    "selected_date": "2026-12-26",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/nano-muse/nanoMuse/main/assets/brand/nanomuse-cover.png",
+    "copy": {
+      "en": {
+        "title": "nanoMuse Download & Desktop Guide | NEXDO",
+        "meta_description": "Download nanoMuse, an open-source personal agent software operating across desktop platforms under the GPL-3.0 license.",
+        "keyword": "nanoMuse desktop guide",
+        "summary": "nanoMuse is an open-source personal agent designed to operate across multiple devices, including desktop computers. It functions while the application is closed, maintains user memory, and prompts for confirmation before executing irreversible tasks. The software acts as an automated utility utilizing your computer environment as its interface.",
+        "benefits": "It maintains background processing capabilities even when the user interface is shut down. The agent explicitly requests authorization before performing actions that cannot be undone.",
+        "install": "Obtain the appropriate installation asset, such as the .exe or .dmg package, directly from the official GitHub release repository. Execute the downloaded file following standard operating system installation procedures.",
+        "limitations": "Platform availability depends on specific architecture builds like x64 or arm64 provided in the repository assets. The exact scope of system integration depends on user configurations and permissions."
+      },
+      "fr": {
+        "title": "Télécharger nanoMuse et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez nanoMuse, un agent personnel open-source pour ordinateurs fonctionnant sous licence GPL-3.0.",
+        "keyword": "guide bureau nanoMuse",
+        "summary": "nanoMuse est un agent personnel open-source conçu pour fonctionner sur divers appareils, y compris les ordinateurs de bureau. Il continue de fonctionner lorsque l'application est fermée, retient les préférences de l'utilisateur et demande confirmation avant toute action irréversible. Ce logiciel utilitaire utilise l'environnement informatique pour exécuter des tâches.",
+        "benefits": "Le programme maintient des capacités de traitement en arrière-plan lorsque l'application principale est fermée. L'agent demande une validation explicite avant d'exécuter des opérations irréversibles.",
+        "install": "Téléchargez le fichier d'installation correspondant à votre système, tel que l'exécutable Windows ou l'image macOS, depuis le dépôt officiel GitHub. Suivez ensuite la procédure standard d'installation de votre système d'exploitation.",
+        "limitations": "La compatibilité dépend des architectures spécifiques proposées, telles que x64 ou arm64, dans les assets du projet. L'étendue des actions automatisées est limitée par les autorisations accordées au système."
+      },
+      "ar": {
+        "title": "دليل تنزيل وتطبيق سطح المكتب nanoMuse | NEXDO",
+        "meta_description": "قم بتنزيل nanoMuse، وهو وكيل شخصي مفتوح المصدر لأجهزة سطح المكتب يعمل برخصة GPL-3.0.",
+        "keyword": "دليل سطح المكتب nanoMuse",
+        "summary": "nanoMuse هو وكيل شخصي مفتوح المصدر مصمم للعمل عبر الأجهزة المختلفة، بما في ذلك أجهزة الحواسيب المكتبية. يستمر في العمل أثناء إغلاق التطبيق، ويحتفظ بذاكرة المستخدم، ويطلب الإذن قبل تنفيذ أي إجراءات لا يمكن التراجع عنها. يعمل هذا البرنامج كأداة مساعدة تستخدم بيئة الحاسوب لتنفيذ المهام.",
+        "benefits": "يحافظ البرنامج على قدرات المعالجة في الخلفية حتى عند إغلاق واجهة التطبيق. يطلب الوكيل موافقة صريحة قبل تنفيذ أي إجراءات قد تكون غير قابلة للتراجع.",
+        "install": "قم بتنزيل ملف التثبيت المناسب لنظام التشغيل الخاص بك، مثل حزمة ويندوز أو ماك، مباشرة من مستودع الإصدارات الرسمي على جيت هب. ثم اتبع خطوات التثبيت القياسية الخاصة بنظام التشغيل.",
+        "limitations": "يعتمد توفر المنصة على بنيات المعماريات المحددة مثل x64 أو arm64 المتوفرة في ملفات الإصدار. يقتصر نطاق التكامل على الأذونات والإعدادات الممنوحة للنظام."
+      }
+    }
   }
 ]
