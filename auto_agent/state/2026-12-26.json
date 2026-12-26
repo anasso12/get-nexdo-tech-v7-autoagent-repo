@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 140124,
+      "stars": 140125,
       "last_release": "2026-12-23T01:47:07Z",
       "last_push": "2026-12-26T11:38:02Z",
       "license": "Apache-2.0",
@@ -357,7 +357,7 @@
       "description": "Nomo 是新一代高性能 Markdown 编辑器，免费、开源。我们用 Rust 重写了 Markdown 排版与渲染引擎，为习惯 Typora 的写作者带来熟悉的所见即所得体验，也让长文更快呈现在眼前。Nomo is a free, open-source, high-performance Markdown editor. Rewritten in Rust, our Markdown layout and rendering engine delivers a familiar WYSIWYG experience for Typora users and faster rendering for long documents.",
       "stars": 592,
       "last_release": "2026-12-25T10:28:28Z",
-      "last_push": "2026-12-26T06:18:03Z",
+      "last_push": "2026-12-26T13:29:32Z",
       "license": "AGPL-3.0",
       "assets": [
         "Nomo-0.8.2-1.x86_64.rpm",
@@ -384,9 +384,9 @@
       "slug": "penguin-mail",
       "name": "penguin-mail",
       "description": "Mail and calendar for Linux, macOS and Windows. Gmail and IMAP accounts, Google Calendar, contacts, OpenPGP and S/MIME. GTK4 and libadwaita, written in Rust.",
-      "stars": 669,
+      "stars": 670,
       "last_release": "2026-12-24T22:40:48Z",
-      "last_push": "2026-12-26T12:14:33Z",
+      "last_push": "2026-12-26T13:28:27Z",
       "license": "GPL-3.0",
       "assets": [
         "penguin-mail-1.1.4-1.aarch64.rpm",
@@ -419,7 +419,7 @@
         "windows-app"
       ],
       "category": "Productivity",
-      "score": 70.205,
+      "score": 70.163,
       "trends": [],
       "selected_date": "2026-12-26",
       "discovery_source": "GitHub Productivity",
@@ -480,7 +480,7 @@
       "description": "Sing-Box Launcher — desktop sing-box GUI client for Windows and macOS (Linux from source): VLESS, REALITY, XHTTP, Hysteria2, AmneziaWG, WARP, Tailscale; config wizard, subscriptions, routing rules, per-process traffic profiler",
       "stars": 758,
       "last_release": "2026-12-26T08:21:32Z",
-      "last_push": "2026-12-26T13:10:10Z",
+      "last_push": "2026-12-26T13:26:47Z",
       "license": "GPL-3.0",
       "assets": [
         "singbox-launcher-v2.5.1-win64-setup.exe"
@@ -1742,6 +1742,49 @@
           "limitations": "يتطلب منح أذونات إمكانية الوصول في نظام ماك للاستماع للأحداث العالمية وحقن الاختصارات، بالإضافة إلى أذونات الأتمتة الاختيارية."
         }
       }
+    },
+    {
+      "id": "MacPacker/MacPacker",
+      "slug": "macpacker",
+      "name": "MacPacker",
+      "description": "Archive manager and 7zip replacement for macOS. Preview (nested) archives without extracting them. Extract single files.",
+      "stars": 1792,
+      "last_release": "2026-12-10T14:43:24Z",
+      "last_push": "2026-12-26T12:48:23Z",
+      "license": "GPL-3.0",
+      "assets": [
+        "MacPacker_v1.4.0.dmg"
+      ],
+      "repo_url": "https://github.com/MacPacker/MacPacker",
+      "release_url": "https://github.com/MacPacker/MacPacker/releases/tag/v1.4.0",
+      "topics": [
+        "7z",
+        "7zip",
+        "appkit",
+        "archive",
+        "archive-manager-tools",
+        "archiver",
+        "compression",
+        "decompression",
+        "developer-tools",
+        "extractor",
+        "finder-extension",
+        "gzip",
+        "macos",
+        "macpacker",
+        "nested-archives",
+        "quick-look",
+        "rar",
+        "swiftui",
+        "tar",
+        "zip"
+      ],
+      "category": "Developer",
+      "score": 59.54,
+      "trends": [],
+      "selected_date": "2026-12-26",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -1790,7 +1833,8 @@
     "tuxmanager": "No verified app logo in publisher README or repository",
     "mindolph": "No verified app logo in publisher README or repository",
     "rtk": "No verified app logo in publisher README or repository",
-    "neomacs": "No verified app logo in publisher README or repository"
+    "neomacs": "No verified app logo in publisher README or repository",
+    "macpacker": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -1836,7 +1880,8 @@
     "rtk": 1,
     "neomacs": 1,
     "alto": 1,
-    "strokemouse": 1
+    "strokemouse": 1,
+    "macpacker": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -1844,6 +1889,6 @@
     "Productivity": 10,
     "Creative": 6,
     "Utilities": 8,
-    "Developer": 11
+    "Developer": 12
   }
 }
