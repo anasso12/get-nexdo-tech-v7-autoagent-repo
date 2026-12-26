@@ -56718,5 +56718,79 @@
         "limitations": "لم يحدد الناشر تفاصيل ترخيص الاستخدام أو الأسعار أو متطلبات التشغيل الدقيقة أو تواريخ الإصدار الأخيرة."
       }
     }
+  },
+  {
+    "id": "Licoy/StrokeMouse",
+    "slug": "strokemouse",
+    "name": "StrokeMouse",
+    "description": "macOS 鼠标/触控板手势自定义工具。按住该手势的触发键（默认右键，也可中键 / 侧键）绘制轨迹，匹配后执行快捷键、打开应用、窗口操作、媒体键、Shell / AppleScript 等 ｜ A macOS mouse gesture customization tool. Hold down the trigger key to execute shortcuts, open applications, shell/AppleScript, etc. after matching.",
+    "stars": 265,
+    "last_release": "2026-11-12T05:48:22Z",
+    "last_push": "2026-12-26T13:14:59Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "StrokeMouse-macos-arm64.dmg",
+      "StrokeMouse-macos-x86_64.dmg"
+    ],
+    "repo_url": "https://github.com/Licoy/StrokeMouse",
+    "release_url": "https://github.com/Licoy/StrokeMouse/releases/tag/v0.0.42",
+    "topics": [
+      "apple",
+      "automation",
+      "bettertouchtool",
+      "desktop-app",
+      "gesture",
+      "gesture-recognition",
+      "hammerspoon",
+      "mac-app",
+      "macos",
+      "macos-app",
+      "menu-bar",
+      "menubar",
+      "menubar-app",
+      "mouse",
+      "mouse-gestures",
+      "productivity",
+      "shortcuts",
+      "swift",
+      "swiftui",
+      "utility"
+    ],
+    "category": "Productivity",
+    "score": 29.229,
+    "trends": [],
+    "selected_date": "2026-12-26",
+    "discovery_source": "GitHub Productivity",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/Licoy/StrokeMouse/main/design/logo/stroke-mouse-app-icon.png",
+    "copy": {
+      "en": {
+        "title": "StrokeMouse Download & Desktop Guide | NEXDO",
+        "meta_description": "Download StrokeMouse for macOS to customize mouse and trackpad gestures. Run shortcuts, shell scripts, and app commands locally.",
+        "keyword": "StrokeMouse macOS",
+        "summary": "StrokeMouse is a macOS utility that lets users draw custom gestures using a mouse or trackpad to execute shortcuts, open applications, control window actions, and run Shell or AppleScript commands. The application runs locally from the menu bar and supports both global scopes and application-specific settings with JSON configuration import and export capabilities.",
+        "benefits": "Enables creation of mouse button combinations, trackpad draw modifiers, and direct single-click button mappings to streamline daily desktop workflows. Configurations can be scoped globally or restricted to individual target applications as needed.",
+        "install": "Download the appropriate architecture DMG file for Apple Silicon or Intel from the official GitHub repository releases or the official download site. Alternatively, install via Homebrew using the command brew install --cask licoy/tap/strokemouse.",
+        "limitations": "Requires granting macOS Accessibility permissions for global event listening and shortcut injection, plus optional Automation permissions for AppleScript control."
+      },
+      "fr": {
+        "title": "StrokeMouse Télécharger et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez StrokeMouse pour macOS afin de personnaliser les gestes de la souris et du trackpad. Exécutez des raccourcis et des scripts localement.",
+        "keyword": "StrokeMouse macOS",
+        "summary": "StrokeMouse est un utilitaire pour macOS qui permet aux utilisateurs de dessiner des gestes personnalisés à l'aide d'une souris ou d'un trackpad pour exécuter des raccourcis, ouvrir des applications, contrôler des fenêtres et lancer des scripts Shell ou AppleScript. L'application s'exécute localement depuis la barre des menus et prend en charge des portées globales ou des paramètres spécifiques aux applications avec des fonctions d'importation et d'exportation JSON.",
+        "benefits": "Permet la création de combinaisons de boutons de souris, de modificateurs de dessin sur trackpad et de mappages de clics directs pour simplifier les flux de travail quotidiens. Les configurations peuvent être appliquées globalement ou restreintes à des applications cibles individuelles.",
+        "install": "Téléchargez le fichier DMG adapté à votre architecture pour Apple Silicon ou Intel depuis les versions officielles du dépôt GitHub ou le site de téléchargement. Vous pouvez également l'installer via Homebrew en utilisant la commande brew install --cask licoy/tap/strokemouse.",
+        "limitations": "Nécessite l'octroi de permissions d'accessibilité macOS pour l'écoute globale des événements et l'injection de raccourcis, ainsi que des autorisations d'automatisation optionnelles."
+      },
+      "ar": {
+        "title": "تحميل برنامج StrokeMouse ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل StrokeMouse لنظام ماك لتخصيص إيماءات الماوس ولوحة اللمس. تنفيذ الاختصارات والأوامر محلياً.",
+        "keyword": "StrokeMouse ماك",
+        "summary": "تطبيق StrokeMouse هو أداة لنظام ماك تتيح للمستخدمين رسم إيماءات مخصصة باستخدام الفأرة أو لوحة اللمس لتنفيذ الاختصارات، فتح التطبيقات، التحكم في النوافذ، وتشغيل أوامر Shell أو AppleScript. يعمل التطبيق محلياً من شريط القوائم ويدعم النطاقات العامة أو الإعدادات الخاصة بالتطبيقات مع إمكانية استيراد وتصدير التكوينات بصيغة JSON.",
+        "benefits": "يمكّن من إنشاء مجموعات أزرار الماوس ومعدلات الرسم للوحة اللمس وتعيينات النقر المباشر لتبسيط سير العمل اليومي. يمكن تطبيق الإكوينات على مستوى النظام بالكامل أو تقييدها بتطبيقات محددة حسب الحاجة.",
+        "install": "قم بتنزيل ملف DMG المناسب لمعمارية جهازك لمعالجات أبل سيليكون أو إنتل من صفحة الإصدارات الرسمية لمستودع جيت هاب أو موقع التنزيل الرسمي. بدلاً من ذلك، يمكن التثبيت عبر حزم Homebrew باستخدام الأمر brew install --cask licoy/tap/strokemouse.",
+        "limitations": "يتطلب منح أذونات إمكانية الوصول في نظام ماك للاستماع للأحداث العالمية وحقن الاختصارات، بالإضافة إلى أذونات الأتمتة الاختيارية."
+      }
+    }
   }
 ]
