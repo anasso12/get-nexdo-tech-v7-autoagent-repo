@@ -695,7 +695,7 @@
       "description": "Claude Code multi-account manager, usage monitor (CLI, TUI & cross-account delegation via MCP)",
       "stars": 371,
       "last_release": "2026-12-22T05:28:59Z",
-      "last_push": "2026-12-26T14:04:52Z",
+      "last_push": "2026-12-26T14:52:09Z",
       "license": "MIT",
       "assets": [
         "clauth-windows-x86_64.exe"
@@ -1452,7 +1452,7 @@
       "slug": "rtk",
       "name": "rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 91226,
+      "stars": 91228,
       "last_release": "2026-12-16T08:26:32Z",
       "last_push": "2026-12-26T12:18:29Z",
       "license": "Apache-2.0",
@@ -1484,7 +1484,7 @@
         "token-optimization"
       ],
       "category": "Developer",
-      "score": 86.021,
+      "score": 86.022,
       "trends": [],
       "selected_date": "2026-12-26",
       "discovery_source": "GitHub Productivity",
@@ -1497,7 +1497,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 2012,
       "last_release": "2026-12-25T16:38:42Z",
-      "last_push": "2026-12-26T14:35:05Z",
+      "last_push": "2026-12-26T14:50:44Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.23-1.el9.aarch64.rpm",
@@ -1963,6 +1963,81 @@
           "limitations": "لا يوفر SubnetDesk خدمات وساطة أو إعادة توجيه عبر الإنترنت، مما يقتضي أن يكون الجهازان قابلين للوصول عبر نفس الشبكة المحلية أو شبكة خاصة موجهة أو شبكة VPN."
         }
       }
+    },
+    {
+      "id": "zealdocs/zeal",
+      "slug": "zeal",
+      "name": "zeal",
+      "description": "Offline documentation browser. Your personal reference library, searchable in an instant.",
+      "stars": 12937,
+      "last_release": "2026-10-31T03:43:44Z",
+      "last_push": "2026-12-26T14:28:34Z",
+      "license": "GPL-3.0",
+      "assets": [
+        "zeal-0.9.2-windows-arm64.msi",
+        "zeal-0.9.2-windows-x64.msi",
+        "Zeal-0.9.2-x86_64.AppImage"
+      ],
+      "repo_url": "https://github.com/zealdocs/zeal",
+      "release_url": "https://github.com/zealdocs/zeal/releases/tag/v0.9.2",
+      "topics": [
+        "api",
+        "api-documentation",
+        "dash",
+        "desktop-application",
+        "developer-tools",
+        "docs",
+        "docset",
+        "documentation",
+        "documentation-tool",
+        "linux",
+        "offline",
+        "qt",
+        "reference",
+        "windows",
+        "zeal"
+      ],
+      "category": "Developer",
+      "score": 51.842,
+      "trends": [],
+      "selected_date": "2026-12-26",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
+    },
+    {
+      "id": "grafviktor/goto",
+      "slug": "goto",
+      "name": "goto",
+      "description": "Easy to use terminal SSH manager with advanced features. Binaries included! 😉",
+      "stars": 538,
+      "last_release": "2026-11-28T13:40:57Z",
+      "last_push": "2026-12-26T13:54:01Z",
+      "license": "MIT",
+      "assets": [
+        "goto-1.7.1.aarch64.rpm",
+        "goto-1.7.1.x86_64.rpm",
+        "goto_1.7.1_amd64.deb",
+        "goto_1.7.1_arm64.deb"
+      ],
+      "repo_url": "https://github.com/grafviktor/goto",
+      "release_url": "https://github.com/grafviktor/goto/releases/tag/v1.7.1",
+      "topics": [
+        "golang",
+        "multi-platform",
+        "shell",
+        "ssh",
+        "ssh-client",
+        "ssh-manager",
+        "ssh-manager-cli",
+        "terminal",
+        "utility"
+      ],
+      "category": "Developer",
+      "score": 35.819,
+      "trends": [],
+      "selected_date": "2026-12-26",
+      "discovery_source": "GitHub",
+      "default_branch": "develop"
     }
   ],
   "published": [
@@ -2015,7 +2090,9 @@
     "rtk": "No verified app logo in publisher README or repository",
     "neomacs": "No verified app logo in publisher README or repository",
     "macpacker": "No verified app logo in publisher README or repository",
-    "0security": "No verified app logo in publisher README or repository"
+    "0security": "No verified app logo in publisher README or repository",
+    "zeal": "No verified app logo in publisher README or repository",
+    "goto": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2065,7 +2142,9 @@
     "macpacker": 1,
     "0security": 1,
     "kander": 1,
-    "subnetdesk": 1
+    "subnetdesk": 1,
+    "zeal": 1,
+    "goto": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -2073,6 +2152,6 @@
     "Productivity": 10,
     "Creative": 6,
     "Utilities": 8,
-    "Developer": 13
+    "Developer": 15
   }
 }
