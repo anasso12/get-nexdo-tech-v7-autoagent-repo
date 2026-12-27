@@ -57459,5 +57459,77 @@
         "limitations": "يتطلب توفر أداة Git في مسار النظام لعرض علامات الحالة والاختلافات. يتم التراجع إلى النص العريض في حال عدم توفر أدوات العرض الإضافية."
       }
     }
+  },
+  {
+    "id": "giuliastro/harness-remote",
+    "slug": "harness-remote",
+    "name": "harness-remote",
+    "description": "Native-session control plane for Codex, Claude Code, OpenCode, Antigravity, PI and many others. Run, resume and hand off coding sessions across your machines.",
+    "stars": 473,
+    "last_release": "2026-12-12T17:50:39Z",
+    "last_push": "2026-12-27T12:26:18Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "Harness-Remote-3.11.0-linux-amd64.deb",
+      "Harness-Remote-3.11.0-linux-x86_64.AppImage",
+      "Harness-Remote-3.11.0-mac-arm64-unsigned.dmg",
+      "Harness-Remote-3.11.0-mac-x64-unsigned.dmg",
+      "Harness-Remote-3.11.0-win-x64-unsigned.exe"
+    ],
+    "repo_url": "https://github.com/giuliastro/harness-remote",
+    "release_url": "https://github.com/giuliastro/harness-remote/releases/tag/v3.11.0",
+    "topics": [
+      "acp",
+      "agent-harness",
+      "agent-orchestration",
+      "ai-agents",
+      "android",
+      "claude-code",
+      "codex",
+      "codex-cli",
+      "coding-agent",
+      "coding-agents",
+      "developer-tools",
+      "local-first",
+      "native-sessions",
+      "opencode",
+      "remote-development"
+    ],
+    "category": "Developer",
+    "score": 51.798,
+    "trends": [],
+    "selected_date": "2026-12-27",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/giuliastro/harness-remote/main/web/public/app-icon.png",
+    "copy": {
+      "en": {
+        "title": "harness-remote Download & Desktop Guide | NEXDO",
+        "meta_description": "Download harness-remote to manage coding sessions across multiple machines. Read system use cases, constraints, and official setup instructions.",
+        "keyword": "harness-remote desktop",
+        "summary": "harness-remote serves as a local-first control plane for native AI coding-agent sessions such as Codex, Claude Code, and OpenCode. It enables developers to run, resume, and hand off active sessions across different desktop environments and machines. Code, credentials, and native sessions remain entirely on the user's local infrastructure.",
+        "benefits": "Manage multiple remote and local coding agents from a unified interface without migrating code off your machine. Supervise local machine runtimes automatically on Windows and macOS without manual terminal gateways.",
+        "install": "Download the appropriate installer package from the official GitHub releases page. Open the downloaded file and complete the setup using your operating system's standard installation process.",
+        "limitations": "Unsigned binaries require standard platform security acknowledgments during initial startup. The gateway communicates over unencrypted HTTP, so users on untrusted networks must deploy a VPN such as Tailscale."
+      },
+      "fr": {
+        "title": "Télécharger harness-remote et guide bureau | NEXDO",
+        "meta_description": "Téléchargez harness-remote pour gérer vos sessions de code sur plusieurs machines. Découvrez les cas d'usage, limites et instructions d'installation.",
+        "keyword": "harness-remote bureau",
+        "summary": "harness-remote est un plan de contrôle local pour les sessions d'agents de code IA natifs, notamment Codex, Claude Code et OpenCode. Il permet d'exécuter, de reprendre et de transférer des sessions de programmation entre différents ordinateurs. Le code et les identifiants demeurent stockés exclusivement sur vos machines locales.",
+        "benefits": "Pilotez plusieurs agents de développement locaux et distants depuis une interface centralisée. Supervision automatique du runtime local sur Windows et macOS sans manipulation de terminal.",
+        "install": "Téléchargez le paquet d'installation depuis la page officielle des versions sur GitHub. Ouvrez le fichier téléchargé et suivez la procédure standard de votre système d'exploitation.",
+        "limitations": "Les binaires non signés nécessitent des actions de validation de sécurité lors du premier lancement. La passerelle utilise un protocole HTTP non chiffré, rendant l'usage d'un VPN indispensable sur les réseaux non sécurisés."
+      },
+      "ar": {
+        "title": "تنزيل harness-remote ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل harness-remote لإدارة جلسات البرمجة عبر الأجهزة المختلفة. اقرأ حالات الاستخدام والقيود وخطوات التثبيت الرسمية.",
+        "keyword": "harness-remote سطح المكتب",
+        "summary": "يُعد harness-remote لوحة تحكم محلية الصنع لجلسات وكلاء الترميز بالذكاء الاصطناعي مثل Codex وClaude Code وOpenCode. يتيح للمطورين تشغيل واستئناف وتسليم جلسات العمل النشطة عبر أجهزة سطح المكتب المختلفة. تبقى التعليمات البرمجية وبيانات الاعتماد والجلسات الأصلية بالكامل على أجهزتك المحلية الخاصة.",
+        "benefits": "إدارة العديد من وكلاء البرمجة المحليين والبعيدين من واجهة موحدة واحدة دون نقل الكود الخاص بك. الإشراف على وقت تشغيل الجهاز المحلي تلقائياً على أنظمة ويندوز وماك دون الحاجة لبوابات طرفية يدوية.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة من صفحة الإصدارات الرسمية على جيت هب. افتح الملف المُنزّل وأكمل التثبيت باستخدام معالج الإعداد القياسي الخاص بنظام تشغيلك.",
+        "limitations": "تتطلب الملفات الثنائية غير المُوقعة موافقات أمنية قياسية أثناء التشغيل الأولي. تتواصل البوابة عبر بروتوكول HTTP غير المشفر، مما يستلزم استخدام شبكة افتراضية خاصة مثل Tailscale على الشبكات غير الموثوقة."
+      }
+    }
   }
 ]
