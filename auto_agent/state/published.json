@@ -57327,5 +57327,73 @@
         "limitations": "الملفات الثنائية غير مقوقعة، مما قد يؤدي إلى ظهور تحذيرات Windows SmartScreen التي تتطلب التحقق اليدوي من تجزئة SHA-256."
       }
     }
+  },
+  {
+    "id": "tribgames/mixdog",
+    "slug": "mixdog",
+    "name": "mixdog",
+    "description": "Open-source desktop coding agent where a lead model plans and cheaper models handle search, edits and review.",
+    "stars": 418,
+    "last_release": "2026-12-24T05:05:43Z",
+    "last_push": "2026-12-27T00:05:59Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "mixdog-desktop-linux-amd64.deb",
+      "mixdog-desktop-linux-arm64.AppImage",
+      "mixdog-desktop-linux-arm64.deb",
+      "mixdog-desktop-linux-x86_64.AppImage",
+      "mixdog-desktop-mac-arm64.dmg",
+      "mixdog-desktop-mac-x64.dmg",
+      "mixdog-desktop-win-x64.exe"
+    ],
+    "repo_url": "https://github.com/tribgames/mixdog",
+    "release_url": "https://github.com/tribgames/mixdog/releases/tag/v1.5.9",
+    "topics": [
+      "ai-agent",
+      "claude",
+      "codex",
+      "coding-agent",
+      "desktop-app",
+      "electron",
+      "llm",
+      "mcp",
+      "terminal-bench"
+    ],
+    "category": "Developer",
+    "score": 66.254,
+    "trends": [],
+    "selected_date": "2026-12-27",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/tribgames/mixdog/main/apps/desktop/build/mixdog.png",
+    "copy": {
+      "en": {
+        "title": "mixdog Download & Desktop Guide | NEXDO",
+        "meta_description": "Download mixdog desktop coding agent to orchestrate multi-model workflows with a native Rust harness, built-in editor, and automated routines.",
+        "keyword": "mixdog desktop app",
+        "summary": "mixdog is an open-source desktop coding agent that coordinates multiple models, allowing a lead model to plan while cheaper models handle search, edits, and reviews. It features a native Rust harness, built-in editor, terminals, Git integration, browser tools, and desktop control in a single window. Users can also configure always-on bots, scheduled routines, remote SSH connections, and phone handoffs.",
+        "benefits": "Supports delegating tasks across different models and assigning role-based models with fallback options. Includes automation capabilities like cron schedules, webhooks, and resident bots that operate even when the window is closed.",
+        "install": "Obtain the correct installer package for your operating system directly from the official GitHub repository releases page. Execute the downloaded file to complete setup on your desktop environment.",
+        "limitations": "Requires compatible API keys, supported model subscriptions, or a local GPU setup to function properly. Performance and execution depend on the configured models and external APIs."
+      },
+      "fr": {
+        "title": "Télécharger mixdog - Guide de bureau | NEXDO",
+        "meta_description": "Téléchargez l'application de bureau mixdog pour orchestrer des agents de codage multi-modèles avec un harnais Rust natif et des routines automatisées.",
+        "keyword": "mixdog application bureau",
+        "summary": "mixdog est un agent de codage de bureau open-source qui coordonne plusieurs modèles d'intelligence artificielle pour planifier, rechercher, éditer et vérifier du code. L'application intègre un éditeur natif, des terminaux, des outils Git et un navigateur dans une seule interface. Elle permet également de configurer des bots permanents, des routines planifiées, des connexions SSH distantes et un transfert mobile.",
+        "benefits": "Permet de déléguer des tâches à des modèles spécialisés avec des options de secours par rôle. Intègre des fonctions d'automatisation par planificateur cron et des webhooks pour maintenir les tâches actives.",
+        "install": "Récupérez le programme d'installation adapté à votre système d'exploitation directement depuis la page officielle des versions sur GitHub. Lancez le fichier téléchargé pour finaliser l'installation sur votre poste.",
+        "limitations": "Nécessite des clés API compatibles, des abonnements de modèles pris en charge ou un GPU local pour fonctionner. Les performances varient selon les modèles configurés."
+      },
+      "ar": {
+        "title": "تنزيل mixdog ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل تطبيق سطح المكتب mixdog لتنسيق وكلاء البرمجة متعددة النماذج باستخدام تسطير Rust الأصلي والروتين الآلي.",
+        "keyword": "تطبيق mixdog سطح المكتب",
+        "summary": "تطبيق mixdog هو وكيل برمجة مفتوح المصدر لسطح المكتب ينسق نماذج متعددة، حيث يخطط نموذج رئيسي بينما تتولى نماذج أخرى البحث والتعديل والمراجعة بالتوازي. يتضمن التطبيق محرراً مدمجاً، ومحطات طرفية، وتكامل Git، وأدوات متصفح في نافذة واحدة. كما يدعم الروبوتات المستمرة، والروتينات المجدولة، والاتصالات عن بعد عبر SSH.",
+        "benefits": "يوفر إمكانية تفويض المهام عبر نماذج مختلفة مع خيارات بديلة لكل دور. يتضمن قدرات أتمتة باستخدام الجداول الزمنية وإخطارات الويب لمواصلة العمل.",
+        "install": "احصل على حزمة التثبيت المناسبة لنظام تشغيلك مباشرة من صفحة الإصدارات الرسمية على GitHub. قم بتشغيل الملف المنزل لإكمال الإعداد على جهازك.",
+        "limitations": "يتطلب مفاتيح واجهة برمجة تطبيقات متوافقة، أو اشتراكات نماذج مدعومة، أو وحدة معالجة رسومية محلية لكي يعمل بشكل صحيح. يعتمد الأداء على النماذج المكوّنة والخدمات الخارجية."
+      }
+    }
   }
 ]
