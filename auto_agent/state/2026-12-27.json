@@ -2181,7 +2181,37 @@
       "trends": [],
       "selected_date": "2026-12-27",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/ldlywt/IdeaMemo/master/fastlane/metadata/android/en-US/images/icon.png",
+      "copy": {
+        "en": {
+          "title": "IdeaMemo Download & Desktop Guide | NEXDO",
+          "meta_description": "Download IdeaMemo v4.0.1 for desktop. Privacy-first, lightweight card-notes app supporting tags, Markdown, local storage, and WebDAV or S3 backups.",
+          "keyword": "IdeaMemo desktop",
+          "summary": "IdeaMemo is a privacy-first, lightweight card-notes application designed to organize thoughts locally on your device. Users can mix text, images, voice notes, and Markdown while managing entries using a tag system. The software supports local-first data storage with options for WebDAV or S3 backups and optional AI features via user-supplied API keys.",
+          "benefits": "Maintains data ownership locally without requiring a mandatory user account. Supports flexible organization through tags, full-text search, and Markdown rendering.",
+          "install": "Obtain version 4.0.1 installation assets directly from the official GitHub repository releases page. Execute the downloaded setup file to complete installation on your compatible desktop environment.",
+          "limitations": "AI features require a bring-your-own DeepSeek key and may be restricted to certain tiers. Device compatibility details beyond provided assets are unverified."
+        },
+        "fr": {
+          "title": "Télécharger IdeaMemo - Guide et Logiciel | NEXDO",
+          "meta_description": "Téléchargez IdeaMemo v4.0.1 pour bureau. Application de notes légère axée sur la confidentialité avec Markdown, balises et stockage local sécurisé.",
+          "keyword": "IdeaMemo bureau",
+          "summary": "IdeaMemo est une application de notes sur cartes légère et axée sur la confidentialité qui permet d'organiser les pensées localement sur votre appareil. Les utilisateurs peuvent combiner texte, images, notes vocales et Markdown tout en gérant leurs entrées via un système de balises. Le logiciel assure un stockage local avec des options de sauvegarde WebDAV ou S3 et des fonctions d'intelligence artificielle optionnelles.",
+          "benefits": "Préserve la confidentialité des données en local sans nécessiter de compte obligatoire. Offre une organisation flexible grâce aux balises, à la recherche textuelle et au rendu Markdown.",
+          "install": "Téléchargez les fichiers d'installation de la version 4.0.1 directement depuis la page des versions du dépôt GitHub officiel. Exécutez le fichier d'installation récupéré pour finaliser la mise en place.",
+          "limitations": "Les fonctionnalités d'IA nécessitent une clé DeepSeek personnelle et les détails de compatibilité matérielle précis ne sont pas spécifiés au-delà des fichiers fournis."
+        },
+        "ar": {
+          "title": "تحميل برنامج IdeaMemo والدليل الشامل | NEXDO",
+          "meta_description": "قم بتنزيل IdeaMemo الإصدار 4.0.1 لسطح المكتب. تطبيق ملاحظات خفيف يحافظ على الخصوصية مع دعم الوسوم وMarkdown التخزين المحلي.",
+          "keyword": "تحميل IdeaMemo",
+          "summary": "تطبيق IdeaMemo هو برنامج ملاحظات بطاقات خفيف الوزن يركز على الخصوصية لتنظيم الأفكار محلياً على جهازك. يتيح للمستخدمين دمج النصوص والصصور والملاحظات الصوتية مع تنسيق Markdown وإدارة المدخلات عبر نظام الوسوم. يدعم البرنامج التخزين المحلي بالكامل مع خيارات النسخ الاحتياطي عبر WebDAV أو S3 وميزات الذكاء الاصطناعي الاختيارية.",
+          "benefits": "يحافظ على ملكية البيانات محلياً دون الحاجة إلى إنشاء حساب إلزامي. يوفر أدوات تنظيم مرنة تشمل نظام الوسوم والبحث الشامل وعرض Markdown.",
+          "install": "احصل على ملفات تثبيت الإصدار 4.0.1 مباشرة من صفحة الإصدارات في مستودع GitHub الرسمي. قم بتشغيل ملف الإعداد الذي تم تنزيله لإكمال التثبيت على نظام سطح المكتب لديك.",
+          "limitations": "تتطلب ميزات الذكاء الاصطناعي توفير مفتاح DeepSeek خاص بالمستخدم. تفاصيل توافق الأجهزة الأخرى بخلاف الملفات المتاحة غير مؤكدة."
+        }
+      }
     },
     {
       "id": "neosubhamoy/neodlp",
@@ -2315,7 +2345,8 @@
     "goanime",
     "mixdog",
     "file-viewer",
-    "harness-remote"
+    "harness-remote",
+    "ideamemo"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2415,7 +2446,8 @@
     "harness-remote": 1,
     "repoprompt-ce": 1,
     "goto": 1,
-    "server": 1
+    "server": 1,
+    "ideamemo": 1
   },
   "target_per_category": 10,
   "available_by_category": {
