@@ -57255,5 +57255,77 @@
         "limitations": "يتطلب توجيه الصوت نظام أندرويد 11 أو أحدث على الهاتف المتصل. تعتمد التوافقية وسلوك الميزات على نظام تشغيل المضيف وتكوين الجهاز المحدد."
       }
     }
+  },
+  {
+    "id": "alvarorichard/GoAnime",
+    "slug": "goanime",
+    "name": "GoAnime",
+    "description": "Search, stream and download anime, movies and TV shows from the terminal, in English and Brazilian Portuguese.",
+    "stars": 1190,
+    "last_release": "2026-12-23T05:19:47Z",
+    "last_push": "2026-12-26T19:28:09Z",
+    "license": "MIT",
+    "assets": [
+      "GoAnime-Installer-2.0.7.exe"
+    ],
+    "repo_url": "https://github.com/alvarorichard/GoAnime",
+    "release_url": "https://github.com/alvarorichard/GoAnime/releases/tag/v2.0.7",
+    "topics": [
+      "ani-cli",
+      "ani-cli-br",
+      "anime",
+      "anime-download",
+      "anime-downloader",
+      "anime-search",
+      "brazilian-portuguese",
+      "cli",
+      "downloader",
+      "go",
+      "golang",
+      "movies",
+      "mpv",
+      "portuguese",
+      "pt-br",
+      "streaming",
+      "terminal",
+      "tui",
+      "tv-shows"
+    ],
+    "category": "Developer",
+    "score": 69.407,
+    "trends": [],
+    "selected_date": "2026-12-27",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/alvarorichard/GoAnime/main/docs/assets/logo-light.png",
+    "copy": {
+      "en": {
+        "title": "GoAnime Download & Desktop Guide | NEXDO",
+        "meta_description": "Download GoAnime for Windows to search, stream, and download anime from your terminal. Follow safe installation steps for this open-source utility.",
+        "keyword": "GoAnime desktop client",
+        "summary": "GoAnime is a command-line interface application designed to search, stream, and download anime, movies, and TV shows in English and Brazilian Portuguese. It queries multiple sources in parallel, integrates with the mpv media player, and tracks playback progress. Users can manage single episodes or entire series while utilizing features like Discord Rich Presence and Anime4K upscaling.",
+        "benefits": "Streams media with quality selection and saves downloads using Plex-compatible naming conventions. Remembers watched episodes and integrates AniSkip timestamps to bypass openings.",
+        "install": "Download GoAnime-Installer-2.0.7.exe from the official GitHub releases page. Run the executable to install the tool and mpv locally without requiring administrator rights.",
+        "limitations": "Binaries are unsigned, which may trigger Windows SmartScreen warnings that require manual SHA-256 hash verification. Optional features like video upscaling and subtitle embedding require a separate installation of FFmpeg."
+      },
+      "fr": {
+        "title": "GoAnime Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez GoAnime pour Windows pour rechercher, diffuser et télécharger des anime depuis votre terminal. Suivez les étapes d'installation.",
+        "keyword": "client bureau GoAnime",
+        "summary": "GoAnime est une application en ligne de commande permettant de rechercher, diffuser et télécharger des anime, des films et des séries TV en anglais et en portugais brésilien. Elle interroge plusieurs sources en parallèle, s'intègre au lecteur multimédia mpv et mémorise la progression du visionnage. Les utilisateurs peuvent gérer des épisodes uniques ou des séries entières avec des options de mise à l'échelle Anime4K.",
+        "benefits": "Diffuse des médias avec sélection de la qualité et enregistre les fichiers avec des noms compatibles Plex. Permet de reprendre la lecture et de passer les génériques grâce aux horodatages AniSkip.",
+        "install": "Téléchargez GoAnime-Installer-2.0.7.exe depuis la page officielle des versions GitHub. Exécutez le fichier pour installer l'outil et mpv localement sans nécessiter de privilèges administrateur.",
+        "limitations": "Les binaires ne sont pas signés, ce qui peut déclencher des avertissements Windows SmartScreen nécessitant une vérification manuelle du hachage SHA-256."
+      },
+      "ar": {
+        "title": "GoAnime Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل GoAnime لنظام التشغيل ويندوز للبحث عن الرسوم المتحركة وبثها وتنزيلها من طرفية الأوامر. اتبع خطوات التثبيت الآمنة.",
+        "keyword": "برنامج GoAnime للسطح المكتب",
+        "summary": "GoAnime هو تطبيق سطر أوامر مصمم للبحث عن الأنمي والأفلام والبرامج التلفزيونية وبثها وتنزيلها باللغتين الإنجليزية والبرتغالية البرازيلية. يبحث التطبيق في عدة مصادر بالتوازي، ويتكامل مع مشغل الوسائط mpv، ويتتبع تقدم التشغيل للمستخدمين. يتضمن البرنامج ميزات إضافية مثل تكامل حضور ديسكورد ودعم الترقية المرئية عبر Anime4K.",
+        "benefits": "يتيح بث الوسائط مع تحديد الجودة ويحفظ التنزيلات بتسميات متوافقة مع نظام Plex. يتذكر الحلقات التي شاهدتها ويخطي المقدمات باستخدام الطوابع الزمنية من AniSkip.",
+        "install": "قم بتنزيل ملف GoAnime-Installer-2.0.7.exe من صفحة الإصدارات الرسمية على GitHub. قم بتشغيل المثبت لتثبيت الأداة وmpv محلياً دون الحاجة إلى حقوق مسؤول النظام.",
+        "limitations": "الملفات الثنائية غير مقوقعة، مما قد يؤدي إلى ظهور تحذيرات Windows SmartScreen التي تتطلب التحقق اليدوي من تجزئة SHA-256."
+      }
+    }
   }
 ]
