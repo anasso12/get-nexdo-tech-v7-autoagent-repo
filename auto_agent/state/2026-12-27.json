@@ -489,7 +489,37 @@
       "trends": [],
       "selected_date": "2026-12-27",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Bengerthelorf/macIconChanger/main/Github/icon.png",
+      "copy": {
+        "en": {
+          "title": "macIconChanger Download & Desktop Guide | NEXDO",
+          "meta_description": "Download macIconChanger to customize macOS app, folder, and file icons via GUI or CLI. Learn system requirements, MIT license details, and installation steps.",
+          "keyword": "macIconChanger desktop app",
+          "summary": "macIconChanger is a utility designed to customize macOS application, folder, and file icons using either a graphical interface or command-line tools. It features macOSicons.com integration, live dock previews, favorites history, and a background service for automatic icon restoration. The software requires macOS 13.0 or later and administrator privileges to execute icon modifications.",
+          "benefits": "Users can leverage the built-in CLI for automation or manage icons visually with favorites history and live dock previews. Integration with external icon sources simplifies finding and applying alternate graphics.",
+          "install": "Download the latest IconChanger.dmg file from the official GitHub releases page. Drag the application to your Applications folder and launch it, ensuring you have administrator privileges.",
+          "limitations": "The software requires macOS 13.0+ and administrator privileges. It also depends on external platform integrations and background services which must be managed properly."
+        },
+        "fr": {
+          "title": "macIconChanger Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez macIconChanger pour personnaliser les icônes macOS via une interface graphique ou CLI. Consultez les prérequis et la licence MIT.",
+          "keyword": "macIconChanger application mac",
+          "summary": "macIconChanger est un utilitaire permettant de personnaliser les icônes d'applications, de dossiers et de fichiers sur macOS à l'aide d'une interface graphique ou d'un outil en ligne de commande. Il intègre macIconChanger avec macOSicons.com, propose un aperçu du Dock en direct et inclut un service d'arrière-plan pour la restauration automatique. Ce logiciel open source sous licence MIT nécessite macOS 13.0 ou une version ultérieure ainsi que des privilèges administrateur.",
+          "benefits": "Permet d'automatiser les tâches via une interface en ligne de commande complète ou de gérer les icônes visuellement. Offre un historique des favoris et des aperçus en direct du Dock pour prévisualiser les modifications.",
+          "install": "Téléchargez le fichier DMG le plus récent depuis la page officielle des versions sur GitHub. Glissez l'application dans le dossier Applications et lancez-la en vous assurant de disposer des privilèges administrateur.",
+          "limitations": "Nécessite impérativement macOS 13.0 ou supérieur et des privilèges administrateur pour fonctionner correctement."
+        },
+        "ar": {
+          "title": "تحميل برنامج macIconChanger ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل macIconChanger لتخصيص أيقونات تطبيقات ومجلدات ولفات نظام ماك عبر واجهة المستخدم أو سطر الأوامر. تعرف على متطلبات التشغيل وخطوات التثبيت.",
+          "keyword": "تطبيق macIconChanger لنظام ماك",
+          "summary": "برنامج macIconChanger هو أداة مخصصة لتعديل وتخصيص أيقونات التطبيقات والمجلدات والملفات في نظام macOS باستخدام واجهة رسومية أو واجهة سطر الأوامر. يوفر التكامل مع منصة macOSicons.com، ومعاينة حية لشريط التطبيقات، وخدمة خلفية لاستعادة الأيقونات تلقائياً. يتطلب تشغيل البرنامج إصدار macOS 13.0 أو أحدث بالإضافة إلى صلاحيات المسؤول.",
+          "benefits": "يتيح للمستخدمين التحكم بالأيقونات مرئياً أو عبر أداة سطر الأوامر المخصصة للأتمتة والسكربتات. يوفر إمكانية حفظ العناصر المفضلة والوصول إلى سجل التغييرات ومعاينتها مباشرة.",
+          "install": "قم بتنزيل ملف DMG الأحدث من صفحة الإصدارات الرسمية على جيت هاب. اسحب التطبيق إلى مجلد التطبيقات لديك وقُم بتشغيله مع التأكد من توفر صلاحيات المسؤول.",
+          "limitations": "يتطلب النظام تشغيل macOS 13.0 أو أعلى وامتلاك صلاحيات المسؤول لتطبيق التغييرات بنجاح."
+        }
+      }
     },
     {
       "id": "smallstep/cli",
@@ -1698,9 +1728,24 @@
       "default_branch": "main"
     }
   ],
-  "published": [],
-  "failures": {},
-  "attempts": {},
+  "published": [
+    "maciconchanger"
+  ],
+  "failures": {
+    "activitywatch": "No verified app logo in publisher README or repository",
+    "glauth": "No verified app logo in publisher README or repository",
+    "tirith": "No verified app logo in publisher README or repository",
+    "rclone": "No verified app logo in publisher README or repository",
+    "singbox-launcher": "No verified app logo in publisher README or repository"
+  },
+  "attempts": {
+    "activitywatch": 1,
+    "glauth": 1,
+    "tirith": 1,
+    "rclone": 1,
+    "singbox-launcher": 1,
+    "maciconchanger": 1
+  },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 9,
