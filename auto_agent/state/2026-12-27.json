@@ -1220,7 +1220,37 @@
       "trends": [],
       "selected_date": "2026-12-27",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/lasselian/prism-desktop/main/icon.png",
+      "copy": {
+        "en": {
+          "title": "prism-desktop Download & Desktop Guide | NEXDO",
+          "meta_description": "Download prism-desktop for Windows, Linux, and macOS. Access your Home Assistant dashboard via system tray with real-time WebSocket sync.",
+          "keyword": "prism-desktop download",
+          "summary": "Prism Desktop is a cross-platform client that integrates Home Assistant directly into the system tray on Windows, Linux, and macOS. It connects via the WebSocket API to provide real-time updates for smart home entities, triggers, and PC notifications. Users can interact with a customizable, drag-and-drop dashboard containing lights, climate controls, cameras, and sensors.",
+          "benefits": "Provides instant access to smart home controls from the desktop without needing an open browser tab. Supports custom grid layouts, global keyboard shortcuts, and floating picture-in-picture camera feeds.",
+          "install": "Download the appropriate installer from the official GitHub repository releases page. Execute the setup file for your operating system to complete the installation.",
+          "limitations": "Specific desktop environments like KDE Plasma may require manual window rule configurations to keep floating camera feeds visible over fullscreen applications."
+        },
+        "fr": {
+          "title": "prism-desktop Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez prism-desktop pour Windows, Linux et macOS. Accédez à votre tableau de bord Home Assistant depuis la barre des tâches.",
+          "keyword": "télécharger prism-desktop",
+          "summary": "Prism Desktop est un client multiplateforme conçu pour intégrer Home Assistant dans la barre des tâches sous Windows, Linux et macOS. Il se connecte via l'API WebSocket pour synchroniser en temps réel les entités domotiques, les automatisations et les notifications du PC. L'application propose un tableau de bord personnalisable et redimensionnable avec glisser-déposer pour gérer vos appareils.",
+          "benefits": "Permet de contrôler les équipements domestiques de manière native sans passer par un navigateur web. Offre des raccourcis clavier globaux et des fenêtres flottantes PiP pour les caméras.",
+          "install": "Téléchargez le fichier d'installation approprié depuis la page officielle des versions du dépôt GitHub. Exécutez le programme d'installation selon votre système d'exploitation.",
+          "limitations": "Certains environnements de bureau, tels que KDE Plasma, nécessitent des réglages de règles de fenêtres pour maintenir les flux de caméras au premier plan."
+        },
+        "ar": {
+          "title": "تحميل برنامج prism-desktop ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل prism-desktop لنظام التشغيل Windows و Linux و macOS. للوصول إلى لوحة تحكم Home Assistant عبر علبة النظام.",
+          "keyword": "تحميل prism-desktop",
+          "summary": "برنامج Prism Desktop هو تطبيق سطح مكتب متوافق مع عدة أنظمة يتيح التحكم في منصة Home Assistant مباشرة من شريط المهام في أجهزة Windows و Linux و macOS. يعتمد على واجهة برمجة تطبيقات WebSocket لتوفير مزامنة فورية لحالة الأجهزة المنزلية، وتشغيل الأتمتة، واستلام الإشعارات. يتيح التطبيق لوحة تحكم قابلة للتخصيص والسحب والإفلات لإدارة الأضواء والمستشعرات والكاميرات.",
+          "benefits": "يوفر وصولاً سريعاً ومباشراً لأدوات التحكم الذكية دون الحاجة لفتح متصفح الويب. يدعم اختصارات لوحة المفاتيح العامة ونوافذ الكاميرات العائمة.",
+          "install": "قم بتنزيل حزمة التثبيت المناسبة لنظام تشغيلك من صفحة الإصدارات الرسمية على مستودع GitHub. ثم قم بتشغيل ملف التثبيت المدافق لإنهاء الإعداد.",
+          "limitations": "قد تتطلب بعض بيئات سطح المكتب مثل KDE Plasma إعدادات يدوية لنوافذ النظام لضمان بقاء النوافذ العائمة للكاميرات في المقدمة."
+        }
+      }
     },
     {
       "id": "prime-run/togo",
@@ -1759,7 +1789,8 @@
   ],
   "published": [
     "maciconchanger",
-    "cautes"
+    "cautes",
+    "prism-desktop"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1769,7 +1800,10 @@
     "singbox-launcher": "No verified app logo in publisher README or repository",
     "cli": "No verified app logo in publisher README or repository",
     "slackdump": "No verified app logo in publisher README or repository",
-    "virtnbdbackup": "No verified app logo in publisher README or repository"
+    "virtnbdbackup": "No verified app logo in publisher README or repository",
+    "espconnect": "No verified app logo in publisher README or repository",
+    "openxplorer": "No verified app logo in publisher README or repository",
+    "vykar": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -1781,7 +1815,11 @@
     "cli": 1,
     "slackdump": 1,
     "virtnbdbackup": 1,
-    "cautes": 1
+    "cautes": 1,
+    "espconnect": 1,
+    "openxplorer": 1,
+    "vykar": 1,
+    "prism-desktop": 1
   },
   "target_per_category": 10,
   "available_by_category": {
