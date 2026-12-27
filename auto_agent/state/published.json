@@ -57395,5 +57395,69 @@
         "limitations": "يتطلب مفاتيح واجهة برمجة تطبيقات متوافقة، أو اشتراكات نماذج مدعومة، أو وحدة معالجة رسومية محلية لكي يعمل بشكل صحيح. يعتمد الأداء على النماذج المكوّنة والخدمات الخارجية."
       }
     }
+  },
+  {
+    "id": "smarzban/file-viewer",
+    "slug": "file-viewer",
+    "name": "file-viewer",
+    "description": "A git-aware, read-only file viewer for Rex and herdr. Mouse friendly,  keyboard-driven TUI: tree + content pane with diffs, rendered markdown, and syntax highlighting.",
+    "stars": 748,
+    "last_release": "2026-12-27T11:48:06Z",
+    "last_push": "2026-12-27T11:46:15Z",
+    "license": "MIT",
+    "assets": [
+      "file-viewer-x86_64-pc-windows-msvc.exe"
+    ],
+    "repo_url": "https://github.com/smarzban/file-viewer",
+    "release_url": "https://github.com/smarzban/file-viewer/releases/tag/v2.0.0",
+    "topics": [
+      "file-viewer",
+      "git",
+      "herdr",
+      "herdr-plugin",
+      "ratatui",
+      "rex",
+      "rust",
+      "superlogical",
+      "terminal",
+      "terminal-file-explorer",
+      "tui"
+    ],
+    "category": "Developer",
+    "score": 70.487,
+    "trends": [],
+    "selected_date": "2026-12-27",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/smarzban/file-viewer/main/assets/File-viewer.png",
+    "copy": {
+      "en": {
+        "title": "file-viewer Download & Desktop Guide | NEXDO",
+        "meta_description": "Download file-viewer for Windows. A git-aware, read-only terminal file viewer with tree and content panes.",
+        "keyword": "file-viewer windows download",
+        "summary": "file-viewer is a git-aware, read-only terminal file viewer designed with a mouse-friendly and keyboard-driven TUI featuring a tree and content pane. It provides diff views, rendered markdown, syntax highlighting, and git status markers for developers working in standalone terminals, Rex, or herdr. Optional external renderers like glow, delta, and bat can be used to style markdown, diffs, and source code.",
+        "benefits": "Provides git status markers and changed-only file filters directly inside the terminal user interface. Offers shortcut-driven navigation to search project contents, pin files side-by-side, and cycle through views.",
+        "install": "On Windows PowerShell, run the official installation script using irm https://raw.githubusercontent.com/smarzban/file-viewer/main/scripts/install.ps1 iex. Alternatively, build the software from source using Cargo if you have Rust 1.96 or newer installed.",
+        "limitations": "Requires git to be available on your system PATH to enable status markers and diff capabilities. Falls back to plain text if external renderers such as glow, delta, or bat are absent."
+      },
+      "fr": {
+        "title": "file-viewer Téléchargement et Guide | NEXDO",
+        "meta_description": "Téléchargez file-viewer pour Windows. Visionneuse de fichiers de terminal en lecture seule compatible avec Git.",
+        "keyword": "file-viewer windows",
+        "summary": "file-viewer est une visionneuse de fichiers de terminal en lecture seule compatible avec Git, dotée d'une interface textuelle pilotée par le clavier et la souris. Elle intègre un panneau d'arborescence et de contenu avec des affichages de diffs, du Markdown rendu et une coloration syntaxique. L'outil fonctionne dans des terminaux autonomes ainsi qu'avec Rex ou herdr.",
+        "benefits": "Affiche les marqueurs de statut Git et permet de filtrer uniquement les fichiers modifiés dans l'arborescence. Prend en charge la recherche de projets, l'épinglage de fichiers côte à côte et l'annotation de code.",
+        "install": "Sous Windows PowerShell, exécutez le script d'installation officiel avec irm https://raw.githubusercontent.com/smarzban/file-viewer/main/scripts/install.ps1 iex. Vous pouvez également compiler le code source à l'aide de Cargo si Rust 1.96 ou une version ultérieure est installé.",
+        "limitations": "Nécessite que Git soit présent dans le PATH du système pour activer les marqueurs de statut et les diffs. Revient au texte brut si les renderers optionnels ne sont pas installés."
+      },
+      "ar": {
+        "title": "تحميل برنامج file-viewer ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل file-viewer لنظام ويندوز. عارض ملفات طرفي للقراءة فقط يدعم نظام Git.",
+        "keyword": "file-viewer windows تحميل",
+        "summary": "برنامج file-viewer هو عارض ملفات طرفي للقراءة فقط يدعم نظام Git ويتميز بواجهة مستخدم نصية تدعم الماوس لوحة المفاتيح وتحتوي على شجرة وعرض للمحتوى. يوفر تفاصيل الاختلافات وعرض ملفات ماركداون وتمييز بناء الجملة للمطورين في المحطات الطرفية المستقلة أو عبر بيئات مثل Rex و herdr. يمكن استخدام عروض خارجية اختيارية لتنسيق الأكواد وملفات ماركداون.",
+        "benefits": "يوفر علامات حالة Git وتصفية للملفات المُغيرة مباشرة داخل واجهة المستخدم الطرفية. يتيح التنقل السريع عبر الاختصارات للبحث في محتويات المشروع وتثبيت الملفات جنباً إلى جنب.",
+        "install": "على ويندوز باورشل، قم بتنفيذ سكريبت التثبيت الرسمي عبر أمر irm https://raw.githubusercontent.com/smarzban/file-viewer/main/scripts/install.ps1 iex. بدلاً من ذلك، يمكنك البناء من المصدر باستخدام Cargo إذا كان إصدار Rust 1.96 أو أحدث مثبتاً.",
+        "limitations": "يتطلب توفر أداة Git في مسار النظام لعرض علامات الحالة والاختلافات. يتم التراجع إلى النص العريض في حال عدم توفر أدوات العرض الإضافية."
+      }
+    }
   }
 ]
