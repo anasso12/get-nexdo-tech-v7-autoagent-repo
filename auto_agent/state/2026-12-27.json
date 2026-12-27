@@ -2259,7 +2259,37 @@
       "trends": [],
       "selected_date": "2026-12-27",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/neosubhamoy/neodlp/main/app-icon.png",
+      "copy": {
+        "en": {
+          "title": "neodlp Download & Desktop Guide | NEXDO",
+          "meta_description": "Download neodlp desktop software safely. Access a pre-configured yt-dlp video and audio downloader with browser integration and multi-platform support.",
+          "keyword": "neodlp desktop download",
+          "summary": "NeoDlp is a modern desktop video and audio downloader built on yt-dlp with integrated browser support, functioning as a desktop version of Seal. It provides an out-of-the-box environment containing a JS runtime, PO Token Server, and real-time logs for extracting media from thousands of websites. Users can manage single files or playlists, combine audio and video streams, embed subtitles, and process metadata locally.",
+          "benefits": "Provides pre-configured tools including a JavaScript runtime and metadata embedding options without manual CLI setup. Enables browser integration for quick searches, context menu actions, and playlist or batch downloading.",
+          "install": "Download the appropriate installer for your operating system and CPU architecture directly from the official GitHub releases page. Alternatively, install it through supported distribution channels like winget, Flathub, or AUR.",
+          "limitations": "External dependencies and platform prerequisites such as Visual C++ Redistributable on Windows or Xcode Command Line Tools on macOS may be required. Aria2 external downloader support is not included with macOS builds."
+        },
+        "fr": {
+          "title": "neodlp Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez le logiciel de bureau neodlp en toute sécurité. Un téléchargeur vidéo et audio basé sur yt-dlp avec intégration du navigateur.",
+          "keyword": "neodlp telecharger bureau",
+          "summary": "NeoDlp est un logiciel de bureau moderne de téléchargement de vidéo et audio basé sur yt-dlp, doté d'une intégration de navigateur. Il propose un environnement préconfiguré comprenant un runtime JS, un serveur de jetons PO et des journaux en temps réel pour extraire des médias de milliers de sites web. Les utilisateurs peuvent gérer des fichiers uniques ou des listes de lecture, combiner des flux audio et vidéo, et intégrer des sous-titres.",
+          "benefits": "Offre des outils préconfigurés incluant un environnement d'exécution JavaScript et des options d'incorporation de métadonnées sans configuration manuelle. Permet l'intégration du navigateur pour des recherches rapides et des actions par menu contextuel.",
+          "install": "Téléchargez le programme d'installation correspondant à votre système d'exploitation et à l'architecture de votre processeur depuis la page officielle des versions GitHub. Vous pouvez également l'installer via les canaux de distribution pris en charge comme winget, Flathub ou l'AUR.",
+          "limitations": "Des dépendances externes et prérequis système tels que Visual C++ Redistributable sous Windows ou Xcode Command Line Tools sous macOS peuvent être nécessaires. La prise en charge d'Aria2 n'est pas incluse dans les versions macOS."
+        },
+        "ar": {
+          "title": "تنزيل برنامج neodlp ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب neodlp بأمان. برنامج لتنزيل الفيديو والصوت مبني على yt-dlp مع التكامل مع المتصفح.",
+          "keyword": "تنزيل برنامج neodlp",
+          "summary": "نِودلبي (NeoDlp) هو برنامج حديث لسطح المكتب لتنزيل الفيديو والصوت مبني على yt-dlp مع تكامل مع المتصفح. يوفر بيئة جاهزة للاستخدام تحتوي على بيئة تشغيل جافا سك్రిبت وخادم رموز ومجلات زمنية حية لاستخراج الوسائط من آلاف المواقع. يمكن للمسستخدمين إدارة الملفات الفردية أو قوائم التشغيل، ودمج تدفقات الصوت والفيديو، وتضمين الترجمات.",
+          "benefits": "يوفر أدوات معدة مسبقًا تتضمن بيئة تشغيل جافا سك్రిبت وخيارات تضمين البيانات الوصفية دون الحاجة لإعداد يدوي. يتيح التكامل مع المتصفح لإجراء عمليات البحث السريعة وإجراءات قائمة السياق وتنزيل قوائم التشغيل.",
+          "install": "قم بتنزيل المثبت المناسب لنظام التشغيل ومعمارية المعالج الخاص بك مباشرة من صفحة إصدارات GitHub الرسمية. بدلاً من ذلك، قم بتثبيته عبر قنوات التوزيع المدعومة مثل winget أو Flathub أو AUR.",
+          "limitations": "قد تتطلب بعض الأنظمة تبعيات خارجية ومستلزمات أساسية مثل حزم Visual C++ Redistributable على نظام ويندوز أو أدوات سطر أوامر Xcode على ماك. ميزة التنزيل الخارجي Aria2 غير متضمنة في إصدارات ماك."
+        }
+      }
     },
     {
       "id": "ancwrd1/snx-rs",
@@ -2346,7 +2376,8 @@
     "mixdog",
     "file-viewer",
     "harness-remote",
-    "ideamemo"
+    "ideamemo",
+    "neodlp"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2392,7 +2423,8 @@
     "pecofence": "No verified app logo in publisher README or repository",
     "repoprompt-ce": "No verified app logo in publisher README or repository",
     "goto": "No verified app logo in publisher README or repository",
-    "server": "No verified app logo in publisher README or repository"
+    "server": "No verified app logo in publisher README or repository",
+    "snx-rs": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2447,7 +2479,9 @@
     "repoprompt-ce": 1,
     "goto": 1,
     "server": 1,
-    "ideamemo": 1
+    "ideamemo": 1,
+    "snx-rs": 1,
+    "neodlp": 1
   },
   "target_per_category": 10,
   "available_by_category": {
