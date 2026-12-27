@@ -413,7 +413,37 @@
       "trends": [],
       "selected_date": "2026-12-27",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/Zfinix/another/main/src-tauri/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "another Download & Desktop Guide | NEXDO",
+          "meta_description": "Download another for desktop. Mirror and control Android phones from your Mac with an MCP server for AI agents. Built with Tauri and Rust under MIT license.",
+          "keyword": "another desktop app",
+          "summary": "Another is a free and open-source desktop application built with Tauri and Rust designed to mirror and control Android phones from a Mac. It includes a built-in Model Context Protocol (MCP) server allowing AI agents and CLI scripts to drive connected mobile devices. The software supports multiple device connections over USB, Wi-Fi, Android Studio emulators, or Tailscale.",
+          "benefits": "Enables simultaneous mirroring of multiple Android devices with native VideoToolbox decoding and audio routing. Integrates an MCP server with 24 tools alongside a CLI command for automated scripts and AI agent workflows.",
+          "install": "Download the appropriate release package directly from the official GitHub repository releases page. Alternatively, use the terminal install script provided in the publisher documentation for macOS and Linux.",
+          "limitations": "Audio routing requires Android 11 or newer on the connected phone. Compatibility and feature behavior depend on the specific host operating system and device configuration."
+        },
+        "fr": {
+          "title": "another Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez another pour bureau. Misez et contrôlez des téléphones Android depuis votre Mac avec un serveur MCP pour agents IA sous licence MIT.",
+          "keyword": "application another bureau",
+          "summary": "Another est une application de bureau open source conçue avec Tauri et Rust pour afficher et contrôler des téléphones Android depuis un Mac. Elle intègre un serveur MCP permettant aux agents IA et aux scripts CLI de piloter les appareils mobiles connectés. Le logiciel gère les connexions par USB, Wi-Fi, émulateurs Android Studio ou Tailscale.",
+          "benefits": "Permet la mise en miroir simultanée de plusieurs appareils Android avec décodage VideoToolbox natif et routage audio. Intègre un serveur MCP doté de 24 outils ainsi qu'une commande CLI pour les scripts automatisés.",
+          "install": "Téléchargez le package d'installation directement depuis la page des versions du dépôt GitHub officiel. Vous pouvez également utiliser le script d'installation fourni dans la documentation pour macOS et Linux.",
+          "limitations": "Le routage audio nécessite Android 11 ou une version ultérieure sur le téléphone connecté. La compatibilité et le comportement des fonctionnalités varient selon le système d'exploitation hôte."
+        },
+        "ar": {
+          "title": "another تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج another لسطح المكتب. اعكس التحكم في هواتف أندرويد من جهاز ماك مع خادم MCP لوكلاء الذكاء الاصطناعي برخصة MIT.",
+          "keyword": "تطبيق another لسطح المكتب",
+          "summary": "برنامج another هو تطبيق سطح مكتب مجاني ومفتوح المصدر مبني باستخدام Tauri وRust لعرض والتحكم في هواتف أندرويد من أجهزة ماك. يتضمن خادم سياق النموذج (MCP) المدمج الذي يتيح لوكلاء الذكاء الاصطناعي ونصوص سطر الأوامر تشغيل الأجهزة المحمولة. يدعم البرنامج توصيل الأجهزة عبر USB أو شبكة Wi-Fi أو محاكيات Android Studio أو Tailscale.",
+          "benefits": "يمكن من عرض عدة أجهزة أندرويد في نفس الوقت مع فك تشفير VideoToolbox الأصلي وتوجيه الصوت. يدمج خادم MCP يحتوي على 24 أداة بجانب أمر سطر الأوامر للنصوص البرمجية الآلية.",
+          "install": "قم بتنزيل حزمة الإصدار المناسبة مباشرة من صفحة الإصدارات في مستودع GitHub الرسمي. بدلاً من ذلك، استخدم نص تثبيت الطرفية المتوفر في توثيق الناشر لنظامي macOS وLinux.",
+          "limitations": "يتطلب توجيه الصوت نظام أندرويد 11 أو أحدث على الهاتف المتصل. تعتمد التوافقية وسلوك الميزات على نظام تشغيل المضيف وتكوين الجهاز المحدد."
+        }
+      }
     },
     {
       "id": "Leadaxe/singbox-launcher",
@@ -1790,7 +1820,8 @@
   "published": [
     "maciconchanger",
     "cautes",
-    "prism-desktop"
+    "prism-desktop",
+    "another"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1803,7 +1834,17 @@
     "virtnbdbackup": "No verified app logo in publisher README or repository",
     "espconnect": "No verified app logo in publisher README or repository",
     "openxplorer": "No verified app logo in publisher README or repository",
-    "vykar": "No verified app logo in publisher README or repository"
+    "vykar": "No verified app logo in publisher README or repository",
+    "docker-credential-helpers": "No verified app logo in publisher README or repository",
+    "moonlight-qt": "No verified app logo in publisher README or repository",
+    "i2pd": "No verified app logo in publisher README or repository",
+    "alvin9999-sub": "No verified app logo in publisher README or repository",
+    "codex": "No verified app logo in publisher README or repository",
+    "vnote": "No verified app logo in publisher README or repository",
+    "doublecmd": "No verified app logo in publisher README or repository",
+    "netwatch": "No verified app logo in publisher README or repository",
+    "neomacs": "No verified app logo in publisher README or repository",
+    "pdd": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -1819,7 +1860,18 @@
     "espconnect": 1,
     "openxplorer": 1,
     "vykar": 1,
-    "prism-desktop": 1
+    "prism-desktop": 1,
+    "docker-credential-helpers": 1,
+    "moonlight-qt": 1,
+    "i2pd": 1,
+    "alvin9999-sub": 1,
+    "codex": 1,
+    "vnote": 1,
+    "doublecmd": 1,
+    "netwatch": 1,
+    "neomacs": 1,
+    "pdd": 1,
+    "another": 1
   },
   "target_per_category": 10,
   "available_by_category": {
