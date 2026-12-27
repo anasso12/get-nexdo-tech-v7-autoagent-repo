@@ -40,7 +40,7 @@
       "slug": "activitywatch",
       "name": "activitywatch",
       "description": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
-      "stars": 20226,
+      "stars": 20227,
       "last_release": "2026-12-26T22:25:41Z",
       "last_push": "2026-12-27T10:44:03Z",
       "license": "MPL-2.0",
@@ -84,7 +84,7 @@
       "description": "A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, AsciiDoc, Typst, rich text, and plain text.",
       "stars": 13126,
       "last_release": "2026-12-24T02:12:51Z",
-      "last_push": "2026-12-27T12:35:05Z",
+      "last_push": "2026-12-27T13:14:50Z",
       "license": "LGPL-3.0",
       "assets": [
         "VNote-4.21.0-linux-arm64.AppImage",
@@ -251,7 +251,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 2017,
       "last_release": "2026-12-25T16:38:42Z",
-      "last_push": "2026-12-27T12:53:20Z",
+      "last_push": "2026-12-27T13:11:48Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.23-1.el9.aarch64.rpm",
@@ -281,7 +281,7 @@
         "winit"
       ],
       "category": "Creative",
-      "score": 75.706,
+      "score": 75.756,
       "trends": [],
       "selected_date": "2026-12-27",
       "discovery_source": "GitHub Productivity",
@@ -1574,7 +1574,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20541,
+      "stars": 20542,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2026-12-27T06:01:32Z",
       "license": "GPL-3.0",
@@ -1597,7 +1597,7 @@
         "windows-app"
       ],
       "category": "Utilities",
-      "score": 54.251,
+      "score": 54.252,
       "trends": [],
       "selected_date": "2026-12-27",
       "discovery_source": "GitHub",
@@ -1881,7 +1881,7 @@
       "slug": "pecofence",
       "name": "PecoFence",
       "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
-      "stars": 2144,
+      "stars": 2145,
       "last_release": "2026-12-25T11:50:13Z",
       "last_push": "2026-12-27T12:26:30Z",
       "license": "Apache-2.0",
@@ -1901,7 +1901,7 @@
         "windows-11"
       ],
       "category": "Productivity",
-      "score": 74.475,
+      "score": 74.477,
       "trends": [],
       "selected_date": "2026-12-27",
       "discovery_source": "GitHub Productivity",
@@ -2109,6 +2109,50 @@
       "selected_date": "2026-12-27",
       "discovery_source": "GitHub",
       "default_branch": "develop"
+    },
+    {
+      "id": "buggregator/server",
+      "slug": "server",
+      "name": "server",
+      "description": "One local debugging server, one binary: catches errors, dumps, emails, logs, profiles and HTTP from your app in development. Speaks Sentry, Ray, VarDumper, Monolog, SMTP, XHProf. Mock server, Xdebug in the browser, MCP for AI agents.",
+      "stars": 1091,
+      "last_release": "2026-12-24T08:04:22Z",
+      "last_push": "2026-12-27T13:20:58Z",
+      "license": "MIT",
+      "assets": [
+        "buggregator-windows-amd64.exe",
+        "buggregator-windows-arm64.exe"
+      ],
+      "repo_url": "https://github.com/buggregator/server",
+      "release_url": "https://github.com/buggregator/server/releases/tag/v2.23.0",
+      "topics": [
+        "debugging",
+        "developer-tools",
+        "email-testing",
+        "fake-smtp-server",
+        "golang",
+        "http-dump",
+        "laravel",
+        "local-development",
+        "mcp",
+        "mcp-server",
+        "mock-server",
+        "monolog",
+        "php",
+        "ray",
+        "sentry",
+        "smtp-server",
+        "symfony",
+        "var-dumper",
+        "xdebug",
+        "xhprof"
+      ],
+      "category": "Developer",
+      "score": 69.054,
+      "trends": [],
+      "selected_date": "2026-12-27",
+      "discovery_source": "GitHub",
+      "default_branch": "master"
     }
   ],
   "published": [
@@ -2162,7 +2206,10 @@
     "tuxmanager": "No verified app logo in publisher README or repository",
     "herdr-file-viewer": "No verified app logo in publisher README or repository",
     "mindolph": "No verified app logo in publisher README or repository",
-    "pecofence": "No verified app logo in publisher README or repository"
+    "pecofence": "No verified app logo in publisher README or repository",
+    "repoprompt-ce": "No verified app logo in publisher README or repository",
+    "goto": "No verified app logo in publisher README or repository",
+    "server": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2213,7 +2260,10 @@
     "mindolph": 1,
     "pecofence": 1,
     "file-viewer": 1,
-    "harness-remote": 1
+    "harness-remote": 1,
+    "repoprompt-ce": 1,
+    "goto": 1,
+    "server": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -2221,6 +2271,6 @@
     "Productivity": 10,
     "Creative": 6,
     "Utilities": 9,
-    "Developer": 17
+    "Developer": 18
   }
 }
