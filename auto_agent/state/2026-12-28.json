@@ -2040,7 +2040,37 @@
       "trends": [],
       "selected_date": "2026-12-28",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/ayangweb/BongoCat/master/plugins/pomodoro/resources/icon.png",
+      "copy": {
+        "en": {
+          "title": "BongoCat Download & Desktop Guide | NEXDO",
+          "meta_description": "Download BongoCat for Windows and macOS. Read about this open-source interactive desktop companion, custom models, and official repository steps.",
+          "keyword": "BongoCat desktop companion",
+          "summary": "BongoCat is an interactive desktop pet designed for Windows and macOS that displays an animated character reacting to your mouse, keyboard, and gamepad inputs. The software operates locally without requiring an internet connection and supports custom Live2D model integration. It is distributed under the Apache-2.0 license as an open-source utility.",
+          "benefits": "Provides real-time visual reactions to physical peripheral inputs like keystrokes and mouse movements. Functions completely offline to maintain user privacy without gathering telemetry.",
+          "install": "Visit the official GitHub releases page at https://github.com/ayangweb/BongoCat/releases to locate the correct file. Download either the Windows executable or the macOS disk image assets for your specific architecture.",
+          "limitations": "Requires manual model sourcing or custom Live2D configurations if you choose not to use the default appearance. Relies entirely on official repository sources for updates since no automated package manager channel is detailed."
+        },
+        "fr": {
+          "title": "BongoCat Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez BongoCat pour Windows et macOS. Découvrez ce compagnon de bureau interactif open source, ses modèles et les étapes d'installation officielles.",
+          "keyword": "compagnon de bureau BongoCat",
+          "summary": "BongoCat est un animal de compagnie virtuel interactif pour Windows et macOS qui affiche un personnage animé réagissant aux mouvements de la souris, du clavier et de la manette. Le logiciel fonctionne localement sans connexion Internet et prend en charge l'intégration de modèles Live2D personnalisés. Il est distribué sous licence Apache-2.0 en tant qu'utilitaire open source.",
+          "benefits": "Offre des réactions visuelles en temps réel aux actions sur les périphériques physiques tels que les frappes. Fonctionne entièrement hors ligne pour préserver la confidentialité des utilisateurs.",
+          "install": "Visitez la page officielle des versions GitHub sur https://github.com/ayangweb/BongoCat/releases pour trouver le fichier approprié. Téléchargez l'exécutable Windows ou l'image disque macOS correspondant à votre architecture.",
+          "limitations": "Nécessite la recherche manuelle de modèles ou des configurations Live2D personnalisées si vous ne souhaitez pas utiliser l'apparence par défaut. Dépend des sources du dépôt officiel pour les mises à jour."
+        },
+        "ar": {
+          "title": "BongoCat تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل BongoCat لنظامي التشغيل Windows وmacOS. تعرف على هذا الرفيق التفاعلي لسطح المكتب مفتوح المصدر والنماذج المخصصة وخطوات التثبيت الرسمية.",
+          "keyword": "برنامج BongoCat لسطح المكتب",
+          "summary": "BongoCat هو أليف افتراضي تفاعلي لسطح المكتب لنظامي التشغيل Windows وmacOS يعرض شخصية متحركة تتفاعل مع مدخلات الفأرة لوحة المفاتيح وحدة التحكم. يعمل البرنامج محلياً دون الحاجة إلى اتصال بالإنترنت ويدعم تكامل نماذج Live2D المخصصة. يتم توزيعه بموجب ترخيص Apache-2.0 كأداة مفتوحة المصدر.",
+          "benefits": "يوفر تفاعلات بصريّة في الوقت الفعلي مع مدخلات الأجهزة الطرفية الفعلية مثل ضغطات المفاتيح. يعمل دون اتصال بالإنترنت تماماً للحفاظ على خصوصية المستخدم دون جمع بيانات.",
+          "install": "تفضل بزيارة صفحة إصدارات GitHub الرسمية على https://github.com/ayangweb/BongoCat/releases لتحديد الملف الصحيح. قم بتنزيل ملف تشغيل Windows أو صورة قرص macOS وفقاً لبنية جهازك.",
+          "limitations": "يتطلب البحث اليدوي عن النماذج أو إعدادات Live2D المخصصة إذا لم تستخدم المظهر الافتراضي. يعتمد على مستودع المصدر الرسمي للتحديثات نظراً لعدم توفر قناة مدير حزم تلقائية."
+        }
+      }
     },
     {
       "id": "HELPMEEADICE/BANDORI-PET-REV",
@@ -2124,7 +2154,8 @@
     "vnote",
     "ramen",
     "kurlo",
-    "jietuba"
+    "jietuba",
+    "bongocat"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2164,7 +2195,8 @@
     "adrafinil": "No verified app logo in publisher README or repository",
     "wnr": "No verified app logo in publisher README or repository",
     "tuxmanager": "No verified app logo in publisher README or repository",
-    "mindolph": "No verified app logo in publisher README or repository"
+    "mindolph": "No verified app logo in publisher README or repository",
+    "edenexplorer": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2209,7 +2241,9 @@
     "wnr": 1,
     "tuxmanager": 1,
     "mindolph": 1,
-    "jietuba": 1
+    "jietuba": 1,
+    "edenexplorer": 1,
+    "bongocat": 1
   },
   "target_per_category": 10,
   "available_by_category": {
