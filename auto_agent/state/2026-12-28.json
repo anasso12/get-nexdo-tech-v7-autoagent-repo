@@ -2512,7 +2512,37 @@
       "trends": [],
       "selected_date": "2026-12-28",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/ravachol/kew/main/images/logo.png",
+      "copy": {
+        "en": {
+          "title": "kew Download & Desktop Guide | NEXDO",
+          "meta_description": "Download kew 4.4.6 for Windows x64. Explore a terminal-based music player with gapless playback, format support, and local library organization.",
+          "keyword": "kew music player",
+          "summary": "kew is a terminal-based music player designed for the command line interface, enabling users to listen to music privately and offline. It features a music library explorer, gapless playback, spectrum visualizer, and support for formats such as mp3, flac, opus, and wav. The application offers auto-generated playlists, playlist editing, lyrics support, and color covers in sixel-capable terminals.",
+          "benefits": "Provides offline music playback without algorithmic manipulation or ads. Supports various audio formats and includes features like replay gain, auto-resume, and playlist import or export.",
+          "install": "Download the official executable file kew-4.4.6-windows-x64.exe from the GitHub release repository. Run the installer on a compatible Windows system to set up the terminal music player.",
+          "limitations": "HE-AAC and E-AC-3 audio formats have caveats or are not supported. Crossfade functionality is experimental."
+        },
+        "fr": {
+          "title": "Télécharger kew : Guide et Installation | NEXDO",
+          "meta_description": "Téléchargez kew 4.4.6 pour Windows x64. Découvrez un lecteur de musique en terminal offrant lecture sans blancs et gestion de bibliothèque locale.",
+          "keyword": "kew lecteur de musique",
+          "summary": "kew est un lecteur de musique en terminal conçu pour écouter des morceaux de manière privée et hors ligne depuis l'interface de commande. Il propose l'exploration de bibliothèque, la lecture sans blancs, un visualiseur de spectre et la prise en charge de formats comme mp3, flac, opus et wav. L'outil intègre également la gestion des paroles, des listes de lecture modifiables et des thèmes basés sur les couleurs des albums.",
+          "benefits": "Permet une lecture audio locale et privée sans manipulation algorithmique. Intègre des fonctions de normalisation du volume et la prise en charge de formats audio variés.",
+          "install": "Téléchargez le fichier exécutable officiel kew-4.4.6-windows-x64.exe depuis le dépôt de versions GitHub. Exécutez le programme sur votre système Windows compatible pour installer l'application.",
+          "limitations": "Les formats HE-AAC et E-AC-3 présentent des restrictions ou ne sont pas pris en charge. La fonction de fondu enchaîné reste expérimentale."
+        },
+        "ar": {
+          "title": "تحميل برنامج kew ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل kew 4.4.6 لنظام ويندوز 64 بيت. اكتشف مشغل موسيقى عبر سطر الأوامر يدعم تشغيل الملفات بسلاسة واستعراض المكتبات محلياً.",
+          "keyword": "مشغل موسيقى kew",
+          "summary": "برنامج kew هو مشغل موسيقى للطرفية مصمم للاستماع إلى الملفات الصوتية بشكل خاص ودون اتصال بالإنترنت عبر واجهة الأوامر. يتضمن مستعرضاً لمكتبة الموسيقى، وتشغيلاً متصلاً بلا فواصل، وعارضاً للترددات، مع دعم لصيغ مثل mp3 وflac وopus وwav. يوفر التطبيق أيضاً قوائم تشغيل مولدة تلقائياً، وإمكانية تعديل القوائم، ودعم كلمات الأغاني.",
+          "benefits": "يوفر تشغيلاً محلياً للموسيقى بعيداً عن التلاعب الخوارزمي أو الإعلانات. يدعم تنسيقات صوتية متعددة ويحتوي على ميزات مثل استئناف التشغيل التلقائي وكسب إعادة التشغيل.",
+          "install": "قم بتنزيل ملف التنفيذ الرسمي kew-4.4.6-windows-x64.exe من مستودع الإصدارات على جيت هب. قم بتشغيل الملف على نظام ويندوز المتوافق لإتمام الإعداد.",
+          "limitations": "صيغ HE-AAC وE-AC-3 غير مدعومة بالكامل أو تواجه قيوداً. ميزة المزج المتقاطع لا تزال تجريبية."
+        }
+      }
     },
     {
       "id": "h0x91b/dev-3.0",
@@ -2624,7 +2654,8 @@
     "omni-macos",
     "kitty-tools",
     "myagents",
-    "yepanywhere"
+    "yepanywhere",
+    "kew"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2732,7 +2763,8 @@
     "netwatch": 1,
     "pdd": 1,
     "myagents": 1,
-    "yepanywhere": 1
+    "yepanywhere": 1,
+    "kew": 1
   },
   "target_per_category": 10,
   "available_by_category": {
