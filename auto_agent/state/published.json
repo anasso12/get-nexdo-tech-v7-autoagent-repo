@@ -57946,5 +57946,76 @@
         "limitations": "يتطلب إعداداً يدويًا للتكاملات المتقدمة مثل مديرات الأسرار الخارجية أو خطوط الأنابيب عبر سطر الأوامر. يعتمد على مسارات عمل نظام التحكم في الإصدارات Git لمزامنة مساحة العمل."
       }
     }
+  },
+  {
+    "id": "1003129155/jietuba",
+    "slug": "jietuba",
+    "name": "jietuba",
+    "description": "Open-source screenshot tool for Windows and macOS with scrolling capture, annotation, OCR, translation, pinned-image editing, screen recording and clipboard history. 开源截图工具，支持 Windows 和 macOS：长截图、标注、OCR、翻译、钉图编辑、录屏与剪贴板历史。",
+    "stars": 695,
+    "last_release": "2026-12-28T01:26:36Z",
+    "last_push": "2026-12-28T04:30:29Z",
+    "license": "MIT",
+    "assets": [
+      "jietuba-2.2.9-macos-arm64.dmg"
+    ],
+    "repo_url": "https://github.com/1003129155/jietuba",
+    "release_url": "https://github.com/1003129155/jietuba/releases/tag/release-2.2.9",
+    "topics": [
+      "clipboard-history",
+      "clipboard-manager",
+      "gif-recorder",
+      "image-pinning",
+      "macos",
+      "ocr",
+      "onnxruntime",
+      "paddleocr",
+      "rust",
+      "screen-capture",
+      "screen-recorder",
+      "screenshot",
+      "screenshot-annotation",
+      "screenshot-tool",
+      "scrolling-screenshot",
+      "snipping-tool",
+      "translation",
+      "windows"
+    ],
+    "category": "Utilities",
+    "score": 70.454,
+    "trends": [],
+    "selected_date": "2026-12-28",
+    "discovery_source": "GitHub",
+    "default_branch": "master2",
+    "logo_url": "https://raw.githubusercontent.com/1003129155/jietuba/master2/svg/%E6%89%98%E7%9B%98.svg",
+    "copy": {
+      "en": {
+        "title": "jietuba Download & Desktop Guide | NEXDO",
+        "meta_description": "Download jietuba, an open-source screenshot, annotation, OCR, translation, and clipboard history tool for Windows and macOS under MIT license.",
+        "keyword": "jietuba desktop download",
+        "summary": "jietuba is an open-source productivity utility designed for Windows and macOS that combines screenshot capture, annotation, scrolling screens, OCR, translation, screen recording, and clipboard history. It links captured images, pins, and clipboard entries together to let users easily search, filter, and reuse copied items. Built with C++ and Rust, it operates as a lightweight application supporting multi-monitor setups.",
+        "benefits": "Provides diverse annotation options alongside four-way scrolling capture and offline OCR capabilities. Integrates clipboard tracking and pinned image editing into a unified workflow.",
+        "install": "Obtain the installation assets directly from the official GitHub repository releases page. Verify compatibility with your operating system architecture before running the package.",
+        "limitations": "macOS requires version 15 or later with Apple Silicon. The application relies on specific system libraries and may require manual configuration for advanced features."
+      },
+      "fr": {
+        "title": "Télécharger jietuba et guide de bureau | NEXDO",
+        "meta_description": "Téléchargez jietuba, un outil open-source de capture d'écran, d'annotation, d'OCR et d'historique du presse-papiers pour Windows et macOS.",
+        "keyword": "télécharger jietuba",
+        "summary": "jietuba est un utilitaire open-source pour Windows et macOS regroupant capture d'écran, annotation, défilement, reconnaissance de texte OCR, traduction, enregistrement et gestion du presse-papiers. L'outil connecte les captures, les épingles et l'historique pour faciliter la recherche et la réutilisation des éléments copiés. Développé en C++ et Rust, il fonctionne de manière légère sur divers environnements d'affichage.",
+        "benefits": "Offre des outils d'annotation variés ainsi qu'une capture avec défilement dans quatre directions et une fonction OCR hors ligne. Intègre le suivi du presse-papiers et l'édition d'images épinglées dans un flux de travail unique.",
+        "install": "Récupérez les fichiers d'installation directement depuis la page officielle des versions du dépôt GitHub. Vérifiez la compatibilité avec l'architecture de votre système d'exploitation avant de lancer le programme.",
+        "limitations": "macOS requiert la version 15 ou ultérieure avec une puce Apple Silicon. L'application dépend de bibliothèques système spécifiques et peut nécessiter des configurations manuelles pour certaines fonctions avancées."
+      },
+      "ar": {
+        "title": "تحميل برنامج jietuba ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل jietuba، أداة لقطات الشاشة والتعليقات التوضيحية والتعرف البصري على الحروف وسجل الحافظة لنظامي التشغيل ويندوز وماك.",
+        "keyword": "تحميل برنامج jietuba",
+        "summary": "برنامج jietuba هو أداة إنتاجية مفتوحة المصدر لنظامي التشغيل ويندوز وماك تجمع بين التقاط الشاشة، والتعليقات التوضيحية، واللقطات طويلة التمرير، والتعرف البصري على الحروف، والترجمة، وتسجيل الشاشة، وسجل الحافظة. يربط البرنامج الصور الملتقطة والعناصر المثبتة والحافظة معاً لتسهيل البحث عن العناصر المنسوخة وإعادة استخدامها. بُني التطبيق باستخدام لغتي C++ وRust ليكون خفيف الوزن ويدعم إعدادات الشاشات المتعددة.",
+        "benefits": "يوفر خيارات تعليق توضيحي متنوعة إلى جانب التقاط بالتمرير في الاتجاهات الأربعة وقدرات التعرف البصري دون اتصال بالإنترنت. يدمج تتبع الحافظة وتحرير الصور المثبتة في مسار عمل موحد.",
+        "install": "احصل على ملفات التثبيت مباشرة من صفحة الإصدارات الرسمية في مستودع جيت هاب. تحقق من توافق النظام مع بنية نظام التشغيل لديك قبل تشغيل الحزمة.",
+        "limitations": "يتطلب نظام ماك إصدار 15 أو أحدث مع معالجات أبل سيليكون. يعتمد التطبيق على مكتبات نظام محددة وقد يتطلب تكويناً يدويًا للميزات المتقدمة."
+      }
+    }
   }
 ]
