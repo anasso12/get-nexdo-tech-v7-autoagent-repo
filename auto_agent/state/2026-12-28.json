@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 140410,
+      "stars": 140411,
       "last_release": "2026-12-23T01:47:07Z",
       "last_push": "2026-12-28T16:26:21Z",
       "license": "Apache-2.0",
@@ -221,7 +221,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 2017,
       "last_release": "2026-12-25T16:38:42Z",
-      "last_push": "2026-12-28T16:29:59Z",
+      "last_push": "2026-12-28T16:35:41Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.23-1.el9.aarch64.rpm",
@@ -251,7 +251,7 @@
         "winit"
       ],
       "category": "Creative",
-      "score": 74.656,
+      "score": 73.456,
       "trends": [],
       "selected_date": "2026-12-28",
       "discovery_source": "GitHub Productivity",
@@ -349,7 +349,7 @@
       "description": "Sing-Box Launcher — desktop sing-box GUI client for Windows and macOS (Linux from source): VLESS, REALITY, XHTTP, Hysteria2, AmneziaWG, WARP, Tailscale; config wizard, subscriptions, routing rules, per-process traffic profiler",
       "stars": 765,
       "last_release": "2026-12-28T12:14:33Z",
-      "last_push": "2026-12-28T16:30:53Z",
+      "last_push": "2026-12-28T16:45:00Z",
       "license": "GPL-3.0",
       "assets": [
         "singbox-launcher-v2.5.4-win64-setup.exe"
@@ -1738,7 +1738,7 @@
       "slug": "rtk",
       "name": "rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 91498,
+      "stars": 91500,
       "last_release": "2026-12-16T08:26:32Z",
       "last_push": "2026-12-28T15:11:11Z",
       "license": "Apache-2.0",
@@ -2207,6 +2207,71 @@
       "selected_date": "2026-12-28",
       "discovery_source": "GitHub Productivity",
       "default_branch": "master"
+    },
+    {
+      "id": "okteto/okteto",
+      "slug": "okteto",
+      "name": "okteto",
+      "description": "Develop your applications directly in your Kubernetes Cluster",
+      "stars": 3555,
+      "last_release": "2026-12-10T15:55:56Z",
+      "last_push": "2026-12-28T16:07:00Z",
+      "license": "Apache-2.0",
+      "assets": [
+        "okteto.exe"
+      ],
+      "repo_url": "https://github.com/okteto/okteto",
+      "release_url": "https://github.com/okteto/okteto/releases/tag/3.26.0",
+      "topics": [
+        "cloud-native",
+        "cloud-native-developers",
+        "debug",
+        "developer-tools",
+        "development",
+        "docker",
+        "hacktoberfest",
+        "helm",
+        "kubernetes",
+        "okteto"
+      ],
+      "category": "Developer",
+      "score": 59.51,
+      "trends": [],
+      "selected_date": "2026-12-28",
+      "discovery_source": "GitHub",
+      "default_branch": "master"
+    },
+    {
+      "id": "repoprompt/repoprompt-ce",
+      "slug": "repoprompt-ce",
+      "name": "repoprompt-ce",
+      "description": "Community edition of RepoPrompt: a native macOS context engineering app for AI coding agents, with an MCP CLI.",
+      "stars": 1013,
+      "last_release": "2026-11-21T02:35:07Z",
+      "last_push": "2026-12-28T15:58:48Z",
+      "license": "Apache-2.0",
+      "assets": [
+        "RepoPrompt-1.10.0-44.pkg"
+      ],
+      "repo_url": "https://github.com/repoprompt/repoprompt-ce",
+      "release_url": "https://github.com/repoprompt/repoprompt-ce/releases/tag/v1.10.0",
+      "topics": [
+        "ai-agents",
+        "coding-agents",
+        "context-engineering",
+        "developer-tools",
+        "macos",
+        "mcp",
+        "model-context-protocol",
+        "prompt-engineering",
+        "swift"
+      ],
+      "category": "Developer",
+      "score": 38.567,
+      "trends": [],
+      "selected_date": "2026-12-28",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -2260,7 +2325,11 @@
     "mindolph": "No verified app logo in publisher README or repository",
     "edenexplorer": "No verified app logo in publisher README or repository",
     "rtk": "No verified app logo in publisher README or repository",
-    "trilium-translation": "No verified app logo in publisher README or repository"
+    "trilium-translation": "No verified app logo in publisher README or repository",
+    "bandori-pet-rev": "No verified app logo in publisher README or repository",
+    "meetingbar": "No verified app logo in publisher README or repository",
+    "okteto": "No verified app logo in publisher README or repository",
+    "repoprompt-ce": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2311,7 +2380,11 @@
     "rtk": 1,
     "trilium-translation": 1,
     "omni-macos": 1,
-    "kitty-tools": 1
+    "kitty-tools": 1,
+    "bandori-pet-rev": 1,
+    "meetingbar": 1,
+    "okteto": 1,
+    "repoprompt-ce": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -2319,6 +2392,6 @@
     "Productivity": 12,
     "Creative": 8,
     "Utilities": 10,
-    "Developer": 12
+    "Developer": 14
   }
 }
