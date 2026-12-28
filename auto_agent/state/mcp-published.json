@@ -12378,5 +12378,445 @@
     },
     "owner_avatar": "https://avatars.githubusercontent.com/u/23619593?v=4",
     "metadata_checked": true
+  },
+  {
+    "id": "github-1189384516",
+    "slug": "repowise-dev-repowise-1189384516",
+    "name": "repowise",
+    "description": "More than a code graph - an open source index that joins your code to its past bugs, related changes, team decisions and production errors. For Claude Code, Codex, Cursor and any MCP client. Runs locally.",
+    "publisher": "repowise-dev",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/repowise-dev/repowise",
+    "url": "https://github.com/repowise-dev/repowise",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/271941743?v=4",
+    "homepage": "https://repowise.dev",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-28",
+    "kind": "mcp",
+    "stars": 8702,
+    "score": 3.9396689835223264,
+    "copy": {
+      "en": {
+        "title": "Repowise",
+        "meta_description": "Repowise is an open-source index for code repositories, designed to integrate with MCP clients like Claude Code, Cursor, and Codex.",
+        "summary": "Repowise functions as an open-source index that connects codebases with historical data, including past bugs, team decisions, and production errors. It is designed to operate locally and integrate with various MCP-compliant development clients.",
+        "why": "It provides a structured way to link code changes with historical context and documentation. The tool is compatible with multiple MCP clients, including Cursor and Claude Code.",
+        "caution": "As an MCP-based tool, users must verify compatibility with their specific development environment and ensure they have the necessary technical permissions to run local indexing services."
+      },
+      "fr": {
+        "title": "Repowise",
+        "meta_description": "Repowise est un index open-source pour dépôts de code, conçu pour s'intégrer aux clients MCP comme Claude Code, Cursor et Codex.",
+        "summary": "Repowise agit comme un index open-source reliant les bases de code à leurs données historiques, telles que les bugs passés, les décisions d'équipe et les erreurs de production. Il est conçu pour fonctionner localement et s'intégrer avec divers clients de développement compatibles MCP.",
+        "why": "Il offre une méthode structurée pour lier les modifications de code au contexte historique et à la documentation. L'outil est compatible avec plusieurs clients MCP, notamment Cursor et Claude Code.",
+        "caution": "En tant qu'outil basé sur MCP, les utilisateurs doivent vérifier la compatibilité avec leur environnement de développement spécifique et s'assurer de disposer des autorisations techniques nécessaires pour exécuter des services d'indexation locaux."
+      },
+      "ar": {
+        "title": "Repowise",
+        "meta_description": "Repowise هو فهرس مفتوح المصدر لمستودعات الكود، مصمم للتكامل مع عملاء MCP مثل Claude Code وCursor وCodex.",
+        "summary": "يعمل Repowise كفهرس مفتوح المصدر يربط قواعد الكود ببياناتها التاريخية، بما في ذلك الأخطاء السابقة وقرارات الفريق وأخطاء الإنتاج. تم تصميمه ليعمل محلياً ويتكامل مع العديد من عملاء التطوير المتوافقين مع بروتوكول MCP.",
+        "why": "يوفر طريقة منظمة لربط تغييرات الكود بالسياق التاريخي والوثائق. الأداة متوافقة مع العديد من عملاء MCP، بما في ذلك Cursor وClaude Code.",
+        "caution": "باعتبارها أداة تعتمد على بروتوكول MCP، يجب على المستخدمين التحقق من التوافق مع بيئة التطوير الخاصة بهم والتأكد من امتلاك الأذونات التقنية اللازمة لتشغيل خدمات الفهرسة المحلية."
+      }
+    }
+  },
+  {
+    "id": "github-1176469774",
+    "slug": "knowsuchagency-mcp2cli-1176469774",
+    "name": "mcp2cli",
+    "description": "Turn any MCP, OpenAPI, or GraphQL server into a CLI — at runtime, with zero codegen",
+    "publisher": "knowsuchagency",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/knowsuchagency/mcp2cli",
+    "url": "https://github.com/knowsuchagency/mcp2cli",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/11974795?v=4",
+    "homepage": "https://pypi.org/project/mcp2cli/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-28",
+    "kind": "mcp",
+    "stars": 2473,
+    "score": 3.393399695293102,
+    "copy": {
+      "en": {
+        "title": "mcp2cli",
+        "meta_description": "A command-line interface tool for interacting with MCP, OpenAPI, and GraphQL servers at runtime without requiring code generation.",
+        "summary": "mcp2cli is a utility designed to transform MCP, OpenAPI, or GraphQL servers into command-line interfaces. It operates at runtime to facilitate interaction without the need for pre-existing code generation.",
+        "why": "It allows developers to interface with various server types directly through the terminal. The tool aims to streamline workflows by eliminating the overhead typically associated with generating client-side code.",
+        "caution": "As this is a command-line utility hosted on GitHub, users must possess technical proficiency to configure the environment and manage dependencies securely."
+      },
+      "fr": {
+        "title": "mcp2cli",
+        "meta_description": "Un outil en ligne de commande pour interagir avec des serveurs MCP, OpenAPI ou GraphQL sans génération de code préalable.",
+        "summary": "mcp2cli est un utilitaire conçu pour transformer des serveurs MCP, OpenAPI ou GraphQL en interfaces en ligne de commande. Il fonctionne au moment de l'exécution pour permettre des interactions sans nécessiter de génération de code.",
+        "why": "Il permet aux développeurs d'interagir avec divers types de serveurs directement via le terminal. L'outil vise à simplifier les flux de travail en éliminant les étapes habituelles de génération de code client.",
+        "caution": "S'agissant d'un utilitaire en ligne de commande hébergé sur GitHub, une expertise technique est requise pour configurer l'environnement et gérer les dépendances de manière sécurisée."
+      },
+      "ar": {
+        "title": "mcp2cli",
+        "meta_description": "أداة سطر أوامر للتفاعل مع خوادم MCP وOpenAPI وGraphQL في وقت التشغيل دون الحاجة إلى إنشاء كود مسبق.",
+        "summary": "تعد mcp2cli أداة مساعدة مصممة لتحويل خوادم MCP أو OpenAPI أو GraphQL إلى واجهات سطر أوامر. تعمل الأداة في وقت التشغيل لتسهيل التفاعل دون الحاجة إلى إنشاء كود برمجي مسبق.",
+        "why": "تتيح للمطورين التفاعل مع أنواع مختلفة من الخوادم مباشرة عبر الجهاز الطرفي. تهدف الأداة إلى تبسيط سير العمل من خلال إلغاء الخطوات المعتادة لإنشاء كود العميل.",
+        "caution": "بما أن هذه الأداة عبارة عن برنامج سطر أوامر مستضاف على GitHub، يجب على المستخدمين امتلاك خبرة تقنية كافية لإعداد البيئة وإدارة التبعيات بشكل آمن."
+      }
+    }
+  },
+  {
+    "id": "github-960549454",
+    "slug": "sylphxai-anymd-960549454",
+    "name": "anymd",
+    "description": "Any file → clean Markdown for AI agents: PDF, Word, PowerPoint, Excel, EPUB, HTML and web pages, images (OCR), audio and video (metadata, subtitles, transcripts). A fast Rust MCP server and CLI that runs on your machine. No API key.",
+    "publisher": "SylphxAI",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/SylphxAI/anymd",
+    "url": "https://github.com/SylphxAI/anymd",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/206448049?v=4",
+    "homepage": "https://anymd.sylphx.com",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-28",
+    "kind": "mcp",
+    "stars": 1142,
+    "score": 3.0580462303952816,
+    "copy": {
+      "en": {
+        "title": "anymd",
+        "meta_description": "A Rust-based MCP server and CLI tool designed to convert various file formats and media into clean Markdown for use with AI agents.",
+        "summary": "anymd is a local tool that processes documents, images, and media files into Markdown format. It operates as an MCP server and CLI utility built with Rust.",
+        "why": "It enables local conversion of diverse file types like PDFs, spreadsheets, and transcripts without requiring external API keys. The tool is designed to integrate directly into AI agent workflows via the Model Context Protocol.",
+        "caution": "As a technical CLI and MCP server, this tool requires local installation and environment configuration; users should review permissions and system dependencies before execution."
+      },
+      "fr": {
+        "title": "anymd",
+        "meta_description": "Un serveur MCP et outil CLI en Rust pour convertir des fichiers et médias en Markdown propre pour les agents IA.",
+        "summary": "anymd est un utilitaire local permettant de convertir des documents, images et médias au format Markdown. Il fonctionne comme un serveur MCP et une interface en ligne de commande développée en Rust.",
+        "why": "Il permet la conversion locale de divers types de fichiers, tels que des PDF ou des transcriptions, sans nécessiter de clés API externes. L'outil est conçu pour s'intégrer directement aux flux de travail des agents IA via le protocole MCP.",
+        "caution": "En tant qu'outil technique CLI et serveur MCP, son installation nécessite une configuration locale ; veuillez vérifier les permissions et les dépendances système avant toute utilisation."
+      },
+      "ar": {
+        "title": "anymd",
+        "meta_description": "خادم MCP وأداة سطر أوامر بلغة Rust لتحويل الملفات والوسائط إلى تنسيق Markdown لاستخدامها مع وكلاء الذكاء الاصطناعي.",
+        "summary": "تعد أداة anymd أداة محلية تقوم بتحويل المستندات والصور والوسائط إلى تنسيق Markdown. تعمل الأداة كخادم MCP وواجهة سطر أوامر تم تطويرها باستخدام لغة Rust.",
+        "why": "تتيح الأداة التحويل المحلي لأنواع مختلفة من الملفات مثل ملفات PDF وجداول البيانات والنصوص دون الحاجة إلى مفاتيح واجهة برمجة تطبيقات خارجية. صُممت الأداة لتتكامل مباشرة مع سير عمل وكلاء الذكاء الاصطناعي عبر بروتوكول MCP.",
+        "caution": "بما أن هذه الأداة تقنية وتعمل عبر سطر الأوامر، فهي تتطلب إعداداً محلياً؛ يرجى مراجعة الأذونات ومتطلبات النظام قبل البدء في التشغيل."
+      }
+    }
+  },
+  {
+    "id": "github-950628723",
+    "slug": "inditextech-mcp-teams-server-950628723",
+    "name": "mcp-teams-server",
+    "description": "An MCP (Model Context Protocol) server implementation for Microsoft Teams integration, providing capabilities to read messages, create messages, reply to messages, mention members.",
+    "publisher": "InditexTech",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/InditexTech/mcp-teams-server",
+    "url": "https://github.com/InditexTech/mcp-teams-server",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/128586778?v=4",
+    "homepage": "https://opensource.inditex.com/en/projects/mcp-teams-server/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-28",
+    "kind": "mcp",
+    "stars": 474,
+    "score": 2.6766936096248664,
+    "copy": {
+      "en": {
+        "title": "mcp-teams-server",
+        "meta_description": "An open-source Model Context Protocol server for Microsoft Teams integration. Manage messages and member mentions via MCP-compatible clients.",
+        "summary": "mcp-teams-server is an open-source implementation designed to bridge Microsoft Teams functionality with the Model Context Protocol. It enables MCP-compliant clients to interact with Teams messaging features.",
+        "why": "This server allows developers to programmatically read, create, and reply to messages within a Teams environment. It also supports member mentions, facilitating automated communication workflows.",
+        "caution": "This is a technical server implementation requiring manual configuration and environment setup; ensure you review the repository documentation for specific API permission requirements and security implications."
+      },
+      "fr": {
+        "title": "mcp-teams-server",
+        "meta_description": "Serveur Model Context Protocol pour l'intégration de Microsoft Teams. Gérez vos messages et mentions via des clients compatibles MCP.",
+        "summary": "mcp-teams-server est une implémentation open-source conçue pour connecter les fonctionnalités de Microsoft Teams au protocole MCP. Il permet aux clients compatibles MCP d'interagir avec les messages de la plateforme.",
+        "why": "Ce serveur permet aux développeurs de lire, créer et répondre aux messages au sein d'un environnement Teams. Il prend également en charge les mentions de membres pour faciliter les flux de travail automatisés.",
+        "caution": "Il s'agit d'une implémentation technique nécessitant une configuration manuelle ; veuillez consulter la documentation du dépôt pour les exigences d'autorisation API et les implications de sécurité."
+      },
+      "ar": {
+        "title": "mcp-teams-server",
+        "meta_description": "خادم بروتوكول سياق النموذج (MCP) لدمج Microsoft Teams. يتيح إدارة الرسائل والإشارات عبر العملاء المتوافقين مع MCP.",
+        "summary": "يعد mcp-teams-server تطبيقاً مفتوح المصدر مصمماً لربط وظائف Microsoft Teams ببروتوكول سياق النموذج (MCP). يتيح هذا الخادم للعملاء المتوافقين مع MCP التفاعل مع ميزات المراسلة في Teams.",
+        "why": "يسمح هذا الخادم للمطورين بقراءة الرسائل وإنشائها والرد عليها برمجياً داخل بيئة Teams. كما يدعم إشارات الأعضاء، مما يسهل سير عمل الاتصالات المؤتمتة.",
+        "caution": "هذا التطبيق عبارة عن خادم تقني يتطلب إعداداً يدوياً؛ يرجى مراجعة وثائق المستودع لمعرفة متطلبات أذونات واجهة برمجة التطبيقات (API) والاعتبارات الأمنية المتعلقة بالاستخدام."
+      }
+    }
+  },
+  {
+    "id": "github-1368938383",
+    "slug": "3dneweraai-3d-new-era-ai-1368938383",
+    "name": "3d-new-era-ai",
+    "description": "Open-source home design and floor plan editor in Rust (a Sweet Home 3D alternative) with a built-in MCP server: your AI agent draws walls, furnishes rooms, checks lighting and ergonomics, and renders photos — live, on your own machine.",
+    "publisher": "3dneweraai",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/3dneweraai/3d-new-era-ai",
+    "url": "https://github.com/3dneweraai/3d-new-era-ai",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/365972731?v=4",
+    "homepage": "https://3dneweraai.github.io/3d-new-era-ai/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-28",
+    "kind": "mcp",
+    "stars": 441,
+    "score": 2.645422269349092,
+    "copy": {
+      "en": {
+        "title": "3d-new-era-ai",
+        "meta_description": "An open-source home design and floor plan editor built in Rust featuring an integrated MCP server for AI-assisted room layout and rendering.",
+        "summary": "3d-new-era-ai is an open-source floor plan editor developed in Rust that serves as an alternative to Sweet Home 3D. It includes a built-in Model Context Protocol (MCP) server to facilitate AI-assisted design tasks.",
+        "why": "The software allows users to manage wall placement, furniture arrangement, and lighting ergonomics locally on their own hardware. By utilizing an MCP server, it enables AI agents to interact directly with the design environment for automated rendering.",
+        "caution": "As an open-source project, users must manage their own local environment setup and dependencies; ensure your system meets the requirements for Rust-based applications before installation."
+      },
+      "fr": {
+        "title": "3d-new-era-ai",
+        "meta_description": "Éditeur de plans de maison open-source en Rust avec serveur MCP intégré pour la conception assistée par IA et le rendu local.",
+        "summary": "3d-new-era-ai est un éditeur de plans de maison open-source écrit en Rust, conçu comme une alternative à Sweet Home 3D. Il intègre un serveur MCP pour permettre aux agents IA d'assister la conception et le rendu.",
+        "why": "Cet outil permet de gérer le placement des murs, l'ameublement et l'ergonomie de l'éclairage directement sur votre machine. L'intégration du protocole MCP facilite l'interaction entre les agents IA et les données de conception.",
+        "caution": "En tant que projet open-source, l'installation nécessite une configuration manuelle de l'environnement local ; vérifiez la compatibilité de votre système avec les outils basés sur Rust."
+      },
+      "ar": {
+        "title": "3d-new-era-ai",
+        "meta_description": "محرر مخططات منزلية مفتوح المصدر بلغة Rust مع خادم MCP مدمج لتصميم الغرف وتقديم الرسوم بمساعدة الذكاء الاصطناعي.",
+        "summary": "يعد 3d-new-era-ai محرر مخططات منزلية مفتوح المصدر تم تطويره بلغة Rust كبديل لبرنامج Sweet Home 3D. يتضمن البرنامج خادم MCP مدمج لتسهيل مهام التصميم بمساعدة الذكاء الاصطناعي.",
+        "why": "يتيح البرنامج للمستخدمين التحكم في وضع الجدران وتأثيث الغرف والتحقق من الإضاءة محلياً على أجهزتهم الخاصة. يساعد بروتوكول MCP في تمكين وكلاء الذكاء الاصطناعي من التفاعل مباشرة مع بيئة التصميم.",
+        "caution": "باعتباره مشروعاً مفتوح المصدر، يتطلب البرنامج إعداداً يدوياً للبيئة المحلية؛ تأكد من توافق نظامك مع متطلبات تشغيل التطبيقات المبنية بلغة Rust قبل البدء."
+      }
+    }
+  },
+  {
+    "id": "github-1456302476",
+    "slug": "jasonsutter87-sketchcraft-1456302476",
+    "name": "sketchcraft",
+    "description": "SketchCraft: free, open-source SketchUp alternative. Draw an outline. Push/Pull 3D modeler in Rust: desktop app, CLI and MCP server.",
+    "publisher": "jasonsutter87",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/jasonsutter87/sketchcraft",
+    "url": "https://github.com/jasonsutter87/sketchcraft",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/12101475?v=4",
+    "homepage": "https://trysketchcraft.com",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-28",
+    "kind": "mcp",
+    "stars": 365,
+    "score": 2.5634810853944106,
+    "copy": {
+      "en": {
+        "title": "SketchCraft",
+        "meta_description": "Explore SketchCraft, an open-source 3D modeling tool built in Rust that functions as a desktop application, CLI, and MCP server.",
+        "summary": "SketchCraft is an open-source 3D modeling utility designed for creating outlines and utilizing push/pull functionality. It is developed in Rust and provides interfaces as a desktop application, command-line tool, and MCP server.",
+        "why": "It offers a specialized alternative for users seeking 3D modeling capabilities within an MCP-compatible environment. The project is built in Rust, which may provide performance benefits for technical workflows.",
+        "caution": "As an open-source project, users should verify system compatibility and dependencies before installation, as the MCP server implementation requires specific technical configuration."
+      },
+      "fr": {
+        "title": "SketchCraft",
+        "meta_description": "Découvrez SketchCraft, un outil de modélisation 3D open-source en Rust, fonctionnant comme application de bureau, CLI et serveur MCP.",
+        "summary": "SketchCraft est un utilitaire de modélisation 3D open-source conçu pour le dessin de contours et la manipulation de volumes. Il est développé en Rust et propose des interfaces sous forme d'application de bureau, d'outil en ligne de commande et de serveur MCP.",
+        "why": "Il constitue une alternative spécialisée pour les utilisateurs ayant besoin de capacités de modélisation 3D dans un environnement compatible MCP. Le développement en Rust peut offrir des avantages en termes de performance pour les tâches techniques.",
+        "caution": "En tant que projet open-source, vérifiez la compatibilité système et les dépendances avant l'installation, car la configuration du serveur MCP nécessite des compétences techniques spécifiques."
+      },
+      "ar": {
+        "title": "SketchCraft",
+        "meta_description": "اكتشف SketchCraft، أداة نمذجة ثلاثية الأبعاد مفتوحة المصدر مبنية بلغة Rust وتعمل كتطبيق سطح مكتب وواجهة سطر أوامر وخادم MCP.",
+        "summary": "SketchCraft هي أداة نمذجة ثلاثية الأبعاد مفتوحة المصدر مصممة لإنشاء المخططات واستخدام وظائف السحب والإفلات. تم تطوير البرنامج بلغة Rust ويوفر واجهات كأداة لسطح المكتب، وأداة سطر أوامر، وخادم MCP.",
+        "why": "يوفر البرنامج بديلاً متخصصاً للمستخدمين الذين يحتاجون إلى إمكانيات النمذجة ثلاثية الأبعاد ضمن بيئة متوافقة مع بروتوكول MCP. قد يوفر البناء بلغة Rust مزايا في الأداء لسير العمل التقني.",
+        "caution": "باعتباره مشروعاً مفتوح المصدر، يجب على المستخدمين التحقق من توافق النظام والمتطلبات قبل التثبيت، حيث يتطلب إعداد خادم MCP تكويناً تقنياً محدداً."
+      }
+    }
+  },
+  {
+    "id": "github-950568971",
+    "slug": "inditextech-mcp-server-simulator-ios-idb-950568971",
+    "name": "mcp-server-simulator-ios-idb",
+    "description": "A Model Context Protocol (MCP) server that enables LLMs to interact with iOS simulators through natural language commands.",
+    "publisher": "InditexTech",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/InditexTech/mcp-server-simulator-ios-idb",
+    "url": "https://github.com/InditexTech/mcp-server-simulator-ios-idb",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/128586778?v=4",
+    "homepage": "https://opensource.inditex.com/en/projects/mcp-server-simulator-ios-idb/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-28",
+    "kind": "mcp",
+    "stars": 346,
+    "score": 2.5403294747908736,
+    "copy": {
+      "en": {
+        "title": "mcp-server-simulator-ios-idb",
+        "meta_description": "Explore the mcp-server-simulator-ios-idb tool for integrating LLMs with iOS simulators via the Model Context Protocol.",
+        "summary": "The mcp-server-simulator-ios-idb is a specialized server designed to facilitate communication between LLMs and iOS simulators. It utilizes the Model Context Protocol to translate natural language commands into actionable simulator operations.",
+        "why": "This tool provides a bridge for developers looking to automate or interact with iOS simulator environments using LLM-based workflows. It leverages the idb (iOS Debug Bridge) tool to execute commands within the simulator ecosystem.",
+        "caution": "This is a technical developer utility requiring local environment configuration; ensure you have the necessary idb dependencies and iOS development tools installed before use."
+      },
+      "fr": {
+        "title": "mcp-server-simulator-ios-idb",
+        "meta_description": "Découvrez mcp-server-simulator-ios-idb, un serveur MCP permettant aux LLM d'interagir avec les simulateurs iOS via des commandes en langage naturel.",
+        "summary": "Le projet mcp-server-simulator-ios-idb est un serveur conçu pour permettre aux modèles de langage d'interagir avec les simulateurs iOS. Il utilise le protocole MCP pour traduire des instructions textuelles en commandes exploitables par le simulateur.",
+        "why": "Cet outil aide les développeurs à automatiser les interactions avec les simulateurs iOS en utilisant des flux de travail basés sur les LLM. Il s'appuie sur l'outil idb pour assurer la communication avec l'environnement de simulation.",
+        "caution": "Il s'agit d'un utilitaire technique nécessitant une configuration locale ; assurez-vous de disposer des dépendances idb et des outils de développement iOS requis avant toute installation."
+      },
+      "ar": {
+        "title": "mcp-server-simulator-ios-idb",
+        "meta_description": "استكشف أداة mcp-server-simulator-ios-idb لربط نماذج اللغة بمحاكيات iOS عبر بروتوكول سياق النموذج.",
+        "summary": "يعد mcp-server-simulator-ios-idb خادماً متخصصاً يتيح لنماذج اللغة التفاعل مع محاكيات iOS من خلال أوامر اللغة الطبيعية. يعتمد المشروع على بروتوكول سياق النموذج (MCP) لتنفيذ العمليات داخل بيئة المحاكاة.",
+        "why": "توفر هذه الأداة جسراً للمطورين الذين يسعون لأتمتة التفاعل مع محاكيات iOS باستخدام سير عمل يعتمد على الذكاء الاصطناعي. تستخدم الأداة جسر تصحيح أخطاء iOS (idb) لتنفيذ الأوامر المطلوبة.",
+        "caution": "هذه أداة تقنية تتطلب إعداداً محلياً للبيئة؛ تأكد من تثبيت تبعيات idb وأدوات تطوير iOS اللازمة على جهازك قبل البدء في الاستخدام."
+      }
+    }
+  },
+  {
+    "id": "github-842193898",
+    "slug": "xihanfun-xihan-basicapp-842193898",
+    "name": "XiHan.BasicApp",
+    "description": "🔥 A beautiful general-purpose admin kernel on .NET 10 + Vue 3, ready out of the box, the top pick for the AI era. Multi-tenancy, RBAC + ABAC down to field level, approval workflows, form/report/print designers, codegen, chat and calls, AI assistants, plugins, OAuth2/OIDC. PostgreSQL/MySQL/SQL Server. One API over HTTP, gRPC and MCP.",
+    "publisher": "XiHanFun",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/XiHanFun/XiHan.BasicApp",
+    "url": "https://github.com/XiHanFun/XiHan.BasicApp",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/112676665?v=4",
+    "homepage": "https://basicapp.docs.xihanfun.com",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-28",
+    "kind": "mcp",
+    "stars": 314,
+    "score": 2.4983105537896004,
+    "copy": {
+      "en": {
+        "title": "XiHan.BasicApp",
+        "meta_description": "Explore XiHan.BasicApp, an admin kernel built on .NET 10 and Vue 3, featuring multi-tenancy, RBAC/ABAC, and MCP integration for developers.",
+        "summary": "XiHan.BasicApp is a general-purpose administrative kernel designed for .NET 10 and Vue 3 environments. It provides a foundational framework for building enterprise applications with support for multi-tenancy and complex authorization models.",
+        "why": "The project includes built-in support for RBAC and ABAC, allowing for granular control down to the field level. It also offers integration capabilities for HTTP, gRPC, and the Model Context Protocol (MCP).",
+        "caution": "As this is a developer-focused GitHub project, users must manage their own hosting, database configuration, and security implementation; ensure you review the repository documentation for specific system requirements."
+      },
+      "fr": {
+        "title": "XiHan.BasicApp",
+        "meta_description": "Découvrez XiHan.BasicApp, un noyau d'administration basé sur .NET 10 et Vue 3, intégrant le support multi-tenant, RBAC/ABAC et le protocole MCP.",
+        "summary": "XiHan.BasicApp est un noyau d'administration polyvalent conçu pour les environnements .NET 10 et Vue 3. Il propose une structure de base pour le développement d'applications d'entreprise avec des fonctionnalités de gestion multi-tenant.",
+        "why": "Le projet intègre des modèles d'autorisation RBAC et ABAC permettant une gestion précise des accès au niveau des champs. Il prend également en charge les protocoles HTTP, gRPC et le Model Context Protocol (MCP).",
+        "caution": "En tant que projet GitHub destiné aux développeurs, l'hébergement, la configuration de la base de données et la sécurité sont à la charge de l'utilisateur ; consultez la documentation technique pour les prérequis système."
+      },
+      "ar": {
+        "title": "XiHan.BasicApp",
+        "meta_description": "اكتشف XiHan.BasicApp، نواة إدارية مبنية على .NET 10 و Vue 3، تدعم تعدد المستأجرين، ونظام الصلاحيات RBAC/ABAC، وبروتوكول MCP.",
+        "summary": "يعد XiHan.BasicApp نواة إدارية عامة مصممة لبيئات .NET 10 و Vue 3. يوفر إطار عمل أساسي لبناء تطبيقات المؤسسات مع دعم ميزات تعدد المستأجرين.",
+        "why": "يتضمن المشروع دعماً مدمجاً لنظامي RBAC و ABAC، مما يسمح بالتحكم الدقيق في الوصول على مستوى الحقول. كما يوفر إمكانيات تكامل عبر بروتوكولات HTTP و gRPC و Model Context Protocol (MCP).",
+        "caution": "بما أن هذا المشروع مخصص للمطورين على GitHub، فإن مسؤولية الاستضافة وإعداد قواعد البيانات والأمان تقع على عاتق المستخدم؛ يرجى مراجعة وثائق المشروع لمعرفة متطلبات النظام المحددة."
+      }
+    }
+  },
+  {
+    "id": "github-939583958",
+    "slug": "dmontgomery40-mcp-3d-printer-server-939583958",
+    "name": "mcp-3D-printer-server",
+    "description": "Connects MCP to major 3D printer APIs (Orca, FULU's Orca/Bambu, OctoPrint, Klipper, Duet, Repetier, Prusa, Creality). Control prints, monitor status, and perform advanced STL operations like scaling, rotation, sectional editing, and base extension. Includes slicing and visualization.",
+    "publisher": "DMontgomery40",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/DMontgomery40/mcp-3D-printer-server",
+    "url": "https://github.com/DMontgomery40/mcp-3D-printer-server",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/130489651?v=4",
+    "homepage": "https://dmontgomery40.github.io/mcp-3D-printer-server/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-28",
+    "kind": "mcp",
+    "stars": 291,
+    "score": 2.4653828514484184,
+    "copy": {
+      "en": {
+        "title": "mcp-3D-printer-server",
+        "meta_description": "Connect your MCP environment to 3D printer APIs including OctoPrint, Klipper, and Bambu. Manage prints and STL files directly via this server interface.",
+        "summary": "mcp-3D-printer-server is a GitHub-hosted project designed to bridge MCP environments with various 3D printer APIs. It provides tools for monitoring print status and performing basic STL file manipulations.",
+        "why": "This tool supports integration with multiple printer ecosystems such as OctoPrint, Klipper, and Prusa. It enables users to perform technical operations like scaling and sectional editing within their workflow.",
+        "caution": "This is a technical project requiring manual setup; ensure your local network security is configured correctly before connecting printer APIs to your MCP instance."
+      },
+      "fr": {
+        "title": "mcp-3D-printer-server",
+        "meta_description": "Connectez votre environnement MCP aux API d'imprimantes 3D comme OctoPrint ou Klipper. Gérez vos impressions et fichiers STL via cette interface serveur.",
+        "summary": "mcp-3D-printer-server est un projet open source hébergé sur GitHub permettant de relier les environnements MCP aux API d'imprimantes 3D. Il offre des fonctionnalités de surveillance et de manipulation de fichiers STL.",
+        "why": "L'outil prend en charge une large gamme d'écosystèmes d'impression tels que Bambu, Klipper et Duet. Il facilite les opérations techniques comme la mise à l'échelle et l'édition sectionnelle des modèles.",
+        "caution": "Ce projet nécessite une installation technique manuelle ; vérifiez la sécurité de votre réseau local avant de connecter vos API d'imprimante à votre instance MCP."
+      },
+      "ar": {
+        "title": "mcp-3D-printer-server",
+        "meta_description": "اربط بيئة MCP الخاصة بك بواجهات برمجة تطبيقات الطابعات ثلاثية الأبعاد مثل OctoPrint وKlipper. تحكم في الطباعة وقم بمعالجة ملفات STL عبر هذا الخادم.",
+        "summary": "يعد mcp-3D-printer-server مشروعاً متاحاً على GitHub يهدف إلى ربط بيئات MCP بواجهات برمجة تطبيقات الطابعات ثلاثية الأبعاد المختلفة. يوفر المشروع أدوات لمراقبة حالة الطباعة وإجراء عمليات تعديل على ملفات STL.",
+        "why": "يدعم هذا المشروع التكامل مع أنظمة طابعات متعددة مثل OctoPrint وKlipper وPrusa. كما يتيح للمستخدمين تنفيذ عمليات تقنية مثل تغيير الحجم والتحرير المقطعي للنماذج.",
+        "caution": "يتطلب هذا المشروع إعداداً تقنياً يدوياً؛ تأكد من ضبط إعدادات أمان الشبكة المحلية بشكل صحيح قبل ربط واجهات برمجة تطبيقات الطابعة ببيئة MCP الخاصة بك."
+      }
+    }
+  },
+  {
+    "id": "github-1150677698",
+    "slug": "joshuaswarren-remnic-1150677698",
+    "name": "remnic",
+    "description": "Open-source memory and context for user-aware agents: scoped memory, provenance, retrieval quality, correction, boundaries, evals, and MCP/HTTP access.",
+    "publisher": "joshuaswarren",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/joshuaswarren/remnic",
+    "url": "https://github.com/joshuaswarren/remnic",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/816217?v=4",
+    "homepage": "https://remnic.ai",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-28",
+    "kind": "mcp",
+    "stars": 258,
+    "score": 2.413299764081252,
+    "copy": {
+      "en": {
+        "title": "Remnic",
+        "meta_description": "Explore Remnic, an open-source tool for managing memory and context in user-aware agents via MCP and HTTP protocols.",
+        "summary": "Remnic is an open-source project designed to provide memory and context management for user-aware agents. It facilitates scoped memory, provenance tracking, and retrieval quality through MCP and HTTP interfaces.",
+        "why": "It offers developers a structured framework for managing agent boundaries and correction mechanisms. The project emphasizes provenance and retrieval quality for more reliable agent interactions.",
+        "caution": "As a technical developer tool hosted on GitHub, ensure your environment meets the specific dependencies required for MCP integration and review the source code for security implications regarding data persistence."
+      },
+      "fr": {
+        "title": "Remnic",
+        "meta_description": "Découvrez Remnic, un outil open-source pour la gestion de la mémoire et du contexte des agents via les protocoles MCP et HTTP.",
+        "summary": "Remnic est un projet open-source conçu pour gérer la mémoire et le contexte des agents conscients de l'utilisateur. Il permet la gestion de la mémoire délimitée, la traçabilité et la qualité de récupération via des interfaces MCP et HTTP.",
+        "why": "Il propose aux développeurs un cadre structuré pour gérer les limites des agents et les mécanismes de correction. Le projet met l'accent sur la provenance et la qualité des données pour des interactions plus fiables.",
+        "caution": "En tant qu'outil technique hébergé sur GitHub, vérifiez que votre environnement répond aux dépendances nécessaires pour l'intégration MCP et examinez le code source concernant la persistance des données."
+      },
+      "ar": {
+        "title": "Remnic",
+        "meta_description": "استكشف Remnic، أداة مفتوحة المصدر لإدارة الذاكرة والسياق للوكلاء البرمجيين عبر بروتوكولات MCP وHTTP.",
+        "summary": "يعد Remnic مشروعاً مفتوح المصدر مصمماً لتوفير إدارة الذاكرة والسياق للوكلاء البرمجيين المدركين للمستخدم. يسهل المشروع الذاكرة المحددة النطاق وتتبع المصدر وجودة الاسترجاع من خلال واجهات MCP وHTTP.",
+        "why": "يوفر للمطورين إطاراً منظماً لإدارة حدود الوكلاء وآليات التصحيح. يركز المشروع على المصدر وجودة الاسترجاع للحصول على تفاعلات أكثر موثوقية للوكلاء.",
+        "caution": "باعتباره أداة تقنية للمطورين مستضافة على GitHub، تأكد من أن بيئتك تلبي المتطلبات اللازمة لتكامل MCP وقم بمراجعة الكود المصدري فيما يتعلق بخصوصية وأمن البيانات."
+      }
+    }
   }
 ]
