@@ -2385,7 +2385,37 @@
       "trends": [],
       "selected_date": "2026-12-28",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/hAcKlyc/MyAgents/main/src-tauri/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "MyAgents Download & Desktop Guide | NEXDO",
+          "meta_description": "Download MyAgents for macOS and Windows. Explore this local-first personal AI assistant workbench featuring zero-token conditional tasks and model handoff.",
+          "keyword": "MyAgents desktop app",
+          "summary": "MyAgents is a local-first personal AI assistant workbench and autonomous task system built with Tauri 2 and Rust. It features zero-token conditional tasks that only wake up AI when changes are detected, alongside multi-model handoff for Claude, Codex, Antigravity, and DeepSeek. Users can manage project workspaces, sync with mobile messaging channels, and run tasks locally without complex cloud configuration.",
+          "benefits": "Enables local execution with zero-token background polling by using conditional command triggers before waking the AI. Connects desktop workflows to mobile messaging platforms like Telegram and DingTalk for continuous conversation management.",
+          "install": "Download the appropriate setup installer or disk image for your operating system from the official GitHub releases page. Run the installation package directly on your macOS or Windows machine to get started.",
+          "limitations": "Requires macOS 13+ or Windows 10+ to operate. Proper operation depends on configuring external model APIs, subscriptions, or local CLIs."
+        },
+        "fr": {
+          "title": "Télécharger MyAgents et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez MyAgents pour macOS et Windows. Découvrez cet assistant IA personnel local avec tâches conditionnelles zéro jeton et transfert de modèles.",
+          "keyword": "application bureau MyAgents",
+          "summary": "MyAgents est un établi d'assistant IA personnel et un système de tâches autonome axé sur le local, conçu avec Tauri 2 et Rust. Il intègre des tâches conditionnelles sans jeton qui n'activent l'IA qu'en cas de changement détecté, ainsi qu'un transfert de modèles entre Claude, Codex, Antigravity et DeepSeek. Les utilisateurs peuvent gérer des espaces de travail de projets, synchroniser des canaux de messagerie mobiles et exécuter des tâches en local.",
+          "benefits": "Permet une exécution locale avec des vérifications conditionnelles pour éviter la consommation inutile de jetons en arrière-plan. Relie les flux de travail de bureau aux plateformes de messagerie mobiles telles que Telegram et DingTalk pour un suivi continu.",
+          "install": "Téléchargez l'installateur ou l'image disque correspondante pour votre système d'exploitation depuis la page officielle des versions sur GitHub. Exécutez directement le paquet d'installation sur votre machine macOS ou Windows.",
+          "limitations": "Nécessite macOS 13+ ou Windows 10+ pour fonctionner. Le bon fonctionnement dépend de la configuration d'API de modèles externes, d'abonnements ou d'interfaces en ligne de commande locales."
+        },
+        "ar": {
+          "title": "تحميل برنامج MyAgents ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل MyAgents لأنظمة macOS و Windows. استكشف منصة مساعد الذكاء الاصطناعي الشخصية هذه التي تعمل محلياً مع مهام مشروطة وخالية من الرموز.",
+          "keyword": "تطبيق سطح المكتب MyAgents",
+          "summary": "برنامج MyAgents هو مساحة عمل لمساعد الذكاء الاصطناعي الشخصي ونظام مهام ذاتي يعطي الأولوية للتشغيل المحلي، ومبني باستخدم تقنية Tauri 2 و Rust. يتميز بمهام مشروطة لا تستهلك الرموز وتوقظ الذكاء الاصطناعي فقط عند اكتشاف تغييرات، إلى جانب دعم التبديل بين نماذج مثل Claude وCodex وAntigravity وDeepSeek. يمكن للمستخدمين إدارة مساحات عمل المشاريع، المزامنة مع قنوات المراسلة للهواتف المحمولة، وتشغيل المهام محلياً.",
+          "benefits": "يوفر تشغيلاً محلياً مع مراقبة لا تستهلك الرموز عبر استخدام محفزات الأوامر المشروطة قبل تنشيط الذكاء الاصطناعي. يربط بين سير العمل على سطح المكتب ومنصات المراسلة عبر الهاتف المحمول مثل Telegram وDingTalk لمتابعة المحادثات بسلاسة.",
+          "install": "قم بتنزيل مثبت الإعداد أو صورة القرص المناسبة لنظام تشغيلك من صفحة الإصدارات الرسمية على GitHub. شغّل حزمة التثبيت مباشرة على جهازك الذي يعمل بنظام macOS أو Windows.",
+          "limitations": "يتطلب تشغيل البرنامج نظام macOS 13+ أو Windows 10+. يعتمد التشغيل السليم على تكوين واجهات برمجة التطبيقات النماذج الخارجية، أو الاشتراكات، أو واجهات الأوامر المحلية."
+        }
+      }
     },
     {
       "id": "kzahel/yepanywhere",
@@ -2562,7 +2592,8 @@
     "jietuba",
     "bongocat",
     "omni-macos",
-    "kitty-tools"
+    "kitty-tools",
+    "myagents"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2609,7 +2640,9 @@
     "bandori-pet-rev": "No verified app logo in publisher README or repository",
     "meetingbar": "No verified app logo in publisher README or repository",
     "okteto": "No verified app logo in publisher README or repository",
-    "repoprompt-ce": "No verified app logo in publisher README or repository"
+    "repoprompt-ce": "No verified app logo in publisher README or repository",
+    "netwatch": "No verified app logo in publisher README or repository",
+    "pdd": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2664,7 +2697,10 @@
     "bandori-pet-rev": 1,
     "meetingbar": 1,
     "okteto": 1,
-    "repoprompt-ce": 1
+    "repoprompt-ce": 1,
+    "netwatch": 1,
+    "pdd": 1,
+    "myagents": 1
   },
   "target_per_category": 10,
   "available_by_category": {
