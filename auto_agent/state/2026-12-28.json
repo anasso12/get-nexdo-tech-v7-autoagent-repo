@@ -2644,7 +2644,37 @@
       "trends": [],
       "selected_date": "2026-12-28",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/mscrivo/OotD/main/assets/ootd-logo.svg",
+      "copy": {
+        "en": {
+          "title": "OotD Download & Desktop Guide | NEXDO",
+          "meta_description": "Download OotD to pin a live Microsoft Outlook calendar, inbox, or tasks directly to your Windows desktop. Free under the MIT License.",
+          "keyword": "OotD Windows desktop Outlook",
+          "summary": "OotD is a Windows application that places a live Microsoft Outlook view directly on your desktop. It keeps your calendar, inbox, tasks, or custom folders visible all day without requiring Outlook to remain in the foreground. Released under the MIT License, the software has been maintained since 2005.",
+          "benefits": "Provides continuous desktop visibility for Outlook items to streamline daily scheduling and task management. Automatically handles x86 and x64 bitness matching for compatible versions of Microsoft Outlook.",
+          "install": "Obtain the ootd-5.8.1.exe asset from the official GitHub release page or the project website. Run the installer, noting that it will automatically fetch and install the .NET 11 Desktop Runtime if absent.",
+          "limitations": "Requires Windows 10 or newer and classic Microsoft Outlook 2010 or newer; the new Outlook for Windows is not supported."
+        },
+        "fr": {
+          "title": "OotD Téléchargement et Guide | NEXDO",
+          "meta_description": "Téléchargez OotD pour afficher un calendrier, une boîte de réception ou des tâches Outlook en direct sur votre bureau Windows.",
+          "keyword": "OotD bureau Windows Outlook",
+          "summary": "OotD est une application Windows qui affiche une vue Microsoft Outlook en direct directement sur votre bureau. Elle permet de garder votre calendrier, votre boîte de réception ou vos tâches visibles toute la journée sans laisser Outlook au premier plan. Distribué sous licence MIT, ce logiciel est maintenu depuis 2005.",
+          "benefits": "Permet de garder les éléments Outlook constamment visibles pour optimiser la gestion quotidienne du temps et des tâches. Gère automatiquement la compatibilité entre les architectures x86 et x64 de Microsoft Outlook.",
+          "install": "Récupérez le fichier ootd-5.8.1.exe depuis la page des versions GitHub officielle ou le site web du projet. Exécutez le programme d'installation, qui téléchargera et installera automatiquement le runtime .NET 11 Desktop si nécessaire.",
+          "limitations": "Nécessite Windows 10 ou une version ultérieure ainsi que Microsoft Outlook classique 2010 ou plus récent ; le nouveau Outlook pour Windows n'est pas pris en charge."
+        },
+        "ar": {
+          "title": "OotD تحميل وتطبيق سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل OotD لتثبيت تقويم Outlook أو صندوق الوارد أو المهام مباشرة على سطح مكتب ويندوز. مرخص برخصة MIT المجانية.",
+          "keyword": "OotD ويندوز سطح المكتب أوتلوك",
+          "summary": "تطبيق OotD لنظام ويندوز يتيح وضع عرض مباشر لبرنامج Microsoft Outlook على سطح المكتب مباشرة. صُمم للحفاظ على التقويم أو صندوق الوارد أو المهام مرئية طوال اليوم دون الحاجة لإبقاء أوتلوك في المقدمة. البرنامج متاح بموجب ترخيص MIT ويتم تطويره وصيانته منذ عام 2005.",
+          "benefits": "يوفر رؤية مستمرة لعناصر أوتلوك على سطح المكتب لتسهيل إدارة الجداول الزمنية والمهام اليومية. يتولى تلقائياً مطابقة توافق النواة x86 و x64 مع الإصدار المثبت من مايكروسوفت أوتلوك.",
+          "install": "قم بتنزيل ملف ootd-5.8.1.exe من صفحة الإصدارات الرسمية على جيثب أو من موقع المشروع. ثم قم بتشغيل المثبت، مع ملاحظة أنه يقوم تلقائياً بتنزيل وتثبيت بيئة تشغيل .NET 11 Desktop Runtime إذا لم تكن موجودة مسبقاً.",
+          "limitations": "يتطلب نظام ويندوز 10 أو أحدث وإصدار مايكروسوفت أوتلوك الكلاسيكي 2010 أو أحدث، حيث لا يتم دعم إصدار أوتلوك الجديد لنظام ويندوز."
+        }
+      }
     },
     {
       "id": "amanthanvi/noctty",
@@ -2686,7 +2716,8 @@
     "myagents",
     "yepanywhere",
     "kew",
-    "dev-3-0"
+    "dev-3-0",
+    "ootd"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2796,7 +2827,8 @@
     "myagents": 1,
     "yepanywhere": 1,
     "kew": 1,
-    "dev-3-0": 1
+    "dev-3-0": 1,
+    "ootd": 1
   },
   "target_per_category": 10,
   "available_by_category": {
