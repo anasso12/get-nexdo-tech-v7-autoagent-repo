@@ -2580,7 +2580,37 @@
       "trends": [],
       "selected_date": "2026-12-28",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/h0x91b/dev-3.0/main/docs/icon.png",
+      "copy": {
+        "en": {
+          "title": "dev-3.0 Download & Desktop Guide | NEXDO",
+          "meta_description": "Download dev-3.0 desktop software to manage parallel AI coding agents via Kanban boards, git worktrees, and tmux. Read setup and usage constraints.",
+          "keyword": "dev-3.0 desktop client",
+          "summary": "dev-3.0 functions as mission control for managing a fleet of parallel AI coding agents using a Kanban board interface. Each task card corresponds to a separate git worktree, terminal instance, and isolated agent environment supporting tools like Claude Code, Codex, and Gemini CLI. It is categorized as a developer tool rather than a standalone IDE.",
+          "benefits": "Users can run multiple AI agents simultaneously without file conflicts by leveraging isolated git worktrees. The built-in review panel enables diff inspection with syntax highlighting before merging agent work.",
+          "install": "Retrieve the appropriate installer assets, such as stable-macos-arm64-dev-3.0.dmg or stable-macos-x64-dev-3.0.dmg, directly from the official GitHub repository releases. Follow standard operating system prompts to complete application installation.",
+          "limitations": "Requires familiarity with git workflows and terminal management tools like tmux. Specific compatibility details for Windows and Linux distributions remain unspecified in current release data."
+        },
+        "fr": {
+          "title": "dev-3.0 Téléchargement et Guide du Bureau | NEXDO",
+          "meta_description": "Téléchargez le logiciel de bureau dev-3.0 pour gérer des agents de codage IA parallèles via des tableaux Kanban, des worktrees git et tmux.",
+          "keyword": "client de bureau dev-3.0",
+          "summary": "dev-3.0 sert de centre de contrôle pour exécuter plusieurs agents de codage IA en parallèle via une interface de tableau Kanban. Chaque tâche se voit attribuer un espace de travail git worktree distinct, un terminal et un agent dédié compatible avec Claude Code, Codex et Gemini CLI. Cet outil est conçu spécifiquement pour les développeurs et ne constitue pas un EDI complet.",
+          "benefits": "L'utilisation de worktrees git isolés permet d'exécuter de nombreux agents simultanément sans interférer avec les fichiers des autres tâches. Le panneau de révision intégré permet d'inspecter les modifications de code à l'aide d'une coloration syntaxique.",
+          "install": "Téléchargez les fichiers d'installation compatibles, tels que stable-macos-arm64-dev-3.0.dmg ou stable-macos-x64-dev-3.0.dmg, depuis la page officielle des versions sur GitHub. Exécutez ensuite le programme d'installation selon la procédure standard de votre système.",
+          "limitations": "Une bonne maîtrise des flux de travail git et des environnements de terminal est nécessaire. Les spécifications exactes de compatibilité pour Linux et Windows ne sont pas détaillées dans la documentation."
+        },
+        "ar": {
+          "title": "dev-3.0 تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج سطح المكتب dev-3.0 لإدارة وكلاء الترميز بالذكاء الاصطناعي عبر لوحات كانبان وأشجار عمل جيت وبيئات تيرمينال.",
+          "keyword": "تطبيق سطح المكتب dev-3.0",
+          "summary": "يعمل dev-3.0 كمركز تحكم لإدارة أسطول من وكلاء البرمجة المدعومين بالذكاء الاصطناعي بالتوازي باستخدام واجهة لوحة كانبان. ترتبط كل مهمة بـ شجرة عمل جيت منفصلة ووحدة طرفية خاصة بها ووكيل مستقل يدعم أدوات مثل Claude Code وCodex وGemini CLI. يعد التطبيق أداة مطور مخصصة وليست بيئة تطوير متكاملة مستقلة.",
+          "benefits": "يمكن تشغيل وكلاء متعددين في نفس الوقت دون تداخل في الملفات بفضل عزل أشجار العمل. تتيح لوحة المراجعة المدمجة فحص الفروق البرمجية مع تمييز الصيغ قبل عملية الدمج.",
+          "install": "احصل على حزم التثبيت الملائمة مثل stable-macos-arm64-dev-3.0.dmg أو stable-macos-x64-dev-3.0.dmg مباشرة من صفحة الإصدارات الرسمية على جيت هب. ثم اتبع إرشادات نظام التشغيل المعتادة لإكمال التثبيت.",
+          "limitations": "يتطلب استخدام البرنامج الإلمام بمهام جيت وأدوات إدارة المحطة الطرفية. لم تُحدد تفاصيل التوافق الخاصة بأنظمة لينكس ويندوز بالكامل في البيانات المتوفرة."
+        }
+      }
     },
     {
       "id": "mscrivo/OotD",
@@ -2655,7 +2685,8 @@
     "kitty-tools",
     "myagents",
     "yepanywhere",
-    "kew"
+    "kew",
+    "dev-3-0"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2764,7 +2795,8 @@
     "pdd": 1,
     "myagents": 1,
     "yepanywhere": 1,
-    "kew": 1
+    "kew": 1,
+    "dev-3-0": 1
   },
   "target_per_category": 10,
   "available_by_category": {
