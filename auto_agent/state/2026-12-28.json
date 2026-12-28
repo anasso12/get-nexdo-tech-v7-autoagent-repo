@@ -1923,7 +1923,37 @@
       "trends": [],
       "selected_date": "2026-12-28",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/hanxiao/omni-macos/main/site/omni/assets/icon.png",
+      "copy": {
+        "en": {
+          "title": "omni-macos Download & Desktop Guide | NEXDO",
+          "meta_description": "Download omni-macos to search your Mac files by meaning using Apple silicon GPU or ANE. Read installation steps and system requirements.",
+          "keyword": "omni-macos download",
+          "summary": "omni-macos is a native macOS application designed to search documents, code, photos, recordings, and videos by meaning in any language. It runs entirely on Apple silicon hardware using the Mac's GPU or Neural Engine, and includes a command line interface along with an MCP server for AI agents.",
+          "benefits": "Enables semantic search across multiple file types locally on your hardware. Provides a command line utility and MCP server integration for external agents.",
+          "install": "Run brew install omni in your terminal or download the Omni-0.25.2.dmg file directly from the official GitHub releases page. Drag the application to your Applications folder to complete setup.",
+          "limitations": "Requires Apple silicon and macOS 14 or later. First launch requires downloading embedding models and optional OCR or decision models ranging from 0.4 GB to over 16 GB."
+        },
+        "fr": {
+          "title": "Télécharger omni-macos | Guide Bureau NEXDO",
+          "meta_description": "Téléchargez omni-macos pour rechercher des fichiers sur Mac par signification sur Apple silicon. Consultez le guide d'installation.",
+          "keyword": "omni-macos télécharger",
+          "summary": "omni-macos est une application native pour macOS qui permet de rechercher des documents, du code, des photos, des enregistrements et des vidéos par le sens dans n'importe quelle langue. Elle s'exécute entièrement sur les puces Apple silicon via le GPU ou le Neural Engine, et intègre une interface en ligne de commande ainsi qu'un serveur MCP.",
+          "benefits": "Permet une recherche sémantique locale sur votre matériel sans dépendre d'un stockage cloud externe. Offre un accès en ligne de commande et des outils adaptés aux agents IA.",
+          "install": "Exécutez brew install omni dans votre terminal ou téléchargez le fichier Omni-0.25.2.dmg depuis la page officielle des versions GitHub. Glissez ensuite l'application dans votre dossier Applications.",
+          "limitations": "Nécessite une architecture Apple silicon et macOS 14 ou une version ultérieure. Le premier lancement télécharge des modèles d'incorporation et optionnels pouvant atteindre plusieurs gigaoctets."
+        },
+        "ar": {
+          "title": "تحميل برنامج omni-macos | دليل سطح المكتب NEXDO",
+          "meta_description": "قم بتنزيل omni-macos للبحث في ملفات ماك حسب المعنى باستخدام شرائح أبل سيليكون. اطلع على خطوات التثبيت والمتطلبات.",
+          "keyword": "تحميل omni-macos",
+          "summary": "تطبيق omni-macos هو برنامج أصلي لنظام macOS يتيح البحث في المستندات، والرموز البرمجية، والصصور، والتسجيلات، ومقاطع الفيديو حسب المعنى بأي لغة. يعمل بالكامل على معالجات أبل سيليكون مستخدماً وحدة معالجة الرسوميات أو المحرك العصبي، ويتضمن واجهة سطر أوامر وخادم MCP لعملاء الذكاء الاصطناعي.",
+          "benefits": "يوفر إمكانية البحث الدلالي لمختلف أنواع الملفات محلياً على جهازك. يتضمن أدوات سطر أوامر وتكامل مع الخوادم لخدمة وكلاء الذكاء الاصطناعي.",
+          "install": "قم بتنفيذ أمر brew install omni في الطرفية أو قم بتنزيل ملف Omni-0.25.2.dmg من صفحة الإصدارات الرسمية على جيت هب. اسحب التطبيق بعد ذلك إلى مجلد التطبيقات لإكمال التثبيت.",
+          "limitations": "يتطلب أجهزة أبل سيليكون ونظام تشغيل macOS 14 أو أحدث. يتطلب التشغيل الأول تنزيل نماذج البيانات والذكاء الاصطناعي الاختيارية التي قد تصل أحجامها إلى عدة جيجابايتات."
+        }
+      }
     },
     {
       "id": "YyAdnBug/kitty-tools",
@@ -2155,7 +2185,8 @@
     "ramen",
     "kurlo",
     "jietuba",
-    "bongocat"
+    "bongocat",
+    "omni-macos"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2196,7 +2227,9 @@
     "wnr": "No verified app logo in publisher README or repository",
     "tuxmanager": "No verified app logo in publisher README or repository",
     "mindolph": "No verified app logo in publisher README or repository",
-    "edenexplorer": "No verified app logo in publisher README or repository"
+    "edenexplorer": "No verified app logo in publisher README or repository",
+    "rtk": "No verified app logo in publisher README or repository",
+    "trilium-translation": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2243,7 +2276,10 @@
     "mindolph": 1,
     "jietuba": 1,
     "edenexplorer": 1,
-    "bongocat": 1
+    "bongocat": 1,
+    "rtk": 1,
+    "trilium-translation": 1,
+    "omni-macos": 1
   },
   "target_per_category": 10,
   "available_by_category": {
