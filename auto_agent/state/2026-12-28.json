@@ -663,7 +663,36 @@
       "source_type": "flathub",
       "discovery_source": "Flathub",
       "logo_url": "https://dl.flathub.org/media/com/diffingo/fwbackups.desktop/6a090f84ec68f727f506bd63e2662443/icons/128x128/com.diffingo.fwbackups.desktop.png",
-      "source_readme": "A feature-rich, user-friendly backup program fwbackups saves copies of your documents, either once or on a schedule, and restores them when\n      you need them. Save backups on your computer, on another drive or on a remote host over SSH Choose between a direct copy of your files and an archive, with optional compression Copy only files that changed (incremental backup) with direct copy Configure multiple backups, each on their own schedule"
+      "source_readme": "A feature-rich, user-friendly backup program fwbackups saves copies of your documents, either once or on a schedule, and restores them when\n      you need them. Save backups on your computer, on another drive or on a remote host over SSH Choose between a direct copy of your files and an archive, with optional compression Copy only files that changed (incremental backup) with direct copy Configure multiple backups, each on their own schedule",
+      "copy": {
+        "en": {
+          "title": "fwbackups Download & Desktop Guide | NEXDO",
+          "meta_description": "Download fwbackups for desktop. Learn how to install this GPL-2.0-or-later backup program via Flatpak and manage scheduled copies securely.",
+          "keyword": "fwbackups desktop",
+          "summary": "fwbackups is a backup utility distributed as a Flatpak application under the GPL-2.0-or-later license. It allows users to save copies of documents once or on a schedule, and restore them when needed. Backups can be stored locally, on another drive, or on a remote host via SSH.",
+          "benefits": "Users can choose between direct file copies and compressed archives, including support for incremental backups. It enables the configuration of multiple distinct backup tasks, each with its own schedule.",
+          "install": "Obtain the Flatpak application package from the official Flathub repository. Follow the repository instructions to complete the installation on a compatible desktop system.",
+          "limitations": "Specific device compatibility details and the exact release date are unknown based on current publisher data. Installation relies entirely on the availability and configuration of Flatpak on the host system."
+        },
+        "fr": {
+          "title": "Télécharger fwbackups : Guide de bureau | NEXDO",
+          "meta_description": "Téléchargez fwbackups pour le bureau. Installez ce programme de sauvegarde sous licence GPL-2.0-or-later via Flatpak pour vos copies planifiées.",
+          "keyword": "fwbackups bureau",
+          "summary": "fwbackups est un utilitaire de sauvegarde distribué en tant qu'application Flatpak sous licence GPL-2.0-or-later. Il permet de sauvegarder des documents de manière ponctuelle ou planifiée et de les restaurer si nécessaire. Les sauvegardes peuvent être enregistrées localement, sur un autre disque ou sur un hôte distant via SSH.",
+          "benefits": "Il est possible de choisir entre une copie directe et une archive avec compression optionnelle, tout en prenant en charge les sauvegardes incrémentielles. Le programme permet de configurer plusieurs tâches de sauvegarde distinctes, chacune possédant son propre calendrier.",
+          "install": "Récupérez le paquet de l'application Flatpak depuis le dépôt officiel Flathub. Suivez les instructions du dépôt pour finaliser l'installation sur votre système de bureau.",
+          "limitations": "Les détails précis sur la compatibilité des appareils et la date de la dernière version ne sont pas spécifiés dans les données de l'éditeur. L'installation dépend de la configuration fonctionnelle de Flatpak sur votre machine."
+        },
+        "ar": {
+          "title": "تحميل برنامج fwbackups ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج النسخ الاحتياطي fwbackups لأنظمة سطح المكتب. تعرف على طريقة تثبيت التطبيق عبر Flatpak وفق ترخيص GPL-2.0-or-later.",
+          "keyword": "fwbackups سطح المكتب",
+          "summary": "برنامج fwbackups هو أداة نسخ احتياطي متوفرة في شكل تطبيق Flatpak بموجب ترخيص GPL-2.0-or-later. تتيح الأداة حفظ نسخ من المستندات لمرة واحدة أو وفق جدول زمني محدد واستعادتها عند الحاجة. يمكن تخزين النسخ الاحتياطية على جهاز الكمبيوتر أو على محرك أقراص آخر أو على مضيف بعيد عبر بروتوكول SSH.",
+          "benefits": "يمكن الاختيار بين النسخ المباشر للملفات أو حفظها كأرشيف مع خيار الضغط ودعم النسخ الاحتياطي التزايدي. تتيح الأداة إعداد مهام نسخ احتياطي متعددة بحيث يكون لكل مهمة جدولها الزمني الخاص.",
+          "install": "احصل على حزمة تطبيق Flatpak من مستودع Flathub الرسمي. اتبع الإرشادات الموجودة في المستودع لإتمام عملية التثبيت على نظام سطح المكتب المتوافق لديك.",
+          "limitations": "تفاصيل توافق الأجهزة المحددة وتاريخ الإصدار الأخير غير متوفرة في البيانات الحالية للناشر. يعتمد التثبيت كلياً على توفر بيئة Flatpak وإعدادها على نظام المضيف."
+        }
+      }
     },
     {
       "id": "c9dev/penguin-mail",
@@ -1615,9 +1644,26 @@
       "default_branch": "main"
     }
   ],
-  "published": [],
-  "failures": {},
-  "attempts": {},
+  "published": [
+    "fwbackups"
+  ],
+  "failures": {
+    "activitywatch": "No verified app logo in publisher README or repository",
+    "rclone": "No verified app logo in publisher README or repository",
+    "singbox-launcher": "No verified app logo in publisher README or repository",
+    "snx-rs": "No verified app logo in publisher README or repository",
+    "cli": "No verified app logo in publisher README or repository",
+    "slackdump": "No verified app logo in publisher README or repository"
+  },
+  "attempts": {
+    "activitywatch": 1,
+    "rclone": 1,
+    "singbox-launcher": 1,
+    "snx-rs": 1,
+    "cli": 1,
+    "slackdump": 1,
+    "fwbackups": 1
+  },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 9,
