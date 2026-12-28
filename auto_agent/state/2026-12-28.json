@@ -112,7 +112,37 @@
       "trends": [],
       "selected_date": "2026-12-28",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/vnotex/vnote/master/src/data/core/logo/256x256/vnote.png",
+      "copy": {
+        "en": {
+          "title": "vnote Download & Desktop Guide | NEXDO",
+          "meta_description": "Download vnote for desktop. Explore this open-source note-taking platform supporting Markdown, AsciiDoc, Typst, and mind maps.",
+          "keyword": "vnote desktop",
+          "summary": "vnote is a Qt-based open-source note-taking platform designed for managing and editing multiple document formats with native speed. It supports Markdown, AsciiDoc, Typst, rich text, plain text, code files, checklists, and mind maps. Users can view PDF documents and images directly within the application.",
+          "benefits": "Provides multi-format document editing and organization capabilities within a single interface. Operates as a free, open-source application under the LGPL-3.0 license.",
+          "install": "Obtain the installation files from the official GitHub repository at https://github.com/vnotex/vnote/releases/latest. Select the appropriate asset for your operating system to proceed with setup.",
+          "limitations": "Requires Qt 6.9 or newer, as older Qt 5.15 versions and Windows 7 are no longer supported."
+        },
+        "fr": {
+          "title": "vnote Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez vnote pour le bureau. Découvrez cette plateforme de notes open-source prenant en charge Markdown, AsciiDoc, Typst et cartes mentales.",
+          "keyword": "vnote bureau",
+          "summary": "vnote est une application de prise de notes open-source basée sur Qt, conçue pour gérer et éditer de nombreux formats de documents. Elle prend en charge Markdown, AsciiDoc, Typst, le texte riche, le texte brut, les fichiers de code, les listes de tâches et les cartes mentales. Les utilisateurs peuvent également visionner des fichiers PDF et des images grâce au lecteur intégré.",
+          "benefits": "Permet de rédiger et d'organiser divers formats de documents textuels et visuels au même endroit. Distribué sous licence open-source LGPL-3.0.",
+          "install": "Récupérez les fichiers d'installation depuis le dépôt GitHub officiel à l'adresse https://github.com/vnotex/vnote/releases/latest. Choisissez l'exécutable compatible avec votre système d'exploitation pour effectuer l'installation.",
+          "limitations": "Nécessite Qt 6.9 ou une version ultérieure, car Qt 5.15 et Windows 7 ne sont plus pris en charge."
+        },
+        "ar": {
+          "title": "vnote تنزيل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل vnote لسطح المكتب. استكشف منصة تدوين الملاحظات مفتوحة المصدر التي تدعم Markdown وAsciiDoc وTypst والخرائط الذهنية.",
+          "keyword": "vnote سطح المكتب",
+          "summary": "تطبيق vnote هو منصة تدوين ملاحظات مفتوحة المصدر تعتمد على إطار عمل Qt، مخصصة لإدارة وتحرير تنسيق المستندات المتعددة بسرعة أصلية. يدعم التطبيق تنسيقات Markdown وAsciiDoc وTypst والنصوص المنسقة والعادية وملفات الشفرات وقوائم المهام والخرائط الذهنية. كما يمكن للمستخدمين استعراض مستندات PDF والرسومات ضمن العارض المدمج.",
+          "benefits": "يوفر إمكانيات تحرير وتنظيم المستندات بتنسيقات متعددة داخل واجهة واحدة. يتم توفير التطبيق كبرمجية حرة ومفتوحة المصدر تحت رخصة LGPL-3.0.",
+          "install": "احصل على ملفات التثبيت من مستودع GitHub الرسمي عبر الرابط https://github.com/vnotex/vnote/releases/latest. اختر الملف المناسب لنظام التشغيل الخاص بك للمتابعة.",
+          "limitations": "يتطلب التطبيق إصدار Qt 6.9 أو أحدث، حيث توقف دعم إصدارات Qt 5.15 ونظام Windows 7."
+        }
+      }
     },
     {
       "id": "ClementTsang/bottom",
@@ -1645,7 +1675,8 @@
     }
   ],
   "published": [
-    "fwbackups"
+    "fwbackups",
+    "vnote"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1653,7 +1684,17 @@
     "singbox-launcher": "No verified app logo in publisher README or repository",
     "snx-rs": "No verified app logo in publisher README or repository",
     "cli": "No verified app logo in publisher README or repository",
-    "slackdump": "No verified app logo in publisher README or repository"
+    "slackdump": "No verified app logo in publisher README or repository",
+    "virtnbdbackup": "No verified app logo in publisher README or repository",
+    "espconnect": "No verified app logo in publisher README or repository",
+    "openxplorer": "No verified app logo in publisher README or repository",
+    "vykar": "No verified app logo in publisher README or repository",
+    "docker-credential-helpers": "No verified app logo in publisher README or repository",
+    "moonlight-qt": "No verified app logo in publisher README or repository",
+    "i2pd": "No verified app logo in publisher README or repository",
+    "alvin9999-sub": "No verified app logo in publisher README or repository",
+    "compartment": "No verified app logo in publisher README or repository",
+    "codex": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -1662,7 +1703,18 @@
     "snx-rs": 1,
     "cli": 1,
     "slackdump": 1,
-    "fwbackups": 1
+    "fwbackups": 1,
+    "virtnbdbackup": 1,
+    "espconnect": 1,
+    "openxplorer": 1,
+    "vykar": 1,
+    "docker-credential-helpers": 1,
+    "moonlight-qt": 1,
+    "i2pd": 1,
+    "alvin9999-sub": 1,
+    "compartment": 1,
+    "codex": 1,
+    "vnote": 1
   },
   "target_per_category": 10,
   "available_by_category": {
