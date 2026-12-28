@@ -963,7 +963,37 @@
       "trends": [],
       "selected_date": "2026-12-28",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/stormhop/kurlo/main/.github/assets/profile-logo-light.png",
+      "copy": {
+        "en": {
+          "title": "kurlo Download & Desktop Guide | NEXDO",
+          "meta_description": "Download kurlo, a free open-source API client for HTTP, GraphQL, gRPC, and message brokers. Manage requests as YAML files via official repositories.",
+          "keyword": "kurlo API client desktop",
+          "summary": "Kurlo is a free, open-source desktop API client built with Go and system WebView to interact with HTTP, GraphQL, gRPC, Kafka, NATS, RabbitMQ, MQTT, and SOAP services. It stores collections as readable YAML files directly inside your Git repository for team collaboration. The application operates without requiring user accounts, paid subscription tiers, or telemetry tracking.",
+          "benefits": "Requests are saved as repository files to integrate smoothly with standard pull request reviews. The software supports external secret managers and optional local AI models while masking sensitive values.",
+          "install": "Obtain the installation assets for macOS, Windows, or Linux directly from the official GitHub releases page or repository download links. Follow the documented verification steps to validate the signed application files before execution.",
+          "limitations": "Requires manual configuration for advanced integrations like external secret managers or command-line pipelines. Relies on Git version control workflows for team workspace synchronization."
+        },
+        "fr": {
+          "title": "kurlo Download & Desktop Guide | NEXDO",
+          "meta_description": "Téléchargez kurlo, un client API open-source gratuit pour HTTP, GraphQL, gRPC et courtiers de messages. Fichiers YAML gérés via les dépôts officiels.",
+          "keyword": "kurlo client API bureau",
+          "summary": "Kurlo est un client API de bureau libre et open-source conçu avec Go et system WebView pour gérer les services HTTP, GraphQL, gRPC, Kafka, NATS, RabbitMQ, MQTT et SOAP. Il enregistre les requêtes sous forme de fichiers YAML directement dans votre dépôt pour faciliter le travail d'équipe. L'application fonctionne sans compte utilisateur, sans abonnement payant et sans télémétrie.",
+          "benefits": "Les requêtes sont stockées sous forme de fichiers lisibles pour s'intégrer aux revues de code standard. Le logiciel gère les gestionnaires de secrets externes et des modèles d'IA optionnels tout en masquant les données sensibles.",
+          "install": "Téléchargez les fichiers d'installation compatibles macOS, Windows ou Linux depuis la page officielle des versions GitHub. Veillez à suivre les instructions de vérification pour valider les signatures des fichiers avant l'exécution.",
+          "limitations": "Nécessite une configuration manuelle pour les intégrations avancées telles que les gestionnaires de secrets ou les pipelines en ligne de commande. Dépend des flux de travail Git pour la synchronisation des espaces de travail."
+        },
+        "ar": {
+          "title": "kurlo Download & Desktop Guide | NEXDO",
+          "meta_description": "تحميل تطبيق kurlo، عميل واجهة برمجة تطبيقات مفتوح المصدر لبروتوكولات HTTP وGraphQL وgRPC. إدارة الطلبات بملفات YAML عبر المستودعات الرسمية.",
+          "keyword": "kurlo عميل واجهة برمجة التطبيقات",
+          "summary": "كورلو هو عميل سطح مكتب مجاني ومفتوح المصدر لواجهات برمجة التطبيقات، مبني بلغة جو وWebView النظام لدعم بروتوكولات HTTP وGraphQL وgRPC وKafka وNATS وRabbitMQ وMQTT وSOAP. يحفظ التطبيق المجموعات كملفات YAML قابلة للقراءة داخل مستودع Git الخاص بك لتسهيل التعاون الجماعي. يعمل البرنامج دون الحاجة إلى حسابات مستخدمين أو خطط مدفوعة أو تتبع البيانات.",
+          "benefits": "يتم حفظ الطلبات كملفات مستودع لتintegra بشكل سلس مع مراجعات طلبات السحب القياسية. يدعم البرنامج مديرات الأسرار الخارجية ونماذج الذكاء الاصطناعي الاختيارية مع إخفاء القيم الحساسة.",
+          "install": "احصل على حزم تثبيت التطبيق لنظام macOS أو Windows أو Linux مباشرة من صفحة الإصدارات الرسمية على GitHub. اتبع خطوات التحقق الموثقة للتحقق من صحة ملفات التطبيق الموقعة قبل التشغيل.",
+          "limitations": "يتطلب إعداداً يدويًا للتكاملات المتقدمة مثل مديرات الأسرار الخارجية أو خطوط الأنابيب عبر سطر الأوامر. يعتمد على مسارات عمل نظام التحكم في الإصدارات Git لمزامنة مساحة العمل."
+        }
+      }
     },
     {
       "id": "akon47/ScreenRecorder",
@@ -1707,7 +1737,8 @@
   "published": [
     "fwbackups",
     "vnote",
-    "ramen"
+    "ramen",
+    "kurlo"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1732,7 +1763,8 @@
     "lla": "No verified app logo in publisher README or repository",
     "snowair": "No verified app logo in publisher README or repository",
     "nomo": "No verified app logo in publisher README or repository",
-    "kiri": "No verified app logo in publisher README or repository"
+    "kiri": "No verified app logo in publisher README or repository",
+    "penguin-mail": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -1760,7 +1792,9 @@
     "snowair": 1,
     "nomo": 1,
     "kiri": 1,
-    "ramen": 1
+    "ramen": 1,
+    "penguin-mail": 1,
+    "kurlo": 1
   },
   "target_per_category": 10,
   "available_by_category": {
