@@ -751,7 +751,37 @@
       "trends": [],
       "selected_date": "2026-12-29",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/igor-alexandrov/tabletist/main/packaging/macos/icon.svg",
+      "copy": {
+        "en": {
+          "title": "tabletist Download & Desktop Guide | NEXDO",
+          "meta_description": "Download tabletist, an open-source database GUI built in Rust. Query databases and files together with DuckDB on Linux, macOS, and Windows.",
+          "keyword": "tabletist desktop client",
+          "summary": "Tabletist is an open-source, native database GUI built in Rust for Linux, macOS, and Windows. It allows users to query databases like PostgreSQL, MySQL, MariaDB, SQLite, Redis, and BigQuery alongside files such as CSV, Parquet, JSON, and Excel using DuckDB. Additional features include query analysis, keyboard shortcuts, and command-line support for scripts and coding agents.",
+          "benefits": "Enables querying of local files alongside live database tables using DuckDB integration. Provides production connection safety measures by opening connections read-only by default and previewing SQL changes before saving.",
+          "install": "Download the official release assets for your platform from the GitHub repository or official site. Linux users can use the AppImage or Fedora package manager, while macOS users can install via Homebrew.",
+          "limitations": "Linux AppImage and x86_64/aarch64 builds require glibc 2.39 or newer. Certain file formats like Excel and specific database integrations such as Redis and BigQuery operate under read-only constraints."
+        },
+        "fr": {
+          "title": "tabletist Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez tabletist, une interface graphique de base de données en Rust. Interrogez des bases de données et des fichiers avec DuckDB sur Linux, macOS et Windows.",
+          "keyword": "client de base de données tabletist",
+          "summary": "Tabletist est un client de base de données natif open source développé en Rust pour Linux, macOS et Windows. Il prend en charge PostgreSQL, MySQL, MariaDB, SQLite, Redis et BigQuery, tout en permettant d'interroger des fichiers de type CSV, Parquet, JSON ou Excel via DuckDB. L'application intègre également des outils d'analyse de requêtes, des raccourcis clavier et un accès en ligne de commande pour les scripts.",
+          "benefits": "Permet d'interroger des fichiers locaux conjointement avec des tables de bases de données en direct grâce à DuckDB. Offre une sécurité accrue pour les connexions de production en ouvrant les sessions en lecture seule par défaut.",
+          "install": "Téléchargez les fichiers binaires officiels pour votre système d'exploitation depuis le dépôt GitHub ou le site web officiel. Les utilisateurs de Linux peuvent utiliser l'AppImage ou le gestionnaire de paquets Fedora.",
+          "limitations": "Les versions Linux requièrent glibc 2.39 ou une version ultérieure. Certains formats de fichiers, tels qu'Excel, et certaines sources de données fonctionnent exclusivement en lecture seule."
+        },
+        "ar": {
+          "title": "tabletist تحميل ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل tabletist، واجهة قاعدة بيانات مفتوحة المصدر مكتوبة بلغة Rust. استعلم عن قواعد البيانات والملفات باستخدام DuckDB على أنظمة Linux وmacOS وWindows.",
+          "keyword": "عميل قاعدة بيانات tabletist",
+          "summary": "برنامج Tabletist هو عميل قاعدة بيانات محلي مفتوح المصدر مصمم بلغة Rust لأنظمة Linux وmacOS وWindows. يتيح استعلام قواعد البيانات مثل PostgreSQL وMySQL وMariaDB وSQLite وRedis وBigQuery جنباً إلى جنب مع ملفات مثل CSV وParquet وJSON وExcel عبر DuckDB. يتضمن البرنامج أدوات لتحليل الاستعلامات ودعم واجهة سطر الأوامر للنقاط البرمجية والوكلاء.",
+          "benefits": "يسهل عملية الاستعلام عن الملفات المحلية إلى جانب الجداول الحية باستخدام تكامل DuckDB. يوفر تدابير أمان لاتصالات الإنتاج عن طريق فتح الاتصالات للقراءة فقط بشكل افتراضي.",
+          "install": "قم بتنزيل حزم الإصدارات الرسمية لنظام التشغيل الخاص بك من مستودع GitHub أو الموقع الرسمي. يمكن لمستخدمي Linux استخدام حزمة AppImage أو تثبيت الحزمة عبر مدير الحزم في Fedora.",
+          "limitations": "تتطلب إصدارات Linux وجود مكتبة glibc 2.39 أو أحدث. تعمل بعض تنسقات الملفات مثل Excel وبعض مصادر البيانات ضمن قيود القراءة فقط."
+        }
+      }
     },
     {
       "id": "thelastoutpostworkshop/ESPConnect",
@@ -1479,9 +1509,30 @@
       "default_branch": "main"
     }
   ],
-  "published": [],
-  "failures": {},
-  "attempts": {},
+  "published": [
+    "tabletist"
+  ],
+  "failures": {
+    "activitywatch": "No verified app logo in publisher README or repository",
+    "tirith": "No verified app logo in publisher README or repository",
+    "rclone": "No verified app logo in publisher README or repository",
+    "singbox-launcher": "No verified app logo in publisher README or repository",
+    "openxplorer": "No verified app logo in publisher README or repository",
+    "slackdump": "No verified app logo in publisher README or repository",
+    "cli": "No verified app logo in publisher README or repository",
+    "virtnbdbackup": "No verified app logo in publisher README or repository"
+  },
+  "attempts": {
+    "activitywatch": 1,
+    "tirith": 1,
+    "rclone": 1,
+    "singbox-launcher": 1,
+    "openxplorer": 1,
+    "slackdump": 1,
+    "cli": 1,
+    "virtnbdbackup": 1,
+    "tabletist": 1
+  },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 8,
