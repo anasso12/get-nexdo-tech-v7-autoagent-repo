@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 140564,
+      "stars": 140565,
       "last_release": "2026-12-23T01:47:07Z",
       "last_push": "2026-12-28T18:09:12Z",
       "license": "Apache-2.0",
@@ -29,7 +29,7 @@
       "release_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
       "topics": [],
       "category": "Developer",
-      "score": 93.074,
+      "score": 93.075,
       "trends": [],
       "selected_date": "2026-12-29",
       "discovery_source": "Homebrew Casks",
@@ -396,7 +396,7 @@
       "slug": "nomo",
       "name": "nomo",
       "description": "Nomo 是新一代高性能 Markdown 编辑器，免费、开源。我们用 Rust 重写了 Markdown 排版与渲染引擎，为习惯 Typora 的写作者带来熟悉的所见即所得体验，也让长文更快呈现在眼前。Nomo is a free, open-source, high-performance Markdown editor. Rewritten in Rust, our Markdown layout and rendering engine delivers a familiar WYSIWYG experience for Typora users and faster rendering for long documents.",
-      "stars": 613,
+      "stars": 614,
       "last_release": "2026-12-28T09:40:55Z",
       "last_push": "2026-12-29T07:27:29Z",
       "license": "AGPL-3.0",
@@ -414,7 +414,7 @@
         "wysiwyg"
       ],
       "category": "Creative",
-      "score": 69.25,
+      "score": 69.258,
       "trends": [],
       "selected_date": "2026-12-29",
       "discovery_source": "GitHub",
@@ -529,7 +529,7 @@
       "description": "Take screenshots, record your screen and extract text from images offline. 截图、录屏，还能离线提取图片里的文字。",
       "stars": 651,
       "last_release": "2026-12-26T06:55:22Z",
-      "last_push": "2026-12-29T14:41:25Z",
+      "last_push": "2026-12-29T15:06:25Z",
       "license": "MIT",
       "assets": [
         "kiri_1.7.7_amd64.deb",
@@ -1003,9 +1003,9 @@
       "slug": "kitty",
       "name": "kitty",
       "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
-      "stars": 36265,
+      "stars": 36275,
       "last_release": "2026-11-23T06:15:27Z",
-      "last_push": "2026-12-29T02:09:17Z",
+      "last_push": "2026-12-29T14:43:28Z",
       "license": "GPL-3.0",
       "assets": [
         "kitty-0.51.1.dmg"
@@ -1027,7 +1027,7 @@
         "vt100"
       ],
       "category": "Developer",
-      "score": 55.164,
+      "score": 55.165,
       "trends": [],
       "selected_date": "2026-12-29",
       "discovery_source": "GitHub",
@@ -1630,7 +1630,7 @@
       "slug": "rtk",
       "name": "rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 91655,
+      "stars": 91659,
       "last_release": "2026-12-16T08:26:32Z",
       "last_push": "2026-12-29T13:00:06Z",
       "license": "Apache-2.0",
@@ -1843,6 +1843,44 @@
       "selected_date": "2026-12-29",
       "discovery_source": "GitHub",
       "default_branch": "master"
+    },
+    {
+      "id": "leeguooooo/claude-code-usage-bar",
+      "slug": "claude-code-usage-bar",
+      "name": "claude-code-usage-bar",
+      "description": "Lightweight Claude Code statusLine: 5h/7d rate-limit usage, reset countdowns, model + context window, prompt-cache age — one line, 3 styles × 9 themes, daemon fast-mode",
+      "stars": 398,
+      "last_release": "2026-12-28T02:12:49Z",
+      "last_push": "2026-12-29T14:06:40Z",
+      "license": "MIT",
+      "assets": [
+        "cs-darwin-arm64.dmg"
+      ],
+      "repo_url": "https://github.com/leeguooooo/claude-code-usage-bar",
+      "release_url": "https://github.com/leeguooooo/claude-code-usage-bar/releases/tag/v3.57.1",
+      "topics": [
+        "ai-tools",
+        "anthropic",
+        "claude",
+        "claude-ai",
+        "claude-code",
+        "cli-tool",
+        "developer-tools",
+        "monitoring",
+        "productivity",
+        "python",
+        "rate-limit",
+        "status-bar",
+        "statusline",
+        "token-monitoring",
+        "usage-tracking"
+      ],
+      "category": "Developer",
+      "score": 66.099,
+      "trends": [],
+      "selected_date": "2026-12-29",
+      "discovery_source": "GitHub Productivity",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -1892,7 +1930,9 @@
     "cryptsync": "No verified app logo in publisher README or repository",
     "witr": "No verified app logo in publisher README or repository",
     "rtk": "No verified app logo in publisher README or repository",
-    "server": "No verified app logo in publisher README or repository"
+    "server": "No verified app logo in publisher README or repository",
+    "okteto": "No verified app logo in publisher README or repository",
+    "claude-code-usage-bar": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -1939,7 +1979,9 @@
     "witr": 1,
     "rtk": 1,
     "server": 1,
-    "filmcraft": 1
+    "filmcraft": 1,
+    "okteto": 1,
+    "claude-code-usage-bar": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -1947,6 +1989,6 @@
     "Productivity": 9,
     "Creative": 8,
     "Utilities": 8,
-    "Developer": 12
+    "Developer": 13
   }
 }
