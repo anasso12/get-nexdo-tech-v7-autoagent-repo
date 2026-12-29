@@ -11,7 +11,7 @@
       "slug": "codex",
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 140584,
+      "stars": 140586,
       "last_release": "2026-12-23T01:47:07Z",
       "last_push": "2026-12-28T18:09:12Z",
       "license": "Apache-2.0",
@@ -42,7 +42,7 @@
       "description": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
       "stars": 20277,
       "last_release": "2026-12-26T22:25:41Z",
-      "last_push": "2026-12-29T22:05:40Z",
+      "last_push": "2026-12-29T22:48:25Z",
       "license": "MPL-2.0",
       "assets": [
         "activitywatch-linux-x86_64-manylinux_2_28.AppImage",
@@ -71,7 +71,7 @@
         "timetracking"
       ],
       "category": "Security",
-      "score": 87.784,
+      "score": 86.584,
       "trends": [],
       "selected_date": "2026-12-29",
       "discovery_source": "GitHub Productivity",
@@ -151,9 +151,9 @@
       "slug": "pdd",
       "name": "pdd",
       "description": " Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.",
-      "stars": 1751,
+      "stars": 1752,
       "last_release": "2026-12-29T11:43:24Z",
-      "last_push": "2026-12-29T22:01:19Z",
+      "last_push": "2026-12-29T22:22:59Z",
       "license": "MIT",
       "assets": [
         "pdd-win32-x64.exe"
@@ -174,7 +174,7 @@
         "prompts-template"
       ],
       "category": "Developer",
-      "score": 77.119,
+      "score": 77.222,
       "trends": [],
       "selected_date": "2026-12-29",
       "discovery_source": "GitHub",
@@ -262,7 +262,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 2019,
       "last_release": "2026-12-25T16:38:42Z",
-      "last_push": "2026-12-29T22:14:02Z",
+      "last_push": "2026-12-29T22:43:37Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.23-1.el9.aarch64.rpm",
@@ -292,7 +292,7 @@
         "winit"
       ],
       "category": "Creative",
-      "score": 72.112,
+      "score": 72.062,
       "trends": [],
       "selected_date": "2026-12-29",
       "discovery_source": "GitHub Productivity",
@@ -303,7 +303,7 @@
       "slug": "rclone",
       "name": "rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 62035,
+      "stars": 62038,
       "last_release": "2026-12-09T20:24:19Z",
       "last_push": "2026-12-26T19:40:31Z",
       "license": "MIT",
@@ -619,7 +619,7 @@
       "description": "Mail and calendar for Linux, macOS and Windows. Gmail and IMAP accounts, Google Calendar, contacts, OpenPGP and S/MIME. GTK4 and libadwaita, written in Rust.",
       "stars": 679,
       "last_release": "2026-12-24T22:40:48Z",
-      "last_push": "2026-12-29T21:25:35Z",
+      "last_push": "2026-12-29T22:39:52Z",
       "license": "GPL-3.0",
       "assets": [
         "penguin-mail-1.1.4-1.aarch64.rpm",
@@ -652,7 +652,7 @@
         "windows-app"
       ],
       "category": "Productivity",
-      "score": 66.732,
+      "score": 65.582,
       "trends": [],
       "selected_date": "2026-12-29",
       "discovery_source": "GitHub Productivity",
@@ -877,7 +877,7 @@
         "tui"
       ],
       "category": "Developer",
-      "score": 59.779,
+      "score": 58.579,
       "trends": [],
       "selected_date": "2026-12-29",
       "discovery_source": "GitHub Productivity",
@@ -1003,7 +1003,7 @@
       "slug": "kitty",
       "name": "kitty",
       "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
-      "stars": 36266,
+      "stars": 36268,
       "last_release": "2026-11-23T06:15:27Z",
       "last_push": "2026-12-29T21:14:32Z",
       "license": "GPL-3.0",
@@ -2023,6 +2023,73 @@
       "selected_date": "2026-12-29",
       "discovery_source": "GitHub",
       "default_branch": "dev"
+    },
+    {
+      "id": "matthart1983/netwatch",
+      "slug": "netwatch",
+      "name": "netwatch",
+      "description": "Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.",
+      "stars": 4800,
+      "last_release": "2026-12-25T10:29:25Z",
+      "last_push": "2026-12-29T22:00:28Z",
+      "license": "MIT",
+      "assets": [
+        "netwatch-1.1.0-1.aarch64.rpm",
+        "netwatch-1.1.0-1.x86_64.rpm",
+        "netwatch_1.1.0-1_amd64.deb",
+        "netwatch_1.1.0-1_arm64.deb"
+      ],
+      "repo_url": "https://github.com/matthart1983/netwatch",
+      "release_url": "https://github.com/matthart1983/netwatch/releases/tag/v1.1.0",
+      "topics": [
+        "cli",
+        "diagnostics",
+        "network-analysis",
+        "network-monitoring",
+        "packet-capture",
+        "ratatui",
+        "rust",
+        "terminal",
+        "tui"
+      ],
+      "category": "Developer",
+      "score": 75.825,
+      "trends": [],
+      "selected_date": "2026-12-29",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
+    },
+    {
+      "id": "kunobi-ninja/kache",
+      "slug": "kache",
+      "name": "kache",
+      "description": "Zero-copy, content-addressed Rust build cache for Rust, C/C++ and more. No copies, no wasted disk",
+      "stars": 2033,
+      "last_release": "2026-12-27T18:31:45Z",
+      "last_push": "2026-12-29T22:51:09Z",
+      "license": "Apache-2.0",
+      "assets": [
+        "kache_2.6.1_amd64.deb",
+        "kache_2.6.1_arm64.deb"
+      ],
+      "repo_url": "https://github.com/kunobi-ninja/kache",
+      "release_url": "https://github.com/kunobi-ninja/kache/releases/tag/v2.6.1",
+      "topics": [
+        "build-cache",
+        "caching",
+        "ci",
+        "developer-tools",
+        "hardlinks",
+        "rust",
+        "s3",
+        "zero-copy"
+      ],
+      "category": "Developer",
+      "score": 74.848,
+      "trends": [],
+      "selected_date": "2026-12-29",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -2077,7 +2144,9 @@
     "okteto": "No verified app logo in publisher README or repository",
     "claude-code-usage-bar": "No verified app logo in publisher README or repository",
     "lumen-raw": "No verified app logo in publisher README or repository",
-    "rocket-chat-electron": "No verified app logo in publisher README or repository"
+    "rocket-chat-electron": "No verified app logo in publisher README or repository",
+    "netwatch": "No verified app logo in publisher README or repository",
+    "kache": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2129,7 +2198,9 @@
     "claude-code-usage-bar": 1,
     "aictionary": 2,
     "lumen-raw": 1,
-    "rocket-chat-electron": 1
+    "rocket-chat-electron": 1,
+    "netwatch": 1,
+    "kache": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -2137,6 +2208,6 @@
     "Productivity": 10,
     "Creative": 9,
     "Utilities": 9,
-    "Developer": 13
+    "Developer": 15
   }
 }
