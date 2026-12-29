@@ -12838,5 +12838,445 @@
     },
     "owner_avatar": "https://avatars.githubusercontent.com/u/816217?v=4",
     "metadata_checked": true
+  },
+  {
+    "id": "github-1124754056",
+    "slug": "samugit83-redamon-1124754056",
+    "name": "redamon",
+    "description": "Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent.",
+    "publisher": "samugit83",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/samugit83/redamon",
+    "url": "https://github.com/samugit83/redamon",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/122938099?v=4",
+    "homepage": "https://www.redamon.org",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-29",
+    "kind": "mcp",
+    "stars": 3991,
+    "score": 3.6011905326153335,
+    "copy": {
+      "en": {
+        "title": "RedAmon",
+        "meta_description": "Explore RedAmon, an open-source, self-hosted AI penetration testing framework designed to map attack surfaces and automate security remediation.",
+        "summary": "RedAmon is an open-source, self-hosted framework designed for AI-driven penetration testing. It maps attack surfaces into graphs and integrates with MCP servers to facilitate automated security workflows.",
+        "why": "The tool allows users to autonomously identify vulnerabilities from a Kali sandbox environment. It supports human-in-the-loop approval gates before generating pull requests to address discovered security issues.",
+        "caution": "This is a technical security tool requiring self-hosting and manual configuration; ensure you understand the security implications of running automated exploit agents on your infrastructure."
+      },
+      "fr": {
+        "title": "RedAmon",
+        "meta_description": "Découvrez RedAmon, un framework open-source d'auto-hébergement pour les tests d'intrusion par IA, conçu pour cartographier et sécuriser vos surfaces d'attaque.",
+        "summary": "RedAmon est un framework open-source auto-hébergé dédié aux tests d'intrusion assistés par IA. Il cartographie les surfaces d'attaque et s'intègre aux serveurs MCP pour automatiser les flux de sécurité.",
+        "why": "L'outil permet d'identifier des vulnérabilités de manière autonome depuis un environnement Kali. Il intègre des étapes de validation humaine avant la création de correctifs via des demandes de fusion.",
+        "caution": "Il s'agit d'un outil technique nécessitant un auto-hébergement et une configuration manuelle ; assurez-vous de maîtriser les risques liés à l'exécution d'agents d'exploitation automatisés."
+      },
+      "ar": {
+        "title": "RedAmon",
+        "meta_description": "اكتشف RedAmon، إطار عمل مفتوح المصدر لاختبار الاختراق باستخدام الذكاء الاصطناعي، مصمم لرسم خرائط أسطح الهجوم وأتمتة إصلاح الثغرات الأمنية.",
+        "summary": "RedAmon هو إطار عمل مفتوح المصدر للاستضافة الذاتية مخصص لاختبار الاختراق المدعوم بالذكاء الاصطناعي. يقوم برسم خرائط لأسطح الهجوم ويتكامل مع خوادم MCP لأتمتة عمليات الأمان.",
+        "why": "يتيح الأداة للمستخدمين تحديد الثغرات الأمنية بشكل مستقل من بيئة Kali. كما يدعم بوابات الموافقة البشرية قبل إنشاء طلبات سحب لإصلاح المشكلات الأمنية المكتشفة.",
+        "caution": "هذه أداة تقنية تتطلب استضافة ذاتية وإعداداً يدوياً؛ تأكد من فهمك للمخاطر الأمنية المترتبة على تشغيل وكلاء الاستغلال الآليين على بنيتك التحتية."
+      }
+    }
+  },
+  {
+    "id": "github-1334384058",
+    "slug": "dddmuc-dsh-free-search-1334384058",
+    "name": "dsh-free-search",
+    "description": "为DeepSeek Harness提供的免费网络搜索服务商：即使没有API密钥也可使用；同时提供MCP。Free web search provider for DeepSeek Harness:usable even without an API key; also provides MCP.",
+    "publisher": "DDDMUC",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/DDDMUC/dsh-free-search",
+    "url": "https://github.com/DDDMUC/dsh-free-search",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/175344510?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-29",
+    "kind": "mcp",
+    "stars": 2892,
+    "score": 3.461348433647983,
+    "copy": {
+      "en": {
+        "title": "dsh-free-search",
+        "meta_description": "A web search provider for DeepSeek Harness. Access search functionality via MCP without requiring a personal API key.",
+        "summary": "dsh-free-search is a utility designed to provide web search capabilities for the DeepSeek Harness framework. It functions as an MCP server to facilitate data retrieval without an API key.",
+        "why": "It allows users to integrate web search features into their DeepSeek Harness environment. The implementation provides an alternative for those who do not possess a dedicated API key.",
+        "caution": "This is a technical tool requiring manual configuration via MCP; ensure you review the repository documentation for compatibility and potential data privacy implications."
+      },
+      "fr": {
+        "title": "dsh-free-search",
+        "meta_description": "Un fournisseur de recherche web pour DeepSeek Harness. Accédez à la recherche via MCP sans nécessiter de clé API personnelle.",
+        "summary": "dsh-free-search est un utilitaire conçu pour fournir des capacités de recherche web au cadre DeepSeek Harness. Il fonctionne comme un serveur MCP pour faciliter la récupération de données sans clé API.",
+        "why": "Il permet aux utilisateurs d'intégrer des fonctionnalités de recherche web dans leur environnement DeepSeek Harness. Cette implémentation offre une alternative pour ceux qui ne possèdent pas de clé API dédiée.",
+        "caution": "Il s'agit d'un outil technique nécessitant une configuration manuelle via MCP ; assurez-vous de consulter la documentation du dépôt pour la compatibilité et les implications sur la confidentialité."
+      },
+      "ar": {
+        "title": "dsh-free-search",
+        "meta_description": "مزود بحث ويب لـ DeepSeek Harness. يتيح الوصول إلى وظائف البحث عبر MCP دون الحاجة إلى مفتاح API شخصي.",
+        "summary": "يعد dsh-free-search أداة مصممة لتوفير إمكانيات البحث عبر الويب لإطار عمل DeepSeek Harness. يعمل كخادم MCP لتسهيل استرجاع البيانات دون الحاجة إلى مفتاح API.",
+        "why": "يسمح للمستخدمين بدمج ميزات البحث عبر الويب في بيئة DeepSeek Harness الخاصة بهم. يوفر هذا التنفيذ بديلاً لأولئك الذين لا يملكون مفتاح API مخصصاً.",
+        "caution": "هذه أداة تقنية تتطلب إعداداً يدوياً عبر MCP؛ تأكد من مراجعة وثائق المستودع للتحقق من التوافق والآثار المترتبة على خصوصية البيانات."
+      }
+    }
+  },
+  {
+    "id": "github-983515771",
+    "slug": "trpc-group-trpc-agent-go-983515771",
+    "name": "trpc-agent-go",
+    "description": "A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.",
+    "publisher": "trpc-group",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/trpc-group/trpc-agent-go",
+    "url": "https://github.com/trpc-group/trpc-agent-go",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/140800716?v=4",
+    "homepage": "https://trpc-group.github.io/trpc-agent-go/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-29",
+    "kind": "mcp",
+    "stars": 1998,
+    "score": 3.3008127941181167,
+    "copy": {
+      "en": {
+        "title": "trpc-agent-go",
+        "meta_description": "Explore trpc-agent-go, a Go framework designed for building agent systems with graph workflows, MCP support, and observability tools.",
+        "summary": "trpc-agent-go is a Go-based framework developed by trpc-group for constructing production-grade agent systems. It provides infrastructure for graph workflows, memory management, and Model Context Protocol (MCP) integration.",
+        "why": "The framework includes built-in tools for observability and evaluation to assist in monitoring agent performance. It supports complex agent-to-agent (A2A) communication and structured graph-based workflows.",
+        "caution": "This is a developer-focused library requiring Go environment setup; ensure you review the repository documentation for specific dependency requirements and security implications before integration."
+      },
+      "fr": {
+        "title": "trpc-agent-go",
+        "meta_description": "Découvrez trpc-agent-go, un framework Go pour créer des systèmes d'agents avec des flux de travail graphiques et le support MCP.",
+        "summary": "trpc-agent-go est un framework Go conçu par trpc-group pour le développement de systèmes d'agents en environnement de production. Il intègre des fonctionnalités pour les flux de travail graphiques, la gestion de la mémoire et le protocole MCP.",
+        "why": "Il propose des outils dédiés à l'observabilité et à l'évaluation pour faciliter le suivi des performances des agents. Le framework facilite également la communication entre agents et la structuration de workflows complexes.",
+        "caution": "Il s'agit d'une bibliothèque destinée aux développeurs nécessitant une configuration Go ; veuillez consulter la documentation technique pour les dépendances et les risques de sécurité avant toute implémentation."
+      },
+      "ar": {
+        "title": "trpc-agent-go",
+        "meta_description": "اكتشف trpc-agent-go، إطار عمل بلغة Go لبناء أنظمة الوكلاء مع دعم سير العمل الرسومي وبروتوكول MCP.",
+        "summary": "يعد trpc-agent-go إطار عمل بلغة Go طورته مجموعة trpc-group لبناء أنظمة وكلاء جاهزة للإنتاج. يوفر الإطار أدوات لإدارة سير العمل الرسومي والذاكرة ودعم بروتوكول سياق النموذج (MCP).",
+        "why": "يتضمن الإطار أدوات مدمجة للمراقبة والتقييم للمساعدة في تتبع أداء الوكلاء. كما يدعم التواصل بين الوكلاء (A2A) وهيكلة سير العمل القائمة على الرسوم البيانية.",
+        "caution": "هذه مكتبة موجهة للمطورين تتطلب إعداد بيئة Go؛ يرجى مراجعة وثائق المستودع لمعرفة المتطلبات التقنية والاعتبارات الأمنية قبل البدء في الدمج."
+      }
+    }
+  },
+  {
+    "id": "github-1315384578",
+    "slug": "had0yun-cozyclay-1315384578",
+    "name": "CozyClay",
+    "description": "The 3D environment made for coding agents. A Three.js editor with a built-in MCP server: tell Claude Code or Codex a scene, adjust it by hand, export the film. CozyClay Desktop (Mac app) is a separate product: questions on Discord.",
+    "publisher": "HaD0Yun",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/HaD0Yun/CozyClay",
+    "url": "https://github.com/HaD0Yun/CozyClay",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/102889891?v=4",
+    "homepage": "https://cozyclay.org",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-29",
+    "kind": "mcp",
+    "stars": 1811,
+    "score": 3.2581581933407944,
+    "copy": {
+      "en": {
+        "title": "CozyClay",
+        "meta_description": "CozyClay is a Three.js-based 3D environment editor designed to integrate with coding agents via a built-in MCP server.",
+        "summary": "CozyClay provides a 3D workspace for Three.js development that includes a built-in Model Context Protocol (MCP) server. It allows users to interface with coding agents to generate and refine 3D scenes.",
+        "why": "The tool facilitates interaction between AI coding agents and 3D environments by enabling manual adjustments to generated scenes. It supports the export of finished projects, streamlining the workflow for developers using MCP-compatible agents.",
+        "caution": "As this is a technical project hosted on GitHub, users should review the repository documentation for specific setup requirements and compatibility, as it may require manual configuration and dependencies."
+      },
+      "fr": {
+        "title": "CozyClay",
+        "meta_description": "CozyClay est un éditeur d'environnement 3D basé sur Three.js, conçu pour s'intégrer aux agents de codage via un serveur MCP.",
+        "summary": "CozyClay propose un espace de travail 3D pour le développement Three.js incluant un serveur MCP intégré. Il permet aux utilisateurs d'interagir avec des agents de codage pour générer et ajuster des scènes 3D.",
+        "why": "L'outil facilite la collaboration entre les agents d'IA et les environnements 3D en permettant des ajustements manuels sur les scènes créées. Il prend en charge l'exportation de projets, optimisant ainsi le flux de travail pour les développeurs utilisant des agents compatibles MCP.",
+        "caution": "S'agissant d'un projet technique hébergé sur GitHub, veuillez consulter la documentation du dépôt pour les instructions d'installation, car une configuration manuelle et des dépendances spécifiques peuvent être nécessaires."
+      },
+      "ar": {
+        "title": "CozyClay",
+        "meta_description": "CozyClay هو محرر بيئة ثلاثي الأبعاد يعتمد على Three.js، مصمم للتكامل مع وكلاء البرمجة عبر خادم MCP مدمج.",
+        "summary": "يوفر CozyClay مساحة عمل ثلاثية الأبعاد لتطوير Three.js تتضمن خادم بروتوكول سياق النموذج (MCP) مدمج. يتيح البرنامج للمستخدمين التفاعل مع وكلاء البرمجة لإنشاء وتعديل المشاهد ثلاثية الأبعاد.",
+        "why": "تسهل الأداة التفاعل بين وكلاء الذكاء الاصطناعي والبيئات ثلاثية الأبعاد من خلال السماح بإجراء تعديلات يدوية على المشاهد التي يتم إنشاؤها. كما تدعم تصدير المشاريع النهائية، مما يساعد في تبسيط سير العمل للمطورين الذين يستخدمون الوكلاء المتوافقين مع MCP.",
+        "caution": "بما أن هذا المشروع تقني ومستضاف على GitHub، يرجى مراجعة وثائق المستودع للحصول على متطلبات الإعداد، حيث قد يتطلب الأمر تكويناً يدوياً وإدارة للمكتبات البرمجية المعتمدة."
+      }
+    }
+  },
+  {
+    "id": "github-1061403997",
+    "slug": "bitbonsai-mcpvault-1061403997",
+    "name": "mcpvault",
+    "description": "A lightweight Model Context Protocol (MCP) server for safe Obsidian vault access",
+    "publisher": "bitbonsai",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/bitbonsai/mcpvault",
+    "url": "https://github.com/bitbonsai/mcpvault",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/44185?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-29",
+    "kind": "mcp",
+    "stars": 1778,
+    "score": 3.250175948083925,
+    "copy": {
+      "en": {
+        "title": "mcpvault",
+        "meta_description": "A lightweight Model Context Protocol (MCP) server designed to provide secure access to Obsidian vaults for compatible AI tools.",
+        "summary": "mcpvault is a utility that functions as an MCP server, enabling AI models to interact with local Obsidian note repositories. It is designed to facilitate structured data retrieval from your vault within the Model Context Protocol framework.",
+        "why": "It provides a bridge for AI assistants to read and process information stored in Obsidian files. The project is open-source and focuses on a lightweight implementation for vault connectivity.",
+        "caution": "This tool requires technical setup as an MCP server; ensure you review the repository documentation for compatibility requirements and understand the data access permissions granted to your AI models."
+      },
+      "fr": {
+        "title": "mcpvault",
+        "meta_description": "Un serveur MCP léger conçu pour permettre un accès sécurisé aux coffres Obsidian pour les outils d'IA compatibles.",
+        "summary": "mcpvault est un utilitaire agissant comme un serveur MCP, permettant aux modèles d'IA d'interagir avec des dépôts de notes Obsidian locaux. Il est conçu pour faciliter la récupération de données structurées depuis votre coffre via le protocole MCP.",
+        "why": "Il offre une passerelle permettant aux assistants IA de lire et de traiter les informations stockées dans vos fichiers Obsidian. Le projet est open-source et privilégie une implémentation légère pour la connectivité des coffres.",
+        "caution": "Cet outil nécessite une configuration technique en tant que serveur MCP ; veuillez consulter la documentation du dépôt pour les exigences de compatibilité et les autorisations d'accès aux données accordées à vos modèles d'IA."
+      },
+      "ar": {
+        "title": "mcpvault",
+        "meta_description": "خادم MCP خفيف الوزن مصمم لتوفير وصول آمن إلى خزائن Obsidian لأدوات الذكاء الاصطناعي المتوافقة.",
+        "summary": "يعمل mcpvault كخادم لبروتوكول سياق النموذج (MCP)، مما يتيح لنماذج الذكاء الاصطناعي التفاعل مع مستودعات ملاحظات Obsidian المحلية. تم تصميم الأداة لتسهيل استرجاع البيانات المنظمة من خزنتك ضمن إطار عمل بروتوكول MCP.",
+        "why": "يوفر جسراً لمساعدي الذكاء الاصطناعي لقراءة ومعالجة المعلومات المخزنة في ملفات Obsidian. المشروع مفتوح المصدر ويركز على توفير تنفيذ خفيف الوزن للاتصال بالخزائن.",
+        "caution": "تتطلب هذه الأداة إعداداً تقنياً كخادم MCP؛ تأكد من مراجعة وثائق المستودع لمعرفة متطلبات التوافق وفهم أذونات الوصول إلى البيانات الممنوحة لنماذج الذكاء الاصطناعي الخاصة بك."
+      }
+    }
+  },
+  {
+    "id": "github-1433352633",
+    "slug": "yushui2022-moltskin-browser-1433352633",
+    "name": "Moltskin-Browser",
+    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "publisher": "yushui2022",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/yushui2022/Moltskin-Browser",
+    "url": "https://github.com/yushui2022/Moltskin-Browser",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/117440161?v=4",
+    "homepage": "https://moltskin.org/zh/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-29",
+    "kind": "mcp",
+    "stars": 1775,
+    "score": 3.249442961442582,
+    "copy": {
+      "en": {
+        "title": "Moltskin-Browser",
+        "meta_description": "Explore Moltskin-Browser, an open-source anti-detect tool for managing isolated profiles and local runtime environments for AI agents.",
+        "summary": "Moltskin-Browser is an open-source anti-detect browser project built upon a patched Chromium foundation. It is designed to facilitate isolated browsing profiles and proxy management for specialized AI agent workflows.",
+        "why": "The software provides a framework for running local AI agents like Claude or GPT within a controlled environment. It allows users to manage distinct profiles and network proxies directly through the browser interface.",
+        "caution": "As an open-source project, users should review the repository code for security and compatibility. Be aware that managing proxy configurations and local runtimes requires technical proficiency and carries inherent privacy risks."
+      },
+      "fr": {
+        "title": "Moltskin-Browser",
+        "meta_description": "Découvrez Moltskin-Browser, un navigateur open-source anti-détection pour gérer des profils isolés et des environnements d'exécution pour agents IA.",
+        "summary": "Moltskin-Browser est un projet de navigateur open-source anti-détection basé sur une version modifiée de Chromium. Il est conçu pour faciliter la gestion de profils isolés et de proxys pour des flux de travail d'agents IA spécialisés.",
+        "why": "Ce logiciel offre un cadre pour exécuter des agents IA locaux tels que Claude ou GPT dans un environnement contrôlé. Il permet aux utilisateurs de gérer des profils distincts et des proxys réseau directement via l'interface du navigateur.",
+        "caution": "En tant que projet open-source, les utilisateurs doivent examiner le code du dépôt pour vérifier la sécurité et la compatibilité. La gestion des configurations de proxy et des environnements d'exécution locaux nécessite des compétences techniques."
+      },
+      "ar": {
+        "title": "Moltskin-Browser",
+        "meta_description": "استكشف متصفح Moltskin-Browser، وهو أداة مفتوحة المصدر لمكافحة التتبع وإدارة ملفات تعريف معزولة وبيئات تشغيل لوكلاء الذكاء الاصطناعي.",
+        "summary": "Moltskin-Browser هو مشروع متصفح مفتوح المصدر لمكافحة التتبع مبني على أساس Chromium معدل. تم تصميمه لتسهيل إدارة ملفات التعريف المعزولة وإعدادات الوكيل (Proxy) لسير عمل وكلاء الذكاء الاصطناعي المتخصصين.",
+        "why": "يوفر البرنامج إطار عمل لتشغيل وكلاء الذكاء الاصطناعي المحليين مثل Claude أو GPT داخل بيئة محكومة. كما يتيح للمستخدمين إدارة ملفات تعريف منفصلة ووكلاء شبكة مباشرة من خلال واجهة المتصفح.",
+        "caution": "باعتباره مشروعاً مفتوح المصدر، يجب على المستخدمين مراجعة كود المستودع للتأكد من الأمان والتوافق. تتطلب إدارة تكوينات الوكيل وبيئات التشغيل المحلية خبرة تقنية وتنطوي على مخاطر تتعلق بالخصوصية."
+      }
+    }
+  },
+  {
+    "id": "github-1439161577",
+    "slug": "simpsoka-zigzag-1439161577",
+    "name": "zigzag",
+    "description": "Free, open-source embroidery software for Mac and Windows. Turn SVG artwork into machine embroidery, edit stitches visually, and create designs with AI agents via MCP.",
+    "publisher": "simpsoka",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/simpsoka/zigzag",
+    "url": "https://github.com/simpsoka/zigzag",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/704152?v=4",
+    "homepage": "https://zigzag.diy/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-29",
+    "kind": "mcp",
+    "stars": 1542,
+    "score": 3.188365926063148,
+    "copy": {
+      "en": {
+        "title": "zigzag",
+        "meta_description": "Open-source embroidery software for Mac and Windows. Convert SVG files to machine embroidery designs using AI agents via MCP integration.",
+        "summary": "zigzag is an open-source application designed to convert SVG artwork into machine embroidery files. It allows users to edit stitches visually and leverage AI agents through MCP.",
+        "why": "The software provides a specialized toolset for digitizing vector graphics for embroidery machines. It integrates with Model Context Protocol to assist in the design creation process.",
+        "caution": "As an open-source project, ensure your system meets the specific requirements for MCP integration and verify compatibility with your embroidery machine's file formats."
+      },
+      "fr": {
+        "title": "zigzag",
+        "meta_description": "Logiciel de broderie open-source pour Mac et Windows. Convertissez vos fichiers SVG en motifs de broderie via l'intégration MCP.",
+        "summary": "zigzag est une application open-source conçue pour convertir des illustrations SVG en fichiers de broderie machine. Elle permet d'éditer les points visuellement et d'utiliser des agents IA via MCP.",
+        "why": "Ce logiciel offre des outils spécialisés pour numériser des graphiques vectoriels destinés aux machines à broder. Il utilise le protocole MCP pour faciliter la création de motifs.",
+        "caution": "En tant que projet open-source, vérifiez que votre système répond aux exigences d'intégration MCP et assurez-vous de la compatibilité avec les formats de fichiers de votre machine."
+      },
+      "ar": {
+        "title": "zigzag",
+        "meta_description": "برنامج تطريز مفتوح المصدر لأنظمة Mac و Windows. قم بتحويل ملفات SVG إلى تصاميم تطريز باستخدام وكلاء الذكاء الاصطناعي عبر بروتوكول MCP.",
+        "summary": "برنامج zigzag هو تطبيق مفتوح المصدر مصمم لتحويل رسومات SVG إلى ملفات تطريز جاهزة للآلات. يتيح البرنامج للمستخدمين تعديل الغرز بصرياً والاستفادة من وكلاء الذكاء الاصطناعي عبر بروتوكول MCP.",
+        "why": "يوفر البرنامج أدوات متخصصة لتحويل الرسومات المتجهة إلى تصاميم تطريز رقمية. كما يدعم التكامل مع بروتوكول سياق النموذج (MCP) للمساعدة في عملية التصميم.",
+        "caution": "باعتباره مشروعاً مفتوح المصدر، تأكد من توافق نظامك مع متطلبات تشغيل MCP وتحقق من توافق تنسيقات الملفات الناتجة مع آلة التطريز الخاصة بك."
+      }
+    }
+  },
+  {
+    "id": "github-1426577182",
+    "slug": "sonicloudtech-mouse-mcp-1426577182",
+    "name": "mouse-mcp",
+    "description": "Hardware mouse MCP server for AI agents on Windows x64. USB HID control and voice dictation; requires compatible uMouse hardware and firmware. 面向 AI 智能体的硬件鼠标 MCP：USB HID 控制与语音听写，需要兼容的 uMouse 设备与固件。",
+    "publisher": "SonicloudTech",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/SonicloudTech/mouse-mcp",
+    "url": "https://github.com/SonicloudTech/mouse-mcp",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/329081477?v=4",
+    "homepage": "https://sinicloud.com/",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-29",
+    "kind": "mcp",
+    "stars": 649,
+    "score": 2.8129133566428557,
+    "copy": {
+      "en": {
+        "title": "mouse-mcp",
+        "meta_description": "A hardware-based MCP server for Windows x64 designed to enable USB HID control and voice dictation for AI agents via uMouse hardware.",
+        "summary": "mouse-mcp is a specialized server designed to facilitate hardware-level mouse control and voice dictation for AI agents on Windows x64 systems. It acts as a bridge between software agents and physical input devices.",
+        "why": "It provides a direct interface for AI agents to execute USB HID commands, enhancing automation capabilities. The integration supports voice dictation features, allowing for more versatile agent-to-hardware interaction.",
+        "caution": "This tool requires specific uMouse hardware and firmware to function; ensure your system meets these requirements and review permissions before deployment."
+      },
+      "fr": {
+        "title": "mouse-mcp",
+        "meta_description": "Un serveur MCP matériel pour Windows x64 permettant le contrôle USB HID et la dictée vocale pour les agents IA via le matériel uMouse.",
+        "summary": "mouse-mcp est un serveur spécialisé conçu pour faciliter le contrôle matériel de la souris et la dictée vocale pour les agents IA sur les systèmes Windows x64. Il sert de passerelle entre les agents logiciels et les périphériques d'entrée physiques.",
+        "why": "Il offre une interface directe permettant aux agents IA d'exécuter des commandes USB HID, améliorant ainsi les capacités d'automatisation. L'intégration prend en charge des fonctionnalités de dictée vocale pour une interaction plus polyvalente.",
+        "caution": "Cet outil nécessite du matériel et un micrologiciel uMouse spécifiques pour fonctionner ; vérifiez la compatibilité de votre système et les autorisations avant toute installation."
+      },
+      "ar": {
+        "title": "mouse-mcp",
+        "meta_description": "خادم MCP يعتمد على الأجهزة لأنظمة Windows x64، يتيح التحكم عبر USB HID والإملاء الصوتي لوكلاء الذكاء الاصطناعي باستخدام أجهزة uMouse.",
+        "summary": "يعد mouse-mcp خادماً متخصصاً مصمماً لتسهيل التحكم في الماوس على مستوى الأجهزة والإملاء الصوتي لوكلاء الذكاء الاصطناعي على أنظمة Windows x64. يعمل هذا البرنامج كجسر بين الوكلاء البرمجيين وأجهزة الإدخال الفعلية.",
+        "why": "يوفر واجهة مباشرة لوكلاء الذكاء الاصطناعي لتنفيذ أوامر USB HID، مما يعزز قدرات الأتمتة. يدعم التكامل ميزات الإملاء الصوتي، مما يسمح بتفاعل أكثر تنوعاً بين الوكيل والأجهزة.",
+        "caution": "تتطلب هذه الأداة أجهزة وبرامج ثابتة محددة من uMouse لتعمل؛ تأكد من توافق نظامك مع هذه المتطلبات وراجع الأذونات المطلوبة قبل البدء في الاستخدام."
+      }
+    }
+  },
+  {
+    "id": "github-1035925398",
+    "slug": "dawncr0w-affine-mcp-server-1035925398",
+    "name": "affine-mcp-server",
+    "description": "Model Context Protocol server for AFFiNE. Connect AI assistants to AFFiNE workspaces, documents, databases, and collaboration APIs over stdio or HTTP.",
+    "publisher": "DAWNCR0W",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/DAWNCR0W/affine-mcp-server",
+    "url": "https://github.com/DAWNCR0W/affine-mcp-server",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/31297498?v=4",
+    "homepage": "https://glama.ai/mcp/servers/@DAWNCR0W/affine-mcp-server",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-29",
+    "kind": "mcp",
+    "stars": 359,
+    "score": 2.5563025007672873,
+    "copy": {
+      "en": {
+        "title": "affine-mcp-server",
+        "meta_description": "Connect AI assistants to AFFiNE workspaces using the Model Context Protocol. Open-source server implementation for data integration.",
+        "summary": "The affine-mcp-server is an open-source tool designed to bridge AI assistants with AFFiNE workspaces. It facilitates data interaction through the Model Context Protocol using stdio or HTTP.",
+        "why": "It enables AI models to access and process information stored within AFFiNE documents and databases. This integration supports automated workflows by allowing external assistants to interface with your workspace data.",
+        "caution": "This is a technical server implementation requiring manual configuration and environment setup; ensure you review the source code for security implications regarding data access permissions."
+      },
+      "fr": {
+        "title": "affine-mcp-server",
+        "meta_description": "Connectez des assistants IA aux espaces de travail AFFiNE via le protocole MCP. Serveur open-source pour l'intégration de données.",
+        "summary": "affine-mcp-server est un outil open-source conçu pour relier les assistants IA aux espaces de travail AFFiNE. Il permet l'interaction avec les données via le protocole MCP en utilisant stdio ou HTTP.",
+        "why": "Il permet aux modèles d'IA d'accéder aux documents et bases de données stockés dans AFFiNE. Cette intégration facilite les flux de travail automatisés en connectant des assistants externes à vos données.",
+        "caution": "Il s'agit d'une implémentation technique nécessitant une configuration manuelle ; examinez le code source pour comprendre les implications de sécurité liées aux autorisations d'accès aux données."
+      },
+      "ar": {
+        "title": "affine-mcp-server",
+        "meta_description": "ربط مساعدي الذكاء الاصطناعي بمساحات عمل AFFiNE عبر بروتوكول MCP. خادم مفتوح المصدر لتكامل البيانات.",
+        "summary": "يعد affine-mcp-server أداة مفتوحة المصدر مصممة لربط مساعدي الذكاء الاصطناعي بمساحات عمل AFFiNE. يسهل الخادم التفاعل مع البيانات عبر بروتوكول سياق النموذج (MCP) باستخدام stdio أو HTTP.",
+        "why": "يسمح لنماذج الذكاء الاصطناعي بالوصول إلى المستندات وقواعد البيانات المخزنة داخل AFFiNE. يدعم هذا التكامل سير العمل المؤتمت من خلال السماح للمساعدين الخارجيين بالتفاعل مع بيانات مساحة العمل الخاصة بك.",
+        "caution": "هذا تطبيق خادم تقني يتطلب إعداداً يدوياً وتكوين البيئة؛ تأكد من مراجعة الكود المصدري لفهم الآثار الأمنية المتعلقة بأذونات الوصول إلى البيانات."
+      }
+    }
+  },
+  {
+    "id": "github-24540215",
+    "slug": "bborn-lewsnetter-24540215",
+    "name": "lewsnetter",
+    "description": "Open-source email marketing your AI agent can run. Newsletters and sequences through your own Amazon SES, with an MCP server. Rails.",
+    "publisher": "bborn",
+    "platform": "MCP / see setup",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/bborn/lewsnetter",
+    "url": "https://github.com/bborn/lewsnetter",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/3760?v=4",
+    "homepage": "https://lewsnetter.dev",
+    "image_kind": "publisher_avatar",
+    "category": "mcp",
+    "discovered_at": "2026-12-29",
+    "kind": "mcp",
+    "stars": 331,
+    "score": 2.5211380837040362,
+    "copy": {
+      "en": {
+        "title": "lewsnetter",
+        "meta_description": "An open-source email marketing tool for AI agents. Manage newsletters and sequences via Amazon SES using an MCP server architecture.",
+        "summary": "lewsnetter is an open-source project designed to facilitate email marketing campaigns through AI agent integration. It utilizes a Model Context Protocol (MCP) server to manage newsletters and automated sequences.",
+        "why": "The tool allows users to handle email marketing operations directly through their own Amazon SES account. It is built on the Ruby on Rails framework, providing a structured environment for AI-driven communication.",
+        "caution": "As this is a developer-focused MCP server, users must manage their own infrastructure and Amazon SES credentials, which may involve ongoing service costs and complex configuration requirements."
+      },
+      "fr": {
+        "title": "lewsnetter",
+        "meta_description": "Outil open-source de marketing par e-mail pour agents IA. Gérez vos newsletters via Amazon SES et un serveur MCP.",
+        "summary": "lewsnetter est un projet open-source conçu pour faciliter les campagnes d'e-mailing via l'intégration d'agents IA. Il utilise un serveur MCP (Model Context Protocol) pour gérer les newsletters et les séquences automatisées.",
+        "why": "L'outil permet aux utilisateurs de gérer leurs opérations de marketing par e-mail directement via leur propre compte Amazon SES. Il est basé sur le framework Ruby on Rails, offrant un environnement structuré pour la communication assistée par IA.",
+        "caution": "S'agissant d'un serveur MCP destiné aux développeurs, les utilisateurs doivent gérer leur propre infrastructure et leurs identifiants Amazon SES, ce qui peut entraîner des coûts de service et des configurations complexes."
+      },
+      "ar": {
+        "title": "lewsnetter",
+        "meta_description": "أداة تسويق عبر البريد الإلكتروني مفتوحة المصدر لوكلاء الذكاء الاصطناعي. تدير النشرات البريدية عبر Amazon SES وخادم MCP.",
+        "summary": "يعد lewsnetter مشروعاً مفتوح المصدر مصمماً لتسهيل حملات التسويق عبر البريد الإلكتروني من خلال دمج وكلاء الذكاء الاصطناعي. يستخدم خادم بروتوكول سياق النموذج (MCP) لإدارة النشرات الإخبارية والتسلسلات المؤتمتة.",
+        "why": "تتيح الأداة للمستخدمين إدارة عمليات التسويق عبر البريد الإلكتروني مباشرة من خلال حساب Amazon SES الخاص بهم. تم بناء المشروع باستخدام إطار عمل Ruby on Rails، مما يوفر بيئة منظمة للاتصالات المعتمدة على الذكاء الاصطناعي.",
+        "caution": "بما أن هذا المشروع عبارة عن خادم MCP موجه للمطورين، يجب على المستخدمين إدارة بنيتهم التحتية وبيانات اعتماد Amazon SES الخاصة بهم، مما قد يتطلب تكاليف تشغيلية وإعدادات تقنية معقدة."
+      }
+    }
   }
 ]
