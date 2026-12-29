@@ -1543,7 +1543,37 @@
       "trends": [],
       "selected_date": "2026-12-29",
       "discovery_source": "Arch AUR",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/storytold/photocraft/main/docs/brand/artcraft-logo.svg",
+      "copy": {
+        "en": {
+          "title": "photocraft Download & Desktop Guide | NEXDO",
+          "meta_description": "Download photocraft, an open-source photo editor written from scratch in pure Rust. View system formats, open-source license details, and get started safely.",
+          "keyword": "photocraft desktop editor",
+          "summary": "PhotoCraft is an open-source photo editor written entirely in pure Rust, offering a native environment for image editing tasks. It provides support for layers, masks, adjustment layers, layer styles, type, vectors, brushes, and real PSD files without relying on Electron or web views. The software functions as a native offline application designed with a GPU compositor built on wgpu.",
+          "benefits": "Provides multi-threaded filters and copy-on-write tiles for performance handling. Supports opening, editing, and saving layered Photoshop documents natively.",
+          "install": "Visit the official release repository at https://github.com/storytold/photocraft/releases/tag/v0.25.0 to locate build assets. Choose the appropriate package matching your operating system configuration and download directly from the publisher page.",
+          "limitations": "Listed under an early alpha development status. Specific platform compatibility and hardware requirements beyond provided release assets are currently unknown."
+        },
+        "fr": {
+          "title": "photocraft Guide de Téléodrargement & Bureau | NEXDO",
+          "meta_description": "Téléchargez photocraft, un éditeur de photo open-source écrit en Rust pur. Consultez les formats disponibles, la licence et les instructions d'installation.",
+          "keyword": "photocraft editeur photo bureau",
+          "summary": "PhotoCraft est un éditeur de photos open-source développé à partir de zéro en pur Rust, conçu pour offrir une application native hors ligne. Il prend en charge les calques, les masques, les styles, les vecteurs, les pinceaux et les fichiers PSD réels sans utiliser Electron. L'architecture intègre un compositeur GPU s'appuyant sur wgpu pour le rendu graphique.",
+          "benefits": "Intègre des filtres multithreads et des tuiles copy-on-write pour optimiser les performances. Permet d'ouvrir et d'enregistrer des documents Photoshop en couches directement.",
+          "install": "Accédez au dépôt officiel des versions à l'adresse https://github.com/storytold/photocraft/releases/tag/v0.25.0 pour consulter les fichiers disponibles. Sélectionnez le paquet correspondant à votre système et téléchargez-le depuis la source officielle.",
+          "limitations": "Le projet est actuellement répertorié au stade de pré-alpha. Les limites exactes de compatibilité matérielle ne sont pas entièrement spécifiées."
+        },
+        "ar": {
+          "title": "photocraft دليل التنزيل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل photocraft، محرر صور مفتوح المصدر مكتوب بلغة رست النقية. تعرف على تفاصيل الترخيص ومتطلبات الأصول الرسمية.",
+          "keyword": "برنامج photocraft للتحرير",
+          "summary": "فوتوكرافت هو محرر صور مفتوح المصدر مكتوب من الصفر بلغة رست النقية، ويوفر بيئة أصلية لتحرير الصور. يدعم البرنامج الطبقات، والأقنعة، وطبقات الضبط، وأنماط الطبقات، والنصوص، والرسوم المتجهة، والفرش، وملفات فوتوشوب الحقيقية دون الاعتماد على إلكترون. يعمل التطبيق محلياً وبدون اتصال بالإنترنت باستخدام محرك رسومي مبني على wgpu.",
+          "benefits": "يوفر مرشحات متعددة الخيوط وبلاط نسخ عند الكتابة لأداء معالجة الصور. يدعم فتح وتعديل وحفظ مستندات فوتوشوب ذات الطبقات بشكل أصلي.",
+          "install": "تفضل بزيارة مستودع الإصدارات الرسمي على الرابط https://github.com/storytold/photocraft/releases/tag/v0.25.0 للعثور على حزم البناء المتاحة. اختر الحزمة المناسبة لنظام تشغيلك وقم بالتنزيل مباشرة من المصدر الرسمي.",
+          "limitations": "يحمل البرنامج حالة التطوير في مرحلة ألفا المبكرة. المتطلبات الكاملة لتوافق الأجهزة غير مفصلة بالكامل خارج الحزم المتوفرة."
+        }
+      }
     },
     {
       "id": "pranshuparmar/witr",
@@ -1786,7 +1816,8 @@
     }
   ],
   "published": [
-    "tabletist"
+    "tabletist",
+    "photocraft"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1826,7 +1857,8 @@
     "wnr": "No verified app logo in publisher README or repository",
     "adrafinil": "No verified app logo in publisher README or repository",
     "tuxmanager": "No verified app logo in publisher README or repository",
-    "mindolph": "No verified app logo in publisher README or repository"
+    "mindolph": "No verified app logo in publisher README or repository",
+    "cryptsync": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -1867,7 +1899,9 @@
     "wnr": 1,
     "adrafinil": 1,
     "tuxmanager": 1,
-    "mindolph": 1
+    "mindolph": 1,
+    "cryptsync": 1,
+    "photocraft": 1
   },
   "target_per_category": 10,
   "available_by_category": {
