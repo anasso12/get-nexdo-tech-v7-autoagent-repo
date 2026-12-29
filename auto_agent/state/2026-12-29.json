@@ -262,7 +262,7 @@
       "description": "NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.",
       "stars": 2019,
       "last_release": "2026-12-25T16:38:42Z",
-      "last_push": "2026-12-29T20:23:28Z",
+      "last_push": "2026-12-29T20:51:51Z",
       "license": "GPL-3.0",
       "assets": [
         "neomacs-0.0.23-1.el9.aarch64.rpm",
@@ -292,7 +292,7 @@
         "winit"
       ],
       "category": "Creative",
-      "score": 72.012,
+      "score": 72.062,
       "trends": [],
       "selected_date": "2026-12-29",
       "discovery_source": "GitHub Productivity",
@@ -1911,7 +1911,37 @@
       "trends": [],
       "selected_date": "2026-12-29",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/ahpxex/Aictionary/main/src-tauri/icons/icon.png",
+      "copy": {
+        "en": {
+          "title": "Aictionary Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Aictionary for desktop to access a fast, offline English-Chinese dictionary with local SQLite storage, global hotkeys, Anki sync, and custom TTS.",
+          "keyword": "Aictionary desktop dictionary",
+          "summary": "Aictionary is an offline-capable English-Chinese desktop dictionary built for rapid word lookup using a local SQLite database. It features usage contexts, collocation insights, frequency scores, and optional large language model integration for generating definitions of rare terms. Users can also sync vocabulary cards directly to Anki and leverage text-to-speech functionality.",
+          "benefits": "Provides instant local lookups without requiring an active internet connection after the initial dictionary file is downloaded. Includes global hotkey support and clipboard monitoring to search words effortlessly while reading.",
+          "install": "Download the official installer package matching your operating system architecture from the official GitHub releases page. Follow standard platform procedures, such as moving the application to the Applications folder on macOS or running the setup package on Windows.",
+          "limitations": "Some features like LLM-generated definitions, external TTS providers, or Anki synchronization require manual API configuration or external companion tools to function fully."
+        },
+        "fr": {
+          "title": "Télécharger Aictionary pour le Bureau | Guide et Installation",
+          "meta_description": "Téléchargez Aictionary pour accéder à un dictionnaire anglais-chinois hors ligne rapide avec base SQLite locale, raccourcis globaux et synchronisation Anki.",
+          "keyword": "Aictionary dictionnaire bureau",
+          "summary": "Aictionary est un dictionnaire de bureau anglais-chinois rapide fonctionnant hors ligne grâce à une base de données SQLite locale. Il propose des détails sur les contextes d'utilisation, des scores de fréquence et une intégration optionnelle avec des grands modèles de langage pour les termes rares. Les utilisateurs peuvent également synchroniser des cartes de vocabulaire avec Anki et écouter la prononciation.",
+          "benefits": "Permet des recherches locales instantanées sans connexion Internet après le téléchargement initial du dictionnaire. Intègre des raccourcis globaux et une fonction de recherche via le presse-papiers pour une lecture fluide.",
+          "install": "Téléchargez le paquet d'installation officiel correspondant à votre architecture depuis la page des versions GitHub. Exécutez l'installateur ou déplacez l'application vers le dossier des applications selon votre système d'exploitation.",
+          "limitations": "Certaines fonctionnalités avancées comme la génération par IA ou la synchronisation Anki nécessitent une configuration manuelle ou des applications tierces."
+        },
+        "ar": {
+          "title": "تحميل برنامج Aictionary للسطح المكتب | دليل الاستخدام",
+          "meta_description": "قم بتنزيل قاموس Aictionary لسطح المكتب للوصول إلى قاموس إنجليزي-صيني سريع وعملي بدون إنترنت مع قاعدة بيانات محلية ودعم لختصارات لوحة المفاتيح وAnki.",
+          "keyword": "قاموس Aictionary للكمبيوتر",
+          "summary": "برنامج Aictionary هو قاموس إنجليزي-صيني لسطح المكتب يتميز بالسرعة والقدرة على العمل دون اتصال بالإنترنت باستخدام ملف قواعد بيانات SQLite محلي. يوفر القاموس تفاصيل حول السياقات والاستخدامات ودرجات التكرار، مع إمكانية ربطه بنماذج اللغة الكبيرة لتوليد تعريفات للكلمات غير الشائعة. كما يدعم تصدير بطاقات المفردات إلى برنامج Anki وتوفير خيارات نطق متعددة.",
+          "benefits": "يوفر نتائج بحث محلية فورية دون الحاجة لاتصال مستمر بالإنترنت بعد تحميل ملف القاموس الأولي. يتضمن اختصارات عامة لوحة المفاتيح والبحث المباشر من الحافظة لسهولة القراءة.",
+          "install": "قم بتنزيل حزمة التثبيت الرسمية المتوافقة مع نظام التشغيل الخاص بك من صفحة الإصدارات الرسمية على جيت هب. اتبع خطوات التثبيت المعتادة لنظامك مثل نقل التطبيق إلى مجلد التطبيقات أو تشغيل ملف الإعداد.",
+          "limitations": "تتطلب بعض الميزات الإضافية مثل توليد التعريفات بالذكاء الاصطناعي أو المزامنة مع Anki إعداداً يدوياً أو أدوات خارجية."
+        }
+      }
     },
     {
       "id": "hety0211/lumen-raw",
@@ -1949,7 +1979,8 @@
   "published": [
     "tabletist",
     "photocraft",
-    "filmcraft"
+    "filmcraft",
+    "aictionary"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1995,7 +2026,8 @@
     "rtk": "No verified app logo in publisher README or repository",
     "server": "No verified app logo in publisher README or repository",
     "okteto": "No verified app logo in publisher README or repository",
-    "claude-code-usage-bar": "No verified app logo in publisher README or repository"
+    "claude-code-usage-bar": "No verified app logo in publisher README or repository",
+    "lumen-raw": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2044,7 +2076,9 @@
     "server": 1,
     "filmcraft": 1,
     "okteto": 1,
-    "claude-code-usage-bar": 1
+    "claude-code-usage-bar": 1,
+    "aictionary": 2,
+    "lumen-raw": 1
   },
   "target_per_category": 10,
   "available_by_category": {
