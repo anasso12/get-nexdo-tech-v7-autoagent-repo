@@ -58707,5 +58707,71 @@
         "limitations": "يحمل البرنامج حالة التطوير في مرحلة ألفا المبكرة. المتطلبات الكاملة لتوافق الأجهزة غير مفصلة بالكامل خارج الحزم المتوفرة."
       }
     }
+  },
+  {
+    "id": "storytold/filmcraft",
+    "slug": "filmcraft",
+    "name": "filmcraft",
+    "description": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
+    "stars": 20486,
+    "last_release": "2026-12-07T05:12:12Z",
+    "last_push": "2026-12-29T13:48:36Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "filmcraft-0.21.1-linux-aarch64.AppImage",
+      "filmcraft-0.21.1-linux-aarch64.deb",
+      "filmcraft-0.21.1-linux-aarch64.rpm",
+      "filmcraft-0.21.1-linux-riscv64.deb",
+      "filmcraft-0.21.1-linux-riscv64.rpm",
+      "filmcraft-0.21.1-linux-x86_64.AppImage",
+      "filmcraft-0.21.1-linux-x86_64.deb",
+      "filmcraft-0.21.1-linux-x86_64.rpm"
+    ],
+    "repo_url": "https://github.com/storytold/filmcraft",
+    "release_url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1",
+    "topics": [
+      "art",
+      "rust",
+      "video",
+      "video-editing",
+      "video-editor",
+      "video-processing"
+    ],
+    "category": "Creative",
+    "score": 63.837,
+    "trends": [],
+    "selected_date": "2026-12-29",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/storytold/filmcraft/main/docs/brand/artcraft-logo.svg",
+    "copy": {
+      "en": {
+        "title": "FilmCraft Download & Desktop Guide | NEXDO",
+        "meta_description": "Download FilmCraft, an open-source non-linear video editor written in Rust. Learn about its professional editing, color grading, and audio tools.",
+        "keyword": "FilmCraft video editor",
+        "summary": "FilmCraft is an open-source, non-linear video editor developed in Rust, designed for professional video, color, and audio workflows. It features a custom-built codebase that handles codecs like H.264, HEVC, and ProRes, utilizing a GPU-accelerated compositor for linear light processing.",
+        "benefits": "The software provides a familiar interface with standard panels and shortcuts for professional editing tasks. It includes integrated tools for color grading, motion effects, and captioning within a unified workspace.",
+        "install": "Download the appropriate binary for your Linux distribution, such as AppImage, DEB, or RPM, directly from the official GitHub releases page. Ensure you select the package matching your system architecture, such as x86_64, aarch64, or riscv64.",
+        "limitations": "The project is currently in a young, active development phase, which may result in frequent changes or stability issues. Users should be aware that it is a new implementation from the bitstream up rather than a mature, long-standing editor."
+      },
+      "fr": {
+        "title": "Télécharger FilmCraft et Guide de Bureau | NEXDO",
+        "meta_description": "Téléchargez FilmCraft, un éditeur vidéo non linéaire open-source écrit en Rust. Découvrez ses outils de montage, d'étalonnage et de traitement audio.",
+        "keyword": "éditeur vidéo FilmCraft",
+        "summary": "FilmCraft est un éditeur vidéo non linéaire open-source écrit en Rust, conçu pour les flux de travail professionnels de montage, de couleur et d'audio. Il repose sur une base de code personnalisée capable de gérer des codecs tels que H.264, HEVC et ProRes grâce à un compositeur GPU.",
+        "benefits": "Le logiciel propose une interface familière avec des panneaux et des raccourcis standards pour faciliter le montage professionnel. Il intègre des outils dédiés à l'étalonnage, aux effets de mouvement et à la gestion des sous-titres.",
+        "install": "Téléchargez le binaire correspondant à votre distribution Linux, tel qu'un fichier AppImage, DEB ou RPM, depuis la page officielle des versions sur GitHub. Veillez à choisir le paquet compatible avec votre architecture système, comme x86_64, aarch64 ou riscv64.",
+        "limitations": "Le projet est actuellement en phase de développement actif, ce qui peut entraîner des changements fréquents ou des instabilités. Il s'agit d'une implémentation récente conçue à partir de zéro, et non d'un logiciel mature établi de longue date."
+      },
+      "ar": {
+        "title": "تحميل FilmCraft ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتحميل FilmCraft، محرر فيديو مفتوح المصدر مكتوب بلغة Rust. تعرف على أدواته الاحترافية لتحرير الفيديو وتصحيح الألوان ومعالجة الصوت.",
+        "keyword": "محرر الفيديو FilmCraft",
+        "summary": "FilmCraft هو محرر فيديو غير خطي مفتوح المصدر مكتوب بلغة Rust، مصمم لسير عمل احترافي يشمل تحرير الفيديو وتصحيح الألوان ومعالجة الصوت. يعتمد البرنامج على قاعدة برمجية مطورة خصيصاً للتعامل مع ترميزات مثل H.264 وHEVC وProRes باستخدام معالج رسوميات لتسريع العمليات.",
+        "benefits": "يوفر البرنامج واجهة مألوفة تحتوي على لوحات واختصارات قياسية لمهام التحرير الاحترافية. كما يتضمن أدوات مدمجة لتصحيح الألوان وتأثيرات الحركة وإضافة العناوين والترجمة.",
+        "install": "قم بتحميل الملف الثنائي المناسب لتوزيعة لينكس الخاصة بك، مثل AppImage أو DEB أو RPM، مباشرة من صفحة الإصدارات الرسمية على GitHub. تأكد من اختيار الحزمة التي تتوافق مع بنية نظامك، مثل x86_64 أو aarch64 أو riscv64.",
+        "limitations": "المشروع حالياً في مرحلة تطوير نشطة وسريعة، مما قد يؤدي إلى تغييرات متكررة أو عدم استقرار في الأداء. يجب ملاحظة أن البرنامج عبارة عن تطبيق جديد كلياً وليس محرر فيديو تقليدياً طويل الأمد."
+      }
+    }
   }
 ]
