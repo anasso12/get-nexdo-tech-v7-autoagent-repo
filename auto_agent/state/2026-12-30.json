@@ -1880,7 +1880,37 @@
       "trends": [],
       "selected_date": "2026-12-30",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/ManSanDADADA/KwikPaste/main/public/logo.png",
+      "copy": {
+        "en": {
+          "title": "KwikPaste Download & Desktop Guide | NEXDO",
+          "meta_description": "Download KwikPaste v2.2.0, a local-first clipboard manager built in Rust with GPU rendering for macOS and Windows. Learn features, constraints, and install steps.",
+          "keyword": "KwikPaste clipboard manager",
+          "summary": "KwikPaste is a fast, local-first clipboard manager designed for macOS and Windows, written in pure Rust with a GPU-rendered native UI using GPUI. It features SQLite FTS5 full-text search, letting you find copied text, images, and files via shortcuts like Alt+C or ⌃⌥C, filter by source app, and manage lists with minimal memory overhead.",
+          "benefits": "Provides multi-select capabilities to combine and paste multiple records at once and supports local optical character recognition and translation extensions. Features organized views with separate history and favorites columns, plus automatic grouping by source application.",
+          "install": "Download the appropriate setup installer or disk image for your operating system from the official GitHub releases page. Run the executable or mount the DMG file to complete the setup on Windows or macOS.",
+          "limitations": "Relies on platform-specific GPU acceleration technologies such as Direct3D 11 on Windows and Metal on macOS. Performance metrics like memory usage and frame rendering times may vary depending on individual hardware devices and active extensions."
+        },
+        "fr": {
+          "title": "KwikPaste Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez KwikPaste v2.2.0, un gestionnaire de presse-papiers local en Rust avec interface GPU pour macOS et Windows. Découvrez ses fonctions et son installation.",
+          "keyword": "KwikPaste gestionnaire de presse-papiers",
+          "summary": "KwikPaste est un gestionnaire de presse-papiers local et rapide pour macOS et Windows, développé en Rust pur avec une interface native rendue par GPU via GPUI. Il intègre une recherche textuelle SQLite FTS5 pour retrouver rapidement du texte, des images et des fichiers copiés grâce à des raccourcis dédiés.",
+          "benefits": "Permet de sélectionner plusieurs éléments pour les coller en une seule fois et prend en charge l'organisation par colonnes séparées pour l'historique et les favoris. Intègre des fonctions de filtrage par application source et des outils d'extension pour la reconnaissance optique et la traduction.",
+          "install": "Téléchargez le fichier d'installation ou l'image disque correspondante depuis la page officielle des versions sur GitHub. Exécutez le programme d'installation ou montez l'image DMG pour finaliser la configuration sur votre système.",
+          "limitations": "Nécessite des technologies d'accélération graphique spécifiques à la plateforme, telles que Direct3D 11 sur Windows et Metal sur macOS. Les performances et la consommation de mémoire peuvent varier selon le matériel utilisé."
+        },
+        "ar": {
+          "title": "KwikPaste تنزيل ودوائر سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل KwikPaste v2.2.0، مدير الحافظة المحلي المكتوب بلغة Rust مع واجهة رسومية لـ macOS وWindows. تعرف على الميزات وخطوات التثبيت.",
+          "keyword": "KwikPaste مدير الحافظة",
+          "summary": "KwikPaste هو مدير حافظة سريع ومحلي لأنظمة macOS وWindows، مكتوب بلغة Rust البحتة مع واجهة مستخدم أصلية يتم عرضها عبر وحدة معالجة الرسومات باستخدام GPUI. يوفر بحثاً نصياً شاملاً عبر SQLite FTS5 للعثور على النصوص والصور والملفات المنسوخة باستخدام اختصارات لوحة المفاتيح المخصصة.",
+          "benefits": "يتيح تحديد عناصر متعددة لدمجها ولصقها دفعة واحدة مع دعم التنظيم بين سجل التاريخ والمفضلة. يدعم التصفية حسب التطبيق المصدر ويوفر إمكانات التعرف الضوئي على الحروف والترجمة عبر الإضافات.",
+          "install": "قم بتنزيل ملف الإعداد المناسب أو صورة القرص لنظام التشغيل الخاص بك من صفحة الإصدارات الرسمية على جيت هب. شغّل ملف التثبيت أو قم بتثبيت صورة DMG لإكمال الإعداد على ويندوز أو ماك.",
+          "limitations": "يعتمد على تقنيات تسريع الرسومات الخاصة بالمنصة مثل Direct3D 11 على ويندوز وMetal على ماك. قد تختلف استهلاك الذاكرة وأداء العرض وفقاً لأجهزة الحاسوب والإضافات النشطة."
+        }
+      }
     },
     {
       "id": "syncthing/syncthing-macos",
@@ -1994,7 +2024,8 @@
   ],
   "published": [
     "deva",
-    "keypaste"
+    "keypaste",
+    "kwikpaste"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2038,7 +2069,12 @@
     "wnr": "No verified app logo in publisher README or repository",
     "tuxmanager": "No verified app logo in publisher README or repository",
     "adrafinil": "No verified app logo in publisher README or repository",
-    "mindolph": "No verified app logo in publisher README or repository"
+    "mindolph": "No verified app logo in publisher README or repository",
+    "syncthing-macos": "No verified app logo in publisher README or repository",
+    "wgcf": "No verified app logo in publisher README or repository",
+    "witr": "No verified app logo in publisher README or repository",
+    "pdd": "No verified app logo in publisher README or repository",
+    "server": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2084,7 +2120,13 @@
     "tuxmanager": 1,
     "adrafinil": 1,
     "mindolph": 1,
-    "keypaste": 1
+    "keypaste": 1,
+    "syncthing-macos": 1,
+    "wgcf": 1,
+    "witr": 1,
+    "pdd": 1,
+    "server": 1,
+    "kwikpaste": 1
   },
   "target_per_category": 10,
   "available_by_category": {
