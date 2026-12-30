@@ -58901,5 +58901,85 @@
         "limitations": "تعتمد كل محادثة على حد أقصى يبلغ 10 أعضاء نشطين. يجب معالجة بعض الإجراءات المتقدمة، مثل إنشاء المهارات أو المهام المجدولة، حصرياً بواسطة الدور الرئيسي."
       }
     }
+  },
+  {
+    "id": "notinferred/keypaste",
+    "slug": "keypaste",
+    "name": "keypaste",
+    "description": "Open-source local secrets manager on a KeePass (KDBX) file: run apps without .env files, and AI agents get a secret only when you approve it or a rule you set allows it.",
+    "stars": 2895,
+    "last_release": "2026-12-30T03:35:05Z",
+    "last_push": "2026-12-30T14:15:02Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "keypaste-app-1.1.1-linux-arm64.AppImage",
+      "keypaste-app-1.1.1-linux-arm64.deb",
+      "keypaste-app-1.1.1-linux-arm64.rpm",
+      "keypaste-app-1.1.1-linux-x64.AppImage",
+      "keypaste-app-1.1.1-linux-x64.deb",
+      "keypaste-app-1.1.1-linux-x64.rpm",
+      "keypaste-app-1.1.1-osx-arm64.dmg",
+      "keypaste-app-1.1.1-osx-x64.dmg"
+    ],
+    "repo_url": "https://github.com/notinferred/keypaste",
+    "release_url": "https://github.com/notinferred/keypaste/releases/tag/v1.1.1",
+    "topics": [
+      "agent-security",
+      "api-keys",
+      "autofill",
+      "credentials",
+      "dotenv",
+      "env",
+      "environment-variables",
+      "human-in-the-loop",
+      "kdbx",
+      "keepass",
+      "keepassxc",
+      "llm-security",
+      "mcp-security",
+      "password-manager",
+      "prompt-injection",
+      "secret-management",
+      "secrets-management",
+      "secrets-manager",
+      "totp",
+      "vault"
+    ],
+    "category": "Security",
+    "score": 78.59,
+    "trends": [],
+    "selected_date": "2026-12-30",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/notinferred/keypaste/main/assets/brand/keypaste-wordmark-light.svg",
+    "copy": {
+      "en": {
+        "title": "keypaste Download & Desktop Guide | NEXDO",
+        "meta_description": "Download keypaste to manage local secrets on a KeePass file. Run apps without .env files and control AI agent access securely.",
+        "keyword": "keypaste desktop",
+        "summary": "Keypaste is an open-source local secrets manager built on a KeePass KDBX file format. It lets you run applications without local .env files and controls when AI agents or tools access your stored secrets. You maintain ownership of your vault file locally on your computer without requiring a cloud account.",
+        "benefits": "It consolidates browser logins, environment keys, and shareable links into a single local interface. You can selectively approve or deny AI coding agents like Claude Code or Cursor when they request specific environment credentials.",
+        "install": "Obtain the installation files from the official website at https://keypaste.com/download/ or via the repository releases page. Follow platform-specific installation instructions provided in the official documentation for your operating system.",
+        "limitations": "Requires careful management of the local KeePass vault file and depends on explicit user prompts or rules to handle AI tool permissions correctly."
+      },
+      "fr": {
+        "title": "keypaste Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez keypaste pour gérer vos secrets locaux sur un fichier KeePass. Exécutez des applications sans .env et contrôlez vos agents IA.",
+        "keyword": "keypaste bureau",
+        "summary": "Keypaste est un gestionnaire de secrets local et open-source basé sur un fichier KeePass KDBX. Il permet d'exécuter des applications sans fichiers .env et gère l'accès conditionnel des agents IA à vos données. Vous conservez la propriété exclusive de votre coffre-fort de données directement sur votre machine.",
+        "benefits": "Il centralise les identifiants de navigateur, les clés d'environnement et les liens de partage dans une interface unique. Il permet d'autoriser ou de refuser manuellement l'accès aux clés aux assistants de code comme Claude Code ou Cursor.",
+        "install": "Récupérez le programme d'installation depuis le site officiel sur https://keypaste.com/download/ ou via la page des versions du dépôt. Suivez les consignes d'installation spécifiques à votre système d'exploitation dans la documentation.",
+        "limitations": "Nécessite la gestion rigoureuse du fichier de coffre-fort local et repose sur l'approbation explicite des requêtes des agents tiers."
+      },
+      "ar": {
+        "title": "keypaste تحميل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل keypaste لإدارة الأسرار المحلية على ملف KeePass. تشغيل التطبيقات بدون ملفات .env والتحكم في وصول وكلاء الذكاء الاصطناعي.",
+        "keyword": "keypaste سطح المكتب",
+        "summary": "برنامج keypaste هو مدير أسرار محلية مفتوح المصدر يعتمد على ملف KeePass من نوع KDBX. يتيح لك تشغيل التطبيقات بدون ملفات .env المحلية ويتحكم في وقت وصول وكلاء الذكاء الاصطناعي إلى الأسرار المخزنة. يحتفظ المستخدم بملكية ملف الخزنة الخاص به محلياً على الكمبيوتر دون الحاجة لحساب سحابي.",
+        "benefits": "يجمع بيانات تسجيل الدخول للمتصفح ومفاتيح البيئة والروابط القابلة للمشاركة في واجهة محلية واحدة. يمكنك الموافقة أو الرفض انتقائياً لوكلاء الذكاء الاصطناعي مثل Claude Code عند طلب بيانات اعتماد معينة.",
+        "install": "احصل على ملفات التثبيت من الموقع الرسمي عبر https://keypaste.com/download/ أو من صفحة الإصدارات الخاصة بالمستودع. اتبع إرشادات التثبيت الخاصة بنظام التشغيل لديك كما وردت في الوثائق الرسمية.",
+        "limitations": "يتطلب إدارة دقيقة لملف خزنة KeePass المحلي والاعتماد على المطالبات الصريحة للتحكم في أذونات أدوات الذكاء الاصطناعي."
+      }
+    }
   }
 ]
