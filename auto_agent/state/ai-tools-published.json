@@ -13210,5 +13210,445 @@
     },
     "owner_avatar": "https://avatars.githubusercontent.com/u/207666334?v=4",
     "metadata_checked": true
+  },
+  {
+    "id": "github-1047320420",
+    "slug": "bethington-ghidra-mcp-1047320420",
+    "name": "ghidra-mcp",
+    "description": "Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.",
+    "publisher": "bethington",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/bethington/ghidra-mcp",
+    "url": "https://github.com/bethington/ghidra-mcp",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/5455441?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-30",
+    "kind": "ai-tools",
+    "stars": 6598,
+    "score": 3.8194781283621224,
+    "copy": {
+      "en": {
+        "title": "ghidra-mcp",
+        "meta_description": "Explore ghidra-mcp, a server integration for AI-powered reverse engineering workflows. Review technical requirements and deployment options.",
+        "summary": "ghidra-mcp is a server-side project designed to facilitate AI-assisted reverse engineering tasks within the Ghidra environment. It provides a suite of tools for batch operations and headless server integration.",
+        "why": "The project enables developers to utilize AI models for complex reverse engineering workflows through a structured MCP interface. It supports modular tool loading and Docker-based deployment for consistent environment management.",
+        "caution": "This is a technical project requiring manual installation and configuration; ensure you review the repository documentation for specific system dependencies and security implications before deployment."
+      },
+      "fr": {
+        "title": "ghidra-mcp",
+        "meta_description": "Découvrez ghidra-mcp, un serveur pour l'ingénierie inverse assistée par IA. Consultez les prérequis techniques et les options de déploiement.",
+        "summary": "ghidra-mcp est un projet côté serveur conçu pour faciliter les tâches d'ingénierie inverse assistées par IA dans l'environnement Ghidra. Il propose une suite d'outils pour les opérations par lots et l'intégration de serveurs headless.",
+        "why": "Le projet permet aux développeurs d'utiliser des modèles d'IA pour des flux de travail complexes via une interface MCP structurée. Il prend en charge le chargement modulaire des outils et le déploiement via Docker pour une gestion cohérente de l'environnement.",
+        "caution": "Il s'agit d'un projet technique nécessitant une installation et une configuration manuelles ; veuillez consulter la documentation du dépôt pour connaître les dépendances système et les implications de sécurité avant tout déploiement."
+      },
+      "ar": {
+        "title": "ghidra-mcp",
+        "meta_description": "استكشف ghidra-mcp، وهو خادم مخصص للهندسة العكسية المدعومة بالذكاء الاصطناعي. راجع المتطلبات التقنية وخيارات النشر.",
+        "summary": "يعتبر ghidra-mcp مشروعاً من جانب الخادم مصمماً لتسهيل مهام الهندسة العكسية بمساعدة الذكاء الاصطناعي داخل بيئة Ghidra. يوفر المشروع مجموعة من الأدوات للعمليات المجمعة وتكامل الخادم بدون واجهة رسومية.",
+        "why": "يُمكّن المشروع المطورين من استخدام نماذج الذكاء الاصطناعي لسير عمل الهندسة العكسية المعقدة من خلال واجهة MCP منظمة. كما يدعم التحميل النمطي للأدوات والنشر عبر Docker لضمان إدارة متسقة للبيئة.",
+        "caution": "هذا المشروع تقني ويتطلب تثبيتاً وإعداداً يدوياً؛ يرجى مراجعة وثائق المستودع لمعرفة متطلبات النظام المحددة والآثار الأمنية قبل البدء في عملية النشر."
+      }
+    }
+  },
+  {
+    "id": "github-484434975",
+    "slug": "dagucloud-dagu-484434975",
+    "name": "dagu",
+    "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
+    "publisher": "dagucloud",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/dagucloud/dagu",
+    "url": "https://github.com/dagucloud/dagu",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/131097250?v=4",
+    "homepage": "https://dagu.sh",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-30",
+    "kind": "ai-tools",
+    "stars": 4990,
+    "score": 3.698187569866122,
+    "copy": {
+      "en": {
+        "title": "Dagu",
+        "meta_description": "Dagu is a self-hostable workflow orchestrator using declarative YAML for scripts and SSH commands. Manage tasks without complex database dependencies.",
+        "summary": "Dagu is a self-hosted workflow orchestration tool designed to manage scripts and SSH commands via declarative YAML files. It operates as a single binary, allowing for deployment on hardware with limited resources.",
+        "why": "It provides a lightweight alternative to traditional job schedulers like Airflow by eliminating the need for a dedicated database. The tool keeps workflow definitions separate from core business logic, simplifying maintenance for technical teams.",
+        "caution": "As a self-hosted project, users are responsible for server security and configuration; ensure you review the repository requirements for system compatibility before deployment."
+      },
+      "fr": {
+        "title": "Dagu",
+        "meta_description": "Dagu est un orchestrateur de flux de travail auto-hébergé utilisant du YAML déclaratif pour vos scripts. Gérez vos tâches sans base de données complexe.",
+        "summary": "Dagu est un outil d'orchestration de flux de travail auto-hébergé conçu pour gérer des scripts et des commandes SSH via des fichiers YAML déclaratifs. Il fonctionne sous la forme d'un binaire unique, permettant un déploiement sur du matériel aux ressources limitées.",
+        "why": "Il offre une alternative légère aux planificateurs de tâches traditionnels comme Airflow en supprimant le besoin d'une base de données dédiée. L'outil sépare les définitions de flux de travail de la logique métier, facilitant ainsi la maintenance pour les équipes techniques.",
+        "caution": "En tant que projet auto-hébergé, vous êtes responsable de la sécurité et de la configuration du serveur ; assurez-vous de vérifier les prérequis système dans le dépôt avant toute installation."
+      },
+      "ar": {
+        "title": "Dagu",
+        "meta_description": "Dagu هو أداة تنظيم سير عمل ذاتية الاستضافة تستخدم ملفات YAML لإدارة البرامج النصية وأوامر SSH دون الحاجة إلى قاعدة بيانات معقدة.",
+        "summary": "Dagu هي أداة لتنظيم سير العمل يمكن استضافتها ذاتياً، وهي مصممة لإدارة البرامج النصية وأوامر SSH من خلال ملفات YAML تعريفية. تعمل الأداة كملف ثنائي واحد، مما يسمح بتشغيلها على الأجهزة ذات الموارد المحدودة.",
+        "why": "توفر الأداة بديلاً خفيف الوزن لجدولة المهام التقليدية مثل Airflow من خلال إلغاء الحاجة إلى قاعدة بيانات مخصصة. كما أنها تفصل تعريفات سير العمل عن منطق الأعمال الأساسي، مما يبسط عملية الصيانة للفرق التقنية.",
+        "caution": "بما أن هذا المشروع ذاتي الاستضافة، فأنت مسؤول عن أمان الخادم وإعداده؛ تأكد من مراجعة متطلبات النظام في المستودع قبل البدء في عملية التثبيت."
+      }
+    }
+  },
+  {
+    "id": "github-1134144797",
+    "slug": "runkids-skillshare-1134144797",
+    "name": "skillshare",
+    "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
+    "publisher": "runkids",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/runkids/skillshare",
+    "url": "https://github.com/runkids/skillshare",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/15520254?v=4",
+    "homepage": "https://skillshare.runkids.cc",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-30",
+    "kind": "ai-tools",
+    "stars": 3901,
+    "score": 3.591287265058499,
+    "copy": {
+      "en": {
+        "title": "skillshare",
+        "meta_description": "A command-line interface utility designed to synchronize AI agents, plugins, and MCP configurations across various CLI tools for team environments.",
+        "summary": "skillshare is a command-line utility designed to synchronize AI agents, plugins, and Model Context Protocol (MCP) configurations. It aims to streamline the management of AI tool settings across different environments and team members.",
+        "why": "It provides a centralized method to distribute AI configurations via a single command. This tool is specifically built to assist developers in maintaining consistent agent and plugin setups across multiple CLI-based AI workflows.",
+        "caution": "As a GitHub-hosted project, users must manually review the source code and documentation for system requirements, as it is not a standard consumer application and may require specific CLI dependencies."
+      },
+      "fr": {
+        "title": "skillshare",
+        "meta_description": "Utilitaire en ligne de commande pour synchroniser les agents IA, plugins et configurations MCP entre différents outils CLI pour les équipes.",
+        "summary": "skillshare est un utilitaire en ligne de commande conçu pour synchroniser les agents IA, les plugins et les configurations du protocole MCP. Il vise à simplifier la gestion des paramètres d'outils IA au sein des environnements de développement.",
+        "why": "Il offre une méthode centralisée pour distribuer les configurations d'IA via une commande unique. Cet outil est destiné aux développeurs souhaitant maintenir une cohérence de configuration entre plusieurs flux de travail basés sur CLI.",
+        "caution": "En tant que projet hébergé sur GitHub, les utilisateurs doivent examiner le code source et les prérequis techniques, car il ne s'agit pas d'une application grand public et peut nécessiter des dépendances spécifiques."
+      },
+      "ar": {
+        "title": "skillshare",
+        "meta_description": "أداة سطر أوامر لمزامنة وكلاء الذكاء الاصطناعي والإضافات وإعدادات MCP عبر أدوات CLI المختلفة لتسهيل العمل الجماعي.",
+        "summary": "تعد skillshare أداة سطر أوامر مصممة لمزامنة وكلاء الذكاء الاصطناعي والإضافات وتكوينات بروتوكول سياق النموذج (MCP). تهدف الأداة إلى تبسيط إدارة إعدادات أدوات الذكاء الاصطناعي عبر بيئات العمل المختلفة.",
+        "why": "توفر الأداة طريقة مركزية لتوزيع تكوينات الذكاء الاصطناعي باستخدام أمر واحد. صُممت هذه الأداة لمساعدة المطورين في الحفاظ على إعدادات متسقة للوكلاء والإضافات عبر سير عمل الذكاء الاصطناعي المعتمد على سطر الأوامر.",
+        "caution": "بما أن المشروع مستضاف على GitHub، يجب على المستخدمين مراجعة الكود المصدري والمتطلبات التقنية بدقة، حيث أنها ليست تطبيقاً استهلاكياً تقليدياً وقد تتطلب تثبيت تبعيات برمجية محددة."
+      }
+    }
+  },
+  {
+    "id": "github-1072725553",
+    "slug": "radixark-miles-1072725553",
+    "name": "miles",
+    "description": "Miles is an enterprise-facing reinforcement learning framework for LLM and VLM post-training, forked from and co-evolving with slime.",
+    "publisher": "radixark",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/radixark/miles",
+    "url": "https://github.com/radixark/miles",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/223053390?v=4",
+    "homepage": "https://miles.radixark.com",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-30",
+    "kind": "ai-tools",
+    "stars": 3568,
+    "score": 3.5525465479556604,
+    "copy": {
+      "en": {
+        "title": "miles",
+        "meta_description": "Explore miles by radixark, an enterprise-facing reinforcement learning framework for LLM and VLM post-training on GitHub.",
+        "summary": "Miles is an enterprise-facing reinforcement learning framework designed for LLM and VLM post-training. It is hosted on GitHub as a project forked from and co-evolving with slime.",
+        "why": "It provides a specialized codebase for reinforcement learning workflows tailored to large language and vision-language models. Developers looking at post-training infrastructure can inspect its source repository directly.",
+        "caution": "Platform availability and system requirements depend on the repository instructions, and integration may require specialized machine learning hardware and dependencies."
+      },
+      "fr": {
+        "title": "miles",
+        "meta_description": "Découvrez miles par radixark, un framework d'apprentissage par renforcement pour les LLM et VLM sur GitHub.",
+        "summary": "Miles est un framework d'apprentissage par renforcement destiné aux entreprises pour le post-entraînement des LLM et VLM. Il est hébergé sur GitHub en tant que projet dérivé de slime.",
+        "why": "Il propose une base de code spécialisée pour les flux de travail d'apprentissage par renforcement adaptés aux grands modèles. Les développeurs s'intéressant à l'infrastructure de post-entraînement peuvent consulter directement le dépôt source.",
+        "caution": "La compatibilité des plateformes dépend des instructions du dépôt et son installation requiert des compétences techniques et du matériel adapté."
+      },
+      "ar": {
+        "title": "miles",
+        "meta_description": "استكشف miles بواسطة radixark، وهو إطار عمل للتعلم التعزيزي لتدريب نماذج اللغات والرؤية على جيت هب.",
+        "summary": "يُعد miles إطار عمل للتعلم التعزيزي موجه للمؤسسات ومخصص لمرحلة ما بعد التدريب لنماذج اللغات والنماذج متعددة الوسائط. يتم استضافته كمشروع مفتوح المصدر على منصة جيت هب.",
+        "why": "يوفر المشروع قاعدة برمجية متخصصة لدعم سير عمل التعلم التعزيزي للنماذج الكبيرة. يمكن للمطورين المهتمين ببنية ما بعد التدريب الاطلاع على مستودع الشفرة المصدرية مباشرة.",
+        "caution": "تعتمد متطلبات التشغيل والتوافق على إرشادات المستودع، وقد يتطلب دمج هذا المشروع خبرة تقنية متقدمة وموارد حوسبية مناسبة."
+      }
+    }
+  },
+  {
+    "id": "github-635000798",
+    "slug": "furkangozukara-stable-diffusion-635000798",
+    "name": "Stable-Diffusion",
+    "description": "FLUX, Stable Diffusion, SDXL, SD3, LoRA, Fine Tuning, DreamBooth, Training, Automatic1111, Forge WebUI, SwarmUI, DeepFake, TTS, Animation, Text To Video, Tutorials, Guides, Lectures, Courses, ComfyUI, Google Colab, RunPod, Kaggle, NoteBooks, ControlNet, TTS, Voice Cloning, AI, AI News, ML, ML News, News, Tech, Tech News, Kohya, Midjourney, RunPod",
+    "publisher": "FurkanGozukara",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/FurkanGozukara/Stable-Diffusion",
+    "url": "https://github.com/FurkanGozukara/Stable-Diffusion",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/19240467?v=4",
+    "homepage": "https://www.youtube.com/SECourses",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-30",
+    "kind": "ai-tools",
+    "stars": 2801,
+    "score": 3.4474681309497557,
+    "copy": {
+      "en": {
+        "title": "Stable-Diffusion by FurkanGozukara",
+        "meta_description": "Explore a collection of tutorials, guides, and notebooks for Stable Diffusion, FLUX, and AI model training hosted on GitHub.",
+        "summary": "This repository provides a comprehensive collection of educational resources and notebooks for Stable Diffusion and related generative AI frameworks. It serves as a central hub for users looking to learn about model fine-tuning, LoRA, and various UI implementations.",
+        "why": "The project offers structured tutorials and documentation for complex AI workflows like DreamBooth and ControlNet. It supports users in navigating different environments such as Google Colab, RunPod, and local WebUI installations.",
+        "caution": "This is a technical repository requiring external hardware or cloud compute resources; users should be aware of potential costs and system requirements for running AI models."
+      },
+      "fr": {
+        "title": "Stable-Diffusion par FurkanGozukara",
+        "meta_description": "Accédez à une collection de tutoriels, guides et notebooks pour Stable Diffusion, FLUX et l'entraînement de modèles IA sur GitHub.",
+        "summary": "Ce dépôt propose une vaste collection de ressources pédagogiques et de notebooks dédiés à Stable Diffusion et aux frameworks d'IA générative associés. Il constitue une plateforme pour les utilisateurs souhaitant approfondir le réglage fin de modèles, LoRA et diverses interfaces utilisateur.",
+        "why": "Le projet fournit des tutoriels structurés et une documentation pour des flux de travail complexes comme DreamBooth et ControlNet. Il aide les utilisateurs à configurer des environnements tels que Google Colab, RunPod ou des installations WebUI locales.",
+        "caution": "Il s'agit d'un dépôt technique nécessitant du matériel externe ou des ressources de calcul cloud ; soyez conscient des coûts potentiels et des exigences système pour exécuter ces modèles."
+      },
+      "ar": {
+        "title": "Stable-Diffusion من FurkanGozukara",
+        "meta_description": "استكشف مجموعة من الدروس التعليمية والأدلة ودفاتر الملاحظات الخاصة بـ Stable Diffusion و FLUX وتدريب نماذج الذكاء الاصطناعي على GitHub.",
+        "summary": "يوفر هذا المستودع مجموعة شاملة من الموارد التعليمية ودفاتر الملاحظات الخاصة بـ Stable Diffusion وأطر عمل الذكاء الاصطناعي التوليدي ذات الصلة. يعمل المشروع كمركز للمستخدمين الذين يتطلعون إلى تعلم ضبط النماذج الدقيق وتقنيات LoRA وتطبيقات واجهة المستخدم المختلفة.",
+        "why": "يقدم المشروع دروساً تعليمية منظمة ووثائق لسير عمل الذكاء الاصطناعي المعقدة مثل DreamBooth و ControlNet. كما يساعد المستخدمين في التنقل عبر بيئات مختلفة مثل Google Colab و RunPod وتثبيتات WebUI المحلية.",
+        "caution": "هذا مستودع تقني يتطلب أجهزة خارجية أو موارد حوسبة سحابية؛ يجب على المستخدمين الانتباه إلى التكاليف المحتملة ومتطلبات النظام لتشغيل نماذج الذكاء الاصطناعي."
+      }
+    }
+  },
+  {
+    "id": "github-607845880",
+    "slug": "ai-hypercomputer-maxtext-607845880",
+    "name": "maxtext",
+    "description": "A simple, performant, and scalable Jax LLM!",
+    "publisher": "AI-Hypercomputer",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/AI-Hypercomputer/maxtext",
+    "url": "https://github.com/AI-Hypercomputer/maxtext",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/181000646?v=4",
+    "homepage": "https://maxtext.readthedocs.io",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-30",
+    "kind": "ai-tools",
+    "stars": 2517,
+    "score": 3.401055725771844,
+    "copy": {
+      "en": {
+        "title": "MaxText",
+        "meta_description": "Explore MaxText, a JAX-based large language model project designed for high performance and scalability on specialized hardware.",
+        "summary": "MaxText is an open-source project providing a JAX-based implementation for large language models. It is designed to prioritize performance and scalability for developers working with specific computing architectures.",
+        "why": "The project offers a streamlined codebase for those looking to deploy LLMs using the JAX framework. It is specifically engineered to handle high-performance computing tasks efficiently.",
+        "caution": "This is a developer-focused project rather than a consumer application; users must possess technical expertise to manage dependencies and hardware requirements."
+      },
+      "fr": {
+        "title": "MaxText",
+        "meta_description": "Découvrez MaxText, un projet de modèle de langage basé sur JAX conçu pour la performance et la scalabilité sur du matériel spécialisé.",
+        "summary": "MaxText est un projet open-source proposant une implémentation JAX pour les grands modèles de langage. Il est conçu pour privilégier la performance et la scalabilité pour les développeurs utilisant des architectures spécifiques.",
+        "why": "Le projet offre une base de code optimisée pour ceux qui souhaitent déployer des LLM via le framework JAX. Il est spécifiquement conçu pour gérer efficacement les tâches de calcul haute performance.",
+        "caution": "Il s'agit d'un projet destiné aux développeurs et non d'une application grand public ; une expertise technique est nécessaire pour gérer les dépendances et les exigences matérielles."
+      },
+      "ar": {
+        "title": "MaxText",
+        "meta_description": "استكشف مشروع MaxText، وهو نموذج لغوي ضخم يعتمد على JAX ومصمم للأداء العالي والقابلية للتوسع على أجهزة متخصصة.",
+        "summary": "يعد MaxText مشروعاً مفتوح المصدر يوفر تنفيذاً يعتمد على إطار عمل JAX للنماذج اللغوية الضخمة. تم تصميم المشروع ليعطي الأولوية للأداء العالي والقابلية للتوسع للمطورين الذين يعملون مع بنيات حوسبة محددة.",
+        "why": "يوفر المشروع قاعدة برمجية مبسطة لأولئك الذين يتطلعون إلى نشر نماذج لغوية ضخمة باستخدام إطار عمل JAX. تم تصميمه خصيصاً للتعامل مع مهام الحوسبة عالية الأداء بكفاءة.",
+        "caution": "هذا المشروع موجه للمطورين وليس تطبيقاً استهلاكياً؛ يجب أن يمتلك المستخدمون خبرة تقنية لإدارة المتطلبات البرمجية والأجهزة اللازمة للتشغيل."
+      }
+    }
+  },
+  {
+    "id": "github-1022026685",
+    "slug": "numtide-llm-agents-nix-1022026685",
+    "name": "llm-agents.nix",
+    "description": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
+    "publisher": "numtide",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/numtide/llm-agents.nix",
+    "url": "https://github.com/numtide/llm-agents.nix",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/20373834?v=4",
+    "homepage": "https://numtide.github.io/llm-agents.nix/",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-30",
+    "kind": "ai-tools",
+    "stars": 2451,
+    "score": 3.3895204658463776,
+    "copy": {
+      "en": {
+        "title": "llm-agents.nix",
+        "meta_description": "Explore llm-agents.nix by Numtide, a repository providing Nix packages for AI coding agents and development tools, updated daily via GitHub.",
+        "summary": "llm-agents.nix is a GitHub-hosted repository that provides Nix packages specifically for AI coding agents and related development utilities. The project maintains an automated daily update cycle to ensure package definitions remain current.",
+        "why": "It offers a structured way to manage AI development environments using the Nix package manager. The repository simplifies the installation process for users who rely on Nix for reproducible software builds.",
+        "caution": "This project requires familiarity with the Nix ecosystem and command-line tools; it is not a standalone application and may involve complex dependency management."
+      },
+      "fr": {
+        "title": "llm-agents.nix",
+        "meta_description": "Découvrez llm-agents.nix par Numtide, un dépôt proposant des paquets Nix pour les agents de codage IA et outils de développement, mis à jour quotidiennement.",
+        "summary": "llm-agents.nix est un dépôt hébergé sur GitHub qui fournit des paquets Nix destinés aux agents de codage IA et aux outils de développement associés. Le projet suit un cycle de mise à jour quotidienne automatisé pour maintenir la pertinence des définitions de paquets.",
+        "why": "Il offre une méthode structurée pour gérer les environnements de développement IA via le gestionnaire de paquets Nix. Le dépôt facilite l'installation pour les utilisateurs habitués aux builds reproductibles.",
+        "caution": "Ce projet nécessite une maîtrise de l'écosystème Nix et des outils en ligne de commande ; il ne s'agit pas d'une application autonome et peut impliquer une gestion complexe des dépendances."
+      },
+      "ar": {
+        "title": "llm-agents.nix",
+        "meta_description": "استكشف llm-agents.nix من Numtide، وهو مستودع يوفر حزم Nix لوكلاء برمجة الذكاء الاصطناعي وأدوات التطوير، مع تحديثات يومية عبر GitHub.",
+        "summary": "يعد llm-agents.nix مستودعاً مستضافاً على GitHub يوفر حزم Nix مخصصة لوكلاء برمجة الذكاء الاصطناعي وأدوات التطوير ذات الصلة. يعتمد المشروع دورة تحديث يومية آلية لضمان بقاء تعريفات الحزم محدثة.",
+        "why": "يوفر طريقة منظمة لإدارة بيئات تطوير الذكاء الاصطناعي باستخدام مدير الحزم Nix. يعمل المستودع على تبسيط عملية التثبيت للمستخدمين الذين يعتمدون على Nix لبناء البرمجيات القابلة للتكرار.",
+        "caution": "يتطلب هذا المشروع إلماماً بنظام Nix وأدوات سطر الأوامر؛ فهو ليس تطبيقاً مستقلاً وقد يتضمن إدارة معقدة للمتطلبات والاعتمادات البرمجية."
+      }
+    }
+  },
+  {
+    "id": "github-965250949",
+    "slug": "theopenco-llmgateway-965250949",
+    "name": "llmgateway",
+    "description": "Route, manage, and analyze your LLM requests across multiple providers with a unified API interface.",
+    "publisher": "theopenco",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/theopenco/llmgateway",
+    "url": "https://github.com/theopenco/llmgateway",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/211671860?v=4",
+    "homepage": "https://llmgateway.io",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-30",
+    "kind": "ai-tools",
+    "stars": 1800,
+    "score": 3.2555137128195333,
+    "copy": {
+      "en": {
+        "title": "llmgateway",
+        "meta_description": "Manage and route LLM requests through a unified API interface with llmgateway. Explore this open-source project for developer-focused AI integration.",
+        "summary": "llmgateway is an open-source project designed to route, manage, and analyze LLM requests across various providers. It provides a unified API interface for developers looking to centralize their AI model interactions.",
+        "why": "It simplifies the process of switching between different LLM providers by using a single API structure. The tool includes built-in capabilities for tracking and analyzing request data.",
+        "caution": "As a GitHub-hosted project, users must possess technical expertise to deploy and configure the software; verify all dependencies and security requirements before implementation."
+      },
+      "fr": {
+        "title": "llmgateway",
+        "meta_description": "Gérez et routez vos requêtes LLM via une interface API unifiée avec llmgateway. Un projet open-source pour l'intégration technique de modèles IA.",
+        "summary": "llmgateway est un projet open-source conçu pour router, gérer et analyser les requêtes LLM auprès de multiples fournisseurs. Il offre une interface API unifiée pour centraliser les interactions avec les modèles d'IA.",
+        "why": "Cet outil facilite la transition entre différents fournisseurs de LLM en utilisant une structure API unique. Il intègre des fonctionnalités pour le suivi et l'analyse des données de requêtes.",
+        "caution": "En tant que projet hébergé sur GitHub, une expertise technique est nécessaire pour le déploiement ; vérifiez les dépendances et les exigences de sécurité avant toute installation."
+      },
+      "ar": {
+        "title": "llmgateway",
+        "meta_description": "قم بإدارة وتوجيه طلبات نماذج اللغة الكبيرة عبر واجهة برمجة تطبيقات موحدة باستخدام llmgateway. مشروع مفتوح المصدر للمطورين.",
+        "summary": "يعد llmgateway مشروعاً مفتوح المصدر مصمماً لتوجيه وإدارة وتحليل طلبات نماذج اللغة الكبيرة عبر مزودين متعددين. يوفر واجهة برمجة تطبيقات موحدة للمطورين الذين يسعون لمركزة تفاعلات نماذج الذكاء الاصطناعي.",
+        "why": "يعمل على تبسيط عملية التبديل بين مزودي نماذج اللغة المختلفة من خلال استخدام هيكل برمجي واحد. يتضمن الأداة قدرات مدمجة لتتبع وتحليل بيانات الطلبات.",
+        "caution": "باعتباره مشروعاً مستضافاً على GitHub، يتطلب الأمر خبرة تقنية لنشر وتكوين البرنامج؛ يرجى التحقق من جميع المتطلبات البرمجية ومعايير الأمان قبل البدء في الاستخدام."
+      }
+    }
+  },
+  {
+    "id": "github-1146574313",
+    "slug": "yigitkonur-cli-continues-1146574313",
+    "name": "cli-continues",
+    "description": "resume any AI coding session in another tool — Claude Code, Copilot, Gemini, Codex, Cursor",
+    "publisher": "yigitkonur",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/yigitkonur/cli-continues",
+    "url": "https://github.com/yigitkonur/cli-continues",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/9989650?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-30",
+    "kind": "ai-tools",
+    "stars": 1631,
+    "score": 3.2127201544178425,
+    "copy": {
+      "en": {
+        "title": "cli-continues",
+        "meta_description": "An open-source utility designed to help developers resume AI coding sessions across different platforms like Claude Code, Copilot, and Cursor.",
+        "summary": "cli-continues is a developer-focused utility hosted on GitHub that facilitates the transfer of AI coding session states. It aims to bridge the gap between various AI coding assistants and integrated development environments.",
+        "why": "It provides a potential workflow solution for developers who frequently switch between different AI coding tools. The project is open-source, allowing users to inspect the underlying logic for session management.",
+        "caution": "This is a technical project hosted on GitHub requiring manual setup; ensure you review the repository documentation for system dependencies and security implications before execution."
+      },
+      "fr": {
+        "title": "cli-continues",
+        "meta_description": "Un utilitaire open-source pour reprendre vos sessions de codage IA entre différents outils comme Claude Code, Copilot et Cursor.",
+        "summary": "cli-continues est un utilitaire destiné aux développeurs, disponible sur GitHub, conçu pour faciliter la reprise de sessions de codage assistées par IA. Il cherche à harmoniser le transfert de contexte entre divers assistants de programmation et environnements de développement.",
+        "why": "Il offre une solution technique pour les développeurs utilisant plusieurs outils d'IA simultanément. Le code source est accessible publiquement, ce qui permet une vérification transparente du fonctionnement de l'outil.",
+        "caution": "Il s'agit d'un projet technique nécessitant une installation manuelle ; veuillez consulter la documentation du dépôt pour les dépendances système et les risques potentiels avant toute utilisation."
+      },
+      "ar": {
+        "title": "cli-continues",
+        "meta_description": "أداة مفتوحة المصدر تساعد المطورين على استئناف جلسات البرمجة المدعومة بالذكاء الاصطناعي عبر أدوات مختلفة مثل Claude Code وCopilot.",
+        "summary": "تعد cli-continues أداة برمجية مستضافة على GitHub تهدف إلى تسهيل نقل حالة جلسات البرمجة بين مساعدي الذكاء الاصطناعي المختلفين. تساعد هذه الأداة المطورين في الحفاظ على استمرارية العمل عند التنقل بين بيئات تطوير متنوعة.",
+        "why": "توفر الأداة حلاً تقنياً للمطورين الذين يعتمدون على أدوات ذكاء اصطناعي متعددة في سير عملهم. كون المشروع مفتوح المصدر يتيح للمستخدمين فحص الكود البرمجي وفهم كيفية إدارة الجلسات.",
+        "caution": "هذا المشروع تقني ويتطلب إعداداً يدوياً؛ يرجى مراجعة وثائق المستودع بعناية للتحقق من متطلبات النظام والآثار الأمنية قبل البدء في الاستخدام."
+      }
+    }
+  },
+  {
+    "id": "github-1355682712",
+    "slug": "mofeng2223-brimdeck-1355682712",
+    "name": "BrimDeck",
+    "description": "A Dynamic Island for Windows 11 with AI coding tool quotas, usage tracking, music controls, and more.",
+    "publisher": "MoFeng2223",
+    "platform": "Project / see requirements",
+    "source": "GitHub",
+    "discovery_source": "GitHub",
+    "source_url": "https://github.com/MoFeng2223/BrimDeck",
+    "url": "https://github.com/MoFeng2223/BrimDeck",
+    "source_type": "github_project",
+    "image": "https://avatars.githubusercontent.com/u/153711741?v=4",
+    "homepage": "",
+    "image_kind": "publisher_avatar",
+    "category": "ai-tools",
+    "discovered_at": "2026-12-30",
+    "kind": "ai-tools",
+    "stars": 1619,
+    "score": 3.2095150145426308,
+    "copy": {
+      "en": {
+        "title": "BrimDeck",
+        "meta_description": "Explore BrimDeck, a Windows 11 utility offering a Dynamic Island-style interface with AI coding tool tracking and music controls.",
+        "summary": "BrimDeck is a desktop utility designed to provide a Dynamic Island-style interface for Windows 11 users. It includes features for tracking AI coding tool quotas and managing system music controls.",
+        "why": "The tool offers a centralized dashboard for monitoring AI service usage directly from the desktop. It provides a visual interface for common system tasks, potentially streamlining workflow for developers.",
+        "caution": "As an open-source project hosted on GitHub, ensure you review the system requirements and source code before installation, as it may require specific dependencies and permissions to function correctly on your OS."
+      },
+      "fr": {
+        "title": "BrimDeck",
+        "meta_description": "Découvrez BrimDeck, un utilitaire pour Windows 11 offrant une interface de type Dynamic Island avec suivi d'outils de codage IA.",
+        "summary": "BrimDeck est un utilitaire de bureau conçu pour offrir une interface de type Dynamic Island aux utilisateurs de Windows 11. Il inclut des fonctionnalités pour suivre les quotas d'outils de codage IA et gérer les contrôles de musique.",
+        "why": "L'outil propose un tableau de bord centralisé pour surveiller l'utilisation des services d'IA directement depuis le bureau. Il offre une interface visuelle pour les tâches système courantes, ce qui peut optimiser le flux de travail des développeurs.",
+        "caution": "En tant que projet open-source hébergé sur GitHub, vérifiez les prérequis système et le code source avant l'installation, car il peut nécessiter des dépendances et des autorisations spécifiques pour fonctionner sur votre système."
+      },
+      "ar": {
+        "title": "BrimDeck",
+        "meta_description": "استكشف BrimDeck، أداة لنظام ويندوز 11 توفر واجهة تشبه Dynamic Island مع تتبع لأدوات البرمجة المعتمدة على الذكاء الاصطناعي.",
+        "summary": "BrimDeck هي أداة مكتبية مصممة لتوفير واجهة تشبه Dynamic Island لمستخدمي نظام ويندوز 11. تتضمن الأداة ميزات لتتبع حصص استخدام أدوات البرمجة بالذكاء الاصطناعي والتحكم في تشغيل الموسيقى.",
+        "why": "توفر الأداة لوحة تحكم مركزية لمراقبة استخدام خدمات الذكاء الاصطناعي مباشرة من سطح المكتب. كما تقدم واجهة مرئية للمهام النظامية الشائعة، مما قد يساعد في تحسين سير عمل المطورين.",
+        "caution": "بما أن هذا المشروع مفتوح المصدر ومستضاف على GitHub، يرجى مراجعة متطلبات النظام والاطلاع على الكود المصدري قبل التثبيت، حيث قد يتطلب البرنامج تبعيات وأذونات محددة ليعمل بشكل صحيح على جهازك."
+      }
+    }
   }
 ]

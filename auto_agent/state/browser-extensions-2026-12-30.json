@@ -123,7 +123,30 @@
       "discovered_at": "2026-12-30",
       "kind": "browser-extensions",
       "stars": 1974,
-      "score": 3.295567099962479
+      "score": 3.295567099962479,
+      "copy": {
+        "en": {
+          "title": "hermes-browser-extension",
+          "meta_description": "A browser-native side panel extension for connecting web context to a local Hermes runtime. View technical details and compatibility requirements.",
+          "summary": "The hermes-browser-extension provides a side panel interface designed to link web browser content with a local Hermes runtime environment. It functions as a bridge for users managing specific data flows between their browser and local agent software.",
+          "why": "It enables direct interaction between web-based information and your local Hermes instance through a dedicated side panel. This integration simplifies the process of passing context from the browser to your runtime without manual data entry.",
+          "caution": "This is a technical tool requiring a local Hermes runtime to function; ensure your browser supports the extension format and review all requested permissions before installation."
+        },
+        "fr": {
+          "title": "hermes-browser-extension",
+          "meta_description": "Extension de panneau latéral pour connecter le contexte web à un runtime Hermes local. Découvrez les détails techniques et la compatibilité.",
+          "summary": "L'extension hermes-browser-extension propose une interface de panneau latéral conçue pour relier le contenu du navigateur web à un environnement d'exécution Hermes local. Elle sert de passerelle pour les utilisateurs gérant des flux de données spécifiques entre leur navigateur et leur logiciel agent local.",
+          "why": "Elle permet une interaction directe entre les informations web et votre instance Hermes locale via un panneau latéral dédié. Cette intégration simplifie le transfert de contexte depuis le navigateur vers votre environnement d'exécution sans saisie manuelle.",
+          "caution": "Il s'agit d'un outil technique nécessitant un runtime Hermes local pour fonctionner ; vérifiez la compatibilité de votre navigateur et examinez les autorisations demandées avant toute installation."
+        },
+        "ar": {
+          "title": "hermes-browser-extension",
+          "meta_description": "إضافة متصفح توفر لوحة جانبية لربط سياق الويب ببيئة تشغيل Hermes المحلية. اطلع على التفاصيل التقنية ومتطلبات التوافق.",
+          "summary": "توفر إضافة hermes-browser-extension واجهة لوحة جانبية مصممة لربط محتوى متصفح الويب ببيئة تشغيل Hermes المحلية. تعمل هذه الإضافة كجسر للمستخدمين الذين يديرون تدفقات بيانات محددة بين متصفحهم وبرمجيات الوكيل المحلية.",
+          "why": "تتيح الإضافة تفاعلاً مباشراً بين المعلومات المستندة إلى الويب ومثيل Hermes المحلي الخاص بك من خلال لوحة جانبية مخصصة. يعمل هذا التكامل على تبسيط عملية نقل السياق من المتصفح إلى بيئة التشغيل دون الحاجة إلى إدخال البيانات يدوياً.",
+          "caution": "هذه أداة تقنية تتطلب وجود بيئة تشغيل Hermes محلية لتعمل؛ تأكد من توافق متصفحك مع الإضافة وراجع جميع الأذونات المطلوبة قبل البدء في التثبيت."
+        }
+      }
     },
     {
       "id": "github-451267945",
@@ -144,7 +167,30 @@
       "discovered_at": "2026-12-30",
       "kind": "browser-extensions",
       "stars": 1936,
-      "score": 3.287129620719111
+      "score": 3.287129620719111,
+      "copy": {
+        "en": {
+          "title": "burp-awesome-tls",
+          "meta_description": "Explore burp-awesome-tls, a browser-based extension designed to assist in evading TLS fingerprinting and bypassing WAF restrictions.",
+          "summary": "burp-awesome-tls is a specialized extension for the Burp Suite environment. It is designed to help users modify TLS fingerprints to potentially bypass web application firewalls.",
+          "why": "This tool allows for the spoofing of browser TLS signatures during security assessments. It provides a technical method for researchers to test how WAFs respond to varied client configurations.",
+          "caution": "This is a technical security tool that requires integration with Burp Suite; ensure you have the necessary permissions to perform security testing on target systems."
+        },
+        "fr": {
+          "title": "burp-awesome-tls",
+          "meta_description": "Découvrez burp-awesome-tls, une extension pour navigateur conçue pour aider à contourner le fingerprinting TLS et les pare-feu d'applications web.",
+          "summary": "burp-awesome-tls est une extension spécialisée destinée à l'environnement Burp Suite. Elle est conçue pour aider les utilisateurs à modifier les empreintes TLS afin de contourner potentiellement les pare-feu d'applications web.",
+          "why": "Cet outil permet de simuler des signatures TLS de navigateurs lors d'évaluations de sécurité. Il offre une méthode technique permettant aux chercheurs de tester la réaction des WAF face à des configurations client variées.",
+          "caution": "Il s'agit d'un outil de sécurité technique nécessitant une intégration avec Burp Suite ; assurez-vous d'avoir les autorisations nécessaires pour effectuer des tests de sécurité sur les systèmes cibles."
+        },
+        "ar": {
+          "title": "burp-awesome-tls",
+          "meta_description": "اكتشف burp-awesome-tls، إضافة متصفح مصممة للمساعدة في تجاوز بصمات TLS وجدران حماية تطبيقات الويب.",
+          "summary": "تعد burp-awesome-tls إضافة متخصصة لبيئة Burp Suite. تم تصميمها لمساعدة المستخدمين على تعديل بصمات TLS لتجاوز جدران حماية تطبيقات الويب.",
+          "why": "تسمح هذه الأداة بمحاكاة توقيعات TLS الخاصة بالمتصفحات أثناء تقييمات الأمان. وهي توفر طريقة تقنية للباحثين لاختبار كيفية استجابة جدران الحماية لتكوينات العميل المختلفة.",
+          "caution": "هذه أداة أمنية تقنية تتطلب التكامل مع Burp Suite؛ تأكد من حصولك على الأذونات اللازمة لإجراء اختبارات الأمان على الأنظمة المستهدفة."
+        }
+      }
     },
     {
       "id": "github-124293504",
@@ -228,7 +274,30 @@
       "discovered_at": "2026-12-30",
       "kind": "browser-extensions",
       "stars": 281,
-      "score": 2.450249108319361
+      "score": 2.450249108319361,
+      "copy": {
+        "en": {
+          "title": "ClintGecko",
+          "meta_description": "Explore ClintGecko, a Firefox-based browser project hosted on GitHub featuring media capture and extension support for specific environments.",
+          "summary": "ClintGecko is an open-source browser project built upon the Firefox engine. It is designed to facilitate media capture and browser extension functionality.",
+          "why": "The project provides a transparent codebase for users interested in Firefox-based browser development. It includes integrated tools for media management and extension handling.",
+          "caution": "As a GitHub-hosted project, users should verify system compatibility and security requirements independently, as this is not a mainstream store-distributed application."
+        },
+        "fr": {
+          "title": "ClintGecko",
+          "meta_description": "Découvrez ClintGecko, un projet de navigateur basé sur Firefox disponible sur GitHub, offrant des fonctionnalités de capture média et d'extensions.",
+          "summary": "ClintGecko est un projet de navigateur open-source développé à partir du moteur Firefox. Il est conçu pour permettre la capture de médias et la gestion d'extensions.",
+          "why": "Ce projet offre un accès transparent au code source pour ceux qui s'intéressent aux navigateurs basés sur Firefox. Il intègre des outils spécifiques pour la gestion des médias et des extensions.",
+          "caution": "En tant que projet hébergé sur GitHub, veuillez vérifier la compatibilité système et les exigences de sécurité, car il ne s'agit pas d'une application distribuée via les boutiques officielles."
+        },
+        "ar": {
+          "title": "ClintGecko",
+          "meta_description": "استكشف ClintGecko، وهو مشروع متصفح مبني على Firefox ومتاح عبر GitHub، يوفر ميزات التقاط الوسائط ودعم الإضافات.",
+          "summary": "ClintGecko هو مشروع متصفح مفتوح المصدر تم تطويره استناداً إلى محرك Firefox. تم تصميم هذا المشروع لتسهيل عمليات التقاط الوسائط ودعم إضافات المتصفح.",
+          "why": "يوفر المشروع وصولاً شفافاً إلى الكود المصدري للمهتمين بتطوير المتصفحات القائمة على Firefox. كما يتضمن أدوات مدمجة لإدارة الوسائط والتعامل مع الإضافات.",
+          "caution": "بما أن هذا المشروع مستضاف على GitHub، يجب على المستخدمين التحقق من توافق النظام والمتطلبات الأمنية بشكل مستقل، حيث أنه ليس تطبيقاً موزعاً عبر المتاجر الرسمية."
+        }
+      }
     },
     {
       "id": "github-261847443",
@@ -249,7 +318,30 @@
       "discovered_at": "2026-12-30",
       "kind": "browser-extensions",
       "stars": 194,
-      "score": 2.290034611362518
+      "score": 2.290034611362518,
+      "copy": {
+        "en": {
+          "title": "sonarr-radarr-lidarr-autosearch-browser-extension",
+          "meta_description": "A browser extension for Chromium and Firefox that automates search queries for Servarr instances via context menus and site-specific icons.",
+          "summary": "This browser extension facilitates automated searches on Servarr instances by integrating with various media database websites. It provides users with context menu options and direct search icons to streamline media management workflows.",
+          "why": "It enables direct searching from selected text, reducing the need to manually copy and paste titles into your media server interface. The extension adds integrated search links to popular platforms like IMDb, TMDb, and MusicBrainz for faster navigation.",
+          "caution": "As an open-source project hosted on GitHub, users should review the source code for security and ensure the extension permissions align with their privacy requirements before installation."
+        },
+        "fr": {
+          "title": "sonarr-radarr-lidarr-autosearch-browser-extension",
+          "meta_description": "Extension pour navigateurs Chromium et Firefox automatisant les recherches sur les instances Servarr via des menus contextuels et des icônes dédiées.",
+          "summary": "Cette extension de navigateur facilite les recherches automatisées sur les instances Servarr en s'intégrant à divers sites de bases de données multimédias. Elle propose des options de menu contextuel et des icônes de recherche directe pour simplifier la gestion de vos médias.",
+          "why": "Elle permet d'effectuer des recherches directement à partir du texte sélectionné, évitant ainsi de copier-coller manuellement les titres vers votre serveur. L'extension ajoute des liens de recherche intégrés sur des plateformes populaires comme IMDb, TMDb et MusicBrainz.",
+          "caution": "En tant que projet open-source hébergé sur GitHub, il est conseillé d'examiner le code source et de vérifier que les autorisations demandées par l'extension correspondent à vos besoins en matière de confidentialité."
+        },
+        "ar": {
+          "title": "sonarr-radarr-lidarr-autosearch-browser-extension",
+          "meta_description": "إضافة لمتصفحات Chromium وFirefox لأتمتة عمليات البحث في خوادم Servarr عبر القوائم السياقية وأيقونات المواقع.",
+          "summary": "تسهل هذه الإضافة عمليات البحث التلقائي في خوادم Servarr من خلال التكامل مع مواقع قواعد بيانات الوسائط المختلفة. توفر للمستخدمين خيارات القائمة السياقية وأيقونات بحث مباشرة لتبسيط سير عمل إدارة الوسائط.",
+          "why": "تتيح الإضافة البحث المباشر عن طريق تحديد النص، مما يقلل الحاجة إلى نسخ ولصق العناوين يدوياً في واجهة خادم الوسائط الخاص بك. كما تضيف روابط بحث مدمجة في منصات شهيرة مثل IMDb وTMDb وMusicBrainz لتسريع التنقل.",
+          "caution": "بما أن هذا المشروع مفتوح المصدر ومستضاف على GitHub، يجب على المستخدمين مراجعة الكود المصدري والتأكد من أن أذونات الإضافة تتوافق مع متطلبات الخصوصية الخاصة بهم قبل التثبيت."
+        }
+      }
     },
     {
       "id": "github-1288917117",
@@ -270,7 +362,30 @@
       "discovered_at": "2026-12-30",
       "kind": "browser-extensions",
       "stars": 114,
-      "score": 2.060697840353612
+      "score": 2.060697840353612,
+      "copy": {
+        "en": {
+          "title": "OpenScreenShot",
+          "meta_description": "OpenScreenShot is an open-source browser extension for local screenshot capture. Review features, privacy claims, and compatibility requirements.",
+          "summary": "OpenScreenShot is an open-source browser extension designed to capture screenshots directly within your web browser. It operates locally without requiring user accounts or external data transmission.",
+          "why": "The extension prioritizes privacy by ensuring no telemetry or third-party services are utilized during operation. Its source code is publicly available on GitHub for transparency and independent verification.",
+          "caution": "Verify your specific browser's compatibility with this extension before installation, and be aware that browser extensions may require broad permissions to function."
+        },
+        "fr": {
+          "title": "OpenScreenShot",
+          "meta_description": "OpenScreenShot est une extension de navigateur open-source pour les captures d'écran. Découvrez ses fonctionnalités, sa confidentialité et sa compatibilité.",
+          "summary": "OpenScreenShot est une extension de navigateur open-source conçue pour effectuer des captures d'écran directement depuis votre navigateur web. Elle fonctionne localement sans nécessiter de compte utilisateur ni de transfert de données externe.",
+          "why": "L'extension privilégie la confidentialité en garantissant l'absence de télémétrie ou de services tiers lors de son utilisation. Le code source est accessible publiquement sur GitHub pour permettre une vérification indépendante.",
+          "caution": "Vérifiez la compatibilité de votre navigateur avant l'installation et gardez à l'esprit que les extensions peuvent nécessiter des autorisations étendues pour fonctionner."
+        },
+        "ar": {
+          "title": "OpenScreenShot",
+          "meta_description": "OpenScreenShot هي إضافة متصفح مفتوحة المصدر لالتقاط لقطات الشاشة. تعرف على ميزاتها، سياسة الخصوصية، ومتطلبات التوافق.",
+          "summary": "OpenScreenShot هي إضافة متصفح مفتوحة المصدر مصممة لالتقاط لقطات الشاشة مباشرة من داخل متصفح الويب الخاص بك. تعمل الإضافة محلياً دون الحاجة إلى حسابات مستخدمين أو إرسال بيانات إلى خوادم خارجية.",
+          "why": "تركز الإضافة على الخصوصية من خلال ضمان عدم استخدام أي قياسات عن بُعد أو خدمات تابعة لجهات خارجية أثناء التشغيل. الكود المصدري متاح للجمهور على منصة GitHub للشفافية والتحقق المستقل.",
+          "caution": "تحقق من توافق متصفحك مع هذه الإضافة قبل التثبيت، وكن على دراية بأن إضافات المتصفح قد تتطلب أذونات واسعة النطاق لتعمل بشكل صحيح."
+        }
+      }
     },
     {
       "id": "github-1448338393",
@@ -312,7 +427,30 @@
       "discovered_at": "2026-12-30",
       "kind": "browser-extensions",
       "stars": 112,
-      "score": 2.05307844348342
+      "score": 2.05307844348342,
+      "copy": {
+        "en": {
+          "title": "pii-guardrail-browser-extension",
+          "meta_description": "A browser extension by DFKI-DSA designed to detect and anonymize PII in text before it is pasted into AI web interfaces.",
+          "summary": "pii-guardrail-browser-extension is a tool designed to identify and redact personally identifiable information within your browser. It utilizes local processing to handle text before it is submitted to AI services like ChatGPT or Claude.",
+          "why": "The extension uses Rust and WebAssembly to perform recognition tasks directly within the browser environment. This approach aims to keep sensitive data local rather than sending it to external servers for processing.",
+          "caution": "Compatibility is limited to browsers supporting the extension architecture; users should review the source code on GitHub to verify how data is handled and ensure the extension meets their specific privacy requirements."
+        },
+        "fr": {
+          "title": "pii-guardrail-browser-extension",
+          "meta_description": "Extension de navigateur par DFKI-DSA pour détecter et anonymiser les données personnelles avant leur saisie dans des outils d'IA.",
+          "summary": "pii-guardrail-browser-extension est un outil conçu pour identifier et masquer les informations personnellement identifiables dans votre navigateur. Il utilise un traitement local pour gérer le texte avant qu'il ne soit soumis à des services d'IA comme ChatGPT ou Claude.",
+          "why": "L'extension utilise Rust et WebAssembly pour effectuer des tâches de reconnaissance directement dans l'environnement du navigateur. Cette approche vise à maintenir les données sensibles en local plutôt que de les envoyer vers des serveurs externes.",
+          "caution": "La compatibilité est limitée aux navigateurs prenant en charge cette architecture d'extension ; les utilisateurs doivent examiner le code source sur GitHub pour vérifier le traitement des données et s'assurer que l'outil répond à leurs besoins de confidentialité."
+        },
+        "ar": {
+          "title": "pii-guardrail-browser-extension",
+          "meta_description": "إضافة متصفح من DFKI-DSA تهدف إلى اكتشاف وإخفاء هوية البيانات الشخصية قبل إدخالها في أدوات الذكاء الاصطناعي.",
+          "summary": "تعد إضافة pii-guardrail-browser-extension أداة مصممة لتحديد وتعديل معلومات التعريف الشخصية داخل متصفحك. تستخدم الإضافة معالجة محلية للتعامل مع النصوص قبل إرسالها إلى خدمات الذكاء الاصطناعي مثل ChatGPT أو Claude.",
+          "why": "تستخدم الإضافة لغة Rust وتقنية WebAssembly لتنفيذ مهام التعرف مباشرة داخل بيئة المتصفح. يهدف هذا الأسلوب إلى إبقاء البيانات الحساسة محلياً بدلاً من إرسالها إلى خوادم خارجية للمعالجة.",
+          "caution": "التوافق يقتصر على المتصفحات التي تدعم بنية الإضافة؛ يجب على المستخدمين مراجعة الكود المصدري على GitHub للتحقق من كيفية معالجة البيانات والتأكد من أن الإضافة تلبي متطلبات الخصوصية الخاصة بهم."
+        }
+      }
     },
     {
       "id": "github-1399899885",
@@ -333,7 +471,30 @@
       "discovered_at": "2026-12-30",
       "kind": "browser-extensions",
       "stars": 111,
-      "score": 2.0492180226701815
+      "score": 2.0492180226701815,
+      "copy": {
+        "en": {
+          "title": "Aqua by TechBoy",
+          "meta_description": "Aqua is a browser extension that syncs coding solutions from platforms like LeetCode and HackerRank directly to your GitHub repositories.",
+          "summary": "Aqua is a browser extension designed to automate the synchronization of coding solutions from various platforms to GitHub. It supports integration with LeetCode, GeeksforGeeks, CodeChef, and HackerRank.",
+          "why": "This tool streamlines the process of maintaining a portfolio by automatically pushing your accepted code to a repository. It is distributed as an open-source project, which allows users to inspect the codebase for privacy and security.",
+          "caution": "As a browser extension, ensure you review the permissions requested during installation. Compatibility depends on your specific browser version, and you should verify the extension's functionality against current platform API changes."
+        },
+        "fr": {
+          "title": "Aqua par TechBoy",
+          "meta_description": "Aqua est une extension de navigateur qui synchronise vos solutions de codage depuis LeetCode et HackerRank vers vos dépôts GitHub.",
+          "summary": "Aqua est une extension de navigateur conçue pour automatiser la synchronisation des solutions de programmation vers GitHub. Elle prend en charge l'intégration avec LeetCode, GeeksforGeeks, CodeChef et HackerRank.",
+          "why": "Cet outil facilite la gestion de votre portfolio en transférant automatiquement vos codes validés vers un dépôt. Étant un projet open-source, il permet aux utilisateurs d'examiner le code pour des raisons de confidentialité.",
+          "caution": "En tant qu'extension de navigateur, vérifiez les autorisations demandées lors de l'installation. La compatibilité dépend de votre version de navigateur et des éventuelles mises à jour des API des plateformes cibles."
+        },
+        "ar": {
+          "title": "Aqua من TechBoy",
+          "meta_description": "إضافة متصفح Aqua تقوم بمزامنة حلول البرمجة من منصات مثل LeetCode وHackerRank إلى مستودعات GitHub الخاصة بك.",
+          "summary": "تعد Aqua إضافة متصفح مصممة لأتمتة مزامنة حلول البرمجة من منصات مختلفة إلى GitHub. تدعم الإضافة التكامل مع منصات LeetCode وGeeksforGeeks وCodeChef وHackerRank.",
+          "why": "تساعد هذه الأداة في تبسيط عملية الحفاظ على ملف أعمالك البرمجي من خلال نقل الأكواد المقبولة تلقائياً إلى المستودع. وبما أنها مشروع مفتوح المصدر، يمكن للمستخدمين فحص الكود المصدري لضمان الخصوصية.",
+          "caution": "بصفتها إضافة متصفح، تأكد من مراجعة الأذونات المطلوبة أثناء التثبيت. يعتمد التوافق على إصدار متصفحك، ويجب التحقق من عمل الإضافة في ظل التغييرات المستمرة في واجهات برمجة التطبيقات للمنصات."
+        }
+      }
     },
     {
       "id": "github-1448371359",
@@ -375,7 +536,30 @@
       "discovered_at": "2026-12-30",
       "kind": "browser-extensions",
       "stars": 111,
-      "score": 2.0492180226701815
+      "score": 2.0492180226701815,
+      "copy": {
+        "en": {
+          "title": "aboutsync",
+          "meta_description": "A Firefox browser extension designed to display technical information regarding the Mozilla Sync service directly within your browser.",
+          "summary": "aboutsync is a browser extension for Firefox that provides a dedicated interface for viewing synchronization data. It is maintained as an open-source project hosted on GitHub.",
+          "why": "This tool allows users to inspect the internal state and configuration of their Mozilla Sync account. It serves as a utility for those who need to troubleshoot or monitor their browser data synchronization status.",
+          "caution": "As this is a browser extension, ensure it is compatible with your specific version of Firefox and review the requested permissions before installation to protect your data privacy."
+        },
+        "fr": {
+          "title": "aboutsync",
+          "meta_description": "Une extension pour Firefox permettant d'afficher des informations techniques sur le service de synchronisation Mozilla Sync.",
+          "summary": "aboutsync est une extension de navigateur pour Firefox qui offre une interface dédiée pour visualiser les données de synchronisation. Ce projet est disponible en tant que logiciel open-source sur GitHub.",
+          "why": "Cet outil permet aux utilisateurs d'examiner l'état interne et la configuration de leur compte Mozilla Sync. Il constitue une utilité pour ceux qui doivent surveiller ou diagnostiquer le statut de synchronisation de leurs données.",
+          "caution": "En tant qu'extension de navigateur, vérifiez sa compatibilité avec votre version de Firefox et examinez les autorisations demandées avant l'installation pour protéger la confidentialité de vos données."
+        },
+        "ar": {
+          "title": "aboutsync",
+          "meta_description": "إضافة لمتصفح فايرفوكس مصممة لعرض معلومات تقنية حول خدمة المزامنة Mozilla Sync مباشرة داخل المتصفح.",
+          "summary": "تعد aboutsync إضافة لمتصفح فايرفوكس توفر واجهة مخصصة لعرض بيانات المزامنة. يتم تطوير هذا المشروع كبرمجية مفتوحة المصدر ومتاحة عبر منصة GitHub.",
+          "why": "تتيح هذه الأداة للمستخدمين فحص الحالة الداخلية وإعدادات حساب Mozilla Sync الخاص بهم. وهي بمثابة أداة مساعدة لأولئك الذين يحتاجون إلى مراقبة أو استكشاف أخطاء حالة مزامنة بيانات المتصفح.",
+          "caution": "بما أن هذه إضافة للمتصفح، تأكد من توافقها مع إصدار فايرفوكس الخاص بك وراجع الأذونات المطلوبة قبل التثبيت للحفاظ على خصوصية بياناتك."
+        }
+      }
     },
     {
       "id": "github-1141085090",
@@ -396,7 +580,30 @@
       "discovered_at": "2026-12-30",
       "kind": "browser-extensions",
       "stars": 110,
-      "score": 2.0453229787866576
+      "score": 2.0453229787866576,
+      "copy": {
+        "en": {
+          "title": "ExtensionShield",
+          "meta_description": "ExtensionShield is an open-core tool designed to scan Chrome extensions for security and privacy risks by analyzing CRX files and Web Store links.",
+          "summary": "ExtensionShield is an open-core utility that scans Chrome extension files and links to generate security and privacy reports. It is designed for users who wish to inspect the contents of browser extensions before installation.",
+          "why": "The tool provides a structured way to analyze CRX or ZIP files for potential security vulnerabilities. It offers transparency by allowing users to generate evidence-based reports on extension behavior.",
+          "caution": "This is a technical utility; users should verify compatibility with their specific browser version and be aware that automated scans do not guarantee the total absence of malicious code."
+        },
+        "fr": {
+          "title": "ExtensionShield",
+          "meta_description": "ExtensionShield est un outil open-core permettant d'analyser les extensions Chrome pour identifier les risques de sécurité et de confidentialité.",
+          "summary": "ExtensionShield est un utilitaire open-core qui analyse les fichiers et les liens d'extensions Chrome afin de générer des rapports de sécurité. Il est destiné aux utilisateurs souhaitant examiner le contenu des extensions avant de les installer.",
+          "why": "L'outil offre une méthode structurée pour analyser les fichiers CRX ou ZIP à la recherche de vulnérabilités potentielles. Il favorise la transparence en permettant de générer des rapports basés sur des preuves concernant le comportement des extensions.",
+          "caution": "Il s'agit d'un utilitaire technique ; les utilisateurs doivent vérifier la compatibilité avec leur version de navigateur et garder à l'esprit qu'une analyse automatisée ne garantit pas l'absence totale de code malveillant."
+        },
+        "ar": {
+          "title": "ExtensionShield",
+          "meta_description": "ExtensionShield هي أداة مفتوحة المصدر لفحص إضافات متصفح كروم وتحديد مخاطر الأمان والخصوصية المحتملة.",
+          "summary": "ExtensionShield هي أداة مفتوحة المصدر تقوم بفحص ملفات وروابط إضافات متصفح كروم لإنشاء تقارير حول الأمان والخصوصية. تم تصميم هذه الأداة للمستخدمين الذين يرغبون في فحص محتويات الإضافات قبل تثبيتها.",
+          "why": "توفر الأداة طريقة منظمة لتحليل ملفات CRX أو ZIP بحثاً عن ثغرات أمنية محتملة. كما تعزز الشفافية من خلال السماح للمستخدمين بإنشاء تقارير قائمة على الأدلة حول سلوك الإضافات.",
+          "caution": "هذه أداة تقنية؛ يجب على المستخدمين التحقق من التوافق مع إصدار المتصفح الخاص بهم، وإدراك أن عمليات الفحص الآلي لا تضمن خلو البرمجيات تماماً من أي كود ضار."
+        }
+      }
     },
     {
       "id": "github-1488508451",
@@ -417,7 +624,30 @@
       "discovered_at": "2026-12-30",
       "kind": "browser-extensions",
       "stars": 106,
-      "score": 2.0293837776852097
+      "score": 2.0293837776852097,
+      "copy": {
+        "en": {
+          "title": "everything-muse",
+          "meta_description": "A documentation repository for Meta Muse AI tools, including CLI, API, and browser-based integration resources for developers.",
+          "summary": "everything-muse is a technical documentation repository providing guidance on the Meta Muse AI ecosystem. It aggregates information regarding Muse Code CLI, model APIs, and related browser-based integration components.",
+          "why": "The project serves as a centralized reference for developers looking to understand Muse Spark, Wonder, and Image models. It offers structured insights into connectors, MCP, and the Poppy protocol for technical implementation.",
+          "caution": "This is a documentation repository, not a functional browser extension; ensure you verify compatibility with your specific browser environment and review all external code before integration."
+        },
+        "fr": {
+          "title": "everything-muse",
+          "meta_description": "Dépôt de documentation technique pour l'écosystème Meta Muse AI, incluant CLI, API et ressources pour extensions de navigateur.",
+          "summary": "everything-muse est un répertoire de documentation technique fournissant des conseils sur l'écosystème Meta Muse AI. Il regroupe des informations sur le CLI Muse Code, les API de modèles et les composants d'intégration pour navigateurs.",
+          "why": "Ce projet sert de référence centralisée pour les développeurs souhaitant comprendre les modèles Muse Spark, Wonder et Image. Il offre des aperçus structurés sur les connecteurs, MCP et le protocole Poppy pour une mise en œuvre technique.",
+          "caution": "Il s'agit d'un dépôt de documentation et non d'une extension de navigateur fonctionnelle ; vérifiez la compatibilité avec votre navigateur et examinez tout code externe avant toute intégration."
+        },
+        "ar": {
+          "title": "everything-muse",
+          "meta_description": "مستودع توثيق تقني لنظام Meta Muse AI، يتضمن أدوات CLI وAPI وموارد إضافات المتصفح.",
+          "summary": "يعد everything-muse مستودع توثيق تقني يقدم إرشادات حول نظام Meta Muse AI. يجمع المشروع معلومات حول واجهة سطر أوامر Muse Code، وواجهات برمجة تطبيقات النماذج، ومكونات التكامل الخاصة بالمتصفح.",
+          "why": "يعمل المشروع كمرجع مركزي للمطورين الذين يتطلعون إلى فهم نماذج Muse Spark وWonder وImage. يوفر رؤى منظمة حول الموصلات وMCP وبروتوكول Poppy للتنفيذ التقني.",
+          "caution": "هذا المستودع مخصص للتوثيق وليس إضافة متصفح جاهزة للاستخدام؛ تأكد من التحقق من التوافق مع متصفحك وراجع أي أكواد برمجية خارجية قبل دمجها."
+        }
+      }
     },
     {
       "id": "github-81264709",
@@ -840,7 +1070,29 @@
       "score": 1.8388490907372552
     }
   ],
-  "published": [],
-  "failures": {},
+  "published": [
+    "github-1141085090",
+    "github-1239219509",
+    "github-1278668528",
+    "github-1288917117",
+    "github-1399899885",
+    "github-1415256169",
+    "github-1488508451",
+    "github-261847443",
+    "github-451267945",
+    "github-54078039"
+  ],
+  "failures": {
+    "amo-963216": "Thin or incorrect localized copy en",
+    "github-26682105": "Thin or incorrect localized copy en",
+    "github-575401013": "Thin or incorrect localized copy en",
+    "github-428077396": "Thin or incorrect localized copy en",
+    "github-198357530": "Thin or incorrect localized copy en",
+    "github-124293504": "Thin or incorrect localized copy en",
+    "github-1455312287": "Thin or incorrect localized copy en",
+    "github-381575565": "Thin or incorrect localized copy en",
+    "github-1448338393": "Thin or incorrect localized copy en",
+    "github-1448371359": "Thin or incorrect localized copy en"
+  },
   "source_note": "Multiple public catalogs; canonical publisher verification required; see SOURCE logs"
 }
