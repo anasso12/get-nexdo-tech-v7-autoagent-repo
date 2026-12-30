@@ -2105,7 +2105,37 @@
       "trends": [],
       "selected_date": "2026-12-30",
       "discovery_source": "GitHub",
-      "default_branch": "master"
+      "default_branch": "master",
+      "logo_url": "https://raw.githubusercontent.com/Ark0N/Codeman/master/src/web/public/icon-512.png",
+      "copy": {
+        "en": {
+          "title": "Codeman Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Codeman for macOS to manage AI coding agents in tmux sessions. View installation steps, system constraints, and MIT license details.",
+          "keyword": "Codeman desktop app",
+          "summary": "Codeman serves as a self-hosted mission control dashboard designed for managing multiple AI coding agents within persistent tmux sessions. It allows users to run and monitor tools like Claude Code, Codex, and Gemini simultaneously from a native Mac application or web interface. The platform supports background operation, automatic re-prompting on idle, and schedule management for unattended tasks.",
+          "benefits": "Provides a single centralized dashboard to track and interact with eleven different coding command-line interfaces and standard shells. Features a mobile-optimized web interface enabling remote observation and interaction with active coding sessions from other devices.",
+          "install": "Download the official Codeman.dmg file from the repository releases page. Alternatively, use the automated installation script or native Mac app installer to set up the software.",
+          "limitations": "Requires macOS 11.3 or later for the native Mac application, supporting both Apple Silicon and Intel architectures. Background operation depends on proper tmux and terminal configuration parameters."
+        },
+        "fr": {
+          "title": "Codeman : Téléchargement et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez Codeman pour macOS pour gérer vos agents de codage IA. Consultez les étapes d'installation, les compatibilités et la licence MIT.",
+          "keyword": "application de bureau Codeman",
+          "summary": "Codeman est un tableau de bord de contrôle autohébergé conçu pour superviser des agents de codage IA au sein de sessions tmux persistantes. Il permet d'exécuter et de surveiller des outils tels que Claude Code, Codex et Gemini simultanément via une application Mac native ou une interface Web. La plateforme prend en charge le fonctionnement en arrière-plan, la reprise automatique et la gestion de tâches planifiées.",
+          "benefits": "Centralise le suivi et l'interaction avec onze interfaces de ligne de commande de codage et des shells standards. Intègre une interface Web optimisée pour mobile permettant une consultation à distance depuis d'autres appareils.",
+          "install": "Téléchargez le fichier officiel Codeman.dmg depuis la page des versions du dépôt. Vous pouvez également utiliser l'installateur natif de l'application Mac pour configurer le logiciel.",
+          "limitations": "Nécessite macOS 11.3 ou une version ultérieure pour l'application native, compatible avec les architectures Apple Silicon et Intel. Le fonctionnement en arrière-plan requiert une configuration tmux adéquate."
+        },
+        "ar": {
+          "title": "تحميل برنامج Codeman ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق Codeman لنظام ماك لإدارة وكلاء الذكاء الاصطناعي البرمجيين. اطلع على خطوات التثبيت، والقيود، وتفاصيل ترخيص MIT.",
+          "keyword": "تطبيق سطح المكتب Codeman",
+          "summary": "يعمل برنامج Codeman كلوحة تحكم ذاتية الاستضافة مخصصة لإدارة وكلاء البرمجة للذكاء الاصطناعي داخل جلسات tmux المستمرة. يتيح للمستخدمين تشغيل ومراقبة أدوات مثل Claude Code وCodex وGemini في وقت واحد من خلال تطبيق ماك الأصلي أو واجهة الويب. تدعم المنصة التشغيل في الخلفية، وإعادة المطالبة التلقائية عند الخمول، وإدارة المهام المجدولة.",
+          "benefits": "يوفر لوحة تحكم مركزية واحدة لمتابعة والتفاعل مع أحد عشر واجهة أوامر برمجية مختلفة وقذائف قياسية. يحتوي على واجهة ويب محسنة للهواتف المحمولة تتيح المراقبة والتفاعل عن بعد من أي جهاز آخر.",
+          "install": "قم بتنزيل ملف Codeman.dmg الرسمي من صفحة الإصدارات الخاصة بالمستودع. بدلاً من ذلك، استخدم مثبت تطبيق ماك الأصلي لإعداد البرنامج.",
+          "limitations": "يتطلب نظام التشغيل macOS 11.3 أو الأحدث لتطبيق ماك الأصلي، مع دعم معماريk Apple Silicon وIntel. يعتمد التشغيل في الخلفية على ضبط إعدادات tmux بشكل صحيح."
+        }
+      }
     },
     {
       "id": "bjarneo/ku",
@@ -2254,7 +2284,8 @@
   "published": [
     "deva",
     "keypaste",
-    "kwikpaste"
+    "kwikpaste",
+    "codeman"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2304,7 +2335,10 @@
     "witr": "No verified app logo in publisher README or repository",
     "pdd": "No verified app logo in publisher README or repository",
     "server": "No verified app logo in publisher README or repository",
-    "kitty": "No verified app logo in publisher README or repository"
+    "kitty": "No verified app logo in publisher README or repository",
+    "vykar": "No verified app logo in publisher README or repository",
+    "0security": "No verified app logo in publisher README or repository",
+    "rtk": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2357,7 +2391,11 @@
     "pdd": 1,
     "server": 1,
     "kwikpaste": 1,
-    "kitty": 1
+    "kitty": 1,
+    "vykar": 1,
+    "0security": 1,
+    "rtk": 1,
+    "codeman": 1
   },
   "target_per_category": 10,
   "available_by_category": {
