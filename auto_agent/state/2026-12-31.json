@@ -596,7 +596,7 @@
       "slug": "rclone",
       "name": "rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 62082,
+      "stars": 62083,
       "last_release": "2026-12-09T20:24:19Z",
       "last_push": "2026-12-31T12:25:21Z",
       "license": "MIT",
@@ -1161,7 +1161,7 @@
       "description": "开源多品牌 RAW 照片编辑器，集调色、AI 增强、智能蒙版与照片合成于一体。 / An open-source multi-brand RAW photo editor with color grading, AI enhancement, smart masks, and photo merging.",
       "stars": 352,
       "last_release": "2026-12-31T15:57:30Z",
-      "last_push": "2026-12-31T20:54:53Z",
+      "last_push": "2026-12-31T21:07:44Z",
       "license": "MIT",
       "assets": [
         "LumenRAW-2.4.1-Setup.exe",
@@ -2273,7 +2273,7 @@
       "description": "Export iMessage data + run iMessage Diagnostics",
       "stars": 5899,
       "last_release": "2026-10-29T04:46:51Z",
-      "last_push": "2026-12-31T04:39:57Z",
+      "last_push": "2026-12-31T21:08:05Z",
       "license": "GPL-3.0",
       "assets": [
         "imessage-exporter-x86_64-pc-windows-gnu.exe"
@@ -2770,6 +2770,49 @@
           "limitations": "البرنامج في مرحلة ألفا حالياً، مما يعني أن بعض الميزات المخططة مثل إزالة التشويش بالذكاء الاصطناعي وإصدارات الأجهزة اللوحية قيد التطوير ولم تُطرح بالكامل بعد."
         }
       }
+    },
+    {
+      "id": "MacPacker/MacPacker",
+      "slug": "macpacker",
+      "name": "MacPacker",
+      "description": "Archive manager and 7zip replacement for macOS. Preview (nested) archives without extracting them. Extract single files.",
+      "stars": 1820,
+      "last_release": "2026-12-30T09:24:41Z",
+      "last_push": "2026-12-31T20:56:20Z",
+      "license": "GPL-3.0",
+      "assets": [
+        "MacPacker_v1.5.0.dmg"
+      ],
+      "repo_url": "https://github.com/MacPacker/MacPacker",
+      "release_url": "https://github.com/MacPacker/MacPacker/releases/tag/v1.5.0",
+      "topics": [
+        "7z",
+        "7zip",
+        "appkit",
+        "archive",
+        "archive-manager-tools",
+        "archiver",
+        "compression",
+        "decompression",
+        "developer-tools",
+        "extractor",
+        "finder-extension",
+        "gzip",
+        "macos",
+        "macpacker",
+        "nested-archives",
+        "quick-look",
+        "rar",
+        "swiftui",
+        "tar",
+        "zip"
+      ],
+      "category": "Developer",
+      "score": 76.421,
+      "trends": [],
+      "selected_date": "2026-12-31",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -2838,7 +2881,8 @@
     "repoprompt-ce": "No verified app logo in publisher README or repository",
     "newt": "No verified app logo in publisher README or repository",
     "clauth": "No verified app logo in publisher README or repository",
-    "bandori-pet-rev": "No verified app logo in publisher README or repository"
+    "bandori-pet-rev": "No verified app logo in publisher README or repository",
+    "macpacker": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2904,7 +2948,8 @@
     "af-desktop": 1,
     "formatfactory": 1,
     "bandori-pet-rev": 1,
-    "redlamp": 1
+    "redlamp": 1,
+    "macpacker": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -2912,6 +2957,6 @@
     "Productivity": 10,
     "Creative": 10,
     "Utilities": 10,
-    "Developer": 19
+    "Developer": 20
   }
 }
