@@ -2739,7 +2739,37 @@
       "trends": [],
       "selected_date": "2026-12-31",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/pdcgomes/redlamp/main/docs/brand/images/app-icon.png",
+      "copy": {
+        "en": {
+          "title": "redlamp Download & Desktop Guide | NEXDO",
+          "meta_description": "Download redlamp for macOS, an open-source native RAW photo editor built in Swift and Metal. Review system requirements and installation details.",
+          "keyword": "redlamp desktop download",
+          "summary": "Redlamp is a native, open-source RAW photo editor designed for macOS, iPad, and iPhone, offering a workflow familiar to Lightroom users. Built from scratch using Swift and Metal, it focuses on fast photo development with an active alpha development status. The software provides a robust Develop workspace featuring basic adjustments, tone curves, color grading, masking, and lens corrections.",
+          "benefits": "It delivers native performance utilizing Metal and Swift specifically optimized for Apple Silicon architecture. Users can access advanced editing capabilities including local adjustments, healing, and film simulation profiles.",
+          "install": "Download the Redlamp-0.3.5-alpha.dmg asset directly from the official GitHub releases page. Ensure your device meets the requirement of macOS 26 or later running on Apple Silicon.",
+          "limitations": "The software is currently in an alpha stage, meaning certain features such as AI Denoise and iPad/iPhone applications are still pending roadmap implementation."
+        },
+        "fr": {
+          "title": "Télécharger redlamp et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez redlamp pour macOS, un éditeur de photos RAW open-source natif conçu en Swift et Metal. Consultez les conditions requises et l'installation.",
+          "keyword": "redlamp télécharger bureau",
+          "summary": "Redlamp est un éditeur de photos RAW open-source et natif pour macOS, iPad et iPhone, offrant une interface familière aux utilisateurs de Lightroom. Développé en Swift et Metal, il se concentre sur le développement rapide d'images avec un statut actuel de version alpha. L'application propose un espace de travail complet comprenant des réglages de base, des courbes de tonalité, un mixeur de couleurs et des corrections d'objectifs.",
+          "benefits": "Il offre des performances natives optimisées spécifiquement pour l'architecture Apple Silicon grâce à l'utilisation de Swift et Metal. Les utilisateurs bénéficient d'outils de masquage avancés, de retouche locale et de profils de simulation de film.",
+          "install": "Téléchargez le fichier Redlamp-0.3.5-alpha.dmg directement depuis la page officielle des versions sur GitHub. Vérifiez que votre système d'exploitation correspond à macOS 26 ou une version ultérieure sur Apple Silicon.",
+          "limitations": "Le logiciel se trouve actuellement au stade alpha, ce qui implique que certaines fonctionnalités de la feuille de route, telles que la réduction de bruit par IA, ne sont pas encore finalisées."
+        },
+        "ar": {
+          "title": "تنزيل redlamp ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل redlamp لنظام ماك، وهو محرر صور بصيغة RAW مفتوح المصدر ومطور بلغة Swift و Metal. اطلع على متطلبات التشغيل وخطوات التثبيت.",
+          "keyword": "تنزيل برنامج redlamp",
+          "summary": "ريدلمب هو محرر صور RAW أصلي ومفتوح المصدر لأجهزة ماك وآباد وآيفون، ويتميز بتجربة استخدام مألوفة لمستخدمي لايت روم. تم بناء التطبيق من الصفر باستخدام لغتي Swift و Metal للتركيز على معالجة الصور بسرعة عالية ضمن مرحلة التطوير الحالية alpha. يوفر البرنامج مساحة عمل تطويرية تتضمن تعديلات أساسية، ومنحنيات درجات الألوان، وتصحيح العدسات، وأدوات التخفي.",
+          "benefits": "يقدم أداءً أصلياً مصمماً خصيصاً لمعمارية أبل سيليكون بفضل الاعتماد على Metal و Swift. يمكن للمستخدمين الاستفادة من أدوات التعديل المحلي المتقدمة وإمكانيات محاكاة الأفلام الاحترافية.",
+          "install": "قم بتنزيل ملف التثبيت Redlamp-0.3.5-alpha.dmg مباشرة من صفحة الإصدارات الرسمية على جيت هب. تأكد من أن جهازك يعمل بنظام macOS 26 أو أحدث على معالج أبل سيليكون.",
+          "limitations": "البرنامج في مرحلة ألفا حالياً، مما يعني أن بعض الميزات المخططة مثل إزالة التشويش بالذكاء الاصطناعي وإصدارات الأجهزة اللوحية قيد التطوير ولم تُطرح بالكامل بعد."
+        }
+      }
     }
   ],
   "published": [
@@ -2753,7 +2783,8 @@
     "better-agent-terminal",
     "zedsecure",
     "af-desktop",
-    "formatfactory"
+    "formatfactory",
+    "redlamp"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2806,7 +2837,8 @@
     "kitty": "No verified app logo in publisher README or repository",
     "repoprompt-ce": "No verified app logo in publisher README or repository",
     "newt": "No verified app logo in publisher README or repository",
-    "clauth": "No verified app logo in publisher README or repository"
+    "clauth": "No verified app logo in publisher README or repository",
+    "bandori-pet-rev": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2870,7 +2902,9 @@
     "zedsecure": 1,
     "clauth": 1,
     "af-desktop": 1,
-    "formatfactory": 1
+    "formatfactory": 1,
+    "bandori-pet-rev": 1,
+    "redlamp": 1
   },
   "target_per_category": 10,
   "available_by_category": {
