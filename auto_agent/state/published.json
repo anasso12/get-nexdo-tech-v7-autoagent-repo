@@ -59121,5 +59121,70 @@
         "limitations": "يتطلب نظام التشغيل macOS 11.3 أو الأحدث لتطبيق ماك الأصلي، مع دعم معماريk Apple Silicon وIntel. يعتمد التشغيل في الخلفية على ضبط إعدادات tmux بشكل صحيح."
       }
     }
+  },
+  {
+    "id": "PentHertz/LUKSbox",
+    "slug": "luksbox",
+    "name": "LUKSbox",
+    "description": "Store sensitive files in the cloud, or on shared media without trusting the host. LUKSbox is a Rust-based encrypted-container tool with passphrase, FIDO2 (YubiKey, Titan, Nitrokey, Windows Hello), TPM 2.0/SEP, and hybrid post-quantum (ML-KEM-768 / 1024) keyslots. Mounts as a real drive on Linux, macOS, and Windows.",
+    "stars": 773,
+    "last_release": "2026-12-30T21:32:06Z",
+    "last_push": "2026-12-30T23:54:49Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "luksbox-0.7.1-1.aarch64.rpm",
+      "luksbox-0.7.1-1.x86_64.rpm",
+      "luksbox-aarch64-macos-fuset.dmg",
+      "luksbox-aarch64-macos-macfuse.dmg",
+      "LUKSbox-aarch64.AppImage",
+      "luksbox-v0.7.1-aarch64-macos-fuset.dmg",
+      "luksbox-v0.7.1-aarch64-macos-macfuse.dmg",
+      "luksbox-v0.7.1-aarch64.AppImage"
+    ],
+    "repo_url": "https://github.com/PentHertz/LUKSbox",
+    "release_url": "https://github.com/PentHertz/LUKSbox/releases/tag/v0.7.1",
+    "topics": [
+      "encryption",
+      "file",
+      "secure",
+      "sensitive-data",
+      "vault"
+    ],
+    "category": "Security",
+    "score": 71.008,
+    "trends": [],
+    "selected_date": "2026-12-31",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/PentHertz/LUKSbox/main/assets/luksbox-logo.png",
+    "copy": {
+      "en": {
+        "title": "LUKSbox Download & Desktop Guide | NEXDO",
+        "meta_description": "Download LUKSbox, an open-source Rust-based encrypted container tool for Linux, macOS, and Windows. Secure files with FIDO2, TPM 2.0, and post-quantum keys.",
+        "keyword": "LUKSbox desktop app",
+        "summary": "LUKSbox is a Rust-based encrypted container tool designed to store sensitive files securely on the cloud or shared media without trusting the host. It mounts as a real drive on Linux, macOS, and Windows, offering protection using passphrases, FIDO2 hardware keys, TPM 2.0, and hybrid post-quantum keyslots. The software uses an Apache-2.0 license and organizes vaults into single files that appear as random data to storage providers.",
+        "benefits": "Supports multiple hardware authentication methods including Windows Hello, YubiKey, and Nitrokey alongside post-quantum cryptography standards. Allows users to split headers and sidecars or use sync bundles for multi-device cloud usage.",
+        "install": "Obtain the appropriate installation asset such as an RPM, AppImage, or DMG directly from the official GitHub releases repository. Follow standard system procedures to complete the application setup for your operating system.",
+        "limitations": "This is a pre-1.0 release software with inherent single-point-of-failure risks if container files corrupt or keyslots become inaccessible. Users must maintain trusted unencrypted backups for critical data."
+      },
+      "fr": {
+        "title": "LUKSbox Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez LUKSbox, un outil de conteneur chiffré en Rust pour Linux, macOS et Windows avec support FIDO2, TPM 2.0 et clés post-quantiques.",
+        "keyword": "application de bureau LUKSbox",
+        "summary": "LUKSbox est un outil de conteneur chiffré basé sur Rust conçu pour stocker des fichiers sensibles dans le cloud ou sur des supports partagés sans faire confiance à l'hôte. Il se monte comme un vrai lecteur sur Linux, macOS et Windows, offrant une protection via des phrases de passe, des clés matérielles FIDO2, TPM 2.0 et des emplacements de clés hybrides post-quantiques. Le logiciel utilise une licence Apache-2.0 et gère les coffres sous forme de fichiers uniques invisibles pour les fournisseurs de stockage.",
+        "benefits": "Prend en charge plusieurs méthodes d'authentification matérielle, notamment Windows Hello, YubiKey et Nitrokey, ainsi que des normes de cryptographie post-quantique. Permet de séparer les en-têtes ou d'utiliser des paquets de synchronisation pour l'utilisation sur plusieurs appareils.",
+        "install": "Récupérez l'actif d'installation approprié, tel qu'un RPM, AppImage ou DMG, directement depuis le dépôt officiel des versions sur GitHub. Suivez les procédures système standard pour finaliser l'installation de l'application sur votre système d'exploitation.",
+        "limitations": "Il s'agit d'un logiciel en version pré-1.0 présentant des risques de point de défaillance unique si les fichiers de conteneur sont corrompus ou si les emplacements de clés deviennent inaccessibles. Les utilisateurs doivent conserver des sauvegardes non chiffrées de confiance pour les données critiques."
+      },
+      "ar": {
+        "title": "تحميل برنامج LUKSbox ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل LUKSbox، أداة حاوية مشفرة مبنية بلغة Rust لأنظمة لينكس وماك وویندوز مع دعم FIDO2 وTPM 2.0 والمفاتيح ما بعد الكمية.",
+        "keyword": "تطبيق سطح المكتب LUKSbox",
+        "summary": "LUKSbox هي أداة حاوية مشفرة تعتمد على لغة Rust ومصممة لتخزين الملفات الحساسة بلأمان في السحابة أو الوسائط المشتركة دون الوثوق بالمضيف. يتم تثبيتها كمحرك أقراص حقيقي على أنظمة لينكس وماك وویندوز، وتوفر الحماية باستخدام كلمات المرور ومفاتيح الأمان المادية FIDO2 وTPM 2.0 وخانات المفاتيح الهجينة ما بعد الكمية. يستخدم البرنامج رخصة Apache-2.0 وينظم خزنات الملفات كملفات فردية تظهر بيانات عشوائية لمقدمي التخزين.",
+        "benefits": "يدعم طرق مصادقة متعددة تعتمد على الأجهزة بما في ذلك Windows Hello وYubiKey وNitrokey إلى جانب معايير التشفير ما بعد الكمية. يتيح للمستخدمين فصل الرؤوس أو استخدام حزم المزامنة للاستخدام السحابي عبر عدة أجهزة.",
+        "install": "احصل على ملف التثبيت المناسب مثل RPM أو AppImage أو DMG مباشرة من مستودع الإصدارات الرسمي على GitHub. اتبع إجراءات النظام القياسية لإكمال إعداد التطبيق على نظام التشغيل الخاص بك.",
+        "limitations": "هذا البرنامج هو إصدار ما قبل 1.0 مع مخاطر كامنة تتمثل في نقطة فشل واحدة في حالة تلف ملفات الحاوية أو تعذر الوصول إلى خانات المفاتيح. يجب على المستخدمين الاحتفاظ بنسبخ احتياطية غير مشفرة وموثوقة للبيانات الحرجة."
+      }
+    }
   }
 ]
