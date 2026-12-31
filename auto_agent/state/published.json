@@ -59587,5 +59587,75 @@
         "limitations": "ملف التشغيل التلقائي لنظام ويندوز وحزم winget غير موقعة، مما قد يطلق تحذيرات عند التشغيل. تخضع اليقونات لقيود حقوق نشر منفصلة عن رخصة GPL-3.0."
       }
     }
+  },
+  {
+    "id": "tony1223/better-agent-terminal",
+    "slug": "better-agent-terminal",
+    "name": "better-agent-terminal",
+    "description": "Multi-workspace terminal aggregator with Claude Code AI integration",
+    "stars": 525,
+    "last_release": "2026-12-17T06:13:21Z",
+    "last_push": "2026-12-31T11:44:14Z",
+    "license": "MIT",
+    "assets": [
+      "bat-server-aarch64.AppImage",
+      "bat-server-x86_64.AppImage",
+      "BetterAgentTerminal-3.2.22-arm64.AppImage",
+      "BetterAgentTerminal-3.2.22-arm64.dmg",
+      "BetterAgentTerminal-3.2.22-arm64.lightweight.AppImage",
+      "BetterAgentTerminal-3.2.22-arm64.lightweight.dmg",
+      "BetterAgentTerminal-3.2.22-x64.dmg",
+      "BetterAgentTerminal-3.2.22-x64.lightweight.dmg"
+    ],
+    "repo_url": "https://github.com/tony1223/better-agent-terminal",
+    "release_url": "https://github.com/tony1223/better-agent-terminal/releases/tag/v3.2.22",
+    "topics": [
+      "ai-agent",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "developer-tools",
+      "electron",
+      "multi-terminal",
+      "terminal",
+      "terminal-emulator",
+      "workspace"
+    ],
+    "category": "Developer",
+    "score": 52.242,
+    "trends": [],
+    "selected_date": "2026-12-31",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/tony1223/better-agent-terminal/main/assets/icon.png",
+    "copy": {
+      "en": {
+        "title": "better-agent-terminal Download & Desktop Guide | NEXDO",
+        "meta_description": "Download better-agent-terminal desktop software to manage multiple project workspaces, terminal aggregators, and built-in AI agent panels safely.",
+        "keyword": "better-agent-terminal desktop",
+        "summary": "Better Agent Terminal is a Tauri-powered terminal aggregator designed for developers to manage multiple project workspaces in a single window. It includes built-in AI agent panels like Claude Code and Codex, alongside an integrated file browser, git viewer, and snippet manager. The software runs on a Rust host with a React renderer and requires Node sidecar components only where JavaScript runtime support is needed.",
+        "benefits": "Organize multiple project directories into categorized workspaces with custom environment variables and detachable windows. Streamline development workflows using built-in Git integration, Markdown previews, and persistent split-panel terminals.",
+        "install": "Obtain the appropriate installation asset from the official GitHub releases repository. Download the matching package for your operating system and architecture, such as the provided AppImage or DMG files.",
+        "limitations": "Mobile applications require version 3.1.3 or later. The software depends on specific runtime sidecars for certain JavaScript functions."
+      },
+      "fr": {
+        "title": "better-agent-terminal Download & Desktop Guide | NEXDO",
+        "meta_description": "Téléchargez le logiciel de bureau better-agent-terminal pour gérer plusieurs espaces de travail de terminaux et intégrer des agents IA.",
+        "keyword": "better-agent-terminal bureau",
+        "summary": "Better Agent Terminal est un agrégateur de terminaux propulsé par Tauri, conçu pour permettre aux développeurs de gérer plusieurs espaces de travail de projets dans une seule fenêtre. Il intègre des panneaux d'agents IA, notamment Claude Code et Codex, ainsi qu'un explorateur de fichiers, un lecteur Git et un gestionnaire d'extraits. L'application utilise un hôte Rust avec un moteur de rendu React et un composant Node minimal pour la prise en charge du runtime JavaScript.",
+        "benefits": "Structurez divers dossiers de projets dans des espaces de travail dotés de variables d'environnement personnalisées et de fenêtres détachables. Optimisez les tâches de développement grâce à l'intégration Git native, aux aperçus Markdown et aux terminaux partagés persistants.",
+        "install": "Récupérez le fichier d'installation correspondant directement depuis le dépôt officiel des versions sur GitHub. Téléchargez le paquet adapté à votre système d'exploitation et à votre architecture, tel que les fichiers AppImage ou DMG fournis.",
+        "limitations": "Les applications mobiles nécessitent la version 3.1.3 ou une version ultérieure. Le logiciel requiert des composants d'arrière-plan spécifiques pour certaines opérations JavaScript."
+      },
+      "ar": {
+        "title": "better-agent-terminal Download & Desktop Guide | NEXDO",
+        "meta_description": "قم بتنزيل برنامج سطح المكتب better-agent-terminal لإدارة مساحات عمل متعددة لوحدات الطرفية ودمج وكلاء الذكاء الاصطناعي.",
+        "keyword": "better-agent-terminal سطح المكتب",
+        "summary": "Better Agent Terminal هو مجمع طرفي مدعوم بـ Tauri مصمم لمساعدة المطورين على إدارة مساحات عمل المشاريع المتعددة في نافذة واحدة. يتضمن لوحات وكلاء ذكاء اصطناعي مدمجة مثل Claude Code و Codex، إلى جانب مستعرض ملفات متكامل وعارض Git ومجير قصاصات البرمجة. يعمل التطبيق بمضيف Rust وعارض تفاعلي مع مكون جانبي لـ Node عند الحاجة لدعم تشغيل JavaScript.",
+        "benefits": "تنظيم مجلدات المشاريع المختلفة ضمن مساحات عمل مصنفة مع متغيرات بيئية مخصصة ونافذة قابلة للفك. تبسيط سير العمل التطويري باستخدام تكامل Git المدمج ومعاينات Markdown ووحدات الطرفية ذات اللوحات المقسمة.",
+        "install": "احصل على حزمة التثبيت المناسبة مباشرة من مستودع الإصدارات الرسمي على GitHub. قم بتنزيل الملف المطابق لنظام التشغيل وبنية جهازك، مثل ملفات AppImage أو DMG المتوفرة.",
+        "limitations": "تتطلب تطبيقات الهاتف المحمول الإصدار 3.1.3 أو أحدث. يعتمد البرنامج على مكونات تشغيلية جانبية محددة لبعض وظائف JavaScript."
+      }
+    }
   }
 ]
