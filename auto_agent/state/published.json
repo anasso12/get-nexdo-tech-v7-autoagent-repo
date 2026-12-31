@@ -59453,5 +59453,75 @@
         "limitations": "تطوير الميزات لهذا الإصدار متوقف وصيانة الكود مجمدة دون خطط لتحديثات مستقبلية. لا تتضمن إصدارات Windows وLinux ميزة WebLLM المدمجة."
       }
     }
+  },
+  {
+    "id": "wgtunnel/desktop",
+    "slug": "desktop",
+    "name": "desktop",
+    "description": "An advanced, open-source client for WireGuard and AmneziaWG on desktop.",
+    "stars": 402,
+    "last_release": "2026-12-15T19:15:46Z",
+    "last_push": "2026-12-31T13:48:06Z",
+    "license": "MIT",
+    "assets": [
+      "wgtunnel-2.8.2-linux-aarch64.rpm",
+      "wgtunnel-2.8.2-linux-amd64.deb",
+      "wgtunnel-2.8.2-linux-arm64.deb",
+      "wgtunnel-2.8.2-linux-x86_64.rpm",
+      "wgtunnel-2.8.2-mac-arm64.dmg",
+      "wgtunnel-2.8.2-win-x64-nsis.exe"
+    ],
+    "repo_url": "https://github.com/wgtunnel/desktop",
+    "release_url": "https://github.com/wgtunnel/desktop/releases/tag/v2.8.2",
+    "topics": [
+      "amnezia",
+      "amneziawg",
+      "desktop",
+      "desktop-app",
+      "http-proxy",
+      "kmp",
+      "linux",
+      "linux-arm64",
+      "socks5-proxy",
+      "vpn-client",
+      "windows",
+      "wireguard"
+    ],
+    "category": "Security",
+    "score": 49.851,
+    "trends": [],
+    "selected_date": "2026-12-31",
+    "discovery_source": "GitHub",
+    "default_branch": "master",
+    "logo_url": "https://raw.githubusercontent.com/wgtunnel/desktop/master/assets/logo.svg",
+    "copy": {
+      "en": {
+        "title": "Desktop Download & Desktop Guide | NEXDO",
+        "meta_description": "Download Desktop, an open-source client for WireGuard and AmneziaWG. Review use cases, open-source license terms, and installation requirements.",
+        "keyword": "Desktop WireGuard AmneziaWG client",
+        "summary": "Desktop is an open-source client designed for WireGuard and AmneziaWG protocols on Windows, macOS, and Linux desktop systems. It provides advanced networking capabilities including auto-tunneling, multihop routing, and a tunnel-independent kill switch. Users must supply their own server configurations or VPN provider credentials, as the software does not include built-in servers.",
+        "benefits": "Provides enhanced connection management features such as split DNS, local SOCKS5 or HTTP proxying, and AmneziaWG obfuscation. Integrates a background service to maintain tunnels and security policies even when the main graphical window is closed.",
+        "install": "Download the appropriate installer package directly from the official GitHub releases page for your operating system architecture. Follow the on-screen prompts, granting administrative privileges if required to set up the necessary system daemon services.",
+        "limitations": "Requires manual configuration of external WireGuard or AmneziaWG server profiles before any encrypted connections can be established. Windows users upgrading from version 1.x.x must completely uninstall the legacy application prior to installing version 2.x.x."
+      },
+      "fr": {
+        "title": "Desktop Télécharger et Guide | NEXDO",
+        "meta_description": "Téléchargez Desktop, un client open-source pour WireGuard et AmneziaWG. Consultez les cas d'usage, la licence et les instructions d'installation.",
+        "keyword": "client Desktop WireGuard AmneziaWG",
+        "summary": "Desktop est un client open-source conçu pour les protocoles WireGuard et AmneziaWG sur les systèmes de bureau Windows, macOS et Linux. Il offre des fonctionnalités réseau avancées, notamment le tunneling automatique, le routage multihop et un coupe-circuit indépendant du tunnel. Les utilisateurs doivent fournir leurs propres configurations de serveur, car le logiciel n'inclut aucun serveur intégré.",
+        "benefits": "Offre des options de gestion de connexion améliorées telles que le DNS fractionné, le proxy local SOCKS5 ou HTTP, et l'obfuscation AmneziaWG. Intègre un service d'arrière-plan pour maintenir les tunnels et les règles de sécurité lorsque l'application principale est fermée.",
+        "install": "Téléchargez le programme d'installation approprié directement depuis la page des versions officielles sur GitHub pour l'architecture de votre système. Suivez les instructions à l'écran en autorisant les privilèges administratifs nécessaires pour installer le démon système.",
+        "limitations": "Nécessite la configuration manuelle de profils de serveurs WireGuard ou AmneziaWG externes avant d'établir des connexions. Les utilisateurs Windows passant d'une version 1.x.x doivent désinstaller l'ancienne application avant d'installer la version 2.x.x."
+      },
+      "ar": {
+        "title": "Desktop تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل Desktop، وهو عميل مفتوح المصدر لبروتوكولات WireGuard وAmneziaWG. راجع حالات الاستخدام ومتطلبات التثبيت الرسمية.",
+        "keyword": "عميل Desktop لبروتوكول WireGuard",
+        "summary": "برنامج Desktop هو عميل مفتوح المصدر مخصص لبروتوكولات WireGuard وAmneziaWG على أنظمة تشغيل أجهزة سطح المكتب Windows وmacOS وLinux. يوفر إمكانيات شبكية متقدمة تشمل التشفير التلقائي، والتوجيه المتعدد، ومفتاح قطع الاتصال المستقل عن الأنفاق. يجب على المستخدمين توفير إعدادات الخادم الخاصة بهم نظراً لعدم توفر خوادم مدمجة في البرنامج.",
+        "benefits": "يوفر ميزات محسنة لإدارة الاتصال مثل نظام أسماء النطاقات المقسم، والوكيل المحلي SOCKS5 أو HTTP، وتعتيم البيانات عبر AmneziaWG. يدمج خدمة خلفية للحفاظ على الأنفاق وسياسات الأمان نشطة حتى عند إغلاق واجهة التطبيق الرئيسية.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة مباشرة من صفحة الإصدارات الرسمية على GitHub وفقاً لمعمارية نظام تشغيلك. اتبع الإرشادات الظاهرة على الشاشة مع منح صلاحيات المسؤول اللازمة لإعداد خدمات النظام المطلوبة.",
+        "limitations": "يتطلب إعداداً يدويّاً لملفات تعريف خوادم WireGuard أو AmneziaWG الخارجية قبل إنشاء أي اتصالات مشفرة. يجب على مستخدمي نظام Windows ممن يقومون بالتحديث من الإصدار 1.x.x إلغاء تثبيت الإصدار القديم تماماً قبل تثبيت الإصدار 2.x.x."
+      }
+    }
   }
 ]
