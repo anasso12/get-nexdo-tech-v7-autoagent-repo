@@ -59657,5 +59657,79 @@
         "limitations": "تتطلب تطبيقات الهاتف المحمول الإصدار 3.1.3 أو أحدث. يعتمد البرنامج على مكونات تشغيلية جانبية محددة لبعض وظائف JavaScript."
       }
     }
+  },
+  {
+    "id": "CluvexStudio/ZedSecure",
+    "slug": "zedsecure",
+    "name": "ZedSecure",
+    "description": "Multi-core VPN client for Android and desktop: Xray, sing-box, Psiphon, Tor, DNS tunnels, WireGuard/AmneziaWG, OpenConnect, IKEv2",
+    "stars": 1328,
+    "last_release": "2026-12-14T13:47:55Z",
+    "last_push": "2026-12-31T17:27:03Z",
+    "license": "AGPL-3.0",
+    "assets": [
+      "ZedSecure-3.3.0-aarch64.AppImage",
+      "ZedSecure-3.3.0-aarch64.rpm",
+      "ZedSecure-3.3.0-amd64.deb",
+      "ZedSecure-3.3.0-arm64.deb",
+      "ZedSecure-3.3.0-arm64.msi",
+      "ZedSecure-3.3.0-macos-arm64.dmg",
+      "ZedSecure-3.3.0-macos-x86_64.dmg",
+      "ZedSecure-3.3.0-x86_64.AppImage"
+    ],
+    "repo_url": "https://github.com/CluvexStudio/ZedSecure",
+    "release_url": "https://github.com/CluvexStudio/ZedSecure/releases/tag/v3.3.0",
+    "topics": [
+      "android",
+      "material-design-3",
+      "material-expressive",
+      "proxy",
+      "shadowsocks",
+      "sing-box",
+      "socks5",
+      "v2ray",
+      "vless",
+      "vmess",
+      "vpn",
+      "xray",
+      "xray-core",
+      "xtls"
+    ],
+    "category": "Security",
+    "score": 55.578,
+    "trends": [],
+    "selected_date": "2026-12-31",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/CluvexStudio/ZedSecure/main/docs/assets/icon.png",
+    "copy": {
+      "en": {
+        "title": "ZedSecure Download & Desktop Guide | NEXDO",
+        "meta_description": "Download ZedSecure for desktop and manage multiple VPN and proxy engines like Xray, Tor, and WireGuard. Read installation steps and system use cases.",
+        "keyword": "ZedSecure desktop client",
+        "summary": "ZedSecure is a multi-core VPN and proxy client designed to handle multiple routing protocols within a single application. It supports engines such as Xray, sing-box, Psiphon, Tor, DNS tunnels, and standard protocols like WireGuard and OpenConnect. Users can chain these engines together, import various configuration formats, and automatically test server speeds.",
+        "benefits": "Supports flexible engine chaining and per-app routing rules for complex network environments. Features a vault system to share configurations securely with optional passwords and expiration dates.",
+        "install": "Download the appropriate package installer, such as an .msi, .deb, .rpm, .AppImage, or .dmg file, directly from the official GitHub releases page. macOS users must open the unnotarized application for the first time by using a right-click and selecting Open.",
+        "limitations": "The macOS build is not notarized, requiring manual override during the first launch. Desktop platforms do not include every mobile-only engine, supporting primarily Xray, sing-box, DNS tunnels, and SSH."
+      },
+      "fr": {
+        "title": "ZedSecure Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez le client de bureau ZedSecure pour gérer plusieurs protocoles VPN et proxy incluant Xray, Tor et WireGuard. Consultez le guide d'installation.",
+        "keyword": "client de bureau ZedSecure",
+        "summary": "ZedSecure est un client VPN et proxy multi-moteur conçu pour regrouper de nombreux protocoles de tunneling sur les systèmes de bureau et mobiles. Il intègre des moteurs tels que Xray, sing-box, Psiphon, Tor, des tunnels DNS ainsi que WireGuard et OpenConnect. L'application permet d'enchaîner les moteurs entre eux et d'importer des abonnements ou des fichiers de configuration variés.",
+        "benefits": "Permet de combiner plusieurs moteurs de tunneling et de configurer un routage par application. Intègre un outil de test de vitesse et un coffre-fort de configuration sécurisé.",
+        "install": "Téléchargez le programme d'installation adapté à votre système, tel qu'un fichier .msi, .deb, .rpm, .AppImage ou .dmg, depuis la page officielle des versions GitHub. Sur macOS, l'application n'étant pas notariée, vous devez l'ouvrir pour la première fois via un clic droit puis Ouvrir.",
+        "limitations": "La version macOS n'est pas notarisée et nécessite une manipulation manuelle au premier lancement. Les systèmes de bureau ne prennent pas en charge tous les moteurs disponibles sur mobile."
+      },
+      "ar": {
+        "title": "تنزيل تطبيق ZedSecure ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل عميل سطح المكتب ZedSecure لإدارة بروتوكولات الشبكات الافتراضية والوكيلة المتعددة مثل Xray و Tor و WireGuard. اقرأ خطوات التثبيت.",
+        "keyword": "برنامج ZedSecure لسطح المكتب",
+        "summary": "تطبيق ZedSecure هو عميل شبكات افتراضية خاصة ووكيل متعدد المحركات مصمم للتعامل مع بروتوكولات التوجيه المختلفة ضمن واجهة واحدة. يدعم محركات مثل Xray و sing-box و Psiphon و Tor وأنفاق DNS وبروتوكولات مثل WireGuard و OpenConnect. يتيح البرنامج ربط المحركات ببعضها البعض واستيراد تنسيقات الإعدادات المختلفة واختبار سرعة الخوادم تلقائياً.",
+        "benefits": "يدعم ربط المحركات ببعضها البعض وقواعد التوجيه المخصصة لكل تطبيق لتحسين إدارة الشبكة. يتضمن نظام خزنة لمشاركة ملفات الإعدادات بشكل آمن مع خيارات كلمة المرور وتاريخ الانتهاء.",
+        "install": "قم بتنزيل حزمة التثبيت المناسبة، مثل ملف .msi أو .deb أو .rpm أو .AppImage أو .dmg، مباشرة من صفحة الإصدارات الرسمية على GitHub. بالنسبة لنظام macOS، نظرًا لأن التطبيق غير معتمد، يجب فتحه للمرة الأولى النقر بزر الماوس الأيمن ثم اختيار فتح.",
+        "limitations": "إصدار macOS غير معتمد مما يتطلب تجاوز التحذير يدوياً عند التشغيل الأول. لا تتضمن منصات سطح المكتب كافة المحركات المتاحة على الأجهزة المحمولة."
+      }
+    }
   }
 ]
