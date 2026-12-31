@@ -2011,7 +2011,37 @@
       "trends": [],
       "selected_date": "2026-12-31",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/hooosberg/WitNote/main/src/icon/app-icon.png",
+      "copy": {
+        "en": {
+          "title": "WitNote Download & Desktop Guide | NEXDO",
+          "meta_description": "Download WitNote v2.0.2 legacy open-source Electron Markdown editor. Read system requirements, install steps, and limitations for macOS, Windows, and Linux.",
+          "keyword": "WitNote desktop guide",
+          "summary": "WitNote is a legacy open-source Electron and TypeScript codebase functioning as a local-first plain text Markdown editor. It operates directly on local .md and .txt files without requiring accounts or cloud synchronization databases. The software includes support for local Ollama instances and bring-your-own-key APIs.",
+          "benefits": "Provides dual-pane editing with live GFM preview, math rendering, and code highlighting. Connects to local Ollama or OpenAI-compatible APIs for offline and custom AI workflows.",
+          "install": "Obtain the pre-built installer assets matching your operating system from the official GitHub releases page. Execute the downloaded package to complete setup on your desktop environment.",
+          "limitations": "Feature development for this Electron line is maintenance-frozen with no future updates planned. Windows and Linux builds do not support WebLLM functionality."
+        },
+        "fr": {
+          "title": "WitNote Guide de Téléchargement et Bureau | NEXDO",
+          "meta_description": "Téléchargez WitNote v2.0.2, l'éditeur Markdown Electron open source hérité. Consultez les instructions d'installation et limites pour macOS, Windows et Linux.",
+          "keyword": "guide bureau WitNote",
+          "summary": "WitNote est une base de code Electron et TypeScript open source héritée servant d'éditeur Markdown local pour fichiers texte brut. Il fonctionne directement sur les dossiers locaux .md et .txt sans imposer de compte ni de base de données de synchronisation cloud. Le logiciel intègre la prise en charge d'instances Ollama locales et de clés API personnelles.",
+          "benefits": "Offre un mode d'édition à double volet avec aperçu GFM en direct, rendu mathématique et coloration syntaxique. Se connecte à des instances Ollama locales ou à des API compatibles pour des flux d'IA personnalisés.",
+          "install": "Récupérez l'installateur pré-construit correspondant à votre système d'exploitation depuis la page officielle des versions GitHub. Exécutez le fichier téléchargé pour finaliser l'installation sur votre poste de travail.",
+          "limitations": "Le développement de cette version Electron est figé et aucune nouvelle fonction n'est prévue. Les versions Windows et Linux n'incluent pas WebLLM."
+        },
+        "ar": {
+          "title": "دليل تنزيل وتطبيق سطح المكتب WitNote | NEXDO",
+          "meta_description": "قم بتنزيل WitNote الإصدار 2.0.2 القديم مفتوح المصدر لمحرر Markdown عبر Electron. اقرأ خطوات التثبيت والقيود لأنظمة macOS وWindows وLinux.",
+          "keyword": "دليل سطح المكتب WitNote",
+          "summary": "يُعد WitNote قاعدة بيانات كود برمجية قديمة مفتوحة المصدر تعتمد على Electron وTypeScript وتعمل كمحرر ملفات Markdown نصية محلية أولاً. يتعامل مباشرة مع مجلدات الملفات المحلية دون الحاجة لحسابات أو قواعد بيانات مزامنة سحابية. يتيح البرنامج الاتصال بنسخ Ollama المحلية أو استخدام مفاتيح واجهة برمجة التطبيقات الخاصة بك.",
+          "benefits": "يوفر تحريراً ثنائي اللوحة مع معاينة GFM مباشرة وعرض المعادلات الرياضية وتمييز الشفرات البرمجية. يتصل بـ Ollama المحلي أو واجهات برمجة التطبيقات المتوافقة لدعم سير عمل الذكاء الاصطناعي.",
+          "install": "احصل على حزمة التثبيت الجاهزة المتوافقة مع نظام تشغيلك من صفحة الإصدارات الرسمية على GitHub. ثم قم بتشغيل الملف المُنزَّل لإكمال عملية الإعداد على جهازك المكتبي.",
+          "limitations": "تطوير الميزات لهذا الإصدار متوقف وصيانة الكود مجمدة دون خطط لتحديثات مستقبلية. لا تتضمن إصدارات Windows وLinux ميزة WebLLM المدمجة."
+        }
+      }
     },
     {
       "id": "abbbi/virtnbdbackup",
@@ -2276,7 +2306,8 @@
     "luksbox",
     "goploy",
     "ada",
-    "obliqoro"
+    "obliqoro",
+    "witnote"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2372,7 +2403,8 @@
     "vifm": 1,
     "wnr": 1,
     "tuxmanager": 1,
-    "mindolph": 1
+    "mindolph": 1,
+    "witnote": 1
   },
   "target_per_category": 10,
   "available_by_category": {
