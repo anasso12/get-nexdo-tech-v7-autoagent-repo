@@ -809,7 +809,37 @@
       "trends": [],
       "selected_date": "2026-12-31",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/miantiao-me/ada/main/assets/icon.svg",
+      "copy": {
+        "en": {
+          "title": "ada Download & Desktop Guide | NEXDO",
+          "meta_description": "Download ada, a headless agent for terminals and CI environments. Read setup steps for Windows x64 and arm64 systems using official PowerShell scripts.",
+          "keyword": "ada desktop guide",
+          "summary": "ada is a headless agent designed for terminals, editors, and CI environments, distributed as a Go binary with a CLI and native Agent Client Protocol support. Users can trace bugs, compare documents, run tests, and manage models, tools, and permissions directly. It operates under the MIT license with available binaries for Windows x64 and arm64 architectures.",
+          "benefits": "Provides flexible model selection and permission profiles such as read-only research or file-editing coding configurations. Integrates natively with command-line workflows and supports multiple authentication providers.",
+          "install": "To install on Windows, run the official PowerShell script using irm https://ada.agi.li/install.ps1 iex. Verify the setup by executing ada --version in your command prompt.",
+          "limitations": "Requires manual API key configuration or provider sign-in for default models. Specific tool access and workspace edit behaviors must be configured through profiles or command flags."
+        },
+        "fr": {
+          "title": "Télécharger ada et Guide de Bureau | NEXDO",
+          "meta_description": "Téléchargez ada, un agent sans tête pour terminaux et CI. Suivez les instructions d'installation pour Windows x64 et arm64 via PowerShell.",
+          "keyword": "télécharger ada",
+          "summary": "ada est un agent sans tête pour terminaux, éditeurs et environnements d'intégration continue, fourni sous forme de binaire Go avec une interface en ligne de commande. Il permet de tracer des bugs, comparer des documents et exécuter des tests tout en configurant des modèles et des permissions spécifiques. Le logiciel est distribué sous licence MIT avec des versions pour Windows x64 et arm64.",
+          "benefits": "Offre des profils de permissions modulables pour restreindre ou autoriser l'édition de fichiers et l'exécution de commandes. Permet de choisir des modèles personnalisés et de s'intégrer aux flux de travail existants.",
+          "install": "Pour installer sur Windows, exécutez le script PowerShell officiel avec la commande irm https://ada.agi.li/install.ps1 iex. Vérifiez l'installation en saisissant ada --version.",
+          "limitations": "Nécessite une configuration manuelle des clés API ou une connexion aux fournisseurs pris en charge. Le comportement d'édition de l'espace de travail requiert une gestion attentive des profils."
+        },
+        "ar": {
+          "title": "تنزيل برنامج ada الدليل | NEXDO",
+          "meta_description": "قم بتنزيل ada، وهو وكيل بدون واجهة رسومية للطرفيات وبيئات التكامل المستمر. تعرف على خطوات التثبيت لنظام ويندوز باستخدام بوورشل.",
+          "keyword": "تنزيل ada",
+          "summary": "برنامج ada هو وكيل بدون واجهة رسومية مخصص للطرفيات ومحررات النصوص وبيئات التكامل المستمر، ويأتي كملف ثنائي بلغة غو مع دعم بروتوكول العميل. يتيح للمستخدمين تتبع الأخطاء، مقارنة المستندات، وتشغيل الاختبارات مع إمكانية اختيار النماذج والأدوات والأذونات. يأتي البرنامج برخصة MIT ويدعم أنظمة ويندوز بنى x64 وarm64.",
+          "benefits": "يوفر مرونة في اختيار النماذج وتخصيص ملفات تعريف الأذونات مثل وضع القراءة فقط أو التحرير البرمجي. يتيح التكامل المباشر مع مهام سطر الأوامر وبيئات العمل المختلفة.",
+          "install": "للتثبيت على نظام ويندوز، قم بتنفيذ نص بوورشل الرسمي باستخدام الأمر irm https://ada.agi.li/install.ps1 iex. تحقق من نجاح التثبيت عن طريق تشغيل ada --version.",
+          "limitations": "يتطلب إعداد مفاتيح واجهة برمجة التطبيقات يدوياً أو تسجيل الدخول إلى مزودي الخدمة للعمل بشكل صحيح. يجب إدارة الأذونات وسلوكيات التحرير بعناية عبر ملفات التعريف."
+        }
+      }
     },
     {
       "id": "AKolenda/openxplorer",
@@ -1859,7 +1889,8 @@
   ],
   "published": [
     "luksbox",
-    "goploy"
+    "goploy",
+    "ada"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1886,7 +1917,12 @@
     "pdd": "No verified app logo in publisher README or repository",
     "trilium-translation": "No verified app logo in publisher README or repository",
     "netwatch": "No verified app logo in publisher README or repository",
-    "kache": "No verified app logo in publisher README or repository"
+    "kache": "No verified app logo in publisher README or repository",
+    "snowair": "No verified app logo in publisher README or repository",
+    "windshift": "No verified app logo in publisher README or repository",
+    "neomacs": "No verified app logo in publisher README or repository",
+    "screenrecorder": "No verified app logo in publisher README or repository",
+    "nomo": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -1915,7 +1951,13 @@
     "trilium-translation": 1,
     "netwatch": 1,
     "kache": 1,
-    "goploy": 1
+    "goploy": 1,
+    "snowair": 1,
+    "windshift": 1,
+    "neomacs": 1,
+    "screenrecorder": 1,
+    "nomo": 1,
+    "ada": 1
   },
   "target_per_category": 10,
   "available_by_category": {
