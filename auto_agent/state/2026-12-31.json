@@ -1219,7 +1219,37 @@
       "trends": [],
       "selected_date": "2026-12-31",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/mrjackwills/obliqoro/main/.github/logo.svg",
+      "copy": {
+        "en": {
+          "title": "Obliqoro Download & Desktop Guide | NEXDO",
+          "meta_description": "Download Obliqoro for desktop. Combine Oblique Strategies with the Pomodoro Technique in a cross-platform Tauri app. Get installation steps and details.",
+          "keyword": "Obliqoro desktop application",
+          "summary": "Obliqoro is an open-source productivity application that integrates Oblique Strategies with the Pomodoro Technique. Built using Rust, Vue 3, TypeScript, Tauri, Vuetify, and SQLite, it features customizable session intervals, local data storage, and an overlay window mode.",
+          "benefits": "Users can organize time management sessions alongside creative strategy prompts. Local session data is stored efficiently using a SQLite database.",
+          "install": "Download the pre-built binaries such as MSI, AppImage, or DEB directly from the official GitHub releases page. Run the downloaded installer matching your operating system architecture to complete setup.",
+          "limitations": "Code signing is not yet implemented, and certain features like multi-monitor display or custom strategy additions remain pending in development."
+        },
+        "fr": {
+          "title": "Obliqoro Téléchargement et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez Obliqoro pour bureau. Associez Oblique Strategies à la technique Pomodoro dans une application Tauri. Consultez les étapes d'installation.",
+          "keyword": "application de bureau Obliqoro",
+          "summary": "Obliqoro est un logiciel de productivité open source associant les approches d'Oblique Strategies et la technique Pomodoro. Conçu avec Rust, Vue 3, TypeScript, Tauri et SQLite, il propose des sessions personnalisables, un stockage local et un mode de fenêtre superposée.",
+          "benefits": "Permet de gérer son temps de travail tout en s'appuyant sur des méthodes de créativité. Les données applicatives sont enregistrées localement via une base de données SQLite.",
+          "install": "Téléchargez les binaires précompilés (MSI, AppImage ou DEB) depuis la page officielle des versions sur GitHub. Exécutez le programme d'installation correspondant à votre système pour finaliser la mise en place.",
+          "limitations": "La signature du code n'est pas encore configurée, et des fonctionnalités telles que l'affichage multi-écran restent en cours de développement."
+        },
+        "ar": {
+          "title": "تحميل برنامج Obliqoro ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج Obliqoro لسطح المكتب. يجمع بين استراتيجيات Oblique Strategies وتقنية بومودورو عبر تطبيق Tauri. تعرف على خطوات التثبيت.",
+          "keyword": "تطبيق سطح المكتب Obliqoro",
+          "summary": "Obliqoro هو تطبيق إنتاجية مفتوح المصدر يجمع بين النهج الإبداعي لـ Oblique Strategies ونظام إدارة الوقت لتقنية بومودورو. تم بناؤه باستخدام Rust و Vue 3 و TypeScript و Tauri و SQLite، ويتميز بفترات جلسات قابلة للتخصيص وتخزين محلي وقائمة في شريط النظام.",
+          "benefits": "يتيح للمستخدمين تنظيم جلسات إدارة الوقت بالتوازي مع موجهات الإستراتيجية الإبداعية. يتم حفظ بيانات الجلسة محلياً باستخدام قاعدة بيانات SQLite.",
+          "install": "قم بتنزيل الملفات الثنائية الجاهزة مثل MSI أو AppImage أو DEB مباشرة من صفحة الإصدارات الرسمية على GitHub. ثم قم بتشغيل المثبت المتوافق مع بنية نظام تشغيلك لإكمال الإعداد.",
+          "limitations": "لم يتم توقيع الشفرة البرمجية بعد، كما أن بعض الميزات مثل العرض على شاشات متعددة أو إضافة استراتيجيات مخصصة لا تزال قيد التطوير."
+        }
+      }
     },
     {
       "id": "syncthing/syncthing-macos",
@@ -1890,7 +1920,8 @@
   "published": [
     "luksbox",
     "goploy",
-    "ada"
+    "ada",
+    "obliqoro"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1922,7 +1953,11 @@
     "windshift": "No verified app logo in publisher README or repository",
     "neomacs": "No verified app logo in publisher README or repository",
     "screenrecorder": "No verified app logo in publisher README or repository",
-    "nomo": "No verified app logo in publisher README or repository"
+    "nomo": "No verified app logo in publisher README or repository",
+    "goto": "No verified app logo in publisher README or repository",
+    "kiri": "No verified app logo in publisher README or repository",
+    "penguin-mail": "No verified app logo in publisher README or repository",
+    "lumen-raw": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -1957,7 +1992,12 @@
     "neomacs": 1,
     "screenrecorder": 1,
     "nomo": 1,
-    "ada": 1
+    "ada": 1,
+    "goto": 1,
+    "kiri": 1,
+    "penguin-mail": 1,
+    "lumen-raw": 1,
+    "obliqoro": 1
   },
   "target_per_category": 10,
   "available_by_category": {
