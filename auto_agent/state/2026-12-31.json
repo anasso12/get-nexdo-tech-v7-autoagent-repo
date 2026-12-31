@@ -110,7 +110,7 @@
         "tui"
       ],
       "category": "Developer",
-      "score": 82.434,
+      "score": 81.234,
       "trends": [],
       "selected_date": "2026-12-31",
       "discovery_source": "GitHub",
@@ -477,7 +477,7 @@
         "work-management"
       ],
       "category": "Productivity",
-      "score": 72.686,
+      "score": 71.486,
       "trends": [],
       "selected_date": "2026-12-31",
       "discovery_source": "GitHub Productivity",
@@ -596,7 +596,7 @@
       "slug": "rclone",
       "name": "rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 62083,
+      "stars": 62084,
       "last_release": "2026-12-09T20:24:19Z",
       "last_push": "2026-12-31T12:25:21Z",
       "license": "MIT",
@@ -1079,7 +1079,7 @@
       "description": "Mail and calendar for Linux, macOS and Windows. Gmail and IMAP accounts, Google Calendar, contacts, OpenPGP and S/MIME. GTK4 and libadwaita, written in Rust.",
       "stars": 680,
       "last_release": "2026-12-24T22:40:48Z",
-      "last_push": "2026-12-31T20:43:07Z",
+      "last_push": "2026-12-31T21:42:16Z",
       "license": "GPL-3.0",
       "assets": [
         "penguin-mail-1.1.4-1.aarch64.rpm",
@@ -1112,7 +1112,7 @@
         "windows-app"
       ],
       "category": "Productivity",
-      "score": 64.44,
+      "score": 64.39,
       "trends": [],
       "selected_date": "2026-12-31",
       "discovery_source": "GitHub Productivity",
@@ -2302,7 +2302,7 @@
       "description": "Community edition of RepoPrompt: a native macOS context engineering app for AI coding agents, with an MCP CLI.",
       "stars": 1015,
       "last_release": "2026-11-21T02:35:07Z",
-      "last_push": "2026-12-31T14:43:05Z",
+      "last_push": "2026-12-31T20:32:46Z",
       "license": "Apache-2.0",
       "assets": [
         "RepoPrompt-1.10.0-44.pkg"
@@ -2813,6 +2813,51 @@
       "selected_date": "2026-12-31",
       "discovery_source": "GitHub",
       "default_branch": "main"
+    },
+    {
+      "id": "tschnz/Live-Video-Magnification",
+      "slug": "live-video-magnification",
+      "name": "Live-Video-Magnification",
+      "description": "Real‑time Eulerian video magnification: amplify subtle motion & color from webcam or video. Linux/Windows/macOS",
+      "stars": 556,
+      "last_release": "2026-12-31T20:21:21Z",
+      "last_push": "2026-12-31T20:17:41Z",
+      "license": "AGPL-3.0",
+      "assets": [
+        "LiViM-0.2.0-Linux-x86_64.deb",
+        "LiViM-0.2.0-Linux-x86_64.rpm",
+        "LiViM-0.2.0-macOS-arm64.dmg",
+        "LiViM-0.2.0-Windows-x86_64.exe",
+        "LiViM-0.2.0-x86_64.AppImage"
+      ],
+      "repo_url": "https://github.com/tschnz/Live-Video-Magnification",
+      "release_url": "https://github.com/tschnz/Live-Video-Magnification/releases/tag/v0.2.0",
+      "topics": [
+        "color-magnification",
+        "computer-vision",
+        "cpp",
+        "cpp20",
+        "cross-platform",
+        "desktop-app",
+        "eulerian-video-magnification",
+        "ffmpeg",
+        "image-processing",
+        "motion-magnification",
+        "opencv",
+        "phase-based-video-magnification",
+        "qt6",
+        "real-time",
+        "riesz-pyramid",
+        "signal-processing",
+        "video-magnification",
+        "webcam"
+      ],
+      "category": "Creative",
+      "score": 69.041,
+      "trends": [],
+      "selected_date": "2026-12-31",
+      "discovery_source": "GitHub",
+      "default_branch": "main"
     }
   ],
   "published": [
@@ -2882,7 +2927,8 @@
     "newt": "No verified app logo in publisher README or repository",
     "clauth": "No verified app logo in publisher README or repository",
     "bandori-pet-rev": "No verified app logo in publisher README or repository",
-    "macpacker": "No verified app logo in publisher README or repository"
+    "macpacker": "No verified app logo in publisher README or repository",
+    "live-video-magnification": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2949,13 +2995,14 @@
     "formatfactory": 1,
     "bandori-pet-rev": 1,
     "redlamp": 1,
-    "macpacker": 1
+    "macpacker": 1,
+    "live-video-magnification": 1
   },
   "target_per_category": 10,
   "available_by_category": {
     "Security": 15,
     "Productivity": 10,
-    "Creative": 10,
+    "Creative": 11,
     "Utilities": 10,
     "Developer": 20
   }
