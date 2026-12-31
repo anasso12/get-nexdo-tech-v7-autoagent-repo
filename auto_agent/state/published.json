@@ -59523,5 +59523,69 @@
         "limitations": "يتطلب إعداداً يدويّاً لملفات تعريف خوادم WireGuard أو AmneziaWG الخارجية قبل إنشاء أي اتصالات مشفرة. يجب على مستخدمي نظام Windows ممن يقومون بالتحديث من الإصدار 1.x.x إلغاء تثبيت الإصدار القديم تماماً قبل تثبيت الإصدار 2.x.x."
       }
     }
+  },
+  {
+    "id": "h3poteto/whalebird-desktop",
+    "slug": "whalebird-desktop",
+    "name": "whalebird-desktop",
+    "description": "Single-column Fediverse client for desktop",
+    "stars": 928,
+    "last_release": "2026-10-29T13:11:28Z",
+    "last_push": "2026-12-31T14:05:35Z",
+    "license": "GPL-3.0",
+    "assets": [
+      "Whalebird-6.3.1-linux-amd64.deb",
+      "Whalebird-6.3.1-linux-x86_64.AppImage",
+      "Whalebird-6.3.1-linux-x86_64.rpm",
+      "Whalebird-6.3.1-mac-universal.dmg",
+      "Whalebird-6.3.1-win-x64.exe"
+    ],
+    "repo_url": "https://github.com/h3poteto/whalebird-desktop",
+    "release_url": "https://github.com/h3poteto/whalebird-desktop/releases/tag/v6.3.1",
+    "topics": [
+      "desktop-app",
+      "electron",
+      "firefish",
+      "friendica",
+      "mastodon",
+      "pleroma",
+      "typescript"
+    ],
+    "category": "Utilities",
+    "score": 37.811,
+    "trends": [],
+    "selected_date": "2026-12-31",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/h3poteto/whalebird-desktop/main/resources/icons/icon.iconset/icon_16x16.png",
+    "copy": {
+      "en": {
+        "title": "whalebird-desktop Download & Desktop Guide | NEXDO",
+        "meta_description": "Download whalebird-desktop, a single-column Fediverse client for desktop. Access installation steps for Windows, macOS, and Linux.",
+        "keyword": "whalebird-desktop",
+        "summary": "Whalebird is a desktop Fediverse client featuring a Slack-like single-column interface. It supports streaming, desktop notifications, and managing multiple accounts across networks like Mastodon, Pleroma, and Pixelfed.",
+        "benefits": "Manage multiple Fediverse accounts simultaneously from a single application interface. Receive native desktop notifications for incoming activity and updates.",
+        "install": "Download the official installer for your operating system from the GitHub releases page. Alternatively, use package managers like Homebrew for macOS or Snap for Linux.",
+        "limitations": "The Windows .exe binary and winget packages are not code-signed, which may trigger system launch warnings. Icons are subject to separate copyright restrictions from the main GPL-3.0 license."
+      },
+      "fr": {
+        "title": "Télécharger whalebird-desktop et Guide | NEXDO",
+        "meta_description": "Téléchargez whalebird-desktop, un client Fediverse de bureau unicolonne. Consultez les étapes d'installation pour Windows, macOS et Linux.",
+        "keyword": "whalebird-desktop",
+        "summary": "Whalebird est un client Fediverse pour bureau doté d'une interface unicolonne semblable à Slack. Il prend en charge le streaming, les notifications de bureau et la gestion de plusieurs comptes sur des réseaux tels que Mastodon, Pleroma et Pixelfed.",
+        "benefits": "Gérez plusieurs comptes Fediverse simultanément à partir d'une interface d'application unique. Recevez des notifications de bureau natives pour l'activité entrante et les mises à jour.",
+        "install": "Téléchargez le programme d'installation officiel correspondant à votre système d'exploitation depuis la page des versions GitHub. Vous pouvez également utiliser des gestionnaires de paquets tels que Homebrew sur macOS ou Snap sur Linux.",
+        "limitations": "Le fichier binaire Windows .exe et les paquets winget ne sont pas signés, ce qui peut déclencher des avertissements du système au lancement. Les icônes sont soumises à des restrictions de droits d'auteur distinctes de la licence GPL-3.0."
+      },
+      "ar": {
+        "title": "تحميل whalebird-desktop ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل whalebird-desktop، وهو عميل Fediverse أحادي العمود لسطح المكتب. اطلع على خطوات التثبيت لأنظمة ويندوز، ماك، ولينكس.",
+        "keyword": "whalebird-desktop",
+        "summary": "برنامج Whalebird هو عميل Fediverse لسطح المكتب يتميز بواجهة تشبه Slack ذات عمود واحد. وهو يدعم البث، وإشعارات سطح المكتب، وإدارة حسابات متعددة عبر شبكات مثل Mastodon وPleroma وPixelfed.",
+        "benefits": "إدارة حسابات Fediverse متعددة في وقت واحد من واجهة تطبيق واحدة. تلقي إشعارات سطح المكتب الأصلية للنشاط الوارد والتحديثات.",
+        "install": "قم بتنزيل المثبت الرسمي لنظام التشغيل الخاص بك من صفحة إصدارات GitHub. بدلاً من ذلك، استخدم مدير الحزم مثل Homebrew لنظام macOS أو Snap لنظام Linux.",
+        "limitations": "ملف التشغيل التلقائي لنظام ويندوز وحزم winget غير موقعة، مما قد يطلق تحذيرات عند التشغيل. تخضع اليقونات لقيود حقوق نشر منفصلة عن رخصة GPL-3.0."
+      }
+    }
   }
 ]
