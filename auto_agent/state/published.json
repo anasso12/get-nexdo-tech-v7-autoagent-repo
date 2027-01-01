@@ -59923,5 +59923,78 @@
         "limitations": "البرنامج في مرحلة ألفا حالياً، مما يعني أن بعض الميزات المخططة مثل إزالة التشويش بالذكاء الاصطناعي وإصدارات الأجهزة اللوحية قيد التطوير ولم تُطرح بالكامل بعد."
       }
     }
+  },
+  {
+    "id": "Michael-A-Kuykendall/shimmy",
+    "slug": "shimmy",
+    "name": "shimmy",
+    "description": "⚡ Pure-Rust WebGPU inference engine — OpenAI-API compatible, GGUF native, runs on any GPU. No Python. No llama.cpp. Single binary.",
+    "stars": 6062,
+    "last_release": "2027-01-01T05:46:50Z",
+    "last_push": "2027-01-01T20:31:32Z",
+    "license": "Apache-2.0",
+    "assets": [
+      "shimmy-windows-x86_64.exe"
+    ],
+    "repo_url": "https://github.com/Michael-A-Kuykendall/shimmy",
+    "release_url": "https://github.com/Michael-A-Kuykendall/shimmy/releases/tag/v2.7.0",
+    "topics": [
+      "api-server",
+      "command-line-tool",
+      "developer-tools",
+      "gguf",
+      "huggingface",
+      "huggingface-models",
+      "huggingface-transformers",
+      "inference-server",
+      "llama",
+      "llamacpp",
+      "llm-inference",
+      "local-ai",
+      "machine-learning",
+      "ollama-api",
+      "openai-compatible",
+      "rust",
+      "rust-crate",
+      "transformers",
+      "webgpu",
+      "webgpu-shaders"
+    ],
+    "category": "Developer",
+    "score": 81.841,
+    "trends": [],
+    "selected_date": "2027-01-01",
+    "discovery_source": "GitHub",
+    "default_branch": "main",
+    "logo_url": "https://raw.githubusercontent.com/Michael-A-Kuykendall/shimmy/main/assets/shimmy-logo.png",
+    "copy": {
+      "en": {
+        "title": "shimmy Download & Desktop Guide | NEXDO",
+        "meta_description": "Download shimmy for local GGUF inference and OpenAI-compatible server tasks on Windows. Review installation steps, requirements, and system limits.",
+        "keyword": "shimmy download",
+        "summary": "Shimmy is a pure-Rust WebGPU inference engine and local GGUF server providing an OpenAI-compatible API interface. It runs locally as a single binary without requiring Python or llama.cpp. Version 2.7.1 includes updates for Airframe and chat rendering fixes.",
+        "benefits": "Provides an OpenAI-compatible local server interface using a single binary executable. Operates natively with GGUF model files across supported GPU configurations.",
+        "install": "Download the official shimmy-windows-x86_64.exe binary directly from the verified GitHub repository releases page. Alternatively, install the versioned crate using a working Rust toolchain with cargo install shimmy --version 2.7.1 --locked.",
+        "limitations": "Tool calling is not implemented, and unsupported response formats return HTTP 400. Certain GPU backends or untested models may experience prompt processing constraints or open stability issues."
+      },
+      "fr": {
+        "title": "shimmy Téléchargement et Guide Bureau | NEXDO",
+        "meta_description": "Téléchargez shimmy pour l'inférence GGUF locale et le serveur compatible OpenAI sur Windows. Consultez les étapes d'installation et les limites.",
+        "keyword": "télécharger shimmy",
+        "summary": "Shimmy est un moteur d'inférence WebGPU en Rust pur et un serveur GGUF local doté d'une API compatible OpenAI. Il s'exécute localement sous forme de binaire unique sans nécessiter Python ni llama.cpp. La version 2.7.1 intègre des correctifs de rendu de chat et des composants mis à jour.",
+        "benefits": "Fournit une interface de serveur local compatible OpenAI via un exécutable binaire unique. Fonctionne nativement avec les fichiers de modèles GGUF sur les configurations matérielles prises en charge.",
+        "install": "Téléchargez le binaire officiel shimmy-windows-x86_64.exe directement depuis la page des versions du dépôt GitHub vérifié. Vous pouvez également installer le crate versionné via une chaîne d'outils Rust active avec cargo install shimmy --version 2.7.1 --locked.",
+        "limitations": "L'appel d'outils n'est pas implémenté et les formats de réponse non pris en charge renvoient une erreur HTTP 400. Certains backends GPU et modèles non testés présentent des contraintes connues ou des problèmes ouverts."
+      },
+      "ar": {
+        "title": "shimmy تنزيل ودليل سطح المكتب | NEXDO",
+        "meta_description": "قم بتنزيل shimmy لتشغيل استدلال GGUF محلياً وخادم متوافق مع OpenAI على نظام التشغيل Windows. مراجعة خطوات التثبيت والقيود.",
+        "keyword": "تنزيل shimmy",
+        "summary": "Shimmy هو محرك استدلال WebGPU مكتوب بلغة Rust النقية وخادم GGUF محلي يوفر واجهة برمجة تطبيقات متوافقة مع OpenAI. يعمل محلياً كملف ثنائي واحد دون الحاجة إلى Python أو llama.cpp. يتضمن الإصدار 2.7.1 تحديثات محرك Airframe وإصلاحات عرض المحادثة.",
+        "benefits": "يوفر واجهة خادم محلي متوافقة مع OpenAI باستخدام ملف ثنائي واحد قابل للتنفيذ. يعمل بشكل أصلي مع ملفات نماذج GGUF عبر تكوينات معالجات الرسومات المدعومة.",
+        "install": "قم بتنزيل الملف الثنائي الرسمي shimmy-windows-x86_64.exe مباشرة من صفحة الإصدارات في مستودع GitHub التحقق منه. بدلاً من ذلك، قم بتثبيت الحزمة الإصدارية باستخدام سلسلة أدوات Rust نشطة عبر الأمر cargo install shimmy --version 2.7.1 --locked.",
+        "limitations": "استدعاء الأدوات غير مطبق، وتُرجِع تنسيقات الاستجابة غير المدعومة رمز الخطأ HTTP 400. قد تواجه بعض الأنظمة الخلفية لمعالجات الرسومات أو النماذج غير المختبرة قيود معالجة أو مشكلات استقرار مفتوحة."
+      }
+    }
   }
 ]
