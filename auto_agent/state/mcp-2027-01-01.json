@@ -21,7 +21,30 @@
       "discovered_at": "2027-01-01",
       "kind": "mcp",
       "stars": 11664,
-      "score": 4.066884743129771
+      "score": 4.066884743129771,
+      "copy": {
+        "en": {
+          "title": "niubigeo",
+          "meta_description": "Explore niubigeo, an open-source GEO monitoring and AI visibility tool for auditing LLM rankings, citation gaps, and B2B lead generation.",
+          "summary": "niubigeo is an open-source tool designed for GEO monitoring and AI visibility across various large language models. It provides developers with CLI, SDK, and MCP integration options to audit model citations and rankings.",
+          "why": "It enables users to track how specific brands or topics appear within AI-generated responses from platforms like ChatGPT and Claude. The tool facilitates data-driven analysis of citation gaps and potential B2B lead opportunities.",
+          "caution": "As an open-source project hosted on GitHub, users must manage their own local installation and dependencies; ensure you review the repository's documentation for specific system requirements and API usage policies."
+        },
+        "fr": {
+          "title": "niubigeo",
+          "meta_description": "Découvrez niubigeo, un outil open-source de monitoring GEO et de visibilité IA pour auditer les classements et les citations des modèles LLM.",
+          "summary": "niubigeo est un outil open-source conçu pour le monitoring GEO et la visibilité de l'IA sur divers modèles de langage. Il offre aux développeurs des options d'intégration via CLI, SDK et MCP pour auditer les citations et les classements des modèles.",
+          "why": "Il permet aux utilisateurs de suivre la manière dont des marques ou des sujets apparaissent dans les réponses générées par des IA comme ChatGPT ou Claude. L'outil facilite l'analyse des lacunes de citation et l'identification d'opportunités commerciales B2B.",
+          "caution": "En tant que projet open-source hébergé sur GitHub, les utilisateurs doivent gérer leur propre installation locale et leurs dépendances ; veuillez consulter la documentation du dépôt pour les exigences système et les politiques d'utilisation des API."
+        },
+        "ar": {
+          "title": "niubigeo",
+          "meta_description": "استكشف niubigeo، أداة مفتوحة المصدر لمراقبة تحسين محركات البحث بالذكاء الاصطناعي وتدقيق ترتيب النتائج وفجوات الاستشهاد في النماذج اللغوية.",
+          "summary": "niubigeo هي أداة مفتوحة المصدر مصممة لمراقبة تحسين محركات البحث (GEO) وتعزيز ظهور العلامات التجارية عبر نماذج الذكاء الاصطناعي. توفر الأداة للمطورين واجهات سطر أوامر ومكتبات برمجية وتكاملات MCP لتدقيق مخرجات النماذج.",
+          "why": "تساعد الأداة المستخدمين على تتبع كيفية ظهور العلامات التجارية أو المواضيع في استجابات نماذج مثل ChatGPT وClaude. كما تسهل تحليل فجوات الاستشهاد وتحديد فرص توليد العملاء المحتملين في قطاع الأعمال.",
+          "caution": "بما أن المشروع مفتوح المصدر ومستضاف على GitHub، يجب على المستخدمين إدارة التثبيت المحلي والاعتمادات بأنفسهم؛ يرجى مراجعة وثائق المستودع لمعرفة متطلبات النظام وسياسات استخدام واجهات برمجة التطبيقات."
+        }
+      }
     },
     {
       "id": "github-1159234860",
@@ -42,7 +65,30 @@
       "discovered_at": "2027-01-01",
       "kind": "mcp",
       "stars": 8781,
-      "score": 3.943593432768369
+      "score": 3.943593432768369,
+      "copy": {
+        "en": {
+          "title": "engram",
+          "meta_description": "A persistent memory system for AI coding agents featuring an MCP server, CLI, and TUI, built with SQLite and FTS5 for local data management.",
+          "summary": "engram is an agent-agnostic memory system designed to provide persistent storage for AI coding agents. It utilizes SQLite and FTS5 to manage data through a dedicated MCP server, CLI, and TUI.",
+          "why": "It offers a structured way to maintain context for coding agents across sessions using standard database technologies. The inclusion of an HTTP API and TUI provides flexible interaction methods for developers.",
+          "caution": "As this is a technical developer tool, ensure your environment meets the specific dependencies for Go binaries and SQLite; verify all permissions before integrating with your local development workflow."
+        },
+        "fr": {
+          "title": "engram",
+          "meta_description": "Système de mémoire persistante pour agents de codage IA, incluant un serveur MCP, une CLI et une TUI basés sur SQLite et FTS5.",
+          "summary": "engram est un système de mémoire agnostique conçu pour assurer le stockage persistant des agents de codage IA. Il s'appuie sur SQLite et FTS5 pour gérer les données via un serveur MCP, une interface en ligne de commande et une TUI.",
+          "why": "Il propose une méthode structurée pour conserver le contexte des agents de codage entre les sessions grâce à des technologies de base de données éprouvées. L'API HTTP et la TUI offrent des options d'interaction flexibles pour les développeurs.",
+          "caution": "En tant qu'outil technique, assurez-vous que votre environnement répond aux dépendances nécessaires pour les binaires Go et SQLite ; vérifiez les autorisations avant toute intégration dans votre flux de travail."
+        },
+        "ar": {
+          "title": "engram",
+          "meta_description": "نظام ذاكرة مستمر لوكلاء برمجة الذكاء الاصطناعي، يتضمن خادم MCP وواجهة سطر أوامر وواجهة نصية تعتمد على SQLite وFTS5.",
+          "summary": "يعد engram نظام ذاكرة مستقلاً مصمماً لتوفير تخزين دائم لوكلاء البرمجة المعتمدين على الذكاء الاصطناعي. يستخدم النظام تقنيات SQLite وFTS5 لإدارة البيانات عبر خادم MCP وواجهة سطر أوامر وواجهة نصية.",
+          "why": "يوفر النظام طريقة منظمة للحفاظ على سياق وكلاء البرمجة عبر الجلسات باستخدام تقنيات قواعد بيانات قياسية. كما توفر واجهة برمجة تطبيقات HTTP وواجهة TUI خيارات تفاعل مرنة للمطورين.",
+          "caution": "بما أن هذه الأداة مخصصة للمطورين، تأكد من توافق بيئة العمل مع متطلبات تشغيل ملفات Go وSQLite، وراجع صلاحيات الوصول قبل دمجها في سير عمل التطوير الخاص بك."
+        }
+      }
     },
     {
       "id": "github-1360778208",
@@ -63,7 +109,30 @@
       "discovered_at": "2027-01-01",
       "kind": "mcp",
       "stars": 7277,
-      "score": 3.8620120512502165
+      "score": 3.8620120512502165,
+      "copy": {
+        "en": {
+          "title": "awesome-remote-mcp-servers",
+          "meta_description": "Explore a curated list of remote Model Context Protocol (MCP) server implementations and resources hosted on GitHub.",
+          "summary": "This repository provides a structured collection of remote Model Context Protocol (MCP) servers. It serves as a reference for developers looking to integrate various remote services into their MCP-compatible environments.",
+          "why": "It offers a centralized directory of community-maintained remote MCP server configurations. The list helps developers identify available integration options for their specific infrastructure needs.",
+          "caution": "This is a technical repository requiring manual configuration and environment setup; ensure you review the code for security implications before connecting to remote servers."
+        },
+        "fr": {
+          "title": "awesome-remote-mcp-servers",
+          "meta_description": "Découvrez une liste organisée d'implémentations et de ressources pour les serveurs MCP (Model Context Protocol) distants sur GitHub.",
+          "summary": "Ce répertoire propose une collection structurée de serveurs distants utilisant le protocole MCP. Il sert de référence pour les développeurs souhaitant intégrer divers services distants dans leurs environnements compatibles.",
+          "why": "Il offre un répertoire centralisé de configurations de serveurs MCP distants maintenues par la communauté. Cette liste aide les développeurs à identifier les options d'intégration disponibles pour leurs besoins techniques.",
+          "caution": "Il s'agit d'un répertoire technique nécessitant une configuration manuelle ; examinez attentivement le code pour les implications de sécurité avant toute connexion à des serveurs distants."
+        },
+        "ar": {
+          "title": "awesome-remote-mcp-servers",
+          "meta_description": "استكشف قائمة منظمة من خوادم بروتوكول سياق النموذج (MCP) البعيدة والموارد المتاحة على منصة GitHub.",
+          "summary": "يوفر هذا المستودع مجموعة منظمة من خوادم بروتوكول سياق النموذج (MCP) البعيدة. يعمل هذا المورد كمرجع للمطورين الذين يتطلعون إلى دمج خدمات بعيدة متنوعة في بيئاتهم المتوافقة مع MCP.",
+          "why": "يوفر دليلاً مركزياً لتكوينات خوادم MCP البعيدة التي يديرها المجتمع. تساعد هذه القائمة المطورين في تحديد خيارات التكامل المتاحة لتلبية متطلبات البنية التحتية الخاصة بهم.",
+          "caution": "هذا مستودع تقني يتطلب إعداداً يدوياً؛ تأكد من مراجعة التعليمات البرمجية بحثاً عن أي مخاطر أمنية قبل الاتصال بالخوادم البعيدة."
+        }
+      }
     },
     {
       "id": "github-953089294",
@@ -126,7 +195,30 @@
       "discovered_at": "2027-01-01",
       "kind": "mcp",
       "stars": 1172,
-      "score": 3.0692980121155293
+      "score": 3.0692980121155293,
+      "copy": {
+        "en": {
+          "title": "okou",
+          "meta_description": "Explore okou, an MCP-based interface designed to connect AI agents like Claude Code and Codex to local machine environments with E2E encryption.",
+          "summary": "okou is an open-source project focused on the Model Context Protocol (MCP) to facilitate connections between AI agents and local computing resources. It provides a framework for integrating tools like Claude Code and Codex with your own hardware.",
+          "why": "It enables users to bridge AI agents with local machine environments through E2E encryption. The project aims to streamline the integration of various MCP-compliant tools and cloud-based computing resources.",
+          "caution": "As a technical GitHub-based project, okou requires manual setup and configuration; ensure you review the repository documentation for system compatibility and security implications before deployment."
+        },
+        "fr": {
+          "title": "okou",
+          "meta_description": "Découvrez okou, une interface basée sur MCP pour connecter des agents IA comme Claude Code et Codex à vos environnements locaux avec chiffrement E2E.",
+          "summary": "okou est un projet open-source utilisant le protocole MCP pour faciliter la connexion entre les agents IA et les ressources informatiques locales. Il offre un cadre pour intégrer des outils tels que Claude Code et Codex à votre propre matériel.",
+          "why": "Il permet aux utilisateurs de relier des agents IA à des environnements locaux via un chiffrement de bout en bout. Le projet vise à simplifier l'intégration de divers outils conformes au protocole MCP et de ressources de calcul cloud.",
+          "caution": "En tant que projet technique hébergé sur GitHub, okou nécessite une installation manuelle ; veuillez consulter la documentation du dépôt pour vérifier la compatibilité système et les aspects de sécurité avant toute utilisation."
+        },
+        "ar": {
+          "title": "okou",
+          "meta_description": "اكتشف okou، واجهة تعتمد على بروتوكول MCP لربط وكلاء الذكاء الاصطناعي مثل Claude Code ببيئات التشغيل المحلية مع تشفير من طرف إلى طرف.",
+          "summary": "يعتبر okou مشروعاً مفتوح المصدر يركز على بروتوكول سياق النموذج (MCP) لتسهيل الربط بين وكلاء الذكاء الاصطناعي وموارد الحوسبة المحلية. يوفر المشروع إطار عمل لدمج أدوات مثل Claude Code وCodex مع أجهزتك الخاصة.",
+          "why": "يسمح للمستخدمين بربط وكلاء الذكاء الاصطناعي ببيئات التشغيل المحلية باستخدام تشفير من طرف إلى طرف. يهدف المشروع إلى تبسيط دمج الأدوات المتوافقة مع بروتوكول MCP وموارد الحوسبة السحابية.",
+          "caution": "باعتباره مشروعاً تقنياً متاحاً عبر GitHub، يتطلب okou إعداداً يدوياً؛ تأكد من مراجعة وثائق المستودع للتحقق من توافق النظام والاعتبارات الأمنية قبل البدء في الاستخدام."
+        }
+      }
     },
     {
       "id": "github-1094047925",
@@ -147,7 +239,30 @@
       "discovered_at": "2027-01-01",
       "kind": "mcp",
       "stars": 768,
-      "score": 2.885926339801431
+      "score": 2.885926339801431,
+      "copy": {
+        "en": {
+          "title": "TapCanvas",
+          "meta_description": "Explore TapCanvas, an infinite node-based canvas designed for integration with Claude MCP, Codex, and Cursor for multimodal AI workflows.",
+          "summary": "TapCanvas is an infinite, node-based canvas interface designed to facilitate AI-driven multimodal workflows. It provides a workspace that can be controlled via Claude MCP, Codex, or Cursor environments.",
+          "why": "It offers a structured visual environment for managing complex AI-generated content like film and anime projects. The integration with MCP allows for direct interaction between the canvas and supported AI agents.",
+          "caution": "As this is a GitHub-hosted project, users must manage their own local environment setup and dependencies. Ensure you review the repository's security documentation before connecting local agents to the canvas."
+        },
+        "fr": {
+          "title": "TapCanvas",
+          "meta_description": "Découvrez TapCanvas, un canevas infini basé sur des nœuds, conçu pour s'intégrer aux flux de travail IA via Claude MCP, Codex et Cursor.",
+          "summary": "TapCanvas est une interface de canevas infini conçue pour faciliter les flux de travail multimodaux pilotés par l'IA. Elle offre un espace de travail contrôlable via les environnements Claude MCP, Codex ou Cursor.",
+          "why": "Cet outil propose un environnement visuel structuré pour gérer des projets complexes comme la création de films ou d'animations. L'intégration MCP permet une interaction directe entre le canevas et les agents IA compatibles.",
+          "caution": "S'agissant d'un projet hébergé sur GitHub, les utilisateurs doivent gérer eux-mêmes l'installation et les dépendances. Examinez la documentation de sécurité avant de connecter des agents locaux au canevas."
+        },
+        "ar": {
+          "title": "TapCanvas",
+          "meta_description": "اكتشف TapCanvas، لوحة رسم لانهائية تعتمد على العقد ومصممة للتكامل مع سير عمل الذكاء الاصطناعي عبر Claude MCP وCodex وCursor.",
+          "summary": "TapCanvas هي واجهة لوحة رسم لانهائية مصممة لتسهيل سير العمل متعدد الوسائط المعتمد على الذكاء الاصطناعي. توفر مساحة عمل يمكن التحكم فيها عبر بيئات Claude MCP أو Codex أو Cursor.",
+          "why": "توفر الأداة بيئة مرئية منظمة لإدارة المشاريع المعقدة مثل إنتاج الأفلام والرسوم المتحركة. يتيح التكامل مع MCP تفاعلاً مباشراً بين لوحة الرسم ووكلاء الذكاء الاصطناعي المدعومين.",
+          "caution": "بما أن هذا المشروع مستضاف على GitHub، يجب على المستخدمين إدارة إعدادات البيئة والتبعيات بأنفسهم. يرجى مراجعة وثائق الأمان الخاصة بالمستودع قبل ربط الوكلاء المحليين بلوحة الرسم."
+        }
+      }
     },
     {
       "id": "github-1189030777",
@@ -168,7 +283,30 @@
       "discovered_at": "2027-01-01",
       "kind": "mcp",
       "stars": 572,
-      "score": 2.75815462196739
+      "score": 2.75815462196739,
+      "copy": {
+        "en": {
+          "title": "pi-lens",
+          "meta_description": "Explore pi-lens, an MCP-compatible tool providing real-time code feedback for AI coding agents through language servers and structural analysis.",
+          "summary": "pi-lens is a utility designed to provide real-time code feedback for AI coding agents. It integrates with language servers, linters, and formatters to assist in structural code analysis.",
+          "why": "It supports the Model Context Protocol (MCP) to enhance the capabilities of AI coding assistants. The tool facilitates better code quality by incorporating automated testing and formatting feedback directly into the agent's workflow.",
+          "caution": "As this is a technical developer tool hosted on GitHub, users must manually configure the environment and dependencies to ensure compatibility with their specific MCP client."
+        },
+        "fr": {
+          "title": "pi-lens",
+          "meta_description": "Découvrez pi-lens, un outil compatible MCP offrant un retour de code en temps réel pour les agents de programmation IA via des serveurs de langage.",
+          "summary": "pi-lens est un utilitaire conçu pour fournir des retours de code en temps réel aux agents de programmation basés sur l'IA. Il s'intègre aux serveurs de langage, aux linters et aux formateurs pour faciliter l'analyse structurelle du code.",
+          "why": "Il prend en charge le protocole MCP (Model Context Protocol) pour améliorer les capacités des assistants de codage IA. L'outil favorise une meilleure qualité de code en intégrant des tests automatisés et des retours de formatage directement dans le flux de travail de l'agent.",
+          "caution": "S'agissant d'un outil technique hébergé sur GitHub, les utilisateurs doivent configurer manuellement l'environnement et les dépendances pour assurer la compatibilité avec leur client MCP."
+        },
+        "ar": {
+          "title": "pi-lens",
+          "meta_description": "اكتشف pi-lens، أداة متوافقة مع بروتوكول MCP توفر ملاحظات برمجية فورية لوكلاء الذكاء الاصطناعي عبر خوادم اللغة والتحليل الهيكلي.",
+          "summary": "تعد pi-lens أداة مصممة لتقديم ملاحظات برمجية فورية لوكلاء البرمجة المعتمدين على الذكاء الاصطناعي. تتكامل الأداة مع خوادم اللغة وأدوات التنسيق والتحليل للمساعدة في فحص هيكلية الكود.",
+          "why": "تدعم الأداة بروتوكول سياق النموذج (MCP) لتعزيز قدرات مساعدي البرمجة بالذكاء الاصطناعي. تساعد في تحسين جودة الكود من خلال دمج الاختبارات الآلية وتنسيق الملاحظات مباشرة في سير عمل الوكيل.",
+          "caution": "بما أن هذه الأداة تقنية ومستضافة على GitHub، يجب على المستخدمين إعداد البيئة والتبعيات يدوياً لضمان التوافق مع عميل MCP الخاص بهم."
+        }
+      }
     },
     {
       "id": "github-1502924525",
@@ -189,7 +327,30 @@
       "discovered_at": "2027-01-01",
       "kind": "mcp",
       "stars": 365,
-      "score": 2.5634810853944106
+      "score": 2.5634810853944106,
+      "copy": {
+        "en": {
+          "title": "Sculta-rattle",
+          "meta_description": "Explore Sculta-rattle, an open-source 3D modeling engine utilizing Rattle and MCP for parametric part design and mechanical assembly analysis.",
+          "summary": "Sculta-rattle is an open-source 3D modeling engine developed to integrate with Rattle. It leverages Model Context Protocol (MCP) to assist in designing parametric parts and verifying mechanical assemblies.",
+          "why": "The tool enables AI assistants to perform complex tasks such as editing 3D models and checking for interference within mechanical designs. It provides a structured approach to parametric modeling through the MCP framework.",
+          "caution": "As an open-source project hosted on GitHub, users must verify system requirements and dependencies for local setup, as this is not a standalone mobile application."
+        },
+        "fr": {
+          "title": "Sculta-rattle",
+          "meta_description": "Découvrez Sculta-rattle, un moteur de modélisation 3D open-source utilisant Rattle et MCP pour la conception de pièces paramétriques et l'analyse d'assemblages.",
+          "summary": "Sculta-rattle est un moteur de modélisation 3D open-source conçu pour s'intégrer avec Rattle. Il utilise le protocole MCP pour aider à la conception de pièces paramétriques et à la vérification d'assemblages mécaniques.",
+          "why": "L'outil permet aux assistants IA d'effectuer des tâches complexes comme l'édition de modèles 3D et la détection d'interférences dans les conceptions mécaniques. Il offre une approche structurée de la modélisation paramétrique via le cadre MCP.",
+          "caution": "En tant que projet open-source hébergé sur GitHub, les utilisateurs doivent vérifier les prérequis système et les dépendances pour l'installation locale, car il ne s'agit pas d'une application mobile autonome."
+        },
+        "ar": {
+          "title": "Sculta-rattle",
+          "meta_description": "اكتشف Sculta-rattle، محرك نمذجة ثلاثي الأبعاد مفتوح المصدر يستخدم Rattle و MCP لتصميم الأجزاء البارامترية وتحليل التجميعات الميكانيكية.",
+          "summary": "Sculta-rattle هو محرك نمذجة ثلاثي الأبعاد مفتوح المصدر تم تطويره للتكامل مع Rattle. يستخدم بروتوكول سياق النموذج (MCP) للمساعدة في تصميم الأجزاء البارامترية والتحقق من التجميعات الميكانيكية.",
+          "why": "تمكن هذه الأداة مساعدي الذكاء الاصطناعي من تنفيذ مهام معقدة مثل تعديل النماذج ثلاثية الأبعاد والتحقق من التداخل في التصاميم الميكانيكية. يوفر نهجاً منظماً للنمذجة البارامترية من خلال إطار عمل MCP.",
+          "caution": "باعتباره مشروعاً مفتوح المصدر مستضافاً على GitHub، يجب على المستخدمين التحقق من متطلبات النظام والتبعيات للإعداد المحلي، حيث أنه ليس تطبيقاً محمولاً مستقلاً."
+        }
+      }
     },
     {
       "id": "github-1454683888",
@@ -210,7 +371,30 @@
       "discovered_at": "2027-01-01",
       "kind": "mcp",
       "stars": 346,
-      "score": 2.5403294747908736
+      "score": 2.5403294747908736,
+      "copy": {
+        "en": {
+          "title": "damail",
+          "meta_description": "A self-hosted mail hub by gopkg-dev designed to integrate mailboxes with AI agents via MCP and REST API protocols.",
+          "summary": "damail is a self-hosted mail server solution that centralizes multiple mailboxes under your own infrastructure. It is specifically engineered to interface with AI agents using the Model Context Protocol (MCP) and REST API.",
+          "why": "It provides a private, self-managed environment for handling email data. The integration with MCP allows for programmatic access to mail content for automated AI workflows.",
+          "caution": "This is a technical server-side project requiring manual deployment and infrastructure management; ensure you understand the security implications of hosting your own mail server."
+        },
+        "fr": {
+          "title": "damail",
+          "meta_description": "Un hub de messagerie auto-hébergé par gopkg-dev pour intégrer vos boîtes mail aux agents IA via MCP et API REST.",
+          "summary": "damail est une solution de serveur de messagerie auto-hébergé permettant de centraliser plusieurs boîtes mail sur votre propre infrastructure. Il est conçu pour faciliter l'interaction avec des agents IA via le protocole MCP et une API REST.",
+          "why": "Il offre un environnement privé et contrôlé pour la gestion de vos données de messagerie. L'intégration MCP permet un accès automatisé au contenu des courriels pour des flux de travail basés sur l'IA.",
+          "caution": "Il s'agit d'un projet technique nécessitant un déploiement manuel et une gestion d'infrastructure ; assurez-vous de maîtriser les risques liés à l'auto-hébergement d'un serveur mail."
+        },
+        "ar": {
+          "title": "damail",
+          "meta_description": "مركز بريد إلكتروني ذاتي الاستضافة من gopkg-dev لربط صناديق البريد بوكلاء الذكاء الاصطناعي عبر بروتوكول MCP وواجهة برمجة التطبيقات.",
+          "summary": "يعتبر damail حلاً لخادم بريد إلكتروني ذاتي الاستضافة يتيح تجميع صناديق البريد الخاصة بك على خادمك الخاص. تم تصميم الأداة لتتكامل مع وكلاء الذكاء الاصطناعي باستخدام بروتوكول سياق النموذج (MCP) وواجهة برمجة تطبيقات REST.",
+          "why": "يوفر بيئة خاصة ومدارة ذاتياً للتحكم في بيانات البريد الإلكتروني. يتيح التكامل مع MCP إمكانية الوصول البرمجي إلى محتوى الرسائل لدعم سير عمل الذكاء الاصطناعي.",
+          "caution": "هذا المشروع تقني ويتطلب نشراً يدوياً وإدارة للبنية التحتية؛ تأكد من فهمك للمتطلبات الأمنية المتعلقة باستضافة خادم البريد الإلكتروني الخاص بك."
+        }
+      }
     },
     {
       "id": "github-1051796718",
@@ -231,7 +415,30 @@
       "discovered_at": "2027-01-01",
       "kind": "mcp",
       "stars": 228,
-      "score": 2.359835482339888
+      "score": 2.359835482339888,
+      "copy": {
+        "en": {
+          "title": "ETOS-LLM-Studio",
+          "meta_description": "Explore ETOS-LLM-Studio, a Swift-based client for iOS and Apple Watch designed to interface with local GGUF models and external LLM APIs.",
+          "summary": "ETOS-LLM-Studio is a native application for iOS and Apple Watch that facilitates interactions with local GGUF models using llama.cpp. It also provides connectivity options for external services like OpenAI, Claude, and Gemini.",
+          "why": "The software supports local Retrieval-Augmented Generation (RAG) and Model Context Protocol (MCP) tools for structured data interaction. It is built with Swift and includes integration for Siri Shortcuts and cross-device synchronization.",
+          "caution": "Users should verify hardware compatibility for local model execution, as performance depends on device memory. Be aware that external API usage may incur costs and require specific permissions for network access."
+        },
+        "fr": {
+          "title": "ETOS-LLM-Studio",
+          "meta_description": "Découvrez ETOS-LLM-Studio, un client Swift pour iOS et Apple Watch permettant d'utiliser des modèles GGUF locaux et des API LLM externes.",
+          "summary": "ETOS-LLM-Studio est une application native pour iOS et Apple Watch conçue pour exécuter des modèles GGUF locaux via llama.cpp. Elle permet également de se connecter à des services tiers tels qu'OpenAI, Claude et Gemini.",
+          "why": "L'outil prend en charge la génération augmentée par récupération (RAG) locale et le protocole MCP pour interagir avec des données structurées. Il est développé en Swift et propose des raccourcis Siri ainsi qu'une synchronisation multi-appareils.",
+          "caution": "Veuillez vérifier la compatibilité matérielle pour l'exécution locale, car les performances dépendent de la mémoire de l'appareil. L'utilisation d'API externes peut entraîner des frais et nécessite des autorisations réseau."
+        },
+        "ar": {
+          "title": "ETOS-LLM-Studio",
+          "meta_description": "استكشف ETOS-LLM-Studio، وهو تطبيق لنظام iOS وApple Watch يتيح تشغيل نماذج GGUF محلياً والاتصال بواجهات برمجة تطبيقات LLM.",
+          "summary": "يعتبر ETOS-LLM-Studio تطبيقاً أصلياً لنظامي iOS وApple Watch يهدف إلى تشغيل نماذج GGUF محلياً باستخدام llama.cpp. كما يوفر خيارات للاتصال بخدمات خارجية مثل OpenAI وClaude وGemini.",
+          "why": "يدعم البرنامج تقنية التوليد المعزز بالاسترجاع (RAG) محلياً وبروتوكول سياق النموذج (MCP) للتفاعل مع البيانات المهيكلة. تم بناء التطبيق باستخدام لغة Swift ويتضمن تكاملاً مع اختصارات Siri ومزامنة عبر الأجهزة.",
+          "caution": "يجب التحقق من توافق الأجهزة لتشغيل النماذج محلياً، حيث يعتمد الأداء على ذاكرة الجهاز. قد يؤدي استخدام واجهات برمجة التطبيقات الخارجية إلى تكاليف إضافية ويتطلب أذونات للوصول إلى الشبكة."
+        }
+      }
     },
     {
       "id": "github-979447494",
@@ -252,7 +459,30 @@
       "discovered_at": "2027-01-01",
       "kind": "mcp",
       "stars": 213,
-      "score": 2.330413773349191
+      "score": 2.330413773349191,
+      "copy": {
+        "en": {
+          "title": "gis-mcp",
+          "meta_description": "An open-source Model Context Protocol server designed to integrate GIS operations and geospatial data processing with Large Language Models.",
+          "summary": "gis-mcp is a technical implementation that facilitates communication between LLMs and Geographic Information System libraries. It allows AI assistants to execute specific geospatial transformations and data operations.",
+          "why": "This tool provides a structured interface for connecting AI models to specialized GIS functions. It is intended for developers looking to extend LLM capabilities into the domain of spatial data analysis.",
+          "caution": "As a technical MCP server, this project requires manual configuration and environment setup; users should review the repository for specific system dependencies and security implications before deployment."
+        },
+        "fr": {
+          "title": "gis-mcp",
+          "meta_description": "Un serveur Model Context Protocol open-source pour intégrer les opérations SIG et le traitement de données géospatiales aux modèles de langage.",
+          "summary": "gis-mcp est une implémentation technique qui facilite la communication entre les LLM et les bibliothèques de systèmes d'information géographique. Il permet aux assistants IA d'exécuter des transformations géospatiales et des opérations sur les données.",
+          "why": "Cet outil fournit une interface structurée pour connecter des modèles d'IA à des fonctions SIG spécialisées. Il est destiné aux développeurs souhaitant étendre les capacités des LLM au domaine de l'analyse de données spatiales.",
+          "caution": "En tant que serveur MCP technique, ce projet nécessite une configuration manuelle ; veuillez consulter le dépôt pour connaître les dépendances système et les implications de sécurité avant toute installation."
+        },
+        "ar": {
+          "title": "gis-mcp",
+          "meta_description": "خادم بروتوكول سياق النموذج (MCP) مفتوح المصدر لربط نماذج اللغات الكبيرة بعمليات نظم المعلومات الجغرافية ومعالجة البيانات المكانية.",
+          "summary": "يعد gis-mcp تطبيقاً تقنياً يسهل التواصل بين نماذج اللغات الكبيرة ومكتبات نظم المعلومات الجغرافية. يتيح هذا الخادم لمساعدي الذكاء الاصطناعي تنفيذ عمليات التحويل الجغرافي ومعالجة البيانات المكانية.",
+          "why": "يوفر هذا المشروع واجهة منظمة لربط نماذج الذكاء الاصطناعي بوظائف نظم المعلومات الجغرافية المتخصصة. وهو موجه للمطورين الذين يسعون لتوسيع قدرات نماذج اللغات في مجال تحليل البيانات المكانية.",
+          "caution": "باعتباره خادم MCP تقني، يتطلب هذا المشروع إعداداً يدوياً؛ يرجى مراجعة المستودع للتعرف على متطلبات النظام والاعتبارات الأمنية قبل البدء في الاستخدام."
+        }
+      }
     },
     {
       "id": "github-1138989235",
@@ -843,7 +1073,21 @@
       "score": 1.662757831681574
     }
   ],
-  "published": [],
-  "failures": {},
+  "published": [
+    "github-1051796718",
+    "github-1094047925",
+    "github-1096175506",
+    "github-1159234860",
+    "github-1189030777",
+    "github-1356159928",
+    "github-1360778208",
+    "github-1454683888",
+    "github-1502924525",
+    "github-979447494"
+  ],
+  "failures": {
+    "github-953089294": "Thin or incorrect localized copy en",
+    "github-1489181077": "Thin or incorrect localized copy en"
+  },
   "source_note": "Multiple public catalogs; canonical publisher verification required; see SOURCE logs"
 }

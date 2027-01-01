@@ -13308,5 +13308,415 @@
     },
     "homepage": "https://termin-kalender.pro",
     "image_kind": "official_plugin_icon"
+  },
+  {
+    "id": "wp-fluent-security",
+    "slug": "fluent-security",
+    "name": "FluentAuth – Login Security, Two-Factor Authentication, Passkeys & Social Login",
+    "description": "Two-factor authentication, passkeys, social login, magic login, limit login attempts, file change scanning and audit logs for WordPress.",
+    "publisher": "WPManageNinja",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/fluent-security/",
+    "url": "https://wordpress.org/plugins/fluent-security/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/fluent-security/assets/icon.svg?rev=3698918",
+    "category": "WordPress plugin",
+    "discovered_at": "2027-01-01",
+    "kind": "wordpress-plugins",
+    "score": 10000,
+    "copy": {
+      "en": {
+        "title": "FluentAuth – Login Security, Two-Factor Authentication, Passkeys & Social Login",
+        "meta_description": "Secure your WordPress site with FluentAuth. Manage two-factor authentication, passkeys, social logins, and audit logs from one plugin.",
+        "summary": "FluentAuth is a security plugin designed for WordPress environments to manage user authentication methods. It provides tools for two-factor authentication, passkeys, and social login integration.",
+        "why": "The plugin centralizes login security features, including audit logs and file change scanning. It allows administrators to implement multiple authentication layers to verify user access.",
+        "caution": "Ensure your WordPress environment is compatible with these security protocols, and review all plugin permissions regarding user data and login attempts before activation."
+      },
+      "fr": {
+        "title": "FluentAuth – Login Security, Two-Factor Authentication, Passkeys & Social Login",
+        "meta_description": "Sécurisez votre site WordPress avec FluentAuth. Gérez l'authentification à deux facteurs, les passkeys, les connexions sociales et les journaux d'audit.",
+        "summary": "FluentAuth est une extension de sécurité pour WordPress destinée à la gestion des méthodes d'authentification des utilisateurs. Elle propose des outils pour l'authentification à deux facteurs, les passkeys et l'intégration de connexions sociales.",
+        "why": "Cette extension centralise les fonctionnalités de sécurité des connexions, incluant des journaux d'audit et l'analyse des modifications de fichiers. Elle permet aux administrateurs de mettre en place plusieurs couches d'authentification pour vérifier l'accès des utilisateurs.",
+        "caution": "Vérifiez la compatibilité de votre environnement WordPress avec ces protocoles de sécurité et examinez toutes les autorisations de l'extension concernant les données utilisateur et les tentatives de connexion avant l'activation."
+      },
+      "ar": {
+        "title": "FluentAuth – Login Security, Two-Factor Authentication, Passkeys & Social Login",
+        "meta_description": "قم بتأمين موقع ووردبريس الخاص بك باستخدام FluentAuth. إدارة المصادقة الثنائية، ومفاتيح المرور، وتسجيل الدخول الاجتماعي، وسجلات التدقيق.",
+        "summary": "FluentAuth هي إضافة أمان مخصصة لبيئات ووردبريس لإدارة طرق مصادقة المستخدمين. توفر الإضافة أدوات للمصادقة الثنائية، ومفاتيح المرور، وتكامل تسجيل الدخول عبر وسائل التواصل الاجتماعي.",
+        "why": "تعمل الإضافة على مركزية ميزات أمان تسجيل الدخول، بما في ذلك سجلات التدقيق وفحص تغييرات الملفات. تتيح للمسؤولين تنفيذ طبقات مصادقة متعددة للتحقق من وصول المستخدمين.",
+        "caution": "تأكد من توافق بيئة ووردبريس الخاصة بك مع بروتوكولات الأمان هذه، وراجع جميع أذونات الإضافة المتعلقة ببيانات المستخدم ومحاولات تسجيل الدخول قبل التفعيل."
+      }
+    }
+  },
+  {
+    "id": "wp-wpgraphql-smart-cache",
+    "slug": "wpgraphql-smart-cache",
+    "name": "WPGraphQL Smart Cache",
+    "description": "WPGraphQL Smart Cache is a WordPress plugin that provides fast, accurate API responses by intelligently caching and invalidating WPGraphQL queries.",
+    "publisher": "Jason Bahl",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/wpgraphql-smart-cache/",
+    "url": "https://wordpress.org/plugins/wpgraphql-smart-cache/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/wpgraphql-smart-cache/assets/icon-128x128.png?rev=3561149",
+    "category": "WordPress plugin",
+    "discovered_at": "2027-01-01",
+    "kind": "wordpress-plugins",
+    "score": 5000,
+    "copy": {
+      "en": {
+        "title": "WPGraphQL Smart Cache",
+        "meta_description": "Manage API performance with WPGraphQL Smart Cache for WordPress. Learn about this plugin's approach to intelligent query caching and invalidation.",
+        "summary": "WPGraphQL Smart Cache is a WordPress plugin designed to improve API response times. It focuses on the intelligent caching and invalidation of WPGraphQL queries.",
+        "why": "It helps developers maintain accurate data delivery by managing how GraphQL queries are stored and cleared. This tool is specifically built to integrate with the WPGraphQL ecosystem.",
+        "caution": "Ensure your server environment supports the necessary caching requirements, and review plugin permissions to avoid potential conflicts with existing database configurations."
+      },
+      "fr": {
+        "title": "WPGraphQL Smart Cache",
+        "meta_description": "Optimisez les performances API avec WPGraphQL Smart Cache pour WordPress. Découvrez cet outil de mise en cache intelligente pour vos requêtes GraphQL.",
+        "summary": "WPGraphQL Smart Cache est une extension WordPress conçue pour accélérer les réponses API. Elle gère intelligemment la mise en cache et l'invalidation des requêtes WPGraphQL.",
+        "why": "Cet outil aide les développeurs à maintenir une distribution de données précise en contrôlant le stockage des requêtes. Il est spécifiquement développé pour s'intégrer à l'écosystème WPGraphQL.",
+        "caution": "Vérifiez que votre environnement serveur répond aux exigences de mise en cache et examinez les autorisations de l'extension pour éviter tout conflit avec vos configurations de base de données."
+      },
+      "ar": {
+        "title": "WPGraphQL Smart Cache",
+        "meta_description": "تحسين أداء واجهة برمجة التطبيقات باستخدام إضافة WPGraphQL Smart Cache. تعرف على كيفية إدارة التخزين المؤقت الذكي لاستعلامات GraphQL.",
+        "summary": "تعد WPGraphQL Smart Cache إضافة ووردبريس مصممة لتحسين سرعة استجابة واجهة برمجة التطبيقات. تركز الإضافة على التخزين المؤقت الذكي لاستعلامات WPGraphQL وإلغاء صلاحيتها.",
+        "why": "تساعد هذه الأداة المطورين في الحفاظ على دقة البيانات من خلال إدارة كيفية تخزين الاستعلامات ومسحها. تم تصميم هذه الإضافة خصيصاً لتتوافق مع بيئة عمل WPGraphQL.",
+        "caution": "تأكد من أن بيئة الخادم لديك تدعم متطلبات التخزين المؤقت، وراجع أذونات الإضافة لتجنب أي تعارض محتمل مع إعدادات قاعدة البيانات الحالية لديك."
+      }
+    }
+  },
+  {
+    "id": "wp-m-chart",
+    "slug": "m-chart",
+    "name": "M Chart – Visualize data with Charts, Graphs, & Tables",
+    "description": "Manage data sets in a spreadsheet, display them as charts with the bundled Chart.js library, and embed them anywhere with a shortcode or block.",
+    "publisher": "Jamie Poitra",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/m-chart/",
+    "url": "https://wordpress.org/plugins/m-chart/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/m-chart/assets/icon.svg?rev=3592080",
+    "category": "WordPress plugin",
+    "discovered_at": "2027-01-01",
+    "kind": "wordpress-plugins",
+    "score": 3000,
+    "copy": {
+      "en": {
+        "title": "M Chart – Visualize data with Charts, Graphs, & Tables",
+        "meta_description": "Use M Chart to manage data sets and display interactive charts on your WordPress site using the Chart.js library via shortcodes or blocks.",
+        "summary": "M Chart is a WordPress plugin designed to help users manage data sets and render them as visual charts. It utilizes the Chart.js library to display graphs and tables directly within your site content.",
+        "why": "The plugin allows for data management within a spreadsheet-like interface. It provides a straightforward method to embed visualizations using standard WordPress shortcodes or blocks.",
+        "caution": "Ensure your theme is compatible with the Chart.js library implementation. Review the plugin's data handling practices to confirm they align with your site's privacy requirements."
+      },
+      "fr": {
+        "title": "M Chart – Visualize data with Charts, Graphs, & Tables",
+        "meta_description": "Utilisez M Chart pour gérer vos données et afficher des graphiques interactifs sur WordPress grâce à la bibliothèque Chart.js.",
+        "summary": "M Chart est une extension WordPress conçue pour gérer des ensembles de données et les afficher sous forme de graphiques. Elle utilise la bibliothèque Chart.js pour intégrer des visualisations directement dans vos pages.",
+        "why": "Cette extension offre une interface de type tableur pour organiser vos données. Elle permet d'insérer facilement des graphiques dans vos articles via des shortcodes ou des blocs WordPress.",
+        "caution": "Vérifiez la compatibilité de votre thème avec la bibliothèque Chart.js. Examinez les pratiques de gestion des données de l'extension pour assurer leur conformité avec vos besoins en confidentialité."
+      },
+      "ar": {
+        "title": "M Chart – Visualize data with Charts, Graphs, & Tables",
+        "meta_description": "استخدم إضافة M Chart لإدارة مجموعات البيانات وعرض الرسوم البيانية التفاعلية على موقع ووردبريس الخاص بك باستخدام مكتبة Chart.js.",
+        "summary": "تعد M Chart إضافة ووردبريس مصممة لمساعدة المستخدمين على إدارة مجموعات البيانات وعرضها كرسوم بيانية. تستخدم الإضافة مكتبة Chart.js لعرض الرسوم والجداول مباشرة داخل محتوى موقعك.",
+        "why": "توفر الإضافة واجهة تشبه جداول البيانات لإدارة المعلومات. كما تتيح طريقة مباشرة لتضمين الرسوم المرئية باستخدام الرموز المختصرة أو كتل ووردبريس القياسية.",
+        "caution": "تأكد من توافق قالب موقعك مع مكتبة Chart.js المستخدمة. راجع ممارسات معالجة البيانات الخاصة بالإضافة للتأكد من توافقها مع متطلبات الخصوصية الخاصة بموقعك."
+      }
+    }
+  },
+  {
+    "id": "wp-wc-blacklist-manager",
+    "slug": "wc-blacklist-manager",
+    "name": "Blacklist Manager – WooCommerce Anti-Fraud, Blacklist & Checkout Verification",
+    "description": "Block risky WooCommerce orders, spam signups, and form submissions with blacklist rules plus built-in checkout email verification.",
+    "publisher": "YoOhw Studio",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/wc-blacklist-manager/",
+    "url": "https://wordpress.org/plugins/wc-blacklist-manager/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/wc-blacklist-manager/assets/icon-128x128.png?rev=3516963",
+    "category": "WordPress plugin",
+    "discovered_at": "2027-01-01",
+    "kind": "wordpress-plugins",
+    "score": 2000,
+    "copy": {
+      "en": {
+        "title": "Blacklist Manager – WooCommerce Anti-Fraud, Blacklist & Checkout Verification",
+        "meta_description": "Manage WooCommerce security with Blacklist Manager. Filter spam signups, block risky orders, and verify checkout emails via WordPress.",
+        "summary": "Blacklist Manager is a WordPress plugin designed to help WooCommerce store owners filter incoming traffic and order submissions. It provides tools to establish blacklist rules and verify email addresses during the checkout process.",
+        "why": "The plugin assists in identifying potentially fraudulent orders and spam registrations before they are processed. It centralizes verification settings within the WordPress dashboard for easier administrative oversight.",
+        "caution": "Compatibility with other security or checkout-modifying plugins is not guaranteed; verify that your current WordPress environment supports these specific filtering functions and review all data collection permissions."
+      },
+      "fr": {
+        "title": "Blacklist Manager – WooCommerce Anti-Fraud, Blacklist & Checkout Verification",
+        "meta_description": "Sécurisez votre boutique WooCommerce avec Blacklist Manager. Filtrez les inscriptions spam, bloquez les commandes risquées et vérifiez les e-mails.",
+        "summary": "Blacklist Manager est une extension WordPress conçue pour aider les propriétaires de boutiques WooCommerce à filtrer le trafic entrant et les soumissions de commandes. Elle propose des outils pour établir des règles de liste noire et vérifier les adresses e-mail lors du paiement.",
+        "why": "Cette extension aide à identifier les commandes potentiellement frauduleuses et les inscriptions indésirables avant leur traitement. Elle centralise les paramètres de vérification dans le tableau de bord WordPress pour une gestion administrative simplifiée.",
+        "caution": "La compatibilité avec d'autres extensions de sécurité ou de modification du paiement n'est pas garantie ; vérifiez que votre environnement WordPress prend en charge ces fonctions de filtrage et examinez les autorisations requises."
+      },
+      "ar": {
+        "title": "Blacklist Manager – WooCommerce Anti-Fraud, Blacklist & Checkout Verification",
+        "meta_description": "قم بتأمين متجر WooCommerce الخاص بك باستخدام Blacklist Manager. تصفية التسجيلات المزعجة وحظر الطلبات المشبوهة والتحقق من البريد الإلكتروني.",
+        "summary": "Blacklist Manager هي إضافة ووردبريس مصممة لمساعدة أصحاب متاجر WooCommerce على تصفية حركة المرور الواردة وطلبات الشراء. توفر الإضافة أدوات لإنشاء قواعد القائمة السوداء والتحقق من عناوين البريد الإلكتروني أثناء عملية الدفع.",
+        "why": "تساعد الإضافة في تحديد الطلبات التي قد تكون احتيالية وعمليات التسجيل المزعجة قبل معالجتها. كما أنها تعمل على مركزية إعدادات التحقق داخل لوحة تحكم ووردبريس لتسهيل الإدارة.",
+        "caution": "لا يتم ضمان التوافق مع إضافات الأمان أو تعديلات الدفع الأخرى؛ تأكد من أن بيئة ووردبريس الخاصة بك تدعم وظائف التصفية هذه وراجع جميع أذونات الوصول المطلوبة."
+      }
+    }
+  },
+  {
+    "id": "wp-salon-booking-system",
+    "slug": "salon-booking-system",
+    "name": "Salon Booking System – Appointment Booking for Salons, Barbershops & Spas",
+    "description": "Appointment booking for salons, barbershops and spas. Unlimited staff, each with their own hours and services. Free, with AI setup.",
+    "publisher": "Dimitri Grassi",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/salon-booking-system/",
+    "url": "https://wordpress.org/plugins/salon-booking-system/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/salon-booking-system/assets/icon-128x128.png?rev=2652617",
+    "category": "WordPress plugin",
+    "discovered_at": "2027-01-01",
+    "kind": "wordpress-plugins",
+    "score": 2000,
+    "copy": {
+      "en": {
+        "title": "Salon Booking System – Appointment Booking for Salons, Barbershops & Spas",
+        "meta_description": "A WordPress plugin for managing salon and spa appointments. Features include staff scheduling and service management options for site administrators.",
+        "summary": "Salon Booking System is a WordPress plugin designed to facilitate appointment scheduling for service-based businesses like salons and spas. It allows administrators to manage multiple staff members, each with individual service offerings and availability.",
+        "why": "The plugin supports the configuration of unlimited staff profiles with distinct working hours. It provides a structured interface for clients to book services directly through a WordPress-powered website.",
+        "caution": "Ensure your WordPress environment meets the plugin's technical requirements, and review the permission settings for staff access and potential in-app upgrade prompts."
+      },
+      "fr": {
+        "title": "Salon Booking System – Appointment Booking for Salons, Barbershops & Spas",
+        "meta_description": "Un plugin WordPress pour gérer les rendez-vous en salon et spa. Inclut la gestion du personnel et des services pour les sites WordPress.",
+        "summary": "Salon Booking System est une extension WordPress conçue pour organiser la prise de rendez-vous dans les salons de coiffure, barbiers et spas. Elle permet aux administrateurs de configurer plusieurs membres du personnel avec leurs propres horaires et services.",
+        "why": "L'outil permet de gérer un nombre illimité d'employés tout en définissant des disponibilités individuelles. Il offre une interface centralisée pour intégrer un système de réservation directement sur un site web WordPress.",
+        "caution": "Vérifiez la compatibilité avec votre version de WordPress et examinez les autorisations d'accès ainsi que les éventuelles options payantes intégrées au plugin."
+      },
+      "ar": {
+        "title": "Salon Booking System – Appointment Booking for Salons, Barbershops & Spas",
+        "meta_description": "إضافة ووردبريس لإدارة حجوزات المواعيد في الصالونات والمنتجعات الصحية. تتيح تنظيم الموظفين والخدمات عبر موقعك.",
+        "summary": "يعد Salon Booking System إضافة ووردبريس مصممة لتسهيل جدولة المواعيد في صالونات الحلاقة والمنتجعات الصحية. تتيح الإضافة للمسؤولين إدارة عدد غير محدود من الموظفين مع تحديد ساعات عمل وخدمات خاصة بكل فرد.",
+        "why": "تدعم الإضافة إعداد ملفات تعريف متعددة للموظفين مع جداول زمنية مستقلة لكل منهم. توفر واجهة منظمة تتيح للعملاء حجز الخدمات مباشرة من خلال موقع الويب القائم على ووردبريس.",
+        "caution": "تأكد من توافق الإضافة مع إصدار ووردبريس الخاص بك، وراجع أذونات الوصول للموظفين، وانتبه إلى احتمالية وجود ميزات إضافية تتطلب ترقية مدفوعة داخل الإضافة."
+      }
+    }
+  },
+  {
+    "id": "wp-ai-share-summarize",
+    "slug": "ai-share-summarize",
+    "name": "SummarIA – AI Summaries & Share Buttons",
+    "description": "Inline AI summary on every post + one-click sharing to social networks and 11 AI assistants. Powered by the new WordPress 7.0 AI Connectors.",
+    "publisher": "Fernando Tellado",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/ai-share-summarize/",
+    "url": "https://wordpress.org/plugins/ai-share-summarize/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/ai-share-summarize/assets/icon-128x128.jpg?rev=3843589",
+    "category": "WordPress plugin",
+    "discovered_at": "2027-01-01",
+    "kind": "wordpress-plugins",
+    "score": 1000,
+    "copy": {
+      "en": {
+        "title": "SummarIA – AI Summaries & Share Buttons",
+        "meta_description": "SummarIA adds AI-generated post summaries and social sharing buttons to your WordPress site using the WordPress 7.0 AI Connectors framework.",
+        "summary": "SummarIA is a WordPress plugin designed to generate automated summaries for website posts. It integrates social sharing buttons alongside AI assistant connectivity for content distribution.",
+        "why": "The plugin utilizes the WordPress 7.0 AI Connectors framework to facilitate content processing. It provides a centralized interface for readers to share posts across multiple social platforms and AI tools.",
+        "caution": "Ensure your WordPress environment is updated to version 7.0 or higher to support the AI Connectors framework; verify if the plugin requires external API keys for AI processing."
+      },
+      "fr": {
+        "title": "SummarIA – AI Summaries & Share Buttons",
+        "meta_description": "SummarIA ajoute des résumés IA et des boutons de partage à vos articles WordPress via le framework WordPress 7.0 AI Connectors.",
+        "summary": "SummarIA est une extension WordPress conçue pour générer des résumés automatisés pour les articles de blog. Elle intègre des boutons de partage social ainsi qu'une connectivité avec divers assistants IA.",
+        "why": "L'extension utilise le framework WordPress 7.0 AI Connectors pour faciliter le traitement du contenu. Elle offre une interface centralisée permettant aux lecteurs de partager des publications sur plusieurs réseaux sociaux et outils IA.",
+        "caution": "Assurez-vous que votre environnement WordPress est mis à jour vers la version 7.0 ou supérieure pour prendre en charge le framework AI Connectors ; vérifiez si l'extension nécessite des clés API externes."
+      },
+      "ar": {
+        "title": "SummarIA – AI Summaries & Share Buttons",
+        "meta_description": "إضافة SummarIA توفر ملخصات ذكاء اصطناعي وأزرار مشاركة لموقع ووردبريس الخاص بك باستخدام إطار عمل WordPress 7.0 AI Connectors.",
+        "summary": "تعد SummarIA إضافة ووردبريس مصممة لإنشاء ملخصات آلية لمنشورات الموقع. توفر الإضافة أزرار مشاركة اجتماعية مع إمكانية الربط بمساعدين ذكاء اصطناعي مختلفين.",
+        "why": "تعتمد الإضافة على إطار عمل WordPress 7.0 AI Connectors لتسهيل معالجة المحتوى. توفر واجهة مركزية تتيح للقراء مشاركة المنشورات عبر منصات التواصل الاجتماعي وأدوات الذكاء الاصطناعي.",
+        "caution": "تأكد من تحديث بيئة ووردبريس الخاصة بك إلى الإصدار 7.0 أو أعلى لدعم إطار عمل AI Connectors؛ تحقق مما إذا كانت الإضافة تتطلب مفاتيح واجهة برمجة تطبيقات خارجية لمعالجة البيانات."
+      }
+    }
+  },
+  {
+    "id": "wp-wpschoolpress",
+    "slug": "wpschoolpress",
+    "name": "School Management System – WPSchoolPress",
+    "description": "Free school management plugin for WordPress: students, attendance, exams, marks, timetables and separate dashboards for teachers and parents.",
+    "publisher": "Ronik@UnlimitedWP",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/wpschoolpress/",
+    "url": "https://wordpress.org/plugins/wpschoolpress/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/wpschoolpress/assets/icon-128x128.png?rev=3906460",
+    "category": "WordPress plugin",
+    "discovered_at": "2027-01-01",
+    "kind": "wordpress-plugins",
+    "score": 1000,
+    "copy": {
+      "en": {
+        "title": "School Management System – WPSchoolPress",
+        "meta_description": "Explore the School Management System – WPSchoolPress WordPress plugin for handling student records, attendance, timetables, and user dashboards.",
+        "summary": "School Management System – WPSchoolPress is a WordPress plugin designed to help educational institutions manage administrative tasks. It provides tools for handling student records, attendance tracking, exams, marks, and timetables.",
+        "why": "It includes separate dashboards tailored for teachers and parents to improve communication. The platform helps centralize routine school administration data directly within a WordPress website.",
+        "caution": "Compatibility with your specific WordPress theme and other active plugins must be tested before deployment to avoid potential site conflicts."
+      },
+      "fr": {
+        "title": "School Management System – WPSchoolPress",
+        "meta_description": "Découvrez le plugin WordPress School Management System – WPSchoolPress pour gérer les dossiers étudiants, les présences et les emplois du temps.",
+        "summary": "School Management System – WPSchoolPress est un plugin WordPress conçu pour aider les établissements scolaires à gérer leurs tâches administratives. Il offre des outils pour le suivi des étudiants, des présences, des examens, des notes et des emplois du temps.",
+        "why": "Il intègre des tableaux de bord séparés pour les enseignants et les parents afin de faciliter le suivi. Cette solution centralise les données administratives scolaires directement sur un site WordPress.",
+        "caution": "La compatibilité avec votre thème WordPress et les autres extensions actives doit être vérifiée pour éviter tout conflit technique."
+      },
+      "ar": {
+        "title": "School Management System – WPSchoolPress",
+        "meta_description": "تعرف على إضافة WordPress المسمى School Management System – WPSchoolPress لإدارة سجلات الطلاب، الحضور، والجداول الزمنية.",
+        "summary": "يعد School Management System – WPSchoolPress إضافة ووردبريس مصممة لمساعدة المؤسسات التعليمية في إدارة المهام الإدارية. توفر أدوات للتعامل مع سجلات الطلاب، تتبع الحضور، الامتحانات، الدرجات، والجداول الزمنية.",
+        "why": "تتضمن لوحات تحكم منفصلة مخصصة للمعلمين وأولياء الأمور لتحسين التواصل والمتابعة. تساعد الإدارة في مركزية بيانات المؤسسة التعليمية بشكل مباشر داخل موقع ووردبريس.",
+        "caution": "يجب التحقق من التوافق مع قالب ووردبريس الخاص بك والإضافات الأخرى النشطة قبل النشر لتجنب حدوث أي تعارضات محتملة."
+      }
+    }
+  },
+  {
+    "id": "wp-contest-gallery",
+    "slug": "contest-gallery",
+    "name": "Contest Gallery Commerce – Upload, Vote & Sell with PayPal & Stripe",
+    "description": "Create photo and media galleries with uploads, voting and product sales through PayPal or Stripe.",
+    "publisher": "Wasiliy Strecker / ContestGallery developer",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/contest-gallery/",
+    "url": "https://wordpress.org/plugins/contest-gallery/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/contest-gallery/assets/icon-128x128.png?rev=3797281",
+    "category": "WordPress plugin",
+    "discovered_at": "2027-01-01",
+    "kind": "wordpress-plugins",
+    "score": 900,
+    "copy": {
+      "en": {
+        "title": "Contest Gallery Commerce – Upload, Vote & Sell with PayPal & Stripe",
+        "meta_description": "A WordPress plugin for managing photo galleries with user uploads, voting systems, and integrated PayPal or Stripe payment processing.",
+        "summary": "Contest Gallery Commerce is a WordPress plugin designed to facilitate media gallery creation with integrated voting mechanisms. It includes functionality for users to upload content and process payments via PayPal or Stripe.",
+        "why": "The plugin provides a centralized interface for managing user-submitted media contests directly within a WordPress dashboard. It simplifies the monetization of gallery content by offering built-in support for major payment gateways.",
+        "caution": "Ensure your WordPress environment is compatible with the plugin version and verify that your payment gateway API keys are configured securely to handle financial transactions."
+      },
+      "fr": {
+        "title": "Contest Gallery Commerce – Upload, Vote & Sell with PayPal & Stripe",
+        "meta_description": "Plugin WordPress pour gérer des galeries photos avec téléchargements, systèmes de vote et paiements via PayPal ou Stripe.",
+        "summary": "Contest Gallery Commerce est une extension WordPress conçue pour créer des galeries multimédias incluant des systèmes de vote. Elle permet aux utilisateurs de soumettre du contenu et propose des options de vente via PayPal ou Stripe.",
+        "why": "Ce plugin offre une interface centralisée pour administrer des concours de photos directement depuis le tableau de bord WordPress. Il facilite la monétisation des galeries grâce à une intégration native des passerelles de paiement.",
+        "caution": "Vérifiez la compatibilité de l'extension avec votre version de WordPress et assurez-vous que vos clés d'API de paiement sont configurées de manière sécurisée pour traiter les transactions."
+      },
+      "ar": {
+        "title": "Contest Gallery Commerce – Upload, Vote & Sell with PayPal & Stripe",
+        "meta_description": "إضافة ووردبريس لإنشاء معارض الصور مع ميزات رفع الملفات، التصويت، ومعالجة المدفوعات عبر PayPal أو Stripe.",
+        "summary": "تعد إضافة Contest Gallery Commerce أداة ووردبريس مصممة لإنشاء معارض وسائط تتضمن أنظمة تصويت للمستخدمين. تتيح الإضافة للمستخدمين رفع المحتوى وتدعم إتمام عمليات البيع من خلال بوابات الدفع PayPal أو Stripe.",
+        "why": "توفر الإضافة واجهة مركزية لإدارة مسابقات الوسائط التي يرفعها المستخدمون مباشرة من لوحة تحكم ووردبريس. كما أنها تبسط عملية تحصيل الأموال من محتوى المعرض عبر دعم مدمج لبوابات الدفع الرئيسية.",
+        "caution": "تأكد من توافق الإضافة مع إصدار ووردبريس الخاص بك، وتحقق من إعداد مفاتيح واجهة برمجة تطبيقات الدفع بشكل آمن لمعالجة المعاملات المالية."
+      }
+    }
+  },
+  {
+    "id": "wp-map-block-leaflet",
+    "slug": "map-block-leaflet",
+    "name": "Map Block Leaflet",
+    "description": "Embed maps in content without needing to include an API key.",
+    "publisher": "goiblas",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/map-block-leaflet/",
+    "url": "https://wordpress.org/plugins/map-block-leaflet/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/map-block-leaflet/assets/icon-128x128.png?rev=3066247",
+    "category": "WordPress plugin",
+    "discovered_at": "2027-01-01",
+    "kind": "wordpress-plugins",
+    "score": 600,
+    "copy": {
+      "en": {
+        "title": "Map Block Leaflet",
+        "meta_description": "Add interactive maps to your WordPress site using the Map Block Leaflet plugin. Embed map content without requiring a third-party API key.",
+        "summary": "Map Block Leaflet is a WordPress plugin designed to integrate maps directly into your content blocks. It allows users to display geographical data without the necessity of configuring an external API key.",
+        "why": "This plugin simplifies the process of embedding maps by utilizing the Leaflet library. It is a suitable choice for site administrators who want to avoid complex API key management and billing requirements.",
+        "caution": "Ensure your WordPress environment is compatible with the plugin version; check for potential conflicts with other block-based plugins and review data privacy implications regarding map tile providers."
+      },
+      "fr": {
+        "title": "Map Block Leaflet",
+        "meta_description": "Intégrez des cartes interactives sur votre site WordPress avec Map Block Leaflet. Affichez des cartes sans avoir besoin d'une clé API tierce.",
+        "summary": "Map Block Leaflet est une extension WordPress conçue pour intégrer des cartes directement dans vos blocs de contenu. Elle permet aux utilisateurs d'afficher des données géographiques sans avoir à configurer une clé API externe.",
+        "why": "Cette extension simplifie l'intégration de cartes en utilisant la bibliothèque Leaflet. C'est une option adaptée pour les administrateurs de sites souhaitant éviter la gestion complexe de clés API et les contraintes de facturation.",
+        "caution": "Vérifiez la compatibilité de l'extension avec votre version de WordPress, surveillez les conflits potentiels avec d'autres extensions de blocs et examinez les implications en matière de confidentialité des données des fournisseurs de tuiles cartographiques."
+      },
+      "ar": {
+        "title": "Map Block Leaflet",
+        "meta_description": "أضف خرائط تفاعلية إلى موقع ووردبريس الخاص بك باستخدام إضافة Map Block Leaflet. قم بتضمين الخرائط دون الحاجة إلى مفتاح API خارجي.",
+        "summary": "تعد إضافة Map Block Leaflet أداة ووردبريس مخصصة لدمج الخرائط مباشرة داخل كتل المحتوى. تتيح هذه الإضافة للمستخدمين عرض البيانات الجغرافية دون الحاجة إلى إعداد مفتاح برمجي (API) خارجي.",
+        "why": "تعمل هذه الإضافة على تبسيط عملية تضمين الخرائط من خلال الاعتماد على مكتبة Leaflet. إنها خيار مناسب لمديري المواقع الذين يرغبون في تجنب تعقيدات إدارة مفاتيح API ومتطلبات الفوترة المرتبطة بها.",
+        "caution": "تأكد من توافق الإضافة مع إصدار ووردبريس الخاص بك، وتحقق من وجود تعارضات محتملة مع إضافات الكتل الأخرى، وراجع سياسات خصوصية البيانات الخاصة بمزودي خرائط العرض."
+      }
+    }
+  },
+  {
+    "id": "wp-weeconnectpay",
+    "slug": "weeconnectpay",
+    "name": "WeeConnectPay – Clover Payment Gateway for WooCommerce",
+    "description": "Accept payments easily and quickly with the Clover online Payment gateway by WeeConnectPay.",
+    "publisher": "WeeConnectPay",
+    "platform": "WordPress",
+    "source": "WordPress.org",
+    "discovery_source": "WordPress.org",
+    "source_url": "https://wordpress.org/plugins/weeconnectpay/",
+    "url": "https://wordpress.org/plugins/weeconnectpay/",
+    "source_type": "wordpress_directory",
+    "image": "https://ps.w.org/weeconnectpay/assets/icon.svg?rev=3658828",
+    "category": "WordPress plugin",
+    "discovered_at": "2027-01-01",
+    "kind": "wordpress-plugins",
+    "score": 500,
+    "copy": {
+      "en": {
+        "title": "WeeConnectPay – Clover Payment Gateway for WooCommerce",
+        "meta_description": "Integrate Clover payment processing into your WooCommerce store with the WeeConnectPay plugin. Manage online transactions directly via WordPress.",
+        "summary": "WeeConnectPay is a WordPress plugin designed to facilitate payment processing for WooCommerce stores using the Clover gateway. It provides a bridge between the e-commerce platform and the Clover payment infrastructure.",
+        "why": "This plugin allows merchants to accept payments through the Clover ecosystem directly within their existing WordPress dashboard. It is specifically built for WooCommerce environments to streamline the checkout process.",
+        "caution": "Ensure your Clover merchant account is compatible with this integration and review all plugin permissions regarding financial data handling before installation."
+      },
+      "fr": {
+        "title": "WeeConnectPay – Clover Payment Gateway for WooCommerce",
+        "meta_description": "Intégrez le traitement des paiements Clover à votre boutique WooCommerce avec le plugin WeeConnectPay. Gérez vos transactions via WordPress.",
+        "summary": "WeeConnectPay est un plugin WordPress conçu pour faciliter le traitement des paiements sur les boutiques WooCommerce utilisant la passerelle Clover. Il établit une connexion entre la plateforme e-commerce et l'infrastructure de paiement Clover.",
+        "why": "Ce plugin permet aux commerçants d'accepter des paiements via l'écosystème Clover directement depuis leur tableau de bord WordPress. Il est spécifiquement développé pour les environnements WooCommerce afin de simplifier le processus de paiement.",
+        "caution": "Vérifiez que votre compte marchand Clover est compatible avec cette intégration et examinez toutes les autorisations du plugin concernant le traitement des données financières avant l'installation."
+      },
+      "ar": {
+        "title": "WeeConnectPay – Clover Payment Gateway for WooCommerce",
+        "meta_description": "قم بدمج معالجة مدفوعات Clover في متجر WooCommerce الخاص بك باستخدام إضافة WeeConnectPay. أدر معاملاتك مباشرة عبر ووردبريس.",
+        "summary": "تعد WeeConnectPay إضافة ووردبريس مصممة لتسهيل معالجة المدفوعات لمتاجر WooCommerce باستخدام بوابة Clover. توفر الإضافة رابطاً بين منصة التجارة الإلكترونية وبنية تحتية لمدفوعات Clover.",
+        "why": "تسمح هذه الإضافة للتجار بقبول المدفوعات عبر نظام Clover مباشرة من لوحة تحكم ووردبريس الخاصة بهم. تم تطويرها خصيصاً لبيئات WooCommerce لتبسيط عملية الدفع.",
+        "caution": "تأكد من توافق حساب تاجر Clover الخاص بك مع هذا التكامل، وراجع جميع أذونات الإضافة المتعلقة بمعالجة البيانات المالية قبل البدء في التثبيت."
+      }
+    }
   }
 ]
