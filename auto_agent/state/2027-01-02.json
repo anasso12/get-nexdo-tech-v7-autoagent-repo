@@ -1974,7 +1974,37 @@
       "trends": [],
       "selected_date": "2027-01-02",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/zidage/AltRaw/main/altraw/deprecated/ao_app_icon/src/config/ICON/generated/icon.png",
+      "copy": {
+        "en": {
+          "title": "AltRaw Download & Desktop Guide | NEXDO",
+          "meta_description": "Download AltRaw open-source RAW photo processor and digital asset manager. Read system requirements, GPU constraints, and official setup steps.",
+          "keyword": "AltRaw download",
+          "summary": "AltRaw is a free and open-source RAW photo editor and digital asset management software licensed under Apache-2.0. It features a 32-bit floating-point GPU pipeline running on Vulkan for processing large medium-format files and organizing photo libraries. Projects store albums and edit histories in a single file format utilizing the .alcd extension.",
+          "benefits": "Employs a scene-referred node-based color pipeline using ACEScc and 32-bit precision from decoding to display. Caches RAW decodes and masks in a directed acyclic graph so slider adjustments preview instantly without full redecoding.",
+          "install": "Download the official AltRaw installer package for your operating system from the GitHub releases page. Ensure your GPU driver supports Vulkan 1.3 before launching the application for the first time.",
+          "limitations": "Version 0.3.9 introduces a new compressed project format that is incompatible with version 0.3.8 or earlier. Linux support via AppImage is experimental on x86_64 architectures, and AMD GPUs require the GCN architecture or later."
+        },
+        "fr": {
+          "title": "Télécharger AltRaw et Guide Bureau | NEXDO",
+          "meta_description": "Téléchargez AltRaw, un logiciel libre de traitement photo RAW et de gestion d'actifs numériques. Consultez les exigences et les étapes d'installation.",
+          "keyword": "télécharger AltRaw",
+          "summary": "AltRaw est un éditeur de photos RAW et une application de gestion de bibliothèques open-source sous licence Apache-2.0. Il intègre un pipeline GPU à virgule flottante 32 bits propulsé par Vulkan pour gérer de grands fichiers et organiser des projets. Les albums et l'historique des modifications sont centralisés dans un fichier de projet unique.",
+          "benefits": "Utilise un pipeline couleur basé sur des nœuds gérant toute la plage dynamique des fichiers RAW en précision 32 bits. Met en cache le décodage et les masques dans un graphe orienté acyclique pour actualiser les aperçus en temps réel.",
+          "install": "Téléchargez le programme d'installation officiel d'AltRaw adapté à votre système depuis la page des versions GitHub. Mettez à jour le pilote de votre carte graphique vers une version compatible Vulkan 1.3 avant le premier lancement.",
+          "limitations": "La version 0.3.9 utilise un format de projet compressé incompatible avec les versions 0.3.8 et antérieures. L'exécutable Linux AppImage est expérimental et les cartes graphiques AMD nécessitent l'architecture GCN ou ultérieure."
+        },
+        "ar": {
+          "title": "تحميل AltRaw ودليل سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل برنامج AltRaw لمعالجة صور RAW وإدارة الأصول الرقمية المفتوح المصدر. تعرف على متطلبات النظام وخطوات التثبيت الرسمية.",
+          "keyword": "تحميل AltRaw",
+          "summary": "AltRaw هو برنامج مجاني ومفتوح المصدر لتحرير صور RAW وإدارة مكتبات الصور مرخص برخصة Apache-2.0. يتميز بخناق معالجة رسومي عائم بدقة 32 بت يعمل عبر Vulkan للتعامل مع ملفات التنسيق المتوسط الكبير. تخزن الألبومات وسجل التعديلات بالكامل في ملف مشروع واحد.",
+          "benefits": "يعتمد على خط أنابيب ألوان مستند إلى عقد بتنسيق معالجة عائم بدقة 32 بت من فك التشفير إلى العرض. يخزن فك تشفير RAW والأقنعة مؤقتاً لتحديث المعاينات بشكل فوري أثناء تحريك المؤشرات.",
+          "install": "قم بتنزيل حزمة التثبيت الرسمية لبرنامج AltRaw لنظام تشغيلك من صفحة الإصدارات على GitHub. تأكد من تحديث تعريف وحدة المعالجة الرسومية لدعم Vulkan 1.3 قبل تشغيل التطبيق لأول مرة.",
+          "limitations": "يستخدم الإصدار 0.3.9 تنسيق مشروع مضغوطاً جديداً قد تعجز الإصدارات السابقة عن فتحه. نسخة لينكس عبر AppImage تعد تجريبية، وتتطلب بطاقات رسومات AMD بنية GCN أو أحدث."
+        }
+      }
     },
     {
       "id": "devian-labs/betelgeuse",
@@ -2013,7 +2043,8 @@
   "published": [
     "witr",
     "mu",
-    "afterframe"
+    "afterframe",
+    "altraw"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2060,7 +2091,8 @@
     "rtk": "No verified app logo in publisher README or repository",
     "neomacs": "No verified app logo in publisher README or repository",
     "pecofence": "No verified app logo in publisher README or repository",
-    "server": "No verified app logo in publisher README or repository"
+    "server": "No verified app logo in publisher README or repository",
+    "kitty": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2110,7 +2142,9 @@
     "pecofence": 1,
     "mu": 1,
     "server": 1,
-    "afterframe": 1
+    "afterframe": 1,
+    "kitty": 1,
+    "altraw": 1
   },
   "target_per_category": 10,
   "available_by_category": {
