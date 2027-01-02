@@ -1530,7 +1530,37 @@
       "trends": [],
       "selected_date": "2027-01-02",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/pranshuparmar/witr/main/docs/images/witr.svg",
+      "copy": {
+        "en": {
+          "title": "witr Download & Desktop Guide | NEXDO",
+          "meta_description": "Trace processes, ports, containers, or files back to their origin using witr. Review CLI and TUI diagnostic steps, release assets, and download details.",
+          "keyword": "witr download",
+          "summary": "witr is a developer tool designed to trace any running process, network port, container, or file back to its origin and identify what started it or how it ended. It provides unified diagnostic information through both command-line interface and text-based user interface components. The software identifies the management chain, working directories, logs, and associated connections in a single report.",
+          "benefits": "Consolidates multiple diagnostic queries into a single command to find process ancestry and port allocation. Displays management sources, log locations, and git repository contexts directly in the generated report.",
+          "install": "Download the official package matching your architecture from the release repository. Install the downloaded .deb or .rpm file using your distribution's package manager.",
+          "limitations": "Availability of pre-compiled binaries is restricted to specific Linux architectures provided in the publisher release assets. Requires familiarity with command-line operations to interpret diagnostic output."
+        },
+        "fr": {
+          "title": "Guide de Téléchargement et Bureau pour witr | NEXDO",
+          "meta_description": "Tracez les processus, ports, conteneurs ou fichiers avec witr. Consultez les étapes de téléchargement et les informations sur les paquets officiels.",
+          "keyword": "télécharger witr",
+          "summary": "witr est un outil de développement permettant de retracer l'origine des processus, des ports réseau, des conteneurs ou des fichiers. Il combine des interfaces en ligne de commande et textuelle pour afficher la chaîne de gestion, les journaux et les connexions d'un élément ciblé. L'utilitaire centralise plusieurs requêtes de diagnostic en un seul rapport global.",
+          "benefits": "Permet d'identifier rapidement le gestionnaire d'un processus actif ou d'un port occupé sans multiplier les commandes système. Fournit des détails contextuels incluant les répertoires de travail et les dépôts git associés.",
+          "install": "Téléchargez le paquet officiel correspondant à votre architecture depuis le dépôt des versions. Installez le fichier .deb ou .rpm obtenu à l'aide du gestionnaire de paquets de votre système Linux.",
+          "limitations": "Les paquets fournis se limitent aux formats et architectures Linux répertoriés dans les actifs officiels. Son utilisation nécessite de savoir interpréter les rapports en ligne de commande."
+        },
+        "ar": {
+          "title": "دليل تنزيل وتطبيق witr | NEXDO",
+          "meta_description": "تتبع العمليات أو المنافذ أو الحاويات أو الملفات باستخدام witr. تعرف على تفاصيل الإصدارات وخطوات التنزيل الرسمية المتاحة.",
+          "keyword": "تنزيل witr",
+          "summary": "أداة witr هي برنامج مطور مخصص لتتبع أي عملية قيد التشغيل، أو منفذ شبكة، أو حاوية، أو ملف لمعرفة مصدره وكيفية إدارته. توفر الأداة واجهة سطر أوامر وواجهة نصية تعرض سلسلة التشغيل والسجلات والاتصالات المرتبطة في تقرير واحد موحد. يتيح البرنامج جمع معلومات التشخيص المعقدة بسرعة لتحديد الجهة المسؤولة عن تشغيل العمليات.",
+          "benefits": "تدمج استعلامات التشخيص المتعددة في أمر واحد لمعرفة أصل العمليات وتخصيص المنافذ. تعرض مصادر الإدارة ومواقع السجلات وسياقات مستودعات جيت مباشرة داخل التقرير الناتج.",
+          "install": "قم بتنزيل الحزمة الرسمية المتوافقة مع معمارية جهازك من مستودع الإصدارات الرسمي. ثبت ملف .deb أو .rpm المنزل باستخدام مدير الحزم المعتاد في نظامك.",
+          "limitations": "تقتصر الحزم الجاهزة على architectures المعمارية المحددة لأنظمة لينكس في أصول الإصدار. تتطلب الأداة معرفة أساسية بسطر الأوامر لفهم مخرجات التشخيص بform صحيح."
+        }
+      }
     },
     {
       "id": "rtk-ai/rtk",
@@ -1920,7 +1950,9 @@
       "default_branch": "main"
     }
   ],
-  "published": [],
+  "published": [
+    "witr"
+  ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
     "slackdump": "No verified app logo in publisher README or repository",
@@ -1961,7 +1993,8 @@
     "repoprompt-ce": "No verified app logo in publisher README or repository",
     "wnr": "No verified app logo in publisher README or repository",
     "tuxmanager": "No verified app logo in publisher README or repository",
-    "mindolph": "No verified app logo in publisher README or repository"
+    "mindolph": "No verified app logo in publisher README or repository",
+    "singbox-launcher": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2003,7 +2036,9 @@
     "repoprompt-ce": 1,
     "wnr": 1,
     "tuxmanager": 1,
-    "mindolph": 1
+    "mindolph": 1,
+    "singbox-launcher": 1,
+    "witr": 1
   },
   "target_per_category": 10,
   "available_by_category": {
