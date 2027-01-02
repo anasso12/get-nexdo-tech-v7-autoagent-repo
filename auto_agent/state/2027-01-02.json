@@ -11,9 +11,9 @@
       "slug": "graphite",
       "name": "Graphite",
       "description": "Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine",
-      "stars": 28575,
+      "stars": 28576,
       "last_release": "2027-01-01T08:20:06Z",
-      "last_push": "2027-01-02T15:01:45Z",
+      "last_push": "2027-01-02T15:09:50Z",
       "license": "Apache-2.0",
       "assets": [
         "Graphite_Mac.dmg",
@@ -314,7 +314,7 @@
       "slug": "vykar",
       "name": "vykar",
       "description": "Fast, resource-efficient encrypted backups in Rust with a native desktop app, CLI, and built-in scheduler.",
-      "stars": 820,
+      "stars": 821,
       "last_release": "2026-12-31T10:24:37Z",
       "last_push": "2026-12-31T09:59:22Z",
       "license": "GPL-3.0",
@@ -330,7 +330,7 @@
         "sysadmin"
       ],
       "category": "Security",
-      "score": 70.216,
+      "score": 70.222,
       "trends": [],
       "selected_date": "2027-01-02",
       "discovery_source": "GitHub",
@@ -475,7 +475,7 @@
       "slug": "rclone",
       "name": "rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 62119,
+      "stars": 62120,
       "last_release": "2026-12-09T20:24:19Z",
       "last_push": "2026-12-31T12:25:21Z",
       "license": "MIT",
@@ -836,7 +836,7 @@
         "windows-app"
       ],
       "category": "Productivity",
-      "score": 61.948,
+      "score": 61.898,
       "trends": [],
       "selected_date": "2027-01-02",
       "discovery_source": "GitHub Productivity",
@@ -954,7 +954,7 @@
       "slug": "moonlight-qt",
       "name": "moonlight-qt",
       "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
-      "stars": 20672,
+      "stars": 20674,
       "last_release": "2026-10-04T00:44:48Z",
       "last_push": "2027-01-02T03:35:40Z",
       "license": "GPL-3.0",
@@ -1655,7 +1655,7 @@
       "description": "Sing-Box Launcher — desktop sing-box GUI client for Windows and macOS (Linux from source): VLESS, REALITY, XHTTP, Hysteria2, AmneziaWG, WARP, Tailscale; config wizard, subscriptions, routing rules, per-process traffic profiler",
       "stars": 768,
       "last_release": "2027-01-02T11:24:31Z",
-      "last_push": "2027-01-02T14:47:28Z",
+      "last_push": "2027-01-02T15:08:13Z",
       "license": "GPL-3.0",
       "assets": [
         "singbox-launcher-v2.5.6-win64-setup.exe"
@@ -2148,6 +2148,40 @@
           "limitations": "يتطلب مفاتيح واجهة برمجة تطبيقات خارجية أو نماذج محلية للعمل، ويتطلب الاستضافة الذاتية موارد كافية مثل ذاكرة الوصول العشوائي."
         }
       }
+    },
+    {
+      "id": "xykong/flux-markdown",
+      "slug": "flux-markdown",
+      "name": "flux-markdown",
+      "description": "Markdown Preview Enhanced for macOS QuickLook",
+      "stars": 1409,
+      "last_release": "2027-01-02T11:56:29Z",
+      "last_push": "2027-01-02T14:05:34Z",
+      "license": "GPL-3.0",
+      "assets": [
+        "FluxMarkdown.dmg"
+      ],
+      "repo_url": "https://github.com/xykong/flux-markdown",
+      "release_url": "https://github.com/xykong/flux-markdown/releases/tag/v1.69.1363",
+      "topics": [
+        "developer-tools",
+        "gfm",
+        "katex",
+        "macos",
+        "markdown",
+        "markdown-preview",
+        "markdown-viewer",
+        "mermaid",
+        "quicklook",
+        "quicklook-extension",
+        "swift"
+      ],
+      "category": "Developer",
+      "score": 74.437,
+      "trends": [],
+      "selected_date": "2027-01-02",
+      "discovery_source": "GitHub",
+      "default_branch": "master"
     }
   ],
   "published": [
@@ -2204,7 +2238,8 @@
     "neomacs": "No verified app logo in publisher README or repository",
     "pecofence": "No verified app logo in publisher README or repository",
     "server": "No verified app logo in publisher README or repository",
-    "kitty": "No verified app logo in publisher README or repository"
+    "kitty": "No verified app logo in publisher README or repository",
+    "flux-markdown": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2258,7 +2293,8 @@
     "kitty": 1,
     "altraw": 1,
     "betelgeuse": 1,
-    "gaia": 1
+    "gaia": 1,
+    "flux-markdown": 1
   },
   "target_per_category": 10,
   "available_by_category": {
@@ -2266,6 +2302,6 @@
     "Productivity": 12,
     "Creative": 10,
     "Utilities": 9,
-    "Developer": 12
+    "Developer": 13
   }
 }
