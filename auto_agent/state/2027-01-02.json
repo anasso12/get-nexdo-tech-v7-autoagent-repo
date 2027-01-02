@@ -2037,14 +2037,45 @@
       "trends": [],
       "selected_date": "2027-01-02",
       "discovery_source": "GitHub Productivity",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/devian-labs/betelgeuse/main/brand/app-icon.png",
+      "copy": {
+        "en": {
+          "title": "betelgeuse Download & Desktop Guide | NEXDO",
+          "meta_description": "Download betelgeuse desktop app for notes, docs, and databases saved as local Markdown files. View installation steps, open-source constraints, and git sync features.",
+          "keyword": "betelgeuse desktop download",
+          "summary": "betelgeuse is a productivity workspace designed for notes, documents, and databases structured as plain Markdown files stored locally on your computer. It features background synchronization via private git repositories and supports integrations with AI clients through Model Context Protocol. Users can extend functionality using signed plugins for specific tasks like finance tracking and media management.",
+          "benefits": "Provides complete ownership of local Markdown files that can be opened in any external text editor. Integrates with git to track workspace modifications and allows selective sharing of pages with AI agents.",
+          "install": "Download the latest setup package from the official GitHub releases repository or Microsoft Store. Depending on the platform, bypass unsigned application security prompts using system settings to complete the setup.",
+          "limitations": "Direct downloads from GitHub releases are not code-signed, which requires manual security confirmations during initial startup. Certain builds or mobile companion apps may have platform-specific distribution constraints."
+        },
+        "fr": {
+          "title": "betelgeuse : Guide de Téléchargement Bureau | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau betelgeuse pour gérer vos notes et bases de données en fichiers Markdown locaux. Consultez l'installation et les limites.",
+          "keyword": "telecharger betelgeuse bureau",
+          "summary": "betelgeuse est un espace de travail de productivité permettant de gérer des notes, documents et bases de données sous forme de fichiers Markdown enregistrés localement sur le disque. L'application gère la synchronisation en arrière-plan via des dépôts git privés et intègre des connexions pour agents IA. Les utilisateurs peuvent installer des extensions signées pour le suivi financier ou la gestion de projets.",
+          "benefits": "Garantit la propriété totale des fichiers stockés localement, éditables à tout moment avec n'importe quel éditeur de texte. Permet le suivi de l'historique des modifications via git et le contrôle des pages visibles par les assistants IA.",
+          "install": "Téléchargez la dernière version depuis le dépôt officiel GitHub ou le Microsoft Store. Autorisez manuellement l'exécution de l'application dans les paramètres système si le système d'exploitation signale un binaire non signé.",
+          "limitations": "Les versions issues directement de GitHub ne sont pas signées, nécessitant une validation de sécurité manuelle au premier lancement. Certaines distributions mobiles ou options de plateforme possèdent des restrictions de publication."
+        },
+        "ar": {
+          "title": "تحميل برنامج betelgeuse سطح المكتب | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب betelgeuse لإدارة الملاحظات وقواعد البيانات كملفات Markdown محلية. اطلع على خطوات التثبيت والقيود.",
+          "keyword": "تحميل betelgeuse سطح المكتب",
+          "summary": "برنامج betelgeuse هو مساحة عمل لإنتاجية الملاحظات والوثائق وقواعد البيانات المخزنة كملفات Markdown عادية مملوكة للمستخدم على قرصه الصلب. يدعم التطبيق المزامنة التلقائية عبر مستودعات git الخاصة ويتيح ربط وكلاء الذكاء الاصطناعي لاستعراض أو تحديث الصفحات المحددة. يمكن للمستخدمين إضافة ملحقات لتنظيم المهام المختلفة مثل تتبع الميزانية وإدارة الوسائط.",
+          "benefits": "يحافظ على ملكية البيانات الكاملة في مجلد محلي يمكن فتحه باستخدام أي محرر نصوص آخر. يتيح تتبع سجل التغييرات عبر نظام git والتحكم الدقيق في الصفحات التي يمكن لوكلاء الذكاء الاصطناعي الوصول إليها.",
+          "install": "قم بتنزيل حزمة التثبيت الأحدث من مستودع الإصدارات الرسمي على جيثب أو متجر مايكروسوفت. تخطي تنبيهات أمان النظام اليدوية عند الفتح الأول في حال لم تكن حزمة سطح المكتب موقعة رقمياً.",
+          "limitations": "النسخ المحملة مباشرة من جيثب غير موقعة رقمياً مما يتطلب تأكيداً يدوياً من إعدادات النظام عند التشغيل الأول. توجد قيود توزيع محددة لبعض المنصات أو الأنظمة."
+        }
+      }
     }
   ],
   "published": [
     "witr",
     "mu",
     "afterframe",
-    "altraw"
+    "altraw",
+    "betelgeuse"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -2144,7 +2175,8 @@
     "server": 1,
     "afterframe": 1,
     "kitty": 1,
-    "altraw": 1
+    "altraw": 1,
+    "betelgeuse": 1
   },
   "target_per_category": 10,
   "available_by_category": {
