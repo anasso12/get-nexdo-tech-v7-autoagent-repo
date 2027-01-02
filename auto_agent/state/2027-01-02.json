@@ -1764,7 +1764,37 @@
       "trends": [],
       "selected_date": "2027-01-02",
       "discovery_source": "GitHub",
-      "default_branch": "main"
+      "default_branch": "main",
+      "logo_url": "https://raw.githubusercontent.com/qybaihe/mu/main/site/assets/icon-256.png",
+      "copy": {
+        "en": {
+          "title": "mu Download & Desktop Guide | NEXDO",
+          "meta_description": "Download mu desktop app to handle binary and yes/no decisions for coding agents using a smaller model built on pi.",
+          "keyword": "mu desktop app",
+          "summary": "mu is a developer tool designed to offload 40 to 41 types of yes/no decision points from a primary coding agent to a smaller model built on pi. It aims to reduce wasted token consumption, minimize redundant manual approvals, and prevent runs from stopping prematurely. The software is released under the MIT license with available desktop installation packages.",
+          "benefits": "It processes long outputs chunk by chunk to retain necessary context while filtering out excess data. Built-in rules and judge verification help handle routine command approvals automatically.",
+          "install": "Obtain the appropriate installation package from the official GitHub releases page for your operating system. Alternatively, follow repository instructions to deploy the desktop application for macOS, Windows, or Linux.",
+          "limitations": "Test-log trimming features are disabled by default and require manual configuration if needed."
+        },
+        "fr": {
+          "title": "mu Téléchargement et Guide du Bureau | NEXDO",
+          "meta_description": "Téléchargez l'application de bureau mu pour gérer les décisions binaires des agents de codage à l'aide d'un modèle plus petit.",
+          "keyword": "application de bureau mu",
+          "summary": "mu est un outil de développement qui délègue une quarantaine de décisions binaires d'un agent de codage principal à un modèle plus petit basé sur pi. Son objectif principal est de limiter le gaspillage de jetons, d'alléger les approbations manuelles répétitives et d'éviter l'interruption prématurée des tâches. Le logiciel est fourni sous licence MIT avec des binaires de bureau disponibles.",
+          "benefits": "Il analyse les longues sorties par blocs pour conserver uniquement les éléments pertinents. Les règles intégrées permettent d'automatiser l'approbation des commandes de routine en toute sécurité.",
+          "install": "Récupérez le paquet d'installation correspondant depuis la page officielle des versions GitHub pour votre système d'exploitation. Vous pouvez également consulter le dépôt pour déployer l'application de bureau sous macOS, Windows ou Linux.",
+          "limitations": "La fonction de réduction des journaux de test est désactivée par défaut et doit être activée manuellement."
+        },
+        "ar": {
+          "title": "mu Download & Desktop Guide | NEXDO",
+          "meta_description": "قم بتنزيل تطبيق سطح المكتب mu لإدارة القرارات الثنائية لوكلاء البرمجة باستخدام نموذج أصغر بناءً على pi.",
+          "keyword": "تطبيق سطح المكتب mu",
+          "summary": "mu هي أداة للمطورين مصممة لتحويل عشرات القرارات الثنائية الخاصة بوكيل البرمجة إلى نموذج أصغر مبني على pi. يهدف البرنامج إلى تقليل استهلاك الرموز المهدرة، والحد من الموافقات اليدوية المتكررة، ومنع توقف المهام في منتصف الطريق. يتم توفير البرنامج تحت رخصة MIT مع حزم تثبيت رسمية لسطح المكتب.",
+          "benefits": "يعمل على معالجة النخرات الطويلة جزءاً بجزء للاحتفاظ بالسياق الضروري فقط. تساعد القواعد المدمجة والتحقق في التعامل مع الموافقة على الأوامر الروتينية بشكل تلقائي.",
+          "install": "احصل على حزمة التثبيت المناسبة من صفحة الإصدارات الرسمية على GitHub لنظام التشغيل الخاص بك. بدلاً من ذلك، اتبع إرشادات المستودع لنشر تطبيق سطح المكتب على أنظمة macOS أو Windows أو Linux.",
+          "limitations": "ميزات تقليم سجلات الاختبار تكون معطلة افتراضياً وتتطلب ضبطاً يدويًا إذا لزم الأمر."
+        }
+      }
     },
     {
       "id": "buggregator/server",
@@ -1951,7 +1981,8 @@
     }
   ],
   "published": [
-    "witr"
+    "witr",
+    "mu"
   ],
   "failures": {
     "activitywatch": "No verified app logo in publisher README or repository",
@@ -1994,7 +2025,10 @@
     "wnr": "No verified app logo in publisher README or repository",
     "tuxmanager": "No verified app logo in publisher README or repository",
     "mindolph": "No verified app logo in publisher README or repository",
-    "singbox-launcher": "No verified app logo in publisher README or repository"
+    "singbox-launcher": "No verified app logo in publisher README or repository",
+    "rtk": "No verified app logo in publisher README or repository",
+    "neomacs": "No verified app logo in publisher README or repository",
+    "pecofence": "No verified app logo in publisher README or repository"
   },
   "attempts": {
     "activitywatch": 1,
@@ -2038,7 +2072,11 @@
     "tuxmanager": 1,
     "mindolph": 1,
     "singbox-launcher": 1,
-    "witr": 1
+    "witr": 1,
+    "rtk": 1,
+    "neomacs": 1,
+    "pecofence": 1,
+    "mu": 1
   },
   "target_per_category": 10,
   "available_by_category": {
